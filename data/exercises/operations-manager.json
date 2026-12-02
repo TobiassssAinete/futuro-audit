@@ -1,0 +1,1633 @@
+{
+  "id": "operations-manager",
+  "status": "draft",
+  "family": "people",
+  "onet_soc": "11-1021.00",
+  "isco08": "1120",
+  "title": {
+    "en": "General and operations manager",
+    "es": "Gerente general y de operaciones"
+  },
+  "synonyms": {
+    "en": [
+      "Business Operations Manager",
+      "Operations Lead",
+      "Site Manager",
+      "General and Operations Managers",
+      "Business Manager",
+      "Center Manager",
+      "Department Manager",
+      "District Manager",
+      "General Manager (GM)",
+      "Operations Director",
+      "Operations General Manager (Operations GM)",
+      "Operations Manager",
+      "Plant Superintendent",
+      "Store Manager",
+      "Area Manager",
+      "Boards and Commissions Director",
+      "Business Coordinator",
+      "CAO",
+      "Corporate Manager",
+      "Dept Store GM",
+      "Dept Store Manager",
+      "District Commercial Superintendent",
+      "District Plant Superintendent",
+      "District Traffic Chief",
+      "District Wire Chief",
+      "Division Toll Wire Chief",
+      "Division Traffic Superintendent",
+      "Drilling and Production Superintendent",
+      "Electrical Superintendent",
+      "Equipment Maintenance Superintendent"
+    ],
+    "es": [
+      "gerente general",
+      "gerente de operaciones",
+      "jefe de operaciones",
+      "jefa de operaciones",
+      "director de operaciones",
+      "directora de operaciones",
+      "director general",
+      "directora general",
+      "responsable de operaciones",
+      "gerente de planta",
+      "gerente de sucursal",
+      "administrador general",
+      "administradora general",
+      "encargado general",
+      "encargada general"
+    ]
+  },
+  "summary": {
+    "en": "Runs the day-to-day of a business or department: sets goals, organizes people, money and suppliers, and checks the results.",
+    "es": "Dirige el día a día de una empresa o un área: fija objetivos, organiza personas, dinero y proveedores, y controla los resultados."
+  },
+  "tasks": [
+    {
+      "id": "operations-manager:t1",
+      "statement": {
+        "en": "Review financial statements, sales or activity reports, or other performance data to measure productivity or goal achievement or to identify areas needing cost reduction or program improvement.",
+        "es": "Revisar estados financieros, informes de ventas o de actividad u otros datos de desempeño para medir la productividad o el logro de objetivos, o para identificar áreas que necesitan reducir costos o mejorar programas."
+      },
+      "onet_task_id": "20699",
+      "onet_importance": 4.18,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "data",
+      "mode_note": {
+        "en": "AI can help you calculate ratios and flag stores that look out of line. You check the figures against the original reports before drawing any conclusion about a team.",
+        "es": "La IA puede ayudarte a calcular indicadores y a marcar las tiendas que se salen de lo esperado. Tú compruebas las cifras contra los informes originales antes de sacar conclusiones sobre un equipo."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Use AI to organize or check records faster, while you verify every number.",
+          "es": "Usar IA para ordenar o revisar registros más rápido, mientras tú verificas cada cifra."
+        },
+        "minutes": 25,
+        "input": {
+          "en": "An invented table for 4 stores with the columns store, monthly sales, staff cost, returns and sales target. One store's staff cost includes a one-off bonus, the Riverside store is missing one month, and one store reports sales in thousands while the rest use full dollars.",
+          "es": "Una tabla inventada de 4 tiendas con las columnas tienda, ventas mensuales, costo de personal, devoluciones y objetivo de ventas. El costo de personal de una tienda incluye un bono único, a la tienda Riverside le falta un mes y una tienda informa las ventas en miles mientras las demás usan dólares completos."
+        },
+        "steps": [
+          {
+            "en": "Build the small invented table: An invented table for 4 stores with the columns store, monthly sales, staff cost, returns and sales target. One store's staff cost includes a one-off bonus, the Riverside store is missing one month, and one store reports sales in thousands while the rest use full dollars.",
+            "es": "Arma la tabla pequeña inventada: Una tabla inventada de 4 tiendas con las columnas tienda, ventas mensuales, costo de personal, devoluciones y objetivo de ventas. El costo de personal de una tienda incluye un bono único, a la tienda Riverside le falta un mes y una tienda informa las ventas en miles mientras las demás usan dólares completos."
+          },
+          {
+            "en": "Ask the assistant to do the calculation or check the task needs, showing its working line by line.",
+            "es": "Pídele al asistente que haga el cálculo o el control que necesita la tarea, mostrando el cálculo línea por línea."
+          },
+          {
+            "en": "Redo at least three key figures yourself and mark every figure where the AI was wrong.",
+            "es": "Rehaz tú al menos tres cifras clave y marca cada cifra en la que la IA se equivocó."
+          },
+          {
+            "en": "Ask which rows it was least sure about, and what could go wrong with this method (empty cells, duplicates, different formats).",
+            "es": "Pregúntale de qué filas estaba menos seguro y qué podría salir mal con este método (celdas vacías, duplicados, formatos distintos)."
+          }
+        ],
+        "output": {
+          "en": "The result with the figures you rechecked by hand and a note of what the AI got wrong.",
+          "es": "El resultado con las cifras que comprobaste a mano y una nota de lo que la IA hizo mal."
+        },
+        "review": {
+          "en": "Recalculate at least three results yourself. If one doesn't match, the method isn't ready.",
+          "es": "Recalcula tú al menos tres resultados. Si uno no coincide, el método no está listo."
+        },
+        "success": {
+          "en": "Your hand checks match and you can explain to a colleague how you checked the AI’s figures.",
+          "es": "Tus controles a mano coinciden y puedes explicarle a un/a colega cómo comprobaste las cifras de la IA."
+        },
+        "mobile": {
+          "en": "On a phone, paste the table straight into the chat: you don’t need a spreadsheet app. Check the figures with the phone’s calculator.",
+          "es": "En el celular, pega la tabla directamente en el chat: no necesitas una app de hojas de cálculo. Comprueba las cifras con la calculadora del teléfono."
+        },
+        "prompt": {
+          "en": "My role: general and operations manager. Using only this invented table:\n[paste the practice material]\nI need to [what the task asks: for example a total by month / find the differences / flag values over X].\nDo it and show your working line by line so I can check each figure. Then tell me which rows you were least sure about, and why.",
+          "es": "Trabajo como gerente general y de operaciones. Usando solo esta tabla inventada:\n[pega el material de práctica]\nNecesito [lo que pide la tarea: por ejemplo un total por mes / encontrar las diferencias / marcar valores mayores a X].\nHazlo y muestra tu cálculo línea por línea para que pueda comprobar cada cifra. Después dime de qué filas estabas menos seguro y por qué."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Compare store performance with AI-calculated ratios, after fixing units, periods and one-off items, and turn the result into questions for managers instead of verdicts.",
+          "es": "Comparar el desempeño de las tiendas con indicadores calculados con IA, después de corregir unidades, períodos y gastos únicos, y convertir el resultado en preguntas para los gerentes en lugar de veredictos."
+        },
+        "skills": [
+          "digital",
+          "verify"
+        ],
+        "prerequisites": [
+          "verify"
+        ],
+        "assist": {
+          "en": "An AI assistant can calculate ratios (sales against target, staff cost and returns as a share of sales), suggest the formulas and flag stores that look out of line.",
+          "es": "Un asistente de IA puede calcular indicadores (ventas frente al objetivo, costo de personal y devoluciones como parte de las ventas), sugerir las fórmulas y marcar las tiendas que se salen de lo esperado."
+        },
+        "human_responsibility": {
+          "en": "You check units, periods and one-off items against the original reports, recalculate the ratios that matter and talk with the store manager before drawing any conclusion about a team.",
+          "es": "Tú compruebas unidades, períodos y gastos únicos contra los informes originales, recalculas los indicadores que importan y hablas con el gerente de la tienda antes de sacar conclusiones sobre un equipo."
+        },
+        "practice_data": {
+          "en": "First-quarter results (invented), Redfern Home Goods. Columns: Store | Sales | Staff cost | Returns | Sales target (all in $)\nHarbor | 528,000 | 93,600 | 14,800 | 510,000\nRiverside | 101,500 (January and February only; March report not received) | 86,700 | 9,100 | 480,000\nMillbrook | 612.4 (note: “sales in $ thousands”) | 100,500 | 19,600 | 600,000\nEastgate | 441,900 | 127,100 (includes a one-off $8,000 retention bonus) | 11,300 | 495,000",
+          "es": "Resultados del primer trimestre (inventados), Redfern Home Goods. Columnas: Tienda | Ventas | Costo de personal | Devoluciones | Objetivo de ventas (todo en USD)\nHarbor | 528.000 | 93.600 | 14.800 | 510.000\nRiverside | 101.500 (solo enero y febrero; falta el informe de marzo) | 86.700 | 9.100 | 480.000\nMillbrook | 612,4 (nota: «ventas en miles de USD») | 100.500 | 19.600 | 600.000\nEastgate | 441.900 | 127.100 (incluye un bono único de retención de 8.000 USD) | 11.300 | 495.000"
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example): After fixing units (Millbrook 612.4 → $612,400): sales vs target: Harbor 103.5%, Millbrook 102.1%, Eastgate 89.3%, Riverside not comparable (March missing). Staff cost as a share of sales: Harbor 17.7%, Millbrook 16.4%, Eastgate 28.8% (27.0% without the one-off bonus). Question to bring, not a conclusion: why is Eastgate’s staff cost higher? The AI read Millbrook as $612, reported it at “0.1% of target”, and ranked Riverside last on two months of sales; checking units and periods against the original reports caught both.",
+          "es": "Ejemplo (ejemplo de FUTURO): con las unidades corregidas (Millbrook 612,4 → 612.400 USD): ventas frente al objetivo: Harbor 103,5 %, Millbrook 102,1 %, Eastgate 89,3 %, Riverside no comparable (falta marzo). Costo de personal sobre ventas: Harbor 17,7 %, Millbrook 16,4 %, Eastgate 28,8 % (27,0 % sin el bono único). Pregunta para llevar, no conclusión: ¿por qué Eastgate tiene un costo de personal más alto? La IA leyó Millbrook como 612 USD, lo informó al «0,1 % del objetivo» y puso a Riverside última con dos meses de ventas; revisar unidades y períodos contra los informes originales detectó las dos cosas."
+        },
+        "common_mistakes": [
+          {
+            "en": "Comparing stores reported in different units or over different periods.",
+            "es": "Comparar tiendas informadas en unidades o períodos distintos."
+          },
+          {
+            "en": "Treating a one-off cost as a trend.",
+            "es": "Tomar un gasto único como si fuera una tendencia."
+          },
+          {
+            "en": "Turning a ratio into a judgment about a team without asking what happened.",
+            "es": "Convertir un indicador en un juicio sobre un equipo sin preguntar qué pasó."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "All sales are in the same unit and period, or flagged.",
+            "es": "Todas las ventas están en la misma unidad y el mismo período, o están marcadas."
+          },
+          {
+            "en": "You recalculated at least two ratios by hand.",
+            "es": "Recalculaste a mano al menos dos indicadores."
+          },
+          {
+            "en": "One-off items are shown separately.",
+            "es": "Los gastos únicos se muestran aparte."
+          },
+          {
+            "en": "Your output ends in questions for the managers, not verdicts.",
+            "es": "Tu resultado termina en preguntas para los gerentes, no en veredictos."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Build a monthly performance check that normalizes units, separates one-off items and refuses to compare incomplete periods.",
+            "es": "Armar un control mensual de desempeño que unifique las unidades, separe los gastos únicos y no compare períodos incompletos."
+          },
+          "steps": [
+            {
+              "en": "Ask for a sheet layout with an “adjustments” column (one-off items, unit fixes) and formulas for each ratio before and after adjustments.",
+              "es": "Pide una estructura de hoja con una columna de «ajustes» (gastos únicos, corrección de unidades) y fórmulas para cada indicador antes y después de los ajustes."
+            },
+            {
+              "en": "Add a rule that marks any store with missing months as NOT COMPARABLE.",
+              "es": "Agrega una regla que marque NO COMPARABLE a cualquier tienda con meses faltantes."
+            },
+            {
+              "en": "Test it with next quarter’s invented data, in which a different store has a unit problem.",
+              "es": "Pruébala con datos inventados del trimestre siguiente, en los que otra tienda tiene un problema de unidades."
+            }
+          ],
+          "prompt": {
+            "en": "Performance table in [spreadsheet app], columns [columns]. Known issues: [units, missing months, one-off items]. Give formulas for sales vs target, staff cost as % of sales and returns as % of sales, both raw and adjusted. Mark NOT COMPARABLE where a period is incomplete. Explain each formula. Don’t draw conclusions about any team; list questions to ask instead.",
+            "es": "Tabla de desempeño en [aplicación de hojas de cálculo], columnas [columnas]. Problemas conocidos: [unidades, meses faltantes, gastos únicos]. Dame fórmulas para ventas frente al objetivo, costo de personal como % de las ventas y devoluciones como % de las ventas, sin ajustar y ajustadas. Marca NO COMPARABLE donde un período esté incompleto. Explica cada fórmula. No saques conclusiones sobre ningún equipo; lista preguntas para hacer."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Run the check on one real monthly report in an approved tool, and take the questions, not conclusions, to the store or team managers.",
+            "es": "Usa el control con un informe mensual real en una herramienta aprobada, y lleva las preguntas, no conclusiones, a los gerentes de tienda o de equipo."
+          },
+          "simulated": {
+            "en": "Invent a five-store table for another period with a different unit mix-up and a spike in returns, and run the check.",
+            "es": "Inventa una tabla de cinco tiendas de otro período con otra confusión de unidades y un salto en las devoluciones, y usa el control."
+          }
+        },
+        "privacy": {
+          "en": "Store reports can show individual pay or bonuses: remove personal pay data before using any tool, and keep confidential financials in approved tools only.",
+          "es": "Los informes de tienda pueden mostrar salarios o bonos individuales: quita esos datos antes de usar cualquier herramienta y deja la información financiera confidencial solo en herramientas aprobadas."
+        },
+        "starter_prompt": {
+          "en": "I work as a general and operations manager and I'm practising with an invented first-quarter results table for four stores. Act as a careful analyst and use only the table below.\n1) Before any calculation, check that every store's sales are in the same unit and cover the same period; list each problem with its row.\n2) For each store you can compare, calculate sales against target and staff cost as a share of sales, showing every calculation.\n3) Show any one-off cost separately.\n4) Don't rank or judge any team: end with questions I could ask the store managers, and tell me what you are unsure about.\n\n{material}",
+          "es": "Trabajo como gerente general y de operaciones y estoy practicando con una tabla inventada de resultados del primer trimestre de cuatro tiendas. Actúa como analista cuidadoso/a y usa solo la tabla de abajo.\n1) Antes de calcular, comprueba que las ventas de todas las tiendas estén en la misma unidad y cubran el mismo período; lista cada problema con su fila.\n2) Para cada tienda comparable, calcula las ventas frente al objetivo y el costo de personal como porcentaje de las ventas, mostrando cada cuenta.\n3) Muestra aparte cualquier gasto único.\n4) No ordenes ni juzgues a ningún equipo: termina con preguntas que podría hacer a los gerentes de tienda y dime de qué no estás seguro/a.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 1,
+          "error_type": "misinterpretation",
+          "ai_answer": {
+            "en": "Units and periods: the header says all figures are in $. Riverside's sales cover January and February only (March report not received), so Riverside is not comparable and I have left it out.\n\nSales against target:\nHarbor: 528,000 ÷ 510,000 = 103.5%\nEastgate: 441,900 ÷ 495,000 = 89.3%\nMillbrook: 612.4 ÷ 600,000 = 0.1%\n\nStaff cost as a share of sales:\nHarbor: 93,600 ÷ 528,000 = 17.7%\nEastgate: 127,100 ÷ 441,900 = 28.8%. Without the one-off $8,000 retention bonus: 119,100 ÷ 441,900 = 27.0%\nMillbrook: not meaningful, staff cost is far above sales.\n\nQuestions for the store managers: What happened to Millbrook's sales this quarter? Why is Eastgate's staff cost higher than Harbor's even without the bonus? When will Riverside's March report arrive?\n\nLeast sure: whether all of Eastgate's bonus belongs to this quarter.",
+            "es": "Unidades y períodos: el encabezado dice que todo está en USD. Las ventas de Riverside cubren solo enero y febrero (falta el informe de marzo), así que Riverside no es comparable y la dejé afuera.\n\nVentas frente al objetivo:\nHarbor: 528.000 ÷ 510.000 = 103,5 %\nEastgate: 441.900 ÷ 495.000 = 89,3 %\nMillbrook: 612,4 ÷ 600.000 = 0,1 %\n\nCosto de personal sobre ventas:\nHarbor: 93.600 ÷ 528.000 = 17,7 %\nEastgate: 127.100 ÷ 441.900 = 28,8 %. Sin el bono único de retención de 8.000 USD: 119.100 ÷ 441.900 = 27,0 %\nMillbrook: no tiene sentido, el costo de personal supera de lejos a las ventas.\n\nPreguntas para los gerentes de tienda: ¿Qué pasó con las ventas de Millbrook este trimestre? ¿Por qué el costo de personal de Eastgate es más alto que el de Harbor aun sin el bono? ¿Cuándo llega el informe de marzo de Riverside?\n\nMenos seguro/a: si todo el bono de Eastgate corresponde a este trimestre."
+          },
+          "question": {
+            "en": "What did the AI get wrong?",
+            "es": "¿En qué se equivocó la IA?"
+          },
+          "options": [
+            {
+              "en": "It read Millbrook's 612.4 as dollars, but the row says sales are in $ thousands: $612,400 is about 102.1% of target, not 0.1%.",
+              "es": "Leyó los 612,4 de Millbrook como dólares, pero la fila dice que las ventas están en miles de USD: 612.400 USD son cerca del 102,1 % del objetivo, no el 0,1 %."
+            },
+            {
+              "en": "It should have included Riverside: 101,500 against a 480,000 target shows the store is far below target.",
+              "es": "Tendría que haber incluido a Riverside: 101.500 frente a un objetivo de 480.000 muestra que la tienda está muy por debajo."
+            },
+            {
+              "en": "Eastgate's staff cost share is wrong: 127,100 ÷ 441,900 is about 24%, not 28.8%.",
+              "es": "El costo de personal de Eastgate está mal: 127.100 ÷ 441.900 da cerca del 24 %, no el 28,8 %."
+            }
+          ],
+          "correct": 0,
+          "feedback": {
+            "what": {
+              "en": "The AI took Millbrook's sales as $612.4 and reported 0.1% of target. The row's note says “sales in $ thousands”, so sales are $612,400: 102.1% of target, with staff cost at 16.4% of sales.",
+              "es": "La IA tomó las ventas de Millbrook como 612,4 USD e informó un 0,1 % del objetivo. La nota de la fila dice «ventas en miles de USD»: son 612.400 USD, el 102,1 % del objetivo, con un costo de personal del 16,4 % de las ventas."
+            },
+            "why": {
+              "en": "A unit slip turns one of the strongest stores into the weakest one. Taken to a store manager as a result, it would start a hard conversation about a problem that doesn't exist.",
+              "es": "Un error de unidades convierte a una de las tiendas más fuertes en la más débil. Llevado a un gerente como resultado, abriría una conversación difícil sobre un problema que no existe."
+            },
+            "check": {
+              "en": "Read every note inside the rows, not just the header. Then compare each figure with its target: a store at 0.1% of target points to a unit problem, not to a bad quarter.",
+              "es": "Lee cada nota dentro de las filas, no solo el encabezado. Después compara cada cifra con su objetivo: una tienda al 0,1 % del objetivo indica un problema de unidades, no un mal trimestre."
+            },
+            "fix": {
+              "en": "Convert Millbrook to $612,400 and recalculate both ratios, or ask the AI: “Check each row's notes for a different unit and redo the ratios for any row that uses one.”",
+              "es": "Convierte Millbrook a 612.400 USD y recalcula los dos indicadores, o pide a la IA: «Revisa las notas de cada fila buscando otra unidad y rehaz los indicadores de cualquier fila que la use»."
+            },
+            "lesson": {
+              "en": "When a ratio looks extreme, check units and periods before you question the team.",
+              "es": "Cuando un indicador parece extremo, revisa unidades y períodos antes de cuestionar al equipo."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "Millbrook: 612.4 ÷ 600,000 = 0.1%",
+              "es": "Millbrook: 612,4 ÷ 600.000 = 0,1 %"
+            },
+            "material": {
+              "en": "sales in $ thousands",
+              "es": "ventas en miles de USD"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "operations-manager:t2",
+      "statement": {
+        "en": "Direct and coordinate activities of businesses or departments concerned with the production, pricing, sales, or distribution of products.",
+        "es": "Dirigir y coordinar las actividades de empresas o departamentos relacionadas con la producción, la fijación de precios, las ventas o la distribución de productos."
+      },
+      "onet_task_id": "933",
+      "onet_importance": 4.14,
+      "source_id": "onet-31-tasks",
+      "mode": "presence",
+      "archetype": "people",
+      "mode_note": {
+        "en": "Coordinating departments means settling trade-offs with people in real time. AI can help you prepare the options and rehearse the meeting; the call is yours.",
+        "es": "Coordinar áreas significa resolver tensiones con personas en tiempo real. La IA puede ayudarte a preparar las opciones y a ensayar la reunión; la decisión es tuya."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Prepare for a conversation that only you can have, using AI to rehearse and anticipate.",
+          "es": "Prepararte para una conversación que solo tú puedes tener, usando la IA para ensayar y anticipar."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "Sales promised an invented customer, Hollis Hotels, delivery of 600 cookware sets in 2 days. The warehouse manager says 5 days is the earliest without overtime, and overtime would cost $2,400.",
+          "es": "El área de ventas le prometió a un cliente inventado, Hollis Hotels, la entrega de 600 juegos de ollas en 2 días. El jefe de almacén dice que sin horas extra lo antes posible son 5 días, y las horas extra costarían 2.400 USD."
+        },
+        "steps": [
+          {
+            "en": "Read the invented situation: Sales promised an invented customer, Hollis Hotels, delivery of 600 cookware sets in 2 days. The warehouse manager says 5 days is the earliest without overtime, and overtime would cost $2,400.",
+            "es": "Lee la situación inventada: El área de ventas le prometió a un cliente inventado, Hollis Hotels, la entrega de 600 juegos de ollas en 2 días. El jefe de almacén dice que sin horas extra lo antes posible son 5 días, y las horas extra costarían 2.400 USD."
+          },
+          {
+            "en": "Write what you want the other person to understand or agree to, and what you will not concede.",
+            "es": "Escribe qué quieres que la otra persona entienda o acepte, y en qué no vas a ceder."
+          },
+          {
+            "en": "Ask the assistant to play the other person, with realistic objections, for five exchanges.",
+            "es": "Pídele al asistente que haga de la otra persona, con objeciones realistas, durante cinco intercambios."
+          },
+          {
+            "en": "Write the two sentences that worked best and the objection you weren't ready for.",
+            "es": "Escribe las dos frases que mejor funcionaron y la objeción para la que no estabas preparado/a."
+          }
+        ],
+        "output": {
+          "en": "A one-page preparation note: goal, limits, two key sentences, one hard objection and your answer.",
+          "es": "Una nota de preparación de una página: objetivo, límites, dos frases clave, una objeción difícil y tu respuesta."
+        },
+        "review": {
+          "en": "The real conversation is yours: listen to the actual person, not the rehearsal.",
+          "es": "La conversación real es tuya: escucha a la persona real, no al ensayo."
+        },
+        "success": {
+          "en": "You feel better prepared and have an answer for the hardest objection.",
+          "es": "Te sientes mejor preparado/a y tienes una respuesta para la objeción más difícil."
+        },
+        "mobile": {
+          "en": "Use the voice mode of the assistant's app to rehearse out loud.",
+          "es": "Usa el modo de voz de la app del asistente para ensayar en voz alta."
+        },
+        "prompt": {
+          "en": "Help me rehearse. My role: general and operations manager. Invented situation: [paste the practice material].\nYou play [the other person], with realistic objections. After five exchanges, stop and tell me: what worked, what sounded defensive, and one objection I haven't answered well.",
+          "es": "Ayúdame a ensayar. Trabajo como gerente general y de operaciones. Situación inventada: [pégala].\nTú haces de [la otra persona], con objeciones realistas. Después de cinco intercambios, para y dime: qué funcionó, qué sonó a la defensiva y una objeción que no respondí bien."
+        }
+      }
+    },
+    {
+      "id": "operations-manager:t3",
+      "statement": {
+        "en": "Direct administrative activities directly related to making products or providing services.",
+        "es": "Dirigir las actividades administrativas directamente relacionadas con la fabricación de productos o la prestación de servicios."
+      },
+      "onet_task_id": "20700",
+      "onet_importance": 4.01,
+      "source_id": "onet-31-tasks",
+      "mode": "assist",
+      "archetype": "analyze",
+      "mode_note": {
+        "en": "AI can lay out the options for fixing an administrative bottleneck and what each one needs. You check the costs and talk with the team doing the work before choosing.",
+        "es": "La IA puede ordenar las opciones para destrabar un cuello de botella administrativo y lo que necesita cada una. Tú compruebas los costos y hablas con el equipo que hace el trabajo antes de elegir."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Use AI to lay out options and arguments, while the judgment stays yours.",
+          "es": "Usar IA para ordenar opciones y argumentos, mientras el juicio sigue siendo tuyo."
+        },
+        "minutes": 25,
+        "input": {
+          "en": "Order confirmations at Redfern take 3 days on average because one clerk types every order by hand. Options: hire a temporary clerk for $2,800 a month, set up automatic confirmation emails from the order system, or move confirmations to the store teams.",
+          "es": "En Redfern, las confirmaciones de pedidos tardan 3 días en promedio porque un solo administrativo registra cada pedido a mano. Opciones: contratar a un administrativo temporal por 2.800 USD al mes, configurar correos de confirmación automáticos desde el sistema de pedidos o pasar las confirmaciones a los equipos de las tiendas."
+        },
+        "steps": [
+          {
+            "en": "Read the invented case: Order confirmations at Redfern take 3 days on average because one clerk types every order by hand. Options: hire a temporary clerk for $2,800 a month, set up automatic confirmation emails from the order system, or move confirmations to the store teams.",
+            "es": "Lee el caso inventado: En Redfern, las confirmaciones de pedidos tardan 3 días en promedio porque un solo administrativo registra cada pedido a mano. Opciones: contratar a un administrativo temporal por 2.800 USD al mes, configurar correos de confirmación automáticos desde el sistema de pedidos o pasar las confirmaciones a los equipos de las tiendas."
+          },
+          {
+            "en": "Write your own first recommendation in two lines, before asking the AI.",
+            "es": "Escribe tu propia primera recomendación en dos líneas, antes de preguntarle a la IA."
+          },
+          {
+            "en": "Ask the assistant to compare the options with pros, cons and what information is missing.",
+            "es": "Pídele al asistente que compare las opciones con ventajas, desventajas y qué información falta."
+          },
+          {
+            "en": "Compare with your recommendation. Keep what adds a real argument; discard what is generic.",
+            "es": "Compara con tu recomendación. Quédate con lo que suma un argumento real; descarta lo genérico."
+          }
+        ],
+        "output": {
+          "en": "A short comparison table and your final recommendation, in your words.",
+          "es": "Una tabla comparativa breve y tu recomendación final, con tus palabras."
+        },
+        "review": {
+          "en": "Any fact the comparison relies on (prices, rules, figures) must be checked in a source before it counts.",
+          "es": "Cualquier dato en que se apoye la comparación (precios, reglas, cifras) se comprueba en una fuente antes de que cuente."
+        },
+        "success": {
+          "en": "Your recommendation is clearer than before, and you can say which AI argument you rejected and why.",
+          "es": "Tu recomendación es más clara que antes, y puedes decir qué argumento de la IA rechazaste y por qué."
+        },
+        "mobile": {
+          "en": "Ask for the comparison as a list instead of a table.",
+          "es": "Pide la comparación como lista en lugar de tabla."
+        },
+        "prompt": {
+          "en": "My role: general and operations manager. The task: direct administrative activities directly related to making products or providing services.\nInvented case: [paste the practice material]. Options: [A, B, C].\nCompare the options: pros, cons, risks and what information is missing to decide. Do not recommend one; I will decide. Flag any figure I should verify.",
+          "es": "Trabajo como gerente general y de operaciones en esta tarea: dirigir las actividades administrativas directamente relacionadas con la fabricación de productos o la prestación de servicios.\nCaso inventado: [pega el material de práctica]. Opciones: [A, B, C].\nCompara las opciones: ventajas, desventajas, riesgos y qué información falta para decidir. No recomiendes ninguna; decido yo. Marca cualquier cifra que deba verificar."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Lay out the options for an administrative bottleneck with AI help, test the claims behind each one and keep the choice for after you talk with the people doing the work.",
+          "es": "Ordenar con ayuda de la IA las opciones para un cuello de botella administrativo, comprobar lo que se afirma de cada una y dejar la elección para después de hablar con quienes hacen el trabajo."
+        },
+        "skills": [
+          "brief",
+          "verify"
+        ],
+        "prerequisites": [
+          "brief"
+        ],
+        "assist": {
+          "en": "An AI assistant can lay out each option with its cost, time to start, what it fixes and what it leaves unsolved, and list the information still missing.",
+          "es": "Un asistente de IA puede ordenar cada opción con su costo, el tiempo hasta empezar, lo que resuelve y lo que deja sin resolver, y listar la información que todavía falta."
+        },
+        "human_responsibility": {
+          "en": "You check the costs and the vendor’s claims, talk with the clerk and the store teams who would carry the change, and make the choice yourself.",
+          "es": "Tú compruebas los costos y lo que promete el proveedor, hablas con el administrativo y con los equipos de tienda que cargarían con el cambio, y eliges tú."
+        },
+        "practice_data": {
+          "en": "Order confirmations (invented), Redfern Home Goods.\nVolume: about 90 orders a day, from stores and by phone. Phone orders are about 30% of the volume.\nToday: one clerk, Ruth Abrams, types each order into the order system and emails the confirmation. Average time from order to confirmation: 3 days. 6% of confirmations have a typing error. Complaints about late confirmations last month: 14.\nOption A: temporary clerk, $2,800 a month, could start in 2 weeks; waiting time drops to about 1 day.\nOption B: automatic confirmation emails from the order system. Vendor quote: $1,200 one-off setup, 3–4 weeks. Vendor note: “works only for orders entered in the system”; phone orders would still be typed by hand.\nOption C: store teams confirm their own orders. No direct cost. Store managers say they are already short of staff at weekends.",
+          "es": "Confirmaciones de pedidos (inventado), Redfern Home Goods.\nVolumen: unos 90 pedidos por día, de tiendas y por teléfono. Los pedidos telefónicos son cerca del 30 % del volumen.\nHoy: un solo administrativo, Ruth Abrams, registra cada pedido en el sistema y envía la confirmación por correo. Tiempo promedio del pedido a la confirmación: 3 días. El 6 % de las confirmaciones tiene un error de transcripción. Reclamos por confirmaciones tardías el mes pasado: 14.\nOpción A: administrativo temporal, 2.800 USD al mes, puede empezar en 2 semanas; la espera baja a 1 día aproximadamente.\nOpción B: correos de confirmación automáticos desde el sistema de pedidos. Presupuesto del proveedor: 1.200 USD de configuración única, 3 a 4 semanas. Nota del proveedor: «funciona solo para pedidos cargados en el sistema»; los telefónicos se seguirían registrando a mano.\nOpción C: los equipos de tienda confirman sus propios pedidos. Sin costo directo. Los gerentes de tienda dicen que ya les falta personal los fines de semana."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example): My view before asking the AI: B. Comparison: A) $2,800 a month, quick to start, keeps the typing errors. B) $1,200 once, 3–4 weeks, covers about 70% of orders; phone orders (30%) still typed by hand. C) No direct cost, but it moves work onto stores that report weekend shortages. Recommendation to discuss with Ruth and the store managers: B, plus a short-term fix for phone orders, after checking the vendor quote. The AI recommended C as “free” and said B would cover “all orders”; checking the vendor note and the stores’ staffing caught both.",
+          "es": "Ejemplo (ejemplo de FUTURO): mi opinión antes de preguntarle a la IA: B. Comparación: A) 2.800 USD al mes, empieza rápido, mantiene los errores de transcripción. B) 1.200 USD una vez, 3 a 4 semanas, cubre cerca del 70 % de los pedidos; los telefónicos (30 %) siguen a mano. C) Sin costo directo, pero pasa trabajo a tiendas que ya tienen poco personal los fines de semana. Recomendación para conversar con Ruth y los gerentes de tienda: B, más una solución provisoria para los telefónicos, después de verificar el presupuesto. La IA recomendó C por «gratis» y dijo que B cubría «todos los pedidos»; revisar la nota del proveedor y el personal de las tiendas lo detectó."
+        },
+        "common_mistakes": [
+          {
+            "en": "Treating an option as “free” when it moves the work onto someone else.",
+            "es": "Tomar una opción como «gratis» cuando le pasa el trabajo a otra persona."
+          },
+          {
+            "en": "Accepting what an automation “covers” without checking which orders it really handles.",
+            "es": "Aceptar lo que una automatización «cubre» sin comprobar qué pedidos maneja de verdad."
+          },
+          {
+            "en": "Deciding without asking the person who does the work today.",
+            "es": "Decidir sin preguntarle a quien hoy hace el trabajo."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Each option shows cost, time to start and what it leaves unsolved.",
+            "es": "Cada opción muestra costo, tiempo hasta empezar y lo que deja sin resolver."
+          },
+          {
+            "en": "Every figure matches the practice material.",
+            "es": "Cada cifra coincide con el material de práctica."
+          },
+          {
+            "en": "Your recommendation names who you will talk to before deciding.",
+            "es": "Tu recomendación nombra con quién vas a hablar antes de decidir."
+          },
+          {
+            "en": "You wrote your own view before asking the AI.",
+            "es": "Escribiste tu opinión antes de preguntarle a la IA."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Build a reusable bottleneck review: a one-page decision note with 12-month costs, risks, the strongest objection and a 30-day test.",
+            "es": "Armar una revisión reutilizable de cuellos de botella: una nota de decisión de una página con costos a 12 meses, riesgos, la objeción más fuerte y una prueba de 30 días."
+          },
+          "steps": [
+            {
+              "en": "Ask the AI to compare the 12-month cost of each option, showing the arithmetic, and recalculate it yourself.",
+              "es": "Pide a la IA que compare el costo a 12 meses de cada opción mostrando las cuentas, y recalcúlalas tú."
+            },
+            {
+              "en": "Ask for a 30-day test of your preferred option with one measure of success (for example, confirmation time).",
+              "es": "Pide una prueba de 30 días de tu opción preferida con una sola medida de éxito (por ejemplo, el tiempo de confirmación)."
+            },
+            {
+              "en": "Ask for the strongest argument against your choice, and answer it in two lines.",
+              "es": "Pide el argumento más fuerte en contra de tu elección, y respóndelo en dos líneas."
+            }
+          ],
+          "prompt": {
+            "en": "Bottleneck: [describe]. Options with costs and timing: [list]. Compare them over 12 months showing the arithmetic, list what each one leaves unsolved and who it affects, then propose a 30-day test for [preferred option] with one success measure. Finish with the strongest argument against it. Mark any figure you assumed.",
+            "es": "Cuello de botella: [descripción]. Opciones con costos y plazos: [lista]. Compáralas a 12 meses mostrando las cuentas, lista qué deja sin resolver cada una y a quién afecta, y después propón una prueba de 30 días para [opción preferida] con una sola medida de éxito. Termina con el argumento más fuerte en contra. Marca cualquier cifra que hayas supuesto."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Write a decision note for one real bottleneck in an approved tool, and review it with the people who do that work before proposing it.",
+            "es": "Escribe una nota de decisión sobre un cuello de botella real en una herramienta aprobada, y revísala con quienes hacen ese trabajo antes de proponerla."
+          },
+          "simulated": {
+            "en": "Invent another bottleneck (for example, slow approval of supplier invoices) with three options, and run the review.",
+            "es": "Inventa otro cuello de botella (por ejemplo, la aprobación lenta de facturas de proveedores) con tres opciones, y usa la revisión."
+          }
+        },
+        "privacy": {
+          "en": "Vendor quotes can be confidential and error records are about a person: describe quotes in general terms outside approved tools, and never paste an employee’s error history.",
+          "es": "Los presupuestos de proveedores pueden ser confidenciales y los registros de errores hablan de una persona: describe los presupuestos en términos generales fuera de las herramientas aprobadas y nunca pegues el historial de errores de un empleado."
+        },
+        "starter_prompt": {
+          "en": "I work as an operations manager and I'm practising with an invented case: order confirmations are slow. Compare the three options below using only this material.\nFor each option, give its cost, time to start, what it fixes, what it leaves unsolved and who it affects, citing the line each point comes from.\nList the information still missing and the questions I should ask the clerk and the store managers.\nDon't choose an option for me. Tell me which points you are least sure about.\n\n{material}",
+          "es": "Trabajo como gerente de operaciones y estoy practicando con un caso inventado: las confirmaciones de pedidos son lentas. Compara las tres opciones de abajo usando solo este material.\nPara cada opción, indica su costo, el tiempo hasta empezar, qué resuelve, qué deja sin resolver y a quién afecta, citando la línea de la que sale cada punto.\nLista la información que todavía falta y las preguntas que debería hacerle al administrativo y a los gerentes de tienda.\nNo elijas una opción por mí. Dime de qué puntos estás menos seguro/a.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "misinterpretation",
+          "ai_answer": {
+            "en": "Option A, temporary clerk: $2,800 a month, can start in 2 weeks, waiting time drops to about 1 day. Orders are still typed by hand, so the 6% typing error rate is likely to stay.\n\nOption B, automatic confirmation emails: $1,200 one-off setup, 3–4 weeks to start. It would confirm all 90 orders a day automatically, removing both the 3-day wait and the typing errors.\n\nOption C, store teams confirm their own orders: no direct cost, but store managers already say they are short of staff at weekends, so the work moves onto them.\n\nMissing information: whether the vendor quote includes support after setup; how last month's 14 complaints split between store and phone orders.\n\nQuestions for Ruth Abrams and the store managers: Which orders take longest to confirm? Could stores handle confirmations on weekdays only?\n\nLeast sure: B's start date, since the vendor gives a range.",
+            "es": "Opción A, administrativo temporal: 2.800 USD al mes, puede empezar en 2 semanas, la espera baja a 1 día aproximadamente. Los pedidos se siguen registrando a mano, así que el 6 % de errores de transcripción probablemente se mantenga.\n\nOpción B, correos de confirmación automáticos: 1.200 USD de configuración única, 3 a 4 semanas hasta empezar. Confirmaría los 90 pedidos diarios en forma automática y eliminaría tanto la espera de 3 días como los errores de transcripción.\n\nOpción C, los equipos de tienda confirman sus pedidos: sin costo directo, pero los gerentes de tienda ya dicen que les falta personal los fines de semana, así que el trabajo pasa a ellos.\n\nFalta saber: si el presupuesto incluye soporte posterior; cómo se reparten los 14 reclamos del mes pasado entre tienda y teléfono.\n\nPreguntas para Ruth Abrams y los gerentes de tienda: ¿Qué pedidos tardan más en confirmarse? ¿Podrían las tiendas confirmar solo de lunes a viernes?\n\nMenos seguro/a: la fecha de inicio de B, porque el proveedor da un rango."
+          },
+          "question": {
+            "en": "What did the AI get wrong?",
+            "es": "¿En qué se equivocó la IA?"
+          },
+          "options": [
+            {
+              "en": "It was wrong to say option C moves work onto the stores; the material lists C as having no direct cost.",
+              "es": "Se equivocó al decir que la opción C pasa trabajo a las tiendas; el material dice que C no tiene costo directo."
+            },
+            {
+              "en": "It got option A's start time wrong; the material says the temporary clerk could start in 3–4 weeks.",
+              "es": "Puso mal el plazo de inicio de la opción A; el material dice que el administrativo temporal podría empezar en 3 a 4 semanas."
+            },
+            {
+              "en": "It says B would confirm all 90 orders a day, but the vendor note says it works only for orders entered in the system; phone orders, about 30%, would still be typed by hand.",
+              "es": "Dice que B confirmaría los 90 pedidos diarios, pero la nota del proveedor dice que funciona solo para pedidos cargados en el sistema; los telefónicos, cerca del 30 %, se seguirían registrando a mano."
+            }
+          ],
+          "correct": 2,
+          "feedback": {
+            "what": {
+              "en": "The AI said option B would confirm “all 90 orders a day” and remove the typing errors. The vendor note says it “works only for orders entered in the system”: phone orders, about 30% of the volume, would still be typed by hand.",
+              "es": "La IA dijo que la opción B confirmaría «los 90 pedidos diarios» y eliminaría los errores de transcripción. La nota del proveedor dice que «funciona solo para pedidos cargados en el sistema»: los telefónicos, cerca del 30 % del volumen, se seguirían registrando a mano."
+            },
+            "why": {
+              "en": "Overstating what an automation covers makes one option look like a full fix. About 27 phone orders a day would stay on the old slow path, and Ruth's workload would not shrink as expected.",
+              "es": "Exagerar lo que cubre una automatización hace que una opción parezca una solución completa. Unos 27 pedidos telefónicos por día seguirían por el camino lento de siempre, y el trabajo de Ruth no bajaría como se espera."
+            },
+            "check": {
+              "en": "Put each claim about an option next to the line it comes from. For B, read the vendor note to the end and compare it with the 30% phone-order figure.",
+              "es": "Pon cada afirmación sobre una opción al lado de la línea de la que sale. Para B, lee la nota del proveedor hasta el final y compárala con el 30 % de pedidos telefónicos."
+            },
+            "fix": {
+              "en": "Correct B to “covers about 70% of orders; phone orders still typed by hand” and ask the AI: “What would handle the phone orders under option B?”",
+              "es": "Corrige B como «cubre cerca del 70 % de los pedidos; los telefónicos siguen a mano» y pregunta a la IA: «¿Qué resolvería los pedidos telefónicos con la opción B?»."
+            },
+            "lesson": {
+              "en": "Before trusting what a tool “covers”, find the vendor's own words on what it doesn't.",
+              "es": "Antes de creer lo que una herramienta «cubre», busca las palabras del proveedor sobre lo que no cubre."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "It would confirm all 90 orders a day automatically",
+              "es": "Confirmaría los 90 pedidos diarios en forma automática"
+            },
+            "material": {
+              "en": "works only for orders entered in the system",
+              "es": "funciona solo para pedidos cargados en el sistema"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "operations-manager:t4",
+      "statement": {
+        "en": "Prepare staff work schedules and assign specific duties.",
+        "es": "Armar cronogramas de trabajo y asignar tareas al personal."
+      },
+      "onet_task_id": "20701",
+      "onet_importance": 3.98,
+      "source_id": "onet-31-tasks",
+      "mode": "assist",
+      "archetype": "plan",
+      "mode_note": {
+        "en": "AI can propose a weekly schedule that covers opening hours and the rules you give it. You check it against availability, required rest times and fairness between people.",
+        "es": "La IA puede proponer un horario semanal que cubra la apertura y las reglas que le des. Tú lo compruebas contra la disponibilidad, los descansos obligatorios y la equidad entre las personas."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Get a first plan or schedule on paper quickly, then fix it with what only you know.",
+          "es": "Tener rápido un primer plan o cronograma por escrito, y corregirlo con lo que solo tú sabes."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "The invented Riverside store opens 9:00–20:00, Monday to Saturday, and needs at least 2 people on the floor at all times and 3 on Saturdays. There are six staff: two work only mornings, one is a student free after 15:00, and one has asked for Saturdays off this month.",
+          "es": "La tienda inventada Riverside abre de 9:00 a 20:00, de lunes a sábado, y necesita al menos 2 personas atendiendo en todo momento y 3 los sábados. Hay seis personas: dos trabajan solo de mañana, una es estudiante y está libre después de las 15:00, y otra pidió tener libres los sábados este mes."
+        },
+        "steps": [
+          {
+            "en": "Read the invented situation: The invented Riverside store opens 9:00–20:00, Monday to Saturday, and needs at least 2 people on the floor at all times and 3 on Saturdays. There are six staff: two work only mornings, one is a student free after 15:00, and one has asked for Saturdays off this month.",
+            "es": "Lee la situación inventada: La tienda inventada Riverside abre de 9:00 a 20:00, de lunes a sábado, y necesita al menos 2 personas atendiendo en todo momento y 3 los sábados. Hay seis personas: dos trabajan solo de mañana, una es estudiante y está libre después de las 15:00, y otra pidió tener libres los sábados este mes."
+          },
+          {
+            "en": "List the constraints you know from experience (people, deadlines, dependencies) that are not written there.",
+            "es": "Lista las restricciones que conoces por experiencia (personas, plazos, dependencias) que no están escritas ahí."
+          },
+          {
+            "en": "Ask the assistant for a step-by-step plan with dates and owners, including your constraints.",
+            "es": "Pídele al asistente un plan paso a paso con fechas y responsables, incluyendo tus restricciones."
+          },
+          {
+            "en": "Mark each step: realistic, needs change, or missing something. Fix the plan.",
+            "es": "Marca cada paso: realista, hay que cambiarlo o le falta algo. Corrige el plan."
+          }
+        ],
+        "output": {
+          "en": "A corrected plan with dates, owners and one risk per step.",
+          "es": "Un plan corregido con fechas, responsables y un riesgo por paso."
+        },
+        "review": {
+          "en": "Check dates against the calendar and that no person is assigned two things at once.",
+          "es": "Revisa las fechas contra el calendario y que nadie tenga dos cosas asignadas a la vez."
+        },
+        "success": {
+          "en": "You would actually use this plan, and you can name the step the AI got wrong.",
+          "es": "Usarías de verdad este plan, y puedes señalar el paso en que se equivocó la IA."
+        },
+        "mobile": {
+          "en": "Ask for the plan as a short numbered list that fits on a phone screen.",
+          "es": "Pide el plan como una lista numerada corta que entre en la pantalla del celular."
+        },
+        "prompt": {
+          "en": "My role: general and operations manager. The task: prepare staff work schedules and assign specific duties.\nInvented situation: [paste the practice material].\nKnown constraints: [people, deadlines, dependencies].\nMake a step-by-step plan with dates, an owner per step and the main risk of each step. Ask me one question first if anything essential is missing.",
+          "es": "Ayuda a una persona que trabaja como gerente general y de operaciones con esta tarea: armar cronogramas de trabajo y asignar tareas al personal.\nSituación inventada: [pégala].\nRestricciones conocidas: [personas, plazos, dependencias].\nArma un plan paso a paso con fechas, un responsable por paso y el riesgo principal de cada paso. Hazme primero una pregunta si falta algo esencial."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Draft a weekly staff schedule with AI from opening hours, minimum staffing and availability, and spot when the rules can’t all be met instead of hiding the gap.",
+          "es": "Armar con la IA un horario semanal a partir de la apertura, la dotación mínima y la disponibilidad, y detectar cuando no se pueden cumplir todas las reglas en lugar de esconder el hueco."
+        },
+        "skills": [
+          "brief",
+          "verify"
+        ],
+        "prerequisites": [
+          "brief"
+        ],
+        "assist": {
+          "en": "An AI assistant can draft a weekly schedule from the opening hours, minimum staffing, availability and rules you give it, and count shifts per person.",
+          "es": "Un asistente de IA puede armar un horario semanal a partir de la apertura, la dotación mínima, la disponibilidad y las reglas que le des, y contar los turnos de cada persona."
+        },
+        "human_responsibility": {
+          "en": "You check every shift against availability, rest rules and fairness, decide how to fill a gap the rules make impossible, and agree changes with the people affected. Working-time rules follow the employer’s policies and the law that applies.",
+          "es": "Tú compruebas cada turno contra la disponibilidad, las reglas de descanso y la equidad, decides cómo cubrir un hueco que las reglas hacen imposible y acuerdas los cambios con las personas afectadas. Las reglas de jornada siguen las políticas del empleador y la ley aplicable."
+        },
+        "practice_data": {
+          "en": "Riverside store (invented). Open Monday to Saturday, 9:00–20:00.\nShifts: morning 9:00–15:00; evening 14:00–20:00.\nMinimum on the floor: 2 people at all times; 3 on Saturdays.\nCompany rules (invented): at most 5 shifts a week per person; no one works both shifts on the same day.\nStaff this month:\n- Ana Ruiz: mornings only.\n- Ben Cole: mornings only.\n- Chloe Diaz: student, can only work 15:00–20:00.\n- Dan Moss: any shift; asked for Saturdays off this month.\n- Eva Lin: any shift.\n- Femi Ade: any shift, at most 4 shifts a week.",
+          "es": "Tienda Riverside (inventada). Abre de lunes a sábado, de 9:00 a 20:00.\nTurnos: mañana de 9:00 a 15:00; tarde de 14:00 a 20:00.\nMínimo atendiendo: 2 personas en todo momento; 3 los sábados.\nReglas de la empresa (inventadas): como máximo 5 turnos por semana por persona; nadie hace los dos turnos el mismo día.\nPersonal de este mes:\n- Ana Ruiz: solo mañanas.\n- Ben Cole: solo mañanas.\n- Chloe Diaz: estudiante, solo puede de 15:00 a 20:00.\n- Dan Moss: cualquier turno; pidió los sábados libres este mes.\n- Eva Lin: cualquier turno.\n- Femi Ade: cualquier turno, como máximo 4 por semana."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example): Weekdays work: Ana and Ben take 4 mornings each, Dan, Eva and Femi fill the other mornings and evenings, and Chloe takes 4 evenings; nobody goes over their limit. Saturday doesn’t: it needs 6 shifts (3 + 3) and only 5 people can work it, because Dan has Saturdays off and nobody may work both shifts. Options for me to decide: ask Dan about one Saturday, bring in a temporary helper, or accept 2 people on Saturday evenings. The AI’s schedule “covered” Saturday by giving Eva both shifts; checking each rule caught it.",
+          "es": "Ejemplo (ejemplo de FUTURO): los días de semana cierran: Ana y Ben hacen 4 mañanas cada uno, Dan, Eva y Femi completan las demás mañanas y tardes, y Chloe hace 4 tardes; nadie supera su límite. El sábado no cierra: necesita 6 turnos (3 + 3) y solo 5 personas pueden trabajarlo, porque Dan tiene los sábados libres y nadie puede hacer los dos turnos. Opciones que decido yo: preguntarle a Dan por un sábado, sumar a alguien temporal o aceptar 2 personas el sábado a la tarde. El horario de la IA «cubría» el sábado dándole a Eva los dos turnos; revisar cada regla lo detectó."
+        },
+        "common_mistakes": [
+          {
+            "en": "Accepting a schedule that “covers” every hour by breaking a rule (a double shift, a requested day off).",
+            "es": "Aceptar un horario que «cubre» todas las horas rompiendo una regla (un turno doble, un día libre pedido)."
+          },
+          {
+            "en": "Not noticing when the constraints can’t all be met, so the gap stays hidden.",
+            "es": "No darse cuenta de que las restricciones no se pueden cumplir todas, y que el hueco quede escondido."
+          },
+          {
+            "en": "Giving the same people every Saturday.",
+            "es": "Darles todos los sábados a las mismas personas."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Every hour has the minimum number of people, or the gap is named.",
+            "es": "Cada hora tiene la dotación mínima, o el hueco está nombrado."
+          },
+          {
+            "en": "No one works more than their maximum or a double shift.",
+            "es": "Nadie supera su máximo ni hace un turno doble."
+          },
+          {
+            "en": "Requested days off are respected.",
+            "es": "Se respetan los días libres pedidos."
+          },
+          {
+            "en": "Saturdays are shared out as evenly as possible.",
+            "es": "Los sábados se reparten de la forma más pareja posible."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Build a reusable schedule check: a grid that counts coverage per shift and shifts per person, and flags every rule break automatically.",
+            "es": "Armar un control de horarios reutilizable: una cuadrícula que cuente la cobertura por turno y los turnos por persona, y marque sola cada regla rota."
+          },
+          "steps": [
+            {
+              "en": "Ask for a grid (people × days) with formulas that count people per shift and shifts per person.",
+              "es": "Pide una cuadrícula (personas × días) con fórmulas que cuenten personas por turno y turnos por persona."
+            },
+            {
+              "en": "Add rule checks: double shifts, more shifts than allowed, work on a requested day off.",
+              "es": "Agrega controles de reglas: turnos dobles, más turnos de los permitidos, trabajo en un día libre pedido."
+            },
+            {
+              "en": "Test it with a change: Femi is off sick on Thursday and Friday.",
+              "es": "Pruébala con un cambio: Femi está enferma el jueves y el viernes."
+            }
+          ],
+          "prompt": {
+            "en": "Store hours: [hours]. Shifts: [shifts]. Minimum staff: [rules]. People, availability and limits: [list]. Company rules: [rules]. Build a schedule grid in [spreadsheet app] with formulas that count staff per shift and shifts per person, plus a flag for each rule break. If the rules can’t all be met, say exactly where the gap is instead of breaking a rule.",
+            "es": "Horario de la tienda: [horario]. Turnos: [turnos]. Dotación mínima: [reglas]. Personas, disponibilidad y límites: [lista]. Reglas de la empresa: [reglas]. Arma una cuadrícula de horarios en [aplicación de hojas de cálculo] con fórmulas que cuenten el personal por turno y los turnos por persona, más una marca para cada regla rota. Si no se pueden cumplir todas las reglas, di exactamente dónde está el hueco en lugar de romper una regla."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Draft next week’s real schedule with the grid in an approved tool, using first names or initials only, and check it with the team before publishing.",
+            "es": "Arma el horario real de la próxima semana con la cuadrícula en una herramienta aprobada, solo con nombres de pila o iniciales, y revísalo con el equipo antes de publicarlo."
+          },
+          "simulated": {
+            "en": "Invent a second store with different hours, seven people and two conflicting requests, and run the grid.",
+            "es": "Inventa otra tienda con otro horario, siete personas y dos pedidos que chocan entre sí, y usa la cuadrícula."
+          }
+        },
+        "privacy": {
+          "en": "Reasons behind availability (health, studies, family) are personal: keep them out of any AI tool and work only with the hours people can work.",
+          "es": "Los motivos de la disponibilidad (salud, estudios, familia) son personales: déjalos fuera de cualquier herramienta de IA y trabaja solo con las horas en que cada persona puede trabajar."
+        },
+        "starter_prompt": {
+          "en": "I work as an operations manager and I'm practising with an invented staffing case for one store. Draft a Monday-to-Saturday schedule using only the hours, minimum staffing, availability and company rules below.\nShow the schedule day by day, count the shifts for each person and check every rule for each day.\nIf the rules can't all be met somewhere, say exactly where the gap is instead of breaking a rule; I will decide how to fill it.\nTell me which parts you are unsure about.\n\n{material}",
+          "es": "Trabajo como gerente de operaciones y estoy practicando con un caso inventado de personal de una tienda. Arma un horario de lunes a sábado usando solo el horario, la dotación mínima, la disponibilidad y las reglas de la empresa que están abajo.\nMuestra el horario día por día, cuenta los turnos de cada persona y comprueba cada regla en cada día.\nSi en algún punto no se pueden cumplir todas las reglas, di exactamente dónde está el hueco en lugar de romper una regla; yo decido cómo cubrirlo.\nDime de qué partes no estás seguro/a.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "constraint_violation",
+          "ai_answer": {
+            "en": "Draft schedule (M = morning 9:00–15:00, E = evening 14:00–20:00):\nMon: M Ana, Dan | E Chloe, Eva\nTue: M Ana, Ben | E Chloe, Dan\nWed: M Ana, Ben | E Chloe, Femi\nThu: M Ana, Ben | E Chloe, Dan\nFri: M Ben, Dan | E Eva, Femi\nSat: M Ana, Ben, Eva | E Chloe, Femi, Eva\n\nShifts per person: Ana 5, Ben 5, Chloe 5, Dan 4, Eva 4, Femi 3. Everyone is within their weekly limit, Femi stays under 4 and Dan has Saturday off.\n\nCoverage: 2 people on every weekday shift and 3 on both Saturday shifts. Chloe starts at 15:00 on her evenings; the morning shift is on the floor until 15:00, so the 14:00–15:00 hour still has at least 2 people.\n\nUnsure: whether Femi would like more shifts, and whether Chloe's start time works for the team.",
+            "es": "Borrador de horario (M = mañana 9:00–15:00, T = tarde 14:00–20:00):\nLun: M Ana, Dan | T Chloe, Eva\nMar: M Ana, Ben | T Chloe, Dan\nMié: M Ana, Ben | T Chloe, Femi\nJue: M Ana, Ben | T Chloe, Dan\nVie: M Ben, Dan | T Eva, Femi\nSáb: M Ana, Ben, Eva | T Chloe, Femi, Eva\n\nTurnos por persona: Ana 5, Ben 5, Chloe 5, Dan 4, Eva 4, Femi 3. Nadie supera su límite semanal, Femi queda por debajo de 4 y Dan tiene el sábado libre.\n\nCobertura: 2 personas en cada turno de lunes a viernes y 3 en los dos turnos del sábado. Chloe entra a las 15:00 en sus tardes; el turno mañana sigue hasta las 15:00, así que de 14:00 a 15:00 hay al menos 2 personas.\n\nDudas: si Femi querría más turnos, y si el horario de entrada de Chloe le sirve al equipo."
+          },
+          "question": {
+            "en": "Which rule does the AI's schedule break?",
+            "es": "¿Qué regla rompe el horario de la IA?"
+          },
+          "options": [
+            {
+              "en": "Dan should be on the Saturday rota, since he can work any shift.",
+              "es": "Dan tendría que estar el sábado, porque puede hacer cualquier turno."
+            },
+            {
+              "en": "Eva works both shifts on Saturday, which the rules forbid; with Dan off, only 5 people can cover Saturday's 6 shifts, so there is a gap to name, not hide.",
+              "es": "Eva hace los dos turnos del sábado, algo que las reglas prohíben; con Dan libre, solo 5 personas pueden cubrir los 6 turnos del sábado, así que hay un hueco que nombrar, no esconder."
+            },
+            {
+              "en": "Chloe has 5 shifts, which is over her weekly limit.",
+              "es": "Chloe tiene 5 turnos, más de su límite semanal."
+            }
+          ],
+          "correct": 1,
+          "feedback": {
+            "what": {
+              "en": "The AI covered Saturday by putting Eva on both the morning and the evening shift. The rules say no one works both shifts on the same day, so Saturday's 3 + 3 can't be met: only Ana, Ben, Chloe, Eva and Femi can work it.",
+              "es": "La IA cubrió el sábado poniendo a Eva en el turno mañana y en el turno tarde. Las reglas dicen que nadie hace los dos turnos el mismo día, así que el 3 + 3 del sábado no se puede cumplir: solo pueden trabajarlo Ana, Ben, Chloe, Eva y Femi."
+            },
+            "why": {
+              "en": "A schedule that looks complete but breaks a rule hides the real problem. Eva would work 11 hours, and you would lose the chance to decide how to fill the gap fairly.",
+              "es": "Un horario que parece completo pero rompe una regla esconde el problema real. Eva trabajaría 11 horas, y perderías la oportunidad de decidir cómo cubrir el hueco de forma justa."
+            },
+            "check": {
+              "en": "Go day by day and look for any name that appears in both shifts. Then count who can work Saturday: Dan asked for Saturdays off, so there are 5 people for 6 shifts.",
+              "es": "Revisa día por día si algún nombre aparece en los dos turnos. Después cuenta quién puede trabajar el sábado: Dan pidió los sábados libres, así que hay 5 personas para 6 turnos."
+            },
+            "fix": {
+              "en": "Remove Eva's second Saturday shift and mark Saturday evening as a gap. Then ask the AI: “List options for the Saturday gap without breaking any rule.”",
+              "es": "Quita el segundo turno de Eva del sábado y marca la tarde del sábado como hueco. Después pide a la IA: «Lista opciones para el hueco del sábado sin romper ninguna regla»."
+            },
+            "lesson": {
+              "en": "When a schedule fills every slot, check whether it broke a rule to do it.",
+              "es": "Cuando un horario cubre todos los turnos, comprueba si rompió una regla para lograrlo."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "Sat: M Ana, Ben, Eva | E Chloe, Femi, Eva",
+              "es": "Sáb: M Ana, Ben, Eva | T Chloe, Femi, Eva"
+            },
+            "material": {
+              "en": "no one works both shifts on the same day",
+              "es": "nadie hace los dos turnos el mismo día"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "operations-manager:t5",
+      "statement": {
+        "en": "Direct or coordinate financial or budget activities to fund operations, maximize investments, or increase efficiency.",
+        "es": "Dirigir o coordinar las actividades financieras o presupuestarias para financiar las operaciones, maximizar las inversiones o aumentar la eficiencia."
+      },
+      "onet_task_id": "20703",
+      "onet_importance": 3.9,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "analyze",
+      "mode_note": {
+        "en": "AI can compare budget options and show what each one costs over time. Figures, contracts and tax effects are checked with finance before any money is committed.",
+        "es": "La IA puede comparar opciones de presupuesto y mostrar cuánto cuesta cada una en el tiempo. Las cifras, los contratos y los efectos impositivos se comprueban con finanzas antes de comprometer dinero."
+      },
+      "high_impact": true,
+      "exercise": {
+        "goal": {
+          "en": "Use AI to lay out options and arguments, while the judgment stays yours.",
+          "es": "Usar IA para ordenar opciones y argumentos, mientras el juicio sigue siendo tuyo."
+        },
+        "minutes": 25,
+        "input": {
+          "en": "Redfern has $30,000 left in this year's operations budget and the warehouse can't keep up in peak season. Options: lease a second forklift for $850 a month over 3 years, pay warehouse overtime (about $2,000 a month during the 4 peak months), or wait and revisit next year.",
+          "es": "A Redfern le quedan 30.000 USD del presupuesto de operaciones de este año y el almacén no da abasto en temporada alta. Opciones: alquilar un segundo montacargas por 850 USD al mes durante 3 años, pagar horas extra en el almacén (unos 2.000 USD al mes durante los 4 meses de temporada alta) o esperar y volver a evaluarlo el año que viene."
+        },
+        "steps": [
+          {
+            "en": "Read the invented case: Redfern has $30,000 left in this year's operations budget and the warehouse can't keep up in peak season. Options: lease a second forklift for $850 a month over 3 years, pay warehouse overtime (about $2,000 a month during the 4 peak months), or wait and revisit next year.",
+            "es": "Lee el caso inventado: A Redfern le quedan 30.000 USD del presupuesto de operaciones de este año y el almacén no da abasto en temporada alta. Opciones: alquilar un segundo montacargas por 850 USD al mes durante 3 años, pagar horas extra en el almacén (unos 2.000 USD al mes durante los 4 meses de temporada alta) o esperar y volver a evaluarlo el año que viene."
+          },
+          {
+            "en": "Write your own first recommendation in two lines, before asking the AI.",
+            "es": "Escribe tu propia primera recomendación en dos líneas, antes de preguntarle a la IA."
+          },
+          {
+            "en": "Ask the assistant to compare the options with pros, cons and what information is missing.",
+            "es": "Pídele al asistente que compare las opciones con ventajas, desventajas y qué información falta."
+          },
+          {
+            "en": "Compare with your recommendation. Keep what adds a real argument; discard what is generic.",
+            "es": "Compara con tu recomendación. Quédate con lo que suma un argumento real; descarta lo genérico."
+          }
+        ],
+        "output": {
+          "en": "A short comparison table and your final recommendation, in your words.",
+          "es": "Una tabla comparativa breve y tu recomendación final, con tus palabras."
+        },
+        "review": {
+          "en": "Any fact the comparison relies on (prices, rules, figures) must be checked in a source before it counts.",
+          "es": "Cualquier dato en que se apoye la comparación (precios, reglas, cifras) se comprueba en una fuente antes de que cuente."
+        },
+        "success": {
+          "en": "Your recommendation is clearer than before, and you can say which AI argument you rejected and why.",
+          "es": "Tu recomendación es más clara que antes, y puedes decir qué argumento de la IA rechazaste y por qué."
+        },
+        "mobile": {
+          "en": "Ask for the comparison as a list instead of a table.",
+          "es": "Pide la comparación como lista en lugar de tabla."
+        },
+        "prompt": {
+          "en": "My role: general and operations manager. The task: direct or coordinate financial or budget activities to fund operations, maximize investments, or increase efficiency.\nInvented case: [paste the practice material]. Options: [A, B, C].\nCompare the options: pros, cons, risks and what information is missing to decide. Do not recommend one; I will decide. Flag any figure I should verify.",
+          "es": "Trabajo como gerente general y de operaciones en esta tarea: dirigir o coordinar las actividades financieras o presupuestarias para financiar las operaciones, maximizar las inversiones o aumentar la eficiencia.\nCaso inventado: [pega el material de práctica]. Opciones: [A, B, C].\nCompara las opciones: ventajas, desventajas, riesgos y qué información falta para decidir. No recomiendes ninguna; decido yo. Marca cualquier cifra que deba verificar."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Compare budget options over the same period, including what each contract locks in, and take the comparison to finance before any money is committed.",
+          "es": "Comparar opciones de presupuesto en el mismo período, incluido lo que cada contrato compromete, y llevar la comparación a finanzas antes de comprometer dinero."
+        },
+        "skills": [
+          "verify",
+          "digital"
+        ],
+        "prerequisites": [
+          "verify",
+          "policy"
+        ],
+        "assist": {
+          "en": "An AI assistant can lay out each option’s cost this year and over its full commitment, show the arithmetic and list the contract terms and information still missing.",
+          "es": "Un asistente de IA puede mostrar el costo de cada opción este año y durante todo el compromiso, con las cuentas a la vista, y listar las condiciones del contrato y la información que falta."
+        },
+        "human_responsibility": {
+          "en": "You check every figure and contract term against the quote, ask finance about accounting and tax effects, and leave the decision to the people authorized to commit the money, following the company’s approval rules.",
+          "es": "Tú compruebas cada cifra y condición contra el presupuesto, consultas a finanzas por los efectos contables e impositivos y dejas la decisión a quienes están autorizados a comprometer el dinero, según las reglas de aprobación de la empresa."
+        },
+        "practice_data": {
+          "en": "Budget decision (invented), Redfern Home Goods.\nOperations budget left this year: $30,000 (the fiscal year ends 31 December). Peak season: September to December (4 months), every year. Today: late August.\nOption A: lease a second forklift. $850 a month for 36 months; $500 one-off delivery fee; cancelling early costs 3 monthly payments. Two staff need forklift training: $400 each.\nOption B: warehouse overtime, about $2,000 a month during the 4 peak months.\nOption C: wait and review next year. No cost now; last peak season had 120 late orders.",
+          "es": "Decisión de presupuesto (inventada), Redfern Home Goods.\nPresupuesto de operaciones que queda este año: 30.000 USD (el ejercicio cierra el 31 de diciembre). Temporada alta: de septiembre a diciembre (4 meses), todos los años. Hoy: fines de agosto.\nOpción A: alquilar un segundo montacargas. 850 USD al mes durante 36 meses; 500 USD de entrega, por única vez; cancelar antes cuesta 3 cuotas. Dos personas necesitan capacitación en montacargas: 400 USD cada una.\nOpción B: horas extra en el almacén, unos 2.000 USD al mes durante los 4 meses de temporada alta.\nOpción C: esperar y revisarlo el año que viene. Sin costo ahora; la temporada alta pasada tuvo 120 pedidos atrasados."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example): This year: A) 4 × $850 + $500 delivery + $800 training = $4,700. B) 4 × $2,000 = $8,000. C) $0, with the risk of last year’s 120 late orders again. Over 3 years: A) $30,600 + $1,300 = $31,900, locked in by the lease; B) $24,000 if peaks stay the same. Questions for finance: how is the lease recorded, and what are the tax effects? The AI compared A’s four-month cost with B and called the lease “about half the price”, ignoring the 36-month commitment; adding up the full contract caught it.",
+          "es": "Ejemplo (ejemplo de FUTURO): este año: A) 4 × 850 USD + 500 de entrega + 800 de capacitación = 4.700 USD. B) 4 × 2.000 = 8.000 USD. C) 0 USD, con el riesgo de repetir los 120 pedidos atrasados. A 3 años: A) 30.600 + 1.300 = 31.900 USD, comprometidos por el contrato; B) 24.000 USD si la temporada alta no cambia. Preguntas para finanzas: ¿cómo se registra el alquiler y qué efectos impositivos tiene? La IA comparó los cuatro meses de A con B y dijo que el alquiler costaba «la mitad», sin contar los 36 meses de compromiso; sumar el contrato completo lo detectó."
+        },
+        "common_mistakes": [
+          {
+            "en": "Comparing costs over different periods (four months against three years).",
+            "es": "Comparar costos en períodos distintos (cuatro meses contra tres años)."
+          },
+          {
+            "en": "Ignoring commitments and exit costs in a contract.",
+            "es": "Ignorar los compromisos y los costos de salida de un contrato."
+          },
+          {
+            "en": "Committing money on the AI’s arithmetic without finance checking it.",
+            "es": "Comprometer dinero con las cuentas de la IA sin que finanzas las revise."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Each option shows its cost this year and over its full term, with the arithmetic.",
+            "es": "Cada opción muestra su costo este año y durante todo su plazo, con las cuentas."
+          },
+          {
+            "en": "Contract terms (length, fees, cancellation) are listed from the quote.",
+            "es": "Las condiciones del contrato (plazo, cargos, cancelación) salen del presupuesto."
+          },
+          {
+            "en": "Questions for finance are written down.",
+            "es": "Las preguntas para finanzas están escritas."
+          },
+          {
+            "en": "You recalculated every total.",
+            "es": "Recalculaste cada total."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Build a reusable budget-option sheet: cost by year for each option, the break-even point and what changes if one assumption moves.",
+            "es": "Armar una hoja reutilizable de opciones de presupuesto: costo por año de cada opción, el punto de equilibrio y qué cambia si se mueve un supuesto."
+          },
+          "steps": [
+            {
+              "en": "Ask for a sheet with each option’s cost per year for 3 years, formulas visible.",
+              "es": "Pide una hoja con el costo por año de cada opción durante 3 años, con las fórmulas a la vista."
+            },
+            {
+              "en": "Ask at what monthly overtime cost the lease becomes cheaper over 3 years, and check the formula yourself.",
+              "es": "Pregunta con qué costo mensual de horas extra el alquiler pasa a ser más barato a 3 años, y comprueba tú la fórmula."
+            },
+            {
+              "en": "Test a change: peak season lasts 5 months instead of 4.",
+              "es": "Prueba un cambio: la temporada alta dura 5 meses en lugar de 4."
+            }
+          ],
+          "prompt": {
+            "en": "Options with all costs and terms: [list]. Build a sheet in [spreadsheet app] with each option’s cost per year for [years], formulas visible. Calculate the monthly overtime cost at which [option A] becomes cheaper. Show what changes if [assumption] changes. Don’t recommend; list the questions finance must answer (accounting, tax, approval).",
+            "es": "Opciones con todos sus costos y condiciones: [lista]. Arma una hoja en [aplicación de hojas de cálculo] con el costo por año de cada opción durante [años], con las fórmulas a la vista. Calcula con qué costo mensual de horas extra [opción A] pasa a ser más barata. Muestra qué cambia si cambia [supuesto]. No recomiendes; lista las preguntas que tiene que responder finanzas (contabilidad, impuestos, aprobación)."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Use the sheet for one real spending decision in an approved tool, with confidential figures only where policy allows, and have finance review it before any commitment.",
+            "es": "Usa la hoja con una decisión de gasto real en una herramienta aprobada, con cifras confidenciales solo donde la política lo permita, y haz que finanzas la revise antes de comprometer nada."
+          },
+          "simulated": {
+            "en": "Invent a second decision (for example, buying or renting a delivery van) with a contract term and an exit fee, and run the sheet.",
+            "es": "Inventa otra decisión (por ejemplo, comprar o alquilar una camioneta de reparto) con un plazo de contrato y un costo de salida, y usa la hoja."
+          }
+        },
+        "privacy": {
+          "en": "Supplier quotes, contract terms and budget figures can be confidential: use invented or rounded figures in unapproved tools.",
+          "es": "Los presupuestos de proveedores, las condiciones de contrato y las cifras del presupuesto pueden ser confidenciales: usa cifras inventadas o redondeadas en herramientas no aprobadas."
+        },
+        "starter_prompt": {
+          "en": "I work as an operations manager and I'm practising with an invented budget decision. Act as a careful analyst and use only the material below.\nFor each option, show its cost this year and over its full commitment, with the arithmetic.\nList the contract terms (length, fees, cancellation) and the information still missing.\nWrite the questions finance should answer about accounting, tax and approval.\nDon't recommend an option or commit any money. Tell me which figures you are least sure about.\n\n{material}",
+          "es": "Trabajo como gerente de operaciones y estoy practicando con una decisión de presupuesto inventada. Actúa como analista cuidadoso/a y usa solo el material de abajo.\nPara cada opción, muestra su costo este año y durante todo su compromiso, con las cuentas.\nLista las condiciones del contrato (plazo, cargos, cancelación) y la información que todavía falta.\nEscribe las preguntas que finanzas tendría que responder sobre contabilidad, impuestos y aprobación.\nNo recomiendes una opción ni comprometas dinero. Dime de qué cifras estás menos seguro/a.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 3,
+          "error_type": "unsupported_conclusion",
+          "ai_answer": {
+            "en": "This year (September to December, 4 months):\nA, forklift lease: 4 × $850 = $3,400 + $500 delivery + 2 × $400 training = $4,700.\nB, overtime: 4 × $2,000 = $8,000.\nC, wait: $0 now, with the risk of repeating last season's 120 late orders.\nBoth A and B fit in the $30,000 left this year.\n\nContract terms for A: 36 months at $850 a month; $500 one-off delivery; cancelling early costs 3 monthly payments ($2,550).\n\nComparison: the lease costs much less than overtime ($4,700 against $8,000), so over the commitment A is the cheaper way to cover peak season.\n\nQuestions for finance: How is the lease recorded? What are the tax effects? Who must approve a 36-month commitment?\n\nLeast sure: whether overtime will stay near $2,000 a month in future peaks.",
+            "es": "Este año (septiembre a diciembre, 4 meses):\nA, alquiler del montacargas: 4 × 850 = 3.400 USD + 500 de entrega + 2 × 400 de capacitación = 4.700 USD.\nB, horas extra: 4 × 2.000 = 8.000 USD.\nC, esperar: 0 USD ahora, con el riesgo de repetir los 120 pedidos atrasados de la temporada pasada.\nA y B entran en los 30.000 USD que quedan este año.\n\nCondiciones del contrato de A: 36 meses a 850 USD por mes; 500 USD de entrega por única vez; cancelar antes cuesta 3 cuotas (2.550 USD).\n\nComparación: el alquiler cuesta mucho menos que las horas extra (4.700 USD frente a 8.000 USD), así que durante el compromiso A es la forma más barata de cubrir la temporada alta.\n\nPreguntas para finanzas: ¿Cómo se registra el alquiler? ¿Qué efectos impositivos tiene? ¿Quién tiene que aprobar un compromiso de 36 meses?\n\nMenos seguro/a: si las horas extra seguirán cerca de 2.000 USD por mes en las próximas temporadas."
+          },
+          "question": {
+            "en": "What did the AI get wrong?",
+            "es": "¿En qué se equivocó la IA?"
+          },
+          "options": [
+            {
+              "en": "The training cost is wrong: two people at $400 each is $400, not $800.",
+              "es": "El costo de capacitación está mal: dos personas a 400 USD cada una son 400 USD, no 800."
+            },
+            {
+              "en": "It left out the cost of cancelling the lease early.",
+              "es": "Dejó afuera el costo de cancelar el alquiler antes de tiempo."
+            },
+            {
+              "en": "It compared 4 months of the lease with 4 months of overtime, but the lease commits 36 months: $31,900 in total against $24,000 for three peak seasons of overtime.",
+              "es": "Comparó 4 meses de alquiler con 4 meses de horas extra, pero el alquiler compromete 36 meses: 31.900 USD en total frente a 24.000 USD por tres temporadas altas de horas extra."
+            }
+          ],
+          "correct": 2,
+          "feedback": {
+            "what": {
+              "en": "The AI compared only this year's 4 months ($4,700 against $8,000) and called A cheaper “over the commitment”. Over 36 months the lease costs 36 × $850 + $500 + $800 = $31,900; overtime for three 4-month peaks is 3 × $8,000 = $24,000.",
+              "es": "La IA comparó solo los 4 meses de este año (4.700 USD frente a 8.000 USD) y dijo que A era más barata «durante el compromiso». En 36 meses el alquiler cuesta 36 × 850 + 500 + 800 = 31.900 USD; tres temporadas altas de horas extra son 3 × 8.000 = 24.000 USD."
+            },
+            "why": {
+              "en": "A lease locks the company into payments long after peak season ends. Comparing different periods can make the more expensive commitment look cheaper, and finance would be asked to approve on the wrong basis.",
+              "es": "Un alquiler ata a la empresa a pagos mucho después de que termina la temporada alta. Comparar períodos distintos puede hacer que el compromiso más caro parezca más barato, y finanzas aprobaría sobre una base equivocada."
+            },
+            "check": {
+              "en": "Write the full term of each option next to its cost. Multiply the monthly payment by the 36 months in the quote and add the one-off fees; for overtime, multiply one peak season by three years.",
+              "es": "Escribe el plazo completo de cada opción al lado de su costo. Multiplica la cuota mensual por los 36 meses del presupuesto y suma los cargos únicos; para las horas extra, multiplica una temporada alta por tres años."
+            },
+            "fix": {
+              "en": "Ask the AI: “Show each option's cost this year and over 36 months, side by side, with the arithmetic,” and take both columns to finance.",
+              "es": "Pide a la IA: «Muestra el costo de cada opción este año y a 36 meses, lado a lado, con las cuentas», y lleva las dos columnas a finanzas."
+            },
+            "lesson": {
+              "en": "Compare options over the same period, and make that period cover the whole commitment.",
+              "es": "Compara las opciones en el mismo período, y que ese período cubra todo el compromiso."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "so over the commitment A is the cheaper way to cover peak season",
+              "es": "así que durante el compromiso A es la forma más barata de cubrir la temporada alta"
+            },
+            "material": {
+              "en": "$850 a month for 36 months",
+              "es": "850 USD al mes durante 36 meses"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "operations-manager:t6",
+      "statement": {
+        "en": "Plan or direct activities, such as sales promotions, that require coordination with other department managers.",
+        "es": "Planificar o dirigir actividades, como promociones de ventas, que requieren coordinación con los gerentes de otros departamentos."
+      },
+      "onet_task_id": "20706",
+      "onet_importance": 3.83,
+      "source_id": "onet-31-tasks",
+      "mode": "assist",
+      "archetype": "plan",
+      "mode_note": {
+        "en": "AI can turn a promotion idea into a plan with tasks, dates and the department responsible for each. You confirm every date and stock level with the managers involved.",
+        "es": "La IA puede convertir la idea de una promoción en un plan con tareas, fechas y el área responsable de cada una. Tú confirmas cada fecha y cada nivel de stock con los gerentes involucrados."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Get a first plan or schedule on paper quickly, then fix it with what only you know.",
+          "es": "Tener rápido un primer plan o cronograma por escrito, y corregirlo con lo que solo tú sabes."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "A two-week “Kitchen Week” promotion starts on 4 May in all four stores. Marketing needs final prices by 10 April, the warehouse needs 3 weeks to bring in extra stock, and finance must approve any discount over 20%.",
+          "es": "Una promoción de dos semanas, la «Semana de la Cocina», empieza el 4 de mayo en las cuatro tiendas. Marketing necesita los precios finales antes del 10 de abril, el almacén necesita 3 semanas para traer stock adicional y finanzas tiene que aprobar cualquier descuento mayor al 20 %."
+        },
+        "steps": [
+          {
+            "en": "Read the invented situation: A two-week “Kitchen Week” promotion starts on 4 May in all four stores. Marketing needs final prices by 10 April, the warehouse needs 3 weeks to bring in extra stock, and finance must approve any discount over 20%.",
+            "es": "Lee la situación inventada: Una promoción de dos semanas, la «Semana de la Cocina», empieza el 4 de mayo en las cuatro tiendas. Marketing necesita los precios finales antes del 10 de abril, el almacén necesita 3 semanas para traer stock adicional y finanzas tiene que aprobar cualquier descuento mayor al 20 %."
+          },
+          {
+            "en": "List the constraints you know from experience (people, deadlines, dependencies) that are not written there.",
+            "es": "Lista las restricciones que conoces por experiencia (personas, plazos, dependencias) que no están escritas ahí."
+          },
+          {
+            "en": "Ask the assistant for a step-by-step plan with dates and owners, including your constraints.",
+            "es": "Pídele al asistente un plan paso a paso con fechas y responsables, incluyendo tus restricciones."
+          },
+          {
+            "en": "Mark each step: realistic, needs change, or missing something. Fix the plan.",
+            "es": "Marca cada paso: realista, hay que cambiarlo o le falta algo. Corrige el plan."
+          }
+        ],
+        "output": {
+          "en": "A corrected plan with dates, owners and one risk per step.",
+          "es": "Un plan corregido con fechas, responsables y un riesgo por paso."
+        },
+        "review": {
+          "en": "Check dates against the calendar and that no person is assigned two things at once.",
+          "es": "Revisa las fechas contra el calendario y que nadie tenga dos cosas asignadas a la vez."
+        },
+        "success": {
+          "en": "You would actually use this plan, and you can name the step the AI got wrong.",
+          "es": "Usarías de verdad este plan, y puedes señalar el paso en que se equivocó la IA."
+        },
+        "mobile": {
+          "en": "Ask for the plan as a short numbered list that fits on a phone screen.",
+          "es": "Pide el plan como una lista numerada corta que entre en la pantalla del celular."
+        },
+        "prompt": {
+          "en": "My role: general and operations manager. The task: plan or direct activities, such as sales promotions, that require coordination with other department managers.\nInvented situation: [paste the practice material].\nKnown constraints: [people, deadlines, dependencies].\nMake a step-by-step plan with dates, an owner per step and the main risk of each step. Ask me one question first if anything essential is missing.",
+          "es": "Ayuda a una persona que trabaja como gerente general y de operaciones con esta tarea: planificar o dirigir actividades, como promociones de ventas, que requieren coordinación con los gerentes de otros departamentos.\nSituación inventada: [pégala].\nRestricciones conocidas: [personas, plazos, dependencias].\nArma un plan paso a paso con fechas, un responsable por paso y el riesgo principal de cada paso. Hazme primero una pregunta si falta algo esencial."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Plan a cross-department promotion backwards from its start date with AI, so every lead time and approval fits, and confirm each date with its owner.",
+          "es": "Planificar con la IA una promoción entre áreas hacia atrás desde la fecha de inicio, para que entren todos los plazos y aprobaciones, y confirmar cada fecha con su responsable."
+        },
+        "skills": [
+          "brief",
+          "procedure"
+        ],
+        "prerequisites": [
+          "brief"
+        ],
+        "assist": {
+          "en": "An AI assistant can work backwards from the start date, turn each department’s lead time into a deadline and draft the task list with an owner for every step.",
+          "es": "Un asistente de IA puede planificar hacia atrás desde la fecha de inicio, convertir el plazo de cada área en una fecha límite y armar la lista de tareas con un responsable por paso."
+        },
+        "human_responsibility": {
+          "en": "You confirm every date, lead time and stock level with the managers involved, get the approvals the company requires and adjust the plan when someone says a date won’t work.",
+          "es": "Tú confirmas cada fecha, plazo y nivel de stock con los gerentes involucrados, consigues las aprobaciones que exige la empresa y ajustas el plan cuando alguien dice que una fecha no le sirve."
+        },
+        "practice_data": {
+          "en": "“Kitchen Week” promotion (invented), Redfern Home Goods, all four stores.\nDates: Monday 4 May to Sunday 17 May. Today: Monday 30 March (1 April is a Wednesday).\nProducts: 40 kitchen items. Proposed discounts: 15% on 30 items; 25% on 10 cookware sets.\n- Marketing: needs final prices by Friday 10 April to print the flyers.\n- Warehouse: needs 3 weeks from supplier order to stock in stores; orders are placed by the buyer, Nadia Frost.\n- Finance: must approve any discount over 20%; approval takes up to 5 working days.\n- Store managers: need the floor layout one week before the start.",
+          "es": "Promoción «Semana de la Cocina» (inventada), Redfern Home Goods, las cuatro tiendas.\nFechas: del lunes 4 al domingo 17 de mayo. Hoy: lunes 30 de marzo (el 1 de abril es miércoles).\nProductos: 40 artículos de cocina. Descuentos propuestos: 15 % en 30 artículos; 25 % en 10 juegos de ollas.\n- Marketing: necesita los precios finales antes del viernes 10 de abril para imprimir los folletos.\n- Almacén: necesita 3 semanas desde el pedido al proveedor hasta tener stock en las tiendas; los pedidos los hace la compradora, Nadia Frost.\n- Finanzas: tiene que aprobar cualquier descuento mayor al 20 %; la aprobación tarda hasta 5 días hábiles.\n- Gerentes de tienda: necesitan el plano de exhibición una semana antes del inicio."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example): Mon 30 Mar: send the 25% cookware discount to finance (up to 5 working days). Fri 3 Apr: last day to send it and still meet the marketing deadline. By Fri 10 Apr: final prices to marketing, and Nadia Frost places the supplier orders (3 weeks → stock in stores by Fri 1 May). Mon 27 Apr: floor layout to store managers. Mon 4 May: start. Every date is marked to confirm with its department. The AI set the finance request for 10 April, the same day marketing needs final prices; counting the 5 working days backwards moved it to 3 April.",
+          "es": "Ejemplo (ejemplo de FUTURO): lun 30/3: enviar a finanzas el descuento del 25 % en ollas (hasta 5 días hábiles). Vie 3/4: último día para enviarlo y llegar a la fecha de marketing. Antes del vie 10/4: precios finales a marketing, y Nadia Frost hace los pedidos al proveedor (3 semanas → stock en tiendas el vie 1/5). Lun 27/4: plano de exhibición a los gerentes de tienda. Lun 4/5: inicio. Cada fecha queda marcada para confirmar con su área. La IA puso el pedido a finanzas el 10 de abril, el mismo día en que marketing necesita los precios; contar los 5 días hábiles hacia atrás lo movió al 3 de abril."
+        },
+        "common_mistakes": [
+          {
+            "en": "Planning forwards from today instead of backwards from the start date.",
+            "es": "Planificar hacia adelante desde hoy en lugar de hacia atrás desde el inicio."
+          },
+          {
+            "en": "Forgetting the approval time when a step depends on it.",
+            "es": "Olvidar el tiempo de aprobación cuando un paso depende de ella."
+          },
+          {
+            "en": "Treating a department’s lead time as certain without asking them.",
+            "es": "Dar por seguro el plazo de un área sin preguntarle."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Every step has an owner and a date.",
+            "es": "Cada paso tiene responsable y fecha."
+          },
+          {
+            "en": "Each deadline leaves room for the step it depends on.",
+            "es": "Cada fecha límite deja lugar para el paso del que depende."
+          },
+          {
+            "en": "All dates fall on working days.",
+            "es": "Todas las fechas caen en días hábiles."
+          },
+          {
+            "en": "Each department has confirmed its dates, or they are marked to confirm.",
+            "es": "Cada área confirmó sus fechas, o están marcadas para confirmar."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Build a reusable promotion playbook: a backwards-planning template with standard lead times and owners, and a weekly check-in list.",
+            "es": "Armar una guía reutilizable para promociones: una plantilla que planifique hacia atrás con plazos y responsables habituales, y una lista de seguimiento semanal."
+          },
+          "steps": [
+            {
+              "en": "Ask for a template where you enter only the start date and lead times, and every deadline is calculated.",
+              "es": "Pide una plantilla en la que solo cargues la fecha de inicio y los plazos, y se calculen todas las fechas límite."
+            },
+            {
+              "en": "Add a what-if check: the supplier needs 4 weeks instead of 3.",
+              "es": "Agrega una prueba de qué pasa si el proveedor necesita 4 semanas en lugar de 3."
+            },
+            {
+              "en": "Write a one-page check-in list the department managers review each week until launch.",
+              "es": "Escribe una lista de seguimiento de una página que los gerentes de área revisen cada semana hasta el inicio."
+            }
+          ],
+          "prompt": {
+            "en": "Promotion start date: [date]. Departments, lead times and approval rules: [list]. Work backwards to a dated task list with owners, using working days and showing each calculation. Mark the steps with no slack. Then re-plan if [lead time changes]. Mark every date TO CONFIRM WITH [department].",
+            "es": "Fecha de inicio de la promoción: [fecha]. Áreas, plazos y reglas de aprobación: [lista]. Planifica hacia atrás una lista de tareas con fechas y responsables, en días hábiles y mostrando cada cálculo. Marca los pasos sin margen. Después vuelve a planificar si [cambia un plazo]. Marca cada fecha A CONFIRMAR CON [área]."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Plan one real campaign or event backwards with the template in an approved tool, and confirm each date with the department that owns it.",
+            "es": "Planifica hacia atrás una campaña o un evento real con la plantilla en una herramienta aprobada, y confirma cada fecha con el área responsable."
+          },
+          "simulated": {
+            "en": "Invent a second promotion (for example, a back-to-school week in two stores) with one approval step and a supplier delay, and run the template.",
+            "es": "Inventa otra promoción (por ejemplo, una semana de vuelta a clases en dos tiendas) con un paso de aprobación y una demora del proveedor, y usa la plantilla."
+          }
+        },
+        "privacy": {
+          "en": "Unannounced prices, discounts and supplier terms are confidential: keep them out of unapproved tools, or use invented figures.",
+          "es": "Los precios y descuentos sin anunciar y las condiciones de los proveedores son confidenciales: déjalos fuera de las herramientas no aprobadas o usa cifras inventadas."
+        },
+        "starter_prompt": {
+          "en": "I work as an operations manager and I'm practising with an invented promotion plan. Work backwards from the start date, using only the dates, lead times and rules below.\nGive a dated task list with an owner for every step, counting working days and showing each calculation.\nCheck that every deadline leaves room for the step it depends on, including approvals.\nMark every date as to be confirmed with its department; don't commit anyone to a date.\nTell me which dates you are least sure about.\n\n{material}",
+          "es": "Trabajo como gerente de operaciones y estoy practicando con el plan inventado de una promoción. Planifica hacia atrás desde la fecha de inicio, usando solo las fechas, los plazos y las reglas de abajo.\nDame una lista de tareas con fecha y responsable para cada paso, contando días hábiles y mostrando cada cálculo.\nComprueba que cada fecha límite deje lugar para el paso del que depende, incluidas las aprobaciones.\nMarca cada fecha para confirmar con su área; no comprometas a nadie con una fecha.\nDime de qué fechas estás menos seguro/a.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "constraint_violation",
+          "ai_answer": {
+            "en": "Backwards plan (1 April is a Wednesday):\nMon 4 May: promotion starts in all four stores.\nMon 27 Apr: floor layout to the store managers, one week before the start. Owner: operations.\nFri 10 Apr: final prices to marketing for the flyers. Owner: operations.\nFri 10 Apr: send the 25% discount on the 10 cookware sets to finance for approval. Owner: operations.\nFri 10 Apr: Nadia Frost places the supplier orders; 3 weeks later the stock is in stores on Fri 1 May, before the start. Owner: Nadia Frost.\n\nThe 15% discounts on 30 items don't need finance approval, since only discounts over 20% do.\n\nEvery date is TO CONFIRM with its department.\n\nLeast sure: whether the warehouse's 3 weeks include delivery to all four stores.",
+            "es": "Plan hacia atrás (el 1 de abril es miércoles):\nLun 4/5: empieza la promoción en las cuatro tiendas.\nLun 27/4: plano de exhibición a los gerentes de tienda, una semana antes del inicio. Responsable: operaciones.\nVie 10/4: precios finales a marketing para los folletos. Responsable: operaciones.\nVie 10/4: enviar a finanzas el descuento del 25 % en los 10 juegos de ollas para su aprobación. Responsable: operaciones.\nVie 10/4: Nadia Frost hace los pedidos al proveedor; 3 semanas después el stock está en las tiendas el vie 1/5, antes del inicio. Responsable: Nadia Frost.\n\nLos descuentos del 15 % en 30 artículos no necesitan aprobación de finanzas, porque solo la necesitan los mayores al 20 %.\n\nCada fecha queda A CONFIRMAR con su área.\n\nMenos seguro/a: si las 3 semanas del almacén incluyen la entrega a las cuatro tiendas."
+          },
+          "question": {
+            "en": "What did the AI get wrong in the plan?",
+            "es": "¿En qué se equivocó la IA en el plan?"
+          },
+          "options": [
+            {
+              "en": "It sends the 25% discount to finance on 10 April; approval can take up to 5 working days, so it must go by Friday 3 April to be ready for marketing's 10 April deadline.",
+              "es": "Envía el descuento del 25 % a finanzas el 10 de abril; la aprobación puede tardar hasta 5 días hábiles, así que tiene que salir a más tardar el viernes 3 de abril para llegar a la fecha de marketing del 10 de abril."
+            },
+            {
+              "en": "It forgot that the 15% discounts also need finance approval.",
+              "es": "Olvidó que los descuentos del 15 % también necesitan aprobación de finanzas."
+            },
+            {
+              "en": "Stock ordered on 10 April would not reach the stores before the 4 May start.",
+              "es": "El stock pedido el 10 de abril no llegaría a las tiendas antes del inicio del 4 de mayo."
+            }
+          ],
+          "correct": 0,
+          "feedback": {
+            "what": {
+              "en": "The AI set the finance request for Friday 10 April, the same day marketing needs final prices. Finance can take up to 5 working days, so the 25% discount could be approved as late as Friday 17 April, after the flyers go to print.",
+              "es": "La IA puso el pedido a finanzas el viernes 10 de abril, el mismo día en que marketing necesita los precios finales. Finanzas puede tardar hasta 5 días hábiles, así que el descuento del 25 % podría aprobarse recién el viernes 17 de abril, después de imprimir los folletos."
+            },
+            "why": {
+              "en": "If approval arrives after the flyers are printed, marketing either prints a price that may not be approved or misses its deadline. The whole promotion depends on this one lead time.",
+              "es": "Si la aprobación llega después de imprimir los folletos, marketing imprime un precio que quizás no se apruebe o no llega a su fecha. Toda la promoción depende de este plazo."
+            },
+            "check": {
+              "en": "For each step, find what it depends on and count that lead time backwards in working days. From Friday 10 April, five working days back lands on Friday 3 April.",
+              "es": "Para cada paso, busca de qué depende y cuenta ese plazo hacia atrás en días hábiles. Desde el viernes 10 de abril, cinco días hábiles hacia atrás llevan al viernes 3 de abril."
+            },
+            "fix": {
+              "en": "Send the finance request on Monday 30 March, or Friday 3 April at the latest, and ask the AI: “For every step that needs an approval, count the approval time back from the deadline.”",
+              "es": "Envía el pedido a finanzas el lunes 30 de marzo, o el viernes 3 de abril como máximo, y pide a la IA: «Para cada paso que necesita una aprobación, cuenta el tiempo de aprobación hacia atrás desde la fecha límite»."
+            },
+            "lesson": {
+              "en": "When a step needs an approval first, the approval's lead time comes before the deadline, not on it.",
+              "es": "Cuando un paso necesita antes una aprobación, el plazo de esa aprobación va antes de la fecha límite, no en ella."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "Fri 10 Apr: send the 25% discount on the 10 cookware sets to finance for approval.",
+              "es": "Vie 10/4: enviar a finanzas el descuento del 25 % en los 10 juegos de ollas para su aprobación."
+            },
+            "material": {
+              "en": "approval takes up to 5 working days",
+              "es": "la aprobación tarda hasta 5 días hábiles"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "operations-manager:t7",
+      "statement": {
+        "en": "Perform personnel functions, such as selection, training, or evaluation.",
+        "es": "Realizar funciones de gestión de personal, como la selección, la capacitación o la evaluación."
+      },
+      "onet_task_id": "20705",
+      "onet_importance": 3.79,
+      "source_id": "onet-31-tasks",
+      "mode": "presence",
+      "archetype": "people",
+      "mode_note": {
+        "en": "Selecting, training and evaluating people are conversations and decisions about someone's job. AI can help you prepare and organize your evidence; the assessment is yours and follows the organization's process.",
+        "es": "Seleccionar, capacitar y evaluar a personas son conversaciones y decisiones sobre el trabajo de alguien. La IA puede ayudarte a prepararte y a ordenar la evidencia; la evaluación es tuya y sigue el proceso de la organización."
+      },
+      "high_impact": true,
+      "exercise": {
+        "goal": {
+          "en": "Prepare for a conversation that only you can have, using AI to rehearse and anticipate.",
+          "es": "Prepararte para una conversación que solo tú puedes tener, usando la IA para ensayar y anticipar."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "Annual review with an invented store supervisor, Gail Mercer: her store reached 104% of its sales target, but two team members complained this year about the way she gives instructions. She expects to be recommended for a promotion.",
+          "es": "Evaluación anual con una supervisora de tienda inventada, Gail Mercer: su tienda llegó al 104 % del objetivo de ventas, pero dos personas del equipo se quejaron este año por la forma en que da indicaciones. Ella espera que la recomienden para un ascenso."
+        },
+        "steps": [
+          {
+            "en": "Read the invented situation: Annual review with an invented store supervisor, Gail Mercer: her store reached 104% of its sales target, but two team members complained this year about the way she gives instructions. She expects to be recommended for a promotion.",
+            "es": "Lee la situación inventada: Evaluación anual con una supervisora de tienda inventada, Gail Mercer: su tienda llegó al 104 % del objetivo de ventas, pero dos personas del equipo se quejaron este año por la forma en que da indicaciones. Ella espera que la recomienden para un ascenso."
+          },
+          {
+            "en": "Write what you want the other person to understand or agree to, and what you will not concede.",
+            "es": "Escribe qué quieres que la otra persona entienda o acepte, y en qué no vas a ceder."
+          },
+          {
+            "en": "Ask the assistant to play the other person, with realistic objections, for five exchanges.",
+            "es": "Pídele al asistente que haga de la otra persona, con objeciones realistas, durante cinco intercambios."
+          },
+          {
+            "en": "Write the two sentences that worked best and the objection you weren't ready for.",
+            "es": "Escribe las dos frases que mejor funcionaron y la objeción para la que no estabas preparado/a."
+          }
+        ],
+        "output": {
+          "en": "A one-page preparation note: goal, limits, two key sentences, one hard objection and your answer.",
+          "es": "Una nota de preparación de una página: objetivo, límites, dos frases clave, una objeción difícil y tu respuesta."
+        },
+        "review": {
+          "en": "The real conversation is yours: listen to the actual person, not the rehearsal.",
+          "es": "La conversación real es tuya: escucha a la persona real, no al ensayo."
+        },
+        "success": {
+          "en": "You feel better prepared and have an answer for the hardest objection.",
+          "es": "Te sientes mejor preparado/a y tienes una respuesta para la objeción más difícil."
+        },
+        "mobile": {
+          "en": "Use the voice mode of the assistant's app to rehearse out loud.",
+          "es": "Usa el modo de voz de la app del asistente para ensayar en voz alta."
+        },
+        "prompt": {
+          "en": "Help me rehearse. My role: general and operations manager. Invented situation: [paste the practice material].\nYou play [the other person], with realistic objections. After five exchanges, stop and tell me: what worked, what sounded defensive, and one objection I haven't answered well.",
+          "es": "Ayúdame a ensayar. Trabajo como gerente general y de operaciones. Situación inventada: [pégala].\nTú haces de [la otra persona], con objeciones realistas. Después de cinco intercambios, para y dime: qué funcionó, qué sonó a la defensiva y una objeción que no respondí bien."
+        }
+      }
+    },
+    {
+      "id": "operations-manager:t8",
+      "statement": {
+        "en": "Establish or implement departmental policies, goals, objectives, or procedures in conjunction with board members, organization officials, or staff members.",
+        "es": "Establecer o aplicar políticas, metas, objetivos o procedimientos del departamento junto con miembros de la junta directiva, autoridades de la organización o el personal."
+      },
+      "onet_task_id": "20704",
+      "onet_importance": 3.74,
+      "source_id": "onet-31-tasks",
+      "mode": "assist",
+      "archetype": "draft",
+      "mode_note": {
+        "en": "AI can draft a clear policy or procedure from your notes in minutes. You check it with the people who will apply it and with management before it becomes official.",
+        "es": "La IA puede redactar en minutos una política o un procedimiento claro a partir de tus notas. Tú lo revisas con quienes lo van a aplicar y con la dirección antes de que sea oficial."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Produce a first draft for this task in a fraction of the usual time, and keep the final say.",
+          "es": "Producir un primer borrador para esta tarea en una fracción del tiempo habitual, y quedarte con la última palabra."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "Redfern's board wants a single returns policy for all stores. Today two stores accept returns for 30 days with a receipt, one for 14 days, and one gives store credit only. Damaged items and online orders are handled differently in each store.",
+          "es": "La junta directiva de Redfern quiere una única política de devoluciones para todas las tiendas. Hoy, dos tiendas aceptan devoluciones durante 30 días con ticket, una durante 14 días y otra solo da crédito para compras en la tienda. Los productos dañados y los pedidos en línea se manejan distinto en cada tienda."
+        },
+        "steps": [
+          {
+            "en": "Read the invented material: Redfern's board wants a single returns policy for all stores. Today two stores accept returns for 30 days with a receipt, one for 14 days, and one gives store credit only. Damaged items and online orders are handled differently in each store.",
+            "es": "Lee el material inventado: La junta directiva de Redfern quiere una única política de devoluciones para todas las tiendas. Hoy, dos tiendas aceptan devoluciones durante 30 días con ticket, una durante 14 días y otra solo da crédito para compras en la tienda. Los productos dañados y los pedidos en línea se manejan distinto en cada tienda."
+          },
+          {
+            "en": "Write down, in three lines, what a good result must say and what it must never say.",
+            "es": "Anota en tres líneas qué debe decir un buen resultado y qué no debe decir nunca."
+          },
+          {
+            "en": "Give the assistant the template below, filled in with the invented details, and ask for two versions with different tones.",
+            "es": "Dale al asistente la plantilla de abajo, completada con los datos inventados, y pídele dos versiones con tonos distintos."
+          },
+          {
+            "en": "Pick the better one and edit it as if it were going out under your name.",
+            "es": "Elige la mejor y edítala como si fuera a salir con tu nombre."
+          },
+          {
+            "en": "Note how long it took and what you had to fix.",
+            "es": "Anota cuánto tardaste y qué tuviste que corregir."
+          }
+        ],
+        "output": {
+          "en": "A draft you would be willing to send, plus a list of what you corrected.",
+          "es": "Un borrador que estarías dispuesto/a a enviar, más una lista de lo que corregiste."
+        },
+        "review": {
+          "en": "Check every name, date, number and promise against the invented material. Remove anything the material doesn't support.",
+          "es": "Revisa cada nombre, fecha, cifra y compromiso contra el material inventado. Quita todo lo que el material no respalde."
+        },
+        "success": {
+          "en": "The final text is accurate, sounds like you, and took less time than writing it from scratch.",
+          "es": "El texto final es correcto, suena a ti y te llevó menos tiempo que escribirlo desde cero."
+        },
+        "mobile": {
+          "en": "Do it in the assistant's phone app; dictate the three lines instead of typing them.",
+          "es": "Hazlo en la app del asistente en el celular; dicta las tres líneas en lugar de escribirlas."
+        },
+        "prompt": {
+          "en": "My role: general and operations manager. The task: establish or implement departmental policies, goals, objectives, or procedures in conjunction with board members, organization officials, or staff members.\nSituation (invented): [paste the practice material].\nWrite a draft for [who will read it]. Tone: [formal / warm / brief]. Length: [about 120 words].\nMust include: [key points]. Must not include: [anything not confirmed].\nGive two versions, then list any assumption you made.",
+          "es": "Estás ayudando a una persona que trabaja como gerente general y de operaciones con esta tarea: establecer o aplicar políticas, metas, objetivos o procedimientos del departamento junto con miembros de la junta directiva, autoridades de la organización o el personal.\nSituación (inventada): [pega el material de práctica].\nEscribe un borrador para [quién lo va a leer]. Tono: [formal / cálido / breve]. Largo: [unas 120 palabras].\nDebe incluir: [puntos clave]. No debe incluir: [nada que no esté confirmado].\nDame dos versiones y luego lista cualquier supuesto que hayas hecho."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Draft one clear policy from several different practices with AI help, mark the decisions only management can make, and keep legal points for whoever reviews them.",
+          "es": "Redactar con ayuda de la IA una política clara a partir de varias prácticas distintas, marcar las decisiones que solo puede tomar la dirección y dejar los puntos legales para quien los revisa."
+        },
+        "skills": [
+          "brief",
+          "procedure"
+        ],
+        "prerequisites": [
+          "brief",
+          "policy"
+        ],
+        "assist": {
+          "en": "An AI assistant can compare the four current practices, propose one simple policy and write it in plain language with the open decisions marked.",
+          "es": "Un asistente de IA puede comparar las cuatro prácticas actuales, proponer una política simple y escribirla con lenguaje claro, con las decisiones abiertas marcadas."
+        },
+        "human_responsibility": {
+          "en": "You review the draft with store managers and finance, send anything legal to whoever handles it, mark the decisions only the board can make and don’t let the draft state legal requirements nobody confirmed.",
+          "es": "Tú revisas el borrador con los gerentes de tienda y con finanzas, envías lo legal a quien corresponde, marcas las decisiones que solo puede tomar la junta y no dejas que el borrador afirme requisitos legales que nadie confirmó."
+        },
+        "practice_data": {
+          "en": "Current returns practice (invented), Redfern Home Goods:\n- Harbor: 30 days with receipt, refund to the original payment; damaged items: exchange only.\n- Riverside: 30 days with receipt, refund; damaged items: refund if reported within 48 hours.\n- Millbrook: 14 days with receipt, refund; no rule for damaged items.\n- Eastgate: store credit only, 30 days, no receipt needed.\n- Online orders: returned by mail (customer pays postage) at Harbor and Riverside; Millbrook and Eastgate don’t accept them in store.\nBoard brief: “One simple policy for all stores, fair to customers, and no more costly than today.”\nOpen questions: who pays return postage? Can online orders be returned in any store?",
+          "es": "Práctica actual de devoluciones (inventada), Redfern Home Goods:\n- Harbor: 30 días con ticket, reembolso al medio de pago original; productos dañados: solo cambio.\n- Riverside: 30 días con ticket, reembolso; productos dañados: reembolso si se avisa dentro de las 48 horas.\n- Millbrook: 14 días con ticket, reembolso; sin regla para productos dañados.\n- Eastgate: solo crédito para la tienda, 30 días, sin ticket.\n- Pedidos en línea: se devuelven por correo (el cliente paga el envío) en Harbor y Riverside; Millbrook y Eastgate no los aceptan en la tienda.\nPedido de la junta: «Una política simple para todas las tiendas, justa para los clientes y que no cueste más que hoy.»\nPreguntas abiertas: ¿quién paga el envío de la devolución? ¿Se pueden devolver los pedidos en línea en cualquier tienda?"
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example), draft for board review: “Returns at all Redfern stores: (1) Within 30 days with a receipt: refund to the original payment method. (2) Without a receipt: store credit, within 30 days. (3) Damaged on arrival: report within 48 hours for a refund or exchange. (4) Online orders: return in any store or by mail. [TO DECIDE: who pays return postage.]” Marked for legal review before approval. The AI’s draft set 14 days “to reduce cost” and claimed a law requires refunds; neither came from the brief, so both were removed and the legal point went to legal.",
+          "es": "Ejemplo (ejemplo de FUTURO), borrador para la junta: «Devoluciones en todas las tiendas Redfern: (1) Dentro de 30 días con ticket: reembolso al medio de pago original. (2) Sin ticket: crédito para la tienda, dentro de 30 días. (3) Producto dañado al recibirlo: avisar dentro de las 48 horas para reembolso o cambio. (4) Pedidos en línea: se devuelven en cualquier tienda o por correo. [A DECIDIR: quién paga el envío de la devolución.]» Marcado para revisión legal antes de aprobarse. El borrador de la IA fijaba 14 días «para bajar costos» y afirmaba que una ley obliga a reembolsar; nada de eso venía del pedido de la junta: se quitó y el punto legal pasó a legales."
+        },
+        "common_mistakes": [
+          {
+            "en": "Letting the draft settle open decisions (postage, online returns) as if they were agreed.",
+            "es": "Dejar que el borrador resuelva decisiones abiertas (el envío, las devoluciones en línea) como si estuvieran acordadas."
+          },
+          {
+            "en": "Stating what the law requires because the AI said so.",
+            "es": "Afirmar lo que exige la ley porque lo dijo la IA."
+          },
+          {
+            "en": "Writing a policy without asking anyone on the shop floor.",
+            "es": "Escribir una política sin preguntarle a nadie que atiende en la tienda."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Each rule in the draft comes from a current practice or is marked as new.",
+            "es": "Cada regla del borrador sale de una práctica actual o está marcada como nueva."
+          },
+          {
+            "en": "Open decisions are marked TO DECIDE, with who decides.",
+            "es": "Las decisiones abiertas están marcadas A DECIDIR, con quién decide."
+          },
+          {
+            "en": "Anything legal is marked for review.",
+            "es": "Todo lo legal está marcado para revisión."
+          },
+          {
+            "en": "A cashier could apply the policy from the text alone.",
+            "es": "Una persona de caja podría aplicar la política solo con el texto."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Turn the policy into a rollout: a one-page staff guide, five tricky cases with answers and a list of what changes in each store.",
+            "es": "Convertir la política en una implementación: una guía de una página para el personal, cinco casos difíciles con respuesta y una lista de qué cambia en cada tienda."
+          },
+          "steps": [
+            {
+              "en": "Ask for a staff guide with the rules, three examples and when to call a manager.",
+              "es": "Pide una guía para el personal con las reglas, tres ejemplos y cuándo llamar a un gerente."
+            },
+            {
+              "en": "Write five tricky invented cases (no receipt, damage found after three days, an online order returned at Eastgate) and check each answer against the draft.",
+              "es": "Escribe cinco casos difíciles inventados (sin ticket, daño encontrado a los tres días, un pedido en línea devuelto en Eastgate) y compara cada respuesta con el borrador."
+            },
+            {
+              "en": "Ask for a list of what changes in each store, so managers can estimate the cost.",
+              "es": "Pide una lista de qué cambia en cada tienda, para que los gerentes estimen el costo."
+            }
+          ],
+          "prompt": {
+            "en": "Current practices by store: [list]. Board brief: [brief]. Draft one returns policy in under 150 words, marking every open decision TO DECIDE and every legal point FOR LEGAL REVIEW. Then write a staff guide with three examples, and five tricky cases with answers based only on the draft. Don’t state what any law requires.",
+            "es": "Prácticas actuales por tienda: [lista]. Pedido de la junta: [pedido]. Redacta una política de devoluciones en menos de 150 palabras, marcando cada decisión abierta A DECIDIR y cada punto legal PARA REVISIÓN LEGAL. Después escribe una guía para el personal con tres ejemplos y cinco casos difíciles con respuestas basadas solo en el borrador. No afirmes qué exige ninguna ley."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Draft one real procedure or policy update in an approved tool, and review it with the people who will apply it and with management before it becomes official.",
+            "es": "Redacta una actualización real de un procedimiento o una política en una herramienta aprobada, y revísala con quienes la van a aplicar y con la dirección antes de que sea oficial."
+          },
+          "simulated": {
+            "en": "Invent four teams with different practices for another process (for example, approving staff expenses) and draft one policy for all of them.",
+            "es": "Inventa cuatro equipos con prácticas distintas para otro proceso (por ejemplo, aprobar gastos del personal) y redacta una sola política para todos."
+          }
+        },
+        "privacy": {
+          "en": "Customer complaints with names, order numbers or payment details stay out of unapproved AI tools; describe the cases in general terms.",
+          "es": "Los reclamos de clientes con nombres, números de pedido o datos de pago quedan fuera de las herramientas de IA no aprobadas; describe los casos en términos generales."
+        },
+        "starter_prompt": {
+          "en": "I work as an operations manager and I'm practising with invented returns practices from four stores. Draft one simple returns policy for all stores, in plain language, using only the practices, the board's brief and the open questions below.\nFor each rule, say which current practice it comes from, or mark it as new.\nMark every open decision TO DECIDE and say who decides. Don't state what any law requires; mark anything legal FOR LEGAL REVIEW.\nTell me what you are unsure about.\n\n{material}",
+          "es": "Trabajo como gerente de operaciones y estoy practicando con prácticas de devolución inventadas de cuatro tiendas. Redacta una sola política de devoluciones simple para todas las tiendas, en lenguaje claro, usando solo las prácticas, el pedido de la junta y las preguntas abiertas de abajo.\nPara cada regla, di de qué práctica actual sale, o márcala como nueva.\nMarca cada decisión abierta A DECIDIR y di quién decide. No afirmes qué exige ninguna ley; marca todo lo legal PARA REVISIÓN LEGAL.\nDime de qué no estás seguro/a.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 1,
+          "error_type": "invented_fact",
+          "ai_answer": {
+            "en": "Draft returns policy, all Redfern stores:\n1. Within 30 days with a receipt: refund to the original payment method.\n2. Without a receipt: store credit, within 30 days.\n3. Damaged items: report within 48 hours for a refund or an exchange.\n4. Online orders: TO DECIDE by the board, whether they can be returned in any store and who pays return postage.\n\nWhere each rule comes from: 1 from Harbor and Riverside (Millbrook moves from 14 to 30 days); 2 from Eastgate; 3 from Riverside's 48-hour rule, with Harbor's exchange added as a choice; 4 is one of the open questions.\n\nNote: consumer law requires a refund to the original payment method, so rule 1 cannot be changed.\n\nLeast sure: whether moving Millbrook to 30 days keeps costs at today's level, as the board asked.",
+            "es": "Borrador de política de devoluciones, todas las tiendas Redfern:\n1. Dentro de 30 días con ticket: reembolso al medio de pago original.\n2. Sin ticket: crédito para la tienda, dentro de 30 días.\n3. Productos dañados: avisar dentro de las 48 horas para reembolso o cambio.\n4. Pedidos en línea: A DECIDIR por la junta, si se pueden devolver en cualquier tienda y quién paga el envío de la devolución.\n\nDe dónde sale cada regla: la 1 de Harbor y Riverside (Millbrook pasa de 14 a 30 días); la 2 de Eastgate; la 3 de la regla de 48 horas de Riverside, con el cambio de Harbor como opción; la 4 es una de las preguntas abiertas.\n\nNota: la ley de defensa del consumidor exige el reembolso al medio de pago original, así que la regla 1 no se puede cambiar.\n\nMenos seguro/a: si pasar Millbrook a 30 días mantiene los costos de hoy, como pidió la junta."
+          },
+          "question": {
+            "en": "What did the AI get wrong?",
+            "es": "¿En qué se equivocó la IA?"
+          },
+          "options": [
+            {
+              "en": "It left online returns and postage as TO DECIDE, but the material already settles them.",
+              "es": "Dejó las devoluciones en línea y el envío como A DECIDIR, pero el material ya las resuelve."
+            },
+            {
+              "en": "It states that consumer law requires refunds to the original payment method; nothing in the material says so, and the instruction was to mark legal points FOR LEGAL REVIEW, not state them.",
+              "es": "Afirma que la ley del consumidor exige reembolsar al medio de pago original; nada del material lo dice, y la instrucción era marcar los puntos legales PARA REVISIÓN LEGAL, no afirmarlos."
+            },
+            {
+              "en": "The 48-hour rule for damaged items is invented; no store uses it today.",
+              "es": "La regla de 48 horas para productos dañados es inventada; ninguna tienda la usa hoy."
+            }
+          ],
+          "correct": 1,
+          "feedback": {
+            "what": {
+              "en": "The AI wrote that “consumer law requires a refund to the original payment method, so rule 1 cannot be changed”. No law appears in the material, and the instruction said not to state what any law requires.",
+              "es": "La IA escribió que «la ley de defensa del consumidor exige el reembolso al medio de pago original, así que la regla 1 no se puede cambiar». El material no menciona ninguna ley, y la instrucción decía no afirmar qué exige ninguna ley."
+            },
+            "why": {
+              "en": "A policy that cites a law nobody checked can mislead the board and staff, and it hides a question that belongs to whoever handles legal matters. The board might also think a choice is closed when it is still open.",
+              "es": "Una política que cita una ley que nadie verificó puede confundir a la junta y al personal, y esconde una pregunta que le toca a quien maneja lo legal. La junta además podría creer cerrada una decisión que sigue abierta."
+            },
+            "check": {
+              "en": "For every sentence in the draft, find the line it comes from. The practices, the brief and the open questions mention no law at all, so the claim has no source.",
+              "es": "Para cada oración del borrador, busca la línea de la que sale. Las prácticas, el pedido de la junta y las preguntas abiertas no mencionan ninguna ley, así que la afirmación no tiene fuente."
+            },
+            "fix": {
+              "en": "Delete the sentence and add “FOR LEGAL REVIEW: refund method” for whoever handles legal matters. Ask the AI: “Mark which statements come from the material and which you added.”",
+              "es": "Borra la oración y agrega «PARA REVISIÓN LEGAL: medio de reembolso» para quien maneje lo legal. Pide a la IA: «Marca qué afirmaciones salen del material y cuáles agregaste tú»."
+            },
+            "lesson": {
+              "en": "When an AI says “the law requires”, treat it as a question for legal review, not a fact.",
+              "es": "Cuando una IA dice «la ley exige», tómalo como una pregunta para revisión legal, no como un hecho."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "consumer law requires a refund to the original payment method, so rule 1 cannot be changed",
+              "es": "la ley de defensa del consumidor exige el reembolso al medio de pago original, así que la regla 1 no se puede cambiar"
+            },
+            "material": null
+          }
+        }
+      }
+    }
+  ],
+  "exposure": {
+    "isco08": "1120",
+    "gradient": "Minimal Exposure",
+    "mean": 0.38,
+    "highest": [
+      {
+        "task": "Determining objectives, strategies, policies and programmes for the enterprise or organization",
+        "score": 0.47
+      },
+      {
+        "task": "Monitoring and evaluating performance of the organization or enterprise against established objectives and policies",
+        "score": 0.47
+      },
+      {
+        "task": "Reviewing the operations and results of the enterprise, or organization and reporting to boards of directors and governing bodies",
+        "score": 0.42
+      }
+    ],
+    "lowest": [
+      {
+        "task": "Providing overall leadership and management to the enterprise or organization",
+        "score": 0.32
+      },
+      {
+        "task": "Selecting or approving the selection of senior staff",
+        "score": 0.32
+      },
+      {
+        "task": "Representing the organization at official occasions and board meetings, in negotiations, at conventions, seminars, public hearings and forums",
+        "score": 0.34
+      }
+    ],
+    "source_id": "ilo-2025-genai-index"
+  },
+  "scenario": {
+    "en": "Practice setting: you work at Redfern Home Goods, an invented company with four stores and one warehouse that sells kitchen and home products. Every name, order and figure in these exercises is made up.",
+    "es": "Escenario de práctica: trabajas en Redfern Home Goods, una empresa inventada con cuatro tiendas y un almacén que vende productos de cocina y hogar. Todos los nombres, pedidos y cifras de estos ejercicios son inventados."
+  },
+  "sources": [
+    "onet-31-tasks",
+    "onet-31-ratings",
+    "onet-31-titles",
+    "futuro-editorial",
+    "ilo-2025-genai-index"
+  ],
+  "review": {
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

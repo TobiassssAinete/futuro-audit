@@ -1,0 +1,1117 @@
+{
+  "fictitious": true,
+  "id": "general",
+  "label": "Someone whose job is not in the catalogue yet (general result)",
+  "occupation": null,
+  "answers": [
+    {
+      "item": "years",
+      "question": "How long have you done this kind of work?",
+      "value": "y3_10",
+      "answer": "3–10 years"
+    },
+    {
+      "item": "situation",
+      "question": "Which best describes your situation right now?",
+      "value": "self",
+      "answer": "Self-employed or own business"
+    },
+    {
+      "item": "work_country",
+      "question": "Where do you mainly work?",
+      "value": "latam",
+      "answer": "Latin America"
+    },
+    {
+      "item": "ws_problem",
+      "question": "A problem lands that nobody quite knows how to solve. What do you do first?",
+      "value": "strategist",
+      "answer": "I ask myself what really matters here and what we can leave aside."
+    },
+    {
+      "item": "ws_afternoon",
+      "question": "You have a free afternoon to improve something about your work. What do you use it for?",
+      "value": "creator",
+      "answer": "Making something that did not exist: a piece of material, an idea, a new way of presenting something."
+    },
+    {
+      "item": "ws_explain",
+      "question": "You are asked to explain something complicated to someone who does not know the subject. How do you go about it?",
+      "value": "creator",
+      "answer": "I look for an image, a comparison or a story that makes it easy to remember."
+    },
+    {
+      "item": "ws_tool",
+      "question": "You are given a new tool at work. What is the first thing you do?",
+      "value": "strategist",
+      "answer": "I think about what it is worth using for and what not, before adopting it."
+    },
+    {
+      "item": "ws_enjoy",
+      "question": "Think of a project that went well. Which part did you enjoy most?",
+      "value": "creator",
+      "answer": "Having made something with my own stamp, different from the usual."
+    },
+    {
+      "item": "ws_team",
+      "question": "In a team, why do people usually come to you?",
+      "value": "connector",
+      "answer": "Because I get people to understand each other and move forward together."
+    },
+    {
+      "item": "ws_setback",
+      "question": "Something did not turn out as you expected. What is your instinct?",
+      "value": "creator",
+      "answer": "Rethink it from a completely different angle."
+    },
+    {
+      "item": "ws_add",
+      "question": "If you could add just one thing to your work next year, what would it be?",
+      "value": "strategist",
+      "answer": "More say in decisions about where we are heading."
+    },
+    {
+      "item": "dg_docs",
+      "question": "Writing and editing documents or emails on a computer",
+      "value": "2",
+      "answer": "On my own"
+    },
+    {
+      "item": "dg_sheets",
+      "question": "Working with spreadsheets (sorting, simple formulas)",
+      "value": "1",
+      "answer": "With some help"
+    },
+    {
+      "item": "dg_check",
+      "question": "Finding information online and checking whether a source is reliable",
+      "value": "2",
+      "answer": "On my own"
+    },
+    {
+      "item": "dg_learn",
+      "question": "Learning a new app or tool by yourself",
+      "value": "3",
+      "answer": "I could show others"
+    },
+    {
+      "item": "ai_use",
+      "question": "How often do you use an AI assistant (such as ChatGPT, Copilot, Gemini or Claude) for anything related to work?",
+      "value": "weekly",
+      "answer": "Every week"
+    },
+    {
+      "item": "ai_brief",
+      "question": "Giving an AI tool clear instructions: the goal, the context and the format you want back",
+      "value": "2",
+      "answer": "On my own"
+    },
+    {
+      "item": "ai_verify",
+      "question": "Checking an AI answer against a reliable source before using it",
+      "value": "0",
+      "answer": "Not yet"
+    },
+    {
+      "item": "ai_privacy",
+      "question": "Recognizing information you must not paste into an AI tool (personal, client or confidential data)",
+      "value": "1",
+      "answer": "With some help"
+    },
+    {
+      "item": "ai_routine",
+      "question": "Turning something that worked into a reusable routine (a saved instruction, a checklist or a template)",
+      "value": "0",
+      "answer": "Not yet"
+    },
+    {
+      "item": "st_context",
+      "question": "Understanding the real situation behind a problem: the history, the people involved, what is not written down",
+      "value": "2",
+      "answer": "Often"
+    },
+    {
+      "item": "st_people",
+      "question": "Explaining things clearly, calming a tense conversation or persuading someone",
+      "value": "3",
+      "answer": "It's a big part of my role"
+    },
+    {
+      "item": "st_quality",
+      "question": "Spotting errors and deciding whether work is good enough to send",
+      "value": "1",
+      "answer": "Sometimes"
+    },
+    {
+      "item": "st_process",
+      "question": "Organizing how work gets done: steps, handoffs, deadlines",
+      "value": "1",
+      "answer": "Sometimes"
+    },
+    {
+      "item": "st_practical",
+      "question": "Solving practical problems on the spot, with what's available",
+      "value": "3",
+      "answer": "It's a big part of my role"
+    },
+    {
+      "item": "minutes",
+      "question": "How much time can you realistically give this each week?",
+      "value": "m30",
+      "answer": "About 30 minutes a week"
+    },
+    {
+      "item": "permission",
+      "question": "Are AI tools allowed in your work?",
+      "value": "own",
+      "answer": "I decide (I work for myself)"
+    },
+    {
+      "item": "device",
+      "question": "Where will you practice?",
+      "value": "both",
+      "answer": "Both"
+    },
+    {
+      "item": "style",
+      "question": "How do you prefer to learn something new?",
+      "value": "watching",
+      "answer": "Watching someone do it first"
+    },
+    {
+      "item": "budget",
+      "question": "What can you spend on tools while you practice?",
+      "value": "free",
+      "answer": "Free tools only"
+    },
+    {
+      "item": "goal",
+      "question": "What do you want from the next three months?",
+      "value": "current",
+      "answer": "Do my current work better"
+    },
+    {
+      "item": "win",
+      "question": "What would make the next month worth it?",
+      "value": "time",
+      "answer": "Saving time on routine work"
+    }
+  ],
+  "taskAnswers": [],
+  "freeReport": {
+    "assessment": "ai_readiness",
+    "resultId": "00000000-0000-4000-8000-000000000004",
+    "createdAt": "2026-12-02T12:00:00.000Z",
+    "locale": "en",
+    "market": "us",
+    "versions": {
+      "instrument": "air-3",
+      "engine": "air-engine-2",
+      "catalog": "air-cat-2026-12-02.de708ad6+preview"
+    },
+    "status": "limited",
+    "limits": [
+      "Your work isn't in our task catalog yet, so your plan is built on general practices instead of your own tasks."
+    ],
+    "context": {
+      "occupation": null,
+      "occupationId": null,
+      "catalogStatus": null,
+      "usData": false,
+      "situation": "self",
+      "years": "y3_10"
+    },
+    "headline": "With 3 to 10 years of experience, people at work count on you for communicating with people and solving practical problems on the spot. That is where this plan starts.",
+    "strengths": [
+      {
+        "id": "st_people",
+        "label": "communicating with people"
+      },
+      {
+        "id": "st_practical",
+        "label": "solving practical problems on the spot"
+      },
+      {
+        "id": "st_context",
+        "label": "reading the real context of a problem"
+      }
+    ],
+    "skills": [
+      {
+        "skill": "digital",
+        "level": "practitioner",
+        "from": [
+          "dg_docs",
+          "dg_sheets",
+          "dg_check",
+          "dg_learn"
+        ],
+        "meaning": "Exercises assume you handle documents and spreadsheets on your own."
+      },
+      {
+        "skill": "ai_use",
+        "level": "practitioner",
+        "from": [
+          "ai_use"
+        ],
+        "meaning": "Your plan goes straight to your own tasks."
+      },
+      {
+        "skill": "brief",
+        "level": "practitioner",
+        "from": [
+          "ai_brief"
+        ],
+        "meaning": "You adapt the instructions yourself."
+      },
+      {
+        "skill": "verify",
+        "level": "starter",
+        "from": [
+          "ai_verify"
+        ],
+        "meaning": "Checking comes before any task practice."
+      },
+      {
+        "skill": "privacy",
+        "level": "starter",
+        "from": [
+          "ai_privacy"
+        ],
+        "meaning": "Your first step is your “never paste” list."
+      },
+      {
+        "skill": "procedure",
+        "level": "starter",
+        "from": [
+          "ai_routine"
+        ],
+        "meaning": "In week 4 you save one thing that worked as a template."
+      }
+    ],
+    "opportunity": null,
+    "focusNote": null,
+    "transfer": null,
+    "reading": {
+      "profile": {
+        "key": "fast_user",
+        "name": "Fast user",
+        "line": "You already use it with ease. What is missing is the habit of checking."
+      },
+      "open": [
+        {
+          "id": "overtrust",
+          "topic": "Your relationship with AI",
+          "title": "You use AI more than you check it",
+          "body": "You use an assistant often and, by your own answer, checking what it says against a source is not yet a habit of yours. The risk in that combination is not falling behind. It is a mistake going out under your name because the answer sounded sure. You do not need to use it more; you need one short, fixed way of checking it.",
+          "from": [
+            {
+              "q": "How often you use an AI assistant",
+              "a": "Every week"
+            },
+            {
+              "q": "Checking an AI answer against a source",
+              "a": "Not yet"
+            }
+          ]
+        },
+        {
+          "id": "privacy_first",
+          "topic": "Your rule number one",
+          "title": "Before speed, one rule",
+          "body": "You said that recognising what should not be pasted into an AI tool is not yet something you do on your own. It is the one thing in this report worth settling before practising with anything real. Everything else can be corrected along the way; a client’s data pasted where it should not be cannot.",
+          "from": [
+            {
+              "q": "How often you use an AI assistant",
+              "a": "Every week"
+            },
+            {
+              "q": "Knowing what not to paste into an AI tool",
+              "a": "With some help"
+            }
+          ]
+        },
+        {
+          "id": "no_routine",
+          "topic": "What already works for you, and gets lost",
+          "title": "You know how to ask, but you start from zero each time",
+          "body": "You said you give clear instructions on your own, and that turning what worked into something reusable is not there yet. That is the difference between using AI and saving time with it: what comes out well today, you write again tomorrow.",
+          "from": [
+            {
+              "q": "Giving an AI clear instructions",
+              "a": "On my own"
+            },
+            {
+              "q": "Turning what worked into a routine",
+              "a": "Not yet"
+            }
+          ]
+        }
+      ],
+      "locked": [
+        {
+          "topic": "What your way of learning asks for",
+          "from": [
+            "How you prefer to learn",
+            "Time you have each week"
+          ]
+        },
+        {
+          "topic": "What you are really after",
+          "from": [
+            "What you want from the next three months",
+            "What would make next month worth it"
+          ]
+        },
+        {
+          "topic": "What is not delegated",
+          "from": [
+            "Explaining, calming or persuading"
+          ]
+        }
+      ]
+    },
+    "profile": {
+      "status": "clear",
+      "primary": "creator",
+      "secondary": "strategist",
+      "answered": 8,
+      "counts": {
+        "analyst": 0,
+        "builder": 0,
+        "creator": 4,
+        "optimizer": 0,
+        "connector": 1,
+        "strategist": 3,
+        "specialist": 0,
+        "explorer": 0
+      },
+      "because": [
+        {
+          "profile": "strategist",
+          "q": "A problem lands that nobody quite knows how to solve. What do you do first?",
+          "a": "I ask myself what really matters here and what we can leave aside."
+        },
+        {
+          "profile": "creator",
+          "q": "You have a free afternoon to improve something about your work. What do you use it for?",
+          "a": "Making something that did not exist: a piece of material, an idea, a new way of presenting something."
+        },
+        {
+          "profile": "creator",
+          "q": "You are asked to explain something complicated to someone who does not know the subject. How do you go about it?",
+          "a": "I look for an image, a comparison or a story that makes it easy to remember."
+        },
+        {
+          "profile": "strategist",
+          "q": "You are given a new tool at work. What is the first thing you do?",
+          "a": "I think about what it is worth using for and what not, before adopting it."
+        },
+        {
+          "profile": "creator",
+          "q": "Think of a project that went well. Which part did you enjoy most?",
+          "a": "Having made something with my own stamp, different from the usual."
+        },
+        {
+          "profile": "creator",
+          "q": "Something did not turn out as you expected. What is your instinct?",
+          "a": "Rethink it from a completely different angle."
+        },
+        {
+          "profile": "strategist",
+          "q": "If you could add just one thing to your work next year, what would it be?",
+          "a": "More say in decisions about where we are heading."
+        }
+      ],
+      "tieBreak": null
+    },
+    "field": [],
+    "foundation": {
+      "key": "privacy",
+      "title": "Your “never paste” list",
+      "minutes": 15,
+      "goal": "Write down, for your own work, which information must never go into an AI tool.",
+      "practiceData": "Kinds of information an office handles (example): customer names and emails; invoice and account numbers; employee schedules; supplier prices; contracts; internal plans.",
+      "steps": [
+        "List the kinds of information you handle: names, contact details, account numbers, health or money details, contracts, internal plans.",
+        "Mark each one: never paste, only in an approved tool, or fine if made up.",
+        "Write how you would replace each real detail with an invented one (for example “Client A”, “$1,000”).",
+        "If your workplace has a policy on AI tools, note where it is. If you don't know, that becomes a question to ask."
+      ],
+      "prompt": "I work as [my role]. Help me list the kinds of information people in this role usually handle and which of them are usually considered confidential. Don't ask me for any real data.",
+      "workedExample": "Example (FUTURO example): Never paste — customer emails, account numbers, employee data, contracts. Only in an approved tool — supplier price lists, internal plans. Fine if invented — any of these with names like “Client A” and round numbers. Replacement rule: names → Client A/B, amounts → round invented numbers, dates → keep only the weekday.",
+      "checkCriteria": [
+        "Every kind of information you handle is in one of the three columns.",
+        "You wrote how to replace each real detail with an invented one.",
+        "You know where your workplace’s AI rules are, or that you need to ask."
+      ],
+      "mobile": "Write the list in your phone's notes app."
+    },
+    "firstSession": null,
+    "nextStep": "Next step: do this foundation exercise today. It takes about 15 minutes.",
+    "toolsNote": "Everything here works with the free version of any AI assistant. You never need to pay for a tool.",
+    "preview": {
+      "cards": 0,
+      "exercises": 0,
+      "foundations": 3,
+      "advanced": 0,
+      "minutesPerWeek": 30,
+      "drills": 0,
+      "next": []
+    },
+    "eligibleForSale": false,
+    "disclaimer": "Self-reported, descriptive and educational. It is not a validated test, does not measure ability and does not predict whether you will keep or lose a job."
+  },
+  "fullProgramme": {
+    "assessment": "ai_readiness",
+    "resultId": "00000000-0000-4000-8000-000000000004",
+    "createdAt": "2026-12-02T12:00:00.000Z",
+    "locale": "en",
+    "market": "us",
+    "versions": {
+      "instrument": "air-3",
+      "engine": "air-engine-2",
+      "catalog": "air-cat-2026-12-02.de708ad6+preview"
+    },
+    "public": {
+      "assessment": "ai_readiness",
+      "resultId": "00000000-0000-4000-8000-000000000004",
+      "createdAt": "2026-12-02T12:00:00.000Z",
+      "locale": "en",
+      "market": "us",
+      "versions": {
+        "instrument": "air-3",
+        "engine": "air-engine-2",
+        "catalog": "air-cat-2026-12-02.de708ad6+preview"
+      },
+      "status": "limited",
+      "limits": [
+        "Your work isn't in our task catalog yet, so your plan is built on general practices instead of your own tasks."
+      ],
+      "context": {
+        "occupation": null,
+        "occupationId": null,
+        "catalogStatus": null,
+        "usData": false,
+        "situation": "self",
+        "years": "y3_10"
+      },
+      "headline": "With 3 to 10 years of experience, people at work count on you for communicating with people and solving practical problems on the spot. That is where this plan starts.",
+      "strengths": [
+        {
+          "id": "st_people",
+          "label": "communicating with people"
+        },
+        {
+          "id": "st_practical",
+          "label": "solving practical problems on the spot"
+        },
+        {
+          "id": "st_context",
+          "label": "reading the real context of a problem"
+        }
+      ],
+      "skills": [
+        {
+          "skill": "digital",
+          "level": "practitioner",
+          "from": [
+            "dg_docs",
+            "dg_sheets",
+            "dg_check",
+            "dg_learn"
+          ],
+          "meaning": "Exercises assume you handle documents and spreadsheets on your own."
+        },
+        {
+          "skill": "ai_use",
+          "level": "practitioner",
+          "from": [
+            "ai_use"
+          ],
+          "meaning": "Your plan goes straight to your own tasks."
+        },
+        {
+          "skill": "brief",
+          "level": "practitioner",
+          "from": [
+            "ai_brief"
+          ],
+          "meaning": "You adapt the instructions yourself."
+        },
+        {
+          "skill": "verify",
+          "level": "starter",
+          "from": [
+            "ai_verify"
+          ],
+          "meaning": "Checking comes before any task practice."
+        },
+        {
+          "skill": "privacy",
+          "level": "starter",
+          "from": [
+            "ai_privacy"
+          ],
+          "meaning": "Your first step is your “never paste” list."
+        },
+        {
+          "skill": "procedure",
+          "level": "starter",
+          "from": [
+            "ai_routine"
+          ],
+          "meaning": "In week 4 you save one thing that worked as a template."
+        }
+      ],
+      "opportunity": null,
+      "focusNote": null,
+      "transfer": null,
+      "reading": {
+        "profile": {
+          "key": "fast_user",
+          "name": "Fast user",
+          "line": "You already use it with ease. What is missing is the habit of checking."
+        },
+        "open": [
+          {
+            "id": "overtrust",
+            "topic": "Your relationship with AI",
+            "title": "You use AI more than you check it",
+            "body": "You use an assistant often and, by your own answer, checking what it says against a source is not yet a habit of yours. The risk in that combination is not falling behind. It is a mistake going out under your name because the answer sounded sure. You do not need to use it more; you need one short, fixed way of checking it.",
+            "from": [
+              {
+                "q": "How often you use an AI assistant",
+                "a": "Every week"
+              },
+              {
+                "q": "Checking an AI answer against a source",
+                "a": "Not yet"
+              }
+            ]
+          },
+          {
+            "id": "privacy_first",
+            "topic": "Your rule number one",
+            "title": "Before speed, one rule",
+            "body": "You said that recognising what should not be pasted into an AI tool is not yet something you do on your own. It is the one thing in this report worth settling before practising with anything real. Everything else can be corrected along the way; a client’s data pasted where it should not be cannot.",
+            "from": [
+              {
+                "q": "How often you use an AI assistant",
+                "a": "Every week"
+              },
+              {
+                "q": "Knowing what not to paste into an AI tool",
+                "a": "With some help"
+              }
+            ]
+          },
+          {
+            "id": "no_routine",
+            "topic": "What already works for you, and gets lost",
+            "title": "You know how to ask, but you start from zero each time",
+            "body": "You said you give clear instructions on your own, and that turning what worked into something reusable is not there yet. That is the difference between using AI and saving time with it: what comes out well today, you write again tomorrow.",
+            "from": [
+              {
+                "q": "Giving an AI clear instructions",
+                "a": "On my own"
+              },
+              {
+                "q": "Turning what worked into a routine",
+                "a": "Not yet"
+              }
+            ]
+          }
+        ],
+        "locked": [
+          {
+            "topic": "What your way of learning asks for",
+            "from": [
+              "How you prefer to learn",
+              "Time you have each week"
+            ]
+          },
+          {
+            "topic": "What you are really after",
+            "from": [
+              "What you want from the next three months",
+              "What would make next month worth it"
+            ]
+          },
+          {
+            "topic": "What is not delegated",
+            "from": [
+              "Explaining, calming or persuading"
+            ]
+          }
+        ]
+      },
+      "profile": {
+        "status": "clear",
+        "primary": "creator",
+        "secondary": "strategist",
+        "answered": 8,
+        "counts": {
+          "analyst": 0,
+          "builder": 0,
+          "creator": 4,
+          "optimizer": 0,
+          "connector": 1,
+          "strategist": 3,
+          "specialist": 0,
+          "explorer": 0
+        },
+        "because": [
+          {
+            "profile": "strategist",
+            "q": "A problem lands that nobody quite knows how to solve. What do you do first?",
+            "a": "I ask myself what really matters here and what we can leave aside."
+          },
+          {
+            "profile": "creator",
+            "q": "You have a free afternoon to improve something about your work. What do you use it for?",
+            "a": "Making something that did not exist: a piece of material, an idea, a new way of presenting something."
+          },
+          {
+            "profile": "creator",
+            "q": "You are asked to explain something complicated to someone who does not know the subject. How do you go about it?",
+            "a": "I look for an image, a comparison or a story that makes it easy to remember."
+          },
+          {
+            "profile": "strategist",
+            "q": "You are given a new tool at work. What is the first thing you do?",
+            "a": "I think about what it is worth using for and what not, before adopting it."
+          },
+          {
+            "profile": "creator",
+            "q": "Think of a project that went well. Which part did you enjoy most?",
+            "a": "Having made something with my own stamp, different from the usual."
+          },
+          {
+            "profile": "creator",
+            "q": "Something did not turn out as you expected. What is your instinct?",
+            "a": "Rethink it from a completely different angle."
+          },
+          {
+            "profile": "strategist",
+            "q": "If you could add just one thing to your work next year, what would it be?",
+            "a": "More say in decisions about where we are heading."
+          }
+        ],
+        "tieBreak": null
+      },
+      "field": [],
+      "foundation": {
+        "key": "privacy",
+        "title": "Your “never paste” list",
+        "minutes": 15,
+        "goal": "Write down, for your own work, which information must never go into an AI tool.",
+        "practiceData": "Kinds of information an office handles (example): customer names and emails; invoice and account numbers; employee schedules; supplier prices; contracts; internal plans.",
+        "steps": [
+          "List the kinds of information you handle: names, contact details, account numbers, health or money details, contracts, internal plans.",
+          "Mark each one: never paste, only in an approved tool, or fine if made up.",
+          "Write how you would replace each real detail with an invented one (for example “Client A”, “$1,000”).",
+          "If your workplace has a policy on AI tools, note where it is. If you don't know, that becomes a question to ask."
+        ],
+        "prompt": "I work as [my role]. Help me list the kinds of information people in this role usually handle and which of them are usually considered confidential. Don't ask me for any real data.",
+        "workedExample": "Example (FUTURO example): Never paste — customer emails, account numbers, employee data, contracts. Only in an approved tool — supplier price lists, internal plans. Fine if invented — any of these with names like “Client A” and round numbers. Replacement rule: names → Client A/B, amounts → round invented numbers, dates → keep only the weekday.",
+        "checkCriteria": [
+          "Every kind of information you handle is in one of the three columns.",
+          "You wrote how to replace each real detail with an invented one.",
+          "You know where your workplace’s AI rules are, or that you need to ask."
+        ],
+        "mobile": "Write the list in your phone's notes app."
+      },
+      "firstSession": null,
+      "nextStep": "Next step: do this foundation exercise today. It takes about 15 minutes.",
+      "toolsNote": "Everything here works with the free version of any AI assistant. You never need to pay for a tool.",
+      "preview": {
+        "cards": 0,
+        "exercises": 0,
+        "foundations": 3,
+        "advanced": 0,
+        "minutesPerWeek": 30,
+        "drills": 0,
+        "next": []
+      },
+      "eligibleForSale": false,
+      "disclaimer": "Self-reported, descriptive and educational. It is not a validated test, does not measure ability and does not predict whether you will keep or lose a job."
+    },
+    "reading": {
+      "profile": {
+        "key": "fast_user",
+        "name": "Fast user",
+        "line": "You already use it with ease. What is missing is the habit of checking."
+      },
+      "insights": [
+        {
+          "id": "overtrust",
+          "topic": "Your relationship with AI",
+          "title": "You use AI more than you check it",
+          "body": "You use an assistant often and, by your own answer, checking what it says against a source is not yet a habit of yours. The risk in that combination is not falling behind. It is a mistake going out under your name because the answer sounded sure. You do not need to use it more; you need one short, fixed way of checking it.",
+          "from": [
+            {
+              "q": "How often you use an AI assistant",
+              "a": "Every week"
+            },
+            {
+              "q": "Checking an AI answer against a source",
+              "a": "Not yet"
+            }
+          ],
+          "action": "Start with the “Find the AI mistake” challenges: they train exactly that step, on cases from your own job."
+        },
+        {
+          "id": "privacy_first",
+          "topic": "Your rule number one",
+          "title": "Before speed, one rule",
+          "body": "You said that recognising what should not be pasted into an AI tool is not yet something you do on your own. It is the one thing in this report worth settling before practising with anything real. Everything else can be corrected along the way; a client’s data pasted where it should not be cannot.",
+          "from": [
+            {
+              "q": "How often you use an AI assistant",
+              "a": "Every week"
+            },
+            {
+              "q": "Knowing what not to paste into an AI tool",
+              "a": "With some help"
+            }
+          ],
+          "action": "The plan opens with your own “never paste” list. It takes 15 minutes."
+        },
+        {
+          "id": "no_routine",
+          "topic": "What already works for you, and gets lost",
+          "title": "You know how to ask, but you start from zero each time",
+          "body": "You said you give clear instructions on your own, and that turning what worked into something reusable is not there yet. That is the difference between using AI and saving time with it: what comes out well today, you write again tomorrow.",
+          "from": [
+            {
+              "q": "Giving an AI clear instructions",
+              "a": "On my own"
+            },
+            {
+              "q": "Turning what worked into a routine",
+              "a": "Not yet"
+            }
+          ],
+          "action": "The kits in your programme are exactly that: your best instructions, kept so you can use them again."
+        },
+        {
+          "id": "learning_fit",
+          "topic": "What your way of learning asks for",
+          "title": "Seeing a solved case first works for you",
+          "body": "You prefer to see how it is done before trying, and you have this much time: “About 30 minutes a week”. That is why in your exercises the worked example comes first and the practice after.",
+          "from": [
+            {
+              "q": "How you prefer to learn",
+              "a": "Watching someone do it first"
+            },
+            {
+              "q": "Time you have each week",
+              "a": "About 30 minutes a week"
+            }
+          ],
+          "action": "Your 4-week plan is cut to that size, and you can change it whenever you want."
+        },
+        {
+          "id": "motive",
+          "topic": "What you are really after",
+          "title": "What you are after is time",
+          "body": "For the next three months you chose “Do my current work better”, and for next month, “Saving time on routine work”. Time is saved in the tasks you repeat, not in the rare ones. That is why the plan starts with what you do most often.",
+          "from": [
+            {
+              "q": "What you want from the next three months",
+              "a": "Do my current work better"
+            },
+            {
+              "q": "What would make next month worth it",
+              "a": "Saving time on routine work"
+            }
+          ],
+          "action": "Your 90-day route ends in a review against that goal."
+        },
+        {
+          "id": "not_delegated",
+          "topic": "What is not delegated",
+          "title": "What people rely on you for stays yours",
+          "body": "Of everything we asked, what people rely on you for most is this: explaining, calming or persuading. That work happens between people: an assistant can help you prepare what to say, but you are the one in the conversation.",
+          "from": [
+            {
+              "q": "Explaining, calming or persuading",
+              "a": "It's a big part of my role"
+            }
+          ],
+          "action": "Every task card in your programme marks which part stays yours."
+        }
+      ]
+    },
+    "summary": {
+      "topTasks": [],
+      "skillsToBuild": [
+        "Checking AI answers · Starting",
+        "Protecting confidential information · Starting",
+        "Turning what works into routines · Starting"
+      ],
+      "thisWeek": [
+        {
+          "title": "Your “never paste” list",
+          "minutes": 15
+        },
+        {
+          "title": "Explore: Chat assistants",
+          "minutes": 15
+        }
+      ],
+      "ninetyDays": "In 90 days: Record and share"
+    },
+    "cards": [],
+    "otherTasks": [],
+    "library": [],
+    "foundations": [
+      {
+        "key": "privacy",
+        "title": "Your “never paste” list",
+        "minutes": 15,
+        "goal": "Write down, for your own work, which information must never go into an AI tool.",
+        "practiceData": "Kinds of information an office handles (example): customer names and emails; invoice and account numbers; employee schedules; supplier prices; contracts; internal plans.",
+        "steps": [
+          "List the kinds of information you handle: names, contact details, account numbers, health or money details, contracts, internal plans.",
+          "Mark each one: never paste, only in an approved tool, or fine if made up.",
+          "Write how you would replace each real detail with an invented one (for example “Client A”, “$1,000”).",
+          "If your workplace has a policy on AI tools, note where it is. If you don't know, that becomes a question to ask."
+        ],
+        "prompt": "I work as [my role]. Help me list the kinds of information people in this role usually handle and which of them are usually considered confidential. Don't ask me for any real data.",
+        "workedExample": "Example (FUTURO example): Never paste — customer emails, account numbers, employee data, contracts. Only in an approved tool — supplier price lists, internal plans. Fine if invented — any of these with names like “Client A” and round numbers. Replacement rule: names → Client A/B, amounts → round invented numbers, dates → keep only the weekday.",
+        "checkCriteria": [
+          "Every kind of information you handle is in one of the three columns.",
+          "You wrote how to replace each real detail with an invented one.",
+          "You know where your workplace’s AI rules are, or that you need to ask."
+        ],
+        "mobile": "Write the list in your phone's notes app."
+      },
+      {
+        "key": "verify",
+        "title": "Check an answer against a source",
+        "minutes": 20,
+        "goal": "Catch unsupported claims in an AI answer before they reach anyone.",
+        "practiceData": "A public page you trust, for example the help page of your bank or a government page about a procedure you know. Three questions whose answers are on that page.",
+        "steps": [
+          "Ask the AI assistant three questions whose answers are in the document, without giving it the document.",
+          "Compare each answer with the document, line by line.",
+          "Mark each claim: supported, contradicted, or not in the document.",
+          "Ask again, this time pasting the document and asking it to quote the exact sentence it relied on."
+        ],
+        "prompt": "Answer using ONLY the text below. For every statement, quote the sentence you used. If the text doesn't say it, write “not in the text”.\n\n[paste a public document]\n\nQuestion: [your question]",
+        "workedExample": "Example (FUTURO example): question “How many days do I have to dispute a charge?” — AI answer without the page: “90 days”. The page says 60. Verdict: contradicted. With the page pasted and “quote the sentence”, it answered 60 and quoted it. Lesson: ask it to quote, then check the quote yourself.",
+        "checkCriteria": [
+          "Each claim has a verdict: supported, contradicted or not in the source.",
+          "You found the quoted sentence in the source yourself.",
+          "Nothing without a quote went into your final answer."
+        ],
+        "mobile": "Use split screen or two tabs; a paper note for the verdicts works too."
+      },
+      {
+        "key": "routine",
+        "title": "Turn what worked into a routine",
+        "minutes": 20,
+        "goal": "Save one instruction and one checklist you can reuse every week.",
+        "practiceData": "Your best instruction from earlier exercises, and two new invented cases of the same kind.",
+        "steps": [
+          "Rewrite the instruction with [brackets] for the parts that change each time.",
+          "Write a five-line review checklist for the result: facts, numbers, names, tone, what must never be sent.",
+          "Try the template twice with two different invented cases.",
+          "Write down how long the task took with and without the template."
+        ],
+        "prompt": "Here is an instruction that worked for me: [paste it]. Turn it into a reusable template with [brackets] for what changes each time, and add a 5-point checklist to review the result before using it.",
+        "workedExample": "Example (FUTURO example): template “Facts (only these are true): [facts]. Message: [message]. Reply in under 120 words, answer in the first two sentences, never promise [list].” Checklist: dates, numbers, names, promises, tone. Times: 11 min by hand, 5 min with the template including the check.",
+        "checkCriteria": [
+          "The template has [brackets] for everything that changes.",
+          "It worked on two different invented cases.",
+          "You wrote down both times."
+        ],
+        "mobile": "Keep the template in a phone note and copy it into the assistant."
+      }
+    ],
+    "kits": [
+      {
+        "title": "Goal, context, format: a clear instruction",
+        "prompt": "Goal: [what you need].\nContext: [who will read it, what they already know, what happened — invented details only].\nFormat: [length, tone, structure].\nBefore writing, ask me up to two questions if something important is missing.",
+        "from": "brief"
+      },
+      {
+        "title": "Check an answer against a source",
+        "prompt": "Answer using ONLY the text below. For every statement, quote the sentence you used. If the text doesn't say it, write “not in the text”.\n\n[paste a public document]\n\nQuestion: [your question]",
+        "from": "verify"
+      },
+      {
+        "title": "Turn what worked into a routine",
+        "prompt": "Here is an instruction that worked for me: [paste it]. Turn it into a reusable template with [brackets] for what changes each time, and add a 5-point checklist to review the result before using it.",
+        "from": "routine"
+      }
+    ],
+    "exposure": null,
+    "plan": {
+      "settings": {
+        "minutes": 30,
+        "device": "both",
+        "style": "watching",
+        "focus": null
+      },
+      "steps": [
+        {
+          "kind": "foundation",
+          "title": "Your “never paste” list",
+          "minutes": 15,
+          "deliverable": "A one-page list you keep next to you while practicing.",
+          "reason": "Your first step is your “never paste” list.",
+          "ref": "privacy",
+          "id": "w1-a",
+          "week": 1
+        },
+        {
+          "kind": "explore",
+          "title": "Explore: Chat assistants",
+          "minutes": 15,
+          "deliverable": "Open one free assistant on your phone. Type: \"Write a 4-sentence message telling an invented team that Friday's meeting moves to Monday at 10.\" Read it. Then reply: \"Make it friendlier and shorter.\" Compare both versions and note one thing you would still change yourself.",
+          "reason": "Chosen for The Creator. It suits people who write to others a lot, like to try ideas quickly, or want routine messages done faster.",
+          "ref": "explore:conversation",
+          "id": "w1-b",
+          "week": 1
+        },
+        {
+          "kind": "foundation",
+          "title": "Check an answer against a source",
+          "minutes": 20,
+          "deliverable": "A three-column table: claim, what the source says, verdict.",
+          "reason": "Checking comes before any task practice.",
+          "ref": "verify",
+          "id": "w2-a",
+          "week": 2
+        },
+        {
+          "kind": "explore",
+          "title": "Explore: Research with sources",
+          "minutes": 15,
+          "deliverable": "On your phone, open a free tool that shows sources. Ask: \"How often should office workers take screen breaks? Show sources.\" Open two of the links. For each, write down who published it, the date, and whether it really says what the summary claims. Decide which source you trust more and why.",
+          "reason": "Chosen for The Strategist. It suits people who compare options, need evidence before deciding, or go deep into one subject.",
+          "ref": "explore:research",
+          "id": "w3-a",
+          "week": 3
+        },
+        {
+          "kind": "foundation",
+          "title": "Goal, context, format: a clear instruction",
+          "minutes": 15,
+          "deliverable": "Two versions side by side and one saved instruction.",
+          "reason": "Each exercise gives you a ready instruction and shows why each part matters.",
+          "ref": "brief",
+          "id": "w3-b",
+          "week": 3
+        },
+        {
+          "kind": "routine",
+          "title": "Turn what worked into a routine",
+          "minutes": 20,
+          "deliverable": "A saved template, a checklist and two time notes.",
+          "reason": "In week 4 you save one thing that worked as a template.",
+          "ref": "routine",
+          "id": "w4-a",
+          "week": 4
+        },
+        {
+          "kind": "review",
+          "title": "Week-4 review: keep, change or drop",
+          "minutes": 10,
+          "deliverable": "A short note: what you practiced, times before and after, which checks caught problems, and the one routine you keep.",
+          "reason": "You said a worthwhile month means: saving time on routine work. This is where you check it.",
+          "ref": "review",
+          "id": "w4-b",
+          "week": 4
+        }
+      ]
+    },
+    "route": [
+      {
+        "days": "1-30",
+        "title": "Practice",
+        "actions": [
+          "Complete your 4-week plan with invented data.",
+          "Time your first task before and after."
+        ],
+        "ifWorks": "If a task got faster or better, keep its instruction and checklist.",
+        "ifNot": "If nothing improved, change the instruction once before changing the task."
+      },
+      {
+        "days": "31-60",
+        "title": "One routine in real work",
+        "actions": [
+          "Use your best routine on one real task each week — only with approved tools and the data your workplace allows.",
+          "Keep the check criteria next to you every time."
+        ],
+        "ifWorks": "If it holds for three weeks, add a second task.",
+        "ifNot": "If it adds review work instead of saving time, go back to practice with a different task."
+      },
+      {
+        "days": "61-90",
+        "title": "Record and share",
+        "actions": [
+          "Write a one-page record: tasks, times, checks that caught problems.",
+          "Show one colleague your routine and your checks."
+        ],
+        "ifWorks": "If it works for someone else, you have a documented practice to build on.",
+        "ifNot": "If it only works for you, note why: that is useful knowledge too."
+      }
+    ],
+    "explore": null,
+    "safety": [
+      "You decide which tools to use. Your clients still own their data: check the terms of any tool before pasting anything about them."
+    ],
+    "sources": [
+      {
+        "id": "futuro-editorial",
+        "title": "FUTURO editorial proposal (task mode, archetype, exercises, scenarios)",
+        "publisher": "FUTURO",
+        "url": "https://futuro.asistente-demo.workers.dev/en/methodology",
+        "version": "air-editorial-1",
+        "license": "© FUTURO",
+        "checked_at": "2026-11-30",
+        "attribution": "FUTURO editorial content.",
+        "coverage": "Practice exercises with invented data. Not professional advice."
+      }
+    ],
+    "methodNote": "How this was built: your answers (self-report) + task statements from O*NET 31.0 + the ILO 2025 generative-AI exposure index + FUTURO editorial exercises. “Not sure” answers are left out, never counted as zero. There is no overall score and no job-loss probability.",
+    "inputs": {
+      "occupation": "other",
+      "ws_problem": "strategist",
+      "ws_afternoon": "creator",
+      "ws_explain": "creator",
+      "ws_tool": "strategist",
+      "ws_enjoy": "creator",
+      "ws_team": "connector",
+      "ws_setback": "creator",
+      "ws_add": "strategist",
+      "situation": "self",
+      "work_country": "latam",
+      "dg_docs": "2",
+      "dg_sheets": "1",
+      "dg_check": "2",
+      "dg_learn": "3",
+      "ai_use": "weekly",
+      "ai_brief": "2",
+      "ai_verify": "0",
+      "ai_privacy": "1",
+      "ai_routine": "0",
+      "st_context": "2",
+      "st_people": "3",
+      "st_quality": "1",
+      "st_process": "1",
+      "st_practical": "3",
+      "minutes": "m30",
+      "permission": "own",
+      "device": "both",
+      "style": "watching",
+      "budget": "free",
+      "goal": "current",
+      "win": "time"
+    }
+  }
+}

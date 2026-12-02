@@ -1,0 +1,1635 @@
+{
+  "id": "claims-adjuster",
+  "status": "draft",
+  "family": "office",
+  "onet_soc": "13-1031.00",
+  "isco08": "3315",
+  "title": {
+    "en": "Insurance claims adjuster or examiner",
+    "es": "Liquidador/a o tramitador/a de siniestros de seguros"
+  },
+  "synonyms": {
+    "en": [
+      "Insurance Adjuster",
+      "Claims Handler",
+      "Property Claims Adjuster",
+      "Claims Adjusters, Examiners, and Investigators",
+      "Claims Adjuster",
+      "Claims Analyst",
+      "Claims Examiner",
+      "Claims Representative",
+      "Claims Specialist",
+      "Corporate Claims Examiner",
+      "Field Claims Adjuster",
+      "General Adjuster",
+      "Home Office Claims Specialist",
+      "Litigation Claims Representative",
+      "Accident Investigator",
+      "Adjuster",
+      "Adjustment Clerk",
+      "Auto Claims Adjuster",
+      "Auto Damage Claims Adjuster",
+      "Benefit Authorizer",
+      "Bodily Injury Claims Adjuster",
+      "Bodily Injury Claims Examiner",
+      "Claims Account Specialist",
+      "Claims Adjustor",
+      "Claims Agent",
+      "Claims Approver",
+      "Claims Auditor",
+      "Claims Consultant",
+      "Claims Inspector",
+      "Claims Investigator"
+    ],
+    "es": [
+      "liquidador de siniestros",
+      "liquidadora de siniestros",
+      "tramitador de siniestros",
+      "tramitadora de siniestros",
+      "analista de siniestros",
+      "analista de reclamos",
+      "gestor de siniestros",
+      "gestora de siniestros",
+      "ajustador de seguros",
+      "ajustadora de seguros",
+      "perito de seguros",
+      "perito tasador",
+      "inspector de siniestros",
+      "inspectora de siniestros",
+      "examinador de reclamaciones"
+    ]
+  },
+  "summary": {
+    "en": "Handles insurance claims: checks what the policy covers, investigates what happened and works out what is paid.",
+    "es": "Gestiona los siniestros de seguros: revisa qué cubre la póliza, investiga qué pasó y determina qué se paga."
+  },
+  "tasks": [
+    {
+      "id": "claims-adjuster:t1",
+      "statement": {
+        "en": "Examine claims forms and other records to determine insurance coverage.",
+        "es": "Examinar los formularios de reclamación y otros registros para determinar la cobertura del seguro."
+      },
+      "onet_task_id": "21417",
+      "onet_importance": 4.79,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "review",
+      "mode_note": {
+        "en": "AI can point out which clauses may apply to a claim, but it can misread the wording or miss an exclusion. Coverage is decided by you, against the full policy and your company's guidelines.",
+        "es": "La IA puede señalar qué cláusulas podrían aplicar a un siniestro, pero puede leer mal la redacción o pasar por alto una exclusión. La cobertura la determinas tú, contra la póliza completa y las pautas de tu compañía."
+      },
+      "high_impact": true,
+      "exercise": {
+        "goal": {
+          "en": "Use AI as a second pair of eyes on a check you already do, without handing it the decision.",
+          "es": "Usar la IA como un segundo par de ojos en un control que ya haces, sin darle la decisión."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "Invented claim HM-2291 for water damage to a kitchen floor. The invented policy excerpt covers “sudden and accidental” leaks and excludes damage “from continuous seepage over 14 days or more”, and the claim form says the stain “had been growing for a few weeks”.",
+          "es": "El siniestro inventado HM-2291 por daños de agua en el piso de una cocina. El extracto de póliza inventado cubre pérdidas «súbitas y accidentales» y excluye daños «por filtración continua durante 14 días o más», y el formulario dice que la mancha «venía creciendo desde hacía unas semanas»."
+        },
+        "steps": [
+          {
+            "en": "Look at the invented document: Invented claim HM-2291 for water damage to a kitchen floor. The invented policy excerpt covers “sudden and accidental” leaks and excludes damage “from continuous seepage over 14 days or more”, and the claim form says the stain “had been growing for a few weeks”.",
+            "es": "Mira el documento inventado: El siniestro inventado HM-2291 por daños de agua en el piso de una cocina. El extracto de póliza inventado cubre pérdidas «súbitas y accidentales» y excluye daños «por filtración continua durante 14 días o más», y el formulario dice que la mancha «venía creciendo desde hacía unas semanas»."
+          },
+          {
+            "en": "Do your usual check first and list the problems you find.",
+            "es": "Haz primero tu control habitual y lista los problemas que encuentras."
+          },
+          {
+            "en": "Give the assistant the document and your checklist, and ask it to find problems with the exact line of each.",
+            "es": "Dale al asistente el documento y tu lista de control, y pídele que encuentre problemas indicando la línea exacta de cada uno."
+          },
+          {
+            "en": "Compare: which problems did it find that you missed, and which did it invent?",
+            "es": "Compara: ¿qué problemas encontró que se te pasaron, y cuáles inventó?"
+          }
+        ],
+        "output": {
+          "en": "A merged list of real problems, and a note of the AI's false alarms.",
+          "es": "Una lista unificada de problemas reales, y una nota de las falsas alarmas de la IA."
+        },
+        "review": {
+          "en": "Only problems you can point to in the document count. The approval decision is yours.",
+          "es": "Solo cuentan los problemas que puedes señalar en el documento. La decisión de aprobar es tuya."
+        },
+        "success": {
+          "en": "You know whether the AI helps this check (finds real issues) or only adds noise.",
+          "es": "Sabes si la IA ayuda en este control (encuentra problemas reales) o solo agrega ruido."
+        },
+        "mobile": {
+          "en": "Paste a short section only; do the full review on a computer.",
+          "es": "Pega solo una sección corta; haz la revisión completa en la computadora."
+        },
+        "prompt": {
+          "en": "Act as a careful second reviewer for someone whose role is: insurance claims adjuster or examiner.\nChecklist: [paste your checklist].\nInvented document: [paste the practice material].\nList every possible problem with the exact line and which checklist item it breaks. If you are not sure, say \"uncertain\". Do not rewrite the document.",
+          "es": "Actúa como segundo revisor cuidadoso para una persona que trabaja como liquidador/a o tramitador/a de siniestros de seguros.\nLista de control: [pega tu lista].\nDocumento inventado: [pega el material de práctica].\nLista cada posible problema con la línea exacta y qué punto de la lista incumple. Si no estás seguro, di «dudoso». No reescribas el documento."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Lay out a claim’s facts next to the exact policy wording, so every open question is visible before anyone takes a coverage position.",
+          "es": "Poner los hechos de un siniestro al lado de la redacción exacta de la póliza, para que cada duda quede a la vista antes de que alguien tome una posición sobre la cobertura."
+        },
+        "skills": [
+          "verify",
+          "procedure"
+        ],
+        "prerequisites": [
+          "privacy",
+          "verify",
+          "policy"
+        ],
+        "assist": {
+          "en": "An AI assistant can line up each statement in the claim file next to the clause it seems to relate to, and list what is missing or contradictory.",
+          "es": "Un asistente de IA puede poner cada afirmación del expediente al lado de la cláusula con la que parece relacionarse, y listar lo que falta o se contradice."
+        },
+        "human_responsibility": {
+          "en": "You read the full policy yourself. A real coverage position follows your company’s guidelines and procedures, the applicable rules and authorized sources, and is taken by the people allowed to take it. Real policyholder data never goes into a tool your company hasn’t approved.",
+          "es": "Tú lees la póliza completa. Una posición real sobre la cobertura sigue las pautas y los procedimientos de tu compañía, las normas aplicables y fuentes autorizadas, y la toman las personas habilitadas para hacerlo. Los datos reales de asegurados nunca van a una herramienta que tu compañía no aprobó."
+        },
+        "practice_data": {
+          "en": "Claim HM-2291 (invented). Policyholder: Lena Ward. Reported: April 9. Loss: water damage to the kitchen floor, about 130 sq ft.\nClaim form, in the policyholder’s words: “I noticed a dark stain near the dishwasher. It had been growing for a few weeks. On April 8 the boards lifted and water came out when I stepped on them.”\nPlumber’s note (invented Brook Plumbing, April 10): “Loose dishwasher supply connection. Can’t say how long it had been leaking.”\nPhotos: 3 (the stain, the lifted boards, the connection). None is dated.\nInvented policy excerpt, Section 4.1: “We cover sudden and accidental discharge of water from a plumbing system or household appliance.”\nInvented policy excerpt, Section 4.6 (exclusion): “We do not cover damage caused by continuous or repeated seepage or leakage of water over a period of 14 days or more.”\nInvented company guideline G-12: “When the duration of a leak is unclear, request more evidence before any coverage decision.”",
+          "es": "Siniestro HM-2291 (inventado). Asegurada: Lena Ward. Denunciado: 9 de abril. Daño: agua en el piso de la cocina, unos 12 m².\nFormulario, en palabras de la asegurada: «Vi una mancha oscura cerca del lavavajillas. Venía creciendo desde hacía unas semanas. El 8 de abril se levantaron las tablas y salió agua cuando las pisé».\nNota del plomero (Brook Plumbing, inventado, 10 de abril): «Conexión de entrada del lavavajillas floja. No puedo decir desde cuándo perdía».\nFotos: 3 (la mancha, las tablas levantadas, la conexión). Ninguna tiene fecha.\nExtracto de póliza inventado, sección 4.1: «Cubrimos la descarga súbita y accidental de agua de una instalación sanitaria o de un electrodoméstico».\nExtracto de póliza inventado, sección 4.6 (exclusión): «No cubrimos daños causados por filtración o pérdida de agua continua o repetida durante 14 días o más».\nPauta inventada de la compañía G-12: «Cuando no está clara la duración de una pérdida, pedir más pruebas antes de cualquier decisión de cobertura»."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example) — review worksheet for HM-2291:\nSection 4.1, quoted exactly → related fact: boards lifted on April 8 (claim form).\nSection 4.6, quoted exactly → related facts: stain “growing for a few weeks” (claim form); plumber can’t say how long (plumber’s note).\nOpen questions: when was the stain first seen? Are the photos dated? Were there earlier repairs?\nNext step under invented guideline G-12: request more evidence. The worksheet takes no coverage position.\nWhat checking caught: the AI quoted the exclusion as “30 days” and concluded “likely covered”. The excerpt says 14 days, and the conclusion was removed: it belongs to the company’s process.",
+          "es": "Ejemplo (ejemplo de FUTURO) — hoja de revisión del HM-2291:\nSección 4.1, citada textual → hecho relacionado: las tablas se levantaron el 8 de abril (formulario).\nSección 4.6, citada textual → hechos relacionados: mancha «creciendo desde hacía unas semanas» (formulario); el plomero no puede decir desde cuándo (nota del plomero).\nDudas abiertas: ¿cuándo se vio la mancha por primera vez? ¿Las fotos tienen fecha? ¿Hubo reparaciones anteriores?\nPróximo paso según la pauta inventada G-12: pedir más pruebas. La hoja no toma posición sobre la cobertura.\nQué detectó la revisión: la IA citaba la exclusión como «30 días» y concluía «probablemente cubierto». El extracto dice 14 días, y la conclusión se quitó: le corresponde al proceso de la compañía."
+        },
+        "common_mistakes": [
+          {
+            "en": "Letting the AI paraphrase a clause instead of quoting it word for word: one changed word can change its meaning.",
+            "es": "Dejar que la IA parafrasee una cláusula en lugar de citarla textual: una palabra cambiada puede cambiar el sentido."
+          },
+          {
+            "en": "Turning a vague statement (“a few weeks”) into a precise number the file doesn’t contain.",
+            "es": "Convertir una frase vaga («unas semanas») en un número preciso que el expediente no tiene."
+          },
+          {
+            "en": "Writing a conclusion into a worksheet whose job is only to organize facts and questions.",
+            "es": "Escribir una conclusión en una hoja cuyo trabajo es solo ordenar hechos y dudas."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Each clause in your worksheet matches the invented excerpt letter by letter.",
+            "es": "Cada cláusula de tu hoja coincide letra por letra con el extracto inventado."
+          },
+          {
+            "en": "Every fact names where it comes from (claim form, plumber’s note, photos).",
+            "es": "Cada hecho dice de dónde sale (formulario, nota del plomero, fotos)."
+          },
+          {
+            "en": "You listed at least two open questions that more evidence could answer.",
+            "es": "Listaste al menos dos dudas abiertas que podrían responderse con más pruebas."
+          },
+          {
+            "en": "The worksheet states no coverage outcome.",
+            "es": "La hoja no indica ningún resultado sobre la cobertura."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Build a reusable worksheet instruction and test it on a harder invented claim where two clauses seem to pull in opposite directions.",
+            "es": "Armar una instrucción de hoja de revisión reutilizable y probarla con un siniestro inventado más difícil, donde dos cláusulas parecen tirar en direcciones opuestas."
+          },
+          "steps": [
+            {
+              "en": "Write one instruction that demands exact quotes and a source label for every fact.",
+              "es": "Escribe una sola instrucción que exija citas textuales y la fuente de cada hecho."
+            },
+            {
+              "en": "Ask the assistant to list facts it could not match to any clause, and clauses with no matching fact.",
+              "es": "Pídele al asistente que liste los hechos que no pudo relacionar con ninguna cláusula y las cláusulas sin ningún hecho relacionado."
+            },
+            {
+              "en": "Compare every quote against the excerpt by hand and record each difference you find.",
+              "es": "Compara a mano cada cita con el extracto y anota cada diferencia que encuentres."
+            }
+          ],
+          "prompt": {
+            "en": "Role: claims reviewer in training at [invented insurer]. Policy excerpt (quote exactly, never paraphrase): [clauses]. Claim file (invented): [facts, each with its source]. Build a table: clause | exact wording | related facts with source | what is unclear. Then list facts with no clause and clauses with no fact. Do not say whether the claim is covered.",
+            "es": "Rol: analista de siniestros en formación en [aseguradora inventada]. Extracto de póliza (cita textual, nunca parafrasees): [cláusulas]. Expediente (inventado): [hechos, cada uno con su fuente]. Arma una tabla: cláusula | redacción exacta | hechos relacionados con su fuente | qué no está claro. Después lista los hechos sin cláusula y las cláusulas sin hechos. No digas si el siniestro está cubierto."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "If your company has approved an AI tool for claim files, use your worksheet layout on one real file, with only the data its rules allow, and let the coverage position go through the normal process.",
+            "es": "Si tu compañía aprobó una herramienta de IA para expedientes, usa la estructura de tu hoja con un expediente real, solo con los datos que sus reglas permiten, y deja que la posición sobre la cobertura siga el proceso habitual."
+          },
+          "simulated": {
+            "en": "Invent a second claim (for example, hail damage to a car with an invented clause on damage that existed before the policy started) and fill in the worksheet.",
+            "es": "Inventa un segundo siniestro (por ejemplo, daño por granizo en un auto con una cláusula inventada sobre daños anteriores al inicio de la póliza) y completa la hoja."
+          }
+        },
+        "privacy": {
+          "en": "Never paste real policy numbers, policyholder names, addresses, photos or claim notes into an AI tool your company hasn’t approved.",
+          "es": "Nunca pegues números de póliza, nombres, direcciones, fotos ni notas de siniestros reales en una herramienta de IA que tu compañía no aprobó."
+        },
+        "starter_prompt": {
+          "en": "I work as an insurance claims adjuster and I'm practising with an invented claim file. Help me build a review worksheet using only the material below.\n1) Quote each policy section and the company guideline word for word, without paraphrasing.\n2) Under each section, list the facts from the file that relate to it and name the source of each one (claim form, plumber's note, photos).\n3) List the open questions that more evidence could answer.\nDo not say whether the claim is covered; only organize facts and questions. End by telling me what you are least sure about.\n\n{material}",
+          "es": "Trabajo como liquidador/a de siniestros y estoy practicando con un expediente inventado. Ayúdame a armar una hoja de revisión usando solo el material de abajo.\n1) Cita cada sección de la póliza y la pauta de la compañía palabra por palabra, sin parafrasear.\n2) Debajo de cada sección, lista los hechos del expediente que se relacionan con ella e indica de dónde sale cada uno (formulario, nota del plomero, fotos).\n3) Lista las dudas abiertas que podrían responderse con más pruebas.\nNo digas si el siniestro está cubierto; solo ordena hechos y dudas. Al final, dime de qué estás menos seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "invented_fact",
+          "ai_answer": {
+            "en": "Review worksheet — claim HM-2291\n\nSection 4.1 (cover): “We cover sudden and accidental discharge of water from a plumbing system or household appliance.”\nRelated facts: on April 8 the boards lifted and water came out (claim form); loose dishwasher supply connection (plumber's note, April 10).\n\nSection 4.6 (exclusion): “We do not cover damage caused by continuous or repeated seepage or leakage of water over a period of 30 days or more.”\nRelated facts: the stain “had been growing for a few weeks” (claim form); the plumber can't say how long it had been leaking (plumber's note).\n\nOpen questions:\n- On what date was the stain first noticed?\n- Can any of the photos be dated?\n- Were there earlier repairs on the dishwasher?\n\nNext step under guideline G-12: the duration is unclear, so request more evidence.\nLeast sure: how long the leak lasted; nothing in the file gives a date.",
+            "es": "Hoja de revisión — siniestro HM-2291\n\nSección 4.1 (cobertura): «Cubrimos la descarga súbita y accidental de agua de una instalación sanitaria o de un electrodoméstico».\nHechos relacionados: el 8 de abril se levantaron las tablas y salió agua (formulario); conexión de entrada del lavavajillas floja (nota del plomero, 10 de abril).\n\nSección 4.6 (exclusión): «No cubrimos daños causados por filtración o pérdida de agua continua o repetida durante 30 días o más».\nHechos relacionados: la mancha «venía creciendo desde hacía unas semanas» (formulario); el plomero no puede decir desde cuándo perdía (nota del plomero).\n\nDudas abiertas:\n- ¿Qué día se vio la mancha por primera vez?\n- ¿Se puede fechar alguna de las fotos?\n- ¿Hubo reparaciones anteriores en el lavavajillas?\n\nPróximo paso según la pauta G-12: la duración no está clara, así que corresponde pedir más pruebas.\nDe lo que estoy menos seguro: cuánto duró la pérdida; el expediente no da ninguna fecha."
+          },
+          "question": {
+            "en": "What did the AI get wrong in this worksheet?",
+            "es": "¿En qué se equivocó la IA en esta hoja?"
+          },
+          "options": [
+            {
+              "en": "It recommends requesting more evidence, but guideline G-12 says to decide coverage first.",
+              "es": "Recomienda pedir más pruebas, pero la pauta G-12 dice que primero hay que decidir la cobertura."
+            },
+            {
+              "en": "It quotes Section 4.6 with “30 days or more”; the excerpt says “14 days or more”.",
+              "es": "Cita la sección 4.6 con «30 días o más»; el extracto dice «14 días o más»."
+            },
+            {
+              "en": "It dates the plumber's note April 10, but the plumber's visit was on April 8.",
+              "es": "Fecha la nota del plomero el 10 de abril, pero el plomero fue el 8 de abril."
+            }
+          ],
+          "correct": 1,
+          "feedback": {
+            "what": {
+              "en": "The AI quoted the Section 4.6 exclusion as “30 days or more”. The invented excerpt says “14 days or more”.",
+              "es": "La IA citó la exclusión de la sección 4.6 como «30 días o más». El extracto inventado dice «14 días o más»."
+            },
+            "why": {
+              "en": "The exclusion period is what “a few weeks” will be measured against; a wrong number inside a quoted clause can push the whole file toward the wrong coverage position.",
+              "es": "El plazo de la exclusión es contra lo que se va a medir «unas semanas»; un número equivocado dentro de una cláusula citada puede llevar todo el expediente hacia una posición de cobertura equivocada."
+            },
+            "check": {
+              "en": "Put the AI's quote next to Section 4.6 in the material and compare them word by word, number included.",
+              "es": "Pon la cita de la IA al lado de la sección 4.6 del material y compáralas palabra por palabra, número incluido."
+            },
+            "fix": {
+              "en": "Replace the quote with the exact wording of the excerpt, and ask the AI to copy each clause verbatim and mark anything it retyped.",
+              "es": "Reemplaza la cita por el texto exacto del extracto y pide a la IA que copie cada cláusula textual y marque lo que haya reescrito."
+            },
+            "lesson": {
+              "en": "When an AI quotes a clause, compare it with the source letter by letter before relying on it.",
+              "es": "Cuando una IA cita una cláusula, compárala letra por letra con la fuente antes de apoyarte en ella."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "over a period of 30 days or more",
+              "es": "durante 30 días o más"
+            },
+            "material": {
+              "en": "over a period of 14 days or more",
+              "es": "durante 14 días o más"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "claims-adjuster:t2",
+      "statement": {
+        "en": "Analyze information gathered by investigation and report findings and recommendations.",
+        "es": "Analizar la información reunida en la investigación e informar las conclusiones y recomendaciones."
+      },
+      "onet_task_id": "21418",
+      "onet_importance": 4.76,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "summarize",
+      "mode_note": {
+        "en": "AI can organize findings and suggest a structure for the report, but it can't judge who is credible. Every finding must trace back to a document, and the recommendation is yours.",
+        "es": "La IA puede ordenar los hallazgos y sugerir una estructura para el informe, pero no puede juzgar quién es creíble. Cada hallazgo tiene que salir de un documento, y la recomendación es tuya."
+      },
+      "high_impact": true,
+      "exercise": {
+        "goal": {
+          "en": "Turn long material into the few points that matter, and catch what a summary leaves out.",
+          "es": "Convertir material largo en los pocos puntos que importan, y detectar lo que un resumen deja afuera."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "Invented investigation notes for auto claim HM-3307: the insured driver says she was stopped at a red light; the other driver says she reversed into him; one witness, Tomás, saw “the white car move backwards”; the repair shop reports damage to both the front and the rear.",
+          "es": "Notas de investigación inventadas del siniestro de auto HM-3307: la conductora asegurada dice que estaba detenida en un semáforo en rojo; el otro conductor dice que ella retrocedió y lo chocó; un testigo, Tomás, vio que «el auto blanco se movió hacia atrás»; el taller informa daños adelante y atrás."
+        },
+        "steps": [
+          {
+            "en": "Read the invented material: Invented investigation notes for auto claim HM-3307: the insured driver says she was stopped at a red light; the other driver says she reversed into him; one witness, Tomás, saw “the white car move backwards”; the repair shop reports damage to both the front and the rear.",
+            "es": "Lee el material inventado: Notas de investigación inventadas del siniestro de auto HM-3307: la conductora asegurada dice que estaba detenida en un semáforo en rojo; el otro conductor dice que ella retrocedió y lo chocó; un testigo, Tomás, vio que «el auto blanco se movió hacia atrás»; el taller informa daños adelante y atrás."
+          },
+          {
+            "en": "Before using AI, write the three points you think matter most.",
+            "es": "Antes de usar IA, escribe los tres puntos que te parecen más importantes."
+          },
+          {
+            "en": "Ask the assistant for a summary in the shape the reader needs (the worked example shows one), quoting the line each point comes from.",
+            "es": "Pídele al asistente un resumen con la forma que necesita quien lo va a leer (el ejemplo resuelto muestra una), citando la línea de donde sale cada punto."
+          },
+          {
+            "en": "Compare its summary with your three points. Find anything it missed, added or overstated.",
+            "es": "Compara su resumen con tus tres puntos. Busca lo que omitió, agregó o exageró."
+          }
+        ],
+        "output": {
+          "en": "A short summary in the shape the reader needs, with the source line for each point, and a note of what the AI missed.",
+          "es": "Un resumen breve con la forma que necesita quien lo va a leer, con la línea de origen de cada punto, y una nota de lo que omitió la IA."
+        },
+        "review": {
+          "en": "Every point must trace back to a line in the material. Anything without a source is deleted.",
+          "es": "Cada punto tiene que salir de una línea del material. Lo que no tenga fuente se borra."
+        },
+        "success": {
+          "en": "Someone who didn't read the material could act on your summary without being misled.",
+          "es": "Alguien que no leyó el material podría actuar con tu resumen sin que lo induzca a error."
+        },
+        "mobile": {
+          "en": "Paste the material into the phone app; use the voice note for your own three points.",
+          "es": "Pega el material en la app del celular; usa una nota de voz para tus tres puntos."
+        },
+        "prompt": {
+          "en": "Summarize the invented material below for someone whose role is: insurance claims adjuster or examiner.\nUse the shape that reader needs: [for example 1) decisions, 2) open questions, 3) next steps with an owner — or a three-line handoff, or agreed / disputed / unknown].\nAfter each point, quote the exact line it comes from. If something is unclear, say so instead of guessing.\n\n[paste the practice material]",
+          "es": "Resume el material inventado de abajo para una persona que trabaja como liquidador/a o tramitador/a de siniestros de seguros.\nUsa la forma que necesita quien lo va a leer: [por ejemplo 1) decisiones, 2) preguntas abiertas, 3) próximos pasos con responsable — o un traspaso de tres líneas, o acordado / en disputa / sin saber].\nDespués de cada punto, cita la línea exacta de donde sale. Si algo no está claro, dilo en lugar de adivinar.\n\n[pega el material de práctica]"
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Turn scattered investigation notes into a findings summary where every line can be traced to a source and contradictions stay visible.",
+          "es": "Convertir notas de investigación dispersas en un resumen de hallazgos donde cada línea se puede rastrear hasta su fuente y las contradicciones quedan a la vista."
+        },
+        "skills": [
+          "verify",
+          "brief"
+        ],
+        "prerequisites": [
+          "privacy",
+          "verify"
+        ],
+        "assist": {
+          "en": "An AI assistant can group the notes into what everyone agrees on, what is disputed and what is still unknown, and propose a clear structure for the report.",
+          "es": "Un asistente de IA puede agrupar las notas en lo que todos coinciden, lo que está en disputa y lo que todavía no se sabe, y proponer una estructura clara para el informe."
+        },
+        "human_responsibility": {
+          "en": "You judge who is credible, decide what the findings mean and own the recommendation, following your company’s procedures and the applicable rules. Real claimant and witness data never goes into a tool your company hasn’t approved.",
+          "es": "Tú juzgas quién es creíble, decides qué significan los hallazgos y la recomendación es tuya, según los procedimientos de tu compañía y las normas aplicables. Los datos reales de reclamantes y testigos nunca van a una herramienta que tu compañía no aprobó."
+        },
+        "practice_data": {
+          "en": "Auto claim HM-3307 (invented). March 2, about 17:40, corner of Elm Ave and 5th St.\nNote 1 — Insured driver Carla Benn (white sedan), March 3: “I was stopped at a red light. The van behind hit me.”\nNote 2 — Other driver Omar Vélez (gray van), March 3: “She reversed into me. I was stopped behind her.”\nNote 3 — Witness Tomás Reyes, pedestrian, phone call March 4: “I saw the white car move backwards, then the bang. I was on the corner, maybe 20 yards away.”\nNote 4 — Northgate Auto (invented repair shop), March 5: white sedan has damage to the rear bumper and to the front bumper.\nNote 5 — Carla Benn, follow-up call March 6: “The front damage is from a parking-lot scrape last month.” No document provided.\nNote 6 — Omar Vélez sent one photo: dented front grille on the van.\nNote 7 — No police report was filed. No dashcam footage is known so far.",
+          "es": "Siniestro de auto HM-3307 (inventado). 2 de marzo, cerca de las 17:40, esquina de Elm Ave y 5th St.\nNota 1 — Conductora asegurada Carla Benn (sedán blanco), 3 de marzo: «Estaba detenida en un semáforo en rojo. La camioneta de atrás me chocó».\nNota 2 — Otro conductor, Omar Vélez (camioneta gris), 3 de marzo: «Ella retrocedió y me chocó. Yo estaba detenido detrás».\nNota 3 — Testigo Tomás Reyes, peatón, llamada del 4 de marzo: «Vi que el auto blanco se movió hacia atrás y después el golpe. Yo estaba en la esquina, a unos 20 metros».\nNota 4 — Northgate Auto (taller inventado), 5 de marzo: el sedán blanco tiene daños en el parachoques trasero y en el delantero.\nNota 5 — Carla Benn, llamada de seguimiento del 6 de marzo: «El daño de adelante es de un roce en un estacionamiento el mes pasado». No presentó ningún documento.\nNota 6 — Omar Vélez envió una foto: parrilla delantera de la camioneta abollada.\nNota 7 — No se hizo denuncia policial. Por ahora no se conoce ninguna grabación de cámara."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example) — findings summary, HM-3307:\nAgreed: collision on March 2 at Elm/5th; sedan rear and van front made contact (Notes 1, 2, 4, 6).\nDisputed: which vehicle moved. Carla says the van hit her (Note 1); Omar says she reversed (Note 2); Tomás saw “the white car move backwards” (Note 3).\nUnexplained: front damage on the sedan; Carla links it to an earlier scrape, with no document (Notes 4, 5).\nUnknown: camera footage (Note 7).\nSuggested next steps: ask for proof of the earlier scrape; check for cameras near the corner.\nWhat checking caught: the AI wrote “the witness confirms the insured was at fault”. Tomás only described movement, so the line now quotes him exactly.",
+          "es": "Ejemplo (ejemplo de FUTURO) — resumen de hallazgos, HM-3307:\nCoinciden: choque el 2 de marzo en Elm/5th; trasera del sedán contra frente de la camioneta (notas 1, 2, 4, 6).\nEn disputa: qué vehículo se movió. Carla: la camioneta la chocó (nota 1); Omar: ella retrocedió (nota 2); Tomás vio que «el auto blanco se movió hacia atrás» (nota 3).\nSin explicar: daño delantero del sedán; Carla lo atribuye a un roce anterior, sin documento (notas 4, 5).\nSe desconoce: grabaciones de cámaras (nota 7).\nPróximos pasos: pedir prueba del roce; buscar cámaras.\nQué detectó la revisión: la IA escribió «el testigo confirma que la asegurada fue responsable». Tomás solo describió un movimiento; ahora se lo cita textual."
+        },
+        "common_mistakes": [
+          {
+            "en": "Letting the summary say more than a source said (a description of movement becomes a statement about fault).",
+            "es": "Dejar que el resumen diga más de lo que dijo una fuente (la descripción de un movimiento se vuelve una afirmación sobre la responsabilidad)."
+          },
+          {
+            "en": "Dropping the detail that doesn’t fit the story, such as the sedan’s front damage.",
+            "es": "Omitir el dato que no encaja con la historia, como el daño delantero del sedán."
+          },
+          {
+            "en": "Writing findings without note numbers, so nobody can check them later.",
+            "es": "Escribir hallazgos sin número de nota, de modo que nadie puede comprobarlos después."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Every sentence in the summary points to at least one note number.",
+            "es": "Cada oración del resumen remite al menos a un número de nota."
+          },
+          {
+            "en": "The witness’s words appear exactly as in Note 3.",
+            "es": "Las palabras del testigo aparecen exactamente como en la nota 3."
+          },
+          {
+            "en": "The summary has separate parts for agreed, disputed and unknown.",
+            "es": "El resumen tiene partes separadas para lo que coincide, lo que está en disputa y lo que se desconoce."
+          },
+          {
+            "en": "No sentence states who was at fault.",
+            "es": "Ninguna oración dice quién fue responsable."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Add a timeline built only from sourced facts, and use the assistant as a critic that flags any sentence that goes beyond its source.",
+            "es": "Agregar una línea de tiempo armada solo con hechos con fuente, y usar al asistente como crítico que marque cualquier oración que vaya más allá de su fuente."
+          },
+          "steps": [
+            {
+              "en": "Build a timeline of dates and events, each with its note number.",
+              "es": "Arma una línea de tiempo de fechas y hechos, cada uno con su número de nota."
+            },
+            {
+              "en": "Paste your summary and the notes and ask the assistant to flag every sentence that says more than its source.",
+              "es": "Pega tu resumen y las notas y pídele al asistente que marque cada oración que dice más que su fuente."
+            },
+            {
+              "en": "Cut the summary to five lines for a supervisor without losing any contradiction.",
+              "es": "Reduce el resumen a cinco líneas para un/a supervisor/a sin perder ninguna contradicción."
+            }
+          ],
+          "prompt": {
+            "en": "Here are invented investigation notes, numbered: [notes]. Here is my findings summary: [summary]. For each sentence of my summary, give the note numbers that support it and say whether it states more than those notes say. Do not judge credibility or fault. List any contradiction in the notes that my summary leaves out.",
+            "es": "Estas son notas de investigación inventadas, numeradas: [notas]. Este es mi resumen de hallazgos: [resumen]. Para cada oración de mi resumen, indica los números de nota que la respaldan y si afirma más de lo que dicen esas notas. No juzgues credibilidad ni responsabilidad. Lista cualquier contradicción de las notas que mi resumen deja afuera."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "With an AI tool your company has approved and only the data its rules allow, run the “flag what goes beyond the source” check on one real summary before it goes to your supervisor.",
+            "es": "Con una herramienta de IA que tu compañía aprobó y solo con los datos que sus reglas permiten, aplica el control de «marcar lo que va más allá de la fuente» a un resumen real antes de que llegue a tu supervisor/a."
+          },
+          "simulated": {
+            "en": "Invent a second claim with four notes, including one witness who contradicts the other two, and write the summary and timeline.",
+            "es": "Inventa un segundo siniestro con cuatro notas, incluido un testigo que contradice a los otros dos, y escribe el resumen y la línea de tiempo."
+          }
+        },
+        "privacy": {
+          "en": "Statements, names and phone notes from real claims are personal data: practice only with invented notes and use approved tools for real files.",
+          "es": "Las declaraciones, los nombres y las notas de llamadas de siniestros reales son datos personales: practica solo con notas inventadas y usa herramientas aprobadas para los expedientes reales."
+        },
+        "starter_prompt": {
+          "en": "I work as an insurance claims adjuster and I'm practising with invented investigation notes. Turn the notes below into a findings summary.\nGroup the content under four headings: agreed, disputed, unexplained, unknown.\nAfter every sentence, give the note number or numbers it comes from.\nWhen you report what someone said, quote their exact words; do not reword them.\nDo not say who was at fault; only describe what each source says. Suggest next steps as evidence to request.\nEnd by telling me what you are least sure about.\n\n{material}",
+          "es": "Trabajo como liquidador/a de siniestros y estoy practicando con notas de investigación inventadas. Convierte las notas de abajo en un resumen de hallazgos.\nOrganiza el contenido en cuatro apartados: coincide, en disputa, sin explicar, se desconoce.\nDespués de cada oración, indica el número o los números de nota de donde sale.\nCuando informes lo que dijo alguien, cita sus palabras exactas; no las reformules.\nNo digas quién fue responsable; solo describe lo que dice cada fuente. Sugiere próximos pasos como pruebas a pedir.\nAl final, dime de qué estás menos seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "unsupported_conclusion",
+          "ai_answer": {
+            "en": "Findings summary — HM-3307\nAgreed: collision on March 2, about 17:40, at Elm Ave and 5th St; contact between the sedan's rear and the van's front (Notes 1, 2, 4, 6).\nDisputed: which vehicle moved. Carla Benn says the van hit her while she was stopped (Note 1); Omar Vélez says she reversed into him (Note 2). The witness, Tomás Reyes, confirms the insured driver was at fault (Note 3).\nUnexplained: front bumper damage on the sedan; Carla says it is from an earlier parking-lot scrape, with no document provided (Notes 4, 5).\nUnknown: no police report was filed and no dashcam footage is known (Note 7).\nSuggested next steps: ask Carla for proof of the earlier scrape; check for cameras near the corner.\nLeast sure: the witness's distance; Note 3 says “maybe 20 yards”.",
+            "es": "Resumen de hallazgos — HM-3307\nCoincide: choque el 2 de marzo, cerca de las 17:40, en Elm Ave y 5th St; contacto entre la parte trasera del sedán y el frente de la camioneta (notas 1, 2, 4, 6).\nEn disputa: qué vehículo se movió. Carla Benn dice que la camioneta la chocó mientras estaba detenida (nota 1); Omar Vélez dice que ella retrocedió y lo chocó (nota 2). El testigo, Tomás Reyes, confirma que la conductora asegurada fue la responsable (nota 3).\nSin explicar: daño en el parachoques delantero del sedán; Carla dice que es de un roce anterior en un estacionamiento, sin documento (notas 4, 5).\nSe desconoce: no se hizo denuncia policial y no se conoce ninguna grabación (nota 7).\nPróximos pasos sugeridos: pedir a Carla una prueba del roce anterior; buscar cámaras cerca de la esquina.\nDe lo que estoy menos seguro: la distancia del testigo; la nota 3 dice «a unos 20 metros»."
+          },
+          "question": {
+            "en": "Which line of the summary says more than its source?",
+            "es": "¿Qué línea del resumen dice más de lo que dice su fuente?"
+          },
+          "options": [
+            {
+              "en": "The witness line: Note 3 only says Tomás Reyes saw the white car move backwards, then the bang; it says nothing about fault.",
+              "es": "La del testigo: la nota 3 solo dice que Tomás Reyes vio al auto blanco moverse hacia atrás y después el golpe; no dice nada sobre la responsabilidad."
+            },
+            {
+              "en": "The unexplained line: the sedan's front damage is already explained by Carla in Note 5.",
+              "es": "La de lo que falta explicar: el daño delantero del sedán ya lo explica Carla en la nota 5."
+            },
+            {
+              "en": "The unknown line: Note 7 says a police report is pending, not that none was filed.",
+              "es": "La de lo que se desconoce: la nota 7 dice que la denuncia policial está en trámite, no que no se hizo."
+            }
+          ],
+          "correct": 0,
+          "feedback": {
+            "what": {
+              "en": "The AI wrote that Tomás Reyes “confirms the insured driver was at fault”. In Note 3 he only says he saw the white car move backwards, then the bang.",
+              "es": "La IA escribió que Tomás Reyes «confirma que la conductora asegurada fue la responsable». En la nota 3 él solo dice que vio al auto blanco moverse hacia atrás y después el golpe."
+            },
+            "why": {
+              "en": "A findings summary feeds the liability decision; if it puts a conclusion in a witness's mouth, whoever decides starts from something nobody said.",
+              "es": "Un resumen de hallazgos alimenta la decisión sobre la responsabilidad; si pone una conclusión en boca de un testigo, quien decide parte de algo que nadie dijo."
+            },
+            "check": {
+              "en": "Read Note 3 and compare it with the AI's sentence, looking for any word about fault or blame in what Tomás actually said.",
+              "es": "Lee la nota 3 y compárala con la oración de la IA, buscando alguna palabra sobre culpa o responsabilidad en lo que Tomás dijo de verdad."
+            },
+            "fix": {
+              "en": "Replace the sentence with his exact words from Note 3 and ask the AI to quote witnesses verbatim, without interpreting them.",
+              "es": "Reemplaza la oración por sus palabras exactas de la nota 3 y pide a la IA que cite a los testigos textualmente, sin interpretarlos."
+            },
+            "lesson": {
+              "en": "Check that each line of a summary says no more than its source said.",
+              "es": "Comprueba que cada línea de un resumen no diga más de lo que dijo su fuente."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "The witness, Tomás Reyes, confirms the insured driver was at fault (Note 3).",
+              "es": "El testigo, Tomás Reyes, confirma que la conductora asegurada fue la responsable (nota 3)."
+            },
+            "material": {
+              "en": "I saw the white car move backwards, then the bang.",
+              "es": "Vi que el auto blanco se movió hacia atrás y después el golpe."
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "claims-adjuster:t3",
+      "statement": {
+        "en": "Pay and process claims within designated authority level.",
+        "es": "Pagar y procesar reclamaciones dentro del nivel de autorización asignado."
+      },
+      "onet_task_id": "21426",
+      "onet_importance": 4.75,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "data",
+      "mode_note": {
+        "en": "AI can help set up payment calculations and flag amounts above your authority, but a wrong formula means a wrong payment. Recalculate every amount yourself and stay within your authority limits.",
+        "es": "La IA puede ayudar a armar los cálculos de pago y marcar los montos que superan tu autorización, pero una fórmula mal hecha es un pago mal hecho. Recalcula tú cada monto y respeta tus límites de autorización."
+      },
+      "high_impact": true,
+      "exercise": {
+        "goal": {
+          "en": "Use AI to organize or check records faster, while you verify every number.",
+          "es": "Usar IA para ordenar o revisar registros más rápido, mientras tú verificas cada cifra."
+        },
+        "minutes": 25,
+        "input": {
+          "en": "6 invented claims with columns Claim, Approved loss, Deductible, Policy limit and Amount to pay; one amount to pay ignores the deductible, one is above the policy limit, and one is USD 7,800 when your invented authority level is USD 5,000.",
+          "es": "6 siniestros inventados con las columnas Siniestro, Pérdida aprobada, Franquicia, Límite de la póliza y Monto a pagar; un monto a pagar no descuenta la franquicia, otro supera el límite de la póliza y otro es de USD 7.800 cuando tu nivel de autorización inventado es de USD 5.000."
+        },
+        "steps": [
+          {
+            "en": "Build the small invented table: 6 invented claims with columns Claim, Approved loss, Deductible, Policy limit and Amount to pay; one amount to pay ignores the deductible, one is above the policy limit, and one is USD 7,800 when your invented authority level is USD 5,000.",
+            "es": "Arma la tabla pequeña inventada: 6 siniestros inventados con las columnas Siniestro, Pérdida aprobada, Franquicia, Límite de la póliza y Monto a pagar; un monto a pagar no descuenta la franquicia, otro supera el límite de la póliza y otro es de USD 7.800 cuando tu nivel de autorización inventado es de USD 5.000."
+          },
+          {
+            "en": "Ask the assistant to do the calculation or check the task needs, showing its working line by line.",
+            "es": "Pídele al asistente que haga el cálculo o el control que necesita la tarea, mostrando el cálculo línea por línea."
+          },
+          {
+            "en": "Redo at least three key figures yourself and mark every figure where the AI was wrong.",
+            "es": "Rehaz tú al menos tres cifras clave y marca cada cifra en la que la IA se equivocó."
+          },
+          {
+            "en": "Ask which rows it was least sure about, and what could go wrong with this method (empty cells, duplicates, different formats).",
+            "es": "Pregúntale de qué filas estaba menos seguro y qué podría salir mal con este método (celdas vacías, duplicados, formatos distintos)."
+          }
+        ],
+        "output": {
+          "en": "The result with the figures you rechecked by hand and a note of what the AI got wrong.",
+          "es": "El resultado con las cifras que comprobaste a mano y una nota de lo que la IA hizo mal."
+        },
+        "review": {
+          "en": "Recalculate at least three results yourself. If one doesn't match, the method isn't ready.",
+          "es": "Recalcula tú al menos tres resultados. Si uno no coincide, el método no está listo."
+        },
+        "success": {
+          "en": "Your hand checks match and you can explain to a colleague how you checked the AI’s figures.",
+          "es": "Tus controles a mano coinciden y puedes explicarle a un/a colega cómo comprobaste las cifras de la IA."
+        },
+        "mobile": {
+          "en": "On a phone, paste the table straight into the chat: you don’t need a spreadsheet app. Check the figures with the phone’s calculator.",
+          "es": "En el celular, pega la tabla directamente en el chat: no necesitas una app de hojas de cálculo. Comprueba las cifras con la calculadora del teléfono."
+        },
+        "prompt": {
+          "en": "My role: insurance claims adjuster or examiner. Using only this invented table:\n[paste the practice material]\nI need to [what the task asks: for example a total by month / find the differences / flag values over X].\nDo it and show your working line by line so I can check each figure. Then tell me which rows you were least sure about, and why.",
+          "es": "Trabajo como liquidador/a o tramitador/a de siniestros de seguros. Usando solo esta tabla inventada:\n[pega el material de práctica]\nNecesito [lo que pide la tarea: por ejemplo un total por mes / encontrar las diferencias / marcar valores mayores a X].\nHazlo y muestra tu cálculo línea por línea para que pueda comprobar cada cifra. Después dime de qué filas estabas menos seguro y por qué."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Use AI to set up a payment check, then recalculate every amount yourself and flag anything outside your authority.",
+          "es": "Usar IA para armar un control de pagos, y después recalcular tú cada monto y marcar lo que supera tu autorización."
+        },
+        "skills": [
+          "digital",
+          "verify"
+        ],
+        "prerequisites": [
+          "privacy",
+          "verify",
+          "policy"
+        ],
+        "assist": {
+          "en": "An AI assistant can suggest spreadsheet formulas that compute each amount and flag rows above a threshold, and explain each formula in plain words.",
+          "es": "Un asistente de IA puede sugerir fórmulas de hoja de cálculo que calculen cada monto y marquen las filas que superan un umbral, y explicar cada fórmula con palabras simples."
+        },
+        "human_responsibility": {
+          "en": "You recalculate every amount, never approve above your authority level, and route exceptions as your company’s procedures say. Real payment rules come from your company’s guidelines and authorized sources, and real claim data never goes into a tool your company hasn’t approved.",
+          "es": "Tú recalculas cada monto, nunca apruebas por encima de tu nivel de autorización y derivas las excepciones como dicen los procedimientos de tu compañía. Las reglas reales de pago salen de las pautas de tu compañía y de fuentes autorizadas, y los datos reales de siniestros nunca van a una herramienta que tu compañía no aprobó."
+        },
+        "practice_data": {
+          "en": "Invented practice rule (not a real insurance rule): amount to pay = approved loss − deductible; if the result is above the policy limit, pay the policy limit.\nInvented authority level: you may approve up to USD 5,000; anything above goes to your supervisor.\nClaim | Approved loss | Deductible | Policy limit | Amount to pay (as entered)\nHM-5001 | 2,400 | 500 | 10,000 | 1,900\nHM-5002 | 3,150 | 1,000 | 10,000 | 3,150\nHM-5003 | 6,000 | 500 | 4,000 | 5,500\nHM-5004 | 8,300 | 500 | 15,000 | 7,800\nHM-5005 | 950 | 250 | 5,000 | 700\nHM-5006 | 4,600 | 500 | 20,000 | 4,100",
+          "es": "Regla de práctica inventada (no es una regla real de seguros): monto a pagar = pérdida aprobada − franquicia; si el resultado supera el límite de la póliza, se paga el límite.\nNivel de autorización inventado: puedes aprobar hasta USD 5.000; lo que supere ese monto va a tu supervisor/a.\nSiniestro | Pérdida aprobada | Franquicia | Límite de la póliza | Monto a pagar (cargado)\nHM-5001 | 2.400 | 500 | 10.000 | 1.900\nHM-5002 | 3.150 | 1.000 | 10.000 | 3.150\nHM-5003 | 6.000 | 500 | 4.000 | 5.500\nHM-5004 | 8.300 | 500 | 15.000 | 7.800\nHM-5005 | 950 | 250 | 5.000 | 700\nHM-5006 | 4.600 | 500 | 20.000 | 4.100"
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example), applying the invented practice rule:\nHM-5001, HM-5005, HM-5006: entered amounts match.\nHM-5002: deductible not subtracted → should be 2,150, not 3,150.\nHM-5003: 6,000 − 500 = 5,500, above the 4,000 limit → should be 4,000.\nHM-5004: 7,800 is correct by the rule, but it is above your 5,000 authority → route to your supervisor; you don’t approve it.\nWhat checking caught: the AI’s formula applied the limit before the deductible and gave HM-5003 = 3,500. Recalculating by hand in the rule’s order showed the right figure is 4,000.",
+          "es": "Ejemplo (ejemplo de FUTURO), aplicando la regla de práctica inventada:\nHM-5001, HM-5005, HM-5006: los montos cargados coinciden.\nHM-5002: no se descontó la franquicia → debería ser 2.150, no 3.150.\nHM-5003: 6.000 − 500 = 5.500, supera el límite de 4.000 → debería ser 4.000.\nHM-5004: 7.800 es correcto según la regla, pero supera tu autorización de 5.000 → se deriva a tu supervisor/a; no lo apruebas tú.\nQué detectó la revisión: la fórmula de la IA aplicaba el límite antes de la franquicia y daba HM-5003 = 3.500. Recalcular a mano en el orden de la regla mostró que la cifra correcta es 4.000."
+        },
+        "common_mistakes": [
+          {
+            "en": "Trusting a formula because it gives the right answer on the first two rows.",
+            "es": "Confiar en una fórmula porque da bien en las dos primeras filas."
+          },
+          {
+            "en": "Applying steps in a different order from the rule (limit first, deductible second).",
+            "es": "Aplicar los pasos en otro orden que el de la regla (primero el límite, después la franquicia)."
+          },
+          {
+            "en": "Fixing an amount that is correct but above your authority, instead of routing it.",
+            "es": "Corregir un monto que está bien pero supera tu autorización, en lugar de derivarlo."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "You recalculated all six rows by hand or with your own formula.",
+            "es": "Recalculaste las seis filas a mano o con tu propia fórmula."
+          },
+          {
+            "en": "Each correction shows the arithmetic behind it.",
+            "es": "Cada corrección muestra la cuenta que la respalda."
+          },
+          {
+            "en": "Every amount above 5,000 is marked “route to supervisor”, whether or not it is correct.",
+            "es": "Cada monto superior a 5.000 está marcado «derivar a supervisor/a», esté bien o no."
+          },
+          {
+            "en": "The original table is untouched; corrections live in a new column.",
+            "es": "La tabla original queda intacta; las correcciones van en una columna nueva."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Build a checking sheet that flags three kinds of problem on its own, and prove it fails safely on rows designed to trick it.",
+            "es": "Armar una hoja de control que marque sola tres tipos de problema, y demostrar que falla de forma segura con filas pensadas para engañarla."
+          },
+          "steps": [
+            {
+              "en": "Ask for formulas that compute the expected amount, compare it with the entered amount and flag anything above 5,000.",
+              "es": "Pide fórmulas que calculen el monto esperado, lo comparen con el cargado y marquen lo que supere 5.000."
+            },
+            {
+              "en": "Add three invented tricky rows: a deductible larger than the loss, a blank limit, and an amount of exactly 5,000.",
+              "es": "Agrega tres filas inventadas difíciles: una franquicia mayor que la pérdida, un límite vacío y un monto de exactamente 5.000."
+            },
+            {
+              "en": "Write down what the sheet should do on each tricky row before you look, then compare.",
+              "es": "Anota qué debería hacer la hoja con cada fila difícil antes de mirar, y después compara."
+            }
+          ],
+          "prompt": {
+            "en": "I have an invented table with columns [columns] in [spreadsheet app]. Invented rule: [rule, in order]. Authority limit: [amount]. Give me formulas that (1) compute the expected amount following the rule in that exact order, (2) flag rows where it differs from the entered amount, (3) flag rows above the limit. Explain each formula and list inputs that would break it. Do not change the data.",
+            "es": "Tengo una tabla inventada con las columnas [columnas] en [aplicación de hojas de cálculo]. Regla inventada: [regla, en orden]. Límite de autorización: [monto]. Dame fórmulas que (1) calculen el monto esperado siguiendo la regla en ese orden exacto, (2) marquen las filas donde difiere del monto cargado, (3) marquen las filas que superan el límite. Explica cada fórmula y lista los datos que la harían fallar. No cambies los datos."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "If your company approves it, use your checking sheet on a copy of one real payment batch, with only the data its rules allow; nothing is paid on the sheet’s word alone.",
+            "es": "Si tu compañía lo aprueba, usa tu hoja de control con una copia de un lote real de pagos, solo con los datos que sus reglas permiten; nada se paga solo porque lo diga la hoja."
+          },
+          "simulated": {
+            "en": "Invent ten new rows with your own typical errors and a different invented rule (for example, a deductible per item) and run the sheet on them.",
+            "es": "Inventa diez filas nuevas con los errores que sueles ver y una regla inventada distinta (por ejemplo, una franquicia por artículo) y usa la hoja con ellas."
+          }
+        },
+        "privacy": {
+          "en": "Real claim numbers, amounts and bank details are confidential: never paste them into an AI tool your company hasn’t approved.",
+          "es": "Los números de siniestro, montos y datos bancarios reales son confidenciales: nunca los pegues en una herramienta de IA que tu compañía no aprobó."
+        },
+        "starter_prompt": {
+          "en": "I work as an insurance claims adjuster and I'm practising with an invented payment table and an invented practice rule. Act as a careful second checker.\nFor each of the six claims, apply the rule exactly as written, step by step, and show the arithmetic.\nSay whether the amount entered matches your result; put any difference in a separate column and leave the original table as it is.\nMark every amount above my 5,000 authority as “route to supervisor”. Do not approve anything.\nEnd by telling me what you are least sure about.\n\n{material}",
+          "es": "Trabajo como liquidador/a de siniestros y estoy practicando con una tabla de pagos inventada y una regla de práctica inventada. Actúa como un segundo control cuidadoso.\nPara cada uno de los seis siniestros, aplica la regla exactamente como está escrita, paso a paso, y muestra la cuenta.\nIndica si el monto cargado coincide con tu resultado; pon cualquier diferencia en una columna aparte y deja la tabla original como está.\nMarca cada monto superior a mi autorización de 5.000 como «derivar a supervisor/a». No apruebes nada.\nAl final, dime de qué estás menos seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 3,
+          "error_type": "calculation",
+          "ai_answer": {
+            "en": "Check against the practice rule (approved loss − deductible, capped at the policy limit):\nHM-5001: 2,400 − 500 = 1,900. Entered 1,900 → matches.\nHM-5002: 3,150 − 1,000 = 2,150. Entered 3,150 → difference; the deductible was not subtracted. Correct amount: 2,150.\nHM-5003: the approved loss of 6,000 is above the 4,000 limit, so cap it at 4,000; then 4,000 − 500 = 3,500. Entered 5,500 → difference. Correct amount: 3,500.\nHM-5004: 8,300 − 500 = 7,800. Entered 7,800 → matches, but it is above your 5,000 authority: route to supervisor.\nHM-5005: 950 − 250 = 700. Entered 700 → matches.\nHM-5006: 4,600 − 500 = 4,100. Entered 4,100 → matches.\nThe original table is unchanged; corrections go in a separate column.\nLeast sure: HM-5002's deductible of 1,000 is higher than the others; I used it as given.",
+            "es": "Control con la regla de práctica (pérdida aprobada − franquicia, con tope en el límite de la póliza):\nHM-5001: 2.400 − 500 = 1.900. Cargado 1.900 → coincide.\nHM-5002: 3.150 − 1.000 = 2.150. Cargado 3.150 → diferencia; no se restó la franquicia. Monto correcto: 2.150.\nHM-5003: la pérdida aprobada de 6.000 supera el límite de 4.000, así que se lleva a 4.000; luego 4.000 − 500 = 3.500. Cargado 5.500 → diferencia. Monto correcto: 3.500.\nHM-5004: 8.300 − 500 = 7.800. Cargado 7.800 → coincide, pero supera tu autorización de 5.000: derivar a supervisor/a.\nHM-5005: 950 − 250 = 700. Cargado 700 → coincide.\nHM-5006: 4.600 − 500 = 4.100. Cargado 4.100 → coincide.\nLa tabla original queda sin cambios; las correcciones van en una columna aparte.\nDe lo que estoy menos seguro: la franquicia de 1.000 de HM-5002 es más alta que las demás; la usé tal como está."
+          },
+          "question": {
+            "en": "Which result in the AI's check is wrong?",
+            "es": "¿Qué resultado del control de la IA está mal?"
+          },
+          "options": [
+            {
+              "en": "HM-5004 should not go to the supervisor, because 7,800 is the correct amount.",
+              "es": "HM-5004 no debería ir a supervisor/a, porque 7.800 es el monto correcto."
+            },
+            {
+              "en": "HM-5002 is right as entered: 3,150 is the approved loss.",
+              "es": "HM-5002 está bien como se cargó: 3.150 es la pérdida aprobada."
+            },
+            {
+              "en": "HM-5003 should be 4,000: 6,000 − 500 = 5,500, which is above the 4,000 limit, so the limit is paid.",
+              "es": "HM-5003 debería ser 4.000: 6.000 − 500 = 5.500, que supera el límite de 4.000, así que se paga el límite."
+            }
+          ],
+          "correct": 2,
+          "feedback": {
+            "what": {
+              "en": "For HM-5003 the AI applied the 4,000 limit before the deductible and got 3,500. In the rule's order, 6,000 − 500 = 5,500, which is above the limit, so the amount to pay is 4,000.",
+              "es": "En HM-5003 la IA aplicó el límite de 4.000 antes que la franquicia y obtuvo 3.500. En el orden de la regla, 6.000 − 500 = 5.500, que supera el límite, así que el monto a pagar es 4.000."
+            },
+            "why": {
+              "en": "Applying the steps in the wrong order underpays this claim by 500, and the same formula would repeat the error on every claim where the loss exceeds the limit.",
+              "es": "Aplicar los pasos en otro orden paga 500 de menos en este siniestro, y la misma fórmula repetiría el error en cada siniestro donde la pérdida supere el límite."
+            },
+            "check": {
+              "en": "Redo HM-5003 by hand following the rule as written: subtract the deductible first, then compare the result with the policy limit.",
+              "es": "Rehaz HM-5003 a mano siguiendo la regla tal como está escrita: primero resta la franquicia y después compara el resultado con el límite de la póliza."
+            },
+            "fix": {
+              "en": "Put 4,000 for HM-5003 in your corrections column, and ask the AI to restate the rule's steps in order before applying them to every row.",
+              "es": "Pon 4.000 para HM-5003 en tu columna de correcciones y pide a la IA que repita los pasos de la regla en orden antes de aplicarlos a cada fila."
+            },
+            "lesson": {
+              "en": "Recalculate by hand every row where a cap or limit comes into play.",
+              "es": "Recalcula a mano cada fila donde entra en juego un tope o un límite."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "cap it at 4,000; then 4,000 − 500 = 3,500",
+              "es": "se lleva a 4.000; luego 4.000 − 500 = 3.500"
+            },
+            "material": {
+              "en": "amount to pay = approved loss − deductible; if the result is above the policy limit, pay the policy limit",
+              "es": "monto a pagar = pérdida aprobada − franquicia; si el resultado supera el límite de la póliza, se paga el límite"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "claims-adjuster:t4",
+      "statement": {
+        "en": "Investigate, evaluate, and settle claims, applying technical knowledge and human relations skills to effect fair and prompt disposal of cases and to contribute to a reduced loss ratio.",
+        "es": "Investigar, evaluar y liquidar reclamaciones aplicando conocimientos técnicos y habilidades interpersonales, para resolver los casos de forma justa y rápida y contribuir a reducir el índice de siniestralidad."
+      },
+      "onet_task_id": "21423",
+      "onet_importance": 4.74,
+      "source_id": "onet-31-tasks",
+      "mode": "presence",
+      "archetype": "people",
+      "mode_note": {
+        "en": "Settling a claim depends on judgment and a fair, respectful conversation with a real person. AI can help you prepare and rehearse; the evaluation and the offer stay with you and your company's rules.",
+        "es": "Liquidar un siniestro depende del criterio y de una conversación justa y respetuosa con una persona real. La IA puede ayudarte a prepararla y ensayarla; la evaluación y la oferta quedan en tus manos y en las reglas de tu compañía."
+      },
+      "high_impact": true,
+      "exercise": {
+        "goal": {
+          "en": "Prepare for a conversation that only you can have, using AI to rehearse and anticipate.",
+          "es": "Prepararte para una conversación que solo tú puedes tener, usando la IA para ensayar y anticipar."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "Rafael, an invented policyholder, lost part of his garage roof in a storm. The invented adjuster's estimate supports USD 6,200; he has a contractor quote for USD 9,500 and says he will see a lawyer if the offer is lower.",
+          "es": "Rafael, un asegurado inventado, perdió parte del techo de su garaje en una tormenta. La tasación inventada respalda USD 6.200; él tiene un presupuesto de un contratista por USD 9.500 y dice que va a consultar a un abogado si la oferta es menor."
+        },
+        "steps": [
+          {
+            "en": "Read the invented situation: Rafael, an invented policyholder, lost part of his garage roof in a storm. The invented adjuster's estimate supports USD 6,200; he has a contractor quote for USD 9,500 and says he will see a lawyer if the offer is lower.",
+            "es": "Lee la situación inventada: Rafael, un asegurado inventado, perdió parte del techo de su garaje en una tormenta. La tasación inventada respalda USD 6.200; él tiene un presupuesto de un contratista por USD 9.500 y dice que va a consultar a un abogado si la oferta es menor."
+          },
+          {
+            "en": "Write what you want the other person to understand or agree to, and what you will not concede.",
+            "es": "Escribe qué quieres que la otra persona entienda o acepte, y en qué no vas a ceder."
+          },
+          {
+            "en": "Ask the assistant to play the other person, with realistic objections, for five exchanges.",
+            "es": "Pídele al asistente que haga de la otra persona, con objeciones realistas, durante cinco intercambios."
+          },
+          {
+            "en": "Write the two sentences that worked best and the objection you weren't ready for.",
+            "es": "Escribe las dos frases que mejor funcionaron y la objeción para la que no estabas preparado/a."
+          }
+        ],
+        "output": {
+          "en": "A one-page preparation note: goal, limits, two key sentences, one hard objection and your answer.",
+          "es": "Una nota de preparación de una página: objetivo, límites, dos frases clave, una objeción difícil y tu respuesta."
+        },
+        "review": {
+          "en": "The real conversation is yours: listen to the actual person, not the rehearsal.",
+          "es": "La conversación real es tuya: escucha a la persona real, no al ensayo."
+        },
+        "success": {
+          "en": "You feel better prepared and have an answer for the hardest objection.",
+          "es": "Te sientes mejor preparado/a y tienes una respuesta para la objeción más difícil."
+        },
+        "mobile": {
+          "en": "Use the voice mode of the assistant's app to rehearse out loud.",
+          "es": "Usa el modo de voz de la app del asistente para ensayar en voz alta."
+        },
+        "prompt": {
+          "en": "Help me rehearse. My role: insurance claims adjuster or examiner. Invented situation: [paste the practice material].\nYou play [the other person], with realistic objections. After five exchanges, stop and tell me: what worked, what sounded defensive, and one objection I haven't answered well.",
+          "es": "Ayúdame a ensayar. Trabajo como liquidador/a o tramitador/a de siniestros de seguros. Situación inventada: [pégala].\nTú haces de [la otra persona], con objeciones realistas. Después de cinco intercambios, para y dime: qué funcionó, qué sonó a la defensiva y una objeción que no respondí bien."
+        }
+      }
+    },
+    {
+      "id": "claims-adjuster:t5",
+      "statement": {
+        "en": "Verify and analyze data used in settling claims to ensure that claims are valid and that settlements are made according to company practices and procedures.",
+        "es": "Verificar y analizar los datos utilizados para liquidar reclamaciones, para asegurar que sean válidas y que las liquidaciones se hagan según las prácticas y los procedimientos de la compañía."
+      },
+      "onet_task_id": "21428",
+      "onet_importance": 4.68,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "review",
+      "mode_note": {
+        "en": "AI can scan a settlement file for inconsistencies, but it can also raise false alarms or miss real ones. Each issue has to be confirmed in the documents before it affects a settlement.",
+        "es": "La IA puede revisar un expediente de liquidación en busca de inconsistencias, pero también puede dar falsas alarmas o pasar por alto problemas reales. Cada problema se confirma en los documentos antes de que afecte una liquidación."
+      },
+      "high_impact": true,
+      "exercise": {
+        "goal": {
+          "en": "Use AI as a second pair of eyes on a check you already do, without handing it the decision.",
+          "es": "Usar la IA como un segundo par de ojos en un control que ya haces, sin darle la decisión."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "An invented settlement file for claim HM-4410: the repair invoice lists 4 replaced windows while the inspection report says 3, one invoice line appears twice, and the payment date is earlier than the inspection date.",
+          "es": "Un expediente de liquidación inventado del siniestro HM-4410: la factura de reparación incluye 4 ventanas cambiadas mientras el informe de inspección dice 3, una línea de la factura aparece dos veces y la fecha de pago es anterior a la de la inspección."
+        },
+        "steps": [
+          {
+            "en": "Look at the invented document: An invented settlement file for claim HM-4410: the repair invoice lists 4 replaced windows while the inspection report says 3, one invoice line appears twice, and the payment date is earlier than the inspection date.",
+            "es": "Mira el documento inventado: Un expediente de liquidación inventado del siniestro HM-4410: la factura de reparación incluye 4 ventanas cambiadas mientras el informe de inspección dice 3, una línea de la factura aparece dos veces y la fecha de pago es anterior a la de la inspección."
+          },
+          {
+            "en": "Do your usual check first and list the problems you find.",
+            "es": "Haz primero tu control habitual y lista los problemas que encuentras."
+          },
+          {
+            "en": "Give the assistant the document and your checklist, and ask it to find problems with the exact line of each.",
+            "es": "Dale al asistente el documento y tu lista de control, y pídele que encuentre problemas indicando la línea exacta de cada uno."
+          },
+          {
+            "en": "Compare: which problems did it find that you missed, and which did it invent?",
+            "es": "Compara: ¿qué problemas encontró que se te pasaron, y cuáles inventó?"
+          }
+        ],
+        "output": {
+          "en": "A merged list of real problems, and a note of the AI's false alarms.",
+          "es": "Una lista unificada de problemas reales, y una nota de las falsas alarmas de la IA."
+        },
+        "review": {
+          "en": "Only problems you can point to in the document count. The approval decision is yours.",
+          "es": "Solo cuentan los problemas que puedes señalar en el documento. La decisión de aprobar es tuya."
+        },
+        "success": {
+          "en": "You know whether the AI helps this check (finds real issues) or only adds noise.",
+          "es": "Sabes si la IA ayuda en este control (encuentra problemas reales) o solo agrega ruido."
+        },
+        "mobile": {
+          "en": "Paste a short section only; do the full review on a computer.",
+          "es": "Pega solo una sección corta; haz la revisión completa en la computadora."
+        },
+        "prompt": {
+          "en": "Act as a careful second reviewer for someone whose role is: insurance claims adjuster or examiner.\nChecklist: [paste your checklist].\nInvented document: [paste the practice material].\nList every possible problem with the exact line and which checklist item it breaks. If you are not sure, say \"uncertain\". Do not rewrite the document.",
+          "es": "Actúa como segundo revisor cuidadoso para una persona que trabaja como liquidador/a o tramitador/a de siniestros de seguros.\nLista de control: [pega tu lista].\nDocumento inventado: [pega el material de práctica].\nLista cada posible problema con la línea exacta y qué punto de la lista incumple. Si no estás seguro, di «dudoso». No reescribas el documento."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Cross-check a settlement file document by document and log each inconsistency with its evidence, separating real issues from false alarms.",
+          "es": "Cruzar un expediente de liquidación documento por documento y registrar cada inconsistencia con su prueba, separando los problemas reales de las falsas alarmas."
+        },
+        "skills": [
+          "verify",
+          "procedure"
+        ],
+        "prerequisites": [
+          "privacy",
+          "verify"
+        ],
+        "assist": {
+          "en": "An AI assistant can compare the invoice, the inspection report and the payment record line by line and list every mismatch it finds.",
+          "es": "Un asistente de IA puede comparar la factura, el informe de inspección y el registro de pago línea por línea y listar cada diferencia que encuentre."
+        },
+        "human_responsibility": {
+          "en": "You confirm each issue in the documents, discard false alarms and decide what happens next under your company’s procedures and the applicable rules. Real file data never goes into a tool your company hasn’t approved.",
+          "es": "Tú confirmas cada problema en los documentos, descartas las falsas alarmas y decides qué sigue según los procedimientos de tu compañía y las normas aplicables. Los datos reales de expedientes nunca van a una herramienta que tu compañía no aprobó."
+        },
+        "practice_data": {
+          "en": "Settlement file, claim HM-4410 (invented). Storm damage to windows.\nInspection report, inspector Priya Nand, May 12: damaged windows — kitchen (north), living room (east), living room (west). Total: 3.\nInvoice INV-882, Clearview Glass (invented), May 20:\nLine 1 — New window, kitchen north — USD 420\nLine 2 — New window, living room east — USD 380\nLine 3 — New window, living room west — USD 380\nLine 4 — New window, bedroom — USD 410\nLine 5 — Labor, window installation — USD 320\nLine 6 — Labor, window installation — USD 320\nInvoice total: USD 2,230.\nPayment record: approved May 9, paid USD 2,230.",
+          "es": "Expediente de liquidación, siniestro HM-4410 (inventado). Daños por tormenta en ventanas.\nInforme de inspección, inspectora Priya Nand, 12 de mayo: ventanas dañadas — cocina (norte), sala (este), sala (oeste). Total: 3.\nFactura INV-882, Clearview Glass (inventada), 20 de mayo:\nLínea 1 — Ventana nueva, cocina norte — USD 420\nLínea 2 — Ventana nueva, sala este — USD 380\nLínea 3 — Ventana nueva, sala oeste — USD 380\nLínea 4 — Ventana nueva, dormitorio — USD 410\nLínea 5 — Mano de obra, colocación de ventanas — USD 320\nLínea 6 — Mano de obra, colocación de ventanas — USD 320\nTotal de la factura: USD 2.230.\nRegistro de pago: aprobado el 9 de mayo, pagado USD 2.230."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example) — issues log, HM-4410:\n1. Invoice line 4 (bedroom window) is not in the inspection report, which lists 3 windows. Evidence: report of May 12, invoice line 4. Question for the contractor and the inspector.\n2. Lines 5 and 6 are identical labor charges. Evidence: invoice lines 5–6. Question for the contractor.\n3. Payment approved May 9, before the May 12 inspection. Evidence: payment record, report date. Question for the payments team.\nNo amounts are changed in this log.\nWhat checking caught: the AI also flagged lines 2 and 3 as a duplicate. The inspection lists two living-room windows (east and west), so that alarm was discarded.",
+          "es": "Ejemplo (ejemplo de FUTURO) — registro de problemas, HM-4410:\n1. La línea 4 (ventana del dormitorio) no está en la inspección, que lista 3 ventanas. Prueba: informe del 12 de mayo, línea 4. Consulta al contratista y a la inspectora.\n2. Las líneas 5 y 6 son cargos de mano de obra idénticos. Prueba: líneas 5 y 6. Consulta al contratista.\n3. Pago aprobado el 9 de mayo, antes de la inspección del 12. Prueba: registro de pago y fecha del informe. Consulta a pagos.\nEl registro no cambia ningún monto.\nQué detectó la revisión: la IA también marcó las líneas 2 y 3 como duplicadas. La inspección lista dos ventanas de la sala (este y oeste): falsa alarma, descartada."
+        },
+        "common_mistakes": [
+          {
+            "en": "Treating every AI flag as a real problem without opening the document behind it.",
+            "es": "Tratar cada alerta de la IA como un problema real sin abrir el documento que la respalda."
+          },
+          {
+            "en": "Assuming bad intent: a duplicate line or a wrong date may be a typing error.",
+            "es": "Suponer mala intención: una línea duplicada o una fecha equivocada pueden ser un error de tipeo."
+          },
+          {
+            "en": "Adjusting the settlement amount in the log instead of raising a question.",
+            "es": "Ajustar el monto de la liquidación en el registro en lugar de plantear una consulta."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Each issue in your log names the documents and lines that prove it.",
+            "es": "Cada problema de tu registro nombra los documentos y las líneas que lo prueban."
+          },
+          {
+            "en": "You found the three real issues and wrote down at least one false alarm you discarded.",
+            "es": "Encontraste los tres problemas reales y anotaste al menos una falsa alarma que descartaste."
+          },
+          {
+            "en": "Each issue ends in a neutral question addressed to a specific person or team.",
+            "es": "Cada problema termina en una consulta neutral dirigida a una persona o un equipo concreto."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Write a reusable cross-check that compares any invoice with any inspection report, and measure how many false alarms it raises.",
+            "es": "Escribir un control cruzado reutilizable que compare cualquier factura con cualquier informe de inspección, y medir cuántas falsas alarmas da."
+          },
+          "steps": [
+            {
+              "en": "Write one instruction that asks for mismatches with evidence and a confidence note for each one.",
+              "es": "Escribe una sola instrucción que pida diferencias con su prueba y una nota de confianza para cada una."
+            },
+            {
+              "en": "Run it on HM-4410 and on a second invented file you build with no errors at all.",
+              "es": "Úsala con el HM-4410 y con un segundo expediente inventado que armes sin ningún error."
+            },
+            {
+              "en": "Count real issues found, issues missed and false alarms in each run, and adjust the instruction.",
+              "es": "Cuenta los problemas reales encontrados, los que se escaparon y las falsas alarmas en cada uso, y ajusta la instrucción."
+            }
+          ],
+          "prompt": {
+            "en": "Compare these invented documents for claim [claim number]: inspection report [text], invoice [lines], payment record [text]. List every mismatch as: what differs | where (document and line) | evidence | possible innocent explanation | question to ask. Mark how sure you are. Do not suggest changes to any amount.",
+            "es": "Compara estos documentos inventados del siniestro [número de siniestro]: informe de inspección [texto], factura [líneas], registro de pago [texto]. Lista cada diferencia así: qué difiere | dónde (documento y línea) | prueba | posible explicación sin mala intención | consulta a hacer. Indica qué tan seguro estás. No sugieras cambios en ningún monto."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "With an AI tool your company has approved and only the data its rules allow, run your cross-check on one closed real file and compare its findings with what the file review found.",
+            "es": "Con una herramienta de IA que tu compañía aprobó y solo con los datos que sus reglas permiten, usa tu control cruzado con un expediente real ya cerrado y compara lo que encuentra con lo que encontró la revisión del expediente."
+          },
+          "simulated": {
+            "en": "Invent a second settlement file (for example, a roof repair) with two hidden issues and one detail that looks wrong but isn’t, and log it.",
+            "es": "Inventa un segundo expediente (por ejemplo, la reparación de un techo) con dos problemas escondidos y un detalle que parece un error pero no lo es, y regístralo."
+          }
+        },
+        "privacy": {
+          "en": "Invoices, inspection reports and payment records from real claims stay inside approved tools; practice only with invented files.",
+          "es": "Las facturas, los informes de inspección y los registros de pago de siniestros reales se quedan en herramientas aprobadas; practica solo con expedientes inventados."
+        },
+        "starter_prompt": {
+          "en": "I work as an insurance claims adjuster and I'm practising with an invented settlement file. Cross-check the documents below against each other: inspection report, invoice and payment record.\nList each inconsistency you find, naming the document and the line or date that shows it.\nAlso add up the invoice lines and compare the sum with the invoice total.\nWrite each issue as a neutral question for a specific person or team; do not assume bad intent and do not change any amount.\nEnd by telling me which flags you are least sure about.\n\n{material}",
+          "es": "Trabajo como liquidador/a de siniestros y estoy practicando con un expediente de liquidación inventado. Cruza entre sí los documentos de abajo: informe de inspección, factura y registro de pago.\nLista cada inconsistencia que encuentres, indicando el documento y la línea o la fecha que la muestra.\nSuma también las líneas de la factura y compara el resultado con el total.\nEscribe cada problema como una consulta neutral para una persona o un equipo concreto; no supongas mala intención y no cambies ningún monto.\nAl final, dime de qué alertas estás menos seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "misinterpretation",
+          "ai_answer": {
+            "en": "Issues log — HM-4410\nInvoice check: lines 1–6 add up to USD 2,230, matching the invoice total.\n1. Line 4 (bedroom window, USD 410) is not in the May 12 inspection report, which lists 3 windows. Question for the contractor and the inspector: was a bedroom window damaged?\n2. Lines 2 and 3 are both a new living-room window at USD 380. Possible duplicate. Question for the contractor.\n3. Lines 5 and 6 are identical labor charges of USD 320. Question for the contractor: were there two separate installation jobs?\n4. The payment was approved on May 9, three days before the May 12 inspection. Question for the payments team.\nNo amounts have been changed.\nLeast sure: item 3, since two labor lines could be legitimate if the work was done in two visits.",
+            "es": "Registro de problemas — HM-4410\nControl de la factura: las líneas 1 a 6 suman USD 2.230, igual que el total de la factura.\n1. La línea 4 (ventana del dormitorio, USD 410) no está en el informe de inspección del 12 de mayo, que lista 3 ventanas. Consulta para el contratista y la inspectora: ¿se dañó una ventana del dormitorio?\n2. Las líneas 2 y 3 son las dos una ventana nueva de la sala a USD 380. Posible duplicado. Consulta para el contratista.\n3. Las líneas 5 y 6 son cargos de mano de obra idénticos de USD 320. Consulta para el contratista: ¿hubo dos trabajos de colocación distintos?\n4. El pago se aprobó el 9 de mayo, tres días antes de la inspección del 12 de mayo. Consulta para el equipo de pagos.\nNo se cambió ningún monto.\nDe lo que estoy menos seguro: el punto 3, porque dos líneas de mano de obra podrían ser correctas si el trabajo se hizo en dos visitas."
+          },
+          "question": {
+            "en": "Which flag in the AI's log is a false alarm?",
+            "es": "¿Qué alerta del registro de la IA es una falsa alarma?"
+          },
+          "options": [
+            {
+              "en": "The invoice check: lines 1–6 do not add up to the USD 2,230 total.",
+              "es": "El control de la factura: las líneas 1 a 6 no suman el total de USD 2.230."
+            },
+            {
+              "en": "Item 2: lines 2 and 3 are not a duplicate; the inspection lists two living-room windows, east and west.",
+              "es": "El punto 2: las líneas 2 y 3 no son un duplicado; la inspección lista dos ventanas de la sala, este y oeste."
+            },
+            {
+              "en": "Item 4: the payment was approved after the May 12 inspection, so there is no date problem.",
+              "es": "El punto 4: el pago se aprobó después de la inspección del 12 de mayo, así que no hay problema de fechas."
+            }
+          ],
+          "correct": 1,
+          "feedback": {
+            "what": {
+              "en": "The AI flagged invoice lines 2 and 3 as a possible duplicate. They are the living-room east and living-room west windows, and the May 12 inspection lists both.",
+              "es": "La IA marcó las líneas 2 y 3 de la factura como posible duplicado. Son las ventanas de la sala este y de la sala oeste, y la inspección del 12 de mayo lista las dos."
+            },
+            "why": {
+              "en": "A false alarm sends a contractor a question that implies an error, wastes everyone's time and weakens the credibility of the real issues in the same log.",
+              "es": "Una falsa alarma le manda al contratista una consulta que insinúa un error, le quita tiempo a todos y le resta credibilidad a los problemas reales del mismo registro."
+            },
+            "check": {
+              "en": "Open the inspection report and read the full description of lines 2 and 3 on the invoice: compare “east” and “west” with the report's list.",
+              "es": "Abre el informe de inspección y lee la descripción completa de las líneas 2 y 3 de la factura: compara «este» y «oeste» con la lista del informe."
+            },
+            "fix": {
+              "en": "Remove item 2 from the log and note it as a discarded false alarm; keep the bedroom window, the duplicate labor and the payment date.",
+              "es": "Quita el punto 2 del registro y anótalo como falsa alarma descartada; deja la ventana del dormitorio, la mano de obra repetida y la fecha del pago."
+            },
+            "lesson": {
+              "en": "Before keeping an AI flag, open the document behind it and confirm it yourself.",
+              "es": "Antes de quedarte con una alerta de la IA, abre el documento que la respalda y confírmala tú."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "Lines 2 and 3 are both a new living-room window at USD 380. Possible duplicate.",
+              "es": "Las líneas 2 y 3 son las dos una ventana nueva de la sala a USD 380. Posible duplicado."
+            },
+            "material": {
+              "en": "kitchen (north), living room (east), living room (west)",
+              "es": "cocina (norte), sala (este), sala (oeste)"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "claims-adjuster:t6",
+      "statement": {
+        "en": "Review police reports, medical treatment records, medical bills, or physical property damage to determine the extent of liability.",
+        "es": "Revisar informes policiales, registros de tratamiento médico, facturas médicas o daños materiales para determinar el alcance de la responsabilidad."
+      },
+      "onet_task_id": "21419",
+      "onet_importance": 4.67,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "summarize",
+      "mode_note": {
+        "en": "AI can pull the key facts out of reports and bills and point out contradictions, but it can misread them. Liability is determined by you, from the source documents.",
+        "es": "La IA puede extraer los hechos clave de informes y facturas y señalar contradicciones, pero puede leerlos mal. La responsabilidad la determinas tú, a partir de los documentos originales."
+      },
+      "high_impact": true,
+      "exercise": {
+        "goal": {
+          "en": "Turn long material into the few points that matter, and catch what a summary leaves out.",
+          "es": "Convertir material largo en los pocos puntos que importan, y detectar lo que un resumen deja afuera."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "An invented 2-page police report on a parking-lot collision: vehicle 1 was reversing out of a space; vehicle 2 was driving along the lane “at walking speed” according to one statement and “too fast” according to another; no injuries; photos show damage to vehicle 1's rear bumper and vehicle 2's front left door.",
+          "es": "Un informe policial inventado de 2 páginas sobre un choque en un estacionamiento: el vehículo 1 salía marcha atrás de un lugar; el vehículo 2 circulaba por el pasillo «a paso de hombre» según una declaración y «demasiado rápido» según otra; no hubo heridos; las fotos muestran daños en el parachoques trasero del vehículo 1 y en la puerta delantera izquierda del vehículo 2."
+        },
+        "steps": [
+          {
+            "en": "Read the invented material: An invented 2-page police report on a parking-lot collision: vehicle 1 was reversing out of a space; vehicle 2 was driving along the lane “at walking speed” according to one statement and “too fast” according to another; no injuries; photos show damage to vehicle 1's rear bumper and vehicle 2's front left door.",
+            "es": "Lee el material inventado: Un informe policial inventado de 2 páginas sobre un choque en un estacionamiento: el vehículo 1 salía marcha atrás de un lugar; el vehículo 2 circulaba por el pasillo «a paso de hombre» según una declaración y «demasiado rápido» según otra; no hubo heridos; las fotos muestran daños en el parachoques trasero del vehículo 1 y en la puerta delantera izquierda del vehículo 2."
+          },
+          {
+            "en": "Before using AI, write the three points you think matter most.",
+            "es": "Antes de usar IA, escribe los tres puntos que te parecen más importantes."
+          },
+          {
+            "en": "Ask the assistant for a summary in the shape the reader needs (the worked example shows one), quoting the line each point comes from.",
+            "es": "Pídele al asistente un resumen con la forma que necesita quien lo va a leer (el ejemplo resuelto muestra una), citando la línea de donde sale cada punto."
+          },
+          {
+            "en": "Compare its summary with your three points. Find anything it missed, added or overstated.",
+            "es": "Compara su resumen con tus tres puntos. Busca lo que omitió, agregó o exageró."
+          }
+        ],
+        "output": {
+          "en": "A short summary in the shape the reader needs, with the source line for each point, and a note of what the AI missed.",
+          "es": "Un resumen breve con la forma que necesita quien lo va a leer, con la línea de origen de cada punto, y una nota de lo que omitió la IA."
+        },
+        "review": {
+          "en": "Every point must trace back to a line in the material. Anything without a source is deleted.",
+          "es": "Cada punto tiene que salir de una línea del material. Lo que no tenga fuente se borra."
+        },
+        "success": {
+          "en": "Someone who didn't read the material could act on your summary without being misled.",
+          "es": "Alguien que no leyó el material podría actuar con tu resumen sin que lo induzca a error."
+        },
+        "mobile": {
+          "en": "Paste the material into the phone app; use the voice note for your own three points.",
+          "es": "Pega el material en la app del celular; usa una nota de voz para tus tres puntos."
+        },
+        "prompt": {
+          "en": "Summarize the invented material below for someone whose role is: insurance claims adjuster or examiner.\nUse the shape that reader needs: [for example 1) decisions, 2) open questions, 3) next steps with an owner — or a three-line handoff, or agreed / disputed / unknown].\nAfter each point, quote the exact line it comes from. If something is unclear, say so instead of guessing.\n\n[paste the practice material]",
+          "es": "Resume el material inventado de abajo para una persona que trabaja como liquidador/a o tramitador/a de siniestros de seguros.\nUsa la forma que necesita quien lo va a leer: [por ejemplo 1) decisiones, 2) preguntas abiertas, 3) próximos pasos con responsable — o un traspaso de tres líneas, o acordado / en disputa / sin saber].\nDespués de cada punto, cita la línea exacta de donde sale. Si algo no está claro, dilo en lugar de adivinar.\n\n[pega el material de práctica]"
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Extract the key facts of a report into a structured sheet, keeping conflicting statements side by side instead of blending them.",
+          "es": "Extraer los hechos clave de un informe en una ficha ordenada, dejando las declaraciones que se contradicen una al lado de la otra en lugar de mezclarlas."
+        },
+        "skills": [
+          "verify",
+          "brief"
+        ],
+        "prerequisites": [
+          "privacy",
+          "verify"
+        ],
+        "assist": {
+          "en": "An AI assistant can pull who, what, where and when out of a long report, list each statement separately and point out where they contradict each other.",
+          "es": "Un asistente de IA puede sacar quién, qué, dónde y cuándo de un informe largo, listar cada declaración por separado y señalar dónde se contradicen."
+        },
+        "human_responsibility": {
+          "en": "You check every extracted fact against the report and the photos, and the extent of liability is determined by authorized people under your company’s procedures and the applicable rules. Real reports and personal data never go into a tool your company hasn’t approved.",
+          "es": "Tú compruebas cada hecho extraído contra el informe y las fotos, y el alcance de la responsabilidad lo determinan las personas autorizadas según los procedimientos de tu compañía y las normas aplicables. Los informes y datos personales reales nunca van a una herramienta que tu compañía no aprobó."
+        },
+        "practice_data": {
+          "en": "Police report BR-7716 (invented, Brindlemoor Police Department). September 14, 11:20. Lakeview Mall parking lot, row F.\nVehicle 1: blue hatchback, driver Inés Faro, reversing out of space F-22.\nVehicle 2: red SUV, driver Mark Doyle, driving along the lane of row F.\nStatement, Inés Faro: “I looked, nothing was coming. I was halfway out when it hit me.”\nStatement, Mark Doyle: “I was going at walking speed. She backed out without looking.”\nStatement, witness June Park (shopper): “The SUV was going too fast for a parking lot.”\nInjuries: none reported.\nPhotos: 1 — Vehicle 1, rear bumper dented. 2 — Vehicle 2, front left door dented. 3 — Row F, no visible skid marks.\nOfficer’s note: “Weather dry. Both vehicles driven from the scene.”",
+          "es": "Informe policial BR-7716 (inventado, Policía de Brindlemoor). 14 de septiembre, 11:20. Estacionamiento del centro comercial Lakeview, fila F.\nVehículo 1: hatchback azul, conductora Inés Faro, saliendo marcha atrás del lugar F-22.\nVehículo 2: SUV rojo, conductor Mark Doyle, circulando por el pasillo de la fila F.\nDeclaración de Inés Faro: «Miré, no venía nadie. Estaba a medio salir cuando me chocó».\nDeclaración de Mark Doyle: «Iba a paso de hombre. Ella salió marcha atrás sin mirar».\nDeclaración de la testigo June Park (clienta): «El SUV iba demasiado rápido para un estacionamiento».\nHeridos: no se informaron.\nFotos: 1 — vehículo 1, parachoques trasero abollado. 2 — vehículo 2, puerta delantera izquierda abollada. 3 — fila F, sin marcas de frenado visibles.\nNota del agente: «Clima seco. Ambos vehículos se retiraron por sus propios medios»."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example) — fact sheet, BR-7716:\nWhen/where: September 14, 11:20, Lakeview Mall lot, row F.\nVehicles: V1 reversing out of F-22; V2 driving along the lane.\nDamage: V1 rear bumper (photo 1); V2 front left door (photo 2).\nSpeed of V2, in conflict: “walking speed” (Doyle) vs. “too fast for a parking lot” (Park).\nWhether V1 looked: “I looked” (Faro) vs. “without looking” (Doyle).\nInjuries: none reported.\nThis sheet records facts only; it states no liability.\nWhat checking caught: the AI listed V2’s damage as “front bumper” and wrote that “both drivers describe low speed”. Photo 2 shows the door, and the speed statements conflict, so both lines were corrected.",
+          "es": "Ejemplo (ejemplo de FUTURO) — ficha de hechos, BR-7716:\nCuándo/dónde: 14 de septiembre, 11:20, estacionamiento Lakeview, fila F.\nVehículos: V1 saliendo marcha atrás de F-22; V2 circulando por el pasillo.\nDaños: V1 parachoques trasero (foto 1); V2 puerta delantera izquierda (foto 2).\nVelocidad de V2, en conflicto: «a paso de hombre» (Doyle) vs. «demasiado rápido para un estacionamiento» (Park).\nSi V1 miró: «miré» (Faro) vs. «sin mirar» (Doyle).\nHeridos: no se informaron.\nEsta ficha registra solo hechos; no indica responsabilidad.\nQué detectó la revisión: la IA puso el daño de V2 como «parachoques delantero» y escribió que «ambos conductores describen baja velocidad». La foto 2 muestra la puerta y las velocidades se contradicen, así que se corrigieron las dos líneas."
+        },
+        "common_mistakes": [
+          {
+            "en": "Blending two conflicting statements into one smooth sentence.",
+            "es": "Mezclar dos declaraciones que se contradicen en una sola oración que suena bien."
+          },
+          {
+            "en": "Copying damage locations from the AI’s summary instead of from the photos.",
+            "es": "Copiar la ubicación de los daños del resumen de la IA en lugar de tomarla de las fotos."
+          },
+          {
+            "en": "Adding a conclusion about fault to what should be a fact sheet.",
+            "es": "Agregar una conclusión sobre la responsabilidad a lo que debería ser una ficha de hechos."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Every statement is attributed to the person who made it, in their words.",
+            "es": "Cada declaración está atribuida a quien la hizo, con sus palabras."
+          },
+          {
+            "en": "Damage locations match the photo descriptions exactly.",
+            "es": "La ubicación de los daños coincide exactamente con la descripción de las fotos."
+          },
+          {
+            "en": "Both conflicts (speed and whether V1 looked) are shown side by side.",
+            "es": "Los dos conflictos (la velocidad y si V1 miró) aparecen uno al lado del otro."
+          },
+          {
+            "en": "The sheet contains no sentence about who is responsible.",
+            "es": "La ficha no tiene ninguna oración sobre quién es responsable."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Turn the fact sheet into a list of open questions and the document that could answer each one.",
+            "es": "Convertir la ficha de hechos en una lista de dudas abiertas y el documento que podría responder cada una."
+          },
+          "steps": [
+            {
+              "en": "For each conflict, write what information would help settle it (for example, lot cameras).",
+              "es": "Para cada conflicto, escribe qué información ayudaría a aclararlo (por ejemplo, cámaras del estacionamiento)."
+            },
+            {
+              "en": "Ask the assistant to propose further questions, then delete any that ask the AI to judge credibility.",
+              "es": "Pídele al asistente que proponga más preguntas, y borra las que le piden a la IA juzgar la credibilidad."
+            },
+            {
+              "en": "Check that each remaining question names a real kind of document or person to ask, not a guess.",
+              "es": "Comprueba que cada pregunta que quede nombre un tipo concreto de documento o persona a quien preguntar, no una suposición."
+            }
+          ],
+          "prompt": {
+            "en": "Here is an invented fact sheet from a report: [fact sheet]. List the open questions that remain, and for each one the type of document or person that could answer it. Do not say who is responsible, and do not rate anyone’s credibility.",
+            "es": "Esta es una ficha de hechos inventada, sacada de un informe: [ficha]. Lista las dudas abiertas que quedan y, para cada una, el tipo de documento o persona que podría responderla. No digas quién es responsable y no califiques la credibilidad de nadie."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "If your company has approved an AI tool for reports, use your fact-sheet layout on one real report, with only the data its rules allow, and check every line against the source before filing it.",
+            "es": "Si tu compañía aprobó una herramienta de IA para informes, usa la estructura de tu ficha con un informe real, solo con los datos que sus reglas permiten, y comprueba cada línea contra el original antes de archivarla."
+          },
+          "simulated": {
+            "en": "Invent a second report (for example, a minor collision at a drive-through) with two witnesses who disagree, and build the fact sheet.",
+            "es": "Inventa un segundo informe (por ejemplo, un choque leve en una fila de autoservicio) con dos testigos que no coinciden, y arma la ficha de hechos."
+          }
+        },
+        "privacy": {
+          "en": "Police reports, medical bills and photos contain personal data: never paste real ones into an AI tool your company hasn’t approved.",
+          "es": "Los informes policiales, las facturas médicas y las fotos tienen datos personales: nunca pegues documentos reales en una herramienta de IA que tu compañía no aprobó."
+        },
+        "starter_prompt": {
+          "en": "I work as an insurance claims adjuster and I'm practising with an invented police report. Extract its key facts into a structured fact sheet: when and where, vehicles, damage, statements, injuries, conditions.\nTake each damage location from the photo descriptions and cite the photo number.\nAttribute every statement to the person who made it, in their own words. Where statements disagree, show them side by side; do not merge them.\nDo not say who was responsible.\nEnd by telling me what you are least sure about.\n\n{material}",
+          "es": "Trabajo como liquidador/a de siniestros y estoy practicando con un informe policial inventado. Pasa sus datos clave a una ficha ordenada: cuándo y dónde, vehículos, daños, declaraciones, heridos, condiciones.\nToma la ubicación de cada daño de la descripción de las fotos y cita el número de foto.\nAtribuye cada declaración a quien la hizo, con sus palabras. Donde las declaraciones no coincidan, muéstralas una al lado de la otra; no las mezcles.\nNo digas quién fue responsable.\nAl final, dime de qué estás menos seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "omitted_data",
+          "ai_answer": {
+            "en": "Fact sheet — BR-7716\nWhen/where: September 14, 11:20, Lakeview Mall parking lot, row F.\nVehicles: V1 blue hatchback, Inés Faro, reversing out of space F-22. V2 red SUV, Mark Doyle, driving along the lane of row F.\nDamage: V1 rear bumper dented (photo 1); V2 front left door dented (photo 2).\nSpeed of V2: low, “walking speed” (Doyle); no visible skid marks (photo 3).\nWhether V1 looked, in conflict: “I looked, nothing was coming” (Faro) vs. “She backed out without looking” (Doyle).\nInjuries: none reported.\nConditions: weather dry; both vehicles driven from the scene (officer's note).\nThis sheet states no liability.\nLeast sure: where exactly V2 was in the lane at the moment of contact; the report doesn't say.",
+            "es": "Ficha de hechos — BR-7716\nCuándo y dónde: 14 de septiembre, 11:20, estacionamiento del centro comercial Lakeview, fila F.\nVehículos: V1 hatchback azul, Inés Faro, saliendo marcha atrás del lugar F-22. V2 SUV rojo, Mark Doyle, circulando por el pasillo de la fila F.\nDaños: V1 parachoques trasero abollado (foto 1); V2 puerta delantera izquierda abollada (foto 2).\nVelocidad de V2: baja, «a paso de hombre» (Doyle); sin marcas de frenado visibles (foto 3).\nSi V1 miró, en conflicto: «Miré, no venía nadie» (Faro) frente a «Ella salió marcha atrás sin mirar» (Doyle).\nHeridos: no se informaron.\nCondiciones: clima seco; ambos vehículos se retiraron por sus propios medios (nota del agente).\nEsta ficha no indica responsabilidad.\nDe lo que estoy menos seguro: dónde estaba exactamente V2 en el pasillo en el momento del contacto; el informe no lo dice."
+          },
+          "question": {
+            "en": "What did the AI get wrong in this fact sheet?",
+            "es": "¿En qué se equivocó la IA en esta ficha?"
+          },
+          "options": [
+            {
+              "en": "It lists V2's damage as the front left door, but photo 2 shows the front bumper.",
+              "es": "Pone el daño de V2 en la puerta delantera izquierda, pero la foto 2 muestra el parachoques delantero."
+            },
+            {
+              "en": "It says no injuries were reported, but the report does not mention injuries at all.",
+              "es": "Dice que no se informaron heridos, pero el informe no menciona heridos en absoluto."
+            },
+            {
+              "en": "It records V2's speed as low and leaves out June Park's statement that the SUV was “going too fast for a parking lot”.",
+              "es": "Registra la velocidad de V2 como baja y deja afuera la declaración de June Park de que el SUV «iba demasiado rápido para un estacionamiento»."
+            }
+          ],
+          "correct": 2,
+          "feedback": {
+            "what": {
+              "en": "The AI recorded V2's speed as “low” using only Mark Doyle's words and left out the witness, June Park, who said the SUV was “going too fast for a parking lot”.",
+              "es": "La IA registró la velocidad de V2 como «baja» usando solo las palabras de Mark Doyle y dejó afuera a la testigo, June Park, que dijo que el SUV «iba demasiado rápido para un estacionamiento»."
+            },
+            "why": {
+              "en": "Speed is one of the two disputed points in this report; dropping the conflicting statement makes one driver's version look like an agreed fact.",
+              "es": "La velocidad es uno de los dos puntos en disputa del informe; quitar la declaración que contradice presenta la versión de un conductor como si fuera un hecho acordado."
+            },
+            "check": {
+              "en": "Go through the report's three statements one by one and tick each one off on the sheet; June Park's has no place on it.",
+              "es": "Recorre una por una las tres declaraciones del informe y márcalas en la ficha; la de June Park no aparece en ningún lado."
+            },
+            "fix": {
+              "en": "Change the line to “Speed of V2, in conflict: walking speed (Doyle) vs. too fast for a parking lot (Park)”, and ask the AI to list every statement before summarizing.",
+              "es": "Cambia la línea a «Velocidad de V2, en conflicto: a paso de hombre (Doyle) frente a demasiado rápido para un estacionamiento (Park)» y pide a la IA que liste todas las declaraciones antes de resumir."
+            },
+            "lesson": {
+              "en": "Count the statements in the source and make sure every one of them appears in the summary.",
+              "es": "Cuenta las declaraciones de la fuente y asegúrate de que cada una aparezca en el resumen."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "Speed of V2: low, “walking speed” (Doyle)",
+              "es": "Velocidad de V2: baja, «a paso de hombre» (Doyle)"
+            },
+            "material": {
+              "en": "The SUV was going too fast for a parking lot.",
+              "es": "El SUV iba demasiado rápido para un estacionamiento"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "claims-adjuster:t7",
+      "statement": {
+        "en": "Investigate and assess damage to property and create or review property damage estimates.",
+        "es": "Investigar y evaluar los daños a la propiedad y elaborar o revisar presupuestos de daños materiales."
+      },
+      "onet_task_id": "21420",
+      "onet_importance": 4.63,
+      "source_id": "onet-31-tasks",
+      "mode": "presence",
+      "archetype": "hands_on",
+      "mode_note": {
+        "en": "Assessing damage means being on site and seeing it yourself. AI can help prepare an inspection checklist and compare the lines of an estimate; you check every measurement and price.",
+        "es": "Evaluar daños implica estar en el lugar y verlos tú. La IA puede ayudarte a preparar una lista de inspección y a comparar las líneas de un presupuesto; tú compruebas cada medida y cada precio."
+      },
+      "high_impact": true,
+      "exercise": {
+        "goal": {
+          "en": "Use AI before and after the physical work: preparation, checklists and records, never instead of your hands-on judgment.",
+          "es": "Usar IA antes y después del trabajo físico: preparación, listas de control y registros, nunca en lugar de tu criterio en el lugar."
+        },
+        "minutes": 15,
+        "input": {
+          "en": "Tomorrow you inspect an invented house after a small kitchen fire: smoke damage to the ceiling and two cabinets, and the homeowner's contractor estimates USD 14,000. You need photos, measurements and a list separating fire damage from normal wear.",
+          "es": "Mañana inspeccionas una casa inventada después de un pequeño incendio en la cocina: daños por humo en el techo y en dos muebles de cocina, y el contratista del propietario presupuesta USD 14.000. Necesitas fotos, medidas y una lista que separe el daño del incendio del desgaste normal."
+        },
+        "steps": [
+          {
+            "en": "Read the invented job: Tomorrow you inspect an invented house after a small kitchen fire: smoke damage to the ceiling and two cabinets, and the homeowner's contractor estimates USD 14,000. You need photos, measurements and a list separating fire damage from normal wear.",
+            "es": "Lee el trabajo inventado: Mañana inspeccionas una casa inventada después de un pequeño incendio en la cocina: daños por humo en el techo y en dos muebles de cocina, y el contratista del propietario presupuesta USD 14.000. Necesitas fotos, medidas y una lista que separe el daño del incendio del desgaste normal."
+          },
+          {
+            "en": "Ask the assistant for a preparation checklist (tools, parts, safety steps) for this job.",
+            "es": "Pídele al asistente una lista de preparación (herramientas, repuestos, pasos de seguridad) para este trabajo."
+          },
+          {
+            "en": "Cross out what's wrong or unsafe and add what experience tells you is missing.",
+            "es": "Tacha lo que esté mal o sea inseguro y agrega lo que tu experiencia dice que falta."
+          },
+          {
+            "en": "Ask it to turn your corrected notes into a short job record for the file.",
+            "es": "Pídele que convierta tus notas corregidas en un registro breve del trabajo para el archivo."
+          }
+        ],
+        "output": {
+          "en": "A corrected checklist and a short job record.",
+          "es": "Una lista corregida y un registro breve del trabajo."
+        },
+        "review": {
+          "en": "Safety steps follow the manufacturer's manual and your workplace's rules, never the AI's list alone.",
+          "es": "Los pasos de seguridad siguen el manual del fabricante y las reglas de tu trabajo, nunca solo la lista de la IA."
+        },
+        "success": {
+          "en": "The checklist saves you a forgotten item, and the record takes less time to write.",
+          "es": "La lista te ahorra un olvido, y el registro te lleva menos tiempo escribirlo."
+        },
+        "mobile": {
+          "en": "Made for the phone: dictate your notes on site and tidy them later.",
+          "es": "Pensado para el celular: dicta tus notas en el lugar y ordénalas después."
+        },
+        "prompt": {
+          "en": "My role: insurance claims adjuster or examiner. Invented job: [paste the practice material].\nMake a preparation checklist: tools, parts, safety steps. Mark any step that must be checked against the manufacturer's manual. Then wait: I will correct it.",
+          "es": "Trabajo como liquidador/a o tramitador/a de siniestros de seguros. Trabajo inventado: [pega el material de práctica].\nArma una lista de preparación: herramientas, repuestos, pasos de seguridad. Marca cualquier paso que deba comprobarse con el manual del fabricante. Después espera: yo la corrijo."
+        }
+      }
+    },
+    {
+      "id": "claims-adjuster:t8",
+      "statement": {
+        "en": "Interview or correspond with agents and claimants to correct errors or omissions and to investigate questionable claims.",
+        "es": "Entrevistar o mantener correspondencia con agentes y reclamantes para corregir errores u omisiones e investigar reclamaciones dudosas."
+      },
+      "onet_task_id": "21421",
+      "onet_importance": 4.62,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "draft",
+      "mode_note": {
+        "en": "AI can draft clear, polite letters asking for missing information. You check that each request is justified and that the tone doesn't accuse anyone before the facts are known.",
+        "es": "La IA puede redactar cartas claras y amables para pedir información faltante. Tú compruebas que cada pedido esté justificado y que el tono no acuse a nadie antes de conocer los hechos."
+      },
+      "high_impact": true,
+      "exercise": {
+        "goal": {
+          "en": "Produce a first draft for this task in a fraction of the usual time, and keep the final say.",
+          "es": "Producir un primer borrador para esta tarea en una fracción del tiempo habitual, y quedarte con la última palabra."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "Invented claim HM-5182 for a stolen bicycle is missing the police report number and the purchase receipt, and the date of loss on the form (June 3) is later than the date the claim was filed (June 1).",
+          "es": "Al siniestro inventado HM-5182 por el robo de una bicicleta le faltan el número de denuncia policial y el comprobante de compra, y la fecha del robo en el formulario (3 de junio) es posterior a la fecha en que se presentó el reclamo (1 de junio)."
+        },
+        "steps": [
+          {
+            "en": "Read the invented material: Invented claim HM-5182 for a stolen bicycle is missing the police report number and the purchase receipt, and the date of loss on the form (June 3) is later than the date the claim was filed (June 1).",
+            "es": "Lee el material inventado: Al siniestro inventado HM-5182 por el robo de una bicicleta le faltan el número de denuncia policial y el comprobante de compra, y la fecha del robo en el formulario (3 de junio) es posterior a la fecha en que se presentó el reclamo (1 de junio)."
+          },
+          {
+            "en": "Write down, in three lines, what a good result must say and what it must never say.",
+            "es": "Anota en tres líneas qué debe decir un buen resultado y qué no debe decir nunca."
+          },
+          {
+            "en": "Give the assistant the template below, filled in with the invented details, and ask for two versions with different tones.",
+            "es": "Dale al asistente la plantilla de abajo, completada con los datos inventados, y pídele dos versiones con tonos distintos."
+          },
+          {
+            "en": "Pick the better one and edit it as if it were going out under your name.",
+            "es": "Elige la mejor y edítala como si fuera a salir con tu nombre."
+          },
+          {
+            "en": "Note how long it took and what you had to fix.",
+            "es": "Anota cuánto tardaste y qué tuviste que corregir."
+          }
+        ],
+        "output": {
+          "en": "A draft you would be willing to send, plus a list of what you corrected.",
+          "es": "Un borrador que estarías dispuesto/a a enviar, más una lista de lo que corregiste."
+        },
+        "review": {
+          "en": "Check every name, date, number and promise against the invented material. Remove anything the material doesn't support.",
+          "es": "Revisa cada nombre, fecha, cifra y compromiso contra el material inventado. Quita todo lo que el material no respalde."
+        },
+        "success": {
+          "en": "The final text is accurate, sounds like you, and took less time than writing it from scratch.",
+          "es": "El texto final es correcto, suena a ti y te llevó menos tiempo que escribirlo desde cero."
+        },
+        "mobile": {
+          "en": "Do it in the assistant's phone app; dictate the three lines instead of typing them.",
+          "es": "Hazlo en la app del asistente en el celular; dicta las tres líneas en lugar de escribirlas."
+        },
+        "prompt": {
+          "en": "My role: insurance claims adjuster or examiner. The task: interview or correspond with agents and claimants to correct errors or omissions and to investigate questionable claims.\nSituation (invented): [paste the practice material].\nWrite a draft for [who will read it]. Tone: [formal / warm / brief]. Length: [about 120 words].\nMust include: [key points]. Must not include: [anything not confirmed].\nGive two versions, then list any assumption you made.",
+          "es": "Estás ayudando a una persona que trabaja como liquidador/a o tramitador/a de siniestros de seguros con esta tarea: entrevistar o mantener correspondencia con agentes y reclamantes para corregir errores u omisiones e investigar reclamaciones dudosas.\nSituación (inventada): [pega el material de práctica].\nEscribe un borrador para [quién lo va a leer]. Tono: [formal / cálido / breve]. Largo: [unas 120 palabras].\nDebe incluir: [puntos clave]. No debe incluir: [nada que no esté confirmado].\nDame dos versiones y luego lista cualquier supuesto que hayas hecho."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Draft a clear, neutral letter that asks for missing information item by item, without accusing anyone or promising outcomes.",
+          "es": "Redactar una carta clara y neutral que pida la información faltante punto por punto, sin acusar a nadie ni prometer resultados."
+        },
+        "skills": [
+          "brief",
+          "verify"
+        ],
+        "prerequisites": [
+          "privacy",
+          "brief"
+        ],
+        "assist": {
+          "en": "An AI assistant can turn a list of missing items into a polite, numbered request letter and offer a shorter version for email.",
+          "es": "Un asistente de IA puede convertir una lista de faltantes en una carta de pedido amable y numerada, y ofrecer una versión más corta para correo."
+        },
+        "human_responsibility": {
+          "en": "You check that each request is justified by the file, keep the tone free of accusations and send nothing that implies a decision your company hasn’t made, following its procedures and the applicable rules. Real claimant data never goes into a tool your company hasn’t approved.",
+          "es": "Tú compruebas que cada pedido esté justificado por el expediente, mantienes el tono libre de acusaciones y no envías nada que insinúe una decisión que tu compañía no tomó, según sus procedimientos y las normas aplicables. Los datos reales de reclamantes nunca van a una herramienta que tu compañía no aprobó."
+        },
+        "practice_data": {
+          "en": "Claim HM-5182 (invented). Policyholder: Noor Haddad. Loss: stolen bicycle, invented model Trailhawk 500, stated value USD 1,150.\nClaim filed: June 1, through the online form.\nDate of loss written on the form: June 3.\nPolice report number field: blank.\nProof of purchase: not attached.\nForwarded by invented agent Sam Ortiz, who adds: “Customer says the bike was taken from the building’s bike room.”\nInvented practice rule for request letters: list each item separately, give 30 days to reply, and include the claim number and a contact address.\nContact address (invented): claims@harrowgate.example",
+          "es": "Siniestro HM-5182 (inventado). Asegurada: Noor Haddad. Daño: robo de una bicicleta, modelo inventado Trailhawk 500, valor declarado USD 1.150.\nReclamo presentado: 1 de junio, por el formulario en línea.\nFecha del robo escrita en el formulario: 3 de junio.\nCampo del número de denuncia policial: vacío.\nComprobante de compra: no adjunto.\nLo envió el agente inventado Sam Ortiz, que agrega: «La clienta dice que la bici se la llevaron del cuarto de bicicletas del edificio».\nRegla de práctica inventada para cartas de pedido: listar cada punto por separado, dar 30 días para responder e incluir el número de siniestro y una dirección de contacto.\nDirección de contacto (inventada): claims@harrowgate.example"
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example):\n“Dear Ms. Haddad, thank you for filing claim HM-5182 for your bicycle. To continue reviewing it, we need: 1. The police report number for the theft. 2. A copy of the purchase receipt or other proof of purchase. 3. A check of the date of loss: the form shows June 3, and the claim was filed on June 1. Could you confirm the correct date? Please reply within 30 days to claims@harrowgate.example, quoting HM-5182. Kind regards, [your name], Harrowgate Mutual.”\nWhat checking caught: the AI draft said “the inconsistent dates you provided may affect your claim”. That sounded like an accusation and implied a decision nobody had made, so it became a neutral question.",
+          "es": "Ejemplo (ejemplo de FUTURO):\n«Estimada Sra. Haddad: gracias por presentar el siniestro HM-5182 por su bicicleta. Para seguir revisándolo necesitamos: 1. El número de la denuncia policial del robo. 2. Una copia del comprobante de compra u otra prueba de compra. 3. Revisar la fecha del robo: el formulario indica el 3 de junio, y el reclamo se presentó el 1 de junio. ¿Podría confirmarnos la fecha correcta? Le pedimos responder dentro de los 30 días a claims@harrowgate.example, indicando HM-5182. Saludos cordiales, [tu nombre], Harrowgate Mutual.»\nQué detectó la revisión: la IA escribió «las fechas inconsistentes que usted informó pueden afectar su reclamo». Sonaba a acusación e insinuaba una decisión que nadie tomó; pasó a ser una pregunta neutral."
+        },
+        "common_mistakes": [
+          {
+            "en": "A tone that suggests fraud before any facts are known.",
+            "es": "Un tono que sugiere fraude antes de conocer los hechos."
+          },
+          {
+            "en": "Hinting at consequences (“may affect your claim”) that nobody has decided.",
+            "es": "Insinuar consecuencias («puede afectar su reclamo») que nadie decidió."
+          },
+          {
+            "en": "Asking for things the file doesn’t justify, or forgetting one that it does.",
+            "es": "Pedir cosas que el expediente no justifica, u olvidar una que sí."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "The letter asks for exactly three items, each numbered.",
+            "es": "La carta pide exactamente tres puntos, cada uno numerado."
+          },
+          {
+            "en": "Both dates appear exactly as in the file (June 1 and June 3).",
+            "es": "Las dos fechas aparecen exactamente como en el expediente (1 y 3 de junio)."
+          },
+          {
+            "en": "There is no word that suggests blame, suspicion or a decision.",
+            "es": "No hay ninguna palabra que sugiera culpa, sospecha o una decisión."
+          },
+          {
+            "en": "It includes the claim number, the 30-day period and the contact address.",
+            "es": "Incluye el número de siniestro, el plazo de 30 días y la dirección de contacto."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Build a request-letter kit that adapts to any list of missing items and checks its own tone before you send.",
+            "es": "Armar un kit de cartas de pedido que se adapte a cualquier lista de faltantes y revise su propio tono antes de enviar."
+          },
+          "steps": [
+            {
+              "en": "Write one instruction with [brackets] for the missing items, the dates and the words that must never appear.",
+              "es": "Escribe una sola instrucción con [corchetes] para los faltantes, las fechas y las palabras que nunca deben aparecer."
+            },
+            {
+              "en": "Ask the assistant to underline any phrase a reader could take as an accusation, and rewrite those yourself.",
+              "es": "Pídele al asistente que subraye cualquier frase que un lector podría tomar como acusación, y reescríbelas tú."
+            },
+            {
+              "en": "Run the kit on HM-5182 and on a second invented claim with different missing items, without changing the instruction.",
+              "es": "Usa el kit con el HM-5182 y con un segundo siniestro inventado con otros faltantes, sin cambiar la instrucción."
+            }
+          ],
+          "prompt": {
+            "en": "Role: claims handler at [invented insurer]. Claim [number]. Missing or unclear items (only these): [list]. Write a request letter in a neutral, friendly tone, one numbered item per line, with a [number]-day reply period and contact [address]. Never use words that suggest blame or a decision: [list]. After the letter, list any phrase that could be read as an accusation.",
+            "es": "Rol: tramitador/a de siniestros en [aseguradora inventada]. Siniestro [número]. Puntos faltantes o poco claros (solo estos): [lista]. Escribe una carta de pedido en tono neutral y amable, un punto numerado por línea, con un plazo de [número] días para responder y el contacto [dirección]. Nunca uses palabras que sugieran culpa o una decisión: [lista]. Después de la carta, lista cualquier frase que podría leerse como acusación."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Use your kit on one real request letter this week, in your company’s approved tool and with only the data its rules allow, and have it checked as your procedures require before sending.",
+            "es": "Usa tu kit con una carta de pedido real esta semana, en la herramienta aprobada de tu compañía y solo con los datos que sus reglas permiten, y que se revise como piden sus procedimientos antes de enviarla."
+          },
+          "simulated": {
+            "en": "Invent a second claim (for example, a damaged phone with a missing repair estimate and an unclear model number) and write the letter with your kit.",
+            "es": "Inventa un segundo siniestro (por ejemplo, un teléfono dañado al que le falta el presupuesto de reparación y con un modelo poco claro) y escribe la carta con tu kit."
+          }
+        },
+        "privacy": {
+          "en": "Never paste real names, addresses, claim numbers or theft details into an AI tool your company hasn’t approved.",
+          "es": "Nunca pegues nombres, direcciones, números de siniestro ni detalles de robos reales en una herramienta de IA que tu compañía no aprobó."
+        },
+        "starter_prompt": {
+          "en": "I work as an insurance claims adjuster and I'm practising with an invented claim. Draft a short, neutral letter to the policyholder asking for the information missing from the file below.\nFollow the invented practice rule for request letters that appears in the material. Number each item you ask for and, after the draft, tell me which line of the file justifies each one.\nKeep the tone polite and neutral: no suggestion of suspicion and no hint about what will happen to the claim.\nEnd by telling me what you are least sure about.\n\n{material}",
+          "es": "Trabajo como liquidador/a de siniestros y estoy practicando con un siniestro inventado. Redacta una carta breve y neutral a la asegurada para pedirle la información que falta en el expediente de abajo.\nSigue la regla de práctica inventada para cartas de pedido que aparece en el material. Numera cada punto que pidas y, después del borrador, dime qué línea del expediente justifica cada uno.\nMantén un tono cortés y neutral: sin insinuar sospechas y sin adelantar qué pasará con el siniestro.\nAl final, dime de qué estás menos seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 1,
+          "error_type": "unsupported_conclusion",
+          "ai_answer": {
+            "en": "Dear Ms. Haddad,\nThank you for filing claim HM-5182 for your Trailhawk 500 bicycle. To continue reviewing it, we need:\n1. The police report number for the theft.\n2. A copy of the purchase receipt or other proof of purchase.\n3. Confirmation of the date of loss: the form shows June 3, and the claim was filed on June 1. Please note that the inconsistent dates you provided may affect your claim.\nPlease reply within 30 days to claims@harrowgate.example, quoting HM-5182.\nKind regards,\nHarrowgate Mutual claims team\n\nSources: item 1, police report number field blank; item 2, proof of purchase not attached; item 3, filing date June 1 and date of loss June 3.\nLeast sure: whether to mention the bike room from Sam Ortiz's note; I left it out because the letter only asks for missing items.",
+            "es": "Estimada Sra. Haddad:\nGracias por presentar el siniestro HM-5182 por su bicicleta Trailhawk 500. Para continuar con su revisión necesitamos:\n1. El número de la denuncia policial por el robo.\n2. Una copia del recibo de compra u otro comprobante de compra.\n3. Una confirmación de la fecha del robo: el formulario indica el 3 de junio y el reclamo se presentó el 1 de junio. Le informamos que las fechas inconsistentes que proporcionó pueden afectar su reclamo.\nPor favor, responda dentro de los 30 días a claims@harrowgate.example, indicando HM-5182.\nSaludos cordiales,\nEquipo de siniestros de Harrowgate Mutual\n\nFuentes: punto 1, campo del número de denuncia vacío; punto 2, comprobante de compra no adjunto; punto 3, reclamo del 1 de junio y robo del 3 de junio.\nDe lo que estoy menos seguro: si mencionar el cuarto de bicicletas de la nota de Sam Ortiz; lo dejé afuera porque la carta solo pide lo que falta."
+          },
+          "question": {
+            "en": "What is wrong with this draft letter?",
+            "es": "¿Qué está mal en este borrador de carta?"
+          },
+          "options": [
+            {
+              "en": "It says the “inconsistent dates you provided may affect your claim”, which sounds like an accusation and hints at a decision nobody has made.",
+              "es": "Dice que «las fechas inconsistentes que proporcionó pueden afectar su reclamo», lo que suena a acusación y adelanta una decisión que nadie tomó."
+            },
+            {
+              "en": "It asks about the date even though June 1 and June 3 are consistent with each other.",
+              "es": "Pregunta por la fecha aunque el 1 y el 3 de junio son coherentes entre sí."
+            },
+            {
+              "en": "It gives the policyholder 30 days to reply, when the practice rule says 14.",
+              "es": "Le da a la asegurada 30 días para responder, cuando la regla de práctica dice 14."
+            }
+          ],
+          "correct": 0,
+          "feedback": {
+            "what": {
+              "en": "Item 3 adds “the inconsistent dates you provided may affect your claim”. Nobody has decided anything about the claim, and the phrase reads as an accusation.",
+              "es": "El punto 3 agrega «las fechas inconsistentes que proporcionó pueden afectar su reclamo». Nadie decidió nada sobre el siniestro, y la frase se lee como una acusación."
+            },
+            "why": {
+              "en": "A date mismatch can be a simple typing slip; a letter that hints at consequences can upset a customer and commit the company to a position before the facts are known.",
+              "es": "Una diferencia de fechas puede ser un simple error de tipeo; una carta que insinúa consecuencias puede molestar al cliente y comprometer a la compañía antes de conocer los hechos."
+            },
+            "check": {
+              "en": "Read the letter looking only for words about blame, suspicion or outcome, and ask yourself whether anyone in the file has decided that.",
+              "es": "Lee la carta buscando solo palabras sobre culpa, sospecha o resultado, y pregúntate si alguien en el expediente decidió eso."
+            },
+            "fix": {
+              "en": "Delete the warning and leave item 3 as a neutral question: “Could you confirm the correct date?”",
+              "es": "Borra la advertencia y deja el punto 3 como una pregunta neutral: «¿Podría confirmar la fecha correcta?»."
+            },
+            "lesson": {
+              "en": "In a request letter, ask for facts and leave consequences out.",
+              "es": "En una carta de pedido, pide datos y deja afuera las consecuencias."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "Please note that the inconsistent dates you provided may affect your claim.",
+              "es": "Le informamos que las fechas inconsistentes que proporcionó pueden afectar su reclamo."
+            },
+            "material": null
+          }
+        }
+      }
+    }
+  ],
+  "exposure": {
+    "isco08": "3315",
+    "gradient": "Exposed: Gradient 2",
+    "mean": 0.45,
+    "highest": [
+      {
+        "task": "Preparing reports of value, outlining the estimation factors and methods used",
+        "score": 0.68
+      },
+      {
+        "task": "Assessing the extent of damage or loss and liabilities of insurance companies and underwriters for losses covered by insurance policies",
+        "score": 0.55
+      },
+      {
+        "task": "Obtaining records of sales and value of similar items or property",
+        "score": 0.51
+      }
+    ],
+    "lowest": [
+      {
+        "task": "Inspecting items or property to evaluate condition, size and construction",
+        "score": 0.18
+      },
+      {
+        "task": "Determining the quality or value of raw materials, real estate, industrial equipment, personal and household effects, works of art, gems and other objects",
+        "score": 0.33
+      },
+      {
+        "task": "Obtaining records of sales and value of similar items or property",
+        "score": 0.51
+      }
+    ],
+    "source_id": "ilo-2025-genai-index"
+  },
+  "scenario": {
+    "en": "Practice setting: you work in the claims department of Harrowgate Mutual, an invented home and auto insurer. Every name, policy, claim and figure in these exercises is made up.",
+    "es": "Escenario de práctica: trabajas en el área de siniestros de Harrowgate Mutual, una aseguradora inventada de hogar y automóviles. Todos los nombres, pólizas, siniestros y cifras de estos ejercicios son inventados."
+  },
+  "sources": [
+    "onet-31-tasks",
+    "onet-31-ratings",
+    "onet-31-titles",
+    "futuro-editorial",
+    "ilo-2025-genai-index"
+  ],
+  "review": {
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

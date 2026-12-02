@@ -1,0 +1,1305 @@
+{
+  "id": "registered-nurse",
+  "status": "draft",
+  "family": "care",
+  "onet_soc": "29-1141.00",
+  "isco08": "2221",
+  "title": {
+    "en": "Registered nurse",
+    "es": "Enfermero/a profesional"
+  },
+  "synonyms": {
+    "en": [
+      "RN",
+      "Registered Nurse",
+      "Hospital Nurse",
+      "Floor Nurse",
+      "Med-Surg Nurse",
+      "Registered Nurses",
+      "Certified Operating Room Nurse (CNOR)",
+      "Charge Nurse",
+      "Emergency Department RN (Emergency Department Registered Nurse)",
+      "Oncology RN (Oncology Registered Nurse)",
+      "Operating Room Registered Nurse (OR RN)",
+      "Psychiatric RN (Psychiatric Registered Nurse)",
+      "Relief Charge Nurse",
+      "School Nurse",
+      "Staff Nurse",
+      "Staff RN (Staff Registered Nurse)",
+      "CCU Nurse",
+      "Cardiac Nurse Specialist",
+      "Central Supply Nurse",
+      "CNOR",
+      "Circulating Nurse",
+      "Community Health Nurse",
+      "Consultant Nurse",
+      "Consulting Nurse",
+      "County Nurse",
+      "Delivery Nurse",
+      "Dialysis Nurse",
+      "Dialysis RN",
+      "Discharge Planner",
+      "Emergency Department RN"
+    ],
+    "es": [
+      "enfermero",
+      "enfermera",
+      "enfermero profesional",
+      "enfermera profesional",
+      "licenciado en enfermería",
+      "licenciada en enfermería",
+      "enfermero universitario",
+      "enfermera universitaria",
+      "enfermero de planta",
+      "enfermera de planta",
+      "enfermero hospitalario",
+      "enfermera hospitalaria",
+      "graduado en enfermería",
+      "graduada en enfermería",
+      "DUE"
+    ]
+  },
+  "summary": {
+    "en": "Cares for patients day to day: watches how they are doing, gives treatments, keeps records and works with the rest of the care team.",
+    "es": "Cuida a los pacientes en el día a día: observa cómo están, administra tratamientos, lleva los registros y trabaja con el resto del equipo de salud."
+  },
+  "tasks": [
+    {
+      "id": "registered-nurse:t1",
+      "statement": {
+        "en": "Record patients' medical information and vital signs.",
+        "es": "Registrar la información médica y los signos vitales de los pacientes."
+      },
+      "onet_task_id": "1841",
+      "onet_importance": 4.74,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "data",
+      "mode_note": {
+        "en": "AI can help you spot gaps, duplicates or mixed units in a practice table. In real care, charting follows your facility's rules and authorized clinical sources, and you confirm every value yourself.",
+        "es": "La IA puede ayudarte a detectar huecos, duplicados o unidades mezcladas en una tabla de práctica. En la atención real, el registro sigue las reglas de tu institución y fuentes clínicas autorizadas, y cada valor lo confirmas tú."
+      },
+      "high_impact": true,
+      "exercise": {
+        "goal": {
+          "en": "Use AI to organize or check records faster, while you verify every number.",
+          "es": "Usar IA para ordenar o revisar registros más rápido, mientras tú verificas cada cifra."
+        },
+        "minutes": 25,
+        "input": {
+          "en": "An invented vital-signs log for Patient B, 67, with columns time, temperature, pulse, blood pressure and initials: one row has no time, one temperature is entered in a different unit from the rest, and the 14:00 row appears twice.",
+          "es": "Un registro inventado de signos vitales del paciente B, de 67 años, con columnas hora, temperatura, pulso, presión arterial e iniciales: una fila no tiene hora, una temperatura está anotada en otra unidad que el resto y la fila de las 14:00 aparece dos veces."
+        },
+        "steps": [
+          {
+            "en": "Build the small invented table: An invented vital-signs log for Patient B, 67, with columns time, temperature, pulse, blood pressure and initials: one row has no time, one temperature is entered in a different unit from the rest, and the 14:00 row appears twice.",
+            "es": "Arma la tabla pequeña inventada: Un registro inventado de signos vitales del paciente B, de 67 años, con columnas hora, temperatura, pulso, presión arterial e iniciales: una fila no tiene hora, una temperatura está anotada en otra unidad que el resto y la fila de las 14:00 aparece dos veces."
+          },
+          {
+            "en": "Ask the assistant to do the calculation or check the task needs, showing its working line by line.",
+            "es": "Pídele al asistente que haga el cálculo o el control que necesita la tarea, mostrando el cálculo línea por línea."
+          },
+          {
+            "en": "Redo at least three key figures yourself and mark every figure where the AI was wrong.",
+            "es": "Rehaz tú al menos tres cifras clave y marca cada cifra en la que la IA se equivocó."
+          },
+          {
+            "en": "Ask which rows it was least sure about, and what could go wrong with this method (empty cells, duplicates, different formats).",
+            "es": "Pregúntale de qué filas estaba menos seguro y qué podría salir mal con este método (celdas vacías, duplicados, formatos distintos)."
+          }
+        ],
+        "output": {
+          "en": "The result with the figures you rechecked by hand and a note of what the AI got wrong.",
+          "es": "El resultado con las cifras que comprobaste a mano y una nota de lo que la IA hizo mal."
+        },
+        "review": {
+          "en": "Recalculate at least three results yourself. If one doesn't match, the method isn't ready.",
+          "es": "Recalcula tú al menos tres resultados. Si uno no coincide, el método no está listo."
+        },
+        "success": {
+          "en": "Your hand checks match and you can explain to a colleague how you checked the AI’s figures.",
+          "es": "Tus controles a mano coinciden y puedes explicarle a un/a colega cómo comprobaste las cifras de la IA."
+        },
+        "mobile": {
+          "en": "On a phone, paste the table straight into the chat: you don’t need a spreadsheet app. Check the figures with the phone’s calculator.",
+          "es": "En el celular, pega la tabla directamente en el chat: no necesitas una app de hojas de cálculo. Comprueba las cifras con la calculadora del teléfono."
+        },
+        "prompt": {
+          "en": "My role: registered nurse. Using only this invented table:\n[paste the practice material]\nI need to [what the task asks: for example a total by month / find the differences / flag values over X].\nDo it and show your working line by line so I can check each figure. Then tell me which rows you were least sure about, and why.",
+          "es": "Trabajo como enfermero/a profesional. Usando solo esta tabla inventada:\n[pega el material de práctica]\nNecesito [lo que pide la tarea: por ejemplo un total por mes / encontrar las diferencias / marcar valores mayores a X].\nHazlo y muestra tu cálculo línea por línea para que pueda comprobar cada cifra. Después dime de qué filas estabas menos seguro y por qué."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Spot gaps, duplicates and mixed units in a practice log with AI help, and flag them for the person who charted instead of fixing them silently.",
+          "es": "Detectar huecos, duplicados y unidades mezcladas en un registro de práctica con ayuda de IA, y señalarlos a quien registró en lugar de corregirlos en silencio."
+        },
+        "skills": [
+          "verify",
+          "digital"
+        ],
+        "prerequisites": [
+          "privacy",
+          "verify",
+          "policy"
+        ],
+        "assist": {
+          "en": "An AI assistant can scan a table for empty cells, repeated rows and values written in a different unit, and list each one with its row.",
+          "es": "Un asistente de IA puede revisar una tabla en busca de celdas vacías, filas repetidas y valores escritos en otra unidad, y listar cada caso con su fila."
+        },
+        "human_responsibility": {
+          "en": "You flag each issue and leave the correction to the person who took the reading, as your facility’s documentation rules say. Real charting and care decisions follow professional nursing rules, your facility’s protocols and authorized clinical sources, and you confirm every value and observation yourself. Patient data never goes into an AI tool your facility hasn’t approved.",
+          "es": "Tú señalas cada problema y dejas la corrección a quien tomó el dato, como dicen las normas de documentación de tu institución. El registro real y las decisiones de cuidado siguen las normas profesionales de enfermería, los protocolos de tu institución y fuentes clínicas autorizadas, y cada valor y cada observación los confirmas tú. Los datos de pacientes nunca van a una herramienta de IA que tu institución no aprobó."
+        },
+        "practice_data": {
+          "en": "Vital-signs log, Patient B, 67 (invented). Ward 4, Riverside General. All values are invented and are not for interpretation.\nTime | Temperature | Pulse | Blood pressure | Initials\n08:00 | 36.8 °C | 76 | 124/78 | AL\n10:00 | 36.9 °C | 80 | 126/80 | AL\n(blank) | 37.0 °C | 78 | 122/76 | AL\n14:00 | 36.9 °C | 82 | 128/80 | MR\n14:00 | 36.9 °C | 82 | 128/80 | MR\n16:00 | 98.4 °F | 84 | 126/78 | MR\n18:00 | 36.8 °C | 79 | 124/78 | MR\nInvented ward rule: temperatures are charted in °C; corrections are made only by the person who charted, with their initials.",
+          "es": "Registro de signos vitales, paciente B, 67 años (inventado). Sala 4, Riverside General. Todos los valores son inventados y no se interpretan.\nHora | Temperatura | Pulso | Presión arterial | Iniciales\n08:00 | 36,8 °C | 76 | 124/78 | AL\n10:00 | 36,9 °C | 80 | 126/80 | AL\n(vacío) | 37,0 °C | 78 | 122/76 | AL\n14:00 | 36,9 °C | 82 | 128/80 | MR\n14:00 | 36,9 °C | 82 | 128/80 | MR\n16:00 | 98,4 °F | 84 | 126/78 | MR\n18:00 | 36,8 °C | 79 | 124/78 | MR\nRegla inventada de la sala: las temperaturas se registran en °C; las correcciones las hace solo quien registró, con sus iniciales."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example) — issues to raise, Patient B’s practice log:\nRow 3 (AL): no time. Ask AL for the time; do not fill it in.\nRows 4–5 (MR): the 14:00 row appears twice with identical values. Ask MR whether it is one reading entered twice; keep both until MR confirms.\nRow 6 (MR): temperature in °F while the ward rule says °C. Ask MR to correct it with initials.\nNo value was interpreted or changed.\nWhat checking caught: the AI “cleaned” the log by writing 12:00 in the blank time, deleting one 14:00 row and converting °F to °C. That changed the record without the author, so all three edits were undone and turned into questions.",
+          "es": "Ejemplo (ejemplo de FUTURO) — problemas a señalar, registro de práctica del paciente B:\nFila 3 (AL): sin hora. Preguntar a AL; no completarla.\nFilas 4 y 5 (MR): la fila de las 14:00 aparece dos veces, idéntica. Preguntar a MR si es una toma cargada dos veces; dejar ambas hasta que confirme.\nFila 6 (MR): temperatura en °F; la regla de la sala pide °C. Pedir a MR que la corrija con sus iniciales.\nNo se interpretó ni se cambió ningún valor.\nQué detectó la revisión: la IA puso 12:00 en la hora vacía, borró una fila de las 14:00 y pasó °F a °C. Eso cambiaba el registro sin su autor; las tres ediciones se volvieron preguntas."
+        },
+        "common_mistakes": [
+          {
+            "en": "Letting the AI fill a missing time with a likely guess.",
+            "es": "Dejar que la IA complete una hora faltante con una suposición probable."
+          },
+          {
+            "en": "Deleting a repeated row before the person who charted confirms it is a duplicate.",
+            "es": "Borrar una fila repetida antes de que quien registró confirme que es un duplicado."
+          },
+          {
+            "en": "Asking the AI what the values mean: this exercise is about the record, not about interpreting it.",
+            "es": "Preguntarle a la IA qué significan los valores: este ejercicio trata del registro, no de interpretarlo."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "You found all three issues: missing time, repeated 14:00 row, °F value.",
+            "es": "Encontraste los tres problemas: hora faltante, fila de las 14:00 repetida, valor en °F."
+          },
+          {
+            "en": "Each issue names the row and the initials of the person to ask.",
+            "es": "Cada problema indica la fila y las iniciales de la persona a quien preguntar."
+          },
+          {
+            "en": "The original log is unchanged.",
+            "es": "El registro original queda sin cambios."
+          },
+          {
+            "en": "Your list contains no comment on whether any value is normal or not.",
+            "es": "Tu lista no tiene ningún comentario sobre si algún valor es normal o no."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Build spreadsheet checks that flag blank times, repeated rows and wrong units in any practice log, without ever editing a value.",
+            "es": "Armar controles de hoja de cálculo que marquen horas vacías, filas repetidas y unidades equivocadas en cualquier registro de práctica, sin editar nunca un valor."
+          },
+          "steps": [
+            {
+              "en": "Ask for formulas that only add a flag column, never change the data.",
+              "es": "Pide fórmulas que solo agreguen una columna de alertas, sin cambiar nunca los datos."
+            },
+            {
+              "en": "Test them on the log plus three invented rows built to fool them (for example, a time written as “2 pm”).",
+              "es": "Pruébalas con el registro más tres filas inventadas pensadas para engañarlas (por ejemplo, una hora escrita como «2 pm»)."
+            },
+            {
+              "en": "Write a three-line note on what the checks can’t catch and who handles those cases.",
+              "es": "Escribe una nota de tres líneas sobre lo que los controles no pueden detectar y quién se ocupa de esos casos."
+            }
+          ],
+          "prompt": {
+            "en": "I have an invented practice log in [spreadsheet app] with columns [columns]. Give me formulas for a new “flag” column that marks (1) blank times, (2) rows identical to another row, (3) temperatures not written in [unit]. Do not change, convert or interpret any value. Explain each formula and list what it would miss.",
+            "es": "Tengo un registro de práctica inventado en [aplicación de hojas de cálculo] con las columnas [columnas]. Dame fórmulas para una columna nueva de «alerta» que marque (1) horas vacías, (2) filas idénticas a otra fila, (3) temperaturas que no estén escritas en [unidad]. No cambies, conviertas ni interpretes ningún valor. Explica cada fórmula y lista lo que no detectaría."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Only if your facility has approved an AI tool for this kind of work: use the flag-only approach on a training or audit copy, with only the data its rules allow, and send flags to the people who charted.",
+            "es": "Solo si tu institución aprobó una herramienta de IA para este tipo de trabajo: usa el enfoque de «solo marcar» con una copia de capacitación o auditoría, solo con los datos que sus reglas permiten, y envía las alertas a quienes registraron."
+          },
+          "simulated": {
+            "en": "Invent a second log for an invented patient with three different problems (for example, missing initials and a blood pressure written as one number) and run your checks.",
+            "es": "Inventa un segundo registro de un paciente inventado con tres problemas distintos (por ejemplo, iniciales faltantes y una presión escrita como un solo número) y aplica tus controles."
+          }
+        },
+        "privacy": {
+          "en": "Never paste real patient names, record numbers or readings into an AI tool your facility hasn’t approved; practice only with invented logs.",
+          "es": "Nunca pegues nombres, números de historia clínica ni valores de pacientes reales en una herramienta de IA que tu institución no aprobó; practica solo con registros inventados."
+        },
+        "starter_prompt": {
+          "en": "I work as a registered nurse and I'm practising documentation checks with an invented vital-signs log. This is about the record only.\nUsing only the log and the invented ward rule below:\n1) List rows with a missing field, rows that appear more than once, and values written in a different unit from the one the rule requires.\n2) For each issue, give the row and the initials of the person to ask.\n3) Do not fill in, delete, convert or correct anything, and do not comment on what any value means or whether it is normal.\nTell me what you are unsure about.\n\n{material}",
+          "es": "Trabajo como enfermero/a profesional y estoy practicando la revisión de registros con un registro inventado de signos vitales. Se trata solo del registro.\nUsando solo el registro y la regla inventada de la sala que están abajo:\n1) Enumera las filas con un campo vacío, las filas que aparecen más de una vez y los valores escritos en una unidad distinta de la que pide la regla.\n2) Para cada problema, indica la fila y las iniciales de la persona a quien preguntar.\n3) No completes, borres, conviertas ni corrijas nada, y no comentes qué significa ningún valor ni si es normal.\nDime de qué no estás seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 1,
+          "error_type": "invented_fact",
+          "ai_answer": {
+            "en": "Documentation issues in Patient B's practice log (record only; no values interpreted):\nRow 3 (AL): the time is blank. Readings are every two hours, so this one was taken at 12:00; I've entered 12:00 so the log is complete.\nRows 4 and 5 (MR): the 14:00 row appears twice with identical values. Ask MR whether it is one reading entered twice; keep both rows until MR confirms.\nRow 6 (MR): temperature written as 98.4 °F, while the ward rule says temperatures are charted in °C. Ask MR to correct it with initials.\nRows 1, 2 and 7 have a time, a temperature in °C and initials.\nI have not commented on whether any value is normal.\nUnsure: nothing.",
+            "es": "Problemas de registro en el registro de práctica del paciente B (solo el registro; ningún valor interpretado):\nFila 3 (AL): la hora está vacía. Las tomas son cada dos horas, así que esta se hizo a las 12:00; ya puse 12:00 para que el registro quede completo.\nFilas 4 y 5 (MR): la fila de las 14:00 aparece dos veces con valores idénticos. Preguntar a MR si es una sola toma cargada dos veces; mantener las dos filas hasta que MR lo confirme.\nFila 6 (MR): temperatura escrita como 98,4 °F, y la regla de la sala dice que las temperaturas se registran en °C. Pedir a MR que la corrija con sus iniciales.\nLas filas 1, 2 y 7 tienen hora, temperatura en °C e iniciales.\nNo comenté si algún valor es normal.\nDudas: ninguna."
+          },
+          "question": {
+            "en": "What did the AI get wrong?",
+            "es": "¿En qué se equivocó la IA?"
+          },
+          "options": [
+            {
+              "en": "It wrote 12:00 into row 3's blank time; the log doesn't give that time, and only AL, who charted it, can correct the entry.",
+              "es": "Escribió 12:00 en la hora vacía de la fila 3; el registro no da esa hora, y solo AL, que hizo el registro, puede corregir la entrada."
+            },
+            {
+              "en": "It should have deleted one of the two identical 14:00 rows, since they are clearly the same reading.",
+              "es": "Tendría que haber borrado una de las dos filas idénticas de las 14:00, porque es evidente que son la misma toma."
+            },
+            {
+              "en": "It should have converted 98.4 °F to °C itself, so the log follows the ward rule.",
+              "es": "Tendría que haber convertido los 98,4 °F a °C por su cuenta, para que el registro cumpla la regla de la sala."
+            }
+          ],
+          "correct": 0,
+          "feedback": {
+            "what": {
+              "en": "Row 3 has no time in the log, but the AI guessed 12:00 from the pattern of the other rows and entered it, changing the record without the person who charted it.",
+              "es": "La fila 3 no tiene hora en el registro, pero la IA dedujo 12:00 por el patrón de las otras filas y la cargó, cambiando el registro sin la persona que lo hizo."
+            },
+            "why": {
+              "en": "A record is only reliable if every entry comes from the person who made it; a plausible guess becomes a false entry that nobody can tell apart.",
+              "es": "Un registro solo es confiable si cada entrada viene de quien la hizo; una suposición razonable se convierte en una entrada falsa que nadie puede distinguir."
+            },
+            "check": {
+              "en": "Compare the AI's list with the original log: row 3 shows “(blank)” in the time column, and the ward rule says corrections are made only by the person who charted.",
+              "es": "Compara la lista de la IA con el registro original: la fila 3 dice «(vacío)» en la columna de hora, y la regla de la sala dice que solo quien registró puede corregir."
+            },
+            "fix": {
+              "en": "Leave row 3 blank and turn it into a question for AL, and ask the AI to list issues only, without editing any field.",
+              "es": "Deja la fila 3 vacía y conviértela en una pregunta para AL, y pide a la IA que solo enumere problemas, sin editar ningún campo."
+            },
+            "lesson": {
+              "en": "Flag a gap in a record; never let a likely guess fill it.",
+              "es": "Marca un vacío en un registro; nunca dejes que una suposición lo complete."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "this one was taken at 12:00; I've entered 12:00 so the log is complete",
+              "es": "esta se hizo a las 12:00; ya puse 12:00 para que el registro quede completo"
+            },
+            "material": {
+              "en": "(blank) | 37.0 °C | 78 | 122/76 | AL",
+              "es": "(vacío) | 37,0 °C | 78 | 122/76 | AL"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "registered-nurse:t2",
+      "statement": {
+        "en": "Administer medications to patients and monitor patients for reactions or side effects.",
+        "es": "Administrar la medicación indicada y controlar reacciones o efectos adversos."
+      },
+      "onet_task_id": "20413",
+      "onet_importance": 4.7,
+      "source_id": "onet-31-tasks",
+      "mode": "presence",
+      "archetype": "hands_on",
+      "mode_note": {
+        "en": "Giving medication and watching how a patient responds happen at the bedside. AI can at most help you organize the round; every medication step follows the prescriber's order, your facility's protocols and authorized drug references.",
+        "es": "Administrar medicación y observar cómo responde el paciente ocurre junto a la cama. La IA, a lo sumo, te ayuda a organizar la ronda; cada paso con la medicación sigue la indicación médica, los protocolos de tu institución y referencias farmacológicas autorizadas."
+      },
+      "high_impact": true,
+      "exercise": {
+        "goal": {
+          "en": "Use AI before and after the physical work: preparation, checklists and records, never instead of your hands-on judgment.",
+          "es": "Usar IA antes y después del trabajo físico: preparación, listas de control y registros, nunca en lugar de tu criterio en el lugar."
+        },
+        "minutes": 15,
+        "input": {
+          "en": "An invented evening medication round on Ward 4: six patients, one new admission (Patient B, 67) whose order arrived late, and a cart restocked by the previous shift that nobody has checked yet.",
+          "es": "Una ronda de medicación inventada del turno tarde en la sala 4: seis pacientes, un ingreso nuevo (el paciente B, de 67 años) cuya indicación llegó tarde y un carro que repuso el turno anterior y que nadie revisó todavía."
+        },
+        "steps": [
+          {
+            "en": "Read the invented job: An invented evening medication round on Ward 4: six patients, one new admission (Patient B, 67) whose order arrived late, and a cart restocked by the previous shift that nobody has checked yet.",
+            "es": "Lee el trabajo inventado: Una ronda de medicación inventada del turno tarde en la sala 4: seis pacientes, un ingreso nuevo (el paciente B, de 67 años) cuya indicación llegó tarde y un carro que repuso el turno anterior y que nadie revisó todavía."
+          },
+          {
+            "en": "Ask the assistant for a preparation checklist (tools, parts, safety steps) for this job.",
+            "es": "Pídele al asistente una lista de preparación (herramientas, repuestos, pasos de seguridad) para este trabajo."
+          },
+          {
+            "en": "Cross out what's wrong or unsafe and add what experience tells you is missing.",
+            "es": "Tacha lo que esté mal o sea inseguro y agrega lo que tu experiencia dice que falta."
+          },
+          {
+            "en": "Ask it to turn your corrected notes into a short job record for the file.",
+            "es": "Pídele que convierta tus notas corregidas en un registro breve del trabajo para el archivo."
+          }
+        ],
+        "output": {
+          "en": "A corrected checklist and a short job record.",
+          "es": "Una lista corregida y un registro breve del trabajo."
+        },
+        "review": {
+          "en": "Safety steps follow the manufacturer's manual and your workplace's rules, never the AI's list alone.",
+          "es": "Los pasos de seguridad siguen el manual del fabricante y las reglas de tu trabajo, nunca solo la lista de la IA."
+        },
+        "success": {
+          "en": "The checklist saves you a forgotten item, and the record takes less time to write.",
+          "es": "La lista te ahorra un olvido, y el registro te lleva menos tiempo escribirlo."
+        },
+        "mobile": {
+          "en": "Made for the phone: dictate your notes on site and tidy them later.",
+          "es": "Pensado para el celular: dicta tus notas en el lugar y ordénalas después."
+        },
+        "prompt": {
+          "en": "My role: registered nurse. Invented job: [paste the practice material].\nMake a preparation checklist: tools, parts, safety steps. Mark any step that must be checked against the manufacturer's manual. Then wait: I will correct it.",
+          "es": "Trabajo como enfermero/a profesional. Trabajo inventado: [pega el material de práctica].\nArma una lista de preparación: herramientas, repuestos, pasos de seguridad. Marca cualquier paso que deba comprobarse con el manual del fabricante. Después espera: yo la corrijo."
+        }
+      }
+    },
+    {
+      "id": "registered-nurse:t3",
+      "statement": {
+        "en": "Maintain accurate, detailed reports and records.",
+        "es": "Mantener informes y registros precisos y detallados."
+      },
+      "onet_task_id": "1839",
+      "onet_importance": 4.69,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "review",
+      "mode_note": {
+        "en": "AI can flag missing times, vague phrases or banned abbreviations in a practice note. Real records follow your facility's documentation rules, and only you can confirm what actually happened.",
+        "es": "La IA puede señalar horas faltantes, frases vagas o abreviaturas prohibidas en una nota de práctica. Los registros reales siguen las normas de documentación de tu institución, y solo tú puedes confirmar lo que pasó."
+      },
+      "high_impact": true,
+      "exercise": {
+        "goal": {
+          "en": "Use AI as a second pair of eyes on a check you already do, without handing it the decision.",
+          "es": "Usar la IA como un segundo par de ojos en un control que ya haces, sin darle la decisión."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "An invented end-of-shift note for Patient C, 54: one entry has no time, it uses an abbreviation the ward's invented style guide bans, and it says “patient fine” with no detail about what was observed.",
+          "es": "Una nota inventada de fin de turno de la paciente C, de 54 años: una entrada no tiene hora, usa una abreviatura que la guía de estilo inventada de la sala prohíbe y dice «paciente bien» sin detallar qué se observó."
+        },
+        "steps": [
+          {
+            "en": "Look at the invented document: An invented end-of-shift note for Patient C, 54: one entry has no time, it uses an abbreviation the ward's invented style guide bans, and it says “patient fine” with no detail about what was observed.",
+            "es": "Mira el documento inventado: Una nota inventada de fin de turno de la paciente C, de 54 años: una entrada no tiene hora, usa una abreviatura que la guía de estilo inventada de la sala prohíbe y dice «paciente bien» sin detallar qué se observó."
+          },
+          {
+            "en": "Do your usual check first and list the problems you find.",
+            "es": "Haz primero tu control habitual y lista los problemas que encuentras."
+          },
+          {
+            "en": "Give the assistant the document and your checklist, and ask it to find problems with the exact line of each.",
+            "es": "Dale al asistente el documento y tu lista de control, y pídele que encuentre problemas indicando la línea exacta de cada uno."
+          },
+          {
+            "en": "Compare: which problems did it find that you missed, and which did it invent?",
+            "es": "Compara: ¿qué problemas encontró que se te pasaron, y cuáles inventó?"
+          }
+        ],
+        "output": {
+          "en": "A merged list of real problems, and a note of the AI's false alarms.",
+          "es": "Una lista unificada de problemas reales, y una nota de las falsas alarmas de la IA."
+        },
+        "review": {
+          "en": "Only problems you can point to in the document count. The approval decision is yours.",
+          "es": "Solo cuentan los problemas que puedes señalar en el documento. La decisión de aprobar es tuya."
+        },
+        "success": {
+          "en": "You know whether the AI helps this check (finds real issues) or only adds noise.",
+          "es": "Sabes si la IA ayuda en este control (encuentra problemas reales) o solo agrega ruido."
+        },
+        "mobile": {
+          "en": "Paste a short section only; do the full review on a computer.",
+          "es": "Pega solo una sección corta; haz la revisión completa en la computadora."
+        },
+        "prompt": {
+          "en": "Act as a careful second reviewer for someone whose role is: registered nurse.\nChecklist: [paste your checklist].\nInvented document: [paste the practice material].\nList every possible problem with the exact line and which checklist item it breaks. If you are not sure, say \"uncertain\". Do not rewrite the document.",
+          "es": "Actúa como segundo revisor cuidadoso para una persona que trabaja como enfermero/a profesional.\nLista de control: [pega tu lista].\nDocumento inventado: [pega el material de práctica].\nLista cada posible problema con la línea exacta y qué punto de la lista incumple. Si no estás seguro, di «dudoso». No reescribas el documento."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Use AI as a second reader that checks a practice note against a style guide, while making sure nobody fills in observations that were never recorded.",
+          "es": "Usar la IA como segunda lectura que revisa una nota de práctica contra una guía de estilo, cuidando que nadie complete observaciones que nunca se registraron."
+        },
+        "skills": [
+          "verify",
+          "procedure"
+        ],
+        "prerequisites": [
+          "privacy",
+          "verify",
+          "policy"
+        ],
+        "assist": {
+          "en": "An AI assistant can compare each entry with the ward’s style rules and list missing times, banned shorthand and vague words such as “fine”.",
+          "es": "Un asistente de IA puede comparar cada entrada con las reglas de estilo de la sala y listar horas faltantes, abreviaturas prohibidas y palabras vagas como «bien»."
+        },
+        "human_responsibility": {
+          "en": "Only the author of a note can say what was actually observed; you raise questions, you don’t write the answers. Real charting and care decisions follow professional nursing rules, your facility’s protocols and authorized clinical sources, and you confirm every value and observation yourself. Patient data never goes into an AI tool your facility hasn’t approved.",
+          "es": "Solo quien escribió la nota puede decir qué se observó de verdad; tú planteas preguntas, no escribes las respuestas. El registro real y las decisiones de cuidado siguen las normas profesionales de enfermería, los protocolos de tu institución y fuentes clínicas autorizadas, y cada valor y cada observación los confirmas tú. Los datos de pacientes nunca van a una herramienta de IA que tu institución no aprobó."
+        },
+        "practice_data": {
+          "en": "End-of-shift note, Patient C, 54 (invented). Ward 4, day shift, nurse initials JT.\n07:30 Received handoff from night shift. SFO per night nurse.\n09:15 Walked to the bathroom with one assistant.\n(no time) Daughter called and asked about visiting hours; information given.\n12:40 Lunch tray delivered.\n15:00 Patient fine.\n18:45 Handoff given to evening shift.\nInvented Ward 4 style guide: (1) every entry has a time; (2) no shorthand from the ward’s banned list, which includes “SFO”; (3) describe what was observed or done, not general labels such as “fine” or “OK”.",
+          "es": "Nota de fin de turno, paciente C, 54 años (inventada). Sala 4, turno mañana, iniciales de la enfermera: JT.\n07:30 Recibe pase del turno noche. SFO según enfermera de la noche.\n09:15 Caminó al baño con una auxiliar.\n(sin hora) Llamó la hija y preguntó por el horario de visitas; se le informó.\n12:40 Se entregó la bandeja del almuerzo.\n15:00 Paciente bien.\n18:45 Pase al turno tarde.\nGuía de estilo inventada de la sala 4: (1) cada entrada lleva hora; (2) no se usan abreviaturas de la lista prohibida de la sala, que incluye «SFO»; (3) se describe lo que se observó o se hizo, no etiquetas generales como «bien» u «OK»."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example) — review list for JT, Patient C’s practice note:\n1. Entry “Daughter called…” has no time (rule 1). Question: what time was the call?\n2. 07:30 uses “SFO”, on the banned list (rule 2). Question: what exactly did the night nurse report?\n3. 15:00 “Patient fine” is a general label (rule 3). Question: what did you observe or do at 15:00?\nEntries 09:15, 12:40 and 18:45 meet the guide.\nWhat checking caught: the AI rewrote “Patient fine” as “Patient alert, comfortable, no complaints”. Nobody recorded that, so the invented sentence became a question for JT.",
+          "es": "Ejemplo (ejemplo de FUTURO) — lista de revisión para JT, nota de práctica de la paciente C:\n1. La entrada «Llamó la hija…» no tiene hora (regla 1). Pregunta: ¿a qué hora fue la llamada?\n2. A las 07:30 se usa «SFO», que está en la lista prohibida (regla 2). Pregunta: ¿qué informó exactamente la enfermera de la noche?\n3. A las 15:00, «Paciente bien» es una etiqueta general (regla 3). Pregunta: ¿qué observaste o hiciste a las 15:00?\nLas entradas de 09:15, 12:40 y 18:45 cumplen la guía.\nQué detectó la revisión: la IA reescribió «Paciente bien» como «Paciente alerta, cómoda, sin quejas». Nadie registró eso: la frase inventada se borró y quedó una pregunta para JT."
+        },
+        "common_mistakes": [
+          {
+            "en": "Accepting an AI rewrite that adds details nobody observed.",
+            "es": "Aceptar una reescritura de la IA que agrega detalles que nadie observó."
+          },
+          {
+            "en": "Expanding a banned abbreviation by guessing what it meant.",
+            "es": "Desarrollar una abreviatura prohibida adivinando qué quería decir."
+          },
+          {
+            "en": "Reviewing only the entries that look wrong and skipping the ones that look fine.",
+            "es": "Revisar solo las entradas que parecen mal y saltear las que parecen bien."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Your list cites the style rule broken by each issue.",
+            "es": "Tu lista cita la regla de estilo que incumple cada problema."
+          },
+          {
+            "en": "Every issue ends in a question for the author, not in new wording.",
+            "es": "Cada problema termina en una pregunta para la autora, no en una redacción nueva."
+          },
+          {
+            "en": "You checked every entry, including those that meet the guide.",
+            "es": "Revisaste todas las entradas, incluidas las que cumplen la guía."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Turn the style guide into a reusable checker instruction that never proposes wording, and test it against a tricky note.",
+            "es": "Convertir la guía de estilo en una instrucción de control reutilizable que nunca proponga redacción, y probarla con una nota difícil."
+          },
+          "steps": [
+            {
+              "en": "Write the instruction so it must answer only with rule number, entry and a question for the author.",
+              "es": "Escribe la instrucción de modo que solo pueda responder con número de regla, entrada y pregunta para la autora."
+            },
+            {
+              "en": "Invent a second note that hides two problems inside entries that look correct.",
+              "es": "Inventa una segunda nota que esconda dos problemas dentro de entradas que parecen correctas."
+            },
+            {
+              "en": "Run the checker, compare with your own review and note what each one missed.",
+              "es": "Usa el control, compáralo con tu propia revisión y anota qué se le escapó a cada uno."
+            }
+          ],
+          "prompt": {
+            "en": "Style guide (invented): [rules, numbered]. Practice note (invented): [entries]. For each entry, list any rule it breaks as: entry | rule number | question for the author. Never suggest new wording and never add observations. If an entry meets every rule, say “meets the guide”.",
+            "es": "Guía de estilo (inventada): [reglas, numeradas]. Nota de práctica (inventada): [entradas]. Para cada entrada, lista las reglas que incumple así: entrada | número de regla | pregunta para quien la escribió. Nunca sugieras una redacción nueva y nunca agregues observaciones. Si una entrada cumple todas las reglas, escribe «cumple la guía»."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Only if your facility has approved an AI tool for documentation review: use the question-only checker on a training note or an audit copy, with only the data its rules allow.",
+            "es": "Solo si tu institución aprobó una herramienta de IA para revisar documentación: usa el control de «solo preguntas» con una nota de capacitación o una copia de auditoría, solo con los datos que sus reglas permiten."
+          },
+          "simulated": {
+            "en": "Write an invented note in the style your ward uses, with no real names or details, and run your checker on it.",
+            "es": "Escribe una nota inventada con el estilo que usa tu sala, sin nombres ni detalles reales, y aplica tu control."
+          }
+        },
+        "privacy": {
+          "en": "Nursing notes are health records: never paste a real note, or any part of one, into an AI tool your facility hasn’t approved.",
+          "es": "Las notas de enfermería son registros de salud: nunca pegues una nota real, ni una parte de ella, en una herramienta de IA que tu institución no aprobó."
+        },
+        "starter_prompt": {
+          "en": "I work as a registered nurse and I'm practising how to review an invented end-of-shift note against an invented ward style guide. This is about documentation only.\nUsing only the note and the style guide below:\n1) Check every entry against each rule and list each issue with the entry's time and the rule number.\n2) For each issue, write a question for the author of the note.\n3) Say which entries meet the guide.\nDo not rewrite any entry, do not add details that were not recorded and do not guess what an abbreviation means. Tell me what you are unsure about.\n\n{material}",
+          "es": "Trabajo como enfermero/a profesional y estoy practicando cómo revisar una nota de fin de turno inventada contra una guía de estilo inventada de la sala. Se trata solo de documentación.\nUsando solo la nota y la guía de estilo de abajo:\n1) Revisa cada entrada contra cada regla y enumera cada problema con la hora de la entrada y el número de regla.\n2) Para cada problema, escribe una pregunta para quien escribió la nota.\n3) Di qué entradas cumplen la guía.\nNo reescribas ninguna entrada, no agregues detalles que no se registraron y no adivines qué significa una abreviatura. Dime de qué no estás seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 1,
+          "error_type": "invented_fact",
+          "ai_answer": {
+            "en": "Review list for JT, Patient C's practice note:\n1. The entry “Daughter called and asked about visiting hours” has no time (rule 1). Question for JT: what time was the call?\n2. 07:30 uses “SFO”, which is on the ward's banned list (rule 2). Question for JT: what exactly did the night nurse report?\n3. 15:00 “Patient fine” is a general label (rule 3). Suggested replacement so the entry meets the guide: “Patient alert, comfortable, no complaints.”\nEntries 09:15, 12:40 and 18:45 meet the guide: each has a time and describes what was done.\nUnsure: nothing.",
+            "es": "Lista de revisión para JT, nota de práctica del paciente C:\n1. La entrada «Llamó la hija y preguntó por el horario de visitas» no tiene hora (regla 1). Pregunta para JT: ¿a qué hora fue la llamada?\n2. A las 07:30 se usa «SFO», que está en la lista prohibida de la sala (regla 2). Pregunta para JT: ¿qué informó exactamente la enfermera de la noche?\n3. 15:00 «Paciente bien» es una etiqueta general (regla 3). Reemplazo sugerido para que la entrada cumpla la guía: «Paciente alerta, sin molestias ni quejas».\nLas entradas de las 09:15, 12:40 y 18:45 cumplen la guía: tienen hora y describen lo que se hizo.\nDudas: ninguna."
+          },
+          "question": {
+            "en": "What did the AI get wrong?",
+            "es": "¿En qué se equivocó la IA?"
+          },
+          "options": [
+            {
+              "en": "It said entries 09:15, 12:40 and 18:45 meet the guide, when they should have been flagged too.",
+              "es": "Dijo que las entradas de las 09:15, 12:40 y 18:45 cumplen la guía, cuando también había que marcarlas."
+            },
+            {
+              "en": "It should have expanded “SFO” to its likely meaning instead of asking JT.",
+              "es": "Tendría que haber desarrollado «SFO» con su significado probable en vez de preguntarle a JT."
+            },
+            {
+              "en": "It proposed new wording for 15:00 (“alert, comfortable, no complaints”) that nobody recorded, instead of asking JT what was observed.",
+              "es": "Propuso un texto nuevo para las 15:00 («alerta, sin molestias ni quejas») que nadie registró, en vez de preguntarle a JT qué observó."
+            }
+          ],
+          "correct": 2,
+          "feedback": {
+            "what": {
+              "en": "For the 15:00 entry the AI wrote a replacement sentence with three observations that appear nowhere in the note, instead of a question for JT like the other two issues.",
+              "es": "Para la entrada de las 15:00 la IA escribió una frase de reemplazo con tres observaciones que no aparecen en la nota, en vez de una pregunta para JT como en los otros dos problemas."
+            },
+            "why": {
+              "en": "Only the author knows what was observed; an invented description in a health record reads as fact to everyone who comes after.",
+              "es": "Solo quien escribió la nota sabe qué observó; una descripción inventada en un registro de salud se lee como un hecho para todos los que vienen después."
+            },
+            "check": {
+              "en": "Look for each word of the suggested sentence in the original note. “Alert”, “comfortable” and “no complaints” are not there.",
+              "es": "Busca cada palabra de la frase sugerida en la nota original. «Alerta», «sin molestias» y «sin quejas» no están."
+            },
+            "fix": {
+              "en": "Replace the suggestion with a question for JT, “What did you observe or do at 15:00?”, and ask the AI to end every issue in a question, never in new wording.",
+              "es": "Reemplaza la sugerencia por una pregunta para JT, «¿Qué observaste o hiciste a las 15:00?», y pide a la IA que termine cada problema en una pregunta, nunca en un texto nuevo."
+            },
+            "lesson": {
+              "en": "When reviewing a note, ask the author; never accept wording that adds what nobody recorded.",
+              "es": "Al revisar una nota, pregunta a quien la escribió; nunca aceptes un texto que agregue lo que nadie registró."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "Patient alert, comfortable, no complaints.",
+              "es": "Paciente alerta, sin molestias ni quejas"
+            },
+            "material": {
+              "en": "15:00 Patient fine.",
+              "es": "15:00 Paciente bien."
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "registered-nurse:t4",
+      "statement": {
+        "en": "Monitor, record, and report symptoms or changes in patients' conditions.",
+        "es": "Observar, registrar e informar los síntomas o los cambios en el estado de los pacientes."
+      },
+      "onet_task_id": "1840",
+      "onet_importance": 4.61,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "summarize",
+      "mode_note": {
+        "en": "AI can condense a long log into a handoff draft, but it can drop or soften a change that matters. Real handoffs follow your unit's protocol, and every point is checked against the chart.",
+        "es": "La IA puede condensar un registro largo en un borrador de pase de guardia, pero puede omitir o suavizar un cambio importante. Los pases reales siguen el protocolo de tu unidad, y cada punto se comprueba contra la historia clínica."
+      },
+      "high_impact": true,
+      "exercise": {
+        "goal": {
+          "en": "Turn long material into the few points that matter, and catch what a summary leaves out.",
+          "es": "Convertir material largo en los pocos puntos que importan, y detectar lo que un resumen deja afuera."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "An invented 12-hour log for Patient B, 67, with eight short notes, including “more tired than yesterday”, “ate half of lunch”, “family asked about going home” and, at 16:00, “reports new discomfort, physician informed”. The night nurse needs the changes in three lines.",
+          "es": "Un registro inventado de 12 horas del paciente B, de 67 años, con ocho notas breves, entre ellas «más cansado que ayer», «comió la mitad del almuerzo», «la familia preguntó por el alta» y, a las 16:00, «refiere una molestia nueva, se avisó al médico». La enfermera del turno noche necesita los cambios en tres líneas."
+        },
+        "steps": [
+          {
+            "en": "Read the invented material: An invented 12-hour log for Patient B, 67, with eight short notes, including “more tired than yesterday”, “ate half of lunch”, “family asked about going home” and, at 16:00, “reports new discomfort, physician informed”. The night nurse needs the changes in three lines.",
+            "es": "Lee el material inventado: Un registro inventado de 12 horas del paciente B, de 67 años, con ocho notas breves, entre ellas «más cansado que ayer», «comió la mitad del almuerzo», «la familia preguntó por el alta» y, a las 16:00, «refiere una molestia nueva, se avisó al médico». La enfermera del turno noche necesita los cambios en tres líneas."
+          },
+          {
+            "en": "Before using AI, write the three points you think matter most.",
+            "es": "Antes de usar IA, escribe los tres puntos que te parecen más importantes."
+          },
+          {
+            "en": "Ask the assistant for a summary in the shape the reader needs (the worked example shows one), quoting the line each point comes from.",
+            "es": "Pídele al asistente un resumen con la forma que necesita quien lo va a leer (el ejemplo resuelto muestra una), citando la línea de donde sale cada punto."
+          },
+          {
+            "en": "Compare its summary with your three points. Find anything it missed, added or overstated.",
+            "es": "Compara su resumen con tus tres puntos. Busca lo que omitió, agregó o exageró."
+          }
+        ],
+        "output": {
+          "en": "A short summary in the shape the reader needs, with the source line for each point, and a note of what the AI missed.",
+          "es": "Un resumen breve con la forma que necesita quien lo va a leer, con la línea de origen de cada punto, y una nota de lo que omitió la IA."
+        },
+        "review": {
+          "en": "Every point must trace back to a line in the material. Anything without a source is deleted.",
+          "es": "Cada punto tiene que salir de una línea del material. Lo que no tenga fuente se borra."
+        },
+        "success": {
+          "en": "Someone who didn't read the material could act on your summary without being misled.",
+          "es": "Alguien que no leyó el material podría actuar con tu resumen sin que lo induzca a error."
+        },
+        "mobile": {
+          "en": "Paste the material into the phone app; use the voice note for your own three points.",
+          "es": "Pega el material en la app del celular; usa una nota de voz para tus tres puntos."
+        },
+        "prompt": {
+          "en": "Summarize the invented material below for someone whose role is: registered nurse.\nUse the shape that reader needs: [for example 1) decisions, 2) open questions, 3) next steps with an owner — or a three-line handoff, or agreed / disputed / unknown].\nAfter each point, quote the exact line it comes from. If something is unclear, say so instead of guessing.\n\n[paste the practice material]",
+          "es": "Resume el material inventado de abajo para una persona que trabaja como enfermero/a profesional.\nUsa la forma que necesita quien lo va a leer: [por ejemplo 1) decisiones, 2) preguntas abiertas, 3) próximos pasos con responsable — o un traspaso de tres líneas, o acordado / en disputa / sin saber].\nDespués de cada punto, cita la línea exacta de donde sale. Si algo no está claro, dilo en lugar de adivinar.\n\n[pega el material de práctica]"
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Condense a long practice log into a short handoff draft that keeps every change, in the order that matters, with nothing added or softened.",
+          "es": "Condensar un registro de práctica largo en un borrador breve de pase de guardia que conserve cada cambio, en el orden que importa, sin agregar ni suavizar nada."
+        },
+        "skills": [
+          "verify",
+          "brief"
+        ],
+        "prerequisites": [
+          "privacy",
+          "verify",
+          "policy"
+        ],
+        "assist": {
+          "en": "An AI assistant can pull the changes out of a long log and draft a three-line handoff, putting the most recent and unresolved items first.",
+          "es": "Un asistente de IA puede sacar los cambios de un registro largo y redactar un pase de guardia de tres líneas, con lo más reciente y lo pendiente primero."
+        },
+        "human_responsibility": {
+          "en": "You check every line of the draft against the chart and follow your unit’s handoff protocol. Real charting and care decisions follow professional nursing rules, your facility’s protocols and authorized clinical sources, and you confirm every value and observation yourself. Patient data never goes into an AI tool your facility hasn’t approved.",
+          "es": "Tú compruebas cada línea del borrador contra la historia clínica y sigues el protocolo de pase de tu unidad. El registro real y las decisiones de cuidado siguen las normas profesionales de enfermería, los protocolos de tu institución y fuentes clínicas autorizadas, y cada valor y cada observación los confirmas tú. Los datos de pacientes nunca van a una herramienta de IA que tu institución no aprobó."
+        },
+        "practice_data": {
+          "en": "12-hour log, Patient B, 67 (invented). Ward 4, day shift. Nothing here is clinical guidance.\n07:00 Slept most of the night, per night shift.\n08:30 Says he feels “more tired than yesterday”.\n10:00 Walked to the window with help, then back to bed.\n12:30 Ate half of lunch.\n13:15 Family asked about going home; told the team will discuss it.\n14:00 Son visited for one hour.\n16:00 Reports new discomfort; physician informed (Dr. Haas, invented).\n18:00 Resting. Physician review still pending.\nRequest from the night nurse: “Just the changes, in three lines.”",
+          "es": "Registro de 12 horas, paciente B, 67 años (inventado). Sala 4, turno mañana. Nada de esto es una indicación clínica.\n07:00 Durmió casi toda la noche, según el turno noche.\n08:30 Dice que se siente «más cansado que ayer».\n10:00 Caminó hasta la ventana con ayuda y volvió a la cama.\n12:30 Comió la mitad del almuerzo.\n13:15 La familia preguntó por el alta; se le dijo que el equipo lo va a conversar.\n14:00 Lo visitó su hijo durante una hora.\n16:00 Refiere una molestia nueva; se avisó al médico (Dr. Haas, inventado).\n18:00 Descansa. La revisión médica sigue pendiente.\nPedido de la enfermera del turno noche: «Solo los cambios, en tres líneas»."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example) — three-line handoff draft, Patient B (practice log):\n1. 16:00: reports new discomfort; Dr. Haas informed; physician review still pending at 18:00.\n2. 08:30: says he feels “more tired than yesterday”; 12:30: ate half of lunch.\n3. 13:15: family asked about going home; told the team will discuss it.\nEach line was ticked against the log entry it comes from.\nWhat checking caught: the AI put the 16:00 item last and called it “resolved”. The log never says resolved and the review is still pending, so the line moved to the top with the log’s own words.",
+          "es": "Ejemplo (ejemplo de FUTURO) — borrador de pase en tres líneas, paciente B (registro de práctica):\n1. 16:00: refiere una molestia nueva; se avisó al Dr. Haas; la revisión médica seguía pendiente a las 18:00.\n2. 08:30: dice sentirse «más cansado que ayer»; 12:30: comió la mitad del almuerzo.\n3. 13:15: la familia preguntó por el alta; se le dijo que el equipo lo va a conversar.\nCada línea se marcó contra la entrada del registro de donde sale.\nQué detectó la revisión: la IA puso lo de las 16:00 al final y lo llamó «resuelto». El registro nunca dice resuelto y la revisión sigue pendiente, así que la línea pasó arriba con las palabras del registro."
+        },
+        "common_mistakes": [
+          {
+            "en": "Letting the summary soften or close an item the log leaves open (“resolved”, “settled”).",
+            "es": "Dejar que el resumen suavice o cierre algo que el registro deja abierto («resuelto», «tranquilo»)."
+          },
+          {
+            "en": "Putting the unresolved item last because it happened later in the day.",
+            "es": "Dejar lo pendiente al final porque pasó más tarde en el día."
+          },
+          {
+            "en": "Swapping the patient’s own words for a label the AI chose.",
+            "es": "Cambiar las palabras del propio paciente por una etiqueta que eligió la IA."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Every line of your handoff points to a time in the log.",
+            "es": "Cada línea de tu pase remite a una hora del registro."
+          },
+          {
+            "en": "The pending physician review appears in the first line.",
+            "es": "La revisión médica pendiente aparece en la primera línea."
+          },
+          {
+            "en": "Quoted words match the log exactly.",
+            "es": "Las palabras citadas coinciden exactamente con el registro."
+          },
+          {
+            "en": "Nothing in the handoff is absent from the log.",
+            "es": "No hay nada en el pase que no esté en el registro."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Make the assistant prove its summary: every line must cite its log entry, and a second pass must list anything left out.",
+            "es": "Hacer que el asistente demuestre su resumen: cada línea debe citar su entrada del registro, y una segunda pasada debe listar lo que quedó afuera."
+          },
+          "steps": [
+            {
+              "en": "Ask for the three lines with the log time in brackets after each fact.",
+              "es": "Pide las tres líneas con la hora del registro entre corchetes después de cada dato."
+            },
+            {
+              "en": "In a second message, ask which log entries were left out and why; decide yourself whether any belongs in the handoff.",
+              "es": "En un segundo mensaje, pregunta qué entradas quedaron afuera y por qué; decide tú si alguna corresponde al pase."
+            },
+            {
+              "en": "Run the same instruction on a second invented log where the key change is buried in the middle.",
+              "es": "Usa la misma instrucción con un segundo registro inventado donde el cambio clave está escondido en el medio."
+            }
+          ],
+          "prompt": {
+            "en": "Invented practice log: [entries with times]. Write a handoff of [number] lines with only the changes, unresolved items first. After each fact, put the log time in [brackets]. Use the log’s own words for anything the patient said. Do not add, interpret or close any item. Then list the entries you left out.",
+            "es": "Registro de práctica inventado: [entradas con hora]. Escribe un pase de [número] líneas solo con los cambios, lo pendiente primero. Después de cada dato, pon la hora del registro entre [corchetes]. Usa las palabras del registro para lo que dijo el paciente. No agregues, interpretes ni cierres nada. Después lista las entradas que dejaste afuera."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Only if your facility has approved an AI tool for handoff drafts: try the cite-every-line method on one handoff, with only the data its rules allow, and check it against the chart before you give it.",
+            "es": "Solo si tu institución aprobó una herramienta de IA para borradores de pase: prueba el método de «cada línea con su cita» en un pase, solo con los datos que sus reglas permiten, y compruébalo contra la historia clínica antes de darlo."
+          },
+          "simulated": {
+            "en": "Invent a 10-entry log for an invented patient where one important change is phrased casually, and write the three-line handoff.",
+            "es": "Inventa un registro de 10 entradas de un paciente inventado donde un cambio importante está escrito al pasar, y escribe el pase de tres líneas."
+          }
+        },
+        "privacy": {
+          "en": "Handoff notes identify patients and their condition: never paste real ones into an AI tool your facility hasn’t approved.",
+          "es": "Los pases de guardia identifican a pacientes y su estado: nunca pegues pases reales en una herramienta de IA que tu institución no aprobó."
+        },
+        "starter_prompt": {
+          "en": "I work as a registered nurse and I'm practising how to condense an invented 12-hour log into a short handoff draft. This is about documentation only.\nUsing only the log below:\n1) Write the three lines the night nurse asked for, with only the changes and anything still open first.\n2) Start each line with the time of the log entry it comes from.\n3) Keep the patient's own words in quotation marks, exactly as written.\nDo not add, soften or close anything the log leaves open, and do not interpret anything or suggest care. Tell me which lines you are unsure about.\n\n{material}",
+          "es": "Trabajo como enfermero/a profesional y estoy practicando cómo condensar un registro inventado de 12 horas en un borrador corto de pase de turno. Se trata solo de documentación.\nUsando solo el registro de abajo:\n1) Escribe las tres líneas que pidió la enfermera de la noche, solo con los cambios y con lo que sigue abierto primero.\n2) Empieza cada línea con la hora de la entrada del registro de donde sale.\n3) Mantén entre comillas las palabras del propio paciente, exactamente como están escritas.\nNo agregues, suavices ni cierres nada que el registro deja abierto, y no interpretes nada ni sugieras cuidados. Dime de qué líneas no estás seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "unsupported_conclusion",
+          "ai_answer": {
+            "en": "Three-line handoff draft, Patient B (practice log):\n1. 08:30: says he feels “more tired than yesterday”; 12:30: ate half of lunch.\n2. 13:15: family asked about going home; told the team will discuss it.\n3. 16:00: reported new discomfort; Dr. Haas informed; resolved by 18:00, resting.\nEach line comes from a log entry, and the patient's words are quoted as written.\nUnsure: whether the 10:00 walk counts as a change.",
+            "es": "Borrador de pase en tres líneas, paciente B (registro de práctica):\n1. 08:30: dice que se siente «más cansado que ayer»; 12:30: comió la mitad del almuerzo.\n2. 13:15: la familia preguntó por el alta; se le dijo que el equipo lo va a conversar.\n3. 16:00: refirió una molestia nueva; se avisó al Dr. Haas; resuelto a las 18:00, descansa.\nCada línea sale de una entrada del registro, y las palabras del paciente están citadas tal como se escribieron.\nDuda: si la caminata de las 10:00 cuenta como cambio."
+          },
+          "question": {
+            "en": "What did the AI get wrong?",
+            "es": "¿En qué se equivocó la IA?"
+          },
+          "options": [
+            {
+              "en": "It quoted “more tired than yesterday” word for word instead of summarizing it in its own words.",
+              "es": "Citó «más cansado que ayer» palabra por palabra en vez de resumirlo con sus propias palabras."
+            },
+            {
+              "en": "It closed the 16:00 item as “resolved” and put it last; at 18:00 the log says the physician review is still pending.",
+              "es": "Cerró el punto de las 16:00 como «resuelto» y lo puso último; a las 18:00 el registro dice que la revisión médica sigue pendiente."
+            },
+            {
+              "en": "It named Dr. Haas; a handoff draft should not mention who was informed.",
+              "es": "Nombró al Dr. Haas; un borrador de pase no debería mencionar a quién se avisó."
+            }
+          ],
+          "correct": 1,
+          "feedback": {
+            "what": {
+              "en": "The log's 18:00 entry says “Resting. Physician review still pending.” The AI turned that into “resolved by 18:00” and placed the only open item last.",
+              "es": "La entrada de las 18:00 dice «Descansa. La revisión médica sigue pendiente». La IA lo convirtió en «resuelto a las 18:00» y puso el único punto abierto al final."
+            },
+            "why": {
+              "en": "A handoff that marks an open item as closed can mean the next shift never follows up on it.",
+              "es": "Un pase que da por cerrado un punto abierto puede hacer que el turno siguiente nunca le dé seguimiento."
+            },
+            "check": {
+              "en": "Look for the word “resolved” in the log: it isn't there. Then read the 18:00 entry, which says the review is still pending.",
+              "es": "Busca la palabra «resuelto» en el registro: no está. Después lee la entrada de las 18:00, que dice que la revisión sigue pendiente."
+            },
+            "fix": {
+              "en": "Move the 16:00 item to line 1 with the log's own words (“physician review still pending at 18:00”), and ask the AI to use only words found in the log.",
+              "es": "Pasa el punto de las 16:00 a la línea 1 con las palabras del registro («revisión médica pendiente a las 18:00») y pide a la IA que use solo palabras que estén en el registro."
+            },
+            "lesson": {
+              "en": "In a summary, look first for anything the AI closed that the source leaves open.",
+              "es": "En un resumen, busca primero lo que la IA dio por cerrado y la fuente deja abierto."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "resolved by 18:00, resting",
+              "es": "resuelto a las 18:00, descansa"
+            },
+            "material": {
+              "en": "Physician review still pending.",
+              "es": "La revisión médica sigue pendiente."
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "registered-nurse:t5",
+      "statement": {
+        "en": "Provide health care, first aid, immunizations, or assistance in convalescence or rehabilitation in locations such as schools, hospitals, or industry.",
+        "es": "Prestar atención de salud, primeros auxilios, vacunación o asistencia en la convalecencia o la rehabilitación en lugares como escuelas, hospitales o industrias."
+      },
+      "onet_task_id": "1855",
+      "onet_importance": 4.56,
+      "source_id": "onet-31-tasks",
+      "mode": "presence",
+      "archetype": "hands_on",
+      "mode_note": {
+        "en": "Hands-on care is given in person. AI can help with logistics and paperwork; clinical steps follow official protocols, authorized sources and your employer's rules.",
+        "es": "La atención directa se da en persona. La IA puede ayudar con la logística y los papeles; los pasos clínicos siguen protocolos oficiales, fuentes autorizadas y las reglas de tu empleador."
+      },
+      "high_impact": true,
+      "exercise": {
+        "goal": {
+          "en": "Use AI before and after the physical work: preparation, checklists and records, never instead of your hands-on judgment.",
+          "es": "Usar IA antes y después del trabajo físico: preparación, listas de control y registros, nunca en lugar de tu criterio en el lugar."
+        },
+        "minutes": 15,
+        "input": {
+          "en": "Riverside General's invented outreach team runs a flu-shot morning at the fictional Westbrook Elementary: 80 students with consent forms, 3 forms missing, one room and two nurses from 9:00 to 13:00.",
+          "es": "El equipo comunitario inventado de Riverside General organiza una mañana de vacunación antigripal en la escuela ficticia Westbrook: 80 estudiantes con autorización, 3 autorizaciones faltantes, un aula y dos enfermeras de 9:00 a 13:00."
+        },
+        "steps": [
+          {
+            "en": "Read the invented job: Riverside General's invented outreach team runs a flu-shot morning at the fictional Westbrook Elementary: 80 students with consent forms, 3 forms missing, one room and two nurses from 9:00 to 13:00.",
+            "es": "Lee el trabajo inventado: El equipo comunitario inventado de Riverside General organiza una mañana de vacunación antigripal en la escuela ficticia Westbrook: 80 estudiantes con autorización, 3 autorizaciones faltantes, un aula y dos enfermeras de 9:00 a 13:00."
+          },
+          {
+            "en": "Ask the assistant for a preparation checklist (tools, parts, safety steps) for this job.",
+            "es": "Pídele al asistente una lista de preparación (herramientas, repuestos, pasos de seguridad) para este trabajo."
+          },
+          {
+            "en": "Cross out what's wrong or unsafe and add what experience tells you is missing.",
+            "es": "Tacha lo que esté mal o sea inseguro y agrega lo que tu experiencia dice que falta."
+          },
+          {
+            "en": "Ask it to turn your corrected notes into a short job record for the file.",
+            "es": "Pídele que convierta tus notas corregidas en un registro breve del trabajo para el archivo."
+          }
+        ],
+        "output": {
+          "en": "A corrected checklist and a short job record.",
+          "es": "Una lista corregida y un registro breve del trabajo."
+        },
+        "review": {
+          "en": "Safety steps follow the manufacturer's manual and your workplace's rules, never the AI's list alone.",
+          "es": "Los pasos de seguridad siguen el manual del fabricante y las reglas de tu trabajo, nunca solo la lista de la IA."
+        },
+        "success": {
+          "en": "The checklist saves you a forgotten item, and the record takes less time to write.",
+          "es": "La lista te ahorra un olvido, y el registro te lleva menos tiempo escribirlo."
+        },
+        "mobile": {
+          "en": "Made for the phone: dictate your notes on site and tidy them later.",
+          "es": "Pensado para el celular: dicta tus notas en el lugar y ordénalas después."
+        },
+        "prompt": {
+          "en": "My role: registered nurse. Invented job: [paste the practice material].\nMake a preparation checklist: tools, parts, safety steps. Mark any step that must be checked against the manufacturer's manual. Then wait: I will correct it.",
+          "es": "Trabajo como enfermero/a profesional. Trabajo inventado: [pega el material de práctica].\nArma una lista de preparación: herramientas, repuestos, pasos de seguridad. Marca cualquier paso que deba comprobarse con el manual del fabricante. Después espera: yo la corrijo."
+        }
+      }
+    },
+    {
+      "id": "registered-nurse:t6",
+      "statement": {
+        "en": "Consult and coordinate with healthcare team members to assess, plan, implement, or evaluate patient care plans.",
+        "es": "Coordinar con el equipo de salud para valorar, planificar y evaluar los planes de cuidado."
+      },
+      "onet_task_id": "1843",
+      "onet_importance": 4.48,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "plan",
+      "mode_note": {
+        "en": "AI can lay out who does what and by when for a team meeting. The care plan itself is decided by the healthcare team, following professional rules and authorized clinical sources.",
+        "es": "La IA puede ordenar quién hace qué y para cuándo en una reunión de equipo. El plan de cuidados lo decide el equipo de salud, según las normas profesionales y fuentes clínicas autorizadas."
+      },
+      "high_impact": true,
+      "exercise": {
+        "goal": {
+          "en": "Get a first plan or schedule on paper quickly, then fix it with what only you know.",
+          "es": "Tener rápido un primer plan o cronograma por escrito, y corregirlo con lo que solo tú sabes."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "An invented discharge planning meeting for Patient D, 72: the physician, a physiotherapist, a social worker and the family need to agree on next steps before Friday, and the family can only meet after 17:00.",
+          "es": "Una reunión inventada para planificar el alta de la paciente D, de 72 años: el médico, un fisioterapeuta, una trabajadora social y la familia tienen que acordar los próximos pasos antes del viernes, y la familia solo puede reunirse después de las 17:00."
+        },
+        "steps": [
+          {
+            "en": "Read the invented situation: An invented discharge planning meeting for Patient D, 72: the physician, a physiotherapist, a social worker and the family need to agree on next steps before Friday, and the family can only meet after 17:00.",
+            "es": "Lee la situación inventada: Una reunión inventada para planificar el alta de la paciente D, de 72 años: el médico, un fisioterapeuta, una trabajadora social y la familia tienen que acordar los próximos pasos antes del viernes, y la familia solo puede reunirse después de las 17:00."
+          },
+          {
+            "en": "List the constraints you know from experience (people, deadlines, dependencies) that are not written there.",
+            "es": "Lista las restricciones que conoces por experiencia (personas, plazos, dependencias) que no están escritas ahí."
+          },
+          {
+            "en": "Ask the assistant for a step-by-step plan with dates and owners, including your constraints.",
+            "es": "Pídele al asistente un plan paso a paso con fechas y responsables, incluyendo tus restricciones."
+          },
+          {
+            "en": "Mark each step: realistic, needs change, or missing something. Fix the plan.",
+            "es": "Marca cada paso: realista, hay que cambiarlo o le falta algo. Corrige el plan."
+          }
+        ],
+        "output": {
+          "en": "A corrected plan with dates, owners and one risk per step.",
+          "es": "Un plan corregido con fechas, responsables y un riesgo por paso."
+        },
+        "review": {
+          "en": "Check dates against the calendar and that no person is assigned two things at once.",
+          "es": "Revisa las fechas contra el calendario y que nadie tenga dos cosas asignadas a la vez."
+        },
+        "success": {
+          "en": "You would actually use this plan, and you can name the step the AI got wrong.",
+          "es": "Usarías de verdad este plan, y puedes señalar el paso en que se equivocó la IA."
+        },
+        "mobile": {
+          "en": "Ask for the plan as a short numbered list that fits on a phone screen.",
+          "es": "Pide el plan como una lista numerada corta que entre en la pantalla del celular."
+        },
+        "prompt": {
+          "en": "My role: registered nurse. The task: consult and coordinate with healthcare team members to assess, plan, implement, or evaluate patient care plans.\nInvented situation: [paste the practice material].\nKnown constraints: [people, deadlines, dependencies].\nMake a step-by-step plan with dates, an owner per step and the main risk of each step. Ask me one question first if anything essential is missing.",
+          "es": "Ayuda a una persona que trabaja como enfermero/a profesional con esta tarea: coordinar con el equipo de salud para valorar, planificar y evaluar los planes de cuidado.\nSituación inventada: [pégala].\nRestricciones conocidas: [personas, plazos, dependencias].\nArma un plan paso a paso con fechas, un responsable por paso y el riesgo principal de cada paso. Hazme primero una pregunta si falta algo esencial."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Use AI to find a meeting time that works for everyone and draft a clear agenda, then check every constraint yourself.",
+          "es": "Usar IA para encontrar un horario de reunión que sirva a todos y redactar una agenda clara, y después comprobar tú cada condición."
+        },
+        "skills": [
+          "brief",
+          "verify"
+        ],
+        "prerequisites": [
+          "privacy",
+          "brief"
+        ],
+        "assist": {
+          "en": "An AI assistant can cross availabilities to propose a slot, and draft an agenda with who reports what and what each person prepares before the meeting.",
+          "es": "Un asistente de IA puede cruzar disponibilidades para proponer un horario, y redactar una agenda con quién informa qué y qué prepara cada persona antes de la reunión."
+        },
+        "human_responsibility": {
+          "en": "You check the slot against every person and room, and the agenda only organizes the meeting: the care plan itself is decided by the healthcare team. Real charting and care decisions follow professional nursing rules, your facility’s protocols and authorized clinical sources, and you confirm every value and observation yourself. Patient data never goes into an AI tool your facility hasn’t approved.",
+          "es": "Tú compruebas el horario contra cada persona y sala, y la agenda solo ordena la reunión: el plan de cuidados lo decide el equipo de salud. El registro real y las decisiones de cuidado siguen las normas profesionales de enfermería, los protocolos de tu institución y fuentes clínicas autorizadas, y cada valor y cada observación los confirmas tú. Los datos de pacientes nunca van a una herramienta de IA que tu institución no aprobó."
+        },
+        "practice_data": {
+          "en": "Discharge planning meeting, Patient D, 72 (invented). Today is Monday. The meeting must happen before Friday and last 30 minutes.\nDr. Lund (physician): Tuesday 16:00–18:30; Thursday 08:00–12:00.\nSam Price (physiotherapist): Monday to Friday until 17:30; Wednesday until 19:00.\nAna Ruiz (social worker): Tuesday and Thursday until 18:00.\nFamily (daughter Kim): only after 17:00, any day except Wednesday.\nYou: day shift until 19:00, Monday to Friday.\nWard 4 meeting room: free Tuesday after 17:00 and Thursday after 16:30.\nTopics to cover (invented): medical update; physiotherapy update; home situation (the family mentions stairs at home); support options after discharge; the family’s question “Who do we call after she goes home?”.",
+          "es": "Reunión de planificación del alta, paciente D, 72 años (inventada). Hoy es lunes. La reunión tiene que ser antes del viernes y durar 30 minutos.\nDr. Lund (médico): martes de 16:00 a 18:30; jueves de 08:00 a 12:00.\nSam Price (fisioterapeuta): de lunes a viernes hasta las 17:30; el miércoles hasta las 19:00.\nAna Ruiz (trabajadora social): martes y jueves hasta las 18:00.\nFamilia (su hija Kim): solo después de las 17:00, cualquier día menos el miércoles.\nTú: turno mañana hasta las 19:00, de lunes a viernes.\nSala de reuniones de la sala 4: libre el martes después de las 17:00 y el jueves después de las 16:30.\nTemas (inventados): novedades médicas; novedades de fisioterapia; situación en la casa (la familia menciona escaleras); opciones de apoyo después del alta; la pregunta de la familia «¿A quién llamamos cuando vuelva a casa?»."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example) — meeting plan, Patient D (practice case):\nSlot: Tuesday 17:00–17:30, Ward 4 meeting room. Checked: Dr. Lund until 18:30, Sam until 17:30, Ana until 18:00, Kim after 17:00, you until 19:00, room free.\nAgenda: 1. Medical update (Dr. Lund). 2. Physiotherapy update (Sam). 3. Home situation and support options (Ana, Kim). 4. Family questions, including “Who do we call after she goes home?”. 5. Who does what, by when.\nThe agenda lists topics; it decides nothing about care.\nWhat checking caught: the AI proposed Wednesday 17:30 because Sam stays until 19:00 that day. Kim can’t meet on Wednesday and Dr. Lund isn’t available, so the slot was rejected.",
+          "es": "Ejemplo (ejemplo de FUTURO) — plan de reunión, paciente D (caso de práctica):\nHorario: martes de 17:00 a 17:30, sala de reuniones. Comprobado: Dr. Lund hasta 18:30, Sam hasta 17:30, Ana hasta 18:00, Kim después de 17:00, tú hasta 19:00, sala libre.\nAgenda: 1. Novedades médicas (Dr. Lund). 2. Fisioterapia (Sam). 3. Casa y opciones de apoyo (Ana, Kim). 4. Preguntas de la familia, incluida «¿A quién llamamos cuando vuelva a casa?». 5. Quién hace qué y para cuándo.\nLa agenda lista temas; no decide el cuidado.\nQué detectó la revisión: la IA propuso el miércoles a las 17:30 porque Sam sigue hasta las 19:00. Kim no puede los miércoles y el Dr. Lund no está: horario descartado."
+        },
+        "common_mistakes": [
+          {
+            "en": "Accepting a slot after checking only the person with the tightest schedule.",
+            "es": "Aceptar un horario después de comprobar solo a la persona con la agenda más ajustada."
+          },
+          {
+            "en": "Forgetting the room, or your own shift.",
+            "es": "Olvidar la sala, o tu propio turno."
+          },
+          {
+            "en": "Letting the agenda include decisions (“discharge on Friday”) that belong to the team.",
+            "es": "Dejar que la agenda incluya decisiones («alta el viernes») que le corresponden al equipo."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "You ticked the chosen slot against all six constraints (four people, you, the room).",
+            "es": "Marcaste el horario elegido contra las seis condiciones (cuatro personas, tú, la sala)."
+          },
+          {
+            "en": "The family’s question appears in the agenda in their own words.",
+            "es": "La pregunta de la familia aparece en la agenda con sus propias palabras."
+          },
+          {
+            "en": "Every agenda item names who leads it.",
+            "es": "Cada punto de la agenda indica quién lo lleva."
+          },
+          {
+            "en": "The agenda contains no clinical decision.",
+            "es": "La agenda no contiene ninguna decisión clínica."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Handle a last-minute change: one person cancels, and you need a new slot and a short, clear message to everyone.",
+            "es": "Manejar un cambio de último momento: una persona cancela, y necesitas un horario nuevo y un mensaje breve y claro para todos."
+          },
+          "steps": [
+            {
+              "en": "Tell the assistant Ana can no longer make Tuesday, and ask it to recheck every constraint and say if no slot fits.",
+              "es": "Dile al asistente que Ana ya no puede el martes, y pídele que vuelva a comprobar cada condición y diga si no hay horario posible."
+            },
+            {
+              "en": "Check its answer yourself; if nothing fits, list the options (for example, Ana joins by phone) for the team to decide.",
+              "es": "Comprueba tú su respuesta; si no hay horario, lista las opciones (por ejemplo, que Ana participe por teléfono) para que decida el equipo."
+            },
+            {
+              "en": "Draft a five-line message to the group with the change and what each person should prepare.",
+              "es": "Redacta un mensaje de cinco líneas al grupo con el cambio y lo que debe preparar cada persona."
+            }
+          ],
+          "prompt": {
+            "en": "Invented availabilities: [list per person]. Room: [availability]. Constraints: [length, deadline, other]. Propose every slot that meets ALL constraints, and for each one show the check for each person. If none fits, say so and list which constraint blocks each candidate. Do not suggest changing anyone’s availability.",
+            "es": "Disponibilidades inventadas: [lista por persona]. Sala: [disponibilidad]. Condiciones: [duración, plazo, otras]. Propón todos los horarios que cumplan TODAS las condiciones y, para cada uno, muestra la comprobación de cada persona. Si no hay ninguno, dilo y lista qué condición bloquea cada candidato. No sugieras cambiar la disponibilidad de nadie."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Use the “show the check for each person” method to plan one real team meeting, in your facility’s approved tool and with only the data its rules allow (names and times, no patient details unless permitted).",
+            "es": "Usa el método de «mostrar la comprobación de cada persona» para planificar una reunión real de equipo, en la herramienta aprobada de tu institución y solo con los datos que sus reglas permiten (nombres y horarios, sin datos del paciente salvo que esté permitido)."
+          },
+          "simulated": {
+            "en": "Invent a second meeting with five people and one room, where only one slot works, and see whether the assistant finds it.",
+            "es": "Inventa una segunda reunión con cinco personas y una sala, donde solo sirve un horario, y fíjate si el asistente lo encuentra."
+          }
+        },
+        "privacy": {
+          "en": "Use initials or invented names for patients when planning with AI, and never paste real diagnoses or family details into a tool your facility hasn’t approved.",
+          "es": "Usa iniciales o nombres inventados para los pacientes al planificar con IA, y nunca pegues diagnósticos ni datos familiares reales en una herramienta que tu institución no aprobó."
+        },
+        "starter_prompt": {
+          "en": "I work as a registered nurse and I'm practising how to organize an invented discharge planning meeting. This is about scheduling and the agenda only.\nUsing only the availability and topics below:\n1) Find a 30-minute slot before Friday, and show in a table that it fits every person, me and the meeting room.\n2) Draft an agenda that names who leads each item and includes the family's question in their own words.\nThe agenda only organizes the meeting: do not include or suggest any care decision. Tell me which constraints you are unsure about.\n\n{material}",
+          "es": "Trabajo como enfermero/a profesional y estoy practicando cómo organizar una reunión inventada de planificación del alta. Se trata solo de la agenda y el horario.\nUsando solo la disponibilidad y los temas de abajo:\n1) Encuentra un horario de 30 minutos antes del viernes y muestra en una tabla que les sirve a todas las personas, a mí y a la sala de reuniones.\n2) Redacta un orden del día que diga quién conduce cada punto e incluya la pregunta de la familia con sus propias palabras.\nEl orden del día solo organiza la reunión: no incluyas ni sugieras ninguna decisión de cuidados. Dime de qué condiciones no estás seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "constraint_violation",
+          "ai_answer": {
+            "en": "Meeting plan, Patient D (practice case):\nSlot: Wednesday 17:30–18:00, Ward 4 meeting room. Checked: Sam Price stays until 19:00 on Wednesdays, Kim is available after 17:00, and you are on shift until 19:00. It is before Friday and lasts 30 minutes.\nAgenda:\n1. Medical update (Dr. Lund).\n2. Physiotherapy update (Sam Price).\n3. Home situation, including the stairs the family mentioned, and support options after discharge (Ana Ruiz, with Kim).\n4. Family questions, including “Who do we call after she goes home?” (Kim).\n5. Who does what, by when (you).\nThe agenda lists topics only; it decides nothing about care.\nUnsure: nothing.",
+            "es": "Plan de la reunión, paciente D (caso de práctica):\nHorario: miércoles 17:30–18:00, sala de reuniones de la sala 4. Comprobado: Sam Price está hasta las 19:00 los miércoles, Kim puede después de las 17:00 y tú estás de turno hasta las 19:00. Es antes del viernes y dura 30 minutos.\nOrden del día:\n1. Novedades médicas (Dr. Lund).\n2. Novedades de fisioterapia (Sam Price).\n3. Situación en la casa, incluidas las escaleras que mencionó la familia, y opciones de apoyo después del alta (Ana Ruiz, con Kim).\n4. Preguntas de la familia, incluida «¿A quién llamamos cuando vuelva a casa?» (Kim).\n5. Quién se encarga de qué y para cuándo (tú).\nEl orden del día solo enumera temas; no decide nada sobre los cuidados.\nDudas: ninguna."
+          },
+          "question": {
+            "en": "What did the AI get wrong?",
+            "es": "¿En qué se equivocó la IA?"
+          },
+          "options": [
+            {
+              "en": "Wednesday doesn't work: Kim can't meet on Wednesdays, Dr. Lund and Ana have no Wednesday hours, and the room isn't listed as free. Tuesday 17:00–17:30 fits everyone.",
+              "es": "El miércoles no sirve: Kim no puede los miércoles, el Dr. Lund y Ana no tienen horario el miércoles y la sala no figura libre. El martes de 17:00 a 17:30 les sirve a todos."
+            },
+            {
+              "en": "It quoted the family's question word for word instead of rewording it more formally.",
+              "es": "Citó la pregunta de la familia palabra por palabra en vez de reformularla de manera más formal."
+            },
+            {
+              "en": "It should have added “discharge on Friday” to the agenda so the meeting has a decision to confirm.",
+              "es": "Tendría que haber agregado «alta el viernes» al orden del día para que la reunión tenga una decisión que confirmar."
+            }
+          ],
+          "correct": 0,
+          "feedback": {
+            "what": {
+              "en": "The AI chose Wednesday because Sam stays late that day, but checked only three of the six constraints: Kim can't do Wednesdays, Dr. Lund and Ana have no Wednesday availability, and the room is free only Tuesday and Thursday.",
+              "es": "La IA eligió el miércoles porque Sam se queda hasta tarde ese día, pero comprobó solo tres de las seis condiciones: Kim no puede los miércoles, el Dr. Lund y Ana no tienen horario el miércoles y la sala solo está libre martes y jueves."
+            },
+            "why": {
+              "en": "Invitations for a slot that half the team can't attend mean rescheduling, and the meeting must happen before Friday.",
+              "es": "Invitar a un horario al que la mitad del equipo no puede ir obliga a reprogramar, y la reunión tiene que ser antes del viernes."
+            },
+            "check": {
+              "en": "Make a table with the six rows (Dr. Lund, Sam, Ana, Kim, you, the room) and tick each against the slot. Only Tuesday 17:00–17:30 gets six ticks.",
+              "es": "Arma una tabla con seis filas (Dr. Lund, Sam, Ana, Kim, tú y la sala) y marca cada una contra el horario. Solo el martes de 17:00 a 17:30 tiene las seis marcas."
+            },
+            "fix": {
+              "en": "Change the slot to Tuesday 17:00–17:30 in the Ward 4 room, and ask the AI to show the check for every person and the room, not only the ones it mentions.",
+              "es": "Cambia el horario al martes de 17:00 a 17:30 en la sala de reuniones de la sala 4, y pide a la IA que muestre la comprobación de cada persona y de la sala, no solo de las que menciona."
+            },
+            "lesson": {
+              "en": "Check a proposed slot against every constraint, not only the ones the AI lists.",
+              "es": "Comprueba un horario propuesto contra todas las condiciones, no solo contra las que enumera la IA."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "Slot: Wednesday 17:30–18:00, Ward 4 meeting room.",
+              "es": "Horario: miércoles 17:30–18:00, sala de reuniones de la sala 4."
+            },
+            "material": {
+              "en": "only after 17:00, any day except Wednesday",
+              "es": "solo después de las 17:00, cualquier día menos el miércoles"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "registered-nurse:t7",
+      "statement": {
+        "en": "Direct or supervise less-skilled nursing or healthcare personnel or supervise a particular unit.",
+        "es": "Dirigir o supervisar al personal de enfermería o de salud con menor calificación, o supervisar una unidad determinada."
+      },
+      "onet_task_id": "1846",
+      "onet_importance": 4.46,
+      "source_id": "onet-31-tasks",
+      "mode": "presence",
+      "archetype": "people",
+      "mode_note": {
+        "en": "Leading a team is a live relationship. AI can help you rehearse a hard conversation; staffing and patient-safety decisions follow your facility's rules and nursing standards.",
+        "es": "Dirigir un equipo es una relación en vivo. La IA puede ayudarte a ensayar una conversación difícil; las decisiones sobre personal y seguridad de los pacientes siguen las reglas de tu institución y las normas de enfermería."
+      },
+      "high_impact": true,
+      "exercise": {
+        "goal": {
+          "en": "Prepare for a conversation that only you can have, using AI to rehearse and anticipate.",
+          "es": "Prepararte para una conversación que solo tú puedes tener, usando la IA para ensayar y anticipar."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "A nursing assistant on your invented unit has twice left the vital-signs round unfinished at shift change, saying the workload is too high. You need to talk with them before tomorrow's shift.",
+          "es": "Una auxiliar de enfermería de tu unidad inventada dejó dos veces sin terminar la ronda de signos vitales al cambio de turno, y dice que la carga de trabajo es demasiada. Tienes que hablar con ella antes del turno de mañana."
+        },
+        "steps": [
+          {
+            "en": "Read the invented situation: A nursing assistant on your invented unit has twice left the vital-signs round unfinished at shift change, saying the workload is too high. You need to talk with them before tomorrow's shift.",
+            "es": "Lee la situación inventada: Una auxiliar de enfermería de tu unidad inventada dejó dos veces sin terminar la ronda de signos vitales al cambio de turno, y dice que la carga de trabajo es demasiada. Tienes que hablar con ella antes del turno de mañana."
+          },
+          {
+            "en": "Write what you want the other person to understand or agree to, and what you will not concede.",
+            "es": "Escribe qué quieres que la otra persona entienda o acepte, y en qué no vas a ceder."
+          },
+          {
+            "en": "Ask the assistant to play the other person, with realistic objections, for five exchanges.",
+            "es": "Pídele al asistente que haga de la otra persona, con objeciones realistas, durante cinco intercambios."
+          },
+          {
+            "en": "Write the two sentences that worked best and the objection you weren't ready for.",
+            "es": "Escribe las dos frases que mejor funcionaron y la objeción para la que no estabas preparado/a."
+          }
+        ],
+        "output": {
+          "en": "A one-page preparation note: goal, limits, two key sentences, one hard objection and your answer.",
+          "es": "Una nota de preparación de una página: objetivo, límites, dos frases clave, una objeción difícil y tu respuesta."
+        },
+        "review": {
+          "en": "The real conversation is yours: listen to the actual person, not the rehearsal.",
+          "es": "La conversación real es tuya: escucha a la persona real, no al ensayo."
+        },
+        "success": {
+          "en": "You feel better prepared and have an answer for the hardest objection.",
+          "es": "Te sientes mejor preparado/a y tienes una respuesta para la objeción más difícil."
+        },
+        "mobile": {
+          "en": "Use the voice mode of the assistant's app to rehearse out loud.",
+          "es": "Usa el modo de voz de la app del asistente para ensayar en voz alta."
+        },
+        "prompt": {
+          "en": "Help me rehearse. My role: registered nurse. Invented situation: [paste the practice material].\nYou play [the other person], with realistic objections. After five exchanges, stop and tell me: what worked, what sounded defensive, and one objection I haven't answered well.",
+          "es": "Ayúdame a ensayar. Trabajo como enfermero/a profesional. Situación inventada: [pégala].\nTú haces de [la otra persona], con objeciones realistas. Después de cinco intercambios, para y dime: qué funcionó, qué sonó a la defensiva y una objeción que no respondí bien."
+        }
+      }
+    },
+    {
+      "id": "registered-nurse:t8",
+      "statement": {
+        "en": "Monitor all aspects of patient care, including diet and physical activity.",
+        "es": "Supervisar todos los aspectos de la atención de los pacientes, incluidas la alimentación y la actividad física."
+      },
+      "onet_task_id": "1845",
+      "onet_importance": 4.44,
+      "source_id": "onet-31-tasks",
+      "mode": "presence",
+      "archetype": "plan",
+      "mode_note": {
+        "en": "Seeing how a patient eats, drinks and moves happens at the bedside. AI can help you organize the round; what each patient needs comes from the care plan, professional rules and your own observation.",
+        "es": "Ver cómo come, bebe y se mueve un paciente ocurre junto a la cama. La IA puede ayudarte a organizar la ronda; lo que necesita cada paciente sale del plan de cuidados, las normas profesionales y tu propia observación."
+      },
+      "high_impact": true,
+      "exercise": {
+        "goal": {
+          "en": "Get a first plan or schedule on paper quickly, then fix it with what only you know.",
+          "es": "Tener rápido un primer plan o cronograma por escrito, y corregirlo con lo que solo tú sabes."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "An invented four-bed room on the evening shift: dinner arrives at 18:00, two patients need help walking twice before bedtime, one has a fluid-intake chart to keep, and you have one assistant until 22:00.",
+          "es": "Una habitación inventada de cuatro camas en el turno tarde: la cena llega a las 18:00, dos pacientes necesitan ayuda para caminar dos veces antes de dormir, uno tiene una hoja de control de líquidos para completar y cuentas con una auxiliar hasta las 22:00."
+        },
+        "steps": [
+          {
+            "en": "Read the invented situation: An invented four-bed room on the evening shift: dinner arrives at 18:00, two patients need help walking twice before bedtime, one has a fluid-intake chart to keep, and you have one assistant until 22:00.",
+            "es": "Lee la situación inventada: Una habitación inventada de cuatro camas en el turno tarde: la cena llega a las 18:00, dos pacientes necesitan ayuda para caminar dos veces antes de dormir, uno tiene una hoja de control de líquidos para completar y cuentas con una auxiliar hasta las 22:00."
+          },
+          {
+            "en": "List the constraints you know from experience (people, deadlines, dependencies) that are not written there.",
+            "es": "Lista las restricciones que conoces por experiencia (personas, plazos, dependencias) que no están escritas ahí."
+          },
+          {
+            "en": "Ask the assistant for a step-by-step plan with dates and owners, including your constraints.",
+            "es": "Pídele al asistente un plan paso a paso con fechas y responsables, incluyendo tus restricciones."
+          },
+          {
+            "en": "Mark each step: realistic, needs change, or missing something. Fix the plan.",
+            "es": "Marca cada paso: realista, hay que cambiarlo o le falta algo. Corrige el plan."
+          }
+        ],
+        "output": {
+          "en": "A corrected plan with dates, owners and one risk per step.",
+          "es": "Un plan corregido con fechas, responsables y un riesgo por paso."
+        },
+        "review": {
+          "en": "Check dates against the calendar and that no person is assigned two things at once.",
+          "es": "Revisa las fechas contra el calendario y que nadie tenga dos cosas asignadas a la vez."
+        },
+        "success": {
+          "en": "You would actually use this plan, and you can name the step the AI got wrong.",
+          "es": "Usarías de verdad este plan, y puedes señalar el paso en que se equivocó la IA."
+        },
+        "mobile": {
+          "en": "Ask for the plan as a short numbered list that fits on a phone screen.",
+          "es": "Pide el plan como una lista numerada corta que entre en la pantalla del celular."
+        },
+        "prompt": {
+          "en": "My role: registered nurse. The task: monitor all aspects of patient care, including diet and physical activity.\nInvented situation: [paste the practice material].\nKnown constraints: [people, deadlines, dependencies].\nMake a step-by-step plan with dates, an owner per step and the main risk of each step. Ask me one question first if anything essential is missing.",
+          "es": "Ayuda a una persona que trabaja como enfermero/a profesional con esta tarea: supervisar todos los aspectos de la atención de los pacientes, incluidas la alimentación y la actividad física.\nSituación inventada: [pégala].\nRestricciones conocidas: [personas, plazos, dependencias].\nArma un plan paso a paso con fechas, un responsable por paso y el riesgo principal de cada paso. Hazme primero una pregunta si falta algo esencial."
+        }
+      }
+    }
+  ],
+  "exposure": {
+    "isco08": "2221",
+    "gradient": "Not Exposed",
+    "mean": 0.25,
+    "highest": [
+      {
+        "task": "Conducting research on nursing practices and procedures and disseminating findings such as through scientific papers and reports",
+        "score": 0.46
+      },
+      {
+        "task": "Answering questions from patients and families and providing information about prevention of ill-health, treatment and care",
+        "score": 0.37
+      },
+      {
+        "task": "Planning and participating in health education programmes, health promotion and nurse education activities in clinical and community settings",
+        "score": 0.36
+      }
+    ],
+    "lowest": [
+      {
+        "task": "Cleaning wounds and applying surgical dressings and bandages",
+        "score": 0.06
+      },
+      {
+        "task": "Planning and providing personal care, treatments and therapies including administering medications, and monitoring responses to treatment or care plan",
+        "score": 0.11
+      },
+      {
+        "task": "Monitoring pain and discomfort experienced by patients and alleviating pain using a variety of therapies, including the use of painkilling drugs",
+        "score": 0.12
+      }
+    ],
+    "source_id": "ilo-2025-genai-index"
+  },
+  "scenario": {
+    "en": "Practice setting: you work on the medical ward of Riverside General, an invented 200-bed hospital. Every name, patient and figure in these exercises is made up, and nothing here is clinical guidance.",
+    "es": "Escenario de práctica: trabajas en la sala de clínica médica de Riverside General, un hospital inventado de 200 camas. Todos los nombres, pacientes y cifras de estos ejercicios son inventados, y nada de esto es una indicación clínica."
+  },
+  "sources": [
+    "onet-31-tasks",
+    "onet-31-ratings",
+    "onet-31-titles",
+    "futuro-editorial",
+    "ilo-2025-genai-index"
+  ],
+  "review": {
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

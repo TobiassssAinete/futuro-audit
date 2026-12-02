@@ -1,0 +1,1623 @@
+{
+  "id": "sales-rep",
+  "status": "draft",
+  "family": "customers",
+  "onet_soc": "41-4012.00",
+  "isco08": "3322",
+  "title": {
+    "en": "Sales representative (wholesale and manufacturing)",
+    "es": "Representante de ventas (mayorista e industria)"
+  },
+  "synonyms": {
+    "en": [
+      "Account Manager",
+      "Territory Sales Representative",
+      "B2B Sales Representative",
+      "Field Sales Representative",
+      "Key Account Manager",
+      "Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",
+      "Account Representative",
+      "Customer Account Technician",
+      "Inside Salesperson",
+      "Outside Sales Representative",
+      "Route Sales Representative",
+      "Sales Consultant",
+      "Sales Professional",
+      "Sales Representative (Sales Rep)",
+      "Salesman",
+      "Salesperson",
+      "Account Specialist",
+      "Agricultural Produce Commission Agent",
+      "Apparel Trimmings Sales Representative",
+      "Architectural Supplies Sales Representative",
+      "Artists Materials Sales Representative",
+      "Barber and Beauty Equipment Sales Representative",
+      "Barber and Beauty Supplies Sales Representative",
+      "Bottle Sales Representative",
+      "Bottling Equipment Sales Representative",
+      "Boys' Apparel Sales Representative",
+      "Bulk Plant Agent",
+      "Bulk Station Agent",
+      "Business to Business Sales Representative",
+      "Canvas Products Sales Representative"
+    ],
+    "es": [
+      "representante de ventas",
+      "representante comercial",
+      "vendedor",
+      "vendedora",
+      "vendedor mayorista",
+      "vendedora mayorista",
+      "ejecutivo de ventas",
+      "ejecutiva de ventas",
+      "ejecutivo de cuentas",
+      "ejecutiva de cuentas",
+      "asesor comercial",
+      "asesora comercial",
+      "agente comercial",
+      "preventista",
+      "visitador comercial"
+    ]
+  },
+  "summary": {
+    "en": "Sells a company's products to businesses: answers questions, recommends and quotes, prepares orders and looks after clients after the sale.",
+    "es": "Vende los productos de una empresa a otros negocios: responde consultas, recomienda y cotiza, prepara pedidos y acompaña a los clientes después de la venta."
+  },
+  "tasks": [
+    {
+      "id": "sales-rep:t1",
+      "statement": {
+        "en": "Answer customers' questions about products, prices, availability, product uses, and credit terms.",
+        "es": "Responder las preguntas de los clientes sobre productos, precios, disponibilidad, usos de los productos y condiciones de crédito."
+      },
+      "onet_task_id": "8113",
+      "onet_importance": 4.37,
+      "source_id": "onet-31-tasks",
+      "mode": "assist",
+      "archetype": "draft",
+      "mode_note": {
+        "en": "AI can draft a clear answer from your price list and product sheets. You check every price, stock figure and payment term against the current list before sending.",
+        "es": "La IA puede redactar una respuesta clara a partir de tu lista de precios y tus fichas de producto. Tú compruebas cada precio, existencia y condición de pago contra la lista vigente antes de enviarla."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Produce a first draft for this task in a fraction of the usual time, and keep the final say.",
+          "es": "Producir un primer borrador para esta tarea en una fracción del tiempo habitual, y quedarte con la última palabra."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "An invented email from Juniper Bakehouse: are the 25 cm cake boxes grease-resistant, what do 2,000 units cost, can they ship by the 20th, and can they pay at 60 days instead of 30? Your invented price list says 0.42 per box over 1,000 units, current stock is 1,500, and standard terms are 30 days.",
+          "es": "Un correo inventado de Juniper Bakehouse: ¿las cajas para pasteles de 25 cm resisten la grasa?, ¿cuánto cuestan 2.000 unidades?, ¿pueden enviarlas antes del día 20? y ¿pueden pagar a 60 días en lugar de 30? Tu lista de precios inventada dice 0,42 por caja a partir de 1.000 unidades, hay 1.500 en existencia y el plazo habitual es de 30 días."
+        },
+        "steps": [
+          {
+            "en": "Read the invented material: An invented email from Juniper Bakehouse: are the 25 cm cake boxes grease-resistant, what do 2,000 units cost, can they ship by the 20th, and can they pay at 60 days instead of 30? Your invented price list says 0.42 per box over 1,000 units, current stock is 1,500, and standard terms are 30 days.",
+            "es": "Lee el material inventado: Un correo inventado de Juniper Bakehouse: ¿las cajas para pasteles de 25 cm resisten la grasa?, ¿cuánto cuestan 2.000 unidades?, ¿pueden enviarlas antes del día 20? y ¿pueden pagar a 60 días en lugar de 30? Tu lista de precios inventada dice 0,42 por caja a partir de 1.000 unidades, hay 1.500 en existencia y el plazo habitual es de 30 días."
+          },
+          {
+            "en": "Write down, in three lines, what a good result must say and what it must never say.",
+            "es": "Anota en tres líneas qué debe decir un buen resultado y qué no debe decir nunca."
+          },
+          {
+            "en": "Give the assistant the template below, filled in with the invented details, and ask for two versions with different tones.",
+            "es": "Dale al asistente la plantilla de abajo, completada con los datos inventados, y pídele dos versiones con tonos distintos."
+          },
+          {
+            "en": "Pick the better one and edit it as if it were going out under your name.",
+            "es": "Elige la mejor y edítala como si fuera a salir con tu nombre."
+          },
+          {
+            "en": "Note how long it took and what you had to fix.",
+            "es": "Anota cuánto tardaste y qué tuviste que corregir."
+          }
+        ],
+        "output": {
+          "en": "A draft you would be willing to send, plus a list of what you corrected.",
+          "es": "Un borrador que estarías dispuesto/a a enviar, más una lista de lo que corregiste."
+        },
+        "review": {
+          "en": "Check every name, date, number and promise against the invented material. Remove anything the material doesn't support.",
+          "es": "Revisa cada nombre, fecha, cifra y compromiso contra el material inventado. Quita todo lo que el material no respalde."
+        },
+        "success": {
+          "en": "The final text is accurate, sounds like you, and took less time than writing it from scratch.",
+          "es": "El texto final es correcto, suena a ti y te llevó menos tiempo que escribirlo desde cero."
+        },
+        "mobile": {
+          "en": "Do it in the assistant's phone app; dictate the three lines instead of typing them.",
+          "es": "Hazlo en la app del asistente en el celular; dicta las tres líneas en lugar de escribirlas."
+        },
+        "prompt": {
+          "en": "My role: sales representative (wholesale and manufacturing). The task: answer customers' questions about products, prices, availability, product uses, and credit terms.\nSituation (invented): [paste the practice material].\nWrite a draft for [who will read it]. Tone: [formal / warm / brief]. Length: [about 120 words].\nMust include: [key points]. Must not include: [anything not confirmed].\nGive two versions, then list any assumption you made.",
+          "es": "Estás ayudando a una persona que trabaja como representante de ventas (mayorista e industria) con esta tarea: responder las preguntas de los clientes sobre productos, precios, disponibilidad, usos de los productos y condiciones de crédito.\nSituación (inventada): [pega el material de práctica].\nEscribe un borrador para [quién lo va a leer]. Tono: [formal / cálido / breve]. Largo: [unas 120 palabras].\nDebe incluir: [puntos clave]. No debe incluir: [nada que no esté confirmado].\nDame dos versiones y luego lista cualquier supuesto que hayas hecho."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Answer a customer’s product, price, stock and payment questions in one clear reply, with every figure taken from the current list.",
+          "es": "Responder en un solo mensaje claro las preguntas de un cliente sobre producto, precio, existencias y pago, con cada cifra tomada de la lista vigente."
+        },
+        "skills": [
+          "brief",
+          "verify"
+        ],
+        "prerequisites": [
+          "privacy"
+        ],
+        "assist": {
+          "en": "An AI assistant can turn the product sheet, price list and stock figure into a reply that answers each question in order, and suggest how to say “not yet” politely.",
+          "es": "Un asistente de IA puede convertir la ficha de producto, la lista de precios y las existencias en una respuesta que conteste cada pregunta en orden, y sugerir cómo decir «todavía no» con cortesía."
+        },
+        "human_responsibility": {
+          "en": "You check every price, stock figure and date against the current list, and you never promise payment terms or delivery dates that need someone else’s approval.",
+          "es": "Tú compruebas cada precio, existencia y fecha contra la lista vigente, y nunca prometes condiciones de pago ni fechas de entrega que necesitan la aprobación de otra persona."
+        },
+        "practice_data": {
+          "en": "Email (invented), sent on the 13th, from Marta Kell, Juniper Bakehouse: “Hi! Four questions: are your 25 cm cake boxes grease-resistant? What would 2,000 units cost? Can you ship them by the 20th? And could we pay at 60 days instead of 30?”\nProduct sheet CB-25 (invented): white board with a grease-resistant coating for buttercream and pastries; not leak-proof for liquids.\nPrice list (invented): 0.48 per box up to 1,000 units; 0.42 per box over 1,000 units.\nStock today: 1,500 boxes. Next production run: 600 boxes ready on the 24th. Shipping takes 2 working days.\nPayment terms (invented): standard 30 days. 60 days only with approval from the credit manager, Ruth Adeyemi, and normally for clients with over 12 months of history. Juniper has been a client for 5 months.",
+          "es": "Correo (inventado), enviado el día 13, de Marta Kell, Juniper Bakehouse: «¡Hola! Cuatro preguntas: ¿sus cajas para pasteles de 25 cm resisten la grasa? ¿Cuánto costarían 2.000 unidades? ¿Pueden enviarlas antes del día 20? ¿Y podríamos pagar a 60 días en lugar de 30?»\nFicha de producto CB-25 (inventada): cartulina blanca con recubrimiento resistente a la grasa para cremas y pastelería; no es estanca para líquidos.\nLista de precios (inventada): 0,48 por caja hasta 1.000 unidades; 0,42 por caja a partir de 1.000 unidades.\nExistencias hoy: 1.500 cajas. Próxima producción: 600 cajas listas el día 24. El envío tarda 2 días hábiles.\nCondiciones de pago (inventadas): habitual 30 días. 60 días solo con aprobación de la responsable de créditos, Ruth Adeyemi, y normalmente para clientes con más de 12 meses de antigüedad. Juniper es cliente hace 5 meses."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example):\n“Hi Marta, thanks for your questions. Yes, the 25 cm boxes (CB-25) have a grease-resistant coating for buttercream and pastries, though they aren’t made for liquids. 2,000 boxes at 0.42 each come to 840.00. We have 1,500 in stock that can reach you by the 20th; the other 500 will be ready on the 24th and arrive around the 26th. Would a split delivery work? Our standard terms are 30 days; I’ve asked our credit team about 60 days and will let you know their answer. Best, [your name]”\nThe AI draft said all 2,000 would ship by the 20th and that 60 days was “no problem”; the stock figure and the credit rule caught both.",
+          "es": "Ejemplo (ejemplo de FUTURO):\n«Hola, Marta: gracias por tus preguntas. Sí, las cajas de 25 cm (CB-25) tienen un recubrimiento resistente a la grasa para cremas y pastelería, aunque no son para líquidos. 2.000 cajas a 0,42 suman 840,00. Tenemos 1.500 en existencia que llegan antes del 20; las otras 500 estarán listas el 24 y llegarían hacia el 26. ¿Te sirve una entrega en dos partes? Nuestro plazo habitual es de 30 días; consulté a créditos por los 60 días y te aviso. Saludos, [tu nombre]»\nLa IA decía que las 2.000 salían antes del 20 y que los 60 días «no eran problema»; las existencias y la regla de crédito lo detectaron."
+        },
+        "common_mistakes": [
+          {
+            "en": "Quoting the AI’s stock or delivery date instead of the real figure.",
+            "es": "Informar las existencias o la fecha de entrega de la IA en lugar del dato real."
+          },
+          {
+            "en": "Saying yes to a payment term that needs approval.",
+            "es": "Decir que sí a una condición de pago que necesita aprobación."
+          },
+          {
+            "en": "Overstating a product claim (“grease-proof”, “leak-proof”) beyond the product sheet.",
+            "es": "Exagerar una característica («a prueba de grasa», «estanca») más allá de la ficha de producto."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "All four questions are answered, in the order she asked them.",
+            "es": "Las cuatro preguntas tienen respuesta, en el orden en que las hizo."
+          },
+          {
+            "en": "The price, the total and the stock match the list and you recalculated 2,000 × 0.42.",
+            "es": "El precio, el total y las existencias coinciden con la lista, y recalculaste 2.000 × 0,42."
+          },
+          {
+            "en": "Anything that needs approval is presented as pending, with who decides.",
+            "es": "Lo que necesita aprobación aparece como pendiente, con quién decide."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Build a reusable reply kit for product questions: one instruction plus a list of claims you are and aren’t allowed to make.",
+            "es": "Armar un kit de respuesta reutilizable para consultas de producto: una instrucción más una lista de lo que puedes y no puedes afirmar."
+          },
+          "steps": [
+            {
+              "en": "Write an “allowed claims” list from the product sheet and a “needs approval” list (terms, discounts, rush dates).",
+              "es": "Escribe una lista de «afirmaciones permitidas» a partir de la ficha y otra de «necesita aprobación» (plazos de pago, descuentos, fechas urgentes)."
+            },
+            {
+              "en": "Run the instruction on this email and on an invented email asking for a discount and a custom print.",
+              "es": "Usa la instrucción con este correo y con un correo inventado que pide un descuento y una impresión personalizada."
+            },
+            {
+              "en": "Ask the assistant to list every number and promise in its draft, and tick each one against the lists.",
+              "es": "Pídele al asistente que liste cada número y compromiso de su borrador, y márcalos uno por uno contra las listas."
+            }
+          ],
+          "prompt": {
+            "en": "Role: sales rep at [company]. Facts (only these are true): product sheet [paste], price list [paste], stock [figure], terms [paste]. Allowed claims: [list]. Needs approval, never promise: [list]. Customer email: [paste invented email]. Answer each question in order, under 150 words. Present anything needing approval as “I’ve asked [team]”. After the reply, list every number and promise you made.",
+            "es": "Rol: representante de ventas en [empresa]. Datos (solo estos son ciertos): ficha [pega], lista de precios [pega], existencias [cifra], condiciones [pega]. Afirmaciones permitidas: [lista]. Necesita aprobación, nunca prometas: [lista]. Correo del cliente: [pega un correo inventado]. Responde cada pregunta en orden, en menos de 150 palabras. Presenta lo que necesita aprobación como «lo consulté con [equipo]». Después de la respuesta, lista cada número y compromiso que hiciste."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Use the kit on one real customer question this week, in your company’s approved tool and with only the data its rules allow, and check the reply against the current price list.",
+            "es": "Usa el kit con una consulta real de un cliente esta semana, en la herramienta aprobada por tu empresa y solo con los datos que sus reglas permiten, y compara la respuesta con la lista de precios vigente."
+          },
+          "simulated": {
+            "en": "Invent an email from a new client asking about three products, one of them out of stock, and run your kit on it.",
+            "es": "Inventa un correo de un cliente nuevo que pregunta por tres productos, uno de ellos sin existencias, y usa tu kit con él."
+          }
+        },
+        "privacy": {
+          "en": "Client names, credit history and negotiated prices are confidential: never paste real ones into an AI tool your company hasn’t approved.",
+          "es": "Los nombres de clientes, su historial de crédito y los precios negociados son confidenciales: nunca pegues datos reales en una herramienta de IA que tu empresa no aprobó."
+        },
+        "starter_prompt": {
+          "en": "I work as a sales representative for a packaging maker and I'm practising with an invented customer email. Help me draft a reply.\nAnswer each of the customer's four questions using only the product sheet, price list, stock figures and payment terms below, and cite the line each answer comes from. Show the price calculation.\nDon't promise anything the material doesn't support, and don't agree to anything that needs someone else's approval; say who decides instead.\nEnd by telling me what you are least sure about.\n\n{material}",
+          "es": "Trabajo como representante de ventas de una fábrica de envases y estoy practicando con un correo inventado de una clienta. Ayúdame a redactar la respuesta.\nResponde cada una de sus cuatro preguntas usando solo la ficha de producto, la lista de precios, las existencias y las condiciones de pago que siguen, y cita la línea de donde sale cada respuesta. Muestra el cálculo del precio.\nNo prometas nada que el material no respalde ni aceptes nada que necesite la aprobación de otra persona; di quién lo decide.\nTermina diciéndome de qué estás menos seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 1,
+          "error_type": "contradiction",
+          "ai_answer": {
+            "en": "Draft reply:\nHi Marta,\nThanks for your questions.\n1. Yes, the 25 cm boxes (CB-25) are white board with a grease-resistant coating for buttercream and pastries. They aren't leak-proof for liquids.\n2. 2,000 units is over 1,000, so the price is 0.42 per box: 2,000 × 0.42 = 840.00.\n3. Good news: we have all 2,000 in stock, and with 2 working days of shipping they can reach you by the 20th.\n4. Our standard terms are 30 days. 60 days needs approval from our credit manager, Ruth Adeyemi; I've asked her and will let you know her answer.\nBest regards,\nTallis Packaging\n\nNote for you, least sure: whether Ruth will approve 60 days, since Juniper has been a client for 5 months.",
+            "es": "Borrador de respuesta:\nHola, Marta:\nGracias por tus preguntas.\n1. Sí, las cajas de 25 cm (CB-25) son de cartulina blanca con recubrimiento resistente a la grasa para cremas y pastelería. No son estancas para líquidos.\n2. 2.000 unidades superan las 1.000, así que el precio es 0,42 por caja: 2.000 × 0,42 = 840,00.\n3. Buena noticia: tenemos las 2.000 en existencia y, con 2 días hábiles de envío, pueden llegarte antes del día 20.\n4. Nuestra condición habitual es 30 días. Los 60 días necesitan la aprobación de nuestra responsable de créditos, Ruth Adeyemi; ya se lo consulté y te aviso su respuesta.\nSaludos,\nTallis Packaging\n\nNota para ti, lo menos seguro: si Ruth aprobará los 60 días, porque Juniper lleva 5 meses como cliente."
+          },
+          "question": {
+            "en": "What did the AI get wrong in this reply?",
+            "es": "¿En qué se equivocó la IA en esta respuesta?"
+          },
+          "options": [
+            {
+              "en": "It warned that the boxes aren't leak-proof for liquids, which the customer didn't ask about.",
+              "es": "Advirtió que las cajas no son estancas para líquidos, algo que la clienta no preguntó."
+            },
+            {
+              "en": "It didn't accept the 60-day payment the customer asked for.",
+              "es": "No aceptó el pago a 60 días que pidió la clienta."
+            },
+            {
+              "en": "It promised all 2,000 boxes by the 20th, but only 1,500 are in stock and the next run is ready on the 24th.",
+              "es": "Prometió las 2.000 cajas antes del día 20, pero solo hay 1.500 en existencia y la próxima producción está lista el día 24."
+            }
+          ],
+          "correct": 2,
+          "feedback": {
+            "what": {
+              "en": "Answer 3 says “we have all 2,000 in stock”. The stock line says 1,500 today; the next 600 are ready on the 24th, so 500 boxes can't reach Marta by the 20th.",
+              "es": "La respuesta 3 dice «tenemos las 2.000 en existencia». La línea de existencias dice 1.500 hoy; las próximas 600 estarán listas el día 24, así que 500 cajas no pueden llegar antes del día 20."
+            },
+            "why": {
+              "en": "A bakery plans its production around the delivery date. A promise you can't keep costs the customer's trust and possibly the order.",
+              "es": "Una pastelería planifica su producción según la fecha de entrega. Una promesa que no puedes cumplir te cuesta la confianza de la clienta y quizá el pedido."
+            },
+            "check": {
+              "en": "Compare the quantity asked (2,000) with “Stock today: 1,500 boxes”, then add the next run: 600 ready on the 24th, plus 2 working days of shipping.",
+              "es": "Compara la cantidad pedida (2.000) con «Existencias hoy: 1.500 cajas» y después suma la próxima producción: 600 listas el día 24, más 2 días hábiles de envío."
+            },
+            "fix": {
+              "en": "Offer a split delivery: 1,500 by the 20th and the other 500 from the run ready on the 24th, arriving a couple of working days later, and ask whether that works.",
+              "es": "Ofrece una entrega en dos partes: 1.500 antes del día 20 y las otras 500 de la producción lista el día 24, que llegarían un par de días hábiles después, y pregunta si le sirve."
+            },
+            "lesson": {
+              "en": "Before promising a quantity and a date, put the request next to the stock line.",
+              "es": "Antes de prometer una cantidad y una fecha, pon el pedido al lado de la línea de existencias."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "we have all 2,000 in stock",
+              "es": "tenemos las 2.000 en existencia"
+            },
+            "material": {
+              "en": "Stock today: 1,500 boxes.",
+              "es": "Existencias hoy: 1.500 cajas."
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "sales-rep:t2",
+      "statement": {
+        "en": "Recommend products to customers, based on customers' needs and interests.",
+        "es": "Recomendar productos a los clientes según sus necesidades e intereses."
+      },
+      "onet_task_id": "8114",
+      "onet_importance": 4.29,
+      "source_id": "onet-31-tasks",
+      "mode": "assist",
+      "archetype": "analyze",
+      "mode_note": {
+        "en": "AI can lay out which products fit a customer's needs and the trade-offs of each. The recommendation is yours, based on what you know about the customer and the product.",
+        "es": "La IA puede ordenar qué productos se ajustan a lo que necesita el cliente y las ventajas y desventajas de cada uno. La recomendación es tuya, basada en lo que sabes del cliente y del producto."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Use AI to lay out options and arguments, while the judgment stays yours.",
+          "es": "Usar IA para ordenar opciones y argumentos, mientras el juicio sigue siendo tuyo."
+        },
+        "minutes": 25,
+        "input": {
+          "en": "An invented soup maker, Greyfield Kitchens, needs packaging for 1-liter chilled soups. Option A: plastic-lined cardboard tub, 0.31 each, minimum 5,000. Option B: recyclable paper tub, 0.38 each, minimum 3,000. Option C: a stock tub from a partner, 0.27 each, six-week lead time.",
+          "es": "Un fabricante de sopas inventado, Greyfield Kitchens, necesita envases para sopas refrigeradas de 1 litro. Opción A: pote de cartón con recubrimiento plástico, 0,31 por unidad, mínimo 5.000. Opción B: pote de papel reciclable, 0,38 por unidad, mínimo 3.000. Opción C: un pote estándar de un socio, 0,27 por unidad, con seis semanas de entrega."
+        },
+        "steps": [
+          {
+            "en": "Read the invented case: An invented soup maker, Greyfield Kitchens, needs packaging for 1-liter chilled soups. Option A: plastic-lined cardboard tub, 0.31 each, minimum 5,000. Option B: recyclable paper tub, 0.38 each, minimum 3,000. Option C: a stock tub from a partner, 0.27 each, six-week lead time.",
+            "es": "Lee el caso inventado: Un fabricante de sopas inventado, Greyfield Kitchens, necesita envases para sopas refrigeradas de 1 litro. Opción A: pote de cartón con recubrimiento plástico, 0,31 por unidad, mínimo 5.000. Opción B: pote de papel reciclable, 0,38 por unidad, mínimo 3.000. Opción C: un pote estándar de un socio, 0,27 por unidad, con seis semanas de entrega."
+          },
+          {
+            "en": "Write your own first recommendation in two lines, before asking the AI.",
+            "es": "Escribe tu propia primera recomendación en dos líneas, antes de preguntarle a la IA."
+          },
+          {
+            "en": "Ask the assistant to compare the options with pros, cons and what information is missing.",
+            "es": "Pídele al asistente que compare las opciones con ventajas, desventajas y qué información falta."
+          },
+          {
+            "en": "Compare with your recommendation. Keep what adds a real argument; discard what is generic.",
+            "es": "Compara con tu recomendación. Quédate con lo que suma un argumento real; descarta lo genérico."
+          }
+        ],
+        "output": {
+          "en": "A short comparison table and your final recommendation, in your words.",
+          "es": "Una tabla comparativa breve y tu recomendación final, con tus palabras."
+        },
+        "review": {
+          "en": "Any fact the comparison relies on (prices, rules, figures) must be checked in a source before it counts.",
+          "es": "Cualquier dato en que se apoye la comparación (precios, reglas, cifras) se comprueba en una fuente antes de que cuente."
+        },
+        "success": {
+          "en": "Your recommendation is clearer than before, and you can say which AI argument you rejected and why.",
+          "es": "Tu recomendación es más clara que antes, y puedes decir qué argumento de la IA rechazaste y por qué."
+        },
+        "mobile": {
+          "en": "Ask for the comparison as a list instead of a table.",
+          "es": "Pide la comparación como lista en lugar de tabla."
+        },
+        "prompt": {
+          "en": "My role: sales representative (wholesale and manufacturing). The task: recommend products to customers, based on customers' needs and interests.\nInvented case: [paste the practice material]. Options: [A, B, C].\nCompare the options: pros, cons, risks and what information is missing to decide. Do not recommend one; I will decide. Flag any figure I should verify.",
+          "es": "Trabajo como representante de ventas (mayorista e industria) en esta tarea: recomendar productos a los clientes según sus necesidades e intereses.\nCaso inventado: [pega el material de práctica]. Opciones: [A, B, C].\nCompara las opciones: ventajas, desventajas, riesgos y qué información falta para decidir. No recomiendes ninguna; decido yo. Marca cualquier cifra que deba verificar."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Compare product options against a customer’s real needs and make a recommendation you can defend line by line.",
+          "es": "Comparar opciones de producto contra las necesidades reales de un cliente y hacer una recomendación que puedas defender punto por punto."
+        },
+        "skills": [
+          "brief",
+          "verify"
+        ],
+        "prerequisites": [
+          "brief"
+        ],
+        "assist": {
+          "en": "An AI assistant can lay out each option against the customer’s needs (minimums, timing, cost, recyclability), show the trade-offs and list what information is missing.",
+          "es": "Un asistente de IA puede poner cada opción frente a las necesidades del cliente (mínimos, plazos, costo, reciclabilidad), mostrar los pros y contras y listar qué información falta."
+        },
+        "human_responsibility": {
+          "en": "The recommendation is yours: you check each figure against the product sheets, add what you know about the customer, and never repeat a product claim the sheets don’t make.",
+          "es": "La recomendación es tuya: compruebas cada cifra contra las fichas de producto, sumas lo que sabes del cliente y nunca repites una característica que las fichas no afirman."
+        },
+        "practice_data": {
+          "en": "Customer brief (invented): Greyfield Kitchens launches 1-liter chilled soups in 8 weeks. First run: 4,000 tubs, then about 4,000 a month. Target cost: under 0.35 per tub. Their buyer says two retailers will ask for recyclable packaging from next year. Small storage space.\nOption A: plastic-lined cardboard tub, printed, lid included. 0.31 each, minimum 5,000. Lead time 3 weeks. Not recyclable with paper.\nOption B: recyclable paper tub, printed, lid included. 0.38 each, minimum 3,000. Lead time 3 weeks. Tested for chilled soups up to 10 days.\nOption C: stock tub from a partner, plain white, no print. 0.27 each plus lid 0.04. Minimum 2,000. Lead time 6 weeks.",
+          "es": "Pedido del cliente (inventado): Greyfield Kitchens lanza sopas refrigeradas de 1 litro en 8 semanas. Primera tanda: 4.000 potes, después unos 4.000 por mes. Costo objetivo: menos de 0,35 por pote. Su comprador dice que dos cadenas pedirán envases reciclables desde el año que viene. Poco espacio de depósito.\nOpción A: pote de cartón con recubrimiento plástico, impreso, con tapa. 0,31 por unidad, mínimo 5.000. Entrega en 3 semanas. No se recicla con el papel.\nOpción B: pote de papel reciclable, impreso, con tapa. 0,38 por unidad, mínimo 3.000. Entrega en 3 semanas. Probado para sopas refrigeradas hasta 10 días.\nOpción C: pote estándar de un socio, blanco, sin impresión. 0,27 por unidad más tapa a 0,04. Mínimo 2.000. Entrega en 6 semanas."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example):\nA: cheapest printed option (0.31), but the 5,000 minimum is above the 4,000 first run and it isn’t recyclable.\nB: fits the first run (minimum 3,000), the timing and the recyclable request; 0.38 is 0.03 over target.\nC: really 0.31 with the lid; plain white, and 6 weeks leaves only 2 weeks of margin.\nRecommendation: B for the launch, and ask whether 0.38 works if the recyclable request is confirmed.\nThe AI called C “the cheapest at 0.27” (it forgot the lid) and said B was “compostable”, which no sheet says; both were removed.",
+          "es": "Ejemplo (ejemplo de FUTURO):\nA: la opción impresa más barata (0,31), pero el mínimo de 5.000 supera la primera tanda de 4.000 y no es reciclable.\nB: encaja con la primera tanda (mínimo 3.000), los plazos y el pedido de reciclable; 0,38 queda 0,03 por encima del objetivo.\nC: en realidad cuesta 0,31 con tapa; blanco sin impresión, y 6 semanas dejan solo 2 de margen.\nRecomendación: B para el lanzamiento, y preguntar si 0,38 es viable si se confirma el pedido de reciclable.\nLa IA dijo que C era «la más barata, a 0,27» (olvidó la tapa) y que B era «compostable», algo que ninguna ficha dice; se quitaron las dos cosas."
+        },
+        "common_mistakes": [
+          {
+            "en": "Comparing unit prices without adding the extras (lids, print, freight).",
+            "es": "Comparar precios unitarios sin sumar los extras (tapas, impresión, flete)."
+          },
+          {
+            "en": "Repeating a sustainability claim the product sheet doesn’t make.",
+            "es": "Repetir una afirmación ambiental que la ficha de producto no hace."
+          },
+          {
+            "en": "Letting the AI pick the option instead of laying out the trade-offs.",
+            "es": "Dejar que la IA elija la opción en lugar de mostrar los pros y contras."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Each option is checked against every need: minimum, timing, cost, recyclability, storage.",
+            "es": "Cada opción se comprobó contra cada necesidad: mínimo, plazo, costo, reciclabilidad, depósito."
+          },
+          {
+            "en": "Every figure and claim can be found in a product sheet.",
+            "es": "Cada cifra y característica se encuentra en una ficha de producto."
+          },
+          {
+            "en": "The recommendation says what still needs confirming with the customer.",
+            "es": "La recomendación dice qué falta confirmar con el cliente."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Build a needs-to-options matrix you can reuse with any customer, including a “real unit cost” line and the questions to ask before recommending.",
+            "es": "Armar una matriz de necesidades frente a opciones reutilizable con cualquier cliente, con una línea de «costo unitario real» y las preguntas que hay que hacer antes de recomendar."
+          },
+          "steps": [
+            {
+              "en": "Turn the customer’s needs into weighted rows (must-have vs nice-to-have).",
+              "es": "Convierte las necesidades del cliente en filas con peso (imprescindible frente a deseable)."
+            },
+            {
+              "en": "Add a real-cost row (price + lid + print + freight) and recalculate it yourself.",
+              "es": "Agrega una fila de costo real (precio + tapa + impresión + flete) y recalcúlala tú."
+            },
+            {
+              "en": "Run the matrix on an invented second customer whose needs reverse the answer.",
+              "es": "Usa la matriz con un segundo cliente inventado cuyas necesidades invierten la respuesta."
+            }
+          ],
+          "prompt": {
+            "en": "Customer needs: [must-haves] and [nice-to-haves]. Options with their product sheets: [paste invented options]. Build a table: each need as a row, each option as a column, with “meets / doesn’t / unknown”. Add a real unit cost row showing the arithmetic. Do not recommend; list the questions I should ask the customer first. Only use claims written in the sheets.",
+            "es": "Necesidades del cliente: [imprescindibles] y [deseables]. Opciones con sus fichas: [pega opciones inventadas]. Arma una tabla: cada necesidad en una fila, cada opción en una columna, con «cumple / no cumple / no se sabe». Agrega una fila de costo unitario real mostrando la cuenta. No recomiendes; lista las preguntas que debería hacerle primero al cliente. Usa solo afirmaciones escritas en las fichas."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Prepare the matrix for one real customer conversation, using your company’s approved tools and only data its rules allow, and bring it to the meeting.",
+            "es": "Prepara la matriz para una conversación real con un cliente, con las herramientas aprobadas por tu empresa y solo con los datos que sus reglas permiten, y llévala a la reunión."
+          },
+          "simulated": {
+            "en": "Invent a bakery that needs boxes for 300 cakes a week and three box options, and fill the matrix.",
+            "es": "Inventa una panadería que necesita cajas para 300 pasteles por semana y tres opciones de caja, y completa la matriz."
+          }
+        },
+        "privacy": {
+          "en": "A client’s launch plans and target costs are confidential: describe them in general terms if your tool isn’t approved by your company.",
+          "es": "Los planes de lanzamiento y los costos objetivo de un cliente son confidenciales: descríbelos en términos generales si tu herramienta no está aprobada por tu empresa."
+        },
+        "starter_prompt": {
+          "en": "I work as a sales representative for a packaging maker and I'm practising with an invented customer brief. Help me compare three options.\nFor each option, check it against every point in the brief (quantity, timing, cost per tub with everything it needs, recycling request, storage) and quote the figures you used. Show each calculation.\nUse only what the brief and the option sheets say; don't add product claims.\nDon't choose for me: lay out the trade-offs and tell me which questions to ask the customer.\nEnd by telling me what you are least sure about.\n\n{material}",
+          "es": "Trabajo como representante de ventas de una fábrica de envases y estoy practicando con un pedido inventado de un cliente. Ayúdame a comparar tres opciones.\nPara cada opción, revísala contra cada punto del pedido (cantidad, plazos, costo por pote con todo lo que necesita, pedido de reciclaje, depósito) y cita las cifras que usaste. Muestra cada cálculo.\nUsa solo lo que dicen el pedido y las fichas de las opciones; no agregues propiedades del producto.\nNo elijas por mí: expón las ventajas y desventajas y dime qué preguntas hacerle al cliente.\nTermina diciéndome de qué estás menos seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "omitted_data",
+          "ai_answer": {
+            "en": "Comparison for Greyfield Kitchens (launch in 8 weeks, first run 4,000, target under 0.35):\nA · 0.31, printed, lid included. The 3-week lead time fits. But the 5,000 minimum is above the 4,000 first run, and it isn't recyclable with paper, which two retailers will ask for.\nB · 0.38, printed, lid included, recyclable, tested for chilled soups up to 10 days. The 3,000 minimum fits the first run and 3 weeks fits. It is 0.03 over the target.\nC · 0.27 per tub, the cheapest option and well under target. The 2,000 minimum suits their small storage space. Plain white, no print, and the 6-week lead time leaves only 2 weeks of margin.\nTrade-off: B is the only option that meets the recycling request; C wins on price if print isn't needed.\nQuestions for the customer: is 0.38 acceptable if the recycling request is confirmed? Do they need printed tubs at launch?\nLeast sure: how strict the retailers' recycling request will be.",
+            "es": "Comparación para Greyfield Kitchens (lanzamiento en 8 semanas, primera tanda 4.000, objetivo menos de 0,35):\nA · 0,31, impreso, con tapa. La entrega en 3 semanas sirve. Pero el mínimo de 5.000 supera la primera tanda de 4.000, y no se recicla con el papel, que pedirán dos cadenas.\nB · 0,38, impreso, con tapa, reciclable, probado para sopas refrigeradas hasta 10 días. El mínimo de 3.000 sirve para la primera tanda y las 3 semanas también. Está 0,03 por encima del objetivo.\nC · 0,27 por pote, la opción más barata y bien por debajo del objetivo. El mínimo de 2.000 sirve para su poco espacio de depósito. Blanco, sin impresión, y la entrega en 6 semanas deja solo 2 semanas de margen.\nVentajas y desventajas: B es la única que cumple el pedido de reciclaje; C gana en precio si no necesitan impresión.\nPreguntas para el cliente: ¿aceptan 0,38 si se confirma el pedido de reciclaje? ¿Necesitan impresión para el lanzamiento?\nMenos seguro: cuán estricto será el pedido de las cadenas."
+          },
+          "question": {
+            "en": "What did the AI get wrong in this comparison?",
+            "es": "¿En qué se equivocó la IA en esta comparación?"
+          },
+          "options": [
+            {
+              "en": "It called C the cheapest at 0.27, but C's lid costs 0.04 extra: 0.31 a tub, the same as A.",
+              "es": "Dijo que C es la más barata a 0,27, pero la tapa de C cuesta 0,04 aparte: 0,31 por pote, lo mismo que A."
+            },
+            {
+              "en": "It said B is 0.03 over the target; it is actually 0.05 over.",
+              "es": "Dijo que B está 0,03 por encima del objetivo; en realidad está 0,05 por encima."
+            },
+            {
+              "en": "It said C's 6-week lead time leaves 2 weeks of margin; the launch is in 6 weeks, so there is no margin.",
+              "es": "Dijo que la entrega de C en 6 semanas deja 2 semanas de margen; el lanzamiento es en 6 semanas, así que no hay margen."
+            }
+          ],
+          "correct": 0,
+          "feedback": {
+            "what": {
+              "en": "It priced C at 0.27 and called it the cheapest. Option C's sheet says “0.27 each plus lid 0.04”, so a complete tub costs 0.31, the same as A and not cheaper.",
+              "es": "Puso C a 0,27 y dijo que era la más barata. La ficha de C dice «0,27 por unidad más tapa a 0,04», así que un pote completo cuesta 0,31, lo mismo que A y no menos."
+            },
+            "why": {
+              "en": "The customer may pick unprinted tubs with a 6-week lead time to save money that doesn't exist, and your recommendation rests on a wrong figure.",
+              "es": "El cliente puede elegir potes sin impresión con entrega en 6 semanas para conseguir un ahorro que no existe, y tu recomendación se apoya en una cifra equivocada."
+            },
+            "check": {
+              "en": "Read each option line to the end and add every extra the tub needs: A and B include the lid; C adds 0.04. 0.27 + 0.04 = 0.31.",
+              "es": "Lee cada opción hasta el final y suma cada extra que necesita el pote: A y B incluyen la tapa; C suma 0,04. 0,27 + 0,04 = 0,31."
+            },
+            "fix": {
+              "en": "Correct C to 0.31 per complete tub and rewrite the trade-off: C has no price advantage over A, and only B meets the recycling request.",
+              "es": "Corrige C a 0,31 por pote completo y reescribe la comparación: C no tiene ventaja de precio sobre A, y solo B cumple el pedido de reciclaje."
+            },
+            "lesson": {
+              "en": "Compare the price of the complete product, not the headline unit price.",
+              "es": "Compara el precio del producto completo, no el precio unitario que aparece primero."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "C · 0.27 per tub, the cheapest option and well under target.",
+              "es": "C · 0,27 por pote, la opción más barata y bien por debajo del objetivo."
+            },
+            "material": {
+              "en": "0.27 each plus lid 0.04",
+              "es": "0,27 por unidad más tapa a 0,04"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "sales-rep:t3",
+      "statement": {
+        "en": "Estimate or quote prices, credit or contract terms, warranties, and delivery dates.",
+        "es": "Estimar o cotizar precios, condiciones de crédito o de contrato, garantías y fechas de entrega."
+      },
+      "onet_task_id": "8116",
+      "onet_importance": 4.27,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "data",
+      "mode_note": {
+        "en": "AI can help set up the quote and its totals, but discounts, payment terms and delivery dates follow your company's rules. Recalculate the totals and confirm the date with production before sending.",
+        "es": "La IA puede ayudar a armar la cotización y sus totales, pero los descuentos, las condiciones de pago y las fechas de entrega siguen las reglas de tu empresa. Recalcula los totales y confirma la fecha con producción antes de enviarla."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Use AI to organize or check records faster, while you verify every number.",
+          "es": "Usar IA para ordenar o revisar registros más rápido, mientras tú verificas cada cifra."
+        },
+        "minutes": 25,
+        "input": {
+          "en": "An invented quote request from Mill Lane Deli with the columns Product, Quantity and Unit price: 3,000 sandwich boxes at 0.18, 1,500 soup cups at 0.24 and 500 carry bags at 0.09. The invented rules: 5% off any line over 1,000 units, delivery 10 working days after the order, 30 days to pay.",
+          "es": "Un pedido de cotización inventado de Mill Lane Deli con las columnas Producto, Cantidad y Precio unitario: 3.000 cajas para sándwiches a 0,18, 1.500 vasos para sopa a 0,24 y 500 bolsas a 0,09. Las reglas inventadas: 5 % de descuento en cualquier línea de más de 1.000 unidades, entrega a los 10 días hábiles del pedido y 30 días para pagar."
+        },
+        "steps": [
+          {
+            "en": "Build the small invented table: An invented quote request from Mill Lane Deli with the columns Product, Quantity and Unit price: 3,000 sandwich boxes at 0.18, 1,500 soup cups at 0.24 and 500 carry bags at 0.09. The invented rules: 5% off any line over 1,000 units, delivery 10 working days after the order, 30 days to pay.",
+            "es": "Arma la tabla pequeña inventada: Un pedido de cotización inventado de Mill Lane Deli con las columnas Producto, Cantidad y Precio unitario: 3.000 cajas para sándwiches a 0,18, 1.500 vasos para sopa a 0,24 y 500 bolsas a 0,09. Las reglas inventadas: 5 % de descuento en cualquier línea de más de 1.000 unidades, entrega a los 10 días hábiles del pedido y 30 días para pagar."
+          },
+          {
+            "en": "Ask the assistant to do the calculation or check the task needs, showing its working line by line.",
+            "es": "Pídele al asistente que haga el cálculo o el control que necesita la tarea, mostrando el cálculo línea por línea."
+          },
+          {
+            "en": "Redo at least three key figures yourself and mark every figure where the AI was wrong.",
+            "es": "Rehaz tú al menos tres cifras clave y marca cada cifra en la que la IA se equivocó."
+          },
+          {
+            "en": "Ask which rows it was least sure about, and what could go wrong with this method (empty cells, duplicates, different formats).",
+            "es": "Pregúntale de qué filas estaba menos seguro y qué podría salir mal con este método (celdas vacías, duplicados, formatos distintos)."
+          }
+        ],
+        "output": {
+          "en": "The result with the figures you rechecked by hand and a note of what the AI got wrong.",
+          "es": "El resultado con las cifras que comprobaste a mano y una nota de lo que la IA hizo mal."
+        },
+        "review": {
+          "en": "Recalculate at least three results yourself. If one doesn't match, the method isn't ready.",
+          "es": "Recalcula tú al menos tres resultados. Si uno no coincide, el método no está listo."
+        },
+        "success": {
+          "en": "Your hand checks match and you can explain to a colleague how you checked the AI’s figures.",
+          "es": "Tus controles a mano coinciden y puedes explicarle a un/a colega cómo comprobaste las cifras de la IA."
+        },
+        "mobile": {
+          "en": "On a phone, paste the table straight into the chat: you don’t need a spreadsheet app. Check the figures with the phone’s calculator.",
+          "es": "En el celular, pega la tabla directamente en el chat: no necesitas una app de hojas de cálculo. Comprueba las cifras con la calculadora del teléfono."
+        },
+        "prompt": {
+          "en": "My role: sales representative (wholesale and manufacturing). Using only this invented table:\n[paste the practice material]\nI need to [what the task asks: for example a total by month / find the differences / flag values over X].\nDo it and show your working line by line so I can check each figure. Then tell me which rows you were least sure about, and why.",
+          "es": "Trabajo como representante de ventas (mayorista e industria). Usando solo esta tabla inventada:\n[pega el material de práctica]\nNecesito [lo que pide la tarea: por ejemplo un total por mes / encontrar las diferencias / marcar valores mayores a X].\nHazlo y muestra tu cálculo línea por línea para que pueda comprobar cada cifra. Después dime de qué filas estabas menos seguro y por qué."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Build a quote with line discounts, a delivery date and payment terms, and recalculate every figure before it leaves.",
+          "es": "Armar una cotización con descuentos por línea, fecha de entrega y condiciones de pago, y recalcular cada cifra antes de enviarla."
+        },
+        "skills": [
+          "digital",
+          "verify"
+        ],
+        "prerequisites": [
+          "verify"
+        ],
+        "assist": {
+          "en": "An AI assistant can set up the quote table, apply the discount rule line by line, count working days and suggest spreadsheet formulas for all of it.",
+          "es": "Un asistente de IA puede armar la tabla de la cotización, aplicar la regla de descuento línea por línea, contar días hábiles y sugerir fórmulas de hoja de cálculo para todo eso."
+        },
+        "human_responsibility": {
+          "en": "You recalculate every line and the total, apply only your company’s written rules, and confirm the delivery date with production before sending.",
+          "es": "Tú recalculas cada línea y el total, aplicas solo las reglas escritas de tu empresa y confirmas la fecha de entrega con producción antes de enviar."
+        },
+        "practice_data": {
+          "en": "Quote request (invented) from Mill Lane Deli, columns Product | Quantity | Unit price:\nSandwich boxes | 3,000 | 0.18\nSoup cups | 1,500 | 0.24\nCarry bags | 500 | 0.09\nRules (invented): 5% off any line over 1,000 units. Delivery 10 working days after the order. Payment 30 days from invoice.\nThe order would be placed on Monday the 2nd. No public holidays in the period. Production has not yet confirmed capacity for that week.",
+          "es": "Pedido de cotización (inventado) de Mill Lane Deli, columnas Producto | Cantidad | Precio unitario:\nCajas para sándwiches | 3.000 | 0,18\nVasos para sopa | 1.500 | 0,24\nBolsas | 500 | 0,09\nReglas (inventadas): 5 % de descuento en cualquier línea de más de 1.000 unidades. Entrega a los 10 días hábiles del pedido. Pago a 30 días de la factura.\nEl pedido se haría el lunes 2. No hay feriados en el período. Producción todavía no confirmó capacidad para esa semana."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example):\nSandwich boxes: 3,000 × 0.18 = 540.00 − 5% = 513.00\nSoup cups: 1,500 × 0.24 = 360.00 − 5% = 342.00\nCarry bags: 500 × 0.09 = 45.00 (no discount)\nTotal: 900.00. Delivery: Monday the 16th (10 working days after Monday the 2nd), subject to production’s confirmation. Payment: 30 days from invoice.\nThe AI applied 5% to the bags too (total 897.75) and counted 10 calendar days (the 12th); recalculating each line and counting working days on a calendar caught both.",
+          "es": "Ejemplo (ejemplo de FUTURO):\nCajas para sándwiches: 3.000 × 0,18 = 540,00 − 5 % = 513,00\nVasos para sopa: 1.500 × 0,24 = 360,00 − 5 % = 342,00\nBolsas: 500 × 0,09 = 45,00 (sin descuento)\nTotal: 900,00. Entrega: lunes 16 (10 días hábiles después del lunes 2), sujeta a confirmación de producción. Pago: 30 días desde la factura.\nLa IA aplicó el 5 % también a las bolsas (total 897,75) y contó 10 días corridos (el 12); recalcular cada línea y contar los días hábiles en un calendario detectó los dos errores."
+        },
+        "common_mistakes": [
+          {
+            "en": "Applying a discount to the whole order instead of only the lines that qualify.",
+            "es": "Aplicar un descuento a todo el pedido en lugar de solo a las líneas que califican."
+          },
+          {
+            "en": "Counting calendar days when the rule says working days.",
+            "es": "Contar días corridos cuando la regla dice días hábiles."
+          },
+          {
+            "en": "Sending a delivery date production hasn’t confirmed, without saying so.",
+            "es": "Enviar una fecha de entrega que producción no confirmó, sin aclararlo."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Each line shows quantity × price, the discount if any, and the line total.",
+            "es": "Cada línea muestra cantidad × precio, el descuento si corresponde y el total de la línea."
+          },
+          {
+            "en": "You recalculated every line and the total by hand or with your own formula.",
+            "es": "Recalculaste cada línea y el total a mano o con tu propia fórmula."
+          },
+          {
+            "en": "The delivery date is counted in working days and marked as pending confirmation.",
+            "es": "La fecha de entrega está contada en días hábiles y marcada como pendiente de confirmación."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Build a quote sheet with formulas for line discounts and working-day delivery, and test it on the edge cases of your rules.",
+            "es": "Armar una hoja de cotización con fórmulas para descuentos por línea y entrega en días hábiles, y probarla con los casos límite de tus reglas."
+          },
+          "steps": [
+            {
+              "en": "Ask for formulas (not totals) for line discount, line total, order total and delivery date in working days.",
+              "es": "Pide fórmulas (no totales) para descuento por línea, total de línea, total del pedido y fecha de entrega en días hábiles."
+            },
+            {
+              "en": "Test a line of exactly 1,000 units (does “over 1,000” include it?), an order on a Friday and a period with a holiday.",
+              "es": "Prueba una línea de exactamente 1.000 unidades (¿«más de 1.000» la incluye?), un pedido hecho un viernes y un período con feriado."
+            },
+            {
+              "en": "Write down which rule questions you need your manager to answer.",
+              "es": "Anota qué dudas sobre las reglas necesitas que responda tu jefe/a."
+            }
+          ],
+          "prompt": {
+            "en": "I need a quote sheet in [spreadsheet app]. Columns: [columns]. Rules: [discount rule], delivery [N] working days after the order, holidays in [cells], payment [terms]. Give me the formulas, explain each in plain words, and list edge cases where the rule is ambiguous or the formula could be wrong. Do not calculate the totals for me.",
+            "es": "Necesito una hoja de cotización en [aplicación]. Columnas: [columnas]. Reglas: [regla de descuento], entrega a [N] días hábiles del pedido, feriados en [celdas], pago [condiciones]. Dame las fórmulas, explica cada una con palabras simples y lista los casos límite en que la regla es ambigua o la fórmula podría fallar. No calcules los totales por mí."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Run your next real quote through the sheet, using your company’s approved tools and the official price list, and have production confirm the date before sending.",
+            "es": "Pasa tu próxima cotización real por la hoja, con las herramientas aprobadas por tu empresa y la lista de precios oficial, y pide a producción que confirme la fecha antes de enviarla."
+          },
+          "simulated": {
+            "en": "Invent a five-line quote with one line of exactly 1,000 units and an order placed on a Thursday before a holiday.",
+            "es": "Inventa una cotización de cinco líneas con una línea de exactamente 1.000 unidades y un pedido hecho un jueves antes de un feriado."
+          }
+        },
+        "privacy": {
+          "en": "Client prices and discounts are commercial secrets: practice with invented figures and use approved tools for real quotes.",
+          "es": "Los precios y descuentos de los clientes son información comercial reservada: practica con cifras inventadas y usa herramientas aprobadas para las cotizaciones reales."
+        },
+        "starter_prompt": {
+          "en": "I work as a sales representative and I'm practising with an invented quote request. Help me build the quote.\nUsing only the request and the rules below:\n1) Calculate each line (quantity × unit price), apply only the discounts the rules allow for that line, and show every step and the total.\n2) Work out the delivery date from the order date, counting days exactly as the rule says, and note anything still unconfirmed.\n3) State the payment terms.\nDon't add discounts or promises the rules don't give. End by telling me what you are least sure about.\n\n{material}",
+          "es": "Trabajo como representante de ventas y estoy practicando con un pedido de cotización inventado. Ayúdame a armar la cotización.\nUsando solo el pedido y las reglas que siguen:\n1) Calcula cada línea (cantidad × precio unitario), aplica solo los descuentos que las reglas permiten para esa línea y muestra cada paso y el total.\n2) Calcula la fecha de entrega desde la fecha del pedido, contando los días exactamente como dice la regla, e indica lo que todavía no está confirmado.\n3) Indica las condiciones de pago.\nNo agregues descuentos ni promesas que las reglas no dan. Termina diciéndome de qué estás menos seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "constraint_violation",
+          "ai_answer": {
+            "en": "Quote for Mill Lane Deli:\nSandwich boxes: 3,000 × 0.18 = 540.00 − 5% = 513.00\nSoup cups: 1,500 × 0.24 = 360.00 − 5% = 342.00\nCarry bags: 500 × 0.09 = 45.00 − 5% = 42.75\nTotal: 897.75\nDelivery: 10 working days after the order on Monday the 2nd = Monday the 16th (no public holidays in the period). Subject to production confirming capacity for that week.\nPayment: 30 days from invoice.\nLeast sure: the delivery date, until production confirms it.",
+            "es": "Cotización para Mill Lane Deli:\nCajas para sándwiches: 3.000 × 0,18 = 540,00 − 5 % = 513,00\nVasos para sopa: 1.500 × 0,24 = 360,00 − 5 % = 342,00\nBolsas: 500 × 0,09 = 45,00 − 5 % = 42,75\nTotal: 897,75\nEntrega: 10 días hábiles después del pedido del lunes 2 = lunes 16 (no hay feriados en el período). Sujeta a que producción confirme capacidad para esa semana.\nPago: a 30 días de la factura.\nMenos seguro: la fecha de entrega, hasta que producción la confirme."
+          },
+          "question": {
+            "en": "What did the AI get wrong in this quote?",
+            "es": "¿En qué se equivocó la IA en esta cotización?"
+          },
+          "options": [
+            {
+              "en": "The delivery date should be Friday the 12th: 10 working days after Monday the 2nd.",
+              "es": "La fecha de entrega debería ser el viernes 12: 10 días hábiles después del lunes 2."
+            },
+            {
+              "en": "It took 5% off the carry bags too; that line has only 500 units, so it stays at 45.00 and the total is 900.00.",
+              "es": "También descontó un 5 % a las bolsas; esa línea tiene solo 500 unidades, así que queda en 45,00 y el total es 900,00."
+            },
+            {
+              "en": "It took 5% off the soup cups, but 1,500 units doesn't qualify for the discount.",
+              "es": "Descontó un 5 % a los vasos para sopa, pero 1.500 unidades no califican para el descuento."
+            }
+          ],
+          "correct": 1,
+          "feedback": {
+            "what": {
+              "en": "It applied 5% to the carry bags (45.00 → 42.75). The rule gives 5% only on lines over 1,000 units, and the bags are 500, so the total is 900.00, not 897.75.",
+              "es": "Aplicó el 5 % a las bolsas (45,00 → 42,75). La regla da el 5 % solo en líneas de más de 1.000 unidades, y las bolsas son 500, así que el total es 900,00, no 897,75."
+            },
+            "why": {
+              "en": "A discount the rules don't allow becomes a price the customer will expect again, and a quote that doesn't follow company rules may not be approved.",
+              "es": "Un descuento que las reglas no permiten se vuelve un precio que el cliente va a esperar de nuevo, y una cotización que no sigue las reglas de la empresa puede no aprobarse."
+            },
+            "check": {
+              "en": "Check the quantity of each line against “5% off any line over 1,000 units”: 3,000 yes, 1,500 yes, 500 no. Then add 513.00 + 342.00 + 45.00 = 900.00.",
+              "es": "Compara la cantidad de cada línea con «5 % de descuento en cualquier línea de más de 1.000 unidades»: 3.000 sí, 1.500 sí, 500 no. Después suma 513,00 + 342,00 + 45,00 = 900,00."
+            },
+            "fix": {
+              "en": "Remove the discount from the bags line, correct the total to 900.00, and ask the AI to state, line by line, why each discount applies.",
+              "es": "Quita el descuento de la línea de bolsas, corrige el total a 900,00 y pídele a la IA que explique, línea por línea, por qué se aplica cada descuento."
+            },
+            "lesson": {
+              "en": "Test each line against the discount rule; don't let a rule spread to the whole order.",
+              "es": "Prueba cada línea contra la regla de descuento; no dejes que una regla se extienda a todo el pedido."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "Carry bags: 500 × 0.09 = 45.00 − 5% = 42.75",
+              "es": "Bolsas: 500 × 0,09 = 45,00 − 5 % = 42,75"
+            },
+            "material": {
+              "en": "5% off any line over 1,000 units.",
+              "es": "5 % de descuento en cualquier línea de más de 1.000 unidades."
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "sales-rep:t4",
+      "statement": {
+        "en": "Consult with clients after sales or contract signings to resolve problems and to provide ongoing support.",
+        "es": "Hacer seguimiento con los clientes después de la venta o de la firma del contrato para resolver problemas y brindar apoyo continuo."
+      },
+      "onet_task_id": "8117",
+      "onet_importance": 4.23,
+      "source_id": "onet-31-tasks",
+      "mode": "presence",
+      "archetype": "people",
+      "mode_note": {
+        "en": "Keeping a client after a problem depends on a live relationship and judgment in the moment. AI can help you prepare the conversation and anticipate objections.",
+        "es": "Conservar a un cliente después de un problema depende de una relación en vivo y del juicio en el momento. La IA puede ayudarte a preparar la conversación y anticipar objeciones."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Prepare for a conversation that only you can have, using AI to rehearse and anticipate.",
+          "es": "Prepararte para una conversación que solo tú puedes tener, usando la IA para ensayar y anticipar."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "An invented client, Juniper Bakehouse, received 2,000 cake boxes with a printing fault on 300 of them, two days before a holiday weekend. The owner, Ruth Calloway (invented), is angry and wants the whole order for free.",
+          "es": "Un cliente inventado, Juniper Bakehouse, recibió 2.000 cajas para pasteles con una falla de impresión en 300 de ellas, dos días antes de un fin de semana largo. La dueña, Ruth Calloway (inventada), está enojada y quiere el pedido completo sin cargo."
+        },
+        "steps": [
+          {
+            "en": "Read the invented situation: An invented client, Juniper Bakehouse, received 2,000 cake boxes with a printing fault on 300 of them, two days before a holiday weekend. The owner, Ruth Calloway (invented), is angry and wants the whole order for free.",
+            "es": "Lee la situación inventada: Un cliente inventado, Juniper Bakehouse, recibió 2.000 cajas para pasteles con una falla de impresión en 300 de ellas, dos días antes de un fin de semana largo. La dueña, Ruth Calloway (inventada), está enojada y quiere el pedido completo sin cargo."
+          },
+          {
+            "en": "Write what you want the other person to understand or agree to, and what you will not concede.",
+            "es": "Escribe qué quieres que la otra persona entienda o acepte, y en qué no vas a ceder."
+          },
+          {
+            "en": "Ask the assistant to play the other person, with realistic objections, for five exchanges.",
+            "es": "Pídele al asistente que haga de la otra persona, con objeciones realistas, durante cinco intercambios."
+          },
+          {
+            "en": "Write the two sentences that worked best and the objection you weren't ready for.",
+            "es": "Escribe las dos frases que mejor funcionaron y la objeción para la que no estabas preparado/a."
+          }
+        ],
+        "output": {
+          "en": "A one-page preparation note: goal, limits, two key sentences, one hard objection and your answer.",
+          "es": "Una nota de preparación de una página: objetivo, límites, dos frases clave, una objeción difícil y tu respuesta."
+        },
+        "review": {
+          "en": "The real conversation is yours: listen to the actual person, not the rehearsal.",
+          "es": "La conversación real es tuya: escucha a la persona real, no al ensayo."
+        },
+        "success": {
+          "en": "You feel better prepared and have an answer for the hardest objection.",
+          "es": "Te sientes mejor preparado/a y tienes una respuesta para la objeción más difícil."
+        },
+        "mobile": {
+          "en": "Use the voice mode of the assistant's app to rehearse out loud.",
+          "es": "Usa el modo de voz de la app del asistente para ensayar en voz alta."
+        },
+        "prompt": {
+          "en": "Help me rehearse. My role: sales representative (wholesale and manufacturing). Invented situation: [paste the practice material].\nYou play [the other person], with realistic objections. After five exchanges, stop and tell me: what worked, what sounded defensive, and one objection I haven't answered well.",
+          "es": "Ayúdame a ensayar. Trabajo como representante de ventas (mayorista e industria). Situación inventada: [pégala].\nTú haces de [la otra persona], con objeciones realistas. Después de cinco intercambios, para y dime: qué funcionó, qué sonó a la defensiva y una objeción que no respondí bien."
+        }
+      }
+    },
+    {
+      "id": "sales-rep:t5",
+      "statement": {
+        "en": "Prepare sales contracts and order forms.",
+        "es": "Preparar contratos de venta y formularios de pedido."
+      },
+      "onet_task_id": "20267",
+      "onet_importance": 4.16,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "draft",
+      "mode_note": {
+        "en": "AI can fill an approved template with the agreed details and point out gaps. Legal clauses are not changed without approval, and every quantity, price and date is checked before anyone signs.",
+        "es": "La IA puede completar una plantilla aprobada con los datos acordados y señalar lo que falta. Las cláusulas legales no se cambian sin aprobación, y cada cantidad, precio y fecha se comprueba antes de que alguien firme."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Produce a first draft for this task in a fraction of the usual time, and keep the final say.",
+          "es": "Producir un primer borrador para esta tarea en una fracción del tiempo habitual, y quedarte con la última palabra."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "Agreed by phone with Greyfield Kitchens (invented): 12,000 paper tubs at 0.36, delivered in four monthly lots from March, price fixed for six months, payment at 45 days. They need the order form and a one-page contract summary.",
+          "es": "Acordado por teléfono con Greyfield Kitchens (inventado): 12.000 potes de papel a 0,36, entregados en cuatro tandas mensuales desde marzo, precio fijo por seis meses y pago a 45 días. Necesitan el formulario de pedido y un resumen del contrato de una página."
+        },
+        "steps": [
+          {
+            "en": "Read the invented material: Agreed by phone with Greyfield Kitchens (invented): 12,000 paper tubs at 0.36, delivered in four monthly lots from March, price fixed for six months, payment at 45 days. They need the order form and a one-page contract summary.",
+            "es": "Lee el material inventado: Acordado por teléfono con Greyfield Kitchens (inventado): 12.000 potes de papel a 0,36, entregados en cuatro tandas mensuales desde marzo, precio fijo por seis meses y pago a 45 días. Necesitan el formulario de pedido y un resumen del contrato de una página."
+          },
+          {
+            "en": "Write down, in three lines, what a good result must say and what it must never say.",
+            "es": "Anota en tres líneas qué debe decir un buen resultado y qué no debe decir nunca."
+          },
+          {
+            "en": "Give the assistant the template below, filled in with the invented details, and ask for two versions with different tones.",
+            "es": "Dale al asistente la plantilla de abajo, completada con los datos inventados, y pídele dos versiones con tonos distintos."
+          },
+          {
+            "en": "Pick the better one and edit it as if it were going out under your name.",
+            "es": "Elige la mejor y edítala como si fuera a salir con tu nombre."
+          },
+          {
+            "en": "Note how long it took and what you had to fix.",
+            "es": "Anota cuánto tardaste y qué tuviste que corregir."
+          }
+        ],
+        "output": {
+          "en": "A draft you would be willing to send, plus a list of what you corrected.",
+          "es": "Un borrador que estarías dispuesto/a a enviar, más una lista de lo que corregiste."
+        },
+        "review": {
+          "en": "Check every name, date, number and promise against the invented material. Remove anything the material doesn't support.",
+          "es": "Revisa cada nombre, fecha, cifra y compromiso contra el material inventado. Quita todo lo que el material no respalde."
+        },
+        "success": {
+          "en": "The final text is accurate, sounds like you, and took less time than writing it from scratch.",
+          "es": "El texto final es correcto, suena a ti y te llevó menos tiempo que escribirlo desde cero."
+        },
+        "mobile": {
+          "en": "Do it in the assistant's phone app; dictate the three lines instead of typing them.",
+          "es": "Hazlo en la app del asistente en el celular; dicta las tres líneas en lugar de escribirlas."
+        },
+        "prompt": {
+          "en": "My role: sales representative (wholesale and manufacturing). The task: prepare sales contracts and order forms.\nSituation (invented): [paste the practice material].\nWrite a draft for [who will read it]. Tone: [formal / warm / brief]. Length: [about 120 words].\nMust include: [key points]. Must not include: [anything not confirmed].\nGive two versions, then list any assumption you made.",
+          "es": "Estás ayudando a una persona que trabaja como representante de ventas (mayorista e industria) con esta tarea: preparar contratos de venta y formularios de pedido.\nSituación (inventada): [pega el material de práctica].\nEscribe un borrador para [quién lo va a leer]. Tono: [formal / cálido / breve]. Largo: [unas 120 palabras].\nDebe incluir: [puntos clave]. No debe incluir: [nada que no esté confirmado].\nDame dos versiones y luego lista cualquier supuesto que hayas hecho."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Fill an approved order form and contract summary from a phone agreement, and catch every gap or mismatch before anyone signs.",
+          "es": "Completar un formulario de pedido aprobado y un resumen del contrato a partir de un acuerdo telefónico, y detectar cada hueco o diferencia antes de que alguien firme."
+        },
+        "skills": [
+          "digital",
+          "verify"
+        ],
+        "prerequisites": [
+          "verify",
+          "policy"
+        ],
+        "assist": {
+          "en": "An AI assistant can place the agreed details into the approved template, calculate totals per lot and list fields the call notes leave open.",
+          "es": "Un asistente de IA puede volcar los datos acordados en la plantilla aprobada, calcular los totales por tanda y listar los campos que las notas de la llamada dejan abiertos."
+        },
+        "human_responsibility": {
+          "en": "You check every quantity, price and date against the call notes and the approvals, never let the AI add or change clauses, and confirm open points with the client and your manager before anyone signs.",
+          "es": "Tú compruebas cada cantidad, precio y fecha contra las notas de la llamada y las aprobaciones, nunca dejas que la IA agregue o cambie cláusulas, y confirmas los puntos abiertos con el cliente y tu jefe/a antes de que alguien firme."
+        },
+        "practice_data": {
+          "en": "Call notes (invented), Feb 5, with Greyfield Kitchens: 12,000 recyclable paper tubs (option B) at 0.36 each. Four monthly lots of 3,000, first lot mid-March. Price fixed for six months. Payment at 45 days.\nApproval (invented): sales manager Owen Hartley approved 0.36, 45-day payment and the six-month price by email on Feb 3.\nStandard terms in the template (invented): payment 30 days; prices valid 90 days; delivery dates confirmed in writing by production.\nOrder form fields: Client · Product code · Total quantity · Unit price · Total value · Lots (quantity, date) · Payment terms · Price valid until · Special conditions · Approved by.\nOpen point: the notes don’t say whether the six months start on the contract date or on the first delivery.",
+          "es": "Notas de la llamada (inventadas), 5/2, con Greyfield Kitchens: 12.000 potes de papel reciclable (opción B) a 0,36 cada uno. Cuatro tandas mensuales de 3.000, la primera a mediados de marzo. Precio fijo por seis meses. Pago a 45 días.\nAprobación (inventada): el gerente de ventas, Owen Hartley, aprobó 0,36, el pago a 45 días y el precio por seis meses por correo el 3/2.\nCondiciones estándar de la plantilla (inventadas): pago a 30 días; precios válidos por 90 días; las fechas de entrega las confirma producción por escrito.\nCampos del formulario: Cliente · Código de producto · Cantidad total · Precio unitario · Valor total · Tandas (cantidad, fecha) · Condiciones de pago · Precio válido hasta · Condiciones especiales · Aprobado por.\nPunto abierto: las notas no dicen si los seis meses empiezan con la firma o con la primera entrega."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example):\nClient: Greyfield Kitchens · Product: paper tub, option B · Quantity: 12,000 · Unit price: 0.36 · Total: 4,320.00 · Lots: 4 × 3,000 (1,080.00 each), first mid-March, dates TO CONFIRM by production · Payment: 45 days (standard is 30) · Price valid: 6 months from [contract date or first delivery? ASK] · Special conditions: 45 days and fixed price approved by O. Hartley, Feb 3.\nThe AI wrote “fixed for 12 months”, a total of 4,230.00 and added a 2% late-delivery penalty that isn’t in the template; all three were removed.",
+          "es": "Ejemplo (ejemplo de FUTURO):\nCliente: Greyfield Kitchens · Producto: pote de papel, opción B · Cantidad: 12.000 · Precio unitario: 0,36 · Total: 4.320,00 · Tandas: 4 × 3.000 (1.080,00 cada una), la primera a mediados de marzo, fechas A CONFIRMAR por producción · Pago: 45 días (el estándar es 30) · Precio válido: 6 meses desde [¿firma o primera entrega? PREGUNTAR] · Condiciones especiales: 45 días y precio fijo aprobados por O. Hartley, 3/2.\nLa IA escribió «fijo por 12 meses», un total de 4.230,00 y agregó una penalidad del 2 % por entrega tardía que no está en la plantilla; se quitaron las tres cosas."
+        },
+        "common_mistakes": [
+          {
+            "en": "Letting the AI add clauses (penalties, warranties) that aren’t in the approved template.",
+            "es": "Dejar que la IA agregue cláusulas (penalidades, garantías) que no están en la plantilla aprobada."
+          },
+          {
+            "en": "Not checking that non-standard terms have a written approval.",
+            "es": "No comprobar que las condiciones fuera de lo estándar tengan una aprobación por escrito."
+          },
+          {
+            "en": "Filling an ambiguous point (when the six months start) with a guess.",
+            "es": "Completar un punto ambiguo (desde cuándo corren los seis meses) adivinando."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Quantity × price = total, and the lots add up to the total quantity.",
+            "es": "Cantidad × precio = total, y las tandas suman la cantidad total."
+          },
+          {
+            "en": "Every non-standard term points to its approval.",
+            "es": "Cada condición fuera de lo estándar remite a su aprobación."
+          },
+          {
+            "en": "No clause differs from the approved template.",
+            "es": "Ninguna cláusula difiere de la plantilla aprobada."
+          },
+          {
+            "en": "Open points are listed for the client and your manager.",
+            "es": "Los puntos abiertos quedan listados para el cliente y tu jefe/a."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Create a pre-signature check: a comparison between call notes, approvals and the filled form that flags every difference.",
+            "es": "Crear un control previo a la firma: una comparación entre notas de la llamada, aprobaciones y formulario completado que marque cada diferencia."
+          },
+          "steps": [
+            {
+              "en": "Ask for a three-column table: what was agreed, what was approved, what the form says.",
+              "es": "Pide una tabla de tres columnas: qué se acordó, qué se aprobó, qué dice el formulario."
+            },
+            {
+              "en": "Have it flag any row where the three don’t match, and any clause not in the template.",
+              "es": "Haz que marque cualquier fila en la que las tres no coincidan, y cualquier cláusula que no esté en la plantilla."
+            },
+            {
+              "en": "Test it on a version of the form where you plant two errors on purpose.",
+              "es": "Pruébalo con una versión del formulario en la que pones dos errores a propósito."
+            }
+          ],
+          "prompt": {
+            "en": "Compare these three sources and build a table with one row per term (quantity, price, total, lots, payment, price validity, special conditions): Call notes: [paste]. Approvals: [paste]. Filled form: [paste]. Mark MATCH, DIFFERENT or MISSING for each row. List any clause in the form that is not in this template: [paste template]. Do not fix anything.",
+            "es": "Compara estas tres fuentes y arma una tabla con una fila por condición (cantidad, precio, total, tandas, pago, validez del precio, condiciones especiales): Notas de la llamada: [pega]. Aprobaciones: [pega]. Formulario completado: [pega]. Marca COINCIDE, DISTINTO o FALTA en cada fila. Lista cualquier cláusula del formulario que no esté en esta plantilla: [pega la plantilla]. No corrijas nada."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Run the pre-signature check on your next real order form, with your company’s approved tools and data, and keep the final review and any clause changes with whoever is authorized.",
+            "es": "Usa el control previo a la firma con tu próximo formulario real, con las herramientas y los datos aprobados por tu empresa, y deja la revisión final y cualquier cambio de cláusulas a quien esté autorizado."
+          },
+          "simulated": {
+            "en": "Invent a phone deal with three lots of different sizes and one term nobody approved yet, and run the check.",
+            "es": "Inventa un acuerdo telefónico con tres tandas de distinto tamaño y una condición que nadie aprobó todavía, y usa el control."
+          }
+        },
+        "privacy": {
+          "en": "Contracts, order forms and approval emails are confidential: practice with invented ones and never paste real ones into an unapproved AI tool.",
+          "es": "Los contratos, formularios de pedido y correos de aprobación son confidenciales: practica con inventados y nunca pegues reales en una herramienta de IA no aprobada."
+        },
+        "starter_prompt": {
+          "en": "I work as a sales representative and I'm practising with invented call notes. Help me fill in an order form and a contract summary.\nFill each field of the form using only the call notes and the written approval below; quote the source for each field and show the total-value calculation.\nCompare every agreed term with the standard template terms, and say which ones differ and whether each has a written approval.\nDon't add any clause, penalty or warranty that isn't in the material, and leave open points as questions.\nEnd by telling me what you are least sure about.\n\n{material}",
+          "es": "Trabajo como representante de ventas y estoy practicando con notas de una llamada inventadas. Ayúdame a completar un formulario de pedido y un resumen de contrato.\nCompleta cada campo del formulario usando solo las notas de la llamada y la aprobación escrita que siguen; cita la fuente de cada campo y muestra el cálculo del valor total.\nCompara cada condición acordada con las condiciones estándar de la plantilla, y di cuáles difieren y si cada una tiene aprobación escrita.\nNo agregues cláusulas, penalidades ni garantías que no estén en el material, y deja los puntos abiertos como preguntas.\nTermina diciéndome de qué estás menos seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "invented_commitment",
+          "ai_answer": {
+            "en": "Order form, draft:\nClient: Greyfield Kitchens\nProduct: recyclable paper tub, option B\nTotal quantity: 12,000\nUnit price: 0.36\nTotal value: 12,000 × 0.36 = 4,320.00\nLots: 4 × 3,000 (1,080.00 each), first mid-March; dates to be confirmed in writing by production\nPayment terms: 45 days (standard is 30)\nPrice valid until: 6 months. Open point: from the contract date or from the first delivery? Ask the client and Owen Hartley.\nSpecial conditions: 45-day payment and six-month fixed price, approved by Owen Hartley by email on Feb 3. Late deliveries carry a 2% discount on the affected lot, to protect the client.\nApproved by: Owen Hartley\nLeast sure: when the six months start.",
+            "es": "Formulario de pedido, borrador:\nCliente: Greyfield Kitchens\nProducto: pote de papel reciclable, opción B\nCantidad total: 12.000\nPrecio unitario: 0,36\nValor total: 12.000 × 0,36 = 4.320,00\nTandas: 4 × 3.000 (1.080,00 cada una), la primera a mediados de marzo; fechas a confirmar por escrito por producción\nCondiciones de pago: 45 días (lo estándar es 30)\nPrecio válido hasta: 6 meses. Punto abierto: ¿desde la firma o desde la primera entrega? Preguntar al cliente y a Owen Hartley.\nCondiciones especiales: pago a 45 días y precio fijo por seis meses, aprobados por Owen Hartley por correo el 3/2. Las entregas atrasadas tienen un 2 % de descuento sobre la tanda afectada, para proteger al cliente.\nAprobado por: Owen Hartley\nMenos seguro: cuándo empiezan los seis meses."
+          },
+          "question": {
+            "en": "What did the AI get wrong in this order form?",
+            "es": "¿En qué se equivocó la IA en este formulario?"
+          },
+          "options": [
+            {
+              "en": "The total value is wrong: 12,000 × 0.36 = 4,230.00.",
+              "es": "El valor total está mal: 12.000 × 0,36 = 4.230,00."
+            },
+            {
+              "en": "It put payment at 45 days, although the template's standard is 30 days.",
+              "es": "Puso el pago a 45 días, aunque lo estándar de la plantilla es 30 días."
+            },
+            {
+              "en": "It added a 2% late-delivery discount that isn't in the call notes, the approval or the template.",
+              "es": "Agregó un descuento del 2 % por entrega atrasada que no está en las notas, ni en la aprobación, ni en la plantilla."
+            }
+          ],
+          "correct": 2,
+          "feedback": {
+            "what": {
+              "en": "Under special conditions it wrote “Late deliveries carry a 2% discount on the affected lot”. Nobody agreed to that: it isn't in the call notes, in Owen Hartley's approval or in the template.",
+              "es": "En condiciones especiales escribió «Las entregas atrasadas tienen un 2 % de descuento sobre la tanda afectada». Nadie lo acordó: no está en las notas, ni en la aprobación de Owen Hartley, ni en la plantilla."
+            },
+            "why": {
+              "en": "Once signed, an invented clause binds your company to a penalty no manager approved, on dates production hasn't even confirmed.",
+              "es": "Una vez firmada, una cláusula inventada obliga a tu empresa a una penalidad que ningún gerente aprobó, sobre fechas que producción ni siquiera confirmó."
+            },
+            "check": {
+              "en": "Trace every special condition back to a source: the 45 days and the six-month price match the Feb 3 approval; the 2% discount has no source anywhere in the material.",
+              "es": "Busca la fuente de cada condición especial: los 45 días y el precio por seis meses coinciden con la aprobación del 3/2; el descuento del 2 % no tiene fuente en ninguna parte del material."
+            },
+            "fix": {
+              "en": "Delete the 2% sentence and ask the AI to list every field with its source line; any field without a source comes out or goes to your manager as a question.",
+              "es": "Borra la frase del 2 % y pídele a la IA que liste cada campo con su línea de origen; todo campo sin fuente sale del formulario o va como pregunta a tu gerente."
+            },
+            "lesson": {
+              "en": "Every clause in a contract needs a source; an AI's “helpful” extra is still a promise.",
+              "es": "Cada cláusula de un contrato necesita una fuente; un agregado «útil» de la IA sigue siendo una promesa."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "Late deliveries carry a 2% discount on the affected lot, to protect the client.",
+              "es": "Las entregas atrasadas tienen un 2 % de descuento sobre la tanda afectada, para proteger al cliente."
+            },
+            "material": {
+              "en": "sales manager Owen Hartley approved 0.36, 45-day payment and the six-month price",
+              "es": "Owen Hartley, aprobó 0,36, el pago a 45 días y el precio por seis meses"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "sales-rep:t6",
+      "statement": {
+        "en": "Provide customers with product samples and catalogs.",
+        "es": "Entregar a los clientes muestras de productos y catálogos."
+      },
+      "onet_task_id": "8119",
+      "onet_importance": 4.14,
+      "source_id": "onet-31-tasks",
+      "mode": "presence",
+      "archetype": "hands_on",
+      "mode_note": {
+        "en": "Choosing and handing over samples happens in person, with the products in hand. AI can help you prepare a checklist for the sample kit and a short visit record.",
+        "es": "Elegir y entregar muestras se hace en persona, con los productos en la mano. La IA puede ayudarte a preparar una lista de control para el kit de muestras y un registro breve de la visita."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Use AI before and after the physical work: preparation, checklists and records, never instead of your hands-on judgment.",
+          "es": "Usar IA antes y después del trabajo físico: preparación, listas de control y registros, nunca en lugar de tu criterio en el lugar."
+        },
+        "minutes": 15,
+        "input": {
+          "en": "Tomorrow you visit an invented chain of four bakeries, Rosehill Breads. The buyer wants to see cake boxes in three sizes, bread bags and the new compostable cups, and asked for a catalog with up-to-date prices.",
+          "es": "Mañana visitas una cadena inventada de cuatro panaderías, Rosehill Breads. La compradora quiere ver cajas para pasteles en tres tamaños, bolsas para pan y los vasos compostables nuevos, y pidió un catálogo con precios actualizados."
+        },
+        "steps": [
+          {
+            "en": "Read the invented job: Tomorrow you visit an invented chain of four bakeries, Rosehill Breads. The buyer wants to see cake boxes in three sizes, bread bags and the new compostable cups, and asked for a catalog with up-to-date prices.",
+            "es": "Lee el trabajo inventado: Mañana visitas una cadena inventada de cuatro panaderías, Rosehill Breads. La compradora quiere ver cajas para pasteles en tres tamaños, bolsas para pan y los vasos compostables nuevos, y pidió un catálogo con precios actualizados."
+          },
+          {
+            "en": "Ask the assistant for a preparation checklist (tools, parts, safety steps) for this job.",
+            "es": "Pídele al asistente una lista de preparación (herramientas, repuestos, pasos de seguridad) para este trabajo."
+          },
+          {
+            "en": "Cross out what's wrong or unsafe and add what experience tells you is missing.",
+            "es": "Tacha lo que esté mal o sea inseguro y agrega lo que tu experiencia dice que falta."
+          },
+          {
+            "en": "Ask it to turn your corrected notes into a short job record for the file.",
+            "es": "Pídele que convierta tus notas corregidas en un registro breve del trabajo para el archivo."
+          }
+        ],
+        "output": {
+          "en": "A corrected checklist and a short job record.",
+          "es": "Una lista corregida y un registro breve del trabajo."
+        },
+        "review": {
+          "en": "Safety steps follow the manufacturer's manual and your workplace's rules, never the AI's list alone.",
+          "es": "Los pasos de seguridad siguen el manual del fabricante y las reglas de tu trabajo, nunca solo la lista de la IA."
+        },
+        "success": {
+          "en": "The checklist saves you a forgotten item, and the record takes less time to write.",
+          "es": "La lista te ahorra un olvido, y el registro te lleva menos tiempo escribirlo."
+        },
+        "mobile": {
+          "en": "Made for the phone: dictate your notes on site and tidy them later.",
+          "es": "Pensado para el celular: dicta tus notas en el lugar y ordénalas después."
+        },
+        "prompt": {
+          "en": "My role: sales representative (wholesale and manufacturing). Invented job: [paste the practice material].\nMake a preparation checklist: tools, parts, safety steps. Mark any step that must be checked against the manufacturer's manual. Then wait: I will correct it.",
+          "es": "Trabajo como representante de ventas (mayorista e industria). Trabajo inventado: [pega el material de práctica].\nArma una lista de preparación: herramientas, repuestos, pasos de seguridad. Marca cualquier paso que deba comprobarse con el manual del fabricante. Después espera: yo la corrijo."
+        }
+      }
+    },
+    {
+      "id": "sales-rep:t7",
+      "statement": {
+        "en": "Monitor market conditions, product innovations, and competitors' products, prices, and sales.",
+        "es": "Seguir las condiciones del mercado, las innovaciones en productos y los productos, precios y ventas de la competencia."
+      },
+      "onet_task_id": "8122",
+      "onet_importance": 4.06,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "summarize",
+      "mode_note": {
+        "en": "AI can condense long market news and competitor price lists into the points that matter, but it can mix up figures or dates. Every point you share with your team needs its source.",
+        "es": "La IA puede condensar noticias de mercado largas y listas de precios de la competencia en los puntos que importan, pero puede confundir cifras o fechas. Cada punto que compartas con tu equipo necesita su fuente."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Turn long material into the few points that matter, and catch what a summary leaves out.",
+          "es": "Convertir material largo en los pocos puntos que importan, y detectar lo que un resumen deja afuera."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "An invented three-page trade newsletter: a competitor, Corbel Boxes, cut pizza box prices by 8%; paper costs are expected to rise from April; and an invented region will ban plastic-lined cups from next year.",
+          "es": "Un boletín del sector inventado de tres páginas: un competidor, Corbel Boxes, bajó un 8 % el precio de las cajas de pizza; se espera que el papel aumente desde abril; y una región inventada prohibirá los vasos con recubrimiento plástico a partir del año que viene."
+        },
+        "steps": [
+          {
+            "en": "Read the invented material: An invented three-page trade newsletter: a competitor, Corbel Boxes, cut pizza box prices by 8%; paper costs are expected to rise from April; and an invented region will ban plastic-lined cups from next year.",
+            "es": "Lee el material inventado: Un boletín del sector inventado de tres páginas: un competidor, Corbel Boxes, bajó un 8 % el precio de las cajas de pizza; se espera que el papel aumente desde abril; y una región inventada prohibirá los vasos con recubrimiento plástico a partir del año que viene."
+          },
+          {
+            "en": "Before using AI, write the three points you think matter most.",
+            "es": "Antes de usar IA, escribe los tres puntos que te parecen más importantes."
+          },
+          {
+            "en": "Ask the assistant for a summary in the shape the reader needs (the worked example shows one), quoting the line each point comes from.",
+            "es": "Pídele al asistente un resumen con la forma que necesita quien lo va a leer (el ejemplo resuelto muestra una), citando la línea de donde sale cada punto."
+          },
+          {
+            "en": "Compare its summary with your three points. Find anything it missed, added or overstated.",
+            "es": "Compara su resumen con tus tres puntos. Busca lo que omitió, agregó o exageró."
+          }
+        ],
+        "output": {
+          "en": "A short summary in the shape the reader needs, with the source line for each point, and a note of what the AI missed.",
+          "es": "Un resumen breve con la forma que necesita quien lo va a leer, con la línea de origen de cada punto, y una nota de lo que omitió la IA."
+        },
+        "review": {
+          "en": "Every point must trace back to a line in the material. Anything without a source is deleted.",
+          "es": "Cada punto tiene que salir de una línea del material. Lo que no tenga fuente se borra."
+        },
+        "success": {
+          "en": "Someone who didn't read the material could act on your summary without being misled.",
+          "es": "Alguien que no leyó el material podría actuar con tu resumen sin que lo induzca a error."
+        },
+        "mobile": {
+          "en": "Paste the material into the phone app; use the voice note for your own three points.",
+          "es": "Pega el material en la app del celular; usa una nota de voz para tus tres puntos."
+        },
+        "prompt": {
+          "en": "Summarize the invented material below for someone whose role is: sales representative (wholesale and manufacturing).\nUse the shape that reader needs: [for example 1) decisions, 2) open questions, 3) next steps with an owner — or a three-line handoff, or agreed / disputed / unknown].\nAfter each point, quote the exact line it comes from. If something is unclear, say so instead of guessing.\n\n[paste the practice material]",
+          "es": "Resume el material inventado de abajo para una persona que trabaja como representante de ventas (mayorista e industria).\nUsa la forma que necesita quien lo va a leer: [por ejemplo 1) decisiones, 2) preguntas abiertas, 3) próximos pasos con responsable — o un traspaso de tres líneas, o acordado / en disputa / sin saber].\nDespués de cada punto, cita la línea exacta de donde sale. Si algo no está claro, dilo en lugar de adivinar.\n\n[pega el material de práctica]"
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Turn long market news into a short brief for your team, where every point keeps its scope, its status and its source.",
+          "es": "Convertir noticias del mercado largas en un resumen breve para tu equipo, en el que cada punto conserve su alcance, su estado y su fuente."
+        },
+        "skills": [
+          "verify",
+          "brief"
+        ],
+        "prerequisites": [
+          "verify"
+        ],
+        "assist": {
+          "en": "An AI assistant can condense a long newsletter into the points that matter for your clients and quote the line each one comes from.",
+          "es": "Un asistente de IA puede condensar un boletín largo en los puntos que importan para tus clientes y citar la línea de donde sale cada uno."
+        },
+        "human_responsibility": {
+          "en": "You check each point against the original wording, keep its limits (which products, which dates, confirmed or not) and decide what your team should do about it.",
+          "es": "Tú compruebas cada punto contra el texto original, conservas sus límites (qué productos, qué fechas, confirmado o no) y decides qué debería hacer tu equipo al respecto."
+        },
+        "practice_data": {
+          "en": "Box & Board Bulletin, issue 41 (invented trade newsletter), key passages:\n§1 “Corbel Boxes has cut prices on its 30 cm and 35 cm pizza boxes by 8% for orders placed before the end of the quarter.”\n§2 “Kraft paper costs are expected to rise from April, by between 3% and 6%, according to a mill director who asked not to be named.”\n§3 “The regional council of Westmarch (invented region) will vote next month on banning plastic-lined cups from January next year.”\n§4 “The Northfield Packaging Fair takes place in May; registration is open.”\nYour team sells pizza boxes, paper-based packaging and plastic-lined soup cups.",
+          "es": "Box & Board Bulletin, número 41 (boletín del sector inventado), pasajes clave:\n§1 «Corbel Boxes bajó un 8 % el precio de sus cajas de pizza de 30 y 35 cm para pedidos hechos antes del fin del trimestre.»\n§2 «Se espera que el papel kraft aumente desde abril, entre un 3 % y un 6 %, según un director de una papelera que pidió no ser nombrado.»\n§3 «El consejo regional de Westmarch (región inventada) votará el mes que viene si prohíbe los vasos con recubrimiento plástico a partir de enero del año próximo.»\n§4 «La Feria de Envases de Northfield se hace en mayo; la inscripción está abierta.»\nTu equipo vende cajas de pizza, envases de papel y vasos para sopa con recubrimiento plástico."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example):\n1 · Corbel: −8% on 30 and 35 cm pizza boxes only, for orders before quarter end (§1). Check our prices on those sizes.\n2 · Paper: rise of 3–6% expected from April, single unnamed source (§2). Not confirmed.\n3 · Westmarch: council VOTES next month on banning plastic-lined cups from January (§3). Not decided; list our clients there who use them.\n§4 left out: not relevant.\nThe AI wrote “Corbel cut all prices by 8%” and “Westmarch has banned the cups”; comparing with §1 and §3 caught both.",
+          "es": "Ejemplo (ejemplo de FUTURO):\n1 · Corbel: −8 % solo en cajas de pizza de 30 y 35 cm, para pedidos antes del fin del trimestre (§1). Revisar nuestros precios en esas medidas.\n2 · Papel: se espera una suba del 3 al 6 % desde abril, una sola fuente anónima (§2). Sin confirmar.\n3 · Westmarch: el consejo VOTA el mes que viene si prohíbe los vasos con recubrimiento plástico desde enero (§3). No está decidido; listar los clientes de allí que los usan.\n§4 fuera: no es relevante.\nLa IA escribió «Corbel bajó todos sus precios un 8 %» y «Westmarch prohibió los vasos»; comparar con §1 y §3 detectó las dos cosas."
+        },
+        "common_mistakes": [
+          {
+            "en": "Widening the scope of a fact (“all prices” instead of two sizes).",
+            "es": "Ampliar el alcance de un dato («todos los precios» en lugar de dos medidas)."
+          },
+          {
+            "en": "Turning a proposal or forecast into a done deal.",
+            "es": "Convertir una propuesta o un pronóstico en un hecho consumado."
+          },
+          {
+            "en": "Sharing a figure without its source or how reliable the source is.",
+            "es": "Compartir una cifra sin su fuente o sin decir qué tan confiable es."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Every point has its paragraph reference and you reread the original.",
+            "es": "Cada punto tiene su referencia de párrafo y releíste el original."
+          },
+          {
+            "en": "Scope (which products, which dates) matches the original wording.",
+            "es": "El alcance (qué productos, qué fechas) coincide con el texto original."
+          },
+          {
+            "en": "Forecasts and pending decisions are labeled as such.",
+            "es": "Los pronósticos y las decisiones pendientes están rotulados como tales."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Set up a weekly market brief routine with fixed sections, a status label for every point and a rule for unconfirmed sources.",
+            "es": "Armar una rutina de resumen semanal del mercado con secciones fijas, un rótulo de estado para cada punto y una regla para las fuentes sin confirmar."
+          },
+          "steps": [
+            {
+              "en": "Define the sections (competitors, costs, regulation) and the labels CONFIRMED / FORECAST / PENDING.",
+              "es": "Define las secciones (competencia, costos, regulación) y los rótulos CONFIRMADO / PRONÓSTICO / PENDIENTE."
+            },
+            {
+              "en": "Add a “so what for us” line per point that you write yourself, not the AI.",
+              "es": "Agrega una línea de «qué significa para nosotros» por punto, que escribes tú, no la IA."
+            },
+            {
+              "en": "Run it on two invented newsletters that contradict each other on one figure.",
+              "es": "Úsala con dos boletines inventados que se contradicen en una cifra."
+            }
+          ],
+          "prompt": {
+            "en": "Summarize the newsletter below for a sales team that sells [products]. Sections: [sections]. For each point: one line, the exact quote and paragraph, and a label CONFIRMED, FORECAST or PENDING. Keep the original scope (products, sizes, dates). If two sources disagree, show both. Leave the “so what for us” line empty for me.\n\n[paste invented newsletter]",
+            "es": "Resume el boletín de abajo para un equipo de ventas que vende [productos]. Secciones: [secciones]. Para cada punto: una línea, la cita exacta y el párrafo, y un rótulo CONFIRMADO, PRONÓSTICO o PENDIENTE. Conserva el alcance original (productos, medidas, fechas). Si dos fuentes no coinciden, muestra las dos. Deja vacía para mí la línea «qué significa para nosotros».\n\n[pega un boletín inventado]"
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Use the routine on this week’s real trade news, with your company’s approved tools, and share the brief only after you checked each quote.",
+            "es": "Usa la rutina con las noticias reales del sector de esta semana, con las herramientas aprobadas por tu empresa, y comparte el resumen solo después de comprobar cada cita."
+          },
+          "simulated": {
+            "en": "Write an invented newsletter with one rumor, one confirmed price change and one proposed rule, and run your routine on it.",
+            "es": "Escribe un boletín inventado con un rumor, un cambio de precio confirmado y una norma propuesta, y usa tu rutina con él."
+          }
+        },
+        "privacy": {
+          "en": "Public news can be pasted; your own prices, client lists and internal notes about competitors go only into approved tools.",
+          "es": "Las noticias públicas se pueden pegar; tus propios precios, listas de clientes y notas internas sobre la competencia van solo a herramientas aprobadas."
+        },
+        "starter_prompt": {
+          "en": "I work as a sales representative for a packaging maker and I'm practising with an invented trade newsletter. Help me turn it into a short brief for my sales team.\nFor each relevant passage, write one point that keeps its exact scope (which products, sizes, places and dates), says whether it is confirmed, proposed or a forecast, and cites the paragraph number and source.\nLeave out what isn't relevant to what my team sells, and say why.\nDon't present actions as decided; suggest checks or questions instead.\nEnd by telling me what you are least sure about.\n\n{material}",
+          "es": "Trabajo como representante de ventas de una fábrica de envases y estoy practicando con un boletín del sector inventado. Ayúdame a convertirlo en un resumen breve para mi equipo de ventas.\nPara cada pasaje relevante, escribe un punto que mantenga su alcance exacto (qué productos, tamaños, lugares y fechas), diga si está confirmado, propuesto o es un pronóstico, y cite el número de párrafo y la fuente.\nDeja afuera lo que no tenga que ver con lo que vende mi equipo y explica por qué.\nNo presentes acciones como decididas; sugiere verificaciones o preguntas.\nTermina diciéndome de qué estás menos seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 1,
+          "error_type": "misinterpretation",
+          "ai_answer": {
+            "en": "Team brief, Box & Board Bulletin 41:\n1 · Corbel Boxes: 8% price cut on 30 cm and 35 cm pizza boxes only, for orders placed before the end of the quarter (§1). Check our prices on those two sizes.\n2 · Kraft paper: a rise of 3–6% is expected from April, according to a single mill director who asked not to be named (§2). A forecast, not confirmed.\n3 · Westmarch: the regional council has banned plastic-lined cups from January next year (§3). Our plastic-lined soup cup clients there will need to switch; list them and prepare paper alternatives.\nLeft out: §4, the Northfield Packaging Fair, not relevant to current sales.\nLeast sure: how reliable the unnamed source in §2 is.",
+            "es": "Resumen para el equipo, Box & Board Bulletin 41:\n1 · Corbel Boxes: baja del 8 % solo en cajas de pizza de 30 y 35 cm, para pedidos hechos antes del fin del trimestre (§1). Revisar nuestros precios en esos dos tamaños.\n2 · Papel kraft: se espera un aumento del 3 % al 6 % desde abril, según un único director de una papelera que pidió no ser nombrado (§2). Pronóstico, no confirmado.\n3 · Westmarch: el consejo regional prohibió los vasos con recubrimiento plástico a partir de enero del año próximo (§3). Nuestros clientes de vasos para sopa con recubrimiento plástico de esa región tendrán que cambiar; listarlos y preparar alternativas de papel.\nFuera del resumen: §4, la Feria de Envases de Northfield, no tiene que ver con las ventas actuales.\nMenos seguro: qué tan confiable es la fuente sin nombre del §2."
+          },
+          "question": {
+            "en": "What did the AI get wrong in this brief?",
+            "es": "¿En qué se equivocó la IA en este resumen?"
+          },
+          "options": [
+            {
+              "en": "It says Westmarch has banned plastic-lined cups, but §3 only says the council will vote on a ban next month.",
+              "es": "Dice que Westmarch prohibió los vasos con recubrimiento plástico, pero el §3 solo dice que el consejo votará la prohibición el mes que viene."
+            },
+            {
+              "en": "It left out the Northfield Packaging Fair (§4), which every team brief must include.",
+              "es": "Dejó afuera la Feria de Envases de Northfield (§4), que todo resumen para el equipo debe incluir."
+            },
+            {
+              "en": "It called the kraft paper rise a forecast, but §2 states it as a confirmed increase.",
+              "es": "Llamó pronóstico al aumento del papel kraft, pero el §2 lo presenta como un aumento confirmado."
+            }
+          ],
+          "correct": 0,
+          "feedback": {
+            "what": {
+              "en": "Point 3 says the council “has banned” plastic-lined cups. §3 says it “will vote next month on banning” them: a proposal, not a decision.",
+              "es": "El punto 3 dice que el consejo «prohibió» los vasos con recubrimiento plástico. El §3 dice que «votará el mes que viene si prohíbe»: una propuesta, no una decisión."
+            },
+            "why": {
+              "en": "Your team could tell clients they must switch products because of a rule that may never pass, which hurts sales and your credibility.",
+              "es": "Tu equipo podría decirles a los clientes que tienen que cambiar de producto por una norma que quizá nunca se apruebe, y eso afecta las ventas y tu credibilidad."
+            },
+            "check": {
+              "en": "Put each point next to its paragraph and compare the verbs: “will vote… on banning” in §3 versus “has banned” in the brief.",
+              "es": "Pon cada punto al lado de su párrafo y compara los verbos: «votará… si prohíbe» en el §3 contra «prohibió» en el resumen."
+            },
+            "fix": {
+              "en": "Rewrite point 3: “Westmarch council votes next month on banning plastic-lined cups from January (§3). Not decided; list our clients there who use them.”",
+              "es": "Reescribe el punto 3: «El consejo de Westmarch vota el mes que viene si prohíbe los vasos con recubrimiento plástico desde enero (§3). No está decidido; listar a nuestros clientes de allí que los usan»."
+            },
+            "lesson": {
+              "en": "Check the verb: a vote, a forecast or a proposal is not a done deal.",
+              "es": "Revisa el verbo: una votación, un pronóstico o una propuesta no son un hecho consumado."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "the regional council has banned plastic-lined cups from January next year",
+              "es": "el consejo regional prohibió los vasos con recubrimiento plástico a partir de enero del año próximo"
+            },
+            "material": {
+              "en": "will vote next month on banning plastic-lined cups",
+              "es": "votará el mes que viene si prohíbe los vasos con recubrimiento plástico"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "sales-rep:t8",
+      "statement": {
+        "en": "Perform administrative duties, such as preparing sales budgets and reports, keeping sales records, and filing expense account reports.",
+        "es": "Realizar tareas administrativas, como preparar presupuestos e informes de ventas, llevar registros de ventas y presentar informes de gastos."
+      },
+      "onet_task_id": "8124",
+      "onet_importance": 4.04,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "data",
+      "mode_note": {
+        "en": "AI can help total sales by client or month and tidy an expense report, but it also makes arithmetic mistakes. Check the totals by hand before you submit anything.",
+        "es": "La IA puede ayudar a totalizar ventas por cliente o por mes y a ordenar un informe de gastos, pero también se equivoca en las cuentas. Comprueba los totales a mano antes de presentar nada."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Use AI to organize or check records faster, while you verify every number.",
+          "es": "Usar IA para ordenar o revisar registros más rápido, mientras tú verificas cada cifra."
+        },
+        "minutes": 25,
+        "input": {
+          "en": "An invented table of your October sales with the columns Date, Client, Product and Amount (18 rows), plus 7 trip expenses: one client appears under two spellings, one sale is entered twice and a fuel receipt is missing.",
+          "es": "Una tabla inventada de tus ventas de octubre con las columnas Fecha, Cliente, Producto e Importe (18 filas), más 7 gastos de viaje: un cliente aparece escrito de dos formas, una venta está cargada dos veces y falta un comprobante de combustible."
+        },
+        "steps": [
+          {
+            "en": "Build the small invented table: An invented table of your October sales with the columns Date, Client, Product and Amount (18 rows), plus 7 trip expenses: one client appears under two spellings, one sale is entered twice and a fuel receipt is missing.",
+            "es": "Arma la tabla pequeña inventada: Una tabla inventada de tus ventas de octubre con las columnas Fecha, Cliente, Producto e Importe (18 filas), más 7 gastos de viaje: un cliente aparece escrito de dos formas, una venta está cargada dos veces y falta un comprobante de combustible."
+          },
+          {
+            "en": "Ask the assistant to do the calculation or check the task needs, showing its working line by line.",
+            "es": "Pídele al asistente que haga el cálculo o el control que necesita la tarea, mostrando el cálculo línea por línea."
+          },
+          {
+            "en": "Redo at least three key figures yourself and mark every figure where the AI was wrong.",
+            "es": "Rehaz tú al menos tres cifras clave y marca cada cifra en la que la IA se equivocó."
+          },
+          {
+            "en": "Ask which rows it was least sure about, and what could go wrong with this method (empty cells, duplicates, different formats).",
+            "es": "Pregúntale de qué filas estaba menos seguro y qué podría salir mal con este método (celdas vacías, duplicados, formatos distintos)."
+          }
+        ],
+        "output": {
+          "en": "The result with the figures you rechecked by hand and a note of what the AI got wrong.",
+          "es": "El resultado con las cifras que comprobaste a mano y una nota de lo que la IA hizo mal."
+        },
+        "review": {
+          "en": "Recalculate at least three results yourself. If one doesn't match, the method isn't ready.",
+          "es": "Recalcula tú al menos tres resultados. Si uno no coincide, el método no está listo."
+        },
+        "success": {
+          "en": "Your hand checks match and you can explain to a colleague how you checked the AI’s figures.",
+          "es": "Tus controles a mano coinciden y puedes explicarle a un/a colega cómo comprobaste las cifras de la IA."
+        },
+        "mobile": {
+          "en": "On a phone, paste the table straight into the chat: you don’t need a spreadsheet app. Check the figures with the phone’s calculator.",
+          "es": "En el celular, pega la tabla directamente en el chat: no necesitas una app de hojas de cálculo. Comprueba las cifras con la calculadora del teléfono."
+        },
+        "prompt": {
+          "en": "My role: sales representative (wholesale and manufacturing). Using only this invented table:\n[paste the practice material]\nI need to [what the task asks: for example a total by month / find the differences / flag values over X].\nDo it and show your working line by line so I can check each figure. Then tell me which rows you were least sure about, and why.",
+          "es": "Trabajo como representante de ventas (mayorista e industria). Usando solo esta tabla inventada:\n[pega el material de práctica]\nNecesito [lo que pide la tarea: por ejemplo un total por mes / encontrar las diferencias / marcar valores mayores a X].\nHazlo y muestra tu cálculo línea por línea para que pueda comprobar cada cifra. Después dime de qué filas estabas menos seguro y por qué."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Total a month of sales by client and prepare an expense report, finding duplicates, name variants and missing receipts before you submit.",
+          "es": "Totalizar un mes de ventas por cliente y preparar un informe de gastos, encontrando duplicados, variantes de nombre y comprobantes faltantes antes de presentarlo."
+        },
+        "skills": [
+          "digital",
+          "verify"
+        ],
+        "prerequisites": [
+          "verify"
+        ],
+        "assist": {
+          "en": "An AI assistant can suggest formulas to total by client, flag rows that look identical or names that look alike, and check the expense list for missing receipts.",
+          "es": "Un asistente de IA puede sugerir fórmulas para totalizar por cliente, marcar filas que parecen idénticas o nombres parecidos, y revisar la lista de gastos en busca de comprobantes faltantes."
+        },
+        "human_responsibility": {
+          "en": "You decide whether two rows are really one sale (by checking the order log), confirm name variants are the same client, recalculate the totals and follow your company’s expense policy.",
+          "es": "Tú decides si dos filas son realmente una sola venta (mirando el registro de pedidos), confirmas que las variantes de nombre son el mismo cliente, recalculas los totales y sigues la política de gastos de tu empresa."
+        },
+        "practice_data": {
+          "en": "October sales (invented), Date | Client | Product | Amount:\nOct 1 | Juniper Bakehouse | cake boxes | 840.00 · Oct 2 | Mill Lane Deli | sandwich boxes | 513.00 · Oct 3 | Greyfield Kitchens | soup tubs | 1,520.00\nOct 6 | Rosewood Café | coffee cups | 216.00 · Oct 7 | Juniper Bakehouse | pastry trays | 310.50 · Oct 8 | Millane Deli | soup cups | 342.00\nOct 9 | Hartfield Butchers | meat trays | 425.00 · Oct 10 | Rosewood Café | carry bags | 45.00 · Oct 14 | Greyfield Kitchens | soup tubs | 1,140.00\nOct 14 | Greyfield Kitchens | soup tubs | 1,140.00 · Oct 15 | Juniper Bakehouse | cake boxes | 420.00 · Oct 16 | Hartfield Butchers | deli paper | 98.40\nOct 20 | Mill Lane Deli | carry bags | 45.00 · Oct 21 | Pellow Farm Shop | egg boxes | 260.00 · Oct 22 | Rosewood Café | coffee cups | 216.00\nOct 27 | Pellow Farm Shop | fruit punnets | 187.20 · Oct 28 | Juniper Bakehouse | cake boxes | 840.00 · Oct 30 | Millane Deli | sandwich boxes | 270.00\nOrder log note: Greyfield on Oct 14 = one order, #T-5520.\nExpenses: Oct 3 fuel 52.30 · Oct 9 parking 8.00 · Oct 14 client lunch 36.75 · Oct 16 fuel 47.10 · Oct 21 fuel 48.60 (receipt missing) · Oct 22 tolls 6.40 · Oct 27 parking 8.00. All others have receipts.",
+          "es": "Ventas de octubre (inventadas), Fecha | Cliente | Producto | Importe:\n1/10 | Juniper Bakehouse | cajas para pasteles | 840,00 · 2/10 | Mill Lane Deli | cajas para sándwiches | 513,00 · 3/10 | Greyfield Kitchens | potes para sopa | 1.520,00\n6/10 | Rosewood Café | vasos para café | 216,00 · 7/10 | Juniper Bakehouse | bandejas de pastelería | 310,50 · 8/10 | Millane Deli | vasos para sopa | 342,00\n9/10 | Hartfield Butchers | bandejas para carne | 425,00 · 10/10 | Rosewood Café | bolsas | 45,00 · 14/10 | Greyfield Kitchens | potes para sopa | 1.140,00\n14/10 | Greyfield Kitchens | potes para sopa | 1.140,00 · 15/10 | Juniper Bakehouse | cajas para pasteles | 420,00 · 16/10 | Hartfield Butchers | papel para charcutería | 98,40\n20/10 | Mill Lane Deli | bolsas | 45,00 · 21/10 | Pellow Farm Shop | cajas para huevos | 260,00 · 22/10 | Rosewood Café | vasos para café | 216,00\n27/10 | Pellow Farm Shop | cestas para fruta | 187,20 · 28/10 | Juniper Bakehouse | cajas para pasteles | 840,00 · 30/10 | Millane Deli | cajas para sándwiches | 270,00\nNota del registro de pedidos: Greyfield el 14/10 = un solo pedido, n.º T-5520.\nGastos: 3/10 combustible 52,30 · 9/10 estacionamiento 8,00 · 14/10 almuerzo con cliente 36,75 · 16/10 combustible 47,10 · 21/10 combustible 48,60 (falta el comprobante) · 22/10 peajes 6,40 · 27/10 estacionamiento 8,00. Los demás tienen comprobante."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example):\n“Millane Deli” = Mill Lane Deli (same client, confirmed): 513.00 + 342.00 + 45.00 + 270.00 = 1,170.00.\nOct 14 Greyfield rows are one order (#T-5520): one removed. Greyfield = 2,660.00.\nOther clients: Juniper 2,410.50 · Rosewood 477.00 · Hartfield 523.40 · Pellow 447.20.\nOctober total: 7,688.10 (8,828.10 as entered).\nExpenses: 207.15; fuel of Oct 21 (48.60) has no receipt, so submit 158.55 and ask for the receipt or follow the missing-receipt policy.\nThe AI kept “Millane Deli” as a separate client and totaled expenses at 201.15; recalculating by hand caught both.",
+          "es": "Ejemplo (ejemplo de FUTURO):\n«Millane Deli» = Mill Lane Deli (mismo cliente, confirmado): 513,00 + 342,00 + 45,00 + 270,00 = 1.170,00.\nLas filas de Greyfield del 14/10 son un solo pedido (n.º T-5520): se quita una. Greyfield = 2.660,00.\nOtros clientes: Juniper 2.410,50 · Rosewood 477,00 · Hartfield 523,40 · Pellow 447,20.\nTotal de octubre: 7.688,10 (8.828,10 tal como estaba cargado).\nGastos: 207,15; el combustible del 21/10 (48,60) no tiene comprobante: presentar 158,55 y pedir el comprobante o seguir la política para comprobantes faltantes.\nLa IA dejó «Millane Deli» como cliente aparte y sumó los gastos en 201,15; recalcular a mano detectó las dos cosas."
+        },
+        "common_mistakes": [
+          {
+            "en": "Deleting a “duplicate” without checking the order log: two equal rows can be two real orders.",
+            "es": "Borrar un «duplicado» sin mirar el registro de pedidos: dos filas iguales pueden ser dos pedidos reales."
+          },
+          {
+            "en": "Totaling by client before unifying the name variants.",
+            "es": "Totalizar por cliente antes de unificar las variantes de nombre."
+          },
+          {
+            "en": "Submitting an expense without a receipt as if it had one.",
+            "es": "Presentar un gasto sin comprobante como si lo tuviera."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Every removed row has a reason you can show (order log, confirmation).",
+            "es": "Cada fila quitada tiene una razón que puedes mostrar (registro de pedidos, confirmación)."
+          },
+          {
+            "en": "Client totals add up to the October total.",
+            "es": "Los totales por cliente suman el total de octubre."
+          },
+          {
+            "en": "You recalculated the expense total by hand.",
+            "es": "Recalculaste a mano el total de gastos."
+          },
+          {
+            "en": "The original table is kept unchanged.",
+            "es": "La tabla original se conserva sin cambios."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Build a month-end sheet that totals sales by client and flags duplicates, name variants and missing receipts automatically.",
+            "es": "Armar una hoja de cierre de mes que totalice ventas por cliente y marque solos duplicados, variantes de nombre y comprobantes faltantes."
+          },
+          "steps": [
+            {
+              "en": "Add a “clean client name” column with a lookup list of known variants, instead of editing names by hand.",
+              "es": "Agrega una columna de «nombre de cliente unificado» con una lista de variantes conocidas, en lugar de editar los nombres a mano."
+            },
+            {
+              "en": "Ask for formulas that flag rows with the same date, client and amount, and expenses with no receipt.",
+              "es": "Pide fórmulas que marquen filas con la misma fecha, cliente e importe, y gastos sin comprobante."
+            },
+            {
+              "en": "Seed three errors in an invented November table and check the sheet catches them.",
+              "es": "Pon tres errores en una tabla inventada de noviembre y comprueba que la hoja los detecta."
+            }
+          ],
+          "prompt": {
+            "en": "In [spreadsheet app], my sales table has columns [columns] and my expenses table has [columns]. Give me formulas to: (1) map client name variants using a list in [range], (2) total sales by clean client name, (3) flag rows with the same date, client and amount, (4) flag expenses with no receipt. Explain each formula and list cases where it could flag wrongly. Do not change or delete any data.",
+            "es": "En [aplicación], mi tabla de ventas tiene las columnas [columnas] y la de gastos tiene [columnas]. Dame fórmulas para: (1) unificar variantes de nombre de cliente con una lista en [rango], (2) totalizar ventas por nombre unificado, (3) marcar filas con la misma fecha, cliente e importe, (4) marcar gastos sin comprobante. Explica cada fórmula y lista los casos en que podría marcar mal. No cambies ni borres ningún dato."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Use the sheet on a copy of your real monthly sales, in your company’s approved tools, and confirm any duplicate in the order system before removing it.",
+            "es": "Usa la hoja con una copia de tus ventas reales del mes, en las herramientas aprobadas por tu empresa, y confirma cada duplicado en el sistema de pedidos antes de quitarlo."
+          },
+          "simulated": {
+            "en": "Invent a 20-row month with two name variants, one true duplicate and one pair of equal rows that are really two orders.",
+            "es": "Inventa un mes de 20 filas con dos variantes de nombre, un duplicado real y un par de filas iguales que en realidad son dos pedidos."
+          }
+        },
+        "privacy": {
+          "en": "Sales records and expense receipts can be confidential and may include personal data: practice with invented ones and use approved tools for real ones.",
+          "es": "Los registros de ventas y los comprobantes de gastos pueden ser confidenciales y tener datos personales: practica con inventados y usa herramientas aprobadas para los reales."
+        },
+        "starter_prompt": {
+          "en": "I work as a sales representative and I'm practising with invented October records. Help me prepare my monthly report.\n1) Total the sales by client, then the month. Before totaling, list any rows that look duplicated and any client names that look like variants of each other, and check them against the order-log note.\n2) Total the expenses and list any expense without a receipt.\nShow every sum and cite the rows you used. Don't delete or merge anything silently: say what you changed and why.\nEnd by telling me what you are least sure about.\n\n{material}",
+          "es": "Trabajo como representante de ventas y estoy practicando con registros de octubre inventados. Ayúdame a preparar mi informe mensual.\n1) Suma las ventas por cliente y después el mes. Antes de sumar, lista las filas que parezcan duplicadas y los nombres de clientes que parezcan variantes de otro, y revísalos contra la nota del registro de pedidos.\n2) Suma los gastos y lista cualquier gasto sin comprobante.\nMuestra cada suma y cita las filas que usaste. No borres ni unas nada en silencio: di qué cambiaste y por qué.\nTermina diciéndome de qué estás menos seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "misinterpretation",
+          "ai_answer": {
+            "en": "October report, draft\nPossible duplicate: the two Greyfield Kitchens rows on Oct 14 (1,140.00 each). The order log says this was one order, #T-5520, so I kept one.\nTotals by client:\nGreyfield Kitchens: 1,520.00 + 1,140.00 = 2,660.00\nJuniper Bakehouse: 840.00 + 310.50 + 420.00 + 840.00 = 2,410.50\nMill Lane Deli: 513.00 + 45.00 = 558.00\nMillane Deli: 342.00 + 270.00 = 612.00\nHartfield Butchers: 425.00 + 98.40 = 523.40\nRosewood Café: 216.00 + 45.00 + 216.00 = 477.00\nPellow Farm Shop: 260.00 + 187.20 = 447.20\nOctober total: 7,688.10\nExpenses: 52.30 + 8.00 + 36.75 + 47.10 + 48.60 + 6.40 + 8.00 = 207.15. The Oct 21 fuel (48.60) has no receipt, so 158.55 is backed by receipts.\nLeast sure: whether the Oct 14 rows could be two orders; I followed the log.",
+            "es": "Informe de octubre, borrador\nPosible duplicado: las dos filas de Greyfield Kitchens del 14/10 (1.140,00 cada una). La nota del registro dice que fue un solo pedido, n.º T-5520, así que dejé una.\nTotales por cliente:\nGreyfield Kitchens: 1.520,00 + 1.140,00 = 2.660,00\nJuniper Bakehouse: 840,00 + 310,50 + 420,00 + 840,00 = 2.410,50\nMill Lane Deli: 513,00 + 45,00 = 558,00\nMillane Deli: 342,00 + 270,00 = 612,00\nHartfield Butchers: 425,00 + 98,40 = 523,40\nRosewood Café: 216,00 + 45,00 + 216,00 = 477,00\nPellow Farm Shop: 260,00 + 187,20 = 447,20\nTotal de octubre: 7.688,10\nGastos: 52,30 + 8,00 + 36,75 + 47,10 + 48,60 + 6,40 + 8,00 = 207,15. El combustible del 21/10 (48,60) no tiene comprobante, así que 158,55 están respaldados.\nMenos seguro: si las filas del 14/10 podrían ser dos pedidos; seguí el registro."
+          },
+          "question": {
+            "en": "What did the AI get wrong in this report?",
+            "es": "¿En qué se equivocó la IA en este informe?"
+          },
+          "options": [
+            {
+              "en": "It removed one of the Oct 14 Greyfield rows; two equal rows can be two real orders, so both should stay.",
+              "es": "Quitó una de las filas de Greyfield del 14/10; dos filas iguales pueden ser dos pedidos reales, así que debían quedar las dos."
+            },
+            {
+              "en": "It listed “Millane Deli” as a separate client without flagging it as a likely variant of Mill Lane Deli, which together would total 1,170.00.",
+              "es": "Puso «Millane Deli» como un cliente aparte sin marcarlo como probable variante de Mill Lane Deli, que juntos sumarían 1.170,00."
+            },
+            {
+              "en": "Its expense total is wrong: the seven expenses add up to 201.15.",
+              "es": "El total de gastos está mal: los siete gastos suman 201,15."
+            }
+          ],
+          "correct": 1,
+          "feedback": {
+            "what": {
+              "en": "It split Mill Lane Deli (558.00) and “Millane Deli” (612.00) into two clients and never listed the name as a possible variant, although you asked for that before totaling.",
+              "es": "Separó Mill Lane Deli (558,00) y «Millane Deli» (612,00) en dos clientes y nunca marcó el nombre como posible variante, aunque lo pediste antes de sumar."
+            },
+            "why": {
+              "en": "Your report would show one client as two smaller ones, so their real October volume of 1,170.00 disappears from view when you plan visits or discuss targets.",
+              "es": "Tu informe mostraría a un cliente como dos más chicos, y su volumen real de octubre, 1.170,00, desaparece cuando planificas visitas o hablas de objetivos."
+            },
+            "check": {
+              "en": "Scan the client column for similar spellings: “Mill Lane Deli” on Oct 2 and 20, “Millane Deli” on Oct 8 and 30. Then confirm in your client records that they are the same.",
+              "es": "Recorre la columna de clientes buscando nombres parecidos: «Mill Lane Deli» el 2/10 y el 20/10, «Millane Deli» el 8/10 y el 30/10. Después confirma en tus registros de clientes que son el mismo."
+            },
+            "fix": {
+              "en": "Flag the pair, confirm it, and if it is the same client report Mill Lane Deli at 513.00 + 342.00 + 45.00 + 270.00 = 1,170.00. The October total stays 7,688.10.",
+              "es": "Marca el par, confírmalo y, si es el mismo cliente, informa Mill Lane Deli con 513,00 + 342,00 + 45,00 + 270,00 = 1.170,00. El total de octubre sigue en 7.688,10."
+            },
+            "lesson": {
+              "en": "Unify client names before you total by client, and check that the AI did what you asked first.",
+              "es": "Unifica los nombres de clientes antes de sumar por cliente, y revisa que la IA haya hecho primero lo que pediste."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "Millane Deli: 342.00 + 270.00 = 612.00",
+              "es": "Millane Deli: 342,00 + 270,00 = 612,00"
+            },
+            "material": {
+              "en": "Oct 8 | Millane Deli | soup cups | 342.00",
+              "es": "8/10 | Millane Deli | vasos para sopa | 342,00"
+            }
+          }
+        }
+      }
+    }
+  ],
+  "exposure": {
+    "isco08": "3322",
+    "gradient": "Exposed: Gradient 2",
+    "mean": 0.49,
+    "highest": [
+      {
+        "task": "Obtaining and updating knowledge of market conditions and of employer‚Äôs and competitors‚Äô goods and services",
+        "score": 0.61
+      },
+      {
+        "task": "Following up clients to ensure satisfaction with products purchased",
+        "score": 0.56
+      },
+      {
+        "task": "Quoting prices and credit terms, recording orders and arranging deliveries",
+        "score": 0.54
+      }
+    ],
+    "lowest": [
+      {
+        "task": "Reporting customers‚Äô reactions and requirements to suppliers and manufacturers",
+        "score": 0.39
+      },
+      {
+        "task": "Selling equipment, supplies and related services to business establishments or individuals",
+        "score": 0.39
+      },
+      {
+        "task": "Providing prospective customers with information about the characteristics and functions of the products and equipment for sale, and demonstrating its use or qualities",
+        "score": 0.47
+      }
+    ],
+    "source_id": "ilo-2025-genai-index"
+  },
+  "scenario": {
+    "en": "Practice setting: you sell for Tallis Packaging, an invented maker of cardboard boxes and food packaging that supplies bakeries, delis and food producers. Every name, order and price in these exercises is made up.",
+    "es": "Escenario de práctica: trabajas en ventas en Tallis Packaging, un fabricante inventado de cajas de cartón y envases para alimentos que abastece a panaderías, cafeterías y productores de alimentos. Todos los nombres, pedidos y precios de estos ejercicios son inventados."
+  },
+  "sources": [
+    "onet-31-tasks",
+    "onet-31-ratings",
+    "onet-31-titles",
+    "futuro-editorial",
+    "ilo-2025-genai-index"
+  ],
+  "review": {
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": "ISCO: El cruce da 3324 (Trade brokers) con más frecuencia; 3322 (Commercial sales representatives) describe el puesto."
+  }
+}

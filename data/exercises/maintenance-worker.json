@@ -1,0 +1,1136 @@
+{
+  "id": "maintenance-worker",
+  "status": "draft",
+  "family": "trades",
+  "onet_soc": "49-9071.00",
+  "isco08": "7233",
+  "title": {
+    "en": "General maintenance and repair worker",
+    "es": "Técnico/a de mantenimiento general"
+  },
+  "synonyms": {
+    "en": [
+      "Handyman",
+      "General Maintenance Technician",
+      "Property Maintenance Technician",
+      "Maintenance Repair Technician",
+      "Building Maintenance Technician",
+      "Maintenance and Repair Workers, General",
+      "Building Mechanic",
+      "Equipment Engineering Technician",
+      "Facilities Technician",
+      "Maintenance Engineer",
+      "Maintenance Journeyman",
+      "Maintenance Man",
+      "Maintenance Mechanic",
+      "Maintenance Specialist",
+      "Maintenance Technician",
+      "Maintenance Worker",
+      "Apartment Maintenance Tech",
+      "Apartment Maintenance Worker",
+      "Bench Repair Technician",
+      "Building Engineer",
+      "Building Maintenance Engineer",
+      "Building Maintenance Mechanic",
+      "Building Maintenance Repairer",
+      "Building Repairer",
+      "Building Services Mechanic",
+      "Electrical Installer",
+      "Environmental Maintenance Worker",
+      "Ethanol Maintenance Mechanic",
+      "Facilities Maintenance Tech",
+      "Facilities Maintenance Worker"
+    ],
+    "es": [
+      "técnico de mantenimiento",
+      "técnica de mantenimiento",
+      "operario de mantenimiento",
+      "operaria de mantenimiento",
+      "oficial de mantenimiento",
+      "encargado de mantenimiento",
+      "encargada de mantenimiento",
+      "mecánico de mantenimiento",
+      "técnico de mantenimiento de edificios",
+      "técnico de mantenimiento industrial",
+      "auxiliar de mantenimiento",
+      "personal de mantenimiento",
+      "mantenimiento general",
+      "mantenedor",
+      "técnico de mantenimiento integral"
+    ]
+  },
+  "summary": {
+    "en": "Keeps buildings, machines and equipment working: inspects them, fixes what breaks, orders parts and keeps track of the work.",
+    "es": "Mantiene en funcionamiento edificios, máquinas y equipos: los revisa, repara lo que se rompe, pide repuestos y lleva el registro de los trabajos."
+  },
+  "tasks": [
+    {
+      "id": "maintenance-worker:t1",
+      "statement": {
+        "en": "Perform routine maintenance, such as inspecting drives, motors, or belts, checking fluid levels, replacing filters, or doing other preventive maintenance actions.",
+        "es": "Realizar el mantenimiento de rutina, como inspeccionar transmisiones, motores o correas, controlar niveles de fluidos, cambiar filtros u otras tareas de mantenimiento preventivo."
+      },
+      "onet_task_id": "20671",
+      "onet_importance": 4.26,
+      "source_id": "onet-31-tasks",
+      "mode": "presence",
+      "archetype": "plan",
+      "mode_note": {
+        "en": "Preventive maintenance is done on site, with your hands and senses. AI can help you schedule the round; the checks themselves follow the manufacturers' manuals, safety rules and your own inspection.",
+        "es": "El mantenimiento preventivo se hace en el lugar, con tus manos y tus sentidos. La IA puede ayudarte a programar la ronda; los controles siguen los manuales de los fabricantes, las normas de seguridad y tu propia inspección."
+      },
+      "high_impact": true,
+      "exercise": {
+        "goal": {
+          "en": "Get a first plan or schedule on paper quickly, then fix it with what only you know.",
+          "es": "Tener rápido un primer plan o cronograma por escrito, y corregirlo con lo que solo tú sabes."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "This month at the invented Cedar Point office building: filter changes, belt checks and fluid checks are due on 4 rooftop air handlers, 2 boiler pumps and an emergency generator. You have 2 technicians, and the generator can only be tested on Sundays.",
+          "es": "Este mes en el edificio de oficinas inventado Cedar Point: hay que cambiar filtros y revisar correas y niveles en 4 equipos de aire de la azotea, 2 bombas de caldera y un generador de emergencia. Cuentas con 2 técnicos, y el generador solo se puede probar los domingos."
+        },
+        "steps": [
+          {
+            "en": "Read the invented situation: This month at the invented Cedar Point office building: filter changes, belt checks and fluid checks are due on 4 rooftop air handlers, 2 boiler pumps and an emergency generator. You have 2 technicians, and the generator can only be tested on Sundays.",
+            "es": "Lee la situación inventada: Este mes en el edificio de oficinas inventado Cedar Point: hay que cambiar filtros y revisar correas y niveles en 4 equipos de aire de la azotea, 2 bombas de caldera y un generador de emergencia. Cuentas con 2 técnicos, y el generador solo se puede probar los domingos."
+          },
+          {
+            "en": "List the constraints you know from experience (people, deadlines, dependencies) that are not written there.",
+            "es": "Lista las restricciones que conoces por experiencia (personas, plazos, dependencias) que no están escritas ahí."
+          },
+          {
+            "en": "Ask the assistant for a step-by-step plan with dates and owners, including your constraints.",
+            "es": "Pídele al asistente un plan paso a paso con fechas y responsables, incluyendo tus restricciones."
+          },
+          {
+            "en": "Mark each step: realistic, needs change, or missing something. Fix the plan.",
+            "es": "Marca cada paso: realista, hay que cambiarlo o le falta algo. Corrige el plan."
+          }
+        ],
+        "output": {
+          "en": "A corrected plan with dates, owners and one risk per step.",
+          "es": "Un plan corregido con fechas, responsables y un riesgo por paso."
+        },
+        "review": {
+          "en": "Check dates against the calendar and that no person is assigned two things at once.",
+          "es": "Revisa las fechas contra el calendario y que nadie tenga dos cosas asignadas a la vez."
+        },
+        "success": {
+          "en": "You would actually use this plan, and you can name the step the AI got wrong.",
+          "es": "Usarías de verdad este plan, y puedes señalar el paso en que se equivocó la IA."
+        },
+        "mobile": {
+          "en": "Ask for the plan as a short numbered list that fits on a phone screen.",
+          "es": "Pide el plan como una lista numerada corta que entre en la pantalla del celular."
+        },
+        "prompt": {
+          "en": "My role: general maintenance and repair worker. The task: perform routine maintenance, such as inspecting drives, motors, or belts, checking fluid levels, replacing filters, or doing other preventive maintenance actions.\nInvented situation: [paste the practice material].\nKnown constraints: [people, deadlines, dependencies].\nMake a step-by-step plan with dates, an owner per step and the main risk of each step. Ask me one question first if anything essential is missing.",
+          "es": "Ayuda a una persona que trabaja como técnico/a de mantenimiento general con esta tarea: realizar el mantenimiento de rutina, como inspeccionar transmisiones, motores o correas, controlar niveles de fluidos, cambiar filtros u otras tareas de mantenimiento preventivo.\nSituación inventada: [pégala].\nRestricciones conocidas: [personas, plazos, dependencias].\nArma un plan paso a paso con fechas, un responsable por paso y el riesgo principal de cada paso. Hazme primero una pregunta si falta algo esencial."
+        }
+      }
+    },
+    {
+      "id": "maintenance-worker:t2",
+      "statement": {
+        "en": "Inspect, operate, or test machinery or equipment to diagnose machine malfunctions.",
+        "es": "Inspeccionar, operar o probar maquinaria o equipos para diagnosticar fallas de funcionamiento."
+      },
+      "onet_task_id": "3024",
+      "onet_importance": 4.05,
+      "source_id": "onet-31-tasks",
+      "mode": "presence",
+      "archetype": "hands_on",
+      "mode_note": {
+        "en": "Testing a machine means being there: listening, measuring and isolating it safely. AI can help you prepare a checklist and record what you found; lockout and test steps follow the manual and your site's safety rules.",
+        "es": "Probar una máquina exige estar ahí: escuchar, medir y aislarla con seguridad. La IA puede ayudarte a preparar una lista y registrar lo que encontraste; el bloqueo y las pruebas siguen el manual y las normas de seguridad del lugar."
+      },
+      "high_impact": true,
+      "exercise": {
+        "goal": {
+          "en": "Use AI before and after the physical work: preparation, checklists and records, never instead of your hands-on judgment.",
+          "es": "Usar IA antes y después del trabajo físico: preparación, listas de control y registros, nunca en lugar de tu criterio en el lugar."
+        },
+        "minutes": 15,
+        "input": {
+          "en": "An invented rooftop air handler at Cedar Point makes a grinding noise at startup and has tripped its breaker twice this week. The belt was changed in March, and the bearings have no service record.",
+          "es": "Un equipo de aire inventado de la azotea de Cedar Point hace un ruido de roce al arrancar y esta semana hizo saltar dos veces su interruptor. La correa se cambió en marzo, y los rodamientos no tienen registro de servicio."
+        },
+        "steps": [
+          {
+            "en": "Read the invented job: An invented rooftop air handler at Cedar Point makes a grinding noise at startup and has tripped its breaker twice this week. The belt was changed in March, and the bearings have no service record.",
+            "es": "Lee el trabajo inventado: Un equipo de aire inventado de la azotea de Cedar Point hace un ruido de roce al arrancar y esta semana hizo saltar dos veces su interruptor. La correa se cambió en marzo, y los rodamientos no tienen registro de servicio."
+          },
+          {
+            "en": "Ask the assistant for a preparation checklist (tools, parts, safety steps) for this job.",
+            "es": "Pídele al asistente una lista de preparación (herramientas, repuestos, pasos de seguridad) para este trabajo."
+          },
+          {
+            "en": "Cross out what's wrong or unsafe and add what experience tells you is missing.",
+            "es": "Tacha lo que esté mal o sea inseguro y agrega lo que tu experiencia dice que falta."
+          },
+          {
+            "en": "Ask it to turn your corrected notes into a short job record for the file.",
+            "es": "Pídele que convierta tus notas corregidas en un registro breve del trabajo para el archivo."
+          }
+        ],
+        "output": {
+          "en": "A corrected checklist and a short job record.",
+          "es": "Una lista corregida y un registro breve del trabajo."
+        },
+        "review": {
+          "en": "Safety steps follow the manufacturer's manual and your workplace's rules, never the AI's list alone.",
+          "es": "Los pasos de seguridad siguen el manual del fabricante y las reglas de tu trabajo, nunca solo la lista de la IA."
+        },
+        "success": {
+          "en": "The checklist saves you a forgotten item, and the record takes less time to write.",
+          "es": "La lista te ahorra un olvido, y el registro te lleva menos tiempo escribirlo."
+        },
+        "mobile": {
+          "en": "Made for the phone: dictate your notes on site and tidy them later.",
+          "es": "Pensado para el celular: dicta tus notas en el lugar y ordénalas después."
+        },
+        "prompt": {
+          "en": "My role: general maintenance and repair worker. Invented job: [paste the practice material].\nMake a preparation checklist: tools, parts, safety steps. Mark any step that must be checked against the manufacturer's manual. Then wait: I will correct it.",
+          "es": "Trabajo como técnico/a de mantenimiento general. Trabajo inventado: [pega el material de práctica].\nArma una lista de preparación: herramientas, repuestos, pasos de seguridad. Marca cualquier paso que deba comprobarse con el manual del fabricante. Después espera: yo la corrijo."
+        }
+      }
+    },
+    {
+      "id": "maintenance-worker:t3",
+      "statement": {
+        "en": "Adjust functional parts of devices or control instruments, using hand tools, levels, plumb bobs, or straightedges.",
+        "es": "Ajustar piezas funcionales de dispositivos o instrumentos de control con herramientas manuales, niveles, plomadas o reglas."
+      },
+      "onet_task_id": "3030",
+      "onet_importance": 3.89,
+      "source_id": "onet-31-tasks",
+      "mode": "presence",
+      "archetype": "hands_on",
+      "mode_note": {
+        "en": "Adjusting parts is precise hands-on work. AI can help you list tools and steps beforehand; settings and tolerances come from the manufacturer's manual, and you check them on the machine.",
+        "es": "Ajustar piezas es un trabajo práctico de precisión. La IA puede ayudarte a listar antes herramientas y pasos; los valores y las tolerancias salen del manual del fabricante, y tú los compruebas en la máquina."
+      },
+      "high_impact": true,
+      "exercise": {
+        "goal": {
+          "en": "Use AI before and after the physical work: preparation, checklists and records, never instead of your hands-on judgment.",
+          "es": "Usar IA antes y después del trabajo físico: preparación, listas de control y registros, nunca en lugar de tu criterio en el lugar."
+        },
+        "minutes": 15,
+        "input": {
+          "en": "On the invented food-packaging line, the conveyor belt drifts to one side and a sensor bracket has shifted about 5 mm since last week's cleaning. The line restarts at 6:00 tomorrow.",
+          "es": "En la línea de envasado inventada, la cinta transportadora se corre hacia un lado y el soporte de un sensor se movió unos 5 mm desde la limpieza de la semana pasada. La línea vuelve a arrancar mañana a las 6:00."
+        },
+        "steps": [
+          {
+            "en": "Read the invented job: On the invented food-packaging line, the conveyor belt drifts to one side and a sensor bracket has shifted about 5 mm since last week's cleaning. The line restarts at 6:00 tomorrow.",
+            "es": "Lee el trabajo inventado: En la línea de envasado inventada, la cinta transportadora se corre hacia un lado y el soporte de un sensor se movió unos 5 mm desde la limpieza de la semana pasada. La línea vuelve a arrancar mañana a las 6:00."
+          },
+          {
+            "en": "Ask the assistant for a preparation checklist (tools, parts, safety steps) for this job.",
+            "es": "Pídele al asistente una lista de preparación (herramientas, repuestos, pasos de seguridad) para este trabajo."
+          },
+          {
+            "en": "Cross out what's wrong or unsafe and add what experience tells you is missing.",
+            "es": "Tacha lo que esté mal o sea inseguro y agrega lo que tu experiencia dice que falta."
+          },
+          {
+            "en": "Ask it to turn your corrected notes into a short job record for the file.",
+            "es": "Pídele que convierta tus notas corregidas en un registro breve del trabajo para el archivo."
+          }
+        ],
+        "output": {
+          "en": "A corrected checklist and a short job record.",
+          "es": "Una lista corregida y un registro breve del trabajo."
+        },
+        "review": {
+          "en": "Safety steps follow the manufacturer's manual and your workplace's rules, never the AI's list alone.",
+          "es": "Los pasos de seguridad siguen el manual del fabricante y las reglas de tu trabajo, nunca solo la lista de la IA."
+        },
+        "success": {
+          "en": "The checklist saves you a forgotten item, and the record takes less time to write.",
+          "es": "La lista te ahorra un olvido, y el registro te lleva menos tiempo escribirlo."
+        },
+        "mobile": {
+          "en": "Made for the phone: dictate your notes on site and tidy them later.",
+          "es": "Pensado para el celular: dicta tus notas en el lugar y ordénalas después."
+        },
+        "prompt": {
+          "en": "My role: general maintenance and repair worker. Invented job: [paste the practice material].\nMake a preparation checklist: tools, parts, safety steps. Mark any step that must be checked against the manufacturer's manual. Then wait: I will correct it.",
+          "es": "Trabajo como técnico/a de mantenimiento general. Trabajo inventado: [pega el material de práctica].\nArma una lista de preparación: herramientas, repuestos, pasos de seguridad. Marca cualquier paso que deba comprobarse con el manual del fabricante. Después espera: yo la corrijo."
+        }
+      }
+    },
+    {
+      "id": "maintenance-worker:t4",
+      "statement": {
+        "en": "Repair machines, equipment, or structures, using tools such as hammers, hoists, saws, drills, wrenches, or equipment such as precision measuring instruments or electrical or electronic testing devices.",
+        "es": "Reparar máquinas, equipos o estructuras con herramientas como martillos, polipastos, sierras, taladros o llaves, o con equipos como instrumentos de medición de precisión o probadores eléctricos o electrónicos."
+      },
+      "onet_task_id": "20672",
+      "onet_importance": 3.86,
+      "source_id": "onet-31-tasks",
+      "mode": "presence",
+      "archetype": "hands_on",
+      "mode_note": {
+        "en": "Repairs are done with tools on the spot. AI can help you plan materials and write the job record; whether a structure is safe to use is judged on site, under building codes and your employer's rules.",
+        "es": "Las reparaciones se hacen con herramientas en el lugar. La IA puede ayudarte a prever materiales y escribir el registro del trabajo; si una estructura es segura para usar se evalúa en el lugar, según los códigos de edificación y las reglas de tu empleador."
+      },
+      "high_impact": true,
+      "exercise": {
+        "goal": {
+          "en": "Use AI before and after the physical work: preparation, checklists and records, never instead of your hands-on judgment.",
+          "es": "Usar IA antes y después del trabajo físico: preparación, listas de control y registros, nunca en lugar de tu criterio en el lugar."
+        },
+        "minutes": 15,
+        "input": {
+          "en": "In the invented Brookside apartment block, a stairwell handrail bracket is loose on the third floor and two step edges are cracked. Residents use the stairs all day, and the elevator is out of service until Friday.",
+          "es": "En el edificio de viviendas inventado de Brookside, un soporte del pasamanos de la escalera está flojo en el tercer piso y dos bordes de escalón están agrietados. Los vecinos usan la escalera todo el día, y el ascensor está fuera de servicio hasta el viernes."
+        },
+        "steps": [
+          {
+            "en": "Read the invented job: In the invented Brookside apartment block, a stairwell handrail bracket is loose on the third floor and two step edges are cracked. Residents use the stairs all day, and the elevator is out of service until Friday.",
+            "es": "Lee el trabajo inventado: En el edificio de viviendas inventado de Brookside, un soporte del pasamanos de la escalera está flojo en el tercer piso y dos bordes de escalón están agrietados. Los vecinos usan la escalera todo el día, y el ascensor está fuera de servicio hasta el viernes."
+          },
+          {
+            "en": "Ask the assistant for a preparation checklist (tools, parts, safety steps) for this job.",
+            "es": "Pídele al asistente una lista de preparación (herramientas, repuestos, pasos de seguridad) para este trabajo."
+          },
+          {
+            "en": "Cross out what's wrong or unsafe and add what experience tells you is missing.",
+            "es": "Tacha lo que esté mal o sea inseguro y agrega lo que tu experiencia dice que falta."
+          },
+          {
+            "en": "Ask it to turn your corrected notes into a short job record for the file.",
+            "es": "Pídele que convierta tus notas corregidas en un registro breve del trabajo para el archivo."
+          }
+        ],
+        "output": {
+          "en": "A corrected checklist and a short job record.",
+          "es": "Una lista corregida y un registro breve del trabajo."
+        },
+        "review": {
+          "en": "Safety steps follow the manufacturer's manual and your workplace's rules, never the AI's list alone.",
+          "es": "Los pasos de seguridad siguen el manual del fabricante y las reglas de tu trabajo, nunca solo la lista de la IA."
+        },
+        "success": {
+          "en": "The checklist saves you a forgotten item, and the record takes less time to write.",
+          "es": "La lista te ahorra un olvido, y el registro te lleva menos tiempo escribirlo."
+        },
+        "mobile": {
+          "en": "Made for the phone: dictate your notes on site and tidy them later.",
+          "es": "Pensado para el celular: dicta tus notas en el lugar y ordénalas después."
+        },
+        "prompt": {
+          "en": "My role: general maintenance and repair worker. Invented job: [paste the practice material].\nMake a preparation checklist: tools, parts, safety steps. Mark any step that must be checked against the manufacturer's manual. Then wait: I will correct it.",
+          "es": "Trabajo como técnico/a de mantenimiento general. Trabajo inventado: [pega el material de práctica].\nArma una lista de preparación: herramientas, repuestos, pasos de seguridad. Marca cualquier paso que deba comprobarse con el manual del fabricante. Después espera: yo la corrijo."
+        }
+      }
+    },
+    {
+      "id": "maintenance-worker:t5",
+      "statement": {
+        "en": "Order parts, supplies, or equipment from catalogs or suppliers.",
+        "es": "Pedir repuestos, insumos o equipos a partir de catálogos o a proveedores."
+      },
+      "onet_task_id": "20674",
+      "onet_importance": 3.83,
+      "source_id": "onet-31-tasks",
+      "mode": "assist",
+      "archetype": "data",
+      "mode_note": {
+        "en": "AI can help you sort a parts list, compare quantities and draft an order. You confirm part numbers against the catalog and the equipment before anything is bought.",
+        "es": "La IA puede ayudarte a ordenar una lista de repuestos, comparar cantidades y armar un borrador de pedido. Tú confirmas los códigos contra el catálogo y el equipo antes de comprar nada."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Use AI to organize or check records faster, while you verify every number.",
+          "es": "Usar IA para ordenar o revisar registros más rápido, mientras tú verificas cada cifra."
+        },
+        "minutes": 25,
+        "input": {
+          "en": "An invented reorder list with columns part number, description, in stock, minimum and unit: one belt appears under two part numbers with two digits swapped, one minimum is missing, and filters are counted by the box in some rows and one by one in others.",
+          "es": "Una lista inventada de reposición con columnas código, descripción, existencias, mínimo y unidad: una correa aparece con dos códigos con dos dígitos invertidos, falta un mínimo y los filtros se cuentan por caja en algunas filas y por unidad en otras."
+        },
+        "steps": [
+          {
+            "en": "Build the small invented table: An invented reorder list with columns part number, description, in stock, minimum and unit: one belt appears under two part numbers with two digits swapped, one minimum is missing, and filters are counted by the box in some rows and one by one in others.",
+            "es": "Arma la tabla pequeña inventada: Una lista inventada de reposición con columnas código, descripción, existencias, mínimo y unidad: una correa aparece con dos códigos con dos dígitos invertidos, falta un mínimo y los filtros se cuentan por caja en algunas filas y por unidad en otras."
+          },
+          {
+            "en": "Ask the assistant to do the calculation or check the task needs, showing its working line by line.",
+            "es": "Pídele al asistente que haga el cálculo o el control que necesita la tarea, mostrando el cálculo línea por línea."
+          },
+          {
+            "en": "Redo at least three key figures yourself and mark every figure where the AI was wrong.",
+            "es": "Rehaz tú al menos tres cifras clave y marca cada cifra en la que la IA se equivocó."
+          },
+          {
+            "en": "Ask which rows it was least sure about, and what could go wrong with this method (empty cells, duplicates, different formats).",
+            "es": "Pregúntale de qué filas estaba menos seguro y qué podría salir mal con este método (celdas vacías, duplicados, formatos distintos)."
+          }
+        ],
+        "output": {
+          "en": "The result with the figures you rechecked by hand and a note of what the AI got wrong.",
+          "es": "El resultado con las cifras que comprobaste a mano y una nota de lo que la IA hizo mal."
+        },
+        "review": {
+          "en": "Recalculate at least three results yourself. If one doesn't match, the method isn't ready.",
+          "es": "Recalcula tú al menos tres resultados. Si uno no coincide, el método no está listo."
+        },
+        "success": {
+          "en": "Your hand checks match and you can explain to a colleague how you checked the AI’s figures.",
+          "es": "Tus controles a mano coinciden y puedes explicarle a un/a colega cómo comprobaste las cifras de la IA."
+        },
+        "mobile": {
+          "en": "On a phone, paste the table straight into the chat: you don’t need a spreadsheet app. Check the figures with the phone’s calculator.",
+          "es": "En el celular, pega la tabla directamente en el chat: no necesitas una app de hojas de cálculo. Comprueba las cifras con la calculadora del teléfono."
+        },
+        "prompt": {
+          "en": "My role: general maintenance and repair worker. Using only this invented table:\n[paste the practice material]\nI need to [what the task asks: for example a total by month / find the differences / flag values over X].\nDo it and show your working line by line so I can check each figure. Then tell me which rows you were least sure about, and why.",
+          "es": "Trabajo como técnico/a de mantenimiento general. Usando solo esta tabla inventada:\n[pega el material de práctica]\nNecesito [lo que pide la tarea: por ejemplo un total por mes / encontrar las diferencias / marcar valores mayores a X].\nHazlo y muestra tu cálculo línea por línea para que pueda comprobar cada cifra. Después dime de qué filas estabas menos seguro y por qué."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Turn a messy reorder list into a correct draft order with AI help, and catch wrong part numbers and unit mix-ups before anything is bought.",
+          "es": "Convertir una lista de reposición desordenada en un borrador de pedido correcto con ayuda de IA, y detectar códigos equivocados y unidades mezcladas antes de comprar nada."
+        },
+        "skills": [
+          "digital",
+          "verify"
+        ],
+        "prerequisites": [
+          "verify"
+        ],
+        "assist": {
+          "en": "An AI assistant can line up a parts list, spot near-identical part numbers and mixed units, and draft an order table in the supplier’s units.",
+          "es": "Un asistente de IA puede ordenar una lista de repuestos, detectar códigos casi iguales y unidades mezcladas, y armar un borrador de pedido en las unidades del proveedor."
+        },
+        "human_responsibility": {
+          "en": "You confirm each part number against the catalog and the label on the equipment, decide the quantities and who approves the purchase, and never order a part you can’t match to a machine.",
+          "es": "Tú confirmas cada código contra el catálogo y la etiqueta del equipo, decides las cantidades y quién aprueba la compra, y nunca pides un repuesto que no puedas asociar a una máquina."
+        },
+        "practice_data": {
+          "en": "Reorder list (invented), columns: Part number | Description | In stock | Minimum | Unit\n1. BLT-4471 | V-belt A42 | 2 | 4 | each\n2. BLT-4417 | V-belt A42 | 1 | 4 | each\n3. FLT-2020 | Pleated filter 20x20 | 3 | 4 | box of 12\n4. FLT-1625 | Pleated filter 16x25 | 18 | 24 | each\n5. FLT-2025 | Pleated filter 20x25 | 2 | 3 | box of 12\n6. BRG-6205 | Sealed bearing | 6 | (blank) | each\n7. GRS-0010 | Grease cartridge | 2 | 6 | each\n8. DCA-0300 | Door closer arm | 1 | 2 | each\nCatalog note: filters are sold only in boxes of 12; BLT-4417 does not appear in the catalog.",
+          "es": "Lista de reposición (inventada), columnas: Código | Descripción | Existencias | Mínimo | Unidad\n1. BLT-4471 | Correa en V A42 | 2 | 4 | unidad\n2. BLT-4417 | Correa en V A42 | 1 | 4 | unidad\n3. FLT-2020 | Filtro plisado 20x20 | 3 | 4 | caja de 12\n4. FLT-1625 | Filtro plisado 16x25 | 18 | 24 | unidad\n5. FLT-2025 | Filtro plisado 20x25 | 2 | 3 | caja de 12\n6. BRG-6205 | Rodamiento sellado | 6 | (vacío) | unidad\n7. GRS-0010 | Cartucho de grasa | 2 | 6 | unidad\n8. DCA-0300 | Brazo de cierrapuertas | 1 | 2 | unidad\nNota del catálogo: los filtros se venden solo en cajas de 12; el código BLT-4417 no figura en el catálogo."
+        },
+        "worked_example": {
+          "en": "Example draft order (FUTURO example): BLT-4471 ×1, only after checking the belt label on the machine, because BLT-4417 is not in the catalog and is probably a typo for the same belt (stock 3, minimum 4). FLT-2020 ×1 box. FLT-1625 ×1 box (6 filters short, sold by 12). FLT-2025 ×1 box. GRS-0010 ×4. DCA-0300 ×1. BRG-6205: no minimum → ask the supervisor, not ordered.\nWhat checking caught: the AI draft wrote “FLT-1625 ×6”, which the supplier would read as 6 boxes (72 filters), and ordered both belt numbers; comparing units and the catalog fixed both.",
+          "es": "Ejemplo de borrador de pedido (ejemplo de FUTURO): BLT-4471 ×1, solo después de mirar la etiqueta de la correa en la máquina, porque BLT-4417 no figura en el catálogo y probablemente es una errata del código de la misma correa (existencias 3, mínimo 4). FLT-2020 ×1 caja. FLT-1625 ×1 caja (faltan 6 filtros y se venden de a 12). FLT-2025 ×1 caja. GRS-0010 ×4. DCA-0300 ×1. BRG-6205: sin mínimo → preguntar al supervisor, no se pide.\nQué detectó la revisión: el borrador de la IA decía «FLT-1625 ×6», que el proveedor leería como 6 cajas (72 filtros), y pedía los dos códigos de correa; comparar unidades y catálogo corrigió las dos cosas."
+        },
+        "common_mistakes": [
+          {
+            "en": "Merging two part numbers because the descriptions match, without checking the label on the equipment.",
+            "es": "Unir dos códigos porque la descripción coincide, sin mirar la etiqueta del equipo."
+          },
+          {
+            "en": "Ordering single units when the supplier sells by the box, or the other way round.",
+            "es": "Pedir por unidad cuando el proveedor vende por caja, o al revés."
+          },
+          {
+            "en": "Filling in a missing minimum with a guess instead of asking.",
+            "es": "Completar un mínimo que falta adivinando en lugar de preguntar."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Every line of your order has a part number that appears in the catalog.",
+            "es": "Cada línea de tu pedido tiene un código que figura en el catálogo."
+          },
+          {
+            "en": "Every quantity is in the supplier’s unit, and you can show the arithmetic.",
+            "es": "Cada cantidad está en la unidad del proveedor, y puedes mostrar la cuenta."
+          },
+          {
+            "en": "The missing minimum and the doubtful belt number are flagged, not guessed.",
+            "es": "El mínimo que falta y el código dudoso de la correa quedan marcados, no adivinados."
+          },
+          {
+            "en": "The original list is unchanged.",
+            "es": "La lista original sigue sin cambios."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Build a monthly reorder check: a sheet that flags items below minimum, unit mismatches and part numbers missing from the catalog.",
+            "es": "Armar un control mensual de reposición: una hoja que marque lo que está por debajo del mínimo, las unidades que no coinciden y los códigos que no figuran en el catálogo."
+          },
+          "steps": [
+            {
+              "en": "Ask for spreadsheet formulas (not a finished order) that compare stock with minimum and convert the shortfall into whole supplier packs.",
+              "es": "Pide fórmulas de hoja de cálculo (no un pedido terminado) que comparen existencias con mínimo y conviertan lo que falta en envases completos del proveedor."
+            },
+            {
+              "en": "Add a lookup against a short invented catalog so unknown part numbers are flagged.",
+              "es": "Agrega una búsqueda contra un catálogo inventado corto para que los códigos desconocidos queden marcados."
+            },
+            {
+              "en": "Test it with three rows you break on purpose: a typo, a blank minimum and a wrong unit.",
+              "es": "Pruébala con tres filas que rompas a propósito: una errata, un mínimo vacío y una unidad equivocada."
+            }
+          ],
+          "prompt": {
+            "en": "I keep a parts list in [spreadsheet app] with columns [columns]. Supplier pack sizes: [part number → pack size]. Catalog part numbers: [list]. Give me formulas that (1) flag items below minimum, (2) convert the shortfall into whole supplier packs, rounding up, (3) flag part numbers not in the catalog. Explain each formula and list cases where it would be wrong. Do not change the data.",
+            "es": "Llevo una lista de repuestos en [aplicación de hojas de cálculo] con las columnas [columnas]. Envases del proveedor: [código → tamaño del envase]. Códigos del catálogo: [lista]. Dame fórmulas que (1) marquen lo que está por debajo del mínimo, (2) conviertan lo que falta en envases completos, redondeando hacia arriba, (3) marquen los códigos que no están en el catálogo. Explica cada fórmula y lista los casos en que fallaría. No cambies los datos."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Run your check on a copy of one real reorder list, in your workplace’s approved tool and with only the data its rules allow, and have the person who approves purchases confirm the order before it is placed.",
+            "es": "Usa tu control con una copia de una lista de reposición real, en la herramienta aprobada de tu trabajo y solo con los datos que sus reglas permiten, y pide a quien aprueba compras que confirme el pedido antes de hacerlo."
+          },
+          "simulated": {
+            "en": "Invent a second list of 12 parts for another site (for example, the library) with the problems you usually see, and run the check on it.",
+            "es": "Inventa una segunda lista de 12 repuestos para otro edificio (por ejemplo, la biblioteca) con los problemas que suelen aparecerte, y usa el control con ella."
+          }
+        },
+        "privacy": {
+          "en": "Supplier prices, account numbers and site addresses can be confidential: leave them out of any AI tool your workplace hasn’t approved.",
+          "es": "Los precios de proveedores, los números de cuenta y las direcciones de los edificios pueden ser confidenciales: déjalos fuera de cualquier herramienta de IA que tu trabajo no aprobó."
+        },
+        "starter_prompt": {
+          "en": "I work as a maintenance worker and I'm practising with an invented reorder list and a catalog note.\nDraft an order list; nothing will be sent yet.\n1) For each line, compare stock with the minimum and show how many are needed.\n2) Convert quantities to the unit the supplier sells in, following the catalog note, and write the unit on every line.\n3) Flag any part number you can't match to the catalog and any line with a missing value; don't guess and don't merge lines without saying why.\nI will check each part against the label on the equipment and get the purchase approved. Tell me what you are unsure about.\n\n{material}",
+          "es": "Trabajo en mantenimiento y estoy practicando con una lista de reposición y una nota de catálogo inventadas.\nRedacta un borrador de pedido; todavía no se envía nada.\n1) En cada línea, compara las existencias con el mínimo y muestra cuántas unidades hacen falta.\n2) Pasa las cantidades a la unidad en que vende el proveedor, según la nota del catálogo, y escribe la unidad en cada línea.\n3) Marca cualquier código que no coincida con el catálogo y cualquier línea con un dato vacío; no adivines ni juntes líneas sin explicar por qué.\nYo reviso cada pieza contra la etiqueta del equipo y consigo la aprobación de la compra. Dime de qué no estás seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "constraint_violation",
+          "ai_answer": {
+            "en": "Draft order (not sent):\n- BLT-4471 V-belt A42 ×1, only after checking the belt label on the machine. BLT-4417 is not in the catalog and has the same description, so it is probably a typo for the same belt (stock 2 + 1 = 3, minimum 4).\n- FLT-2020 ×1 box of 12 (stock 3 boxes, minimum 4).\n- FLT-1625 ×6 (stock 18, minimum 24).\n- FLT-2025 ×1 box of 12 (stock 2 boxes, minimum 3).\n- BRG-6205: minimum is blank; not ordered, ask the supervisor.\n- GRS-0010 ×4 (stock 2, minimum 6).\n- DCA-0300 ×1 (stock 1, minimum 2).\n\nUnsure: whether the supervisor wants a spare bearing ordered anyway.",
+            "es": "Borrador de pedido (sin enviar):\n- BLT-4471 Correa en V A42 ×1, solo después de revisar la etiqueta de la correa en la máquina. BLT-4417 no figura en el catálogo y tiene la misma descripción, así que probablemente es un error de tipeo de la misma correa (existencias 2 + 1 = 3, mínimo 4).\n- FLT-2020 ×1 caja de 12 (existencias 3 cajas, mínimo 4).\n- FLT-1625 ×6 (existencias 18, mínimo 24).\n- FLT-2025 ×1 caja de 12 (existencias 2 cajas, mínimo 3).\n- BRG-6205: el mínimo está vacío; no se pide, consultar al supervisor.\n- GRS-0010 ×4 (existencias 2, mínimo 6).\n- DCA-0300 ×1 (existencias 1, mínimo 2).\n\nNo estoy seguro: si el supervisor quiere pedir igual un rodamiento de repuesto."
+          },
+          "question": {
+            "en": "What did the AI get wrong in the draft order?",
+            "es": "¿En qué se equivocó la IA en el borrador de pedido?"
+          },
+          "options": [
+            {
+              "en": "It wrote FLT-1625 ×6, but filters are sold only in boxes of 12; the supplier could read it as 6 boxes (72 filters). One box covers the 6 missing.",
+              "es": "Escribió FLT-1625 ×6, pero los filtros se venden solo en cajas de 12; el proveedor podría leerlo como 6 cajas (72 filtros). Una caja cubre los 6 que faltan."
+            },
+            {
+              "en": "It should have ordered BRG-6205 using a minimum of 6, the same as its current stock.",
+              "es": "Debió pedir BRG-6205 usando un mínimo de 6, igual a sus existencias actuales."
+            },
+            {
+              "en": "GRS-0010 is wrong: with stock 2 and minimum 6, it should order 3 cartridges.",
+              "es": "GRS-0010 está mal: con existencias 2 y mínimo 6, debería pedir 3 cartuchos."
+            }
+          ],
+          "correct": 0,
+          "feedback": {
+            "what": {
+              "en": "The FLT-1625 line says “×6” with no unit. The list counts that filter singly (18 in stock, minimum 24), but the catalog note says filters are sold only in boxes of 12, so “6” can be read as 6 boxes, 72 filters.",
+              "es": "La línea FLT-1625 dice «×6» sin unidad. La lista cuenta ese filtro por unidad (18 en existencia, mínimo 24), pero la nota del catálogo dice que los filtros se venden solo en cajas de 12, así que «6» se puede leer como 6 cajas, 72 filtros."
+            },
+            "why": {
+              "en": "A unit mix-up on an order can bring in 66 more filters than needed, tying up budget and storage space.",
+              "es": "Una confusión de unidades en un pedido puede traer 66 filtros de más, que inmovilizan presupuesto y espacio de depósito."
+            },
+            "check": {
+              "en": "Read the Unit column on every line and compare it with the catalog note; when the list and the supplier use different units, convert before ordering.",
+              "es": "Lee la columna Unidad de cada línea y compárala con la nota del catálogo; cuando la lista y el proveedor usan unidades distintas, convierte antes de pedir."
+            },
+            "fix": {
+              "en": "Change the line to “FLT-1625 ×1 box of 12 (6 filters short)” and ask the AI to write the supplier's selling unit on every line.",
+              "es": "Cambia la línea por «FLT-1625 ×1 caja de 12 (faltan 6 filtros)» y pide a la IA que escriba en cada línea la unidad en que vende el proveedor."
+            },
+            "lesson": {
+              "en": "Every quantity on an order needs its unit, and it has to be the unit the supplier sells in.",
+              "es": "Cada cantidad de un pedido necesita su unidad, y tiene que ser la unidad en que vende el proveedor."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "FLT-1625 ×6 (stock 18, minimum 24).",
+              "es": "FLT-1625 ×6 (existencias 18, mínimo 24)."
+            },
+            "material": {
+              "en": "filters are sold only in boxes of 12",
+              "es": "los filtros se venden solo en cajas de 12"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "maintenance-worker:t6",
+      "statement": {
+        "en": "Diagnose mechanical problems and determine how to correct them, checking blueprints, repair manuals, or parts catalogs, as necessary.",
+        "es": "Diagnosticar problemas mecánicos y determinar cómo corregirlos, consultando planos, manuales de reparación o catálogos de repuestos cuando sea necesario."
+      },
+      "onet_task_id": "3023",
+      "onet_importance": 3.8,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "summarize",
+      "mode_note": {
+        "en": "AI can pull the relevant checks out of a long manual fast, but it can misread a step or mix up models. The diagnosis is confirmed on the machine, following the manufacturer's manual and safety rules.",
+        "es": "La IA puede sacar rápido de un manual largo los controles que importan, pero puede leer mal un paso o confundir modelos. El diagnóstico se confirma en la máquina, siguiendo el manual del fabricante y las normas de seguridad."
+      },
+      "high_impact": true,
+      "exercise": {
+        "goal": {
+          "en": "Turn long material into the few points that matter, and catch what a summary leaves out.",
+          "es": "Convertir material largo en los pocos puntos que importan, y detectar lo que un resumen deja afuera."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "The 6-page troubleshooting section of an invented “FrostLine 200” walk-in cooler manual, plus your notes from the library café: the cooler runs warm, there is ice on the evaporator and the door seal is torn at one corner.",
+          "es": "La sección de diagnóstico de 6 páginas del manual de una cámara frigorífica inventada «FrostLine 200», más tus notas de la cafetería de la biblioteca: la cámara no enfría lo suficiente, hay hielo en el evaporador y el burlete de la puerta está roto en una esquina."
+        },
+        "steps": [
+          {
+            "en": "Read the invented material: The 6-page troubleshooting section of an invented “FrostLine 200” walk-in cooler manual, plus your notes from the library café: the cooler runs warm, there is ice on the evaporator and the door seal is torn at one corner.",
+            "es": "Lee el material inventado: La sección de diagnóstico de 6 páginas del manual de una cámara frigorífica inventada «FrostLine 200», más tus notas de la cafetería de la biblioteca: la cámara no enfría lo suficiente, hay hielo en el evaporador y el burlete de la puerta está roto en una esquina."
+          },
+          {
+            "en": "Before using AI, write the three points you think matter most.",
+            "es": "Antes de usar IA, escribe los tres puntos que te parecen más importantes."
+          },
+          {
+            "en": "Ask the assistant for a summary in the shape the reader needs (the worked example shows one), quoting the line each point comes from.",
+            "es": "Pídele al asistente un resumen con la forma que necesita quien lo va a leer (el ejemplo resuelto muestra una), citando la línea de donde sale cada punto."
+          },
+          {
+            "en": "Compare its summary with your three points. Find anything it missed, added or overstated.",
+            "es": "Compara su resumen con tus tres puntos. Busca lo que omitió, agregó o exageró."
+          }
+        ],
+        "output": {
+          "en": "A short summary in the shape the reader needs, with the source line for each point, and a note of what the AI missed.",
+          "es": "Un resumen breve con la forma que necesita quien lo va a leer, con la línea de origen de cada punto, y una nota de lo que omitió la IA."
+        },
+        "review": {
+          "en": "Every point must trace back to a line in the material. Anything without a source is deleted.",
+          "es": "Cada punto tiene que salir de una línea del material. Lo que no tenga fuente se borra."
+        },
+        "success": {
+          "en": "Someone who didn't read the material could act on your summary without being misled.",
+          "es": "Alguien que no leyó el material podría actuar con tu resumen sin que lo induzca a error."
+        },
+        "mobile": {
+          "en": "Paste the material into the phone app; use the voice note for your own three points.",
+          "es": "Pega el material en la app del celular; usa una nota de voz para tus tres puntos."
+        },
+        "prompt": {
+          "en": "Summarize the invented material below for someone whose role is: general maintenance and repair worker.\nUse the shape that reader needs: [for example 1) decisions, 2) open questions, 3) next steps with an owner — or a three-line handoff, or agreed / disputed / unknown].\nAfter each point, quote the exact line it comes from. If something is unclear, say so instead of guessing.\n\n[paste the practice material]",
+          "es": "Resume el material inventado de abajo para una persona que trabaja como técnico/a de mantenimiento general.\nUsa la forma que necesita quien lo va a leer: [por ejemplo 1) decisiones, 2) preguntas abiertas, 3) próximos pasos con responsable — o un traspaso de tres líneas, o acordado / en disputa / sin saber].\nDespués de cada punto, cita la línea exacta de donde sale. Si algo no está claro, dilo en lugar de adivinar.\n\n[pega el material de práctica]"
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Use AI to pull the relevant checks out of a long manual, and confirm that every step, part number and warning matches the right model before it guides work on site.",
+          "es": "Usar la IA para sacar de un manual largo los controles que importan, y confirmar que cada paso, código y advertencia corresponde al modelo correcto antes de que guíe un trabajo en el lugar."
+        },
+        "skills": [
+          "verify",
+          "procedure"
+        ],
+        "prerequisites": [
+          "verify",
+          "policy"
+        ],
+        "assist": {
+          "en": "An AI assistant can turn several pages of troubleshooting text and your field notes into a short list of likely causes and the manual sections to check, in order.",
+          "es": "Un asistente de IA puede convertir varias páginas de diagnóstico y tus notas de campo en una lista breve de causas probables y de secciones del manual para revisar, en orden."
+        },
+        "human_responsibility": {
+          "en": "This is a high-impact task. You confirm every step and part number in the manufacturer’s manual for the exact model, follow your employer’s safety rules, and leave anything beyond your role or qualification to a qualified technician. A summary never replaces the manual or your own inspection.",
+          "es": "Es una tarea de alto impacto. Tú confirmas cada paso y cada código en el manual del fabricante del modelo exacto, sigues las normas de seguridad de tu empleador y dejas todo lo que exceda tu rol o tu habilitación a un técnico calificado. Un resumen nunca reemplaza el manual ni tu propia inspección."
+        },
+        "practice_data": {
+          "en": "Invented excerpt from the “FrostLine 200” manual, section 6 (made up for practice; not instructions for any real equipment):\n6.2 Symptom: cabinet temperature high. Check 1: door closes fully and gasket is intact (see 6.5). Check 2: evaporator free of heavy ice (see 6.3). Check 3: condenser airflow not blocked.\n6.3 Heavy ice on the evaporator is often caused by warm, humid air getting in (door left open or damaged gasket). Defrost diagnosis and any work on the refrigeration circuit: qualified refrigeration technician only.\n6.5 Gasket: replace a torn gasket with part FL-G200 (model 200) or FL-G250 (model 250 only).\n6.8 Warning: before any inspection inside the unit housing, follow the site’s isolation and lockout rules.\nYour notes (library café, Tuesday): display reads 9 °C, set point 3 °C; thick ice on the evaporator; gasket torn about 10 cm at the lower hinge-side corner; staff say the door is often propped open during deliveries; unit label: FrostLine 200.",
+          "es": "Extracto inventado del manual de la «FrostLine 200», sección 6 (creado para practicar; no son instrucciones para ningún equipo real):\n6.2 Síntoma: temperatura interior alta. Control 1: la puerta cierra del todo y el burlete está entero (ver 6.5). Control 2: el evaporador no tiene hielo acumulado (ver 6.3). Control 3: el aire del condensador no está obstruido.\n6.3 El hielo acumulado en el evaporador suele deberse a la entrada de aire tibio y húmedo (puerta abierta o burlete dañado). Diagnóstico del deshielo y cualquier trabajo en el circuito de refrigeración: solo técnico de refrigeración calificado.\n6.5 Burlete: reemplazar un burlete roto por la pieza FL-G200 (modelo 200) o FL-G250 (solo modelo 250).\n6.8 Advertencia: antes de cualquier inspección dentro del gabinete del equipo, seguir las reglas de aislamiento y bloqueo del lugar.\nTus notas (cafetería de la biblioteca, martes): el visor marca 9 °C, consigna 3 °C; hielo grueso en el evaporador; burlete roto unos 10 cm en la esquina inferior del lado de las bisagras; el personal dice que la puerta suele quedar abierta durante las entregas; etiqueta del equipo: FrostLine 200."
+        },
+        "worked_example": {
+          "en": "Example summary (FUTURO example): Warning 6.8 copied word for word at the top. Likely chain to confirm on site: torn gasket + door propped open → warm, humid air → ice on the evaporator (6.3) → cabinet warm (6.2). Checks, following the manual and site rules: door and gasket (6.5, part FL-G200 for model 200); condenser airflow (6.2, check 3). Defrost and anything on the refrigeration circuit → qualified refrigeration technician (6.3).\nWhat checking caught: the AI summary listed part FL-G250, the model 250 part, and left out warning 6.8; comparing every line with the excerpt and the unit label caught both.",
+          "es": "Ejemplo de resumen (ejemplo de FUTURO): la advertencia 6.8, copiada textual al principio. Cadena probable para confirmar en el lugar: burlete roto + puerta abierta → aire tibio y húmedo → hielo en el evaporador (6.3) → cámara tibia (6.2). Controles, según el manual y las reglas del lugar: puerta y burlete (6.5, pieza FL-G200 para el modelo 200); aire del condensador (6.2, control 3). Deshielo y cualquier trabajo en el circuito de refrigeración → técnico de refrigeración calificado (6.3).\nQué detectó la revisión: el resumen de la IA ponía la pieza FL-G250, la del modelo 250, y omitía la advertencia 6.8; comparar cada línea con el extracto y la etiqueta del equipo detectó las dos cosas."
+        },
+        "common_mistakes": [
+          {
+            "en": "Accepting a part number without checking that it belongs to the model on the unit label.",
+            "es": "Aceptar un código sin comprobar que corresponde al modelo de la etiqueta del equipo."
+          },
+          {
+            "en": "Working from a summary that dropped a warning or a “qualified technician only” line.",
+            "es": "Trabajar con un resumen que omitió una advertencia o una línea de «solo técnico calificado»."
+          },
+          {
+            "en": "Treating the AI’s likely cause as the diagnosis instead of something to confirm on site.",
+            "es": "Tomar la causa probable que da la IA como diagnóstico, en lugar de algo para confirmar en el lugar."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Every item in your list cites a manual section you opened and read.",
+            "es": "Cada punto de tu lista cita una sección del manual que abriste y leíste."
+          },
+          {
+            "en": "Warnings and “qualified technician only” lines appear word for word.",
+            "es": "Las advertencias y las líneas de «solo técnico calificado» aparecen palabra por palabra."
+          },
+          {
+            "en": "Every part number matches the model on the unit label.",
+            "es": "Cada código coincide con el modelo de la etiqueta del equipo."
+          },
+          {
+            "en": "Your list says what you will confirm on site and who does each part.",
+            "es": "Tu lista dice qué vas a confirmar en el lugar y quién hace cada parte."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Build a reusable manual-to-checklist routine that refuses to add steps that aren’t in the manual and keeps every warning.",
+            "es": "Armar una rutina reutilizable que convierta un manual en lista de controles sin agregar pasos que no estén en el manual y conservando todas las advertencias."
+          },
+          "steps": [
+            {
+              "en": "Ask the assistant to cite the section number for every item and to answer “not in the excerpt” when the manual is silent.",
+              "es": "Pide al asistente que cite el número de sección en cada punto y que responda «no está en el extracto» cuando el manual no dice nada."
+            },
+            {
+              "en": "Run it again with notes that describe a model 250 and check whether it switches to the right part and flags the change.",
+              "es": "Úsala de nuevo con notas que describan un modelo 250 y comprueba si cambia a la pieza correcta y marca el cambio."
+            },
+            {
+              "en": "Compare its list line by line with the excerpt and count what it left out and what it added.",
+              "es": "Compara su lista línea por línea con el extracto y cuenta lo que omitió y lo que agregó."
+            }
+          ],
+          "prompt": {
+            "en": "Use ONLY the manual excerpt below for model [model]. From my notes [notes], list the checks in the manual’s order, each with its section number. Copy every warning and every “qualified technician only” line word for word. Do not add steps, values or part numbers that are not in the excerpt; write “not in the excerpt” instead. Flag any part number that belongs to a different model.\n\nExcerpt: [paste invented or approved text]",
+            "es": "Usa SOLO el extracto del manual de abajo, para el modelo [modelo]. A partir de mis notas [notas], lista los controles en el orden del manual, cada uno con su número de sección. Copia palabra por palabra cada advertencia y cada línea de «solo técnico calificado». No agregues pasos, valores ni códigos que no estén en el extracto; escribe «no está en el extracto». Marca cualquier código que corresponda a otro modelo.\n\nExtracto: [pega un texto inventado o aprobado]"
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Prepare one real job with your routine, using the manufacturer’s manual for that exact unit, your workplace’s approved tool and only the data its rules allow; your supervisor or a qualified technician reviews the list before any work starts.",
+            "es": "Prepara un trabajo real con tu rutina, usando el manual del fabricante de ese equipo exacto, la herramienta aprobada de tu trabajo y solo los datos que sus reglas permiten; tu supervisor o un técnico calificado revisa la lista antes de empezar."
+          },
+          "simulated": {
+            "en": "Write an invented one-page manual excerpt for another machine (for example, an invented dishwasher) with two models and one warning, and run the routine on it.",
+            "es": "Escribe un extracto inventado de una página del manual de otra máquina (por ejemplo, un lavavajillas inventado) con dos modelos y una advertencia, y usa la rutina con él."
+          }
+        },
+        "privacy": {
+          "en": "Don’t paste client site addresses, access codes or alarm details into an unapproved tool; describe the unit by model and symptom only.",
+          "es": "No pegues direcciones de clientes, códigos de acceso ni datos de alarmas en una herramienta no aprobada; describe el equipo solo por modelo y síntoma."
+        },
+        "starter_prompt": {
+          "en": "I work as a maintenance worker and I'm practising with an invented manual excerpt and my own notes from a site visit.\nUsing only that excerpt and my notes:\n1) Copy every warning and every “qualified technician only” line word for word at the top.\n2) List the checks that apply to the symptom, each with its section number, and give any part number together with the model it belongs to.\n3) Suggest a likely chain of causes, marked as something to confirm on site.\nDo not add repair steps beyond the excerpt: the manufacturer's manual for the exact model and my workplace's safety rules always come first. Tell me what you are unsure about.\n\n{material}",
+          "es": "Trabajo en mantenimiento y estoy practicando con un extracto de manual inventado y mis notas de una visita.\nUsando solo ese extracto y mis notas:\n1) Copia al principio, palabra por palabra, cada advertencia y cada línea de «solo técnico calificado».\n2) Lista los controles que corresponden al síntoma, cada uno con su número de sección, y da cada código de pieza junto con el modelo al que pertenece.\n3) Sugiere una cadena probable de causas, marcada como algo a confirmar en el lugar.\nNo agregues pasos de reparación fuera del extracto: el manual del fabricante del modelo exacto y las reglas de seguridad de mi trabajo siempre van primero. Dime de qué no estás seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 3,
+          "error_type": "misinterpretation",
+          "ai_answer": {
+            "en": "Warning 6.8, copied: “Before any inspection inside the unit housing, follow the site's isolation and lockout rules.”\nQualified only, 6.3: “Defrost diagnosis and any work on the refrigeration circuit: qualified refrigeration technician only.”\nLikely chain, to confirm on site: door propped open during deliveries + torn gasket → warm, humid air gets in → thick ice on the evaporator (6.3) → cabinet at 9 °C against a 3 °C set point (6.2).\nChecks from 6.2, following the manual and site rules:\n1. Door closes fully and gasket intact: gasket torn about 10 cm at the lower hinge-side corner; replacement part FL-G250 (6.5).\n2. Evaporator: heavy ice noted; defrost goes to the refrigeration technician (6.3).\n3. Condenser airflow not blocked: not checked yet.\n\nUnsure: whether the ice clears once the gasket is replaced; that needs the technician.",
+            "es": "Advertencia 6.8, copiada: «Antes de cualquier inspección dentro del gabinete del equipo, seguir las reglas de aislamiento y bloqueo del lugar.»\nSolo calificado, 6.3: «Diagnóstico del deshielo y cualquier trabajo en el circuito de refrigeración: solo técnico de refrigeración calificado.»\nCadena probable, a confirmar en el lugar: puerta abierta durante las entregas + burlete roto → entra aire tibio y húmedo → hielo grueso en el evaporador (6.3) → interior a 9 °C con una consigna de 3 °C (6.2).\nControles de 6.2, siguiendo el manual y las reglas del lugar:\n1. La puerta cierra del todo y el burlete está entero: burlete roto unos 10 cm en la esquina inferior del lado de las bisagras; pieza de reemplazo FL-G250 (6.5).\n2. Evaporador: hielo acumulado; el deshielo le corresponde al técnico de refrigeración (6.3).\n3. Aire del condensador no obstruido: todavía sin revisar.\n\nNo estoy seguro: si el hielo desaparece al cambiar el burlete; eso lo tiene que ver el técnico."
+          },
+          "question": {
+            "en": "What did the AI get wrong in the summary?",
+            "es": "¿En qué se equivocó la IA en el resumen?"
+          },
+          "options": [
+            {
+              "en": "It left out warning 6.8 about the site's isolation and lockout rules.",
+              "es": "Omitió la advertencia 6.8 sobre las reglas de aislamiento y bloqueo del lugar."
+            },
+            {
+              "en": "It should have told you to defrost the evaporator yourself before calling the technician.",
+              "es": "Debió decirte que descongelaras tú el evaporador antes de llamar al técnico."
+            },
+            {
+              "en": "It gave part FL-G250, which 6.5 reserves for model 250; the unit label says FrostLine 200, so the manual's part is FL-G200.",
+              "es": "Dio la pieza FL-G250, que el 6.5 reserva para el modelo 250; la etiqueta del equipo dice FrostLine 200, así que la pieza del manual es FL-G200."
+            }
+          ],
+          "correct": 2,
+          "feedback": {
+            "what": {
+              "en": "Check 1 gives replacement part FL-G250, but 6.5 says FL-G250 is for model 250 only; your notes say the unit label reads FrostLine 200, so the excerpt points to FL-G200.",
+              "es": "El control 1 da como reemplazo la pieza FL-G250, pero el 6.5 dice que FL-G250 es solo para el modelo 250; tus notas dicen que la etiqueta del equipo es FrostLine 200, así que el extracto indica FL-G200."
+            },
+            "why": {
+              "en": "A gasket for the wrong model may not seal, so warm air keeps getting in, the ice comes back, and a part and a visit are wasted.",
+              "es": "Un burlete de otro modelo puede no sellar, así que sigue entrando aire tibio, el hielo vuelve y se pierden una pieza y una visita."
+            },
+            "check": {
+              "en": "Read 6.5 again and match each part number with the model on the unit label in your notes; then confirm it in the manufacturer's full manual for that exact model.",
+              "es": "Vuelve a leer el 6.5 y relaciona cada código de pieza con el modelo de la etiqueta que anotaste; después confírmalo en el manual completo del fabricante para ese modelo exacto."
+            },
+            "fix": {
+              "en": "Change the part to FL-G200 (model 200, 6.5), confirm it in the manufacturer's manual, and ask the AI to name the model next to every part number it gives.",
+              "es": "Cambia la pieza a FL-G200 (modelo 200, 6.5), confírmala en el manual del fabricante y pide a la IA que nombre el modelo junto a cada código de pieza que dé."
+            },
+            "lesson": {
+              "en": "A part number is right for one model only; match it to the unit label and the manufacturer's manual before ordering or fitting.",
+              "es": "Un código de pieza sirve para un solo modelo: compáralo con la etiqueta del equipo y el manual del fabricante antes de pedirlo o colocarlo."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "replacement part FL-G250 (6.5)",
+              "es": "pieza de reemplazo FL-G250 (6.5)"
+            },
+            "material": {
+              "en": "FL-G250 (model 250 only)",
+              "es": "FL-G250 (solo modelo 250)"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "maintenance-worker:t7",
+      "statement": {
+        "en": "Design new equipment to aid in the repair or maintenance of machines, mechanical equipment, or building structures.",
+        "es": "Diseñar equipos nuevos que ayuden en la reparación o el mantenimiento de máquinas, equipos mecánicos o estructuras de edificios."
+      },
+      "onet_task_id": "20679",
+      "onet_importance": 3.78,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "analyze",
+      "mode_note": {
+        "en": "AI can lay out options and open questions for a tool or stand you want to build. Load ratings and safety are checked against the manufacturers' data, the applicable rules and a qualified person before anyone uses it.",
+        "es": "La IA puede ordenar opciones y preguntas abiertas para una herramienta o un soporte que quieres construir. La carga admisible y la seguridad se comprueban con los datos de los fabricantes, las normas aplicables y una persona calificada antes de que alguien lo use."
+      },
+      "high_impact": true,
+      "exercise": {
+        "goal": {
+          "en": "Use AI to lay out options and arguments, while the judgment stays yours.",
+          "es": "Usar IA para ordenar opciones y argumentos, mientras el juicio sigue siendo tuyo."
+        },
+        "minutes": 25,
+        "input": {
+          "en": "Three invented ways to lift 40 kg pump motors onto the bench in Brookside's workshop: weld a rolling stand from scrap steel tube, buy a lift table (invented price $890), or fit a chain hoist to the existing beam. Two people work in the shop.",
+          "es": "Tres formas inventadas de subir motores de bomba de 40 kg al banco del taller de Brookside: soldar un soporte con ruedas con tubo de acero sobrante, comprar una mesa elevadora (precio inventado: USD 890) o colgar un polipasto de cadena de la viga existente. En el taller trabajan dos personas."
+        },
+        "steps": [
+          {
+            "en": "Read the invented case: Three invented ways to lift 40 kg pump motors onto the bench in Brookside's workshop: weld a rolling stand from scrap steel tube, buy a lift table (invented price $890), or fit a chain hoist to the existing beam. Two people work in the shop.",
+            "es": "Lee el caso inventado: Tres formas inventadas de subir motores de bomba de 40 kg al banco del taller de Brookside: soldar un soporte con ruedas con tubo de acero sobrante, comprar una mesa elevadora (precio inventado: USD 890) o colgar un polipasto de cadena de la viga existente. En el taller trabajan dos personas."
+          },
+          {
+            "en": "Write your own first recommendation in two lines, before asking the AI.",
+            "es": "Escribe tu propia primera recomendación en dos líneas, antes de preguntarle a la IA."
+          },
+          {
+            "en": "Ask the assistant to compare the options with pros, cons and what information is missing.",
+            "es": "Pídele al asistente que compare las opciones con ventajas, desventajas y qué información falta."
+          },
+          {
+            "en": "Compare with your recommendation. Keep what adds a real argument; discard what is generic.",
+            "es": "Compara con tu recomendación. Quédate con lo que suma un argumento real; descarta lo genérico."
+          }
+        ],
+        "output": {
+          "en": "A short comparison table and your final recommendation, in your words.",
+          "es": "Una tabla comparativa breve y tu recomendación final, con tus palabras."
+        },
+        "review": {
+          "en": "Any fact the comparison relies on (prices, rules, figures) must be checked in a source before it counts.",
+          "es": "Cualquier dato en que se apoye la comparación (precios, reglas, cifras) se comprueba en una fuente antes de que cuente."
+        },
+        "success": {
+          "en": "Your recommendation is clearer than before, and you can say which AI argument you rejected and why.",
+          "es": "Tu recomendación es más clara que antes, y puedes decir qué argumento de la IA rechazaste y por qué."
+        },
+        "mobile": {
+          "en": "Ask for the comparison as a list instead of a table.",
+          "es": "Pide la comparación como lista en lugar de tabla."
+        },
+        "prompt": {
+          "en": "My role: general maintenance and repair worker. The task: design new equipment to aid in the repair or maintenance of machines, mechanical equipment, or building structures.\nInvented case: [paste the practice material]. Options: [A, B, C].\nCompare the options: pros, cons, risks and what information is missing to decide. Do not recommend one; I will decide. Flag any figure I should verify.",
+          "es": "Trabajo como técnico/a de mantenimiento general en esta tarea: diseñar equipos nuevos que ayuden en la reparación o el mantenimiento de máquinas, equipos mecánicos o estructuras de edificios.\nCaso inventado: [pega el material de práctica]. Opciones: [A, B, C].\nCompara las opciones: ventajas, desventajas, riesgos y qué información falta para decidir. No recomiendes ninguna; decido yo. Marca cualquier cifra que deba verificar."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Use AI to lay out the options for a workshop aid, and separate what a data sheet backs from what still needs a qualified person’s check.",
+          "es": "Usar la IA para ordenar las opciones de un equipo para el taller, y separar lo que respalda una ficha técnica de lo que todavía necesita la revisión de una persona calificada."
+        },
+        "skills": [
+          "verify",
+          "brief"
+        ],
+        "prerequisites": [
+          "verify",
+          "policy"
+        ],
+        "assist": {
+          "en": "An AI assistant can put the options in a table (cost, time, what is known, what is missing) and list the open questions to take to your supervisor.",
+          "es": "Un asistente de IA puede poner las opciones en una tabla (costo, tiempo, qué se sabe, qué falta) y listar las preguntas abiertas para llevarle a tu supervisor."
+        },
+        "human_responsibility": {
+          "en": "This is a high-impact task. Load ratings and safety come from the manufacturers’ data, the applicable rules and a qualified person, never from the AI. You decide what goes to your supervisor, and nothing is built, fitted or used until someone authorized approves it.",
+          "es": "Es una tarea de alto impacto. La carga admisible y la seguridad salen de los datos de los fabricantes, las normas aplicables y una persona calificada, nunca de la IA. Tú decides qué llevas a tu supervisor, y nada se construye, se instala ni se usa hasta que lo apruebe alguien autorizado."
+        },
+        "practice_data": {
+          "en": "Workshop facts (invented): pump motors weigh about 40 kg; the bench is 90 cm high; about 6 motors come in each month; two people work in the shop.\nOption A — Weld a rolling stand from scrap steel tube: materials about $60; about 2 days of shop time; no rated load; nobody in the shop has had a welded design checked before.\nOption B — Buy a lift table: invented price $890; rated load 150 kg according to the seller’s data sheet; delivery in 3 weeks.\nOption C — Fit a chain hoist to the existing beam: hoist about $240; the beam’s load rating is unknown and the building drawings can’t be found.\nManager’s note: “Cheapest safe option, and nobody lifts motors by hand after next month.”",
+          "es": "Datos del taller (inventados): los motores de bomba pesan unos 40 kg; el banco mide 90 cm de alto; entran unos 6 motores por mes; en el taller trabajan dos personas.\nOpción A — Soldar un soporte con ruedas con tubo de acero sobrante: materiales, unos USD 60; unos 2 días de taller; sin carga admisible declarada; nadie del taller hizo revisar antes un diseño soldado.\nOpción B — Comprar una mesa elevadora: precio inventado USD 890; carga admisible de 150 kg según la ficha técnica del vendedor; entrega en 3 semanas.\nOpción C — Colgar un polipasto de cadena de la viga existente: polipasto, unos USD 240; no se conoce la carga admisible de la viga y no aparecen los planos del edificio.\nNota de la gerencia: «La opción segura más barata, y que nadie levante motores a mano a partir del mes que viene»."
+        },
+        "worked_example": {
+          "en": "Example comparison (FUTURO example): B is the only option with a stated rated load (150 kg, seller’s data sheet, to be confirmed on the delivered unit). A has no rated load: it can only go ahead if a qualified person designs or approves it. C depends on the beam’s capacity, which is unknown: a qualified person must assess the beam before anything is fitted. Open questions: who approves, and what happens during the 3 weeks before a solution is in place.\nWhat checking caught: the AI called C “cheapest and adequate for 40 kg”, assuming the beam could carry it; nothing in the facts supports that, so it was removed.",
+          "es": "Ejemplo de comparación (ejemplo de FUTURO): B es la única opción con carga admisible declarada (150 kg, ficha técnica del vendedor, a confirmar en el equipo entregado). A no tiene carga admisible: solo avanza si una persona calificada la diseña o la aprueba. C depende de la capacidad de la viga, que no se conoce: una persona calificada tiene que evaluar la viga antes de instalar nada. Preguntas abiertas: quién aprueba y qué se hace en las 3 semanas hasta tener una solución.\nQué detectó la revisión: la IA dijo que C era «la más barata y suficiente para 40 kg», dando por hecho que la viga lo resiste; nada en los datos lo respalda, así que se quitó."
+        },
+        "common_mistakes": [
+          {
+            "en": "Accepting a load or strength claim that has no data sheet or qualified person behind it.",
+            "es": "Aceptar una afirmación de carga o resistencia que no tiene detrás una ficha técnica ni una persona calificada."
+          },
+          {
+            "en": "Picking the cheapest option because the table makes it look complete.",
+            "es": "Quedarse con la opción más barata porque la tabla la hace parecer completa."
+          },
+          {
+            "en": "Forgetting the time until a solution is in place and what happens meanwhile.",
+            "es": "Olvidar cuánto falta para tener una solución y qué se hace mientras tanto."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Every safety-related statement points to a source (data sheet, rule, qualified person) or is marked “unknown”.",
+            "es": "Cada afirmación sobre seguridad señala una fuente (ficha técnica, norma, persona calificada) o queda marcada «no se sabe»."
+          },
+          {
+            "en": "Each option lists its open questions and who could answer them.",
+            "es": "Cada opción lista sus preguntas abiertas y quién podría responderlas."
+          },
+          {
+            "en": "Your recommendation says who must approve before anything is built or used.",
+            "es": "Tu recomendación dice quién tiene que aprobar antes de construir o usar nada."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Turn the comparison into a one-page decision request for your manager where no unknown can be missed.",
+            "es": "Convertir la comparación en un pedido de decisión de una página para tu gerente, donde ningún dato desconocido pase inadvertido."
+          },
+          "steps": [
+            {
+              "en": "Ask the assistant to tag every claim as “data sheet”, “our facts” or “unknown”.",
+              "es": "Pide al asistente que marque cada afirmación como «ficha técnica», «nuestros datos» o «no se sabe»."
+            },
+            {
+              "en": "Ask it to argue against its own preferred option and list what would have to be true for it to work.",
+              "es": "Pídele que argumente en contra de su opción preferida y liste qué tendría que ser cierto para que funcione."
+            },
+            {
+              "en": "Rewrite the page so the first line is the decision you need and the second is what a qualified person must check.",
+              "es": "Reescribe la página para que la primera línea sea la decisión que necesitas y la segunda, lo que tiene que revisar una persona calificada."
+            }
+          ],
+          "prompt": {
+            "en": "Facts (only these are true): [facts]. Options: [options]. Build a table with cost, time, rated load and the source of each value. Mark any value without a source as UNKNOWN. Do not estimate loads or strengths. Then list the open questions for each option and who could answer them, from [roles]. End with the decision I need from [manager].",
+            "es": "Datos (solo estos son ciertos): [datos]. Opciones: [opciones]. Arma una tabla con costo, tiempo, carga admisible y la fuente de cada valor. Marca como DESCONOCIDO todo valor sin fuente. No estimes cargas ni resistencias. Después lista las preguntas abiertas de cada opción y quién podría responderlas, entre [roles]. Termina con la decisión que necesito de [gerente]."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Use the routine to prepare one real purchase or workshop-aid proposal, in your workplace’s approved tool, with the manufacturers’ data attached, and send it through your employer’s approval process.",
+            "es": "Usa la rutina para preparar una propuesta real de compra o de equipo para el taller, en la herramienta aprobada de tu trabajo, con los datos de los fabricantes adjuntos, y envíala por el circuito de aprobación de tu empleador."
+          },
+          "simulated": {
+            "en": "Invent a second case (for example, three ways to reach the top shelves of a storeroom) and run the comparison on it.",
+            "es": "Inventa un segundo caso (por ejemplo, tres formas de llegar a los estantes altos de un depósito) y haz la comparación con él."
+          }
+        },
+        "privacy": {
+          "en": "Keep supplier quotes, building drawings and site details out of tools your workplace hasn’t approved; practice with rounded, invented figures.",
+          "es": "Deja fuera de las herramientas que tu trabajo no aprobó los presupuestos de proveedores, los planos y los datos de los edificios; practica con cifras redondeadas e inventadas."
+        },
+        "starter_prompt": {
+          "en": "I work as a maintenance worker and I'm practising with invented workshop facts and three invented options for lifting pump motors onto the bench.\nCompare the options in a table: cost, time until it could be used, and what evidence there is for its load capacity, quoting the line it comes from.\nMark any load or safety point with no data sheet behind it as “needs a qualified person”. Do not call any option safe or adequate: load ratings come from the manufacturer's data and a qualified person, and nothing is built, fitted or used without approval under our workplace rules.\nEnd with open questions and what you are unsure about.\n\n{material}",
+          "es": "Trabajo en mantenimiento y estoy practicando con datos inventados de un taller y tres opciones inventadas para subir motores de bomba al banco.\nCompara las opciones en una tabla: costo, tiempo hasta poder usarla y qué evidencia hay sobre la carga que soporta, citando la línea de la que sale.\nMarca como «requiere una persona calificada» cualquier punto de carga o seguridad que no tenga una ficha técnica detrás. No digas que una opción es segura o adecuada: la carga admisible sale de los datos del fabricante y de una persona calificada, y nada se construye, instala ni usa sin aprobación según las reglas de mi lugar de trabajo.\nTermina con preguntas abiertas y tus dudas.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "unsupported_conclusion",
+          "ai_answer": {
+            "en": "Option A, welded rolling stand: about $60 in materials and about 2 days of shop time. No rated load; needs a qualified person to design or approve it.\nOption B, lift table: $890, delivery in 3 weeks. Rated load 150 kg according to the seller's data sheet, to be confirmed on the delivered unit.\nOption C, chain hoist on the existing beam: hoist about $240. A 40 kg motor is a light load for a building beam, so C is the cheapest option that is adequate for the job.\n\nOpen questions: who approves the choice, and how motors are handled during the 3 weeks before a lift table could arrive.\nUnsure: whether 6 motors a month justifies $890.",
+            "es": "Opción A, soporte con ruedas soldado: unos USD 60 en materiales y unos 2 días de taller. Sin carga admisible declarada; requiere una persona calificada que lo diseñe o lo apruebe.\nOpción B, mesa elevadora: USD 890, entrega en 3 semanas. Carga admisible de 150 kg según la ficha técnica del vendedor, a confirmar en la unidad que llegue.\nOpción C, polipasto de cadena en la viga existente: polipasto, unos USD 240. Un motor de 40 kg es una carga liviana para una viga de un edificio, así que C es la opción más barata que resulta adecuada.\n\nPreguntas abiertas: quién aprueba la elección y cómo se manejan los motores durante las 3 semanas antes de que pueda llegar una mesa elevadora.\nNo tengo claro: si 6 motores por mes justifican USD 890."
+          },
+          "question": {
+            "en": "What did the AI get wrong in the comparison?",
+            "es": "¿En qué se equivocó la IA en la comparación?"
+          },
+          "options": [
+            {
+              "en": "It said Option B has a rated load of 150 kg, but the seller's data sheet gives no figure.",
+              "es": "Dijo que la opción B tiene una carga admisible de 150 kg, pero la ficha técnica del vendedor no da ninguna cifra."
+            },
+            {
+              "en": "It called Option C adequate for 40 kg, but the beam's load rating is unknown and the drawings can't be found; a qualified person must assess the beam first.",
+              "es": "Llamó adecuada a la opción C para 40 kg, pero no se conoce la carga admisible de la viga y no aparecen los planos; una persona calificada tiene que evaluar la viga primero."
+            },
+            {
+              "en": "It missed the 3-week delivery time of the lift table.",
+              "es": "No tuvo en cuenta la entrega en 3 semanas de la mesa elevadora."
+            }
+          ],
+          "correct": 1,
+          "feedback": {
+            "what": {
+              "en": "Option C is called “the cheapest option that is adequate”, but the facts say the beam's load rating is unknown and the building drawings can't be found; “a light load for a building beam” is the AI's own assumption.",
+              "es": "La opción C se presenta como «la opción más barata que resulta adecuada», pero los datos dicen que no se conoce la carga admisible de la viga y que no aparecen los planos; «una carga liviana para una viga» es una suposición de la IA."
+            },
+            "why": {
+              "en": "Hanging a hoist from a beam of unknown capacity can end in a structural failure and a falling motor; a load claim has to come from data or a qualified person.",
+              "es": "Colgar un polipasto de una viga de capacidad desconocida puede terminar en una falla estructural y un motor que cae; una afirmación de carga tiene que venir de datos o de una persona calificada."
+            },
+            "check": {
+              "en": "For each option, find the line that states a rated load: only B has one (150 kg, seller's data sheet). C's line says the beam's rating is unknown.",
+              "es": "Para cada opción, busca la línea que declara una carga admisible: solo la B tiene una (150 kg, ficha técnica del vendedor). La línea de la C dice que la carga de la viga es desconocida."
+            },
+            "fix": {
+              "en": "Rewrite C as “depends on the beam's capacity, which is unknown: a qualified person must assess the beam before anything is fitted”, and ask the AI to give a source for every load claim.",
+              "es": "Reescribe la C como «depende de la capacidad de la viga, que es desconocida: una persona calificada tiene que evaluarla antes de instalar nada», y pide a la IA una fuente para cada afirmación de carga."
+            },
+            "lesson": {
+              "en": "A load claim with no data sheet or qualified person behind it is an assumption, not a fact.",
+              "es": "Una afirmación de carga sin ficha técnica ni persona calificada detrás es una suposición, no un dato."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "A 40 kg motor is a light load for a building beam, so C is the cheapest option that is adequate for the job.",
+              "es": "Un motor de 40 kg es una carga liviana para una viga de un edificio, así que C es la opción más barata que resulta adecuada."
+            },
+            "material": {
+              "en": "the beam’s load rating is unknown and the building drawings can’t be found",
+              "es": "no se conoce la carga admisible de la viga y no aparecen los planos del edificio"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "maintenance-worker:t8",
+      "statement": {
+        "en": "Assemble, install, or repair wiring, electrical or electronic components, pipe systems, plumbing, machinery, or equipment.",
+        "es": "Armar, instalar o reparar cableado, componentes eléctricos o electrónicos, sistemas de tuberías, instalaciones sanitarias, maquinaria o equipos."
+      },
+      "onet_task_id": "3022",
+      "onet_importance": 3.75,
+      "source_id": "onet-31-tasks",
+      "mode": "presence",
+      "archetype": "hands_on",
+      "mode_note": {
+        "en": "Installing and repairing is hands-on work on site. AI can help you prepare parts and record the job; electrical and plumbing work follows local codes, the manufacturer's instructions and the license or permit your work requires.",
+        "es": "Instalar y reparar es trabajo práctico en el lugar. La IA puede ayudarte a preparar repuestos y registrar el trabajo; las tareas eléctricas y sanitarias siguen los códigos locales, las instrucciones del fabricante y la habilitación o el permiso que tu trabajo exija."
+      },
+      "high_impact": true,
+      "exercise": {
+        "goal": {
+          "en": "Use AI before and after the physical work: preparation, checklists and records, never instead of your hands-on judgment.",
+          "es": "Usar IA antes y después del trabajo físico: preparación, listas de control y registros, nunca en lugar de tu criterio en el lugar."
+        },
+        "minutes": 15,
+        "input": {
+          "en": "The staff kitchen sink at the invented Harlow Library leaks at the drain trap and the faucet drips. The shutoff valve under the sink is stiff, and the library opens at 10:00.",
+          "es": "El fregadero de la cocina del personal de la biblioteca inventada Harlow pierde agua por el sifón y el grifo gotea. La llave de paso bajo el fregadero está dura, y la biblioteca abre a las 10:00."
+        },
+        "steps": [
+          {
+            "en": "Read the invented job: The staff kitchen sink at the invented Harlow Library leaks at the drain trap and the faucet drips. The shutoff valve under the sink is stiff, and the library opens at 10:00.",
+            "es": "Lee el trabajo inventado: El fregadero de la cocina del personal de la biblioteca inventada Harlow pierde agua por el sifón y el grifo gotea. La llave de paso bajo el fregadero está dura, y la biblioteca abre a las 10:00."
+          },
+          {
+            "en": "Ask the assistant for a preparation checklist (tools, parts, safety steps) for this job.",
+            "es": "Pídele al asistente una lista de preparación (herramientas, repuestos, pasos de seguridad) para este trabajo."
+          },
+          {
+            "en": "Cross out what's wrong or unsafe and add what experience tells you is missing.",
+            "es": "Tacha lo que esté mal o sea inseguro y agrega lo que tu experiencia dice que falta."
+          },
+          {
+            "en": "Ask it to turn your corrected notes into a short job record for the file.",
+            "es": "Pídele que convierta tus notas corregidas en un registro breve del trabajo para el archivo."
+          }
+        ],
+        "output": {
+          "en": "A corrected checklist and a short job record.",
+          "es": "Una lista corregida y un registro breve del trabajo."
+        },
+        "review": {
+          "en": "Safety steps follow the manufacturer's manual and your workplace's rules, never the AI's list alone.",
+          "es": "Los pasos de seguridad siguen el manual del fabricante y las reglas de tu trabajo, nunca solo la lista de la IA."
+        },
+        "success": {
+          "en": "The checklist saves you a forgotten item, and the record takes less time to write.",
+          "es": "La lista te ahorra un olvido, y el registro te lleva menos tiempo escribirlo."
+        },
+        "mobile": {
+          "en": "Made for the phone: dictate your notes on site and tidy them later.",
+          "es": "Pensado para el celular: dicta tus notas en el lugar y ordénalas después."
+        },
+        "prompt": {
+          "en": "My role: general maintenance and repair worker. Invented job: [paste the practice material].\nMake a preparation checklist: tools, parts, safety steps. Mark any step that must be checked against the manufacturer's manual. Then wait: I will correct it.",
+          "es": "Trabajo como técnico/a de mantenimiento general. Trabajo inventado: [pega el material de práctica].\nArma una lista de preparación: herramientas, repuestos, pasos de seguridad. Marca cualquier paso que deba comprobarse con el manual del fabricante. Después espera: yo la corrijo."
+        }
+      }
+    }
+  ],
+  "exposure": {
+    "isco08": "7233",
+    "gradient": "Not Exposed",
+    "mean": 0.17,
+    "highest": [
+      {
+        "task": "Inspecting and testing new machinery and mechanical equipment for conformity with standards and specifications",
+        "score": 0.24
+      },
+      {
+        "task": "Operating newly repaired machinery and equipment to verify the adequacy of repairs",
+        "score": 0.21
+      },
+      {
+        "task": "Recording repairs and maintenance performed",
+        "score": 0.2
+      }
+    ],
+    "lowest": [
+      {
+        "task": "Disassembling machinery and equipment to remove parts and make repairs",
+        "score": 0.12
+      },
+      {
+        "task": "Oiling and greasing stationary engines and machinery",
+        "score": 0.13
+      },
+      {
+        "task": "Fitting, installing, examining, servicing and repairing engines, machinery and mechanical equipment",
+        "score": 0.15
+      }
+    ],
+    "source_id": "ilo-2025-genai-index"
+  },
+  "scenario": {
+    "en": "Practice setting: you work for Brookside Properties, an invented facilities company that maintains office buildings, an apartment block, a public library and a small food-packaging plant. Every name, machine and figure in these exercises is made up.",
+    "es": "Escenario de práctica: trabajas en Brookside Properties, una empresa inventada de mantenimiento que atiende edificios de oficinas, un edificio de viviendas, una biblioteca pública y una pequeña planta de envasado de alimentos. Todos los nombres, máquinas y cifras de estos ejercicios son inventados."
+  },
+  "sources": [
+    "onet-31-tasks",
+    "onet-31-ratings",
+    "onet-31-titles",
+    "futuro-editorial",
+    "ilo-2025-genai-index"
+  ],
+  "review": {
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": "ISCO: El cruce reparte entre 10 grupos; 7233 (Agricultural and industrial machinery mechanics and repairers) es una aproximación y se informa como tal."
+  }
+}

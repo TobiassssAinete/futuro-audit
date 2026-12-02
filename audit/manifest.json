@@ -1,0 +1,2578 @@
+{
+  "name": "FUTURO audit portal",
+  "commit": "9bccc1b",
+  "generated_at": "2026-12-02T23:12:40.052Z",
+  "fictitious_data_only": true,
+  "checkout_enabled": false,
+  "entry": "https://tobiassssainete.github.io/futuro-audit/",
+  "master": "https://tobiassssainete.github.io/futuro-audit/audit/master",
+  "limitations": [
+    "Es una copia ESTÁTICA: los formularios (responder el cuestionario, corregir un desafío, marcar progreso, ajustar el plan) no funcionan aquí. Las interacciones resueltas con CSS (elegir campo en la portada, pestañas, desplegables) sí funcionan en la versión visual.",
+    "Todo es ficticio: las cuatro personas de ejemplo y la sesión del recorrido tienen respuestas inventadas. No hay datos de usuarios reales.",
+    "La venta está apagada (CHECKOUT_ENABLED=false). No existe una pantalla de checkout que mostrar: la «vista previa del checkout» es la oferta con el aviso de que todavía no está a la venta. El precio previsto es USD 14.99, pago único.",
+    "Los ocho perfiles son hipótesis educativas en borrador, no tipos psicológicos validados.",
+    "El contenido de los ejercicios, la clasificación de tareas y los textos de perfiles y de «Tu lectura» son borradores sin revisión profesional.",
+    "Los precios de herramientas se consultaron en páginas oficiales el día indicado en el catálogo y cambian. Tres quedaron sin confirmar (Make, DeepL, CapCut).",
+    "Nada se probó con personas reales. Las mediciones de rendimiento son de laboratorio.",
+    "La versión visual del cuestionario es la variante sin JavaScript (todas las preguntas en una página). Con JavaScript la aplicación muestra una pregunta por pantalla: ver las capturas del recorrido.",
+    "No se publica el repositorio completo ni ningún secreto. El código no está en el portal; sí la documentación técnica, los datos y los resultados de las pruebas."
+  ],
+  "resources": [
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/",
+      "type": "text/html",
+      "title": "Índice del portal",
+      "description": "Punto de entrada con enlaces a todo."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/audit/master",
+      "type": "text/html",
+      "title": "Auditoría textual completa",
+      "description": "Cuestionario, perfiles, reglas, personas de ejemplo, explorador y enlaces, en una página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/gallery",
+      "type": "text/html",
+      "title": "Galería de capturas reales",
+      "description": "98 capturas a 390 y 1440 px."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/docs",
+      "type": "text/html",
+      "title": "Documentación",
+      "description": "23 documentos técnicos y de método."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/data",
+      "type": "text/html",
+      "title": "Datos estructurados",
+      "description": "38 archivos."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/audit/manifest.json",
+      "type": "application/json",
+      "title": "Manifiesto",
+      "description": "Este índice en JSON, con todas las URL."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/audit/llms.txt",
+      "type": "text/plain",
+      "title": "llms.txt",
+      "description": "El mismo índice en texto para herramientas de IA."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/visual/es/landing",
+      "type": "text/html",
+      "title": "Portada con la demostración interactiva (visual, es)",
+      "description": "Copia estática de la página real con estilos."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/es/landing",
+      "type": "text/html",
+      "title": "Portada con la demostración interactiva (solo texto, es)",
+      "description": "El mismo HTML sin estilos ni scripts, con todo lo plegado a la vista."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/visual/es/assessment-start",
+      "type": "text/html",
+      "title": "Inicio de la evaluación (visual, es)",
+      "description": "Copia estática de la página real con estilos."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/es/assessment-start",
+      "type": "text/html",
+      "title": "Inicio de la evaluación (solo texto, es)",
+      "description": "El mismo HTML sin estilos ni scripts, con todo lo plegado a la vista."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/visual/es/method",
+      "type": "text/html",
+      "title": "Método y fuentes (visual, es)",
+      "description": "Copia estática de la página real con estilos."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/es/method",
+      "type": "text/html",
+      "title": "Método y fuentes (solo texto, es)",
+      "description": "El mismo HTML sin estilos ni scripts, con todo lo plegado a la vista."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/visual/es/samples-index",
+      "type": "text/html",
+      "title": "Índice de muestras del producto (visual, es)",
+      "description": "Copia estática de la página real con estilos."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/es/samples-index",
+      "type": "text/html",
+      "title": "Índice de muestras del producto (solo texto, es)",
+      "description": "El mismo HTML sin estilos ni scripts, con todo lo plegado a la vista."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/visual/es/report-analista",
+      "type": "text/html",
+      "title": "Informe gratis · persona analista (visual, es)",
+      "description": "Copia estática de la página real con estilos."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/es/report-analista",
+      "type": "text/html",
+      "title": "Informe gratis · persona analista (solo texto, es)",
+      "description": "El mismo HTML sin estilos ni scripts, con todo lo plegado a la vista."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/visual/es/programme-analista",
+      "type": "text/html",
+      "title": "Programa premium completo · persona analista (visual, es)",
+      "description": "Copia estática de la página real con estilos."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/es/programme-analista",
+      "type": "text/html",
+      "title": "Programa premium completo · persona analista (solo texto, es)",
+      "description": "El mismo HTML sin estilos ni scripts, con todo lo plegado a la vista."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/visual/es/report-conector",
+      "type": "text/html",
+      "title": "Informe gratis · persona conector (visual, es)",
+      "description": "Copia estática de la página real con estilos."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/es/report-conector",
+      "type": "text/html",
+      "title": "Informe gratis · persona conector (solo texto, es)",
+      "description": "El mismo HTML sin estilos ni scripts, con todo lo plegado a la vista."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/visual/es/programme-conector",
+      "type": "text/html",
+      "title": "Programa premium completo · persona conector (visual, es)",
+      "description": "Copia estática de la página real con estilos."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/es/programme-conector",
+      "type": "text/html",
+      "title": "Programa premium completo · persona conector (solo texto, es)",
+      "description": "El mismo HTML sin estilos ni scripts, con todo lo plegado a la vista."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/visual/es/report-mezcla",
+      "type": "text/html",
+      "title": "Informe gratis · persona mezcla (visual, es)",
+      "description": "Copia estática de la página real con estilos."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/es/report-mezcla",
+      "type": "text/html",
+      "title": "Informe gratis · persona mezcla (solo texto, es)",
+      "description": "El mismo HTML sin estilos ni scripts, con todo lo plegado a la vista."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/visual/es/programme-mezcla",
+      "type": "text/html",
+      "title": "Programa premium completo · persona mezcla (visual, es)",
+      "description": "Copia estática de la página real con estilos."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/es/programme-mezcla",
+      "type": "text/html",
+      "title": "Programa premium completo · persona mezcla (solo texto, es)",
+      "description": "El mismo HTML sin estilos ni scripts, con todo lo plegado a la vista."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/visual/es/report-general",
+      "type": "text/html",
+      "title": "Informe gratis · persona general (visual, es)",
+      "description": "Copia estática de la página real con estilos."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/es/report-general",
+      "type": "text/html",
+      "title": "Informe gratis · persona general (solo texto, es)",
+      "description": "El mismo HTML sin estilos ni scripts, con todo lo plegado a la vista."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/visual/es/explorer-conversation",
+      "type": "text/html",
+      "title": "Explorador · Asistentes de chat (visual, es)",
+      "description": "Copia estática de la página real con estilos."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/es/explorer-conversation",
+      "type": "text/html",
+      "title": "Explorador · Asistentes de chat (solo texto, es)",
+      "description": "El mismo HTML sin estilos ni scripts, con todo lo plegado a la vista."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/visual/es/explorer-voice",
+      "type": "text/html",
+      "title": "Explorador · Voz y dictado (visual, es)",
+      "description": "Copia estática de la página real con estilos."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/es/explorer-voice",
+      "type": "text/html",
+      "title": "Explorador · Voz y dictado (solo texto, es)",
+      "description": "El mismo HTML sin estilos ni scripts, con todo lo plegado a la vista."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/visual/es/explorer-research",
+      "type": "text/html",
+      "title": "Explorador · Investigación con fuentes (visual, es)",
+      "description": "Copia estática de la página real con estilos."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/es/explorer-research",
+      "type": "text/html",
+      "title": "Explorador · Investigación con fuentes (solo texto, es)",
+      "description": "El mismo HTML sin estilos ni scripts, con todo lo plegado a la vista."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/visual/es/explorer-learning",
+      "type": "text/html",
+      "title": "Explorador · Aprender con un tutor de IA (visual, es)",
+      "description": "Copia estática de la página real con estilos."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/es/explorer-learning",
+      "type": "text/html",
+      "title": "Explorador · Aprender con un tutor de IA (solo texto, es)",
+      "description": "El mismo HTML sin estilos ni scripts, con todo lo plegado a la vista."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/visual/es/explorer-documents",
+      "type": "text/html",
+      "title": "Explorador · Trabajo con documentos (visual, es)",
+      "description": "Copia estática de la página real con estilos."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/es/explorer-documents",
+      "type": "text/html",
+      "title": "Explorador · Trabajo con documentos (solo texto, es)",
+      "description": "El mismo HTML sin estilos ni scripts, con todo lo plegado a la vista."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/visual/es/explorer-data",
+      "type": "text/html",
+      "title": "Explorador · Entender números y tablas (visual, es)",
+      "description": "Copia estática de la página real con estilos."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/es/explorer-data",
+      "type": "text/html",
+      "title": "Explorador · Entender números y tablas (solo texto, es)",
+      "description": "El mismo HTML sin estilos ni scripts, con todo lo plegado a la vista."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/visual/es/explorer-communication",
+      "type": "text/html",
+      "title": "Explorador · Redacción, tono y traducción (visual, es)",
+      "description": "Copia estática de la página real con estilos."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/es/explorer-communication",
+      "type": "text/html",
+      "title": "Explorador · Redacción, tono y traducción (solo texto, es)",
+      "description": "El mismo HTML sin estilos ni scripts, con todo lo plegado a la vista."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/visual/es/explorer-presentations",
+      "type": "text/html",
+      "title": "Explorador · Diapositivas y presentaciones (visual, es)",
+      "description": "Copia estática de la página real con estilos."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/es/explorer-presentations",
+      "type": "text/html",
+      "title": "Explorador · Diapositivas y presentaciones (solo texto, es)",
+      "description": "El mismo HTML sin estilos ni scripts, con todo lo plegado a la vista."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/visual/es/explorer-images",
+      "type": "text/html",
+      "title": "Explorador · Crear y editar imágenes (visual, es)",
+      "description": "Copia estática de la página real con estilos."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/es/explorer-images",
+      "type": "text/html",
+      "title": "Explorador · Crear y editar imágenes (solo texto, es)",
+      "description": "El mismo HTML sin estilos ni scripts, con todo lo plegado a la vista."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/visual/es/explorer-video",
+      "type": "text/html",
+      "title": "Explorador · Crear y editar video (visual, es)",
+      "description": "Copia estática de la página real con estilos."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/es/explorer-video",
+      "type": "text/html",
+      "title": "Explorador · Crear y editar video (solo texto, es)",
+      "description": "El mismo HTML sin estilos ni scripts, con todo lo plegado a la vista."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/visual/es/explorer-automation",
+      "type": "text/html",
+      "title": "Explorador · Automatización entre aplicaciones (visual, es)",
+      "description": "Copia estática de la página real con estilos."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/es/explorer-automation",
+      "type": "text/html",
+      "title": "Explorador · Automatización entre aplicaciones (solo texto, es)",
+      "description": "El mismo HTML sin estilos ni scripts, con todo lo plegado a la vista."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/visual/es/explorer-apps",
+      "type": "text/html",
+      "title": "Explorador · Crear una aplicación pequeña describiéndola (visual, es)",
+      "description": "Copia estática de la página real con estilos."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/es/explorer-apps",
+      "type": "text/html",
+      "title": "Explorador · Crear una aplicación pequeña describiéndola (solo texto, es)",
+      "description": "El mismo HTML sin estilos ni scripts, con todo lo plegado a la vista."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/visual/es/explorer-agents",
+      "type": "text/html",
+      "title": "Explorador · Asistentes que realizan tareas de varios pasos (visual, es)",
+      "description": "Copia estática de la página real con estilos."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/es/explorer-agents",
+      "type": "text/html",
+      "title": "Explorador · Asistentes que realizan tareas de varios pasos (solo texto, es)",
+      "description": "El mismo HTML sin estilos ni scripts, con todo lo plegado a la vista."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/visual/es/explorer-coding",
+      "type": "text/html",
+      "title": "Explorador · Programación asistida por IA (visual, es)",
+      "description": "Copia estática de la página real con estilos."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/es/explorer-coding",
+      "type": "text/html",
+      "title": "Explorador · Programación asistida por IA (solo texto, es)",
+      "description": "El mismo HTML sin estilos ni scripts, con todo lo plegado a la vista."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/visual/es/explorer-organization",
+      "type": "text/html",
+      "title": "Explorador · Organización personal (visual, es)",
+      "description": "Copia estática de la página real con estilos."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/es/explorer-organization",
+      "type": "text/html",
+      "title": "Explorador · Organización personal (solo texto, es)",
+      "description": "El mismo HTML sin estilos ni scripts, con todo lo plegado a la vista."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/visual/en/landing",
+      "type": "text/html",
+      "title": "Landing page with the interactive demo (visual, en)",
+      "description": "Copia estática de la página real con estilos."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/en/landing",
+      "type": "text/html",
+      "title": "Landing page with the interactive demo (solo texto, en)",
+      "description": "El mismo HTML sin estilos ni scripts, con todo lo plegado a la vista."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/visual/en/assessment-start",
+      "type": "text/html",
+      "title": "Start of the assessment (visual, en)",
+      "description": "Copia estática de la página real con estilos."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/en/assessment-start",
+      "type": "text/html",
+      "title": "Start of the assessment (solo texto, en)",
+      "description": "El mismo HTML sin estilos ni scripts, con todo lo plegado a la vista."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/visual/en/method",
+      "type": "text/html",
+      "title": "Method and sources (visual, en)",
+      "description": "Copia estática de la página real con estilos."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/en/method",
+      "type": "text/html",
+      "title": "Method and sources (solo texto, en)",
+      "description": "El mismo HTML sin estilos ni scripts, con todo lo plegado a la vista."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/visual/en/samples-index",
+      "type": "text/html",
+      "title": "Product sample index (visual, en)",
+      "description": "Copia estática de la página real con estilos."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/en/samples-index",
+      "type": "text/html",
+      "title": "Product sample index (solo texto, en)",
+      "description": "El mismo HTML sin estilos ni scripts, con todo lo plegado a la vista."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/visual/en/report-analista",
+      "type": "text/html",
+      "title": "Free report · persona analista (visual, en)",
+      "description": "Copia estática de la página real con estilos."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/en/report-analista",
+      "type": "text/html",
+      "title": "Free report · persona analista (solo texto, en)",
+      "description": "El mismo HTML sin estilos ni scripts, con todo lo plegado a la vista."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/visual/en/programme-analista",
+      "type": "text/html",
+      "title": "Full premium programme · persona analista (visual, en)",
+      "description": "Copia estática de la página real con estilos."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/en/programme-analista",
+      "type": "text/html",
+      "title": "Full premium programme · persona analista (solo texto, en)",
+      "description": "El mismo HTML sin estilos ni scripts, con todo lo plegado a la vista."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/visual/en/report-conector",
+      "type": "text/html",
+      "title": "Free report · persona conector (visual, en)",
+      "description": "Copia estática de la página real con estilos."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/en/report-conector",
+      "type": "text/html",
+      "title": "Free report · persona conector (solo texto, en)",
+      "description": "El mismo HTML sin estilos ni scripts, con todo lo plegado a la vista."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/visual/en/programme-conector",
+      "type": "text/html",
+      "title": "Full premium programme · persona conector (visual, en)",
+      "description": "Copia estática de la página real con estilos."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/en/programme-conector",
+      "type": "text/html",
+      "title": "Full premium programme · persona conector (solo texto, en)",
+      "description": "El mismo HTML sin estilos ni scripts, con todo lo plegado a la vista."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/visual/en/report-mezcla",
+      "type": "text/html",
+      "title": "Free report · persona mezcla (visual, en)",
+      "description": "Copia estática de la página real con estilos."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/en/report-mezcla",
+      "type": "text/html",
+      "title": "Free report · persona mezcla (solo texto, en)",
+      "description": "El mismo HTML sin estilos ni scripts, con todo lo plegado a la vista."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/visual/en/programme-mezcla",
+      "type": "text/html",
+      "title": "Full premium programme · persona mezcla (visual, en)",
+      "description": "Copia estática de la página real con estilos."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/en/programme-mezcla",
+      "type": "text/html",
+      "title": "Full premium programme · persona mezcla (solo texto, en)",
+      "description": "El mismo HTML sin estilos ni scripts, con todo lo plegado a la vista."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/visual/en/report-general",
+      "type": "text/html",
+      "title": "Free report · persona general (visual, en)",
+      "description": "Copia estática de la página real con estilos."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/en/report-general",
+      "type": "text/html",
+      "title": "Free report · persona general (solo texto, en)",
+      "description": "El mismo HTML sin estilos ni scripts, con todo lo plegado a la vista."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/visual/en/explorer-conversation",
+      "type": "text/html",
+      "title": "Explorer · Chat assistants (visual, en)",
+      "description": "Copia estática de la página real con estilos."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/en/explorer-conversation",
+      "type": "text/html",
+      "title": "Explorer · Chat assistants (solo texto, en)",
+      "description": "El mismo HTML sin estilos ni scripts, con todo lo plegado a la vista."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/visual/en/explorer-voice",
+      "type": "text/html",
+      "title": "Explorer · Voice and dictation (visual, en)",
+      "description": "Copia estática de la página real con estilos."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/en/explorer-voice",
+      "type": "text/html",
+      "title": "Explorer · Voice and dictation (solo texto, en)",
+      "description": "El mismo HTML sin estilos ni scripts, con todo lo plegado a la vista."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/visual/en/explorer-research",
+      "type": "text/html",
+      "title": "Explorer · Research with sources (visual, en)",
+      "description": "Copia estática de la página real con estilos."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/en/explorer-research",
+      "type": "text/html",
+      "title": "Explorer · Research with sources (solo texto, en)",
+      "description": "El mismo HTML sin estilos ni scripts, con todo lo plegado a la vista."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/visual/en/explorer-learning",
+      "type": "text/html",
+      "title": "Explorer · Learning with an AI tutor (visual, en)",
+      "description": "Copia estática de la página real con estilos."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/en/explorer-learning",
+      "type": "text/html",
+      "title": "Explorer · Learning with an AI tutor (solo texto, en)",
+      "description": "El mismo HTML sin estilos ni scripts, con todo lo plegado a la vista."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/visual/en/explorer-documents",
+      "type": "text/html",
+      "title": "Explorer · Working with documents (visual, en)",
+      "description": "Copia estática de la página real con estilos."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/en/explorer-documents",
+      "type": "text/html",
+      "title": "Explorer · Working with documents (solo texto, en)",
+      "description": "El mismo HTML sin estilos ni scripts, con todo lo plegado a la vista."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/visual/en/explorer-data",
+      "type": "text/html",
+      "title": "Explorer · Making sense of numbers and tables (visual, en)",
+      "description": "Copia estática de la página real con estilos."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/en/explorer-data",
+      "type": "text/html",
+      "title": "Explorer · Making sense of numbers and tables (solo texto, en)",
+      "description": "El mismo HTML sin estilos ni scripts, con todo lo plegado a la vista."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/visual/en/explorer-communication",
+      "type": "text/html",
+      "title": "Explorer · Writing, tone and translation (visual, en)",
+      "description": "Copia estática de la página real con estilos."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/en/explorer-communication",
+      "type": "text/html",
+      "title": "Explorer · Writing, tone and translation (solo texto, en)",
+      "description": "El mismo HTML sin estilos ni scripts, con todo lo plegado a la vista."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/visual/en/explorer-presentations",
+      "type": "text/html",
+      "title": "Explorer · Slides and presentations (visual, en)",
+      "description": "Copia estática de la página real con estilos."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/en/explorer-presentations",
+      "type": "text/html",
+      "title": "Explorer · Slides and presentations (solo texto, en)",
+      "description": "El mismo HTML sin estilos ni scripts, con todo lo plegado a la vista."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/visual/en/explorer-images",
+      "type": "text/html",
+      "title": "Explorer · Creating and editing images (visual, en)",
+      "description": "Copia estática de la página real con estilos."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/en/explorer-images",
+      "type": "text/html",
+      "title": "Explorer · Creating and editing images (solo texto, en)",
+      "description": "El mismo HTML sin estilos ni scripts, con todo lo plegado a la vista."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/visual/en/explorer-video",
+      "type": "text/html",
+      "title": "Explorer · Creating and editing video (visual, en)",
+      "description": "Copia estática de la página real con estilos."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/en/explorer-video",
+      "type": "text/html",
+      "title": "Explorer · Creating and editing video (solo texto, en)",
+      "description": "El mismo HTML sin estilos ni scripts, con todo lo plegado a la vista."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/visual/en/explorer-automation",
+      "type": "text/html",
+      "title": "Explorer · Automation between apps (visual, en)",
+      "description": "Copia estática de la página real con estilos."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/en/explorer-automation",
+      "type": "text/html",
+      "title": "Explorer · Automation between apps (solo texto, en)",
+      "description": "El mismo HTML sin estilos ni scripts, con todo lo plegado a la vista."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/visual/en/explorer-apps",
+      "type": "text/html",
+      "title": "Explorer · Building a small app by describing it (visual, en)",
+      "description": "Copia estática de la página real con estilos."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/en/explorer-apps",
+      "type": "text/html",
+      "title": "Explorer · Building a small app by describing it (solo texto, en)",
+      "description": "El mismo HTML sin estilos ni scripts, con todo lo plegado a la vista."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/visual/en/explorer-agents",
+      "type": "text/html",
+      "title": "Explorer · Assistants that carry out multi-step tasks (visual, en)",
+      "description": "Copia estática de la página real con estilos."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/en/explorer-agents",
+      "type": "text/html",
+      "title": "Explorer · Assistants that carry out multi-step tasks (solo texto, en)",
+      "description": "El mismo HTML sin estilos ni scripts, con todo lo plegado a la vista."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/visual/en/explorer-coding",
+      "type": "text/html",
+      "title": "Explorer · AI-assisted programming (visual, en)",
+      "description": "Copia estática de la página real con estilos."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/en/explorer-coding",
+      "type": "text/html",
+      "title": "Explorer · AI-assisted programming (solo texto, en)",
+      "description": "El mismo HTML sin estilos ni scripts, con todo lo plegado a la vista."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/visual/en/explorer-organization",
+      "type": "text/html",
+      "title": "Explorer · Personal organisation (visual, en)",
+      "description": "Copia estática de la página real con estilos."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/en/explorer-organization",
+      "type": "text/html",
+      "title": "Explorer · Personal organisation (solo texto, en)",
+      "description": "El mismo HTML sin estilos ni scripts, con todo lo plegado a la vista."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/visual/es/report-analista-challenge-answered",
+      "type": "text/html",
+      "title": "Informe gratis · persona analista · desafío respondido (visual, es)",
+      "description": "Copia estática de la página real con estilos."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/es/report-analista-challenge-answered",
+      "type": "text/html",
+      "title": "Informe gratis · persona analista · desafío respondido (solo texto, es)",
+      "description": "El mismo HTML sin estilos ni scripts, con todo lo plegado a la vista."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/visual/es/report-conector-challenge-answered",
+      "type": "text/html",
+      "title": "Informe gratis · persona conector · desafío respondido (visual, es)",
+      "description": "Copia estática de la página real con estilos."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/es/report-conector-challenge-answered",
+      "type": "text/html",
+      "title": "Informe gratis · persona conector · desafío respondido (solo texto, es)",
+      "description": "El mismo HTML sin estilos ni scripts, con todo lo plegado a la vista."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/visual/es/report-mezcla-challenge-answered",
+      "type": "text/html",
+      "title": "Informe gratis · persona mezcla · desafío respondido (visual, es)",
+      "description": "Copia estática de la página real con estilos."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/es/report-mezcla-challenge-answered",
+      "type": "text/html",
+      "title": "Informe gratis · persona mezcla · desafío respondido (solo texto, es)",
+      "description": "El mismo HTML sin estilos ni scripts, con todo lo plegado a la vista."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/visual/en/report-analista-challenge-answered",
+      "type": "text/html",
+      "title": "Free report · persona analista · challenge answered (visual, en)",
+      "description": "Copia estática de la página real con estilos."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/en/report-analista-challenge-answered",
+      "type": "text/html",
+      "title": "Free report · persona analista · challenge answered (solo texto, en)",
+      "description": "El mismo HTML sin estilos ni scripts, con todo lo plegado a la vista."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/visual/en/report-conector-challenge-answered",
+      "type": "text/html",
+      "title": "Free report · persona conector · challenge answered (visual, en)",
+      "description": "Copia estática de la página real con estilos."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/en/report-conector-challenge-answered",
+      "type": "text/html",
+      "title": "Free report · persona conector · challenge answered (solo texto, en)",
+      "description": "El mismo HTML sin estilos ni scripts, con todo lo plegado a la vista."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/visual/en/report-mezcla-challenge-answered",
+      "type": "text/html",
+      "title": "Free report · persona mezcla · challenge answered (visual, en)",
+      "description": "Copia estática de la página real con estilos."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/en/report-mezcla-challenge-answered",
+      "type": "text/html",
+      "title": "Free report · persona mezcla · challenge answered (solo texto, en)",
+      "description": "El mismo HTML sin estilos ni scripts, con todo lo plegado a la vista."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/visual/es/occupation-picker",
+      "type": "text/html",
+      "title": "Selector de ocupación (24 ocupaciones) (visual, es)",
+      "description": "Copia estática de la página real con estilos."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/es/occupation-picker",
+      "type": "text/html",
+      "title": "Selector de ocupación (24 ocupaciones) (solo texto, es)",
+      "description": "El mismo HTML sin estilos ni scripts, con todo lo plegado a la vista."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/visual/es/questionnaire",
+      "type": "text/html",
+      "title": "Cuestionario completo (ocupación de ejemplo: contabilidad) (visual, es)",
+      "description": "Copia estática de la página real con estilos."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/es/questionnaire",
+      "type": "text/html",
+      "title": "Cuestionario completo (ocupación de ejemplo: contabilidad) (solo texto, es)",
+      "description": "El mismo HTML sin estilos ni scripts, con todo lo plegado a la vista."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/visual/es/own-report",
+      "type": "text/html",
+      "title": "Informe propio de una sesión (con la oferta, venta apagada) (visual, es)",
+      "description": "Copia estática de la página real con estilos."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/es/own-report",
+      "type": "text/html",
+      "title": "Informe propio de una sesión (con la oferta, venta apagada) (solo texto, es)",
+      "description": "El mismo HTML sin estilos ni scripts, con todo lo plegado a la vista."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/visual/es/offer",
+      "type": "text/html",
+      "title": "Oferta y vista previa del programa (checkout apagado) (visual, es)",
+      "description": "Copia estática de la página real con estilos."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/es/offer",
+      "type": "text/html",
+      "title": "Oferta y vista previa del programa (checkout apagado) (solo texto, es)",
+      "description": "El mismo HTML sin estilos ni scripts, con todo lo plegado a la vista."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/visual/es/dashboard",
+      "type": "text/html",
+      "title": "Espacio personal (dashboard), antes de comprar (visual, es)",
+      "description": "Copia estática de la página real con estilos."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/es/dashboard",
+      "type": "text/html",
+      "title": "Espacio personal (dashboard), antes de comprar (solo texto, es)",
+      "description": "El mismo HTML sin estilos ni scripts, con todo lo plegado a la vista."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/visual/es/own-programme",
+      "type": "text/html",
+      "title": "Programa de una sesión con acceso (progreso, ajustes) (visual, es)",
+      "description": "Copia estática de la página real con estilos."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/es/own-programme",
+      "type": "text/html",
+      "title": "Programa de una sesión con acceso (progreso, ajustes) (solo texto, es)",
+      "description": "El mismo HTML sin estilos ni scripts, con todo lo plegado a la vista."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/visual/es/dashboard-with-programme",
+      "type": "text/html",
+      "title": "Espacio personal con el programa (progreso) (visual, es)",
+      "description": "Copia estática de la página real con estilos."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/es/dashboard-with-programme",
+      "type": "text/html",
+      "title": "Espacio personal con el programa (progreso) (solo texto, es)",
+      "description": "El mismo HTML sin estilos ni scripts, con todo lo plegado a la vista."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/visual/en/occupation-picker",
+      "type": "text/html",
+      "title": "Occupation picker (24 occupations) (visual, en)",
+      "description": "Copia estática de la página real con estilos."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/en/occupation-picker",
+      "type": "text/html",
+      "title": "Occupation picker (24 occupations) (solo texto, en)",
+      "description": "El mismo HTML sin estilos ni scripts, con todo lo plegado a la vista."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/visual/en/questionnaire",
+      "type": "text/html",
+      "title": "Full questionnaire (example occupation: accounting) (visual, en)",
+      "description": "Copia estática de la página real con estilos."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/en/questionnaire",
+      "type": "text/html",
+      "title": "Full questionnaire (example occupation: accounting) (solo texto, en)",
+      "description": "El mismo HTML sin estilos ni scripts, con todo lo plegado a la vista."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/visual/en/own-report",
+      "type": "text/html",
+      "title": "A session’s own report (with the offer, sales off) (visual, en)",
+      "description": "Copia estática de la página real con estilos."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/en/own-report",
+      "type": "text/html",
+      "title": "A session’s own report (with the offer, sales off) (solo texto, en)",
+      "description": "El mismo HTML sin estilos ni scripts, con todo lo plegado a la vista."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/visual/en/offer",
+      "type": "text/html",
+      "title": "Offer and programme preview (checkout off) (visual, en)",
+      "description": "Copia estática de la página real con estilos."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/en/offer",
+      "type": "text/html",
+      "title": "Offer and programme preview (checkout off) (solo texto, en)",
+      "description": "El mismo HTML sin estilos ni scripts, con todo lo plegado a la vista."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/visual/en/dashboard",
+      "type": "text/html",
+      "title": "Personal space (dashboard), before buying (visual, en)",
+      "description": "Copia estática de la página real con estilos."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/en/dashboard",
+      "type": "text/html",
+      "title": "Personal space (dashboard), before buying (solo texto, en)",
+      "description": "El mismo HTML sin estilos ni scripts, con todo lo plegado a la vista."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/visual/en/own-programme",
+      "type": "text/html",
+      "title": "A session’s programme with access (progress, settings) (visual, en)",
+      "description": "Copia estática de la página real con estilos."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/en/own-programme",
+      "type": "text/html",
+      "title": "A session’s programme with access (progress, settings) (solo texto, en)",
+      "description": "El mismo HTML sin estilos ni scripts, con todo lo plegado a la vista."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/visual/en/dashboard-with-programme",
+      "type": "text/html",
+      "title": "Personal space with the programme (progress) (visual, en)",
+      "description": "Copia estática de la página real con estilos."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/en/dashboard-with-programme",
+      "type": "text/html",
+      "title": "Personal space with the programme (progress) (solo texto, en)",
+      "description": "El mismo HTML sin estilos ni scripts, con todo lo plegado a la vista."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/audit/master-limitaciones-recorrido-cuestionario",
+      "type": "text/html",
+      "title": "Documento maestro · Limitaciones, recorrido y cuestionario completo",
+      "description": "Parte del documento maestro, en una página más corta."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/audit/master-perfiles",
+      "type": "text/html",
+      "title": "Documento maestro · Perfiles: definición, matriz y reglas",
+      "description": "Parte del documento maestro, en una página más corta."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/audit/master-personas",
+      "type": "text/html",
+      "title": "Documento maestro · Las cuatro personas ficticias: respuestas y resultados",
+      "description": "Parte del documento maestro, en una página más corta."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/audit/master-explorador",
+      "type": "text/html",
+      "title": "Documento maestro · Explorador de posibilidades: capacidades, herramientas, precios y fuentes",
+      "description": "Parte del documento maestro, en una página más corta."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/audit/master-ejercicios-documentacion-pruebas",
+      "type": "text/html",
+      "title": "Documento maestro · Ejercicios, documentación, resultados de pruebas y todas las páginas",
+      "description": "Parte del documento maestro, en una página más corta."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/es/programme-analista--summary",
+      "type": "text/html",
+      "title": "Programa premium completo · persona analista · Resumen, perfil, lectura y herramientas (solo texto, es)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/es/programme-analista--month",
+      "type": "text/html",
+      "title": "Programa premium completo · persona analista · Plan de 4 semanas (solo texto, es)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/es/programme-analista--cards",
+      "type": "text/html",
+      "title": "Programa premium completo · persona analista · Tarjetas de transformación de tareas (solo texto, es)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/es/programme-analista--compare",
+      "type": "text/html",
+      "title": "Programa premium completo · persona analista · Comparador de tareas (solo texto, es)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/es/programme-analista--library",
+      "type": "text/html",
+      "title": "Programa premium completo · persona analista · Biblioteca de ejercicios (Practice Studio y Encuentra el error) (solo texto, es)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/es/programme-analista--foundations",
+      "type": "text/html",
+      "title": "Programa premium completo · persona analista · Fundamentos y constructor de instrucciones (solo texto, es)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/es/programme-analista--kits",
+      "type": "text/html",
+      "title": "Programa premium completo · persona analista · Kits reutilizables (solo texto, es)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/es/programme-analista--evidence",
+      "type": "text/html",
+      "title": "Programa premium completo · persona analista · Qué dice la evidencia (solo texto, es)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/es/programme-analista--route",
+      "type": "text/html",
+      "title": "Programa premium completo · persona analista · Ruta de 90 días (solo texto, es)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/es/programme-analista--safety",
+      "type": "text/html",
+      "title": "Programa premium completo · persona analista · Cuidados y límites (solo texto, es)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/es/programme-analista--sources",
+      "type": "text/html",
+      "title": "Programa premium completo · persona analista · Fuentes y método (solo texto, es)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/es/programme-conector--summary",
+      "type": "text/html",
+      "title": "Programa premium completo · persona conector · Resumen, perfil, lectura y herramientas (solo texto, es)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/es/programme-conector--month",
+      "type": "text/html",
+      "title": "Programa premium completo · persona conector · Plan de 4 semanas (solo texto, es)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/es/programme-conector--cards",
+      "type": "text/html",
+      "title": "Programa premium completo · persona conector · Tarjetas de transformación de tareas (solo texto, es)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/es/programme-conector--compare",
+      "type": "text/html",
+      "title": "Programa premium completo · persona conector · Comparador de tareas (solo texto, es)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/es/programme-conector--library",
+      "type": "text/html",
+      "title": "Programa premium completo · persona conector · Biblioteca de ejercicios (Practice Studio y Encuentra el error) (solo texto, es)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/es/programme-conector--foundations",
+      "type": "text/html",
+      "title": "Programa premium completo · persona conector · Fundamentos y constructor de instrucciones (solo texto, es)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/es/programme-conector--kits",
+      "type": "text/html",
+      "title": "Programa premium completo · persona conector · Kits reutilizables (solo texto, es)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/es/programme-conector--evidence",
+      "type": "text/html",
+      "title": "Programa premium completo · persona conector · Qué dice la evidencia (solo texto, es)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/es/programme-conector--route",
+      "type": "text/html",
+      "title": "Programa premium completo · persona conector · Ruta de 90 días (solo texto, es)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/es/programme-conector--safety",
+      "type": "text/html",
+      "title": "Programa premium completo · persona conector · Cuidados y límites (solo texto, es)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/es/programme-conector--sources",
+      "type": "text/html",
+      "title": "Programa premium completo · persona conector · Fuentes y método (solo texto, es)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/es/programme-mezcla--summary",
+      "type": "text/html",
+      "title": "Programa premium completo · persona mezcla · Resumen, perfil, lectura y herramientas (solo texto, es)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/es/programme-mezcla--month",
+      "type": "text/html",
+      "title": "Programa premium completo · persona mezcla · Plan de 4 semanas (solo texto, es)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/es/programme-mezcla--cards",
+      "type": "text/html",
+      "title": "Programa premium completo · persona mezcla · Tarjetas de transformación de tareas (solo texto, es)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/es/programme-mezcla--compare",
+      "type": "text/html",
+      "title": "Programa premium completo · persona mezcla · Comparador de tareas (solo texto, es)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/es/programme-mezcla--library",
+      "type": "text/html",
+      "title": "Programa premium completo · persona mezcla · Biblioteca de ejercicios (Practice Studio y Encuentra el error) (solo texto, es)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/es/programme-mezcla--foundations",
+      "type": "text/html",
+      "title": "Programa premium completo · persona mezcla · Fundamentos y constructor de instrucciones (solo texto, es)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/es/programme-mezcla--kits",
+      "type": "text/html",
+      "title": "Programa premium completo · persona mezcla · Kits reutilizables (solo texto, es)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/es/programme-mezcla--evidence",
+      "type": "text/html",
+      "title": "Programa premium completo · persona mezcla · Qué dice la evidencia (solo texto, es)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/es/programme-mezcla--route",
+      "type": "text/html",
+      "title": "Programa premium completo · persona mezcla · Ruta de 90 días (solo texto, es)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/es/programme-mezcla--safety",
+      "type": "text/html",
+      "title": "Programa premium completo · persona mezcla · Cuidados y límites (solo texto, es)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/es/programme-mezcla--sources",
+      "type": "text/html",
+      "title": "Programa premium completo · persona mezcla · Fuentes y método (solo texto, es)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/en/programme-analista--summary",
+      "type": "text/html",
+      "title": "Full premium programme · persona analista · Summary, profile, reading and tools (solo texto, en)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/en/programme-analista--month",
+      "type": "text/html",
+      "title": "Full premium programme · persona analista · 4-week plan (solo texto, en)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/en/programme-analista--cards",
+      "type": "text/html",
+      "title": "Full premium programme · persona analista · Work transformation cards (solo texto, en)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/en/programme-analista--compare",
+      "type": "text/html",
+      "title": "Full premium programme · persona analista · Task comparison (solo texto, en)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/en/programme-analista--library",
+      "type": "text/html",
+      "title": "Full premium programme · persona analista · Exercise library (Practice Studio and Find the AI mistake) (solo texto, en)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/en/programme-analista--foundations",
+      "type": "text/html",
+      "title": "Full premium programme · persona analista · Foundations and instruction builder (solo texto, en)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/en/programme-analista--kits",
+      "type": "text/html",
+      "title": "Full premium programme · persona analista · Reusable kits (solo texto, en)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/en/programme-analista--evidence",
+      "type": "text/html",
+      "title": "Full premium programme · persona analista · What the evidence says (solo texto, en)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/en/programme-analista--route",
+      "type": "text/html",
+      "title": "Full premium programme · persona analista · 90-day route (solo texto, en)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/en/programme-analista--safety",
+      "type": "text/html",
+      "title": "Full premium programme · persona analista · Care and limits (solo texto, en)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/en/programme-analista--sources",
+      "type": "text/html",
+      "title": "Full premium programme · persona analista · Sources and method (solo texto, en)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/en/programme-conector--summary",
+      "type": "text/html",
+      "title": "Full premium programme · persona conector · Summary, profile, reading and tools (solo texto, en)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/en/programme-conector--month",
+      "type": "text/html",
+      "title": "Full premium programme · persona conector · 4-week plan (solo texto, en)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/en/programme-conector--cards",
+      "type": "text/html",
+      "title": "Full premium programme · persona conector · Work transformation cards (solo texto, en)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/en/programme-conector--compare",
+      "type": "text/html",
+      "title": "Full premium programme · persona conector · Task comparison (solo texto, en)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/en/programme-conector--library",
+      "type": "text/html",
+      "title": "Full premium programme · persona conector · Exercise library (Practice Studio and Find the AI mistake) (solo texto, en)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/en/programme-conector--foundations",
+      "type": "text/html",
+      "title": "Full premium programme · persona conector · Foundations and instruction builder (solo texto, en)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/en/programme-conector--kits",
+      "type": "text/html",
+      "title": "Full premium programme · persona conector · Reusable kits (solo texto, en)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/en/programme-conector--evidence",
+      "type": "text/html",
+      "title": "Full premium programme · persona conector · What the evidence says (solo texto, en)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/en/programme-conector--route",
+      "type": "text/html",
+      "title": "Full premium programme · persona conector · 90-day route (solo texto, en)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/en/programme-conector--safety",
+      "type": "text/html",
+      "title": "Full premium programme · persona conector · Care and limits (solo texto, en)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/en/programme-conector--sources",
+      "type": "text/html",
+      "title": "Full premium programme · persona conector · Sources and method (solo texto, en)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/en/programme-mezcla--summary",
+      "type": "text/html",
+      "title": "Full premium programme · persona mezcla · Summary, profile, reading and tools (solo texto, en)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/en/programme-mezcla--month",
+      "type": "text/html",
+      "title": "Full premium programme · persona mezcla · 4-week plan (solo texto, en)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/en/programme-mezcla--cards",
+      "type": "text/html",
+      "title": "Full premium programme · persona mezcla · Work transformation cards (solo texto, en)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/en/programme-mezcla--compare",
+      "type": "text/html",
+      "title": "Full premium programme · persona mezcla · Task comparison (solo texto, en)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/en/programme-mezcla--library",
+      "type": "text/html",
+      "title": "Full premium programme · persona mezcla · Exercise library (Practice Studio and Find the AI mistake) (solo texto, en)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/en/programme-mezcla--foundations",
+      "type": "text/html",
+      "title": "Full premium programme · persona mezcla · Foundations and instruction builder (solo texto, en)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/en/programme-mezcla--kits",
+      "type": "text/html",
+      "title": "Full premium programme · persona mezcla · Reusable kits (solo texto, en)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/en/programme-mezcla--evidence",
+      "type": "text/html",
+      "title": "Full premium programme · persona mezcla · What the evidence says (solo texto, en)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/en/programme-mezcla--route",
+      "type": "text/html",
+      "title": "Full premium programme · persona mezcla · 90-day route (solo texto, en)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/en/programme-mezcla--safety",
+      "type": "text/html",
+      "title": "Full premium programme · persona mezcla · Care and limits (solo texto, en)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/en/programme-mezcla--sources",
+      "type": "text/html",
+      "title": "Full premium programme · persona mezcla · Sources and method (solo texto, en)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/es/own-programme--summary",
+      "type": "text/html",
+      "title": "Programa de una sesión con acceso (progreso, ajustes) · Resumen, perfil, lectura y herramientas (solo texto, es)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/es/own-programme--month",
+      "type": "text/html",
+      "title": "Programa de una sesión con acceso (progreso, ajustes) · Plan de 4 semanas (solo texto, es)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/es/own-programme--cards",
+      "type": "text/html",
+      "title": "Programa de una sesión con acceso (progreso, ajustes) · Tarjetas de transformación de tareas (solo texto, es)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/es/own-programme--compare",
+      "type": "text/html",
+      "title": "Programa de una sesión con acceso (progreso, ajustes) · Comparador de tareas (solo texto, es)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/es/own-programme--library",
+      "type": "text/html",
+      "title": "Programa de una sesión con acceso (progreso, ajustes) · Biblioteca de ejercicios (Practice Studio y Encuentra el error) (solo texto, es)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/es/own-programme--foundations",
+      "type": "text/html",
+      "title": "Programa de una sesión con acceso (progreso, ajustes) · Fundamentos y constructor de instrucciones (solo texto, es)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/es/own-programme--kits",
+      "type": "text/html",
+      "title": "Programa de una sesión con acceso (progreso, ajustes) · Kits reutilizables (solo texto, es)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/es/own-programme--evidence",
+      "type": "text/html",
+      "title": "Programa de una sesión con acceso (progreso, ajustes) · Qué dice la evidencia (solo texto, es)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/es/own-programme--route",
+      "type": "text/html",
+      "title": "Programa de una sesión con acceso (progreso, ajustes) · Ruta de 90 días (solo texto, es)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/es/own-programme--safety",
+      "type": "text/html",
+      "title": "Programa de una sesión con acceso (progreso, ajustes) · Cuidados y límites (solo texto, es)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/es/own-programme--sources",
+      "type": "text/html",
+      "title": "Programa de una sesión con acceso (progreso, ajustes) · Fuentes y método (solo texto, es)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/en/own-programme--summary",
+      "type": "text/html",
+      "title": "A session’s programme with access (progress, settings) · Summary, profile, reading and tools (solo texto, en)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/en/own-programme--month",
+      "type": "text/html",
+      "title": "A session’s programme with access (progress, settings) · 4-week plan (solo texto, en)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/en/own-programme--cards",
+      "type": "text/html",
+      "title": "A session’s programme with access (progress, settings) · Work transformation cards (solo texto, en)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/en/own-programme--compare",
+      "type": "text/html",
+      "title": "A session’s programme with access (progress, settings) · Task comparison (solo texto, en)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/en/own-programme--library",
+      "type": "text/html",
+      "title": "A session’s programme with access (progress, settings) · Exercise library (Practice Studio and Find the AI mistake) (solo texto, en)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/en/own-programme--foundations",
+      "type": "text/html",
+      "title": "A session’s programme with access (progress, settings) · Foundations and instruction builder (solo texto, en)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/en/own-programme--kits",
+      "type": "text/html",
+      "title": "A session’s programme with access (progress, settings) · Reusable kits (solo texto, en)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/en/own-programme--evidence",
+      "type": "text/html",
+      "title": "A session’s programme with access (progress, settings) · What the evidence says (solo texto, en)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/en/own-programme--route",
+      "type": "text/html",
+      "title": "A session’s programme with access (progress, settings) · 90-day route (solo texto, en)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/en/own-programme--safety",
+      "type": "text/html",
+      "title": "A session’s programme with access (progress, settings) · Care and limits (solo texto, en)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/text/en/own-programme--sources",
+      "type": "text/html",
+      "title": "A session’s programme with access (progress, settings) · Sources and method (solo texto, en)",
+      "description": "Una sección del programa en su propia página."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/docs/EVOLUTION",
+      "type": "text/html",
+      "title": "EVOLUTION.md",
+      "description": "Estado de la plataforma, arquitectura comercial y limitaciones"
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/docs/EVOLUTION.md",
+      "type": "text/markdown",
+      "title": "EVOLUTION.md (Markdown)",
+      "description": "Estado de la plataforma, arquitectura comercial y limitaciones"
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/docs/PROFILES_METHODOLOGY",
+      "type": "text/html",
+      "title": "PROFILES_METHODOLOGY.md",
+      "description": "Metodología de los perfiles: instrumento, matriz, reglas, sesgos y simulación"
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/docs/PROFILES_METHODOLOGY.md",
+      "type": "text/markdown",
+      "title": "PROFILES_METHODOLOGY.md (Markdown)",
+      "description": "Metodología de los perfiles: instrumento, matriz, reglas, sesgos y simulación"
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/docs/AI_READINESS_METHODOLOGY",
+      "type": "text/html",
+      "title": "AI_READINESS_METHODOLOGY.md",
+      "description": "Metodología del motor de evaluación y del plan"
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/docs/AI_READINESS_METHODOLOGY.md",
+      "type": "text/markdown",
+      "title": "AI_READINESS_METHODOLOGY.md (Markdown)",
+      "description": "Metodología del motor de evaluación y del plan"
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/docs/AUDIT_PORTAL",
+      "type": "text/html",
+      "title": "AUDIT_PORTAL.md",
+      "description": "Este portal: diagnóstico del acceso, qué publica, cómo se regenera y cómo se apaga"
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/docs/AUDIT_PORTAL.md",
+      "type": "text/markdown",
+      "title": "AUDIT_PORTAL.md (Markdown)",
+      "description": "Este portal: diagnóstico del acceso, qué publica, cómo se regenera y cómo se apaga"
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/docs/LIVING_INTELLIGENCE",
+      "type": "text/html",
+      "title": "LIVING_INTELLIGENCE.md",
+      "description": "Capa de interacción, informe personal y «Tu lectura»"
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/docs/LIVING_INTELLIGENCE.md",
+      "type": "text/markdown",
+      "title": "LIVING_INTELLIGENCE.md (Markdown)",
+      "description": "Capa de interacción, informe personal y «Tu lectura»"
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/docs/EXPERIENCE_SYSTEM",
+      "type": "text/html",
+      "title": "EXPERIENCE_SYSTEM.md",
+      "description": "Arquitectura de la experiencia y de las vistas"
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/docs/EXPERIENCE_SYSTEM.md",
+      "type": "text/markdown",
+      "title": "EXPERIENCE_SYSTEM.md (Markdown)",
+      "description": "Arquitectura de la experiencia y de las vistas"
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/docs/INTERACTION_LIBRARY",
+      "type": "text/html",
+      "title": "INTERACTION_LIBRARY.md",
+      "description": "Biblioteca de interacciones"
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/docs/INTERACTION_LIBRARY.md",
+      "type": "text/markdown",
+      "title": "INTERACTION_LIBRARY.md (Markdown)",
+      "description": "Biblioteca de interacciones"
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/docs/FUTURE_FIELD",
+      "type": "text/html",
+      "title": "FUTURE_FIELD.md",
+      "description": "El mapa tareas ↔ habilidades"
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/docs/FUTURE_FIELD.md",
+      "type": "text/markdown",
+      "title": "FUTURE_FIELD.md (Markdown)",
+      "description": "El mapa tareas ↔ habilidades"
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/docs/MOTION_SYSTEM",
+      "type": "text/html",
+      "title": "MOTION_SYSTEM.md",
+      "description": "Sistema de movimiento"
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/docs/MOTION_SYSTEM.md",
+      "type": "text/markdown",
+      "title": "MOTION_SYSTEM.md (Markdown)",
+      "description": "Sistema de movimiento"
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/docs/DESIGN_TOKENS",
+      "type": "text/html",
+      "title": "DESIGN_TOKENS.md",
+      "description": "Tokens de diseño"
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/docs/DESIGN_TOKENS.md",
+      "type": "text/markdown",
+      "title": "DESIGN_TOKENS.md (Markdown)",
+      "description": "Tokens de diseño"
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/docs/PERFORMANCE_BUDGET",
+      "type": "text/html",
+      "title": "PERFORMANCE_BUDGET.md",
+      "description": "Presupuesto y mediciones de rendimiento"
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/docs/PERFORMANCE_BUDGET.md",
+      "type": "text/markdown",
+      "title": "PERFORMANCE_BUDGET.md (Markdown)",
+      "description": "Presupuesto y mediciones de rendimiento"
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/docs/ACCESSIBILITY_REPORT",
+      "type": "text/html",
+      "title": "ACCESSIBILITY_REPORT.md",
+      "description": "Informe de accesibilidad"
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/docs/ACCESSIBILITY_REPORT.md",
+      "type": "text/markdown",
+      "title": "ACCESSIBILITY_REPORT.md (Markdown)",
+      "description": "Informe de accesibilidad"
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/docs/VISUAL_QA",
+      "type": "text/html",
+      "title": "VISUAL_QA.md",
+      "description": "QA visual y funcional: qué se ejecutó y qué no"
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/docs/VISUAL_QA.md",
+      "type": "text/markdown",
+      "title": "VISUAL_QA.md (Markdown)",
+      "description": "QA visual y funcional: qué se ejecutó y qué no"
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/docs/BEFORE_AFTER",
+      "type": "text/html",
+      "title": "BEFORE_AFTER.md",
+      "description": "Antes y después, y autoevaluación por pilares"
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/docs/BEFORE_AFTER.md",
+      "type": "text/markdown",
+      "title": "BEFORE_AFTER.md (Markdown)",
+      "description": "Antes y después, y autoevaluación por pilares"
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/docs/IMPLEMENTATION_LOG",
+      "type": "text/html",
+      "title": "IMPLEMENTATION_LOG.md",
+      "description": "Registro de implementación"
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/docs/IMPLEMENTATION_LOG.md",
+      "type": "text/markdown",
+      "title": "IMPLEMENTATION_LOG.md (Markdown)",
+      "description": "Registro de implementación"
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/docs/PRODUCT_EXCELLENCE_5",
+      "type": "text/html",
+      "title": "PRODUCT_EXCELLENCE_5.md",
+      "description": "Auditoría con tres perfiles y contenido de práctica"
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/docs/PRODUCT_EXCELLENCE_5.md",
+      "type": "text/markdown",
+      "title": "PRODUCT_EXCELLENCE_5.md (Markdown)",
+      "description": "Auditoría con tres perfiles y contenido de práctica"
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/docs/CONVERSION",
+      "type": "text/html",
+      "title": "CONVERSION.md",
+      "description": "Embudo comercial"
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/docs/CONVERSION.md",
+      "type": "text/markdown",
+      "title": "CONVERSION.md (Markdown)",
+      "description": "Embudo comercial"
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/docs/EVENTS",
+      "type": "text/html",
+      "title": "EVENTS.md",
+      "description": "Analítica: diccionario de eventos"
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/docs/EVENTS.md",
+      "type": "text/markdown",
+      "title": "EVENTS.md (Markdown)",
+      "description": "Analítica: diccionario de eventos"
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/docs/SECURITY",
+      "type": "text/html",
+      "title": "SECURITY.md",
+      "description": "Seguridad"
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/docs/SECURITY.md",
+      "type": "text/markdown",
+      "title": "SECURITY.md (Markdown)",
+      "description": "Seguridad"
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/docs/INTERNATIONALIZATION",
+      "type": "text/html",
+      "title": "INTERNATIONALIZATION.md",
+      "description": "Internacionalización"
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/docs/INTERNATIONALIZATION.md",
+      "type": "text/markdown",
+      "title": "INTERNATIONALIZATION.md (Markdown)",
+      "description": "Internacionalización"
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/docs/labor-ai-statistics-2026-12-02",
+      "type": "text/html",
+      "title": "research/labor-ai-statistics-2026-12-02.md",
+      "description": "Investigación: estadísticas laborales verificadas"
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/docs/labor-ai-statistics-2026-12-02.md",
+      "type": "text/markdown",
+      "title": "research/labor-ai-statistics-2026-12-02.md (Markdown)",
+      "description": "Investigación: estadísticas laborales verificadas"
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/docs/checkout-providers-2026-12-02",
+      "type": "text/html",
+      "title": "research/checkout-providers-2026-12-02.md",
+      "description": "Investigación: proveedores de pago"
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/docs/checkout-providers-2026-12-02.md",
+      "type": "text/markdown",
+      "title": "research/checkout-providers-2026-12-02.md (Markdown)",
+      "description": "Investigación: proveedores de pago"
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/docs/competitive-2026-12-01",
+      "type": "text/html",
+      "title": "research/competitive-2026-12-01.md",
+      "description": "Investigación: alternativas gratuitas"
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/docs/competitive-2026-12-01.md",
+      "type": "text/markdown",
+      "title": "research/competitive-2026-12-01.md (Markdown)",
+      "description": "Investigación: alternativas gratuitas"
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/data/instrument.json",
+      "type": "application/json",
+      "title": "Cuestionario completo (instrumento air-3)",
+      "description": "Todas las preguntas, opciones, escalas, textos de ayuda y reglas de omisión adaptativa, en español e inglés. Las preguntas de tareas se generan por ocupación (ver exercises/)."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/data/profiles.json",
+      "type": "application/json",
+      "title": "Perfiles: definición, matriz de ponderación y reglas",
+      "description": "Los ocho perfiles con sus textos, qué respuesta de cada situación suma a qué perfil (1 punto cada una) y las reglas del motor."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/data/possibilities.json",
+      "type": "application/json",
+      "title": "Explorador de posibilidades: 15 capacidades y sus herramientas",
+      "description": "Catálogo versionado con explicación, demostración, caso, herramientas (plan gratis, plan pago, requisitos, página oficial consultada, verificado sí/no), límites, privacidad, primera actividad y perfiles asociados."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/data/samples/analista.es.json",
+      "type": "application/json",
+      "title": "Persona de ejemplo «analista» (es): respuestas y resultados",
+      "description": "Una contadora que ya usa IA todos los días. Respuestas inventadas (con la pregunta y la opción elegida), informe gratis calculado (public) y programa completo calculado (premium)."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/data/samples/analista.en.json",
+      "type": "application/json",
+      "title": "Persona de ejemplo «analista» (en): respuestas y resultados",
+      "description": "An accountant who already uses AI every day. Respuestas inventadas (con la pregunta y la opción elegida), informe gratis calculado (public) y programa completo calculado (premium)."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/data/samples/conector.es.json",
+      "type": "application/json",
+      "title": "Persona de ejemplo «conector» (es): respuestas y resultados",
+      "description": "Una enfermera que nunca usó IA, desde el celular. Respuestas inventadas (con la pregunta y la opción elegida), informe gratis calculado (public) y programa completo calculado (premium)."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/data/samples/conector.en.json",
+      "type": "application/json",
+      "title": "Persona de ejemplo «conector» (en): respuestas y resultados",
+      "description": "A nurse who has never used AI, on her phone. Respuestas inventadas (con la pregunta y la opción elegida), informe gratis calculado (public) y programa completo calculado (premium)."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/data/samples/mezcla.es.json",
+      "type": "application/json",
+      "title": "Persona de ejemplo «mezcla» (es): respuestas y resultados",
+      "description": "Alguien entre trabajos que quiere cambiar de rol (dos perfiles, empatados). Respuestas inventadas (con la pregunta y la opción elegida), informe gratis calculado (public) y programa completo calculado (premium)."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/data/samples/mezcla.en.json",
+      "type": "application/json",
+      "title": "Persona de ejemplo «mezcla» (en): respuestas y resultados",
+      "description": "Someone between jobs who wants to change role (two profiles, level). Respuestas inventadas (con la pregunta y la opción elegida), informe gratis calculado (public) y programa completo calculado (premium)."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/data/samples/general.es.json",
+      "type": "application/json",
+      "title": "Persona de ejemplo «general» (es): respuestas y resultados",
+      "description": "Alguien cuyo trabajo todavía no está en el catálogo (resultado general). Respuestas inventadas (con la pregunta y la opción elegida), informe gratis calculado (public) y programa completo calculado (premium)."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/data/samples/general.en.json",
+      "type": "application/json",
+      "title": "Persona de ejemplo «general» (en): respuestas y resultados",
+      "description": "Someone whose job is not in the catalogue yet (general result). Respuestas inventadas (con la pregunta y la opción elegida), informe gratis calculado (public) y programa completo calculado (premium)."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/data/exercises/accountant.json",
+      "type": "application/json",
+      "title": "Banco de ejercicios: Contador/a o auditor/a",
+      "description": "Ficha de la ocupación (estado: draft), sus 8 tareas de O*NET y 8 ejercicios completos: material inventado, instrucción, ejemplo resuelto, criterios, y «Encuentra el error de la IA» con las tres opciones, la correcta (campo correct, índice 0–2), la explicación y la evidencia."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/data/exercises/administrative-assistant.json",
+      "type": "application/json",
+      "title": "Banco de ejercicios: Asistente administrativo/a (secretario/a)",
+      "description": "Ficha de la ocupación (estado: draft), sus 8 tareas de O*NET y 5 ejercicios completos: material inventado, instrucción, ejemplo resuelto, criterios, y «Encuentra el error de la IA» con las tres opciones, la correcta (campo correct, índice 0–2), la explicación y la evidencia."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/data/exercises/bookkeeping-clerk.json",
+      "type": "application/json",
+      "title": "Banco de ejercicios: Auxiliar contable",
+      "description": "Ficha de la ocupación (estado: draft), sus 8 tareas de O*NET y 7 ejercicios completos: material inventado, instrucción, ejemplo resuelto, criterios, y «Encuentra el error de la IA» con las tres opciones, la correcta (campo correct, índice 0–2), la explicación y la evidencia."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/data/exercises/claims-adjuster.json",
+      "type": "application/json",
+      "title": "Banco de ejercicios: Liquidador/a o tramitador/a de siniestros de seguros",
+      "description": "Ficha de la ocupación (estado: draft), sus 8 tareas de O*NET y 6 ejercicios completos: material inventado, instrucción, ejemplo resuelto, criterios, y «Encuentra el error de la IA» con las tres opciones, la correcta (campo correct, índice 0–2), la explicación y la evidencia."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/data/exercises/customer-service-rep.json",
+      "type": "application/json",
+      "title": "Banco de ejercicios: Representante de atención al cliente",
+      "description": "Ficha de la ocupación (estado: draft), sus 7 tareas de O*NET y 6 ejercicios completos: material inventado, instrucción, ejemplo resuelto, criterios, y «Encuentra el error de la IA» con las tres opciones, la correcta (campo correct, índice 0–2), la explicación y la evidencia."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/data/exercises/executive-assistant.json",
+      "type": "application/json",
+      "title": "Banco de ejercicios: Asistente ejecutivo/a (asistente de dirección)",
+      "description": "Ficha de la ocupación (estado: draft), sus 8 tareas de O*NET y 6 ejercicios completos: material inventado, instrucción, ejemplo resuelto, criterios, y «Encuentra el error de la IA» con las tres opciones, la correcta (campo correct, índice 0–2), la explicación y la evidencia."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/data/exercises/graphic-designer.json",
+      "type": "application/json",
+      "title": "Banco de ejercicios: Diseñador/a gráfico/a",
+      "description": "Ficha de la ocupación (estado: draft), sus 8 tareas de O*NET y 7 ejercicios completos: material inventado, instrucción, ejemplo resuelto, criterios, y «Encuentra el error de la IA» con las tres opciones, la correcta (campo correct, índice 0–2), la explicación y la evidencia."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/data/exercises/hr-specialist.json",
+      "type": "application/json",
+      "title": "Banco de ejercicios: Especialista en recursos humanos",
+      "description": "Ficha de la ocupación (estado: draft), sus 8 tareas de O*NET y 7 ejercicios completos: material inventado, instrucción, ejemplo resuelto, criterios, y «Encuentra el error de la IA» con las tres opciones, la correcta (campo correct, índice 0–2), la explicación y la evidencia."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/data/exercises/it-support.json",
+      "type": "application/json",
+      "title": "Banco de ejercicios: Técnico/a de soporte informático (mesa de ayuda)",
+      "description": "Ficha de la ocupación (estado: draft), sus 8 tareas de O*NET y 6 ejercicios completos: material inventado, instrucción, ejemplo resuelto, criterios, y «Encuentra el error de la IA» con las tres opciones, la correcta (campo correct, índice 0–2), la explicación y la evidencia."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/data/exercises/logistician.json",
+      "type": "application/json",
+      "title": "Banco de ejercicios: Especialista en logística (analista o coordinador/a)",
+      "description": "Ficha de la ocupación (estado: draft), sus 8 tareas de O*NET y 7 ejercicios completos: material inventado, instrucción, ejemplo resuelto, criterios, y «Encuentra el error de la IA» con las tres opciones, la correcta (campo correct, índice 0–2), la explicación y la evidencia."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/data/exercises/maintenance-worker.json",
+      "type": "application/json",
+      "title": "Banco de ejercicios: Técnico/a de mantenimiento general",
+      "description": "Ficha de la ocupación (estado: draft), sus 8 tareas de O*NET y 3 ejercicios completos: material inventado, instrucción, ejemplo resuelto, criterios, y «Encuentra el error de la IA» con las tres opciones, la correcta (campo correct, índice 0–2), la explicación y la evidencia."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/data/exercises/marketing-specialist.json",
+      "type": "application/json",
+      "title": "Banco de ejercicios: Especialista en marketing (investigación de mercado)",
+      "description": "Ficha de la ocupación (estado: draft), sus 8 tareas de O*NET y 8 ejercicios completos: material inventado, instrucción, ejemplo resuelto, criterios, y «Encuentra el error de la IA» con las tres opciones, la correcta (campo correct, índice 0–2), la explicación y la evidencia."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/data/exercises/medical-secretary.json",
+      "type": "application/json",
+      "title": "Banco de ejercicios: Secretario/a médico/a (recepción y administración de consultorio)",
+      "description": "Ficha de la ocupación (estado: draft), sus 8 tareas de O*NET y 5 ejercicios completos: material inventado, instrucción, ejemplo resuelto, criterios, y «Encuentra el error de la IA» con las tres opciones, la correcta (campo correct, índice 0–2), la explicación y la evidencia."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/data/exercises/office-clerk.json",
+      "type": "application/json",
+      "title": "Banco de ejercicios: Auxiliar administrativo/a (tareas generales de oficina)",
+      "description": "Ficha de la ocupación (estado: draft), sus 8 tareas de O*NET y 6 ejercicios completos: material inventado, instrucción, ejemplo resuelto, criterios, y «Encuentra el error de la IA» con las tres opciones, la correcta (campo correct, índice 0–2), la explicación y la evidencia."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/data/exercises/office-supervisor.json",
+      "type": "application/json",
+      "title": "Banco de ejercicios: Supervisor/a de oficina (equipo administrativo)",
+      "description": "Ficha de la ocupación (estado: draft), sus 8 tareas de O*NET y 6 ejercicios completos: material inventado, instrucción, ejemplo resuelto, criterios, y «Encuentra el error de la IA» con las tres opciones, la correcta (campo correct, índice 0–2), la explicación y la evidencia."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/data/exercises/operations-manager.json",
+      "type": "application/json",
+      "title": "Banco de ejercicios: Gerente general y de operaciones",
+      "description": "Ficha de la ocupación (estado: draft), sus 8 tareas de O*NET y 6 ejercicios completos: material inventado, instrucción, ejemplo resuelto, criterios, y «Encuentra el error de la IA» con las tres opciones, la correcta (campo correct, índice 0–2), la explicación y la evidencia."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/data/exercises/paralegal.json",
+      "type": "application/json",
+      "title": "Banco de ejercicios: Asistente jurídico/a (paralegal)",
+      "description": "Ficha de la ocupación (estado: draft), sus 6 tareas de O*NET y 5 ejercicios completos: material inventado, instrucción, ejemplo resuelto, criterios, y «Encuentra el error de la IA» con las tres opciones, la correcta (campo correct, índice 0–2), la explicación y la evidencia."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/data/exercises/project-manager.json",
+      "type": "application/json",
+      "title": "Banco de ejercicios: Gestor/a de proyectos",
+      "description": "Ficha de la ocupación (estado: draft), sus 8 tareas de O*NET y 6 ejercicios completos: material inventado, instrucción, ejemplo resuelto, criterios, y «Encuentra el error de la IA» con las tres opciones, la correcta (campo correct, índice 0–2), la explicación y la evidencia."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/data/exercises/purchasing-agent.json",
+      "type": "application/json",
+      "title": "Banco de ejercicios: Comprador/a (agente de compras)",
+      "description": "Ficha de la ocupación (estado: draft), sus 8 tareas de O*NET y 7 ejercicios completos: material inventado, instrucción, ejemplo resuelto, criterios, y «Encuentra el error de la IA» con las tres opciones, la correcta (campo correct, índice 0–2), la explicación y la evidencia."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/data/exercises/real-estate-agent.json",
+      "type": "application/json",
+      "title": "Banco de ejercicios: Agente inmobiliario/a",
+      "description": "Ficha de la ocupación (estado: draft), sus 8 tareas de O*NET y 6 ejercicios completos: material inventado, instrucción, ejemplo resuelto, criterios, y «Encuentra el error de la IA» con las tres opciones, la correcta (campo correct, índice 0–2), la explicación y la evidencia."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/data/exercises/registered-nurse.json",
+      "type": "application/json",
+      "title": "Banco de ejercicios: Enfermero/a profesional",
+      "description": "Ficha de la ocupación (estado: draft), sus 8 tareas de O*NET y 4 ejercicios completos: material inventado, instrucción, ejemplo resuelto, criterios, y «Encuentra el error de la IA» con las tres opciones, la correcta (campo correct, índice 0–2), la explicación y la evidencia."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/data/exercises/sales-rep.json",
+      "type": "application/json",
+      "title": "Banco de ejercicios: Representante de ventas (mayorista e industria)",
+      "description": "Ficha de la ocupación (estado: draft), sus 8 tareas de O*NET y 6 ejercicios completos: material inventado, instrucción, ejemplo resuelto, criterios, y «Encuentra el error de la IA» con las tres opciones, la correcta (campo correct, índice 0–2), la explicación y la evidencia."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/data/exercises/secondary-teacher.json",
+      "type": "application/json",
+      "title": "Banco de ejercicios: Profesor/a de educación secundaria",
+      "description": "Ficha de la ocupación (estado: draft), sus 8 tareas de O*NET y 4 ejercicios completos: material inventado, instrucción, ejemplo resuelto, criterios, y «Encuentra el error de la IA» con las tres opciones, la correcta (campo correct, índice 0–2), la explicación y la evidencia."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/data/exercises/training-specialist.json",
+      "type": "application/json",
+      "title": "Banco de ejercicios: Especialista en capacitación y desarrollo",
+      "description": "Ficha de la ocupación (estado: draft), sus 8 tareas de O*NET y 7 ejercicios completos: material inventado, instrucción, ejemplo resuelto, criterios, y «Encuentra el error de la IA» con las tres opciones, la correcta (campo correct, índice 0–2), la explicación y la evidencia."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/data/foundations.json",
+      "type": "application/json",
+      "title": "Fundamentos generales",
+      "description": "Ejercicios de base que no dependen de la ocupación (privacidad, verificación, instrucciones, rutina, primera sesión)."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/data/sources.json",
+      "type": "application/json",
+      "title": "Fuentes del catálogo",
+      "description": "Fuentes de datos con editor, versión, licencia y fecha de consulta."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/data/test-results.txt",
+      "type": "text/plain",
+      "title": "Resultados reales de las pruebas automáticas",
+      "description": "Salida resumida de vitest, lint, typecheck y validadores, ejecutados al generar este portal."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/en-explorer-1440-full.png",
+      "type": "image/png",
+      "title": "Possibilities explorer · 1440 px · full page",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/en-explorer-1440-viewport.png",
+      "type": "image/png",
+      "title": "Possibilities explorer · 1440 px · first viewport",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/en-explorer-390-full.png",
+      "type": "image/png",
+      "title": "Possibilities explorer · 390 px · full page",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/en-explorer-390-viewport.png",
+      "type": "image/png",
+      "title": "Possibilities explorer · 390 px · first viewport",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/en-landing-1440-full.png",
+      "type": "image/png",
+      "title": "Landing · 1440 px · full page",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/en-landing-1440-viewport.png",
+      "type": "image/png",
+      "title": "Landing · 1440 px · first viewport",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/en-landing-390-full.png",
+      "type": "image/png",
+      "title": "Landing · 390 px · full page",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/en-landing-390-viewport.png",
+      "type": "image/png",
+      "title": "Landing · 390 px · first viewport",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/en-landing-demo-answered-1440.png",
+      "type": "image/png",
+      "title": "Demo: challenge answered · 1440 px",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/en-landing-demo-answered-390.png",
+      "type": "image/png",
+      "title": "Demo: challenge answered · 390 px",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/en-method-1440-full.png",
+      "type": "image/png",
+      "title": "Method and sources · 1440 px · full page",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/en-method-1440-viewport.png",
+      "type": "image/png",
+      "title": "Method and sources · 1440 px · first viewport",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/en-method-390-full.png",
+      "type": "image/png",
+      "title": "Method and sources · 390 px · full page",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/en-method-390-viewport.png",
+      "type": "image/png",
+      "title": "Method and sources · 390 px · first viewport",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/en-programme-analista-1440-full.png",
+      "type": "image/png",
+      "title": "Full premium programme · 1440 px · full page",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/en-programme-analista-1440-viewport.png",
+      "type": "image/png",
+      "title": "Full premium programme · 1440 px · first viewport",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/en-programme-analista-390-full.png",
+      "type": "image/png",
+      "title": "Full premium programme · 390 px · full page",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/en-programme-analista-390-viewport.png",
+      "type": "image/png",
+      "title": "Full premium programme · 390 px · first viewport",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/en-report-analista-1440-full.png",
+      "type": "image/png",
+      "title": "Free report (analyst) · 1440 px · full page",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/en-report-analista-1440-viewport.png",
+      "type": "image/png",
+      "title": "Free report (analyst) · 1440 px · first viewport",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/en-report-analista-390-full.png",
+      "type": "image/png",
+      "title": "Free report (analyst) · 390 px · full page",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/en-report-analista-390-viewport.png",
+      "type": "image/png",
+      "title": "Free report (analyst) · 390 px · first viewport",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/en-report-conector-1440-full.png",
+      "type": "image/png",
+      "title": "Free report (nurse) · 1440 px · full page",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/en-report-conector-1440-viewport.png",
+      "type": "image/png",
+      "title": "Free report (nurse) · 1440 px · first viewport",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/en-report-conector-390-full.png",
+      "type": "image/png",
+      "title": "Free report (nurse) · 390 px · full page",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/en-report-conector-390-viewport.png",
+      "type": "image/png",
+      "title": "Free report (nurse) · 390 px · first viewport",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/en-report-mezcla-1440-full.png",
+      "type": "image/png",
+      "title": "Free report (two profiles) · 1440 px · full page",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/en-report-mezcla-1440-viewport.png",
+      "type": "image/png",
+      "title": "Free report (two profiles) · 1440 px · first viewport",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/en-report-mezcla-390-full.png",
+      "type": "image/png",
+      "title": "Free report (two profiles) · 390 px · full page",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/en-report-mezcla-390-viewport.png",
+      "type": "image/png",
+      "title": "Free report (two profiles) · 390 px · first viewport",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/en-samples-index-1440-full.png",
+      "type": "image/png",
+      "title": "Sample index · 1440 px · full page",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/en-samples-index-1440-viewport.png",
+      "type": "image/png",
+      "title": "Sample index · 1440 px · first viewport",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/en-samples-index-390-full.png",
+      "type": "image/png",
+      "title": "Sample index · 390 px · full page",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/en-samples-index-390-viewport.png",
+      "type": "image/png",
+      "title": "Sample index · 390 px · first viewport",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/es-explorer-1440-full.png",
+      "type": "image/png",
+      "title": "Explorador de posibilidades · 1440 px · página completa",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/es-explorer-1440-viewport.png",
+      "type": "image/png",
+      "title": "Explorador de posibilidades · 1440 px · primer pantallazo",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/es-explorer-390-full.png",
+      "type": "image/png",
+      "title": "Explorador de posibilidades · 390 px · página completa",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/es-explorer-390-viewport.png",
+      "type": "image/png",
+      "title": "Explorador de posibilidades · 390 px · primer pantallazo",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/es-landing-1440-full.png",
+      "type": "image/png",
+      "title": "Portada · 1440 px · página completa",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/es-landing-1440-viewport.png",
+      "type": "image/png",
+      "title": "Portada · 1440 px · primer pantallazo",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/es-landing-390-full.png",
+      "type": "image/png",
+      "title": "Portada · 390 px · página completa",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/es-landing-390-viewport.png",
+      "type": "image/png",
+      "title": "Portada · 390 px · primer pantallazo",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/es-landing-demo-answered-1440.png",
+      "type": "image/png",
+      "title": "Demostración: desafío respondido · 1440 px",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/es-landing-demo-answered-390.png",
+      "type": "image/png",
+      "title": "Demostración: desafío respondido · 390 px",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/es-method-1440-full.png",
+      "type": "image/png",
+      "title": "Método y fuentes · 1440 px · página completa",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/es-method-1440-viewport.png",
+      "type": "image/png",
+      "title": "Método y fuentes · 1440 px · primer pantallazo",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/es-method-390-full.png",
+      "type": "image/png",
+      "title": "Método y fuentes · 390 px · página completa",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/es-method-390-viewport.png",
+      "type": "image/png",
+      "title": "Método y fuentes · 390 px · primer pantallazo",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/es-programme-analista-1440-full.png",
+      "type": "image/png",
+      "title": "Programa premium completo · 1440 px · página completa",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/es-programme-analista-1440-viewport.png",
+      "type": "image/png",
+      "title": "Programa premium completo · 1440 px · primer pantallazo",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/es-programme-analista-390-full.png",
+      "type": "image/png",
+      "title": "Programa premium completo · 390 px · página completa",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/es-programme-analista-390-viewport.png",
+      "type": "image/png",
+      "title": "Programa premium completo · 390 px · primer pantallazo",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/es-report-analista-1440-full.png",
+      "type": "image/png",
+      "title": "Informe gratis (analista) · 1440 px · página completa",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/es-report-analista-1440-viewport.png",
+      "type": "image/png",
+      "title": "Informe gratis (analista) · 1440 px · primer pantallazo",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/es-report-analista-390-full.png",
+      "type": "image/png",
+      "title": "Informe gratis (analista) · 390 px · página completa",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/es-report-analista-390-viewport.png",
+      "type": "image/png",
+      "title": "Informe gratis (analista) · 390 px · primer pantallazo",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/es-report-conector-1440-full.png",
+      "type": "image/png",
+      "title": "Informe gratis (enfermera) · 1440 px · página completa",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/es-report-conector-1440-viewport.png",
+      "type": "image/png",
+      "title": "Informe gratis (enfermera) · 1440 px · primer pantallazo",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/es-report-conector-390-full.png",
+      "type": "image/png",
+      "title": "Informe gratis (enfermera) · 390 px · página completa",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/es-report-conector-390-viewport.png",
+      "type": "image/png",
+      "title": "Informe gratis (enfermera) · 390 px · primer pantallazo",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/es-report-mezcla-1440-full.png",
+      "type": "image/png",
+      "title": "Informe gratis (dos perfiles) · 1440 px · página completa",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/es-report-mezcla-1440-viewport.png",
+      "type": "image/png",
+      "title": "Informe gratis (dos perfiles) · 1440 px · primer pantallazo",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/es-report-mezcla-390-full.png",
+      "type": "image/png",
+      "title": "Informe gratis (dos perfiles) · 390 px · página completa",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/es-report-mezcla-390-viewport.png",
+      "type": "image/png",
+      "title": "Informe gratis (dos perfiles) · 390 px · primer pantallazo",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/es-samples-index-1440-full.png",
+      "type": "image/png",
+      "title": "Índice de muestras · 1440 px · página completa",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/es-samples-index-1440-viewport.png",
+      "type": "image/png",
+      "title": "Índice de muestras · 1440 px · primer pantallazo",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/es-samples-index-390-full.png",
+      "type": "image/png",
+      "title": "Índice de muestras · 390 px · página completa",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/es-samples-index-390-viewport.png",
+      "type": "image/png",
+      "title": "Índice de muestras · 390 px · primer pantallazo",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/journey-accountant-en-1440-02-question.png",
+      "type": "image/png",
+      "title": "Questionnaire: one question · 1440 px · real journey",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/journey-accountant-en-1440-03a-field.png",
+      "type": "image/png",
+      "title": "Field: a point selected · 1440 px · real journey",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/journey-accountant-en-1440-03b-drill.png",
+      "type": "image/png",
+      "title": "Find the AI mistake: answered · 1440 px · real journey",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/journey-accountant-en-1440-04-after.png",
+      "type": "image/png",
+      "title": "After the exercise · 1440 px · real journey",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/journey-accountant-en-1440-05-preview.png",
+      "type": "image/png",
+      "title": "Offer and programme preview · 1440 px · real journey",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/journey-accountant-en-1440-06-plan.png",
+      "type": "image/png",
+      "title": "Programme with access · 1440 px · real journey",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/journey-accountant-en-1440-07-builder.png",
+      "type": "image/png",
+      "title": "Instruction builder · 1440 px · real journey",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/journey-accountant-en-1440-08-plan-change.png",
+      "type": "image/png",
+      "title": "Plan recalculated · 1440 px · real journey",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/journey-accountant-en-1440-09-space.png",
+      "type": "image/png",
+      "title": "Personal space · 1440 px · real journey",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/journey-accountant-en-390-02-question.png",
+      "type": "image/png",
+      "title": "Questionnaire: one question · 390 px · real journey",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/journey-accountant-en-390-03a-field.png",
+      "type": "image/png",
+      "title": "Field: a point selected · 390 px · real journey",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/journey-accountant-en-390-03b-drill.png",
+      "type": "image/png",
+      "title": "Find the AI mistake: answered · 390 px · real journey",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/journey-accountant-en-390-04-after.png",
+      "type": "image/png",
+      "title": "After the exercise · 390 px · real journey",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/journey-accountant-en-390-05-preview.png",
+      "type": "image/png",
+      "title": "Offer and programme preview · 390 px · real journey",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/journey-accountant-en-390-09-space.png",
+      "type": "image/png",
+      "title": "Personal space · 390 px · real journey",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/journey-accountant-es-1440-02-question.png",
+      "type": "image/png",
+      "title": "Cuestionario: una pregunta · 1440 px · recorrido real",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/journey-accountant-es-1440-03a-field.png",
+      "type": "image/png",
+      "title": "Mapa: un punto elegido · 1440 px · recorrido real",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/journey-accountant-es-1440-03b-drill.png",
+      "type": "image/png",
+      "title": "Encuentra el error: respondido · 1440 px · recorrido real",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/journey-accountant-es-1440-04-after.png",
+      "type": "image/png",
+      "title": "Cierre del ejercicio · 1440 px · recorrido real",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/journey-accountant-es-1440-05-preview.png",
+      "type": "image/png",
+      "title": "Oferta y vista previa del programa · 1440 px · recorrido real",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/journey-accountant-es-1440-06-plan.png",
+      "type": "image/png",
+      "title": "Programa con acceso · 1440 px · recorrido real",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/journey-accountant-es-1440-07-builder.png",
+      "type": "image/png",
+      "title": "Constructor de instrucciones · 1440 px · recorrido real",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/journey-accountant-es-1440-08-plan-change.png",
+      "type": "image/png",
+      "title": "Plan recalculado · 1440 px · recorrido real",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/journey-accountant-es-1440-09-space.png",
+      "type": "image/png",
+      "title": "Espacio personal · 1440 px · recorrido real",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/journey-accountant-es-390-02-question.png",
+      "type": "image/png",
+      "title": "Cuestionario: una pregunta · 390 px · recorrido real",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/journey-accountant-es-390-03a-field.png",
+      "type": "image/png",
+      "title": "Mapa: un punto elegido · 390 px · recorrido real",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/journey-accountant-es-390-03b-drill.png",
+      "type": "image/png",
+      "title": "Encuentra el error: respondido · 390 px · recorrido real",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/journey-accountant-es-390-04-after.png",
+      "type": "image/png",
+      "title": "Cierre del ejercicio · 390 px · recorrido real",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/journey-accountant-es-390-05-preview.png",
+      "type": "image/png",
+      "title": "Oferta y vista previa del programa · 390 px · recorrido real",
+      "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/shots/journey-accountant-es-390-09-space.png",
+      "type": "image/png",
+      "title": "Espacio personal · 390 px · recorrido real",
+      "description": "Captura real de la aplicación."
+    }
+  ]
+}

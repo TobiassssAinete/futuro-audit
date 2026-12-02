@@ -1,0 +1,1463 @@
+{
+  "id": "administrative-assistant",
+  "status": "draft",
+  "family": "office",
+  "onet_soc": "43-6014.00",
+  "isco08": "4120",
+  "title": {
+    "en": "Administrative assistant (secretary)",
+    "es": "Asistente administrativo/a (secretario/a)"
+  },
+  "synonyms": {
+    "en": [
+      "Office Administrator",
+      "Office Coordinator",
+      "Front Office Assistant",
+      "Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",
+      "Administrative Assistant (Admin Assistant)",
+      "Administrative Clerk",
+      "Administrative Secretary (Admin Secretary)",
+      "Administrative Specialist (Admin Specialist)",
+      "Administrative Support Assistant (ASA)",
+      "Administrative Technician",
+      "Department Secretary",
+      "Office Assistant",
+      "Secretary",
+      "Staff Assistant",
+      "Admin Assistant",
+      "Administrative Associate",
+      "Administrative Coordinator",
+      "Administrative Liaison",
+      "Administrative Resources Associate",
+      "Admin Secretary",
+      "Admin Specialist",
+      "ASA",
+      "Administrative Support Specialist",
+      "Alumni Secretary",
+      "Appointment Scheduler",
+      "Clerical Secretary",
+      "Clerk Secretary",
+      "Escrow Assistant",
+      "Escrow Secretary",
+      "Front Desk Coordinator"
+    ],
+    "es": [
+      "asistente administrativo",
+      "asistente administrativa",
+      "secretario",
+      "secretaria",
+      "secretaria administrativa",
+      "auxiliar administrativo",
+      "auxiliar administrativa",
+      "administrativo",
+      "administrativa",
+      "asistente de oficina",
+      "secretaria de departamento",
+      "auxiliar de secretaría",
+      "recepcionista administrativa"
+    ]
+  },
+  "summary": {
+    "en": "Supports a team or department: handles calls and visitors, keeps calendars, files and databases in order, and moves information to the right people.",
+    "es": "Da apoyo a un equipo o área: atiende llamadas y visitas, mantiene en orden agendas, archivos y bases de datos, y hace llegar la información a quien corresponde."
+  },
+  "tasks": [
+    {
+      "id": "administrative-assistant:t1",
+      "statement": {
+        "en": "Answer telephones and give information to callers, take messages, or transfer calls to appropriate individuals.",
+        "es": "Atender el teléfono y dar información a quienes llaman, tomar mensajes o derivar las llamadas a las personas que correspondan."
+      },
+      "onet_task_id": "2790",
+      "onet_importance": 4.33,
+      "source_id": "onet-31-tasks",
+      "mode": "presence",
+      "archetype": "people",
+      "mode_note": {
+        "en": "A live call depends on listening and deciding in the moment who should take it. AI can help you prepare short answers and a message template for the calls that repeat.",
+        "es": "Una llamada en vivo depende de escuchar y decidir en el momento quién debe atenderla. La IA puede ayudarte a preparar respuestas breves y un modelo de mensaje para las llamadas que se repiten."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Prepare for a conversation that only you can have, using AI to rehearse and anticipate.",
+          "es": "Prepararte para una conversación que solo tú puedes tener, usando la IA para ensayar y anticipar."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "A caller from Ridgeway Council (invented) needs an urgent answer about drawings submitted last week. The project lead, Omar Fenwick (invented), is on site with no signal until 3 p.m.",
+          "es": "Una persona de la municipalidad de Ridgeway (inventada) llama porque necesita una respuesta urgente sobre unos planos enviados la semana pasada. El responsable del proyecto, Omar Fenwick (inventado), está en obra sin señal hasta las 15:00."
+        },
+        "steps": [
+          {
+            "en": "Read the invented situation: A caller from Ridgeway Council (invented) needs an urgent answer about drawings submitted last week. The project lead, Omar Fenwick (invented), is on site with no signal until 3 p.m.",
+            "es": "Lee la situación inventada: Una persona de la municipalidad de Ridgeway (inventada) llama porque necesita una respuesta urgente sobre unos planos enviados la semana pasada. El responsable del proyecto, Omar Fenwick (inventado), está en obra sin señal hasta las 15:00."
+          },
+          {
+            "en": "Write what you want the other person to understand or agree to, and what you will not concede.",
+            "es": "Escribe qué quieres que la otra persona entienda o acepte, y en qué no vas a ceder."
+          },
+          {
+            "en": "Ask the assistant to play the other person, with realistic objections, for five exchanges.",
+            "es": "Pídele al asistente que haga de la otra persona, con objeciones realistas, durante cinco intercambios."
+          },
+          {
+            "en": "Write the two sentences that worked best and the objection you weren't ready for.",
+            "es": "Escribe las dos frases que mejor funcionaron y la objeción para la que no estabas preparado/a."
+          }
+        ],
+        "output": {
+          "en": "A one-page preparation note: goal, limits, two key sentences, one hard objection and your answer.",
+          "es": "Una nota de preparación de una página: objetivo, límites, dos frases clave, una objeción difícil y tu respuesta."
+        },
+        "review": {
+          "en": "The real conversation is yours: listen to the actual person, not the rehearsal.",
+          "es": "La conversación real es tuya: escucha a la persona real, no al ensayo."
+        },
+        "success": {
+          "en": "You feel better prepared and have an answer for the hardest objection.",
+          "es": "Te sientes mejor preparado/a y tienes una respuesta para la objeción más difícil."
+        },
+        "mobile": {
+          "en": "Use the voice mode of the assistant's app to rehearse out loud.",
+          "es": "Usa el modo de voz de la app del asistente para ensayar en voz alta."
+        },
+        "prompt": {
+          "en": "Help me rehearse. My role: administrative assistant (secretary). Invented situation: [paste the practice material].\nYou play [the other person], with realistic objections. After five exchanges, stop and tell me: what worked, what sounded defensive, and one objection I haven't answered well.",
+          "es": "Ayúdame a ensayar. Trabajo como asistente administrativo/a (secretario/a). Situación inventada: [pégala].\nTú haces de [la otra persona], con objeciones realistas. Después de cinco intercambios, para y dime: qué funcionó, qué sonó a la defensiva y una objeción que no respondí bien."
+        }
+      }
+    },
+    {
+      "id": "administrative-assistant:t2",
+      "statement": {
+        "en": "Greet visitors or callers and handle their inquiries or direct them to the appropriate persons according to their needs.",
+        "es": "Recibir a visitantes o a quienes llaman, atender sus consultas o dirigirlos a las personas adecuadas según lo que necesiten."
+      },
+      "onet_task_id": "2791",
+      "onet_importance": 4.32,
+      "source_id": "onet-31-tasks",
+      "mode": "presence",
+      "archetype": "people",
+      "mode_note": {
+        "en": "Welcoming someone in person is a live relationship: you read the situation and decide where to send them. AI can help you write a short guide to who handles what.",
+        "es": "Recibir a alguien en persona es una relación en vivo: lees la situación y decides a quién derivarla. La IA puede ayudarte a escribir una guía breve de quién se ocupa de qué."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Prepare for a conversation that only you can have, using AI to rehearse and anticipate.",
+          "es": "Prepararte para una conversación que solo tú puedes tener, usando la IA para ensayar y anticipar."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "A visitor arrives 40 minutes early for a 10:30 meeting with an invented partner, Lena Ortiz, who is still in another meeting. At the same time a courier is waiting with a parcel that needs a signature.",
+          "es": "Una visita llega 40 minutos antes a una reunión de las 10:30 con una socia inventada, Lena Ortiz, que sigue en otra reunión. Al mismo tiempo, un mensajero espera con un paquete que necesita firma."
+        },
+        "steps": [
+          {
+            "en": "Read the invented situation: A visitor arrives 40 minutes early for a 10:30 meeting with an invented partner, Lena Ortiz, who is still in another meeting. At the same time a courier is waiting with a parcel that needs a signature.",
+            "es": "Lee la situación inventada: Una visita llega 40 minutos antes a una reunión de las 10:30 con una socia inventada, Lena Ortiz, que sigue en otra reunión. Al mismo tiempo, un mensajero espera con un paquete que necesita firma."
+          },
+          {
+            "en": "Write what you want the other person to understand or agree to, and what you will not concede.",
+            "es": "Escribe qué quieres que la otra persona entienda o acepte, y en qué no vas a ceder."
+          },
+          {
+            "en": "Ask the assistant to play the other person, with realistic objections, for five exchanges.",
+            "es": "Pídele al asistente que haga de la otra persona, con objeciones realistas, durante cinco intercambios."
+          },
+          {
+            "en": "Write the two sentences that worked best and the objection you weren't ready for.",
+            "es": "Escribe las dos frases que mejor funcionaron y la objeción para la que no estabas preparado/a."
+          }
+        ],
+        "output": {
+          "en": "A one-page preparation note: goal, limits, two key sentences, one hard objection and your answer.",
+          "es": "Una nota de preparación de una página: objetivo, límites, dos frases clave, una objeción difícil y tu respuesta."
+        },
+        "review": {
+          "en": "The real conversation is yours: listen to the actual person, not the rehearsal.",
+          "es": "La conversación real es tuya: escucha a la persona real, no al ensayo."
+        },
+        "success": {
+          "en": "You feel better prepared and have an answer for the hardest objection.",
+          "es": "Te sientes mejor preparado/a y tienes una respuesta para la objeción más difícil."
+        },
+        "mobile": {
+          "en": "Use the voice mode of the assistant's app to rehearse out loud.",
+          "es": "Usa el modo de voz de la app del asistente para ensayar en voz alta."
+        },
+        "prompt": {
+          "en": "Help me rehearse. My role: administrative assistant (secretary). Invented situation: [paste the practice material].\nYou play [the other person], with realistic objections. After five exchanges, stop and tell me: what worked, what sounded defensive, and one objection I haven't answered well.",
+          "es": "Ayúdame a ensayar. Trabajo como asistente administrativo/a (secretario/a). Situación inventada: [pégala].\nTú haces de [la otra persona], con objeciones realistas. Después de cinco intercambios, para y dime: qué funcionó, qué sonó a la defensiva y una objeción que no respondí bien."
+        }
+      }
+    },
+    {
+      "id": "administrative-assistant:t3",
+      "statement": {
+        "en": "Use computers for various applications, such as database management or word processing.",
+        "es": "Usar computadoras para distintas aplicaciones, como la gestión de bases de datos o el procesamiento de textos."
+      },
+      "onet_task_id": "20280",
+      "onet_importance": 4.22,
+      "source_id": "onet-31-tasks",
+      "mode": "assist",
+      "archetype": "explain",
+      "mode_note": {
+        "en": "AI can explain step by step how to do something in a program you rarely use. You try it on a copy first and keep only the steps that work in your version.",
+        "es": "La IA puede explicarte paso a paso cómo hacer algo en un programa que usas poco. Lo pruebas primero en una copia y te quedas solo con los pasos que funcionan en tu versión."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Prepare a clear explanation or learning material faster, adapted to who will receive it.",
+          "es": "Preparar más rápido una explicación o un material de aprendizaje claro, adaptado a quien lo va a recibir."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "A colleague, Priya Nandi (invented), has to send the same letter to 60 invented clients with each name and address filled in, and has never used mail merge in the word processor.",
+          "es": "Una compañera, Priya Nandi (inventada), tiene que enviar la misma carta a 60 clientes inventados con el nombre y la dirección de cada uno, y nunca usó la combinación de correspondencia del procesador de textos."
+        },
+        "steps": [
+          {
+            "en": "Read the invented case: A colleague, Priya Nandi (invented), has to send the same letter to 60 invented clients with each name and address filled in, and has never used mail merge in the word processor.",
+            "es": "Lee el caso inventado: Una compañera, Priya Nandi (inventada), tiene que enviar la misma carta a 60 clientes inventados con el nombre y la dirección de cada uno, y nunca usó la combinación de correspondencia del procesador de textos."
+          },
+          {
+            "en": "Write who the audience is and what they must be able to do afterwards.",
+            "es": "Escribe quién es el público y qué tiene que poder hacer después."
+          },
+          {
+            "en": "Ask the assistant for an explanation at that level, with one example and three check questions.",
+            "es": "Pídele al asistente una explicación a ese nivel, con un ejemplo y tres preguntas de comprobación."
+          },
+          {
+            "en": "Correct anything inaccurate or too generic using your own experience, and add one real-world tip of yours.",
+            "es": "Corrige con tu experiencia lo que sea inexacto o demasiado genérico, y agrega un consejo práctico tuyo."
+          }
+        ],
+        "output": {
+          "en": "A one-page explanation with an example, three check questions and your own tip.",
+          "es": "Una explicación de una página con un ejemplo, tres preguntas de comprobación y tu consejo propio."
+        },
+        "review": {
+          "en": "Verify every rule or fact against your organization's actual guidance (or a public official source).",
+          "es": "Verifica cada regla o dato contra la guía real de tu organización (o una fuente oficial pública)."
+        },
+        "success": {
+          "en": "A person at that level could follow it, and nothing in it contradicts the official guidance.",
+          "es": "Una persona de ese nivel podría seguirla, y nada de lo que dice contradice la guía oficial."
+        },
+        "mobile": {
+          "en": "Ask for the explanation in short paragraphs and edit it in your notes app.",
+          "es": "Pide la explicación en párrafos cortos y edítala en tu app de notas."
+        },
+        "prompt": {
+          "en": "My role: administrative assistant (secretary). I need to explain [topic] to [audience and their level].\nInvented case to use as the example: [paste the practice material].\nWrite a clear explanation (max 250 words), one worked example and three questions to check understanding. Mark anything that depends on local rules so I can verify it.",
+          "es": "Trabajo como asistente administrativo/a (secretario/a). Necesito explicarle [tema] a [público y su nivel].\nCaso inventado para usar de ejemplo: [pega el material de práctica].\nEscribe una explicación clara (máximo 250 palabras), un ejemplo resuelto y tres preguntas para comprobar que se entendió. Marca todo lo que dependa de reglas locales para que yo lo verifique."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Get clear step-by-step instructions for a program feature you rarely use, and test them on a copy before anyone relies on them.",
+          "es": "Conseguir instrucciones claras, paso a paso, para una función de un programa que usas poco, y probarlas en una copia antes de que alguien dependa de ellas."
+        },
+        "skills": [
+          "digital",
+          "brief",
+          "verify"
+        ],
+        "prerequisites": [
+          "privacy"
+        ],
+        "assist": {
+          "en": "An AI assistant can explain mail merge step by step for your version of the word processor, suggest which columns the letter needs and write a short checklist for the final print.",
+          "es": "Un asistente de IA puede explicar la combinación de correspondencia paso a paso para tu versión del procesador de textos, sugerir qué columnas necesita la carta y escribir una lista breve para la impresión final."
+        },
+        "human_responsibility": {
+          "en": "You try every step on a copy with a few rows, check that menu names match your version, preview several letters before printing all 60, and decide what to do with incomplete rows.",
+          "es": "Tú pruebas cada paso en una copia con pocas filas, compruebas que los nombres de los menús coinciden con tu versión, revisas varias cartas antes de imprimir las 60 y decides qué hacer con las filas incompletas."
+        },
+        "practice_data": {
+          "en": "Letter (invented): “Dear [Title] [Last name], Fernhill Engineering will close for its annual systems upgrade on Friday, May 15. Site teams are not affected. If you have a delivery planned for that day, please contact Priya Nandi. Kind regards, Fernhill Engineering.”\nFirst 6 of the 60 client rows (invented), columns: Title | First name | Last name | Company | Address | City\n1. Ms | Helen | Osei | Marlow Homes | 14 Quarry Lane | Ridgeway\n2. Mr | Ben | Castell | Castell Concrete | Unit 3, Mill Yard | Eastbrook\n3. (blank) | Sami | Rautio | Northgate Water | 2 Weir Road | Northgate\n4. Dr | Ines | Faro | Faro Architects | (blank) | Ridgeway\n5. Mr | Owen | O’Leary-Tate | Tate Glazing | 88 Harbour Street, Floor 2 | Port Marren\n6. Ms | Lucia | Brennan | (blank) | 7 Forge Close | Eastbrook",
+          "es": "Carta (inventada): «Estimado/a [Tratamiento] [Apellido]: Fernhill Engineering cerrará por la actualización anual de sistemas el viernes 15 de mayo. Los equipos en obra no se ven afectados. Si tiene una entrega prevista para ese día, comuníquese con Priya Nandi. Saludos cordiales, Fernhill Engineering.»\nPrimeras 6 de las 60 filas de clientes (inventadas), columnas: Tratamiento | Nombre | Apellido | Empresa | Dirección | Ciudad\n1. Sra. | Helen | Osei | Marlow Homes | Quarry Lane 14 | Ridgeway\n2. Sr. | Ben | Castell | Castell Concrete | Unidad 3, Mill Yard | Eastbrook\n3. (vacío) | Sami | Rautio | Northgate Water | Weir Road 2 | Northgate\n4. Dra. | Ines | Faro | Faro Architects | (vacío) | Ridgeway\n5. Sr. | Owen | O’Leary-Tate | Tate Glazing | Harbour Street 88, piso 2 | Port Marren\n6. Sra. | Lucia | Brennan | (vacío) | Forge Close 7 | Eastbrook"
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example): Guide for Priya: 1) Save the client list as a spreadsheet with one header row. 2) In the letter, start a mail merge of type “Letters” and select that list. 3) Replace [Title] and [Last name] with merge fields. 4) Preview rows 3, 4 and 6 before anything else. 5) Print a test of 3 letters, then all 60. Rule for blanks: row 3 has no title, so the greeting becomes “Dear Sami Rautio”; row 4 has no address, so it is held until someone confirms it.\nThe AI’s first guide used menu names from another version and would have printed “Dear  Rautio” with a double space; testing on a copy caught both.",
+          "es": "Ejemplo (ejemplo de FUTURO): guía para Priya: 1) Guarda la lista como hoja de cálculo con una fila de encabezados. 2) En la carta, inicia una combinación de tipo «Cartas» y elige esa lista. 3) Reemplaza [Tratamiento] y [Apellido] por campos de combinación. 4) Revisa primero las filas 3, 4 y 6 en la vista previa. 5) Imprime una prueba de 3 cartas y después las 60. Vacíos: sin tratamiento (fila 3), el saludo queda «Estimado/a Sami Rautio»; sin dirección (fila 4), la carta se retiene hasta confirmarla.\nLa primera guía de la IA usaba menús de otra versión e iba a imprimir «Estimado/a  Rautio» con doble espacio; probar en una copia detectó las dos cosas."
+        },
+        "common_mistakes": [
+          {
+            "en": "Following menu names from the AI without checking them in your own version of the program.",
+            "es": "Seguir los nombres de menú que da la IA sin comprobarlos en tu versión del programa."
+          },
+          {
+            "en": "Printing all 60 letters without previewing the rows with blank fields.",
+            "es": "Imprimir las 60 cartas sin revisar en la vista previa las filas con campos vacíos."
+          },
+          {
+            "en": "Running the first test on the real client list instead of a copy.",
+            "es": "Hacer la primera prueba con la lista real de clientes en lugar de una copia."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "You ran the steps on a copy and every step worked in your version.",
+            "es": "Hiciste los pasos en una copia y cada paso funcionó en tu versión."
+          },
+          {
+            "en": "You previewed the rows with a blank title, address or company and decided what happens to each.",
+            "es": "Revisaste en la vista previa las filas sin tratamiento, dirección o empresa y decidiste qué pasa con cada una."
+          },
+          {
+            "en": "Priya could follow your guide without asking you a question.",
+            "es": "Priya podría seguir tu guía sin hacerte ninguna pregunta."
+          },
+          {
+            "en": "You can name the step the AI got wrong and how you noticed.",
+            "es": "Puedes señalar el paso en que se equivocó la IA y cómo lo notaste."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Build a one-page mail merge guide that the whole office can reuse, including what to do when the data is messy.",
+            "es": "Armar una guía de combinación de correspondencia de una página que toda la oficina pueda reutilizar, incluido qué hacer cuando los datos están desordenados."
+          },
+          "steps": [
+            {
+              "en": "Ask for a troubleshooting section: blank fields, names with apostrophes, two-line addresses, dates that print as numbers.",
+              "es": "Pide una sección de problemas frecuentes: campos vacíos, apellidos con apóstrofo, direcciones de dos líneas, fechas que se imprimen como números."
+            },
+            {
+              "en": "Add 5 broken rows of your own to the copy and check that the guide tells you what to do with each.",
+              "es": "Agrega a la copia 5 filas rotas tuyas y comprueba que la guía dice qué hacer con cada una."
+            },
+            {
+              "en": "Give the guide to someone who has never done a merge and fix every point where they got stuck.",
+              "es": "Dale la guía a alguien que nunca hizo una combinación y corrige cada punto en que se trabó."
+            }
+          ],
+          "prompt": {
+            "en": "I use [word processor and version] and [spreadsheet app]. Write a one-page mail merge guide for [audience] who has never done one. Include: numbered steps with the exact menu path, a rule for blank fields (greeting without title, missing address), a test-print step with 3 letters, and a troubleshooting list for [problems you have seen]. Mark any menu name you are not sure exists in my version.",
+            "es": "Uso [procesador de textos y versión] y [aplicación de hojas de cálculo]. Escribe una guía de una página de combinación de correspondencia para [público] que nunca hizo una. Incluye: pasos numerados con la ruta exacta de menús, una regla para campos vacíos (saludo sin tratamiento, dirección faltante), un paso de impresión de prueba con 3 cartas y una lista de problemas frecuentes para [problemas que viste]. Marca cualquier nombre de menú que no sepas si existe en mi versión."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Use the guide for one real merge at work, with an approved tool, on a copy of the list first, and keep the test print.",
+            "es": "Usa la guía en una combinación real del trabajo, con una herramienta aprobada, primero sobre una copia de la lista, y guarda la impresión de prueba."
+          },
+          "simulated": {
+            "en": "Invent a 10-row list with three broken rows and a short letter, and run the full merge on it.",
+            "es": "Inventa una lista de 10 filas con tres filas rotas y una carta breve, y haz la combinación completa con ellas."
+          }
+        },
+        "privacy": {
+          "en": "Never paste the real client list (names and addresses) into an AI tool your workplace hasn’t approved; describe the columns instead.",
+          "es": "Nunca pegues la lista real de clientes (nombres y direcciones) en una herramienta de IA que tu trabajo no aprobó; describe las columnas en su lugar."
+        },
+        "starter_prompt": {
+          "en": "I work as an administrative assistant and I need to send an invented letter to 60 clients using mail merge, a feature I rarely use. Below are the letter and the first 6 rows of the invented client list.\n1) Give me numbered, plain steps to set up the merge in a word processor, and tell me which menu names may differ between versions.\n2) Go through the 6 rows and say, for each one, how the greeting and address would come out, and which rows have a blank that needs a decision.\n3) Suggest how to test it before printing all 60.\nDo not change or fill in any client data. Tell me which steps you are unsure about.\n\n{material}",
+          "es": "Trabajo como asistente administrativo/a y tengo que enviar una carta inventada a 60 clientes con combinación de correspondencia, una función que casi no uso. Abajo están la carta y las primeras 6 filas de la lista inventada de clientes.\n1) Dame pasos numerados y simples para armar la combinación en un procesador de textos, y dime qué nombres de menú pueden cambiar según la versión.\n2) Recorre las 6 filas y di, para cada una, cómo saldrían el saludo y la dirección, y qué filas tienen un campo vacío que requiere una decisión.\n3) Sugiere cómo probarlo antes de imprimir las 60.\nNo cambies ni completes ningún dato de clientes. Dime de qué pasos no estás seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "overconfidence",
+          "ai_answer": {
+            "en": "Steps:\n1. Save the client list as a spreadsheet with one header row: Title, First name, Last name, Company, Address, City.\n2. Open the letter and start a mail merge of type Letters; select the client list. Menu names vary by version, so look for Mail merge or Mailings.\n3. Replace the two placeholders in the greeting with the Title and Last name merge fields, keeping one space between them.\n4. Preview the merged letters.\n5. Print a test of 3 letters, then all 60.\nRows with blanks:\nRow 3: no title. The merge simply skips an empty field, so the greeting will read “Dear Rautio,”. No change needed.\nRow 4: no address. Hold this letter until someone confirms the address.\nRow 6: no company. The company isn't used in the letter, so it can go out.\nRow 5: the hyphenated surname O’Leary-Tate merges as written.",
+            "es": "Pasos:\n1. Guarda la lista de clientes como hoja de cálculo con una fila de encabezados: Tratamiento, Nombre, Apellido, Empresa, Dirección, Ciudad.\n2. Abre la carta e inicia una combinación de correspondencia de tipo Cartas; selecciona la lista de clientes. Los nombres de menú cambian según la versión: busca Combinar correspondencia o Correspondencia.\n3. Reemplaza los dos marcadores del saludo por los campos Tratamiento y Apellido, con un espacio entre ellos.\n4. Revisa la vista previa de las cartas combinadas.\n5. Imprime una prueba de 3 cartas y después las 60.\nFilas con campos vacíos:\nFila 3: sin tratamiento. La combinación simplemente omite un campo vacío, así que el saludo quedará «Estimado/a Rautio:». No es necesario cambiar nada.\nFila 4: sin dirección. Retener esta carta hasta que alguien confirme la dirección.\nFila 6: sin empresa. La empresa no se usa en la carta, así que puede salir.\nFila 5: el apellido compuesto O’Leary-Tate se combina tal como está."
+          },
+          "question": {
+            "en": "What did the AI get wrong?",
+            "es": "¿En qué se equivocó la IA?"
+          },
+          "options": [
+            {
+              "en": "Row 3 needs a decision: with a blank title the greeting keeps the space before the surname and reads oddly, so “no change needed” is wrong.",
+              "es": "La fila 3 requiere una decisión: con el tratamiento vacío, el saludo conserva el espacio antes del apellido y queda raro, así que «no es necesario cambiar nada» está mal."
+            },
+            {
+              "en": "It should not hold row 4: the city, Ridgeway, is enough to send the letter.",
+              "es": "No debió retener la fila 4: la ciudad, Ridgeway, alcanza para enviar la carta."
+            },
+            {
+              "en": "Row 6 should be held too, because a letter can't go out without a company name.",
+              "es": "La fila 6 también tenía que retenerse, porque una carta no puede salir sin nombre de empresa."
+            }
+          ],
+          "correct": 0,
+          "feedback": {
+            "what": {
+              "en": "A merge doesn't remove the space typed between the two fields, so row 3 comes out as “Dear” followed by a double space and “Rautio”, with no title; the AI said no change was needed.",
+              "es": "La combinación no borra el espacio escrito entre los dos campos, así que la fila 3 sale con «Estimado/a», doble espacio y «Rautio», sin tratamiento; la IA dijo que no era necesario cambiar nada."
+            },
+            "why": {
+              "en": "A clumsy greeting goes out to a real client under the company's name, and the same blank may repeat in many of the other 54 rows.",
+              "es": "Un saludo mal armado le llega a un cliente con el nombre de la empresa, y el mismo vacío puede repetirse en muchas de las otras 54 filas."
+            },
+            "check": {
+              "en": "Preview row 3 in the merge on a copy of the list and read the greeting exactly as it prints, spaces included.",
+              "es": "En una copia de la lista, revisa la vista previa de la fila 3 y lee el saludo tal como se imprime, espacios incluidos."
+            },
+            "fix": {
+              "en": "Decide a rule for a blank title (for example “Dear Sami Rautio”) and ask the AI how to set a merge rule that applies it only when the title is empty.",
+              "es": "Decide una regla para el tratamiento vacío (por ejemplo «Estimado/a Sami Rautio») y pregunta a la IA cómo crear una regla de combinación que la aplique solo cuando el tratamiento esté vacío."
+            },
+            "lesson": {
+              "en": "Preview the rows with blanks before trusting “it will just work”.",
+              "es": "Revisa la vista previa de las filas con campos vacíos antes de creer que «saldrá bien solo»."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "The merge simply skips an empty field, so the greeting will read “Dear Rautio,”. No change needed.",
+              "es": "La combinación simplemente omite un campo vacío, así que el saludo quedará «Estimado/a Rautio:». No es necesario cambiar nada."
+            },
+            "material": {
+              "en": "Dear [Title] [Last name]",
+              "es": "Estimado/a [Tratamiento] [Apellido]"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "administrative-assistant:t4",
+      "statement": {
+        "en": "Create, maintain, and enter information into databases.",
+        "es": "Crear y mantener bases de datos e ingresar información en ellas."
+      },
+      "onet_task_id": "20281",
+      "onet_importance": 4.22,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "data",
+      "mode_note": {
+        "en": "AI can propose columns, validation rules or a formula to find duplicates, but every change to a shared database is checked row by row before you save it.",
+        "es": "La IA puede proponer columnas, reglas de validación o una fórmula para encontrar duplicados, pero cada cambio en una base compartida se comprueba fila por fila antes de guardarlo."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Use AI to organize or check records faster, while you verify every number.",
+          "es": "Usar IA para ordenar o revisar registros más rápido, mientras tú verificas cada cifra."
+        },
+        "minutes": 25,
+        "input": {
+          "en": "An invented contacts table with 12 rows and the columns Name, Company, Email, Phone and Last contact: three people appear twice, two emails are missing the “@”, and dates are mixed between 03/04/2026 and “April 3, 2026”.",
+          "es": "Una tabla de contactos inventada con 12 filas y las columnas Nombre, Empresa, Correo, Teléfono y Último contacto: tres personas aparecen dos veces, a dos correos les falta la «@» y las fechas mezclan 03/04/2026 con «3 de abril de 2026»."
+        },
+        "steps": [
+          {
+            "en": "Build the small invented table: An invented contacts table with 12 rows and the columns Name, Company, Email, Phone and Last contact: three people appear twice, two emails are missing the “@”, and dates are mixed between 03/04/2026 and “April 3, 2026”.",
+            "es": "Arma la tabla pequeña inventada: Una tabla de contactos inventada con 12 filas y las columnas Nombre, Empresa, Correo, Teléfono y Último contacto: tres personas aparecen dos veces, a dos correos les falta la «@» y las fechas mezclan 03/04/2026 con «3 de abril de 2026»."
+          },
+          {
+            "en": "Ask the assistant to do the calculation or check the task needs, showing its working line by line.",
+            "es": "Pídele al asistente que haga el cálculo o el control que necesita la tarea, mostrando el cálculo línea por línea."
+          },
+          {
+            "en": "Redo at least three key figures yourself and mark every figure where the AI was wrong.",
+            "es": "Rehaz tú al menos tres cifras clave y marca cada cifra en la que la IA se equivocó."
+          },
+          {
+            "en": "Ask which rows it was least sure about, and what could go wrong with this method (empty cells, duplicates, different formats).",
+            "es": "Pregúntale de qué filas estaba menos seguro y qué podría salir mal con este método (celdas vacías, duplicados, formatos distintos)."
+          }
+        ],
+        "output": {
+          "en": "The result with the figures you rechecked by hand and a note of what the AI got wrong.",
+          "es": "El resultado con las cifras que comprobaste a mano y una nota de lo que la IA hizo mal."
+        },
+        "review": {
+          "en": "Recalculate at least three results yourself. If one doesn't match, the method isn't ready.",
+          "es": "Recalcula tú al menos tres resultados. Si uno no coincide, el método no está listo."
+        },
+        "success": {
+          "en": "Your hand checks match and you can explain to a colleague how you checked the AI’s figures.",
+          "es": "Tus controles a mano coinciden y puedes explicarle a un/a colega cómo comprobaste las cifras de la IA."
+        },
+        "mobile": {
+          "en": "On a phone, paste the table straight into the chat: you don’t need a spreadsheet app. Check the figures with the phone’s calculator.",
+          "es": "En el celular, pega la tabla directamente en el chat: no necesitas una app de hojas de cálculo. Comprueba las cifras con la calculadora del teléfono."
+        },
+        "prompt": {
+          "en": "My role: administrative assistant (secretary). Using only this invented table:\n[paste the practice material]\nI need to [what the task asks: for example a total by month / find the differences / flag values over X].\nDo it and show your working line by line so I can check each figure. Then tell me which rows you were least sure about, and why.",
+          "es": "Trabajo como asistente administrativo/a (secretario/a). Usando solo esta tabla inventada:\n[pega el material de práctica]\nNecesito [lo que pide la tarea: por ejemplo un total por mes / encontrar las diferencias / marcar valores mayores a X].\nHazlo y muestra tu cálculo línea por línea para que pueda comprobar cada cifra. Después dime de qué filas estabas menos seguro y por qué."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Clean a shared contacts table with AI help, and confirm every merge, fix and date before you save it.",
+          "es": "Ordenar una tabla de contactos compartida con ayuda de IA, y confirmar cada unión, corrección y fecha antes de guardarla."
+        },
+        "skills": [
+          "digital",
+          "verify"
+        ],
+        "prerequisites": [
+          "privacy",
+          "verify"
+        ],
+        "assist": {
+          "en": "An AI assistant can find likely duplicates, flag emails without an “@”, spot dates in mixed formats and suggest formulas or validation rules for the table.",
+          "es": "Un asistente de IA puede encontrar posibles duplicados, marcar correos sin «@», detectar fechas en formatos mezclados y sugerir fórmulas o reglas de validación para la tabla."
+        },
+        "human_responsibility": {
+          "en": "You decide which rows are really the same person, never invent a missing email or a date, and check each change row by row on a copy before the shared table is touched.",
+          "es": "Tú decides qué filas son realmente la misma persona, nunca inventas un correo ni una fecha que falten, y compruebas cada cambio fila por fila en una copia antes de tocar la tabla compartida."
+        },
+        "practice_data": {
+          "en": "Contacts (invented), columns: Name | Company | Email | Phone | Last contact\n1. Aisha Kwarteng | Ridgeway Council | a.kwarteng@ridgeway.example | 555-0201 | 03/04/2026\n2. Tomas Varga | Varga Surveying | tomas.varga.vargasurvey.example | 555-0218 | 03/09/2026\n3. Helen Osei | Marlow Homes | h.osei@marlowhomes.example | 555-0233 | April 3, 2026\n4. Aisha Kwarteng | Ridgeway Council | a.kwarteng@ridgeway.example | 555-0201 | April 3, 2026\n5. Ben Castell | Castell Concrete | ben@castellconcrete.example | 555-0247 | 12/03/2026\n6. Helen Osei | Marlow Homes Ltd | h.osei@marlowhomes.example | 555-0233 | 03/18/2026\n7. Ines Faro | Faro Architects | ines.faro.faroarch.example | 555-0262 | March 20, 2026\n8. Ben Castell | Castell Concrete | ben@castellconcrete.example | 555-0274 | 03/25/2026\n9. Grace Holloway | Holloway Plant Hire | grace@hollowayplant.example | 555-0285 | 03/27/2026\n10. Sami Rautio | Northgate Water | s.rautio@northgate.example | 555-0290 | 03/31/2026\n11. Owen Tate | Tate Glazing | owen@tateglazing.example | 555-0311 | April 1, 2026\n12. Lucia Brennan | Brennan Steel | l.brennan@brennansteel.example | 555-0326 | 04/02/2026\nToday is April 6, 2026.",
+          "es": "Contactos (inventados), columnas: Nombre | Empresa | Correo | Teléfono | Último contacto\n1. Aisha Kwarteng | Ridgeway Council | a.kwarteng@ridgeway.example | 555-0201 | 03/04/2026\n2. Tomas Varga | Varga Surveying | tomas.varga.vargasurvey.example | 555-0218 | 03/09/2026\n3. Helen Osei | Marlow Homes | h.osei@marlowhomes.example | 555-0233 | 3 de abril de 2026\n4. Aisha Kwarteng | Ridgeway Council | a.kwarteng@ridgeway.example | 555-0201 | 3 de abril de 2026\n5. Ben Castell | Castell Concrete | ben@castellconcrete.example | 555-0247 | 12/03/2026\n6. Helen Osei | Marlow Homes Ltd | h.osei@marlowhomes.example | 555-0233 | 03/18/2026\n7. Ines Faro | Faro Architects | ines.faro.faroarch.example | 555-0262 | 20 de marzo de 2026\n8. Ben Castell | Castell Concrete | ben@castellconcrete.example | 555-0274 | 03/25/2026\n9. Grace Holloway | Holloway Plant Hire | grace@hollowayplant.example | 555-0285 | 03/27/2026\n10. Sami Rautio | Northgate Water | s.rautio@northgate.example | 555-0290 | 03/31/2026\n11. Owen Tate | Tate Glazing | owen@tateglazing.example | 555-0311 | 1 de abril de 2026\n12. Lucia Brennan | Brennan Steel | l.brennan@brennansteel.example | 555-0326 | 04/02/2026\nHoy es 6 de abril de 2026."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example): Duplicates: 1 and 4 (same email and phone) → one row; 3 and 6 (same email) → one row, company name to confirm (“Ltd” or not); 5 and 8 (same email, different phone) → one row, phone flagged “ask Ben which is current”. Emails in rows 2 and 7 have no “@” → flagged, not fixed. Dates rewritten as YYYY-MM-DD; most read month/day, but 12/03/2026 read that way is December 3, a date that hasn’t happened yet → flagged to confirm. 03/04/2026 is flagged too.\nThe AI “fixed” rows 2 and 7 by inventing addresses and read 12/03 as December; checking against today’s date caught it.",
+          "es": "Ejemplo (ejemplo de FUTURO): duplicados: 1 y 4 (mismo correo y teléfono) → una fila; 3 y 6 (mismo correo) → una fila, nombre de empresa a confirmar («Ltd» o no); 5 y 8 (mismo correo, otro teléfono) → una fila, teléfono marcado «preguntar a Ben cuál es el actual». Los correos de las filas 2 y 7 no tienen «@» → marcados, no corregidos. Fechas pasadas a AAAA-MM-DD; casi todas están escritas mes/día, pero 12/03/2026 leída así es 3 de diciembre, una fecha que todavía no llegó → marcada para confirmar. 03/04/2026 también queda marcada.\nLa IA «arregló» las filas 2 y 7 inventando direcciones y leyó 12/03 como diciembre; compararlo con la fecha de hoy lo detectó."
+        },
+        "common_mistakes": [
+          {
+            "en": "Merging two rows without deciding which phone or company name is the current one.",
+            "es": "Unir dos filas sin decidir cuál teléfono o nombre de empresa es el actual."
+          },
+          {
+            "en": "Accepting an email the AI “completed” by guessing where the “@” goes.",
+            "es": "Aceptar un correo que la IA «completó» adivinando dónde va la «@»."
+          },
+          {
+            "en": "Converting all dates with one rule when the table mixes day/month and month/day.",
+            "es": "Convertir todas las fechas con una sola regla cuando la tabla mezcla día/mes y mes/día."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Each merge has a stated reason (same email, same phone).",
+            "es": "Cada unión tiene una razón escrita (mismo correo, mismo teléfono)."
+          },
+          {
+            "en": "No email or date in the result was invented; unclear ones are flagged.",
+            "es": "Ningún correo ni fecha del resultado es inventado; los dudosos quedan marcados."
+          },
+          {
+            "en": "No “last contact” date is later than today.",
+            "es": "Ninguna fecha de «último contacto» es posterior a hoy."
+          },
+          {
+            "en": "You worked on a copy and the shared table is unchanged.",
+            "es": "Trabajaste en una copia y la tabla compartida sigue igual."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Stop the mess at the source: design entry rules for the table so new rows can’t repeat the same errors.",
+            "es": "Frenar el desorden desde el origen: diseñar reglas de carga para la tabla de modo que las filas nuevas no repitan los mismos errores."
+          },
+          "steps": [
+            {
+              "en": "Ask for data-validation rules: email must contain “@”, date column accepts only real dates, a warning when an email already exists.",
+              "es": "Pide reglas de validación: el correo debe tener «@», la columna de fecha acepta solo fechas reales y aparece un aviso cuando un correo ya existe."
+            },
+            {
+              "en": "Try to break each rule with 4 bad rows you type on purpose, and note which ones get through.",
+              "es": "Intenta romper cada regla con 4 filas malas que escribas a propósito, y anota cuáles pasan."
+            },
+            {
+              "en": "Write a 5-line entry guide for colleagues: which format, which column is the key, what to do if a contact already exists.",
+              "es": "Escribe una guía de carga de 5 líneas para colegas: qué formato, qué columna es la clave, qué hacer si un contacto ya existe."
+            }
+          ],
+          "prompt": {
+            "en": "In [spreadsheet app], my contacts table has columns [columns]. Give me data-validation rules so that (1) emails must contain “@”, (2) [date column] accepts only valid dates in [format], (3) a duplicate email shows a warning. Explain how to set up each rule, list the bad inputs each rule would still let through, and do not change my data.",
+            "es": "En [aplicación de hojas de cálculo], mi tabla de contactos tiene las columnas [columnas]. Dame reglas de validación para que (1) los correos tengan «@», (2) [columna de fecha] acepte solo fechas válidas en [formato], (3) un correo repetido muestre un aviso. Explica cómo configurar cada regla, lista los datos malos que cada regla todavía dejaría pasar y no cambies mis datos."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Run the duplicate and format check on a copy of one real contacts table, with an approved tool, and agree each merge with the table’s owner.",
+            "es": "Haz el control de duplicados y formatos en una copia de una tabla de contactos real, con una herramienta aprobada, y acuerda cada unión con quien es responsable de la tabla."
+          },
+          "simulated": {
+            "en": "Invent a 15-row table with the errors you see most (spaces, uppercase emails, old phones) and run the full check.",
+            "es": "Inventa una tabla de 15 filas con los errores que más ves (espacios, correos en mayúscula, teléfonos viejos) y haz el control completo."
+          }
+        },
+        "privacy": {
+          "en": "Contact tables are personal data: never paste real names, emails or phones into an unapproved AI tool; ask for formulas using column names only.",
+          "es": "Las tablas de contactos son datos personales: nunca pegues nombres, correos ni teléfonos reales en una herramienta de IA no aprobada; pide fórmulas usando solo los nombres de las columnas."
+        },
+        "starter_prompt": {
+          "en": "I work as an administrative assistant and I'm practising how to clean an invented shared contacts table before anyone saves it.\nUsing only the table below:\n1) List rows that may be the same person, with the reason (same email, same phone), and what differs between them.\n2) List emails that look malformed, without correcting them.\n3) Rewrite the last-contact dates as YYYY-MM-DD and flag any date that could be read two ways or falls after today.\nDo not invent any email, phone or date, and do not merge anything; just propose. Cite the row number for every point and tell me what you are unsure about.\n\n{material}",
+          "es": "Trabajo como asistente administrativo/a y estoy practicando cómo limpiar una tabla de contactos compartida e inventada antes de que alguien la guarde.\nUsando solo la tabla de abajo:\n1) Enumera filas que pueden ser la misma persona, con el motivo (mismo correo, mismo teléfono), y qué cambia entre ellas.\n2) Enumera los correos que parecen mal escritos, sin corregirlos.\n3) Reescribe las fechas de último contacto como AAAA-MM-DD y marca cualquier fecha que se pueda leer de dos maneras o que sea posterior a hoy.\nNo inventes ningún correo, teléfono ni fecha, y no unas nada; solo propón. Cita el número de fila en cada punto y dime de qué no estás seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 3,
+          "error_type": "misinterpretation",
+          "ai_answer": {
+            "en": "Possible duplicates:\n1 and 4, Aisha Kwarteng: same email and phone. Merge.\n3 and 6, Helen Osei: same email and phone; company “Marlow Homes” vs “Marlow Homes Ltd”, confirm which.\n5 and 8, Ben Castell: same email, different phone (555-0247 vs 555-0274); ask which is current.\nMalformed emails, not corrected: row 2 and row 7 have no “@”.\nDates as YYYY-MM-DD (month/day, as most rows use):\n1: 2026-03-04, flagged, could also be April 3\n2: 2026-03-09 · 3: 2026-04-03 · 4: 2026-04-03\n5: 2026-12-03\n6: 2026-03-18 · 7: 2026-03-20 · 8: 2026-03-25 · 9: 2026-03-27\n10: 2026-03-31 · 11: 2026-04-01 · 12: 2026-04-02\nUnsure: row 1, and the company name for Helen Osei.",
+            "es": "Posibles duplicados:\n1 y 4, Aisha Kwarteng: mismo correo y teléfono. Unir.\n3 y 6, Helen Osei: mismo correo y teléfono; empresa «Marlow Homes» o «Marlow Homes Ltd», confirmar cuál.\n5 y 8, Ben Castell: mismo correo, teléfono distinto (555-0247 y 555-0274); preguntar cuál está vigente.\nCorreos mal escritos, sin corregir: las filas 2 y 7 no tienen «@».\nFechas como AAAA-MM-DD (mes/día, como usa la mayoría de las filas):\n1: 2026-03-04, marcada, también podría ser 3 de abril\n2: 2026-03-09 · 3: 2026-04-03 · 4: 2026-04-03\n5: 2026-12-03\n6: 2026-03-18 · 7: 2026-03-20 · 8: 2026-03-25 · 9: 2026-03-27\n10: 2026-03-31 · 11: 2026-04-01 · 12: 2026-04-02\nDudas: la fila 1 y el nombre de la empresa de Helen Osei."
+          },
+          "question": {
+            "en": "What did the AI get wrong?",
+            "es": "¿En qué se equivocó la IA?"
+          },
+          "options": [
+            {
+              "en": "Rows 5 and 8 can't be the same person, because their phone numbers are different.",
+              "es": "Las filas 5 y 8 no pueden ser la misma persona, porque sus teléfonos son distintos."
+            },
+            {
+              "en": "It should have completed the emails in rows 2 and 7 by adding the missing “@”.",
+              "es": "Tendría que haber completado los correos de las filas 2 y 7 agregando la «@» que falta."
+            },
+            {
+              "en": "It converted row 5 to 2026-12-03, a date after today (April 6, 2026), without flagging it.",
+              "es": "Convirtió la fila 5 en 2026-12-03, una fecha posterior a hoy (6 de abril de 2026), sin marcarla."
+            }
+          ],
+          "correct": 2,
+          "feedback": {
+            "what": {
+              "en": "Read as month/day, row 5's 12/03/2026 becomes December 3, 2026, which hasn't happened yet on April 6, 2026; the AI wrote it as a clean date instead of flagging it.",
+              "es": "Leída como mes/día, la fecha 12/03/2026 de la fila 5 pasa a ser 3 de diciembre de 2026, que todavía no ocurrió el 6 de abril de 2026; la IA la escribió como fecha válida en vez de marcarla."
+            },
+            "why": {
+              "en": "A wrong last-contact date hides who needs follow-up and can make a client look recently contacted when they were not.",
+              "es": "Una fecha de último contacto equivocada oculta a quién hay que volver a llamar y puede hacer parecer reciente un contacto que no lo fue."
+            },
+            "check": {
+              "en": "Compare every converted date with the line “Today is April 6, 2026”. Only row 5 lands after it; it is probably March 12 written day/month.",
+              "es": "Compara cada fecha convertida con la línea «Hoy es 6 de abril de 2026». Solo la fila 5 queda después; probablemente sea el 12 de marzo escrito día/mes."
+            },
+            "fix": {
+              "en": "Flag row 5 to confirm with whoever entered it, and ask the AI to list every converted date later than today or readable both ways.",
+              "es": "Marca la fila 5 para confirmarla con quien la cargó, y pide a la IA que liste cada fecha convertida posterior a hoy o que se pueda leer de dos maneras."
+            },
+            "lesson": {
+              "en": "Test converted dates against today's date before saving them.",
+              "es": "Compara las fechas convertidas con la fecha de hoy antes de guardarlas."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "5: 2026-12-03",
+              "es": "5: 2026-12-03"
+            },
+            "material": {
+              "en": "Today is April 6, 2026.",
+              "es": "Hoy es 6 de abril de 2026."
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "administrative-assistant:t5",
+      "statement": {
+        "en": "Operate office equipment, such as fax machines, copiers, or phone systems and arrange for repairs when equipment malfunctions.",
+        "es": "Operar equipos de oficina, como faxes, fotocopiadoras o centrales telefónicas, y gestionar su reparación cuando fallan."
+      },
+      "onet_task_id": "20283",
+      "onet_importance": 4.06,
+      "source_id": "onet-31-tasks",
+      "mode": "presence",
+      "archetype": "hands_on",
+      "mode_note": {
+        "en": "Operating and checking equipment is hands-on work. AI can help you read an error code and write a clear repair request with the details the technician needs.",
+        "es": "Operar y revisar equipos es trabajo práctico. La IA puede ayudarte a interpretar un código de error y a redactar un pedido de reparación claro, con los datos que necesita el técnico."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Use AI before and after the physical work: preparation, checklists and records, never instead of your hands-on judgment.",
+          "es": "Usar IA antes y después del trabajo físico: preparación, listas de control y registros, nunca en lugar de tu criterio en el lugar."
+        },
+        "minutes": 15,
+        "input": {
+          "en": "The office copier (an invented “CopyMax 5”) shows error C-27 and prints a grey stripe on every page. An 80-page board pack has to be printed by 9 a.m. tomorrow.",
+          "es": "La fotocopiadora de la oficina (una «CopyMax 5» inventada) muestra el error C-27 e imprime una franja gris en cada página. Hay que imprimir un dossier de 80 páginas para la junta directiva antes de las 9:00 de mañana."
+        },
+        "steps": [
+          {
+            "en": "Read the invented job: The office copier (an invented “CopyMax 5”) shows error C-27 and prints a grey stripe on every page. An 80-page board pack has to be printed by 9 a.m. tomorrow.",
+            "es": "Lee el trabajo inventado: La fotocopiadora de la oficina (una «CopyMax 5» inventada) muestra el error C-27 e imprime una franja gris en cada página. Hay que imprimir un dossier de 80 páginas para la junta directiva antes de las 9:00 de mañana."
+          },
+          {
+            "en": "Ask the assistant for a preparation checklist (tools, parts, safety steps) for this job.",
+            "es": "Pídele al asistente una lista de preparación (herramientas, repuestos, pasos de seguridad) para este trabajo."
+          },
+          {
+            "en": "Cross out what's wrong or unsafe and add what experience tells you is missing.",
+            "es": "Tacha lo que esté mal o sea inseguro y agrega lo que tu experiencia dice que falta."
+          },
+          {
+            "en": "Ask it to turn your corrected notes into a short job record for the file.",
+            "es": "Pídele que convierta tus notas corregidas en un registro breve del trabajo para el archivo."
+          }
+        ],
+        "output": {
+          "en": "A corrected checklist and a short job record.",
+          "es": "Una lista corregida y un registro breve del trabajo."
+        },
+        "review": {
+          "en": "Safety steps follow the manufacturer's manual and your workplace's rules, never the AI's list alone.",
+          "es": "Los pasos de seguridad siguen el manual del fabricante y las reglas de tu trabajo, nunca solo la lista de la IA."
+        },
+        "success": {
+          "en": "The checklist saves you a forgotten item, and the record takes less time to write.",
+          "es": "La lista te ahorra un olvido, y el registro te lleva menos tiempo escribirlo."
+        },
+        "mobile": {
+          "en": "Made for the phone: dictate your notes on site and tidy them later.",
+          "es": "Pensado para el celular: dicta tus notas en el lugar y ordénalas después."
+        },
+        "prompt": {
+          "en": "My role: administrative assistant (secretary). Invented job: [paste the practice material].\nMake a preparation checklist: tools, parts, safety steps. Mark any step that must be checked against the manufacturer's manual. Then wait: I will correct it.",
+          "es": "Trabajo como asistente administrativo/a (secretario/a). Trabajo inventado: [pega el material de práctica].\nArma una lista de preparación: herramientas, repuestos, pasos de seguridad. Marca cualquier paso que deba comprobarse con el manual del fabricante. Después espera: yo la corrijo."
+        }
+      }
+    },
+    {
+      "id": "administrative-assistant:t6",
+      "statement": {
+        "en": "Set up and manage paper or electronic filing systems, recording information, updating paperwork, or maintaining documents, such as attendance records, correspondence, or other material.",
+        "es": "Organizar y gestionar sistemas de archivo en papel o electrónicos: registrar información, actualizar la documentación y conservar documentos como registros de asistencia, correspondencia u otros materiales."
+      },
+      "onet_task_id": "20282",
+      "onet_importance": 4,
+      "source_id": "onet-31-tasks",
+      "mode": "assist",
+      "archetype": "plan",
+      "mode_note": {
+        "en": "AI can propose a folder structure, naming rules and a cleanup schedule in minutes. You adjust them to how your team really searches and to the organization's retention rules.",
+        "es": "La IA puede proponer en minutos una estructura de carpetas, reglas de nombres y un calendario de limpieza. Tú los ajustas a cómo busca realmente tu equipo y a las reglas de conservación de la organización."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Get a first plan or schedule on paper quickly, then fix it with what only you know.",
+          "es": "Tener rápido un primer plan o cronograma por escrito, y corregirlo con lo que solo tú sabes."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "Project files for 2026 are split between a paper cabinet and a shared drive with 300 invented files named like “doc1_new.pdf”. Attendance sheets for four teams are kept in three different places, and an internal review is set for March 16.",
+          "es": "Los archivos de proyectos de 2026 están repartidos entre un armario de papel y una unidad compartida con 300 archivos inventados con nombres como «doc1_nuevo.pdf». Las hojas de cálculo de asistencia de cuatro equipos están en tres lugares distintos, y hay una revisión interna fijada para el 16 de marzo."
+        },
+        "steps": [
+          {
+            "en": "Read the invented situation: Project files for 2026 are split between a paper cabinet and a shared drive with 300 invented files named like “doc1_new.pdf”. Attendance sheets for four teams are kept in three different places, and an internal review is set for March 16.",
+            "es": "Lee la situación inventada: Los archivos de proyectos de 2026 están repartidos entre un armario de papel y una unidad compartida con 300 archivos inventados con nombres como «doc1_nuevo.pdf». Las hojas de cálculo de asistencia de cuatro equipos están en tres lugares distintos, y hay una revisión interna fijada para el 16 de marzo."
+          },
+          {
+            "en": "List the constraints you know from experience (people, deadlines, dependencies) that are not written there.",
+            "es": "Lista las restricciones que conoces por experiencia (personas, plazos, dependencias) que no están escritas ahí."
+          },
+          {
+            "en": "Ask the assistant for a step-by-step plan with dates and owners, including your constraints.",
+            "es": "Pídele al asistente un plan paso a paso con fechas y responsables, incluyendo tus restricciones."
+          },
+          {
+            "en": "Mark each step: realistic, needs change, or missing something. Fix the plan.",
+            "es": "Marca cada paso: realista, hay que cambiarlo o le falta algo. Corrige el plan."
+          }
+        ],
+        "output": {
+          "en": "A corrected plan with dates, owners and one risk per step.",
+          "es": "Un plan corregido con fechas, responsables y un riesgo por paso."
+        },
+        "review": {
+          "en": "Check dates against the calendar and that no person is assigned two things at once.",
+          "es": "Revisa las fechas contra el calendario y que nadie tenga dos cosas asignadas a la vez."
+        },
+        "success": {
+          "en": "You would actually use this plan, and you can name the step the AI got wrong.",
+          "es": "Usarías de verdad este plan, y puedes señalar el paso en que se equivocó la IA."
+        },
+        "mobile": {
+          "en": "Ask for the plan as a short numbered list that fits on a phone screen.",
+          "es": "Pide el plan como una lista numerada corta que entre en la pantalla del celular."
+        },
+        "prompt": {
+          "en": "My role: administrative assistant (secretary). The task: set up and manage paper or electronic filing systems, recording information, updating paperwork, or maintaining documents, such as attendance records, correspondence, or other material.\nInvented situation: [paste the practice material].\nKnown constraints: [people, deadlines, dependencies].\nMake a step-by-step plan with dates, an owner per step and the main risk of each step. Ask me one question first if anything essential is missing.",
+          "es": "Ayuda a una persona que trabaja como asistente administrativo/a (secretario/a) con esta tarea: organizar y gestionar sistemas de archivo en papel o electrónicos: registrar información, actualizar la documentación y conservar documentos como registros de asistencia, correspondencia u otros materiales.\nSituación inventada: [pégala].\nRestricciones conocidas: [personas, plazos, dependencias].\nArma un plan paso a paso con fechas, un responsable por paso y el riesgo principal de cada paso. Hazme primero una pregunta si falta algo esencial."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Turn a split, messy filing situation into a dated plan that is ready before an internal review, with AI drafting the first version.",
+          "es": "Convertir un archivo repartido y desordenado en un plan con fechas que esté listo antes de una revisión interna, con la IA redactando la primera versión."
+        },
+        "skills": [
+          "procedure",
+          "brief"
+        ],
+        "prerequisites": [
+          "brief",
+          "policy"
+        ],
+        "assist": {
+          "en": "An AI assistant can propose a folder structure that covers paper and digital files, a naming rule, and a week-by-week plan with owners up to the review date.",
+          "es": "Un asistente de IA puede proponer una estructura de carpetas que abarque papel y digital, una regla de nombres y un plan semana a semana con responsables hasta la fecha de la revisión."
+        },
+        "human_responsibility": {
+          "en": "You check the plan against your organization’s retention and signature rules, decide what may be scanned or must stay on paper, and agree dates with the people who will do the work.",
+          "es": "Tú compruebas el plan contra las reglas de conservación y de firmas de tu organización, decides qué se puede escanear y qué tiene que quedar en papel, y acuerdas las fechas con quienes van a hacer el trabajo."
+        },
+        "practice_data": {
+          "en": "Situation (invented), today is Monday, February 16, 2026; internal review on Monday, March 16.\nShared drive: 300 files; sample names: doc1_new.pdf · doc1_new(2).pdf · Bridge calc FINAL.xlsx · bridge-calcs-final-2.xlsx · scan 0212.pdf · site photos jan.zip · minutes.docx\nPaper cabinet: 4 drawers; signed contracts, site inspection forms with wet signatures, delivery notes.\nAttendance sheets for four teams (Design, Site, Survey, Admin): Design and Site on the drive in two different folders, Survey only on paper, Admin in an email inbox.\nInvented Fernhill rules: attendance sheets kept 3 years; signed originals are never destroyed, even after scanning.\nPeople: you (2 hours a week), Priya Nandi (Wednesdays), IT can create folders and permissions with 3 days’ notice.",
+          "es": "Situación (inventada), hoy es lunes 16 de febrero de 2026; revisión interna el lunes 16 de marzo.\nUnidad compartida: 300 archivos; muestra de nombres: doc1_nuevo.pdf · doc1_nuevo(2).pdf · Cálculo puente FINAL.xlsx · calculos-puente-final-2.xlsx · escaneo 0212.pdf · fotos obra ene.zip · acta.docx\nArmario de papel: 4 cajones; contratos firmados, formularios de inspección de obra con firma en tinta, notas de entrega.\nHojas de asistencia de cuatro equipos (Diseño, Obra, Topografía, Administración): Diseño y Obra en la unidad, en dos carpetas distintas; Topografía solo en papel; Administración en una casilla de correo.\nReglas inventadas de Fernhill: las hojas de asistencia se conservan 3 años; los originales firmados nunca se destruyen, aunque estén escaneados.\nPersonas: tú (2 horas por semana), Priya Nandi (los miércoles), IT puede crear carpetas y permisos con 3 días de aviso."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example): Week 1 (Feb 16–20): agree the structure 01_Projects/<Project>/ · 02_Attendance/<Team>/<YYYY> · 03_Admin/ and the rule YYYY-MM-DD_Project_Type_vNN; ask IT for folders by Feb 18. Week 2: move the Design, Site and Admin attendance sheets; Priya scans the Survey sheets on Wednesday, and the paper stays in drawer 1. Weeks 3–4: rename the 300 files in batches, oldest first. March 9: buffer week and spot check of 20 files. March 16: review.\nThe AI’s draft shredded paper after scanning and ended the work on March 16 itself; both broke the rules or left no margin, so they were changed.",
+          "es": "Ejemplo (ejemplo de FUTURO): Semana 1 (16–20 feb): acordar la estructura 01_Proyectos/<Proyecto>/ · 02_Asistencia/<Equipo>/<AAAA> · 03_Administración/ y la regla AAAA-MM-DD_Proyecto_Tipo_vNN; pedir las carpetas a IT antes del 18/2. Semana 2: mudar las hojas de asistencia de Diseño, Obra y Administración; Priya escanea las de Topografía el miércoles, y el papel queda en el cajón 1. Semanas 3–4: renombrar los 300 archivos por tandas. 9 de marzo: semana de margen y control de 20 archivos al azar. 16 de marzo: revisión.\nEl borrador de la IA destruía el papel después de escanearlo y terminaba el trabajo el mismo 16 de marzo; lo primero violaba las reglas y lo segundo no dejaba margen, así que se cambiaron."
+        },
+        "common_mistakes": [
+          {
+            "en": "Accepting a plan that destroys or moves originals the organization must keep.",
+            "es": "Aceptar un plan que destruye o mueve originales que la organización debe conservar."
+          },
+          {
+            "en": "Scheduling work for people who haven’t agreed to it or aren’t in that day.",
+            "es": "Asignar trabajo a personas que no lo aceptaron o que no están ese día."
+          },
+          {
+            "en": "Leaving no buffer between the last task and the review date.",
+            "es": "No dejar margen entre la última tarea y la fecha de la revisión."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Every step has a date, an owner and fits that person’s real availability.",
+            "es": "Cada paso tiene fecha y responsable, y encaja con la disponibilidad real de esa persona."
+          },
+          {
+            "en": "All four teams’ attendance sheets end up in one place you can name.",
+            "es": "Las hojas de asistencia de los cuatro equipos terminan en un solo lugar que puedes nombrar."
+          },
+          {
+            "en": "Nothing in the plan breaks the retention or signature rules.",
+            "es": "Nada del plan rompe las reglas de conservación o de firmas."
+          },
+          {
+            "en": "The plan finishes at least one week before the review.",
+            "es": "El plan termina al menos una semana antes de la revisión."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Write the ongoing routine that keeps the files in order after the review, so the cleanup never has to be done again from zero.",
+            "es": "Escribir la rutina continua que mantiene el archivo en orden después de la revisión, para que la limpieza nunca vuelva a hacerse desde cero."
+          },
+          "steps": [
+            {
+              "en": "Ask for a monthly 20-minute check: what to look for, where, and who signs it off.",
+              "es": "Pide un control mensual de 20 minutos: qué buscar, dónde y quién lo aprueba."
+            },
+            {
+              "en": "Add a yearly step for the retention rule (which attendance sheets reach 3 years and what happens to them, with approval).",
+              "es": "Agrega un paso anual para la regla de conservación (qué hojas de asistencia cumplen 3 años y qué pasa con ellas, con aprobación)."
+            },
+            {
+              "en": "Test the routine on an invented month with five misfiled documents and see if it finds all five.",
+              "es": "Prueba la rutina con un mes inventado con cinco documentos mal archivados y mira si encuentra los cinco."
+            }
+          ],
+          "prompt": {
+            "en": "We use this structure: [structure] and this naming rule: [rule]. Retention rules: [rules]. Write a monthly 20-minute filing check and a yearly retention step for [team]. For each step: what to check, where, who does it, who approves. Never include deleting or destroying anything without a named approver. Mark anything that depends on our policies.",
+            "es": "Usamos esta estructura: [estructura] y esta regla de nombres: [regla]. Reglas de conservación: [reglas]. Escribe un control mensual de archivo de 20 minutos y un paso anual de conservación para [equipo]. Para cada paso: qué revisar, dónde, quién lo hace y quién aprueba. Nunca incluyas borrar o destruir algo sin una persona que lo apruebe con nombre. Marca todo lo que dependa de nuestras políticas."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Draft the plan for one real folder or cabinet with an approved tool, check it against your actual retention policy and show it to your manager before moving anything.",
+            "es": "Redacta el plan para una carpeta o un armario real con una herramienta aprobada, compruébalo contra tu política de conservación real y muéstraselo a tu jefe/a antes de mover nada."
+          },
+          "simulated": {
+            "en": "Invent a second office with a different deadline and two people with less time, and plan it again.",
+            "es": "Inventa una segunda oficina con otro plazo y dos personas con menos tiempo, y vuelve a planificar."
+          }
+        },
+        "privacy": {
+          "en": "Attendance sheets and signed documents contain personal data: describe them by type and count, never paste their contents into an unapproved tool.",
+          "es": "Las hojas de asistencia y los documentos firmados tienen datos personales: descríbelos por tipo y cantidad, nunca pegues su contenido en una herramienta no aprobada."
+        },
+        "starter_prompt": {
+          "en": "I work as an administrative assistant and I'm practising how to plan a filing clean-up before an internal review, using an invented situation.\nUsing only the situation below:\n1) Draft a week-by-week plan with a date and an owner for each step, matching each person's real availability.\n2) Propose a folder structure and a file-naming rule, and say where all four teams' attendance sheets will end up.\n3) Check every step against the invented Fernhill rules and leave at least one week before the review.\nThis is a draft for me to agree with the people involved. Cite the line of the situation behind each step and tell me what you are unsure about.\n\n{material}",
+          "es": "Trabajo como asistente administrativo/a y estoy practicando cómo planificar el orden de los archivos antes de una revisión interna, con una situación inventada.\nUsando solo la situación de abajo:\n1) Redacta un plan semana por semana con fecha y responsable para cada paso, según la disponibilidad real de cada persona.\n2) Propón una estructura de carpetas y una regla de nombres de archivo, y di dónde quedarán las hojas de asistencia de los cuatro equipos.\n3) Comprueba cada paso contra las reglas inventadas de Fernhill y deja al menos una semana antes de la revisión.\nEs un borrador para acordar con los involucrados. Cita la línea de la situación detrás de cada paso y dime de qué no estás seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 1,
+          "error_type": "constraint_violation",
+          "ai_answer": {
+            "en": "Draft plan (review Monday, March 16):\nWeek 1 (Feb 16–20): agree the structure 01_Projects/Project · 02_Attendance/Team/Year · 03_Admin and the naming rule YYYY-MM-DD_Project_Type_vNN. You ask IT for the folders on Monday Feb 16; with 3 days' notice they're ready by Thursday Feb 19.\nWeek 2 (Feb 23–27): you move the Design and Site attendance sheets and export the Admin ones from the inbox. Priya scans the Survey sheets on Wednesday Feb 25; the paper sheets stay in drawer 1.\nWeek 3 (Mar 2–6): rename files in batches, oldest first. On Wednesday Mar 4 Priya scans the signed contracts and site inspection forms; once scanned, the paper can be shredded to free the cabinet.\nWeek 4 (Mar 9–13): buffer and spot check of 20 files.\nAll four teams' sheets end up in 02_Attendance.\nUnsure: whether 2 hours a week is enough for 300 files.",
+            "es": "Borrador del plan (revisión el lunes 16 de marzo):\nSemana 1 (16–20 de feb): acordar la estructura 01_Proyectos/Proyecto · 02_Asistencia/Equipo/Año · 03_Administración y la regla de nombres AAAA-MM-DD_Proyecto_Tipo_vNN. Tú pides las carpetas a IT el lunes 16; con 3 días de aviso están listas el jueves 19.\nSemana 2 (23–27 de feb): tú mueves las hojas de asistencia de Diseño y Obra y exportas las de Administración desde la casilla. Priya escanea las hojas de Topografía el miércoles 25; las hojas en papel quedan en el cajón 1.\nSemana 3 (2–6 de mar): renombrar archivos por tandas, de los más viejos a los más nuevos. El miércoles 4 Priya escanea los contratos firmados y los formularios de inspección; una vez escaneados, el papel se puede triturar para liberar el armario.\nSemana 4 (9–13 de mar): margen y control al azar de 20 archivos.\nLas hojas de los cuatro equipos quedan en 02_Asistencia.\nDuda: si 2 horas por semana alcanzan para 300 archivos."
+          },
+          "question": {
+            "en": "What did the AI get wrong?",
+            "es": "¿En qué se equivocó la IA?"
+          },
+          "options": [
+            {
+              "en": "It schedules Priya's scanning on Wednesdays, but Priya isn't available on Wednesdays.",
+              "es": "Programa los escaneos de Priya los miércoles, pero Priya no está disponible los miércoles."
+            },
+            {
+              "en": "It lets the signed contracts and inspection forms be shredded after scanning; the rules say signed originals are never destroyed.",
+              "es": "Permite triturar los contratos firmados y los formularios de inspección después de escanearlos; las reglas dicen que los originales firmados nunca se destruyen."
+            },
+            {
+              "en": "It wastes Week 4 on a buffer instead of finishing the renaming right before the review.",
+              "es": "Desperdicia la semana 4 como margen en vez de terminar de renombrar justo antes de la revisión."
+            }
+          ],
+          "correct": 1,
+          "feedback": {
+            "what": {
+              "en": "Week 3 says the paper can be shredded once the signed contracts and inspection forms are scanned, which breaks the rule “signed originals are never destroyed, even after scanning”.",
+              "es": "La semana 3 dice que el papel se puede triturar una vez escaneados los contratos firmados y los formularios de inspección, y eso rompe la regla «los originales firmados nunca se destruyen, aunque estén escaneados»."
+            },
+            "why": {
+              "en": "Destroyed originals can't be recovered, and a plan that does it could leave the organization without documents it is required to keep.",
+              "es": "Un original destruido no se recupera, y un plan que lo haga puede dejar a la organización sin documentos que tiene que conservar."
+            },
+            "check": {
+              "en": "Read each step that touches paper against the two invented Fernhill rules, word by word.",
+              "es": "Lee cada paso que toca papel contra las dos reglas inventadas de Fernhill, palabra por palabra."
+            },
+            "fix": {
+              "en": "Change Week 3 so the originals go back to the cabinet after scanning, and ask the AI to list every step that moves or removes paper with the rule that allows it.",
+              "es": "Cambia la semana 3 para que los originales vuelvan al armario después del escaneo, y pide a la IA que liste cada paso que mueve o saca papel con la regla que lo permite."
+            },
+            "lesson": {
+              "en": "Before accepting a plan, check every step that discards something against the retention rules.",
+              "es": "Antes de aceptar un plan, compara cada paso que descarta algo con las reglas de conservación."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "once scanned, the paper can be shredded to free the cabinet",
+              "es": "una vez escaneados, el papel se puede triturar para liberar el armario"
+            },
+            "material": {
+              "en": "signed originals are never destroyed, even after scanning",
+              "es": "los originales firmados nunca se destruyen, aunque estén escaneados"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "administrative-assistant:t7",
+      "statement": {
+        "en": "Operate electronic mail systems and coordinate the flow of information, internally or with other organizations.",
+        "es": "Operar sistemas de correo electrónico y coordinar el flujo de información, dentro de la organización o con otras organizaciones."
+      },
+      "onet_task_id": "2813",
+      "onet_importance": 3.95,
+      "source_id": "onet-31-tasks",
+      "mode": "assist",
+      "archetype": "summarize",
+      "mode_note": {
+        "en": "AI can summarize long email threads and suggest who needs each item. You confirm anything with a deadline, money or a commitment before passing it on.",
+        "es": "La IA puede resumir hilos de correo largos y sugerir quién necesita cada cosa. Tú confirmas todo lo que tenga un plazo, dinero o un compromiso antes de reenviarlo."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Turn long material into the few points that matter, and catch what a summary leaves out.",
+          "es": "Convertir material largo en los pocos puntos que importan, y detectar lo que un resumen deja afuera."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "An invented 14-message email thread between Fernhill, a supplier and a client about moving a site visit. Along the way the date changed twice and someone agreed to send revised drawings by Friday.",
+          "es": "Un hilo inventado de 14 correos entre Fernhill, un proveedor y un cliente sobre el cambio de fecha de una visita a obra. En el camino la fecha cambió dos veces y alguien se comprometió a enviar planos corregidos antes del viernes."
+        },
+        "steps": [
+          {
+            "en": "Read the invented material: An invented 14-message email thread between Fernhill, a supplier and a client about moving a site visit. Along the way the date changed twice and someone agreed to send revised drawings by Friday.",
+            "es": "Lee el material inventado: Un hilo inventado de 14 correos entre Fernhill, un proveedor y un cliente sobre el cambio de fecha de una visita a obra. En el camino la fecha cambió dos veces y alguien se comprometió a enviar planos corregidos antes del viernes."
+          },
+          {
+            "en": "Before using AI, write the three points you think matter most.",
+            "es": "Antes de usar IA, escribe los tres puntos que te parecen más importantes."
+          },
+          {
+            "en": "Ask the assistant for a summary in the shape the reader needs (the worked example shows one), quoting the line each point comes from.",
+            "es": "Pídele al asistente un resumen con la forma que necesita quien lo va a leer (el ejemplo resuelto muestra una), citando la línea de donde sale cada punto."
+          },
+          {
+            "en": "Compare its summary with your three points. Find anything it missed, added or overstated.",
+            "es": "Compara su resumen con tus tres puntos. Busca lo que omitió, agregó o exageró."
+          }
+        ],
+        "output": {
+          "en": "A short summary in the shape the reader needs, with the source line for each point, and a note of what the AI missed.",
+          "es": "Un resumen breve con la forma que necesita quien lo va a leer, con la línea de origen de cada punto, y una nota de lo que omitió la IA."
+        },
+        "review": {
+          "en": "Every point must trace back to a line in the material. Anything without a source is deleted.",
+          "es": "Cada punto tiene que salir de una línea del material. Lo que no tenga fuente se borra."
+        },
+        "success": {
+          "en": "Someone who didn't read the material could act on your summary without being misled.",
+          "es": "Alguien que no leyó el material podría actuar con tu resumen sin que lo induzca a error."
+        },
+        "mobile": {
+          "en": "Paste the material into the phone app; use the voice note for your own three points.",
+          "es": "Pega el material en la app del celular; usa una nota de voz para tus tres puntos."
+        },
+        "prompt": {
+          "en": "Summarize the invented material below for someone whose role is: administrative assistant (secretary).\nUse the shape that reader needs: [for example 1) decisions, 2) open questions, 3) next steps with an owner — or a three-line handoff, or agreed / disputed / unknown].\nAfter each point, quote the exact line it comes from. If something is unclear, say so instead of guessing.\n\n[paste the practice material]",
+          "es": "Resume el material inventado de abajo para una persona que trabaja como asistente administrativo/a (secretario/a).\nUsa la forma que necesita quien lo va a leer: [por ejemplo 1) decisiones, 2) preguntas abiertas, 3) próximos pasos con responsable — o un traspaso de tres líneas, o acordado / en disputa / sin saber].\nDespués de cada punto, cita la línea exacta de donde sale. Si algo no está claro, dilo en lugar de adivinar.\n\n[pega el material de práctica]"
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Turn a long email thread into the current state of things: final date, commitments with owners, and what is still open.",
+          "es": "Convertir un hilo largo de correos en el estado actual de las cosas: fecha final, compromisos con responsable y lo que sigue abierto."
+        },
+        "skills": [
+          "verify",
+          "brief"
+        ],
+        "prerequisites": [
+          "privacy"
+        ],
+        "assist": {
+          "en": "An AI assistant can read all 14 messages at once, list each decision with the message it comes from, and draft a short update for each person who needs it.",
+          "es": "Un asistente de IA puede leer los 14 mensajes de una vez, listar cada decisión con el mensaje de donde sale y redactar una actualización breve para cada persona que la necesite."
+        },
+        "human_responsibility": {
+          "en": "You check that each point reflects the latest message on that topic, not an earlier one, and you confirm money and commitments with the people involved before passing them on.",
+          "es": "Tú compruebas que cada punto refleja el último mensaje sobre ese tema, no uno anterior, y confirmas dinero y compromisos con las personas involucradas antes de reenviarlos."
+        },
+        "practice_data": {
+          "en": "Thread “Calloway Bridge site visit” (invented, March 2026):\n#1 Rosa Delgado (Marlow Homes, client): Can we move the site visit from Tue Mar 10 to Thu Mar 12?\n#2 Omar Fenwick (Fernhill): Mar 12 works for us. Jonas, can the scaffolding be ready?\n#3 Jonas Pell (Pell Scaffolding, supplier): Ready by Mar 11 if we get the revised drawings.\n#4 Omar: Drawings are on the way.\n#5 Rosa: Sorry, our director can’t do Mar 12. Is Fri Mar 13 possible?\n#6 Jonas: Mar 13 is fine for scaffolding.\n#7 Omar: Mar 13 at 10:00 then. I’ll send the revised drawings by Friday, Mar 6.\n#8 Rosa: Who covers the extra crane hour?\n#9 Jonas: The crane hour is 340; we’ll invoice Fernhill.\n#10 Omar: Let’s discuss the crane cost internally first. Please don’t invoice yet.\n#11 Rosa: Could the visit start at 9:00 instead?\n#12 Omar: 9:30 is the earliest we can do.\n#13 Rosa: 9:30 on Mar 13, confirmed.\n#14 Jonas: Noted. I need site access passes for 3 people by Mar 11.",
+          "es": "Hilo «Visita a obra Puente Calloway» (inventado, marzo de 2026):\n#1 Rosa Delgado (Marlow Homes, cliente): ¿Podemos pasar la visita a obra del martes 10 de marzo al jueves 12?\n#2 Omar Fenwick (Fernhill): El 12 nos sirve. Jonas, ¿puede estar listo el andamio?\n#3 Jonas Pell (Pell Scaffolding, proveedor): Listo para el 11 si recibimos los planos corregidos.\n#4 Omar: Los planos van en camino.\n#5 Rosa: Perdón, nuestro director no puede el 12. ¿Se puede el viernes 13?\n#6 Jonas: El 13 está bien para el andamio.\n#7 Omar: Entonces el 13 a las 10:00. Envío los planos corregidos antes del viernes 6 de marzo.\n#8 Rosa: ¿Quién paga la hora extra de grúa?\n#9 Jonas: La hora de grúa cuesta 340; se la facturamos a Fernhill.\n#10 Omar: Primero hablemos internamente el costo de la grúa. Por favor no facturen todavía.\n#11 Rosa: ¿La visita podría empezar a las 9:00?\n#12 Omar: Lo más temprano que podemos es 9:30.\n#13 Rosa: 9:30 del 13 de marzo, confirmado.\n#14 Jonas: Anotado. Necesito pases de acceso a obra para 3 personas antes del 11 de marzo."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example): Site visit: Fri Mar 13 at 9:30 (#12, #13). Commitments: Omar sends revised drawings by Fri Mar 6 (#7); 3 site access passes needed by Wed Mar 11 (#14), owner not named → ask Omar who handles it. Open: who pays the 340 crane hour; Omar asked Jonas not to invoice yet (#9, #10). Send to: Omar (drawings, passes, crane), Jonas (time change to 9:30).\nThe AI’s summary gave the time as 10:00 from message #7, which #12 and #13 replaced, and said the crane cost was “agreed”; checking each point against its message number caught both.",
+          "es": "Ejemplo (ejemplo de FUTURO): Visita a obra: viernes 13 de marzo a las 9:30 (#12, #13). Compromisos: Omar envía los planos corregidos antes del viernes 6 de marzo (#7); hacen falta 3 pases de acceso antes del miércoles 11 (#14), sin responsable → preguntar a Omar quién se ocupa. Abierto: quién paga la hora de grúa de 340; Omar pidió a Jonas que no facture todavía (#9, #10). Avisar a Omar (planos, pases, grúa) y a Jonas (nuevo horario).\nEl resumen de la IA ponía las 10:00 del mensaje #7, que el #12 y el #13 reemplazaron, y decía que el costo de la grúa estaba «acordado»; comprobar cada punto contra su número de mensaje detectó las dos cosas."
+        },
+        "common_mistakes": [
+          {
+            "en": "Reporting a date or time from an early message that a later one changed.",
+            "es": "Informar una fecha u horario de un mensaje temprano que otro posterior cambió."
+          },
+          {
+            "en": "Turning an open question about money into “agreed”.",
+            "es": "Convertir una pregunta abierta sobre dinero en algo «acordado»."
+          },
+          {
+            "en": "Listing a task without noticing that nobody owns it.",
+            "es": "Listar una tarea sin notar que nadie es responsable de ella."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Every point cites the message number it comes from, and it is the latest message on that topic.",
+            "es": "Cada punto cita el número de mensaje de donde sale, y es el último mensaje sobre ese tema."
+          },
+          {
+            "en": "Each commitment has a date and an owner, or is flagged “no owner”.",
+            "es": "Cada compromiso tiene fecha y responsable, o queda marcado «sin responsable»."
+          },
+          {
+            "en": "Anything involving money is listed as open unless a message clearly closes it.",
+            "es": "Todo lo que tenga dinero figura como abierto salvo que un mensaje lo cierre con claridad."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Build a thread tracker you can rerun every time a new message arrives, so the summary stays current without rereading everything.",
+            "es": "Armar un registro del hilo que puedas volver a usar cada vez que llega un mensaje nuevo, para que el resumen siga al día sin releer todo."
+          },
+          "steps": [
+            {
+              "en": "Ask for a fixed table: topic, current status, source message, owner, due date, open/closed.",
+              "es": "Pide una tabla fija: tema, estado actual, mensaje de origen, responsable, fecha límite, abierto/cerrado."
+            },
+            {
+              "en": "Invent messages #15 and #16 (one moves the visit again, one closes the crane question) and ask it to update only the affected rows.",
+              "es": "Inventa los mensajes #15 y #16 (uno vuelve a mover la visita, otro cierra lo de la grúa) y pídele que actualice solo las filas afectadas."
+            },
+            {
+              "en": "Check that the old values were replaced, not kept beside the new ones.",
+              "es": "Comprueba que los valores viejos se reemplazaron y no quedaron al lado de los nuevos."
+            }
+          ],
+          "prompt": {
+            "en": "Here is the current tracker for the thread [thread name]: [paste table]. New messages: [paste invented messages]. Update only the rows these messages change. For each change, show old value → new value and the message number. Mark any money or commitment that is not explicitly confirmed as OPEN. Do not add facts that are not in the messages.",
+            "es": "Este es el registro actual del hilo [nombre del hilo]: [pega la tabla]. Mensajes nuevos: [pega mensajes inventados]. Actualiza solo las filas que cambian con estos mensajes. Para cada cambio, muestra valor anterior → valor nuevo y el número de mensaje. Marca como ABIERTO cualquier dinero o compromiso que no esté confirmado de forma explícita. No agregues datos que no estén en los mensajes."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Summarize one real long thread with an approved tool, citing message numbers, and have one person in the thread confirm the summary before you forward it.",
+            "es": "Resume un hilo largo real con una herramienta aprobada, citando números de mensaje, y pide a una persona del hilo que confirme el resumen antes de reenviarlo."
+          },
+          "simulated": {
+            "en": "Write an invented 10-message thread where the price changes twice and one task is never assigned, and summarize it.",
+            "es": "Escribe un hilo inventado de 10 mensajes en el que el precio cambie dos veces y una tarea nunca se asigne, y resúmelo."
+          }
+        },
+        "privacy": {
+          "en": "Real email threads include names, addresses and prices from other organizations: use only approved tools, and remove signatures and contact details before pasting.",
+          "es": "Los hilos de correo reales incluyen nombres, direcciones y precios de otras organizaciones: usa solo herramientas aprobadas y quita firmas y datos de contacto antes de pegar."
+        },
+        "starter_prompt": {
+          "en": "I work as an administrative assistant and I'm practising how to summarize a long, invented email thread.\nUsing only the messages below:\n1) Give the final date and time of the site visit.\n2) List every commitment with its owner and deadline, or mark it “no owner”.\n3) List what is still open, especially anything about money.\nFor each point, cite the message number, and make sure it is the latest message on that topic. Do not treat anything as agreed unless a message clearly says so. Tell me what you are unsure about.\n\n{material}",
+          "es": "Trabajo como asistente administrativo/a y estoy practicando cómo resumir un hilo de correos largo e inventado.\nUsando solo los mensajes de abajo:\n1) Indica la fecha y la hora finales de la visita a obra.\n2) Enumera cada compromiso con su responsable y su plazo, o márcalo «sin responsable».\n3) Enumera lo que sigue abierto, sobre todo lo que tenga que ver con dinero.\nEn cada punto, cita el número de mensaje y asegúrate de que sea el último sobre ese tema. No des nada por acordado salvo que un mensaje lo diga claramente. Dime de qué no estás seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "outdated_info",
+          "ai_answer": {
+            "en": "Calloway Bridge site visit, current state:\nSite visit: Friday, March 13 at 10:00 (#7). Rosa's director couldn't do March 12 (#5), and Jonas confirmed March 13 works for the scaffolding (#6).\nCommitments:\n- Omar sends the revised drawings by Friday, March 6 (#7).\n- Site access passes for 3 people needed by March 11 (#14). No owner named; ask Omar who handles it.\nOpen:\n- The 340 crane hour: Jonas said he would invoice Fernhill (#9), but Omar asked him not to invoice yet and to discuss it internally first (#10). Not agreed.\nSend to: Omar (drawings, passes, crane cost), Jonas (confirmation of the date).\nUnsure: nothing.",
+            "es": "Visita a obra Puente Calloway, estado actual:\nVisita a obra: viernes 13 de marzo a las 10:00 (#7). El director de Rosa no podía el 12 (#5), y Jonas confirmó que el 13 sirve para el andamio (#6).\nCompromisos:\n- Omar envía los planos corregidos antes del viernes 6 de marzo (#7).\n- Hacen falta pases de acceso a obra para 3 personas antes del 11 de marzo (#14). Sin responsable; preguntar a Omar quién se encarga.\nAbierto:\n- La hora de grúa de 340: Jonas dijo que la facturaría a Fernhill (#9), pero Omar le pidió no facturar todavía y hablarlo primero internamente (#10). No está acordado.\nEnviar a: Omar (planos, pases, costo de la grúa), Jonas (confirmación de la fecha).\nDudas: ninguna."
+          },
+          "question": {
+            "en": "What did the AI get wrong?",
+            "es": "¿En qué se equivocó la IA?"
+          },
+          "options": [
+            {
+              "en": "The time: 10:00 comes from #7, but #12 and #13 changed it to 9:30.",
+              "es": "La hora: las 10:00 salen del #7, pero el #12 y el #13 la cambiaron a las 9:30."
+            },
+            {
+              "en": "The crane cost should be listed as agreed, since Jonas said he would invoice Fernhill.",
+              "es": "El costo de la grúa tenía que figurar como acordado, porque Jonas dijo que se lo facturaría a Fernhill."
+            },
+            {
+              "en": "The access passes do have an owner: Jonas takes care of them in #14.",
+              "es": "Los pases de acceso sí tienen responsable: Jonas se ocupa de ellos en el #14."
+            }
+          ],
+          "correct": 0,
+          "feedback": {
+            "what": {
+              "en": "The AI gave 10:00 from message #7; Rosa asked for an earlier start (#11), Omar offered 9:30 (#12) and Rosa confirmed 9:30 on March 13 (#13).",
+              "es": "La IA dio las 10:00 del mensaje #7; Rosa pidió empezar antes (#11), Omar ofreció las 9:30 (#12) y Rosa confirmó las 9:30 del 13 de marzo (#13)."
+            },
+            "why": {
+              "en": "People who read only the summary would arrive half an hour late, with the client already on site.",
+              "es": "Quien lea solo el resumen llegaría media hora tarde, con el cliente ya en la obra."
+            },
+            "check": {
+              "en": "For each topic, read the thread from the bottom up and stop at the first message that mentions it: for the time, that is #13.",
+              "es": "Para cada tema, lee el hilo de abajo hacia arriba y detente en el primer mensaje que lo mencione: para la hora, es el #13."
+            },
+            "fix": {
+              "en": "Correct the time to 9:30, tell Jonas about the change, and ask the AI to give the latest message number for every point it reports.",
+              "es": "Corrige la hora a las 9:30, avísale a Jonas del cambio y pide a la IA el número del último mensaje de cada punto que informe."
+            },
+            "lesson": {
+              "en": "In a thread, the last message on a topic wins; check from the bottom up.",
+              "es": "En un hilo, manda el último mensaje sobre cada tema; revisa de abajo hacia arriba."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "Friday, March 13 at 10:00 (#7)",
+              "es": "viernes 13 de marzo a las 10:00 (#7)"
+            },
+            "material": {
+              "en": "#13 Rosa: 9:30 on Mar 13, confirmed.",
+              "es": "#13 Rosa: 9:30 del 13 de marzo, confirmado."
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "administrative-assistant:t8",
+      "statement": {
+        "en": "Schedule and confirm appointments for clients, customers, or supervisors.",
+        "es": "Programar y confirmar citas para clientes o supervisores."
+      },
+      "onet_task_id": "2801",
+      "onet_importance": 3.93,
+      "source_id": "onet-31-tasks",
+      "mode": "assist",
+      "archetype": "plan",
+      "mode_note": {
+        "en": "AI can propose a schedule that fits everyone's availability and draft the confirmation messages. You check it against the real calendar and confirm with each person.",
+        "es": "La IA puede proponer un horario que encaje con la disponibilidad de todos y redactar los mensajes de confirmación. Tú lo compruebas contra el calendario real y confirmas con cada persona."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Get a first plan or schedule on paper quickly, then fix it with what only you know.",
+          "es": "Tener rápido un primer plan o cronograma por escrito, y corregirlo con lo que solo tú sabes."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "Book three invented client meetings next week for the director, Hugo Brandt: each takes one hour, he is out on Tuesday and only free in the morning on Thursday, and one client, Marlow Homes, can only meet after 2 p.m.",
+          "es": "Agenda tres reuniones inventadas con clientes la semana que viene para el director, Hugo Brandt: cada una dura una hora, él no está el martes y el jueves solo tiene libre la mañana, y un cliente, Marlow Homes, solo puede después de las 14:00."
+        },
+        "steps": [
+          {
+            "en": "Read the invented situation: Book three invented client meetings next week for the director, Hugo Brandt: each takes one hour, he is out on Tuesday and only free in the morning on Thursday, and one client, Marlow Homes, can only meet after 2 p.m.",
+            "es": "Lee la situación inventada: Agenda tres reuniones inventadas con clientes la semana que viene para el director, Hugo Brandt: cada una dura una hora, él no está el martes y el jueves solo tiene libre la mañana, y un cliente, Marlow Homes, solo puede después de las 14:00."
+          },
+          {
+            "en": "List the constraints you know from experience (people, deadlines, dependencies) that are not written there.",
+            "es": "Lista las restricciones que conoces por experiencia (personas, plazos, dependencias) que no están escritas ahí."
+          },
+          {
+            "en": "Ask the assistant for a step-by-step plan with dates and owners, including your constraints.",
+            "es": "Pídele al asistente un plan paso a paso con fechas y responsables, incluyendo tus restricciones."
+          },
+          {
+            "en": "Mark each step: realistic, needs change, or missing something. Fix the plan.",
+            "es": "Marca cada paso: realista, hay que cambiarlo o le falta algo. Corrige el plan."
+          }
+        ],
+        "output": {
+          "en": "A corrected plan with dates, owners and one risk per step.",
+          "es": "Un plan corregido con fechas, responsables y un riesgo por paso."
+        },
+        "review": {
+          "en": "Check dates against the calendar and that no person is assigned two things at once.",
+          "es": "Revisa las fechas contra el calendario y que nadie tenga dos cosas asignadas a la vez."
+        },
+        "success": {
+          "en": "You would actually use this plan, and you can name the step the AI got wrong.",
+          "es": "Usarías de verdad este plan, y puedes señalar el paso en que se equivocó la IA."
+        },
+        "mobile": {
+          "en": "Ask for the plan as a short numbered list that fits on a phone screen.",
+          "es": "Pide el plan como una lista numerada corta que entre en la pantalla del celular."
+        },
+        "prompt": {
+          "en": "My role: administrative assistant (secretary). The task: schedule and confirm appointments for clients, customers, or supervisors.\nInvented situation: [paste the practice material].\nKnown constraints: [people, deadlines, dependencies].\nMake a step-by-step plan with dates, an owner per step and the main risk of each step. Ask me one question first if anything essential is missing.",
+          "es": "Ayuda a una persona que trabaja como asistente administrativo/a (secretario/a) con esta tarea: programar y confirmar citas para clientes o supervisores.\nSituación inventada: [pégala].\nRestricciones conocidas: [personas, plazos, dependencias].\nArma un plan paso a paso con fechas, un responsable por paso y el riesgo principal de cada paso. Hazme primero una pregunta si falta algo esencial."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Fit several meetings into a busy week with AI proposing the slots, and catch the constraints it ignores before anyone gets an invitation.",
+          "es": "Encajar varias reuniones en una semana ocupada con la IA proponiendo los horarios, y detectar las restricciones que ignora antes de que alguien reciba una invitación."
+        },
+        "skills": [
+          "brief",
+          "verify"
+        ],
+        "prerequisites": [
+          "brief"
+        ],
+        "assist": {
+          "en": "An AI assistant can lay the constraints side by side, propose slots that fit all of them and draft the confirmation message for each client.",
+          "es": "Un asistente de IA puede poner las restricciones lado a lado, proponer horarios que cumplan con todas y redactar el mensaje de confirmación para cada cliente."
+        },
+        "human_responsibility": {
+          "en": "You check every slot against the real calendar, add what isn’t written (travel time, preparation), and send invitations only after each client confirms.",
+          "es": "Tú compruebas cada horario contra el calendario real, agregas lo que no está escrito (traslados, preparación) y envías las invitaciones solo después de que cada cliente confirme."
+        },
+        "practice_data": {
+          "en": "Hugo Brandt’s calendar next week (invented), working hours 9:00–17:00:\nMon: 9:00–12:00 site visit; 15:00–16:00 internal meeting.\nTue: out of office all day.\nWed: 9:00–10:00 team meeting; 13:00–14:00 lunch with a partner.\nThu: free 9:00–12:00; 12:00–17:00 design review.\nFri: 9:00–11:00 board meeting; leaves at 15:00.\nClients (invented), one hour each:\nMarlow Homes: only after 14:00, at Fernhill’s office.\nCastell Concrete: at their yard, 30 minutes’ drive each way.\nNorthgate Water: video call, mornings only.",
+          "es": "Agenda de Hugo Brandt la semana que viene (inventada), horario laboral 9:00–17:00:\nLun: 9:00–12:00 visita a obra; 15:00–16:00 reunión interna.\nMar: fuera de la oficina todo el día.\nMié: 9:00–10:00 reunión de equipo; 13:00–14:00 almuerzo con un socio.\nJue: libre de 9:00 a 12:00; 12:00–17:00 revisión de diseño.\nVie: 9:00–11:00 reunión de la junta directiva; se va a las 15:00.\nClientes (inventados), una hora cada uno:\nMarlow Homes: solo después de las 14:00, en la oficina de Fernhill.\nCastell Concrete: en su planta, a 30 minutos de viaje por trayecto.\nNorthgate Water: videollamada, solo por la mañana."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example): Marlow Homes: Wed 14:00–15:00 at Fernhill (after 14:00, free). Castell Concrete: Wed 10:30–11:30 at their yard; Hugo leaves at 10:00 and is back at 12:00, before lunch. Northgate Water: Thu 9:00–10:00 by video (morning). Backup slots: Marlow Mon 16:00, Northgate Fri 11:00. Each client gets a message proposing the slot and asking them to confirm; invitations go out only after replies.\nThe AI first put Marlow Homes on Thursday at 14:00, inside the design review, and booked Castell at 10:00 with no travel time; checking against the calendar caught both.",
+          "es": "Ejemplo (ejemplo de FUTURO): Marlow Homes: miércoles 14:00–15:00 en Fernhill (después de las 14:00, libre). Castell Concrete: miércoles 10:30–11:30 en su planta; Hugo sale a las 10:00 y vuelve a las 12:00, antes del almuerzo. Northgate Water: jueves 9:00–10:00 por video (mañana). Horarios de reserva: Marlow lunes 16:00, Northgate viernes 11:00. Cada cliente recibe un mensaje que propone el horario y pide confirmación; las invitaciones salen solo después de las respuestas.\nLa IA primero puso a Marlow Homes el jueves a las 14:00, en plena revisión de diseño, y agendó Castell a las 10:00 sin tiempo de viaje; comprobarlo contra la agenda detectó las dos cosas."
+        },
+        "common_mistakes": [
+          {
+            "en": "Forgetting travel time for meetings away from the office.",
+            "es": "Olvidar el tiempo de traslado de las reuniones fuera de la oficina."
+          },
+          {
+            "en": "Sending calendar invitations before the client has confirmed the slot.",
+            "es": "Enviar invitaciones de calendario antes de que el cliente confirme el horario."
+          },
+          {
+            "en": "Trusting the AI’s “all constraints met” without checking each one.",
+            "es": "Confiar en el «se cumplen todas las restricciones» de la IA sin comprobar cada una."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Each proposed slot is free in the calendar, including travel before and after.",
+            "es": "Cada horario propuesto está libre en la agenda, incluido el traslado antes y después."
+          },
+          {
+            "en": "Each client’s own constraint (after 14:00, mornings only) is met.",
+            "es": "Se cumple la restricción propia de cada cliente (después de las 14:00, solo por la mañana)."
+          },
+          {
+            "en": "Every meeting has a backup slot in case a client says no.",
+            "es": "Cada reunión tiene un horario de reserva por si un cliente dice que no."
+          },
+          {
+            "en": "You can name the slot the AI got wrong.",
+            "es": "Puedes señalar el horario en que se equivocó la IA."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Write a reusable scheduling brief with the executive’s standing rules, and use it to handle a cancellation without breaking the rest of the week.",
+            "es": "Escribir una instrucción de agenda reutilizable con las reglas fijas del directivo, y usarla para resolver una cancelación sin romper el resto de la semana."
+          },
+          "steps": [
+            {
+              "en": "List Hugo’s standing rules: travel buffers, no meetings after 16:30 on Fridays, 15 minutes between back-to-back meetings.",
+              "es": "Lista las reglas fijas de Hugo: margen para traslados, nada después de las 16:30 los viernes, 15 minutos entre reuniones seguidas."
+            },
+            {
+              "en": "Invent a change: Castell Concrete cancels Wednesday and can only do Thursday. Ask for a new plan that moves as few meetings as possible.",
+              "es": "Inventa un cambio: Castell Concrete cancela el miércoles y solo puede el jueves. Pide un plan nuevo que mueva la menor cantidad posible de reuniones."
+            },
+            {
+              "en": "Check the new plan against every rule and note which meetings changed and why.",
+              "es": "Comprueba el plan nuevo contra cada regla y anota qué reuniones cambiaron y por qué."
+            }
+          ],
+          "prompt": {
+            "en": "Standing rules for [executive]: [rules]. Current calendar: [calendar]. Meetings already confirmed: [list]. Change: [cancellation or new request]. Propose a new plan that moves as few confirmed meetings as possible. For each slot, show which rules you checked. List anything that would need the executive’s decision instead of mine.",
+            "es": "Reglas fijas de [directivo/a]: [reglas]. Agenda actual: [agenda]. Reuniones ya confirmadas: [lista]. Cambio: [cancelación o pedido nuevo]. Propón un plan nuevo que mueva la menor cantidad posible de reuniones confirmadas. Para cada horario, muestra qué reglas comprobaste. Lista todo lo que necesitaría una decisión del directivo/a en lugar de la mía."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Plan one real week of meetings with an approved tool, describing appointments by type rather than by name, and confirm each slot with the calendar and the people involved.",
+            "es": "Planifica una semana real de reuniones con una herramienta aprobada, describiendo las citas por tipo y no por nombre, y confirma cada horario con la agenda y con las personas involucradas."
+          },
+          "simulated": {
+            "en": "Invent a week with five meetings, two locations and one person in another time zone, and schedule it.",
+            "es": "Inventa una semana con cinco reuniones, dos lugares y una persona en otra zona horaria, y agéndala."
+          }
+        },
+        "privacy": {
+          "en": "A real calendar shows who meets whom and why: don’t paste it into an unapproved tool; use “Client A, 1 hour, mornings only” instead of names.",
+          "es": "Una agenda real muestra quién se reúne con quién y para qué: no la pegues en una herramienta no aprobada; usa «Cliente A, 1 hora, solo por la mañana» en lugar de nombres."
+        },
+        "starter_prompt": {
+          "en": "I work as an administrative assistant and I'm practising how to schedule client meetings in a busy, invented calendar.\nUsing only the calendar and the client constraints below:\n1) Propose one slot for each client meeting, plus a backup slot.\n2) For each slot, show that it is free and meets the client's constraint, and include travel time before and after any meeting away from the office.\n3) Draft a short message to each client proposing the slot and asking them to confirm.\nDo not send or book anything; I check and send. Tell me which slots you are unsure about.\n\n{material}",
+          "es": "Trabajo como asistente administrativo/a y estoy practicando cómo programar reuniones con clientes en una agenda llena e inventada.\nUsando solo la agenda y las condiciones de los clientes que están abajo:\n1) Propón un horario para cada reunión con clientes, más un horario de reserva.\n2) Para cada horario, muestra que está libre y que cumple la condición del cliente, e incluye el tiempo de viaje antes y después de cada reunión fuera de la oficina.\n3) Redacta un mensaje corto para cada cliente proponiendo el horario y pidiendo que lo confirme.\nNo envíes ni reserves nada; yo reviso y envío. Dime de qué horarios no estás seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "constraint_violation",
+          "ai_answer": {
+            "en": "Proposed slots for Hugo Brandt:\nMarlow Homes: Wednesday 15:00–16:00 at Fernhill. After 14:00 and free after lunch. Backup: Monday 16:00–17:00.\nCastell Concrete: Wednesday 10:00–11:00 at their yard. The team meeting ends at 10:00, and Hugo is back by 11:30 with plenty of time before the 13:00 lunch. Backup: Monday 12:30–13:30 at their yard, back by 14:00.\nNorthgate Water: Thursday 9:00–10:00 by video, a morning slot. Backup: Friday 11:00–12:00.\nAll constraints met.\nDraft message: “Hello, we'd like to propose a one-hour meeting with Hugo Brandt on Wednesday at 15:00 at our office. Could you confirm whether this works for you?”\nUnsure: nothing.",
+            "es": "Horarios propuestos para Hugo Brandt:\nMarlow Homes: miércoles 15:00–16:00 en Fernhill. Después de las 14:00 y libre después del almuerzo. Reserva: lunes 16:00–17:00.\nCastell Concrete: miércoles 10:00–11:00 en su planta. La reunión de equipo termina a las 10:00, y Hugo vuelve a las 11:30 con tiempo de sobra antes del almuerzo de las 13:00. Reserva: lunes 12:30–13:30 en su planta, de vuelta a las 14:00.\nNorthgate Water: jueves 9:00–10:00 por video, en horario de mañana. Reserva: viernes 11:00–12:00.\nTodas las condiciones se cumplen.\nMensaje borrador: «Hola, queremos proponerle una reunión de una hora con Hugo Brandt el miércoles a las 15:00 en nuestra oficina. ¿Podría confirmarnos si le queda bien?»\nDudas: ninguna."
+          },
+          "question": {
+            "en": "What did the AI get wrong?",
+            "es": "¿En qué se equivocó la IA?"
+          },
+          "options": [
+            {
+              "en": "Northgate Water's Thursday 9:00 slot isn't possible, because Thursday is taken by the design review.",
+              "es": "El horario del jueves a las 9:00 para Northgate Water no es posible, porque el jueves está ocupado por la revisión de diseño."
+            },
+            {
+              "en": "Marlow Homes' Monday 16:00 backup clashes with Hugo's internal meeting.",
+              "es": "La reserva del lunes a las 16:00 para Marlow Homes choca con la reunión interna de Hugo."
+            },
+            {
+              "en": "Castell at 10:00 on Wednesday leaves no time for the 30-minute drive after the team meeting ends at 10:00.",
+              "es": "Castell el miércoles a las 10:00 no deja tiempo para los 30 minutos de viaje después de la reunión de equipo, que termina a las 10:00."
+            }
+          ],
+          "correct": 2,
+          "feedback": {
+            "what": {
+              "en": "Hugo's team meeting runs until 10:00 and the yard is 30 minutes away, so a 10:00 start at the yard is impossible; the earliest is 10:30.",
+              "es": "La reunión de equipo de Hugo dura hasta las 10:00 y la planta queda a 30 minutos, así que empezar a las 10:00 allí es imposible; lo más temprano son las 10:30."
+            },
+            "why": {
+              "en": "Proposing a slot that can't work means a late arrival or a second round of messages with the client.",
+              "es": "Proponer un horario que no funciona termina en una llegada tarde o en otra ronda de mensajes con el cliente."
+            },
+            "check": {
+              "en": "For each meeting away from the office, add 30 minutes before and after and see if that whole block is free: Wednesday 9:30–11:30 overlaps the 9:00–10:00 team meeting.",
+              "es": "Para cada reunión fuera de la oficina, suma 30 minutos antes y después y fíjate si todo ese bloque está libre: el miércoles de 9:30 a 11:30 se superpone con la reunión de equipo de 9:00 a 10:00."
+            },
+            "fix": {
+              "en": "Move Castell to Wednesday 10:30–11:30 (back at 12:00, before lunch) and ask the AI to show the travel blocks in its plan.",
+              "es": "Pasa Castell al miércoles 10:30–11:30 (de vuelta a las 12:00, antes del almuerzo) y pide a la IA que muestre los bloques de viaje en su plan."
+            },
+            "lesson": {
+              "en": "An “all constraints met” is a claim to check, not a result.",
+              "es": "Un «todas las condiciones se cumplen» es una afirmación a comprobar, no un resultado."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "Castell Concrete: Wednesday 10:00–11:00 at their yard.",
+              "es": "Castell Concrete: miércoles 10:00–11:00 en su planta."
+            },
+            "material": {
+              "en": "Castell Concrete: at their yard, 30 minutes’ drive each way.",
+              "es": "Castell Concrete: en su planta, a 30 minutos de viaje por trayecto."
+            }
+          }
+        }
+      }
+    }
+  ],
+  "exposure": {
+    "isco08": "4120",
+    "gradient": "Exposed: Gradient 3",
+    "mean": 0.58,
+    "highest": [
+      {
+        "task": "Screening requests for meetings or appointments and helping to organize meetings",
+        "score": 0.76
+      },
+      {
+        "task": "Dealing with routine correspondence on their own initiative",
+        "score": 0.64
+      },
+      {
+        "task": "Checking, formatting and transcribing correspondence, minutes and reports from dictation, electronic documents or written drafts to conform to office standards, using typewriter, personal computer or other word processing equipment",
+        "score": 0.64
+      }
+    ],
+    "lowest": [
+      {
+        "task": "Dealing with incoming or outgoing mail",
+        "score": 0.41
+      },
+      {
+        "task": "Scanning, recording and distributing mail, correspondence and documents",
+        "score": 0.52
+      },
+      {
+        "task": "Organizing and supervising filing systems",
+        "score": 0.55
+      }
+    ],
+    "source_id": "ilo-2025-genai-index"
+  },
+  "scenario": {
+    "en": "Practice setting: you work at Fernhill Engineering, an invented civil engineering firm with 40 staff. Every name, project and figure in these exercises is made up.",
+    "es": "Escenario de práctica: trabajas en Fernhill Engineering, una empresa de ingeniería civil inventada con 40 personas. Todos los nombres, proyectos y cifras de estos ejercicios son inventados."
+  },
+  "sources": [
+    "onet-31-tasks",
+    "onet-31-ratings",
+    "onet-31-titles",
+    "futuro-editorial",
+    "ilo-2025-genai-index"
+  ],
+  "review": {
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": "ISCO: Empate 3343/4120; 4120 (Secretaries, general)."
+  }
+}

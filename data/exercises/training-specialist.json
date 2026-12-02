@@ -1,0 +1,1800 @@
+{
+  "id": "training-specialist",
+  "status": "draft",
+  "family": "education",
+  "onet_soc": "13-1151.00",
+  "isco08": "2424",
+  "title": {
+    "en": "Training and development specialist",
+    "es": "Especialista en capacitación y desarrollo"
+  },
+  "synonyms": {
+    "en": [
+      "Instructional Designer",
+      "L&D Specialist",
+      "Training Coordinator",
+      "Training and Development Specialists",
+      "Computer Training Specialist",
+      "Corporate Trainer",
+      "Job Training Specialist",
+      "Leadership Development Specialist",
+      "Learning and Development Consultant",
+      "Learning and Development Specialist (L and D Specialist)",
+      "Management Development Specialist",
+      "Trainer",
+      "Training and Development Consultant",
+      "Training Specialist",
+      "Applications Trainer",
+      "Apprenticeship and Training Representative",
+      "Auxiliary Personnel Inservice Coordinator",
+      "Bilingual Trainer",
+      "Certified EPIC Trainer",
+      "Computer Software Training Specialist",
+      "Computer Technology Trainer",
+      "Course Developer",
+      "Courseware Developer",
+      "Curriculum Developer",
+      "Curriculum Writer",
+      "Cyber Instructional Curriculum Developer",
+      "Cyber Instructor",
+      "Cyber Workforce Developer",
+      "Development Associate",
+      "Development Coordinator"
+    ],
+    "es": [
+      "especialista en capacitación",
+      "especialista en formación",
+      "capacitador",
+      "capacitadora",
+      "formador",
+      "formadora",
+      "analista de capacitación",
+      "analista de formación",
+      "coordinador de capacitación",
+      "coordinadora de capacitación",
+      "responsable de formación",
+      "técnico de formación",
+      "técnica de formación",
+      "instructor corporativo",
+      "diseñador instruccional"
+    ]
+  },
+  "summary": {
+    "en": "Finds out what people at work need to learn, then designs, delivers and measures the training that helps them do it.",
+    "es": "Detecta qué necesitan aprender las personas en el trabajo y luego diseña, dicta y mide la capacitación que las ayuda a lograrlo."
+  },
+  "tasks": [
+    {
+      "id": "training-specialist:t1",
+      "statement": {
+        "en": "Present information with a variety of instructional techniques or formats, such as role playing, simulations, team exercises, group discussions, videos, or lectures.",
+        "es": "Presentar información con diversas técnicas o formatos de enseñanza, como juegos de roles, simulaciones, ejercicios en equipo, debates grupales, videos o exposiciones."
+      },
+      "onet_task_id": "94",
+      "onet_importance": 4.65,
+      "source_id": "onet-31-tasks",
+      "mode": "presence",
+      "archetype": "people",
+      "mode_note": {
+        "en": "Leading a live session depends on reading the group and adjusting on the spot. AI can help you rehearse the difficult moments and prepare variations of an activity.",
+        "es": "Conducir una sesión en vivo depende de leer al grupo y ajustar sobre la marcha. La IA puede ayudarte a ensayar los momentos difíciles y a preparar variantes de una actividad."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Prepare for a conversation that only you can have, using AI to rehearse and anticipate.",
+          "es": "Prepararte para una conversación que solo tú puedes tener, usando la IA para ensayar y anticipar."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "Tomorrow you run an invented 90-minute workshop on giving feedback for 14 new shift supervisors. In the last group, one participant, Dario, refused to join the role-play and said: “This is just theater, it won't work on the line.”",
+          "es": "Mañana das un taller inventado de 90 minutos sobre cómo dar retroalimentación a 14 supervisores/as de turno nuevos/as. En el grupo anterior, un participante, Darío, se negó a hacer el juego de roles y dijo: «Esto es puro teatro, en la línea no sirve»."
+        },
+        "steps": [
+          {
+            "en": "Read the invented situation: Tomorrow you run an invented 90-minute workshop on giving feedback for 14 new shift supervisors. In the last group, one participant, Dario, refused to join the role-play and said: “This is just theater, it won't work on the line.”",
+            "es": "Lee la situación inventada: Mañana das un taller inventado de 90 minutos sobre cómo dar retroalimentación a 14 supervisores/as de turno nuevos/as. En el grupo anterior, un participante, Darío, se negó a hacer el juego de roles y dijo: «Esto es puro teatro, en la línea no sirve»."
+          },
+          {
+            "en": "Write what you want the other person to understand or agree to, and what you will not concede.",
+            "es": "Escribe qué quieres que la otra persona entienda o acepte, y en qué no vas a ceder."
+          },
+          {
+            "en": "Ask the assistant to play the other person, with realistic objections, for five exchanges.",
+            "es": "Pídele al asistente que haga de la otra persona, con objeciones realistas, durante cinco intercambios."
+          },
+          {
+            "en": "Write the two sentences that worked best and the objection you weren't ready for.",
+            "es": "Escribe las dos frases que mejor funcionaron y la objeción para la que no estabas preparado/a."
+          }
+        ],
+        "output": {
+          "en": "A one-page preparation note: goal, limits, two key sentences, one hard objection and your answer.",
+          "es": "Una nota de preparación de una página: objetivo, límites, dos frases clave, una objeción difícil y tu respuesta."
+        },
+        "review": {
+          "en": "The real conversation is yours: listen to the actual person, not the rehearsal.",
+          "es": "La conversación real es tuya: escucha a la persona real, no al ensayo."
+        },
+        "success": {
+          "en": "You feel better prepared and have an answer for the hardest objection.",
+          "es": "Te sientes mejor preparado/a y tienes una respuesta para la objeción más difícil."
+        },
+        "mobile": {
+          "en": "Use the voice mode of the assistant's app to rehearse out loud.",
+          "es": "Usa el modo de voz de la app del asistente para ensayar en voz alta."
+        },
+        "prompt": {
+          "en": "Help me rehearse. My role: training and development specialist. Invented situation: [paste the practice material].\nYou play [the other person], with realistic objections. After five exchanges, stop and tell me: what worked, what sounded defensive, and one objection I haven't answered well.",
+          "es": "Ayúdame a ensayar. Trabajo como especialista en capacitación y desarrollo. Situación inventada: [pégala].\nTú haces de [la otra persona], con objeciones realistas. Después de cinco intercambios, para y dime: qué funcionó, qué sonó a la defensiva y una objeción que no respondí bien."
+        }
+      }
+    },
+    {
+      "id": "training-specialist:t2",
+      "statement": {
+        "en": "Obtain, organize, or develop training procedure manuals, guides, or course materials, such as handouts or visual materials.",
+        "es": "Obtener, organizar o elaborar manuales de procedimientos de capacitación, guías o materiales de curso, como apuntes o materiales visuales."
+      },
+      "onet_task_id": "20475",
+      "onet_importance": 4.62,
+      "source_id": "onet-31-tasks",
+      "mode": "assist",
+      "archetype": "explain",
+      "mode_note": {
+        "en": "AI can turn dense source material into a first draft of a guide or handout quickly. You check every step against the actual procedure and with someone who does the job.",
+        "es": "La IA puede convertir rápido un material técnico denso en un primer borrador de guía o apunte. Tú compruebas cada paso contra el procedimiento real y con alguien que hace ese trabajo."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Prepare a clear explanation or learning material faster, adapted to who will receive it.",
+          "es": "Preparar más rápido una explicación o un material de aprendizaje claro, adaptado a quien lo va a recibir."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "The procedure for the new invented label printer is a 6-page engineering memo full of jargon. Line operators, who have little time to read between shifts, need a one-page guide they can follow at the machine.",
+          "es": "El procedimiento de la nueva impresora de etiquetas inventada es un memorando de ingeniería de 6 páginas lleno de jerga. El personal de línea, que tiene poco tiempo para leer entre turnos, necesita una guía de una página que pueda seguir junto a la máquina."
+        },
+        "steps": [
+          {
+            "en": "Read the invented case: The procedure for the new invented label printer is a 6-page engineering memo full of jargon. Line operators, who have little time to read between shifts, need a one-page guide they can follow at the machine.",
+            "es": "Lee el caso inventado: El procedimiento de la nueva impresora de etiquetas inventada es un memorando de ingeniería de 6 páginas lleno de jerga. El personal de línea, que tiene poco tiempo para leer entre turnos, necesita una guía de una página que pueda seguir junto a la máquina."
+          },
+          {
+            "en": "Write who the audience is and what they must be able to do afterwards.",
+            "es": "Escribe quién es el público y qué tiene que poder hacer después."
+          },
+          {
+            "en": "Ask the assistant for an explanation at that level, with one example and three check questions.",
+            "es": "Pídele al asistente una explicación a ese nivel, con un ejemplo y tres preguntas de comprobación."
+          },
+          {
+            "en": "Correct anything inaccurate or too generic using your own experience, and add one real-world tip of yours.",
+            "es": "Corrige con tu experiencia lo que sea inexacto o demasiado genérico, y agrega un consejo práctico tuyo."
+          }
+        ],
+        "output": {
+          "en": "A one-page explanation with an example, three check questions and your own tip.",
+          "es": "Una explicación de una página con un ejemplo, tres preguntas de comprobación y tu consejo propio."
+        },
+        "review": {
+          "en": "Verify every rule or fact against your organization's actual guidance (or a public official source).",
+          "es": "Verifica cada regla o dato contra la guía real de tu organización (o una fuente oficial pública)."
+        },
+        "success": {
+          "en": "A person at that level could follow it, and nothing in it contradicts the official guidance.",
+          "es": "Una persona de ese nivel podría seguirla, y nada de lo que dice contradice la guía oficial."
+        },
+        "mobile": {
+          "en": "Ask for the explanation in short paragraphs and edit it in your notes app.",
+          "es": "Pide la explicación en párrafos cortos y edítala en tu app de notas."
+        },
+        "prompt": {
+          "en": "My role: training and development specialist. I need to explain [topic] to [audience and their level].\nInvented case to use as the example: [paste the practice material].\nWrite a clear explanation (max 250 words), one worked example and three questions to check understanding. Mark anything that depends on local rules so I can verify it.",
+          "es": "Trabajo como especialista en capacitación y desarrollo. Necesito explicarle [tema] a [público y su nivel].\nCaso inventado para usar de ejemplo: [pega el material de práctica].\nEscribe una explicación clara (máximo 250 palabras), un ejemplo resuelto y tres preguntas para comprobar que se entendió. Marca todo lo que dependa de reglas locales para que yo lo verifique."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Turn a dense technical procedure into a one-page guide people can follow at the machine, without losing a single step or warning.",
+          "es": "Convertir un procedimiento técnico denso en una guía de una página que se pueda seguir junto a la máquina, sin perder ningún paso ni advertencia."
+        },
+        "skills": [
+          "brief",
+          "procedure"
+        ],
+        "prerequisites": [
+          "brief"
+        ],
+        "assist": {
+          "en": "An AI assistant can translate jargon into short plain steps, put them in working order and suggest a one-page layout with warnings first.",
+          "es": "Un asistente de IA puede traducir la jerga a pasos breves y claros, ordenarlos como se hacen en la práctica y sugerir un diseño de una página con las advertencias primero."
+        },
+        "human_responsibility": {
+          "en": "You check every step against the memo and at the machine with an operator, keep every safety warning, and get engineering’s sign-off before the guide goes up.",
+          "es": "Tú compruebas cada paso contra el memorando y junto a la máquina con un/a operario/a, conservas cada advertencia de seguridad y consigues la aprobación de ingeniería antes de colgar la guía."
+        },
+        "practice_data": {
+          "en": "Memo ENG-112 (invented), “LP-40 label printer: media changeover”, key sections:\n§2.1 Prior to media changeover, halt the line and initiate printhead lift via lever L2; confirm the head status LED transitions from green to amber.\n§2.3 Media must be installed with the thermal-coated side facing the printhead (arrow printed on the roll core). Incorrect orientation yields blank output without error indication.\n§3.1 Following installation, close the head and execute calibration (hold FEED 3 s) to re-sense the label gap. Omitting calibration may cause misregistration and unreadable codes.\n§4.2 Printhead surfaces reach 60 °C during operation; allow 5 minutes cool-down before contact.\n§5.0 Clean the printhead with an isopropyl alcohol swab every 3 roll changes; do not use the line’s general degreaser.\nAudience: line operators at Corvel Foods, reading between shifts, standing at the machine, wearing gloves.",
+          "es": "Memorando ENG-112 (inventado), «Impresora de etiquetas LP-40: cambio de rollo», secciones clave:\n§2.1 Previo al cambio del medio, detener la línea e iniciar la elevación del cabezal mediante la palanca L2; confirmar la transición del LED de estado del cabezal de verde a ámbar.\n§2.3 El medio debe instalarse con la cara térmica orientada hacia el cabezal (flecha impresa en el núcleo del rollo). Una orientación incorrecta produce salida en blanco sin indicación de error.\n§3.1 Tras la instalación, cerrar el cabezal y ejecutar la calibración (mantener FEED 3 s) para volver a detectar el espacio entre etiquetas. Omitirla puede causar desfase y códigos ilegibles.\n§4.2 Las superficies del cabezal alcanzan 60 °C en operación; esperar 5 minutos de enfriamiento antes de tocarlas.\n§5.0 Limpiar el cabezal con un hisopo de alcohol isopropílico cada 3 cambios de rollo; no usar el desengrasante general de la línea.\nPúblico: personal de línea de Corvel Foods, que lee entre turnos, de pie junto a la máquina y con guantes."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example), “Changing the label roll — LP-40”: (1) Stop the line. Wait 5 minutes: the head gets hot (60 °C). (2) Pull lever L2. The light turns amber. (3) Load the roll with the arrow on the core pointing to the head. Wrong way = blank labels, no error shown. (4) Close the head. Hold FEED for 3 seconds. (5) Every 3rd roll: clean the head with an alcohol swab, never degreaser. The AI’s draft put the cool-down at the end and dropped “no error shown”; walking through it at the machine with an operator caught both before engineering signed it off.",
+          "es": "Ejemplo (ejemplo de FUTURO), «Cambio del rollo de etiquetas — LP-40»: (1) Detén la línea. Espera 5 minutos: el cabezal quema (60 °C). (2) Tira de la palanca L2. La luz pasa a ámbar. (3) Coloca el rollo con la flecha del núcleo hacia el cabezal. Al revés = etiquetas en blanco, sin aviso de error. (4) Cierra el cabezal. Mantén FEED 3 segundos. (5) Cada 3 rollos: limpia el cabezal con hisopo de alcohol, nunca con desengrasante. El borrador de la IA ponía el enfriamiento al final y omitía «sin aviso de error»; recorrerlo junto a la máquina con un operario detectó las dos cosas antes de la aprobación de ingeniería."
+        },
+        "common_mistakes": [
+          {
+            "en": "Losing or moving a safety warning while simplifying.",
+            "es": "Perder o cambiar de lugar una advertencia de seguridad al simplificar."
+          },
+          {
+            "en": "Changing a value (temperature, seconds, how often to clean) in the rewrite.",
+            "es": "Cambiar un valor (temperatura, segundos, cada cuánto limpiar) al reescribir."
+          },
+          {
+            "en": "Publishing the guide without testing it at the machine with someone who does the job.",
+            "es": "Publicar la guía sin probarla junto a la máquina con alguien que hace ese trabajo."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Each step traces back to a memo section.",
+            "es": "Cada paso sale de una sección del memorando."
+          },
+          {
+            "en": "Every number matches the memo: 5 min, 60 °C, 3 s, every 3 rolls.",
+            "es": "Cada número coincide con el memorando: 5 min, 60 °C, 3 s, cada 3 rollos."
+          },
+          {
+            "en": "Each warning appears before the step it applies to.",
+            "es": "Cada advertencia aparece antes del paso al que se refiere."
+          },
+          {
+            "en": "An operator followed the guide once without having to ask you anything.",
+            "es": "Un/a operario/a siguió la guía una vez sin tener que preguntarte nada."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Make the guide work for people who won’t read it: a visual version with very short steps, plus a 2-minute spot check that shows whether it is being followed.",
+            "es": "Hacer que la guía funcione para quien no la va a leer: una versión visual con pasos muy breves, más un control de 2 minutos que muestre si se está siguiendo."
+          },
+          "steps": [
+            {
+              "en": "Ask for a version with at most 8 words per step and a description of the photo each step needs.",
+              "es": "Pide una versión con un máximo de 8 palabras por paso y la descripción de la foto que necesita cada paso."
+            },
+            {
+              "en": "Ask for a 5-question spot check a team lead can do at the machine in 2 minutes.",
+              "es": "Pide un control de 5 preguntas que un/a líder de equipo pueda hacer junto a la máquina en 2 minutos."
+            },
+            {
+              "en": "Test both with two invented profiles (a new hire and a 10-year veteran) and fix what each would skip.",
+              "es": "Prueba las dos cosas con dos perfiles inventados (alguien recién ingresado y alguien con 10 años en la línea) y corrige lo que cada uno se saltaría."
+            }
+          ],
+          "prompt": {
+            "en": "Source procedure (invented): [memo sections]. Audience: [who, where, constraints such as gloves or noise]. Write a one-page guide: at most [n] steps, at most 8 words each, every warning placed before the step it applies to, every number copied exactly, and the section number in brackets after each step. Describe one photo per step. Then list anything from the source you left out, and why.",
+            "es": "Procedimiento fuente (inventado): [secciones del memorando]. Público: [quién, dónde, condiciones como guantes o ruido]. Escribe una guía de una página: como máximo [n] pasos, de 8 palabras cada uno como máximo, cada advertencia antes del paso al que se refiere, cada número copiado exacto y el número de sección entre corchetes después de cada paso. Describe una foto por paso. Después lista lo que dejaste fuera del texto fuente, y por qué."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Turn one non-confidential procedure from your workplace into a one-page guide, with a tool your workplace has approved, and have the process owner sign it off.",
+            "es": "Convierte un procedimiento no confidencial de tu trabajo en una guía de una página, con una herramienta que tu trabajo aprobó, y haz que la apruebe la persona responsable del proceso."
+          },
+          "simulated": {
+            "en": "Invent a one-page technical note for another machine (for example, a carton sealer) and turn it into a guide.",
+            "es": "Inventa una nota técnica de una página para otra máquina (por ejemplo, una selladora de cajas) y conviértela en guía."
+          }
+        },
+        "privacy": {
+          "en": "Internal procedures and equipment documents can be confidential: practice with invented ones, and use only approved tools for the ones from your workplace.",
+          "es": "Los procedimientos internos y los documentos de equipos pueden ser confidenciales: practica con inventados y usa solo herramientas aprobadas para los de tu trabajo."
+        },
+        "starter_prompt": {
+          "en": "I work as a training specialist and I'm practising with an invented technical memo. Help me turn it into a one-page guide that line operators can follow standing at the machine, wearing gloves.\nUse short numbered steps in the order the operator actually does them. Keep every step, value (temperatures, seconds, minutes, intervals) and warning from the memo, and cite the section each step comes from.\nAfter the guide, list anything you shortened or moved.\nThis is a draft for engineering to sign off. End by telling me what you are least sure about.\n\n{material}",
+          "es": "Trabajo como especialista en capacitación y estoy practicando con un memorando técnico inventado. Ayúdame a convertirlo en una guía de una página que el personal de línea pueda seguir de pie junto a la máquina y con guantes.\nUsa pasos cortos y numerados en el orden en que el operario los hace de verdad. Mantén cada paso, valor (temperaturas, segundos, minutos, frecuencias) y advertencia del memorando, y cita la sección de donde sale cada paso.\nDespués de la guía, lista lo que hayas acortado o cambiado de lugar.\nEs un borrador para que ingeniería lo apruebe. Termina diciéndome de qué estás menos seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "lost_context",
+          "ai_answer": {
+            "en": "Changing the label roll, LP-40\n1. Stop the line. (§2.1)\n2. Pull lever L2 to lift the head. Check that the light turns from green to amber. (§2.1)\n3. Load the roll with the arrow on the core pointing to the head. Wrong way = blank labels, no error shown. (§2.3)\n4. Close the head. Hold FEED for 3 seconds to calibrate. Skip it and codes may be unreadable. (§3.1)\n5. Every 3rd roll: clean the head with an alcohol swab. Never use the line degreaser. (§5.0)\n6. Careful: the head reaches 60 °C. Let it cool for 5 minutes. (§4.2)\nChanges: wording simplified, nothing removed.\nLeast sure: whether operators can press FEED for 3 seconds while wearing gloves.",
+            "es": "Cambio del rollo de etiquetas, LP-40\n1. Detén la línea. (§2.1)\n2. Tira de la palanca L2 para levantar el cabezal. Comprueba que la luz pase de verde a ámbar. (§2.1)\n3. Coloca el rollo con la flecha del núcleo apuntando al cabezal. Al revés = etiquetas en blanco, sin aviso de error. (§2.3)\n4. Cierra el cabezal. Mantén FEED 3 segundos para calibrar. Si no lo haces, los códigos pueden quedar ilegibles. (§3.1)\n5. Cada 3 rollos: limpia el cabezal con un hisopo de alcohol. Nunca uses el desengrasante de la línea. (§5.0)\n6. Cuidado: el cabezal llega a 60 °C. Deja que se enfríe 5 minutos. (§4.2)\nCambios: redacción simplificada, no se quitó nada.\nMenos seguro: si se puede mantener FEED 3 segundos con guantes."
+          },
+          "question": {
+            "en": "What did the AI get wrong in this guide?",
+            "es": "¿En qué se equivocó la IA en esta guía?"
+          },
+          "options": [
+            {
+              "en": "It changed the cleaning interval: the memo says every 3 shifts, not every 3rd roll.",
+              "es": "Cambió la frecuencia de limpieza: el memorando dice cada 3 turnos, no cada 3 rollos."
+            },
+            {
+              "en": "It dropped the warning that a roll loaded the wrong way prints blank labels with no error shown.",
+              "es": "Quitó la advertencia de que un rollo colocado al revés imprime etiquetas en blanco sin aviso de error."
+            },
+            {
+              "en": "It put the 5-minute cool-down last, after the steps where operators touch the head; §4.2 says to wait before contact.",
+              "es": "Puso el enfriamiento de 5 minutos al final, después de los pasos en que se toca el cabezal; el §4.2 dice que hay que esperar antes de tocarlo."
+            }
+          ],
+          "correct": 2,
+          "feedback": {
+            "what": {
+              "en": "Step 6 says to let the head cool for 5 minutes, but by then the operator has already lifted it, loaded the roll and closed it. §4.2 says “allow 5 minutes cool-down before contact”.",
+              "es": "El paso 6 dice que se enfríe 5 minutos, pero para entonces el operario ya levantó el cabezal, colocó el rollo y lo cerró. El §4.2 dice «esperar 5 minutos de enfriamiento antes de tocarlas»."
+            },
+            "why": {
+              "en": "Operators follow a one-page guide in order. A warning placed after the risky steps doesn't protect anyone from a 60 °C surface.",
+              "es": "El personal sigue una guía de una página en orden. Una advertencia puesta después de los pasos de riesgo no protege a nadie de una superficie a 60 °C."
+            },
+            "check": {
+              "en": "For each warning, find the first step where it matters: “before contact” means before step 2, the first time hands go near the head. Then see where the guide puts it.",
+              "es": "Para cada advertencia, busca el primer paso en el que importa: «antes de tocarlas» significa antes del paso 2, la primera vez que las manos se acercan al cabezal. Después mira dónde la puso la guía."
+            },
+            "fix": {
+              "en": "Make it step 2: “Wait 5 minutes: the head gets hot (60 °C).” Then walk through the guide at the machine with an operator before engineering signs it off.",
+              "es": "Conviértela en el paso 2: «Espera 5 minutos: el cabezal está caliente (60 °C)». Después recorre la guía junto a la máquina con un operario antes de que ingeniería la apruebe."
+            },
+            "lesson": {
+              "en": "A safety warning only works if it comes before the step it protects.",
+              "es": "Una advertencia de seguridad solo sirve si va antes del paso que protege."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "6. Careful: the head reaches 60 °C. Let it cool for 5 minutes. (§4.2)",
+              "es": "6. Cuidado: el cabezal llega a 60 °C. Deja que se enfríe 5 minutos. (§4.2)"
+            },
+            "material": {
+              "en": "allow 5 minutes cool-down before contact",
+              "es": "esperar 5 minutos de enfriamiento antes de tocarlas"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "training-specialist:t3",
+      "statement": {
+        "en": "Evaluate modes of training delivery, such as in-person or virtual, to optimize training effectiveness, training costs, or environmental impacts.",
+        "es": "Evaluar modalidades de capacitación, como presencial o virtual, para optimizar su eficacia, sus costos o su impacto ambiental."
+      },
+      "onet_task_id": "19559",
+      "onet_importance": 4.45,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "analyze",
+      "mode_note": {
+        "en": "AI can lay out the costs, reach and trade-offs of each format. You check the figures and whether people can actually access each option.",
+        "es": "La IA puede ordenar los costos, el alcance y las ventajas y desventajas de cada modalidad. Tú compruebas las cifras y si las personas pueden acceder de verdad a cada opción."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Use AI to lay out options and arguments, while the judgment stays yours.",
+          "es": "Usar IA para ordenar opciones y argumentos, mientras el juicio sigue siendo tuyo."
+        },
+        "minutes": 25,
+        "input": {
+          "en": "An invented food-safety refresher for 240 employees could run (A) in person at both plants: 12 sessions, USD 9,600 including overtime; (B) live online: 8 sessions, USD 4,100, but 60 line workers share 5 computers; or (C) self-paced e-learning: USD 6,500 license, with 58% completion last year.",
+          "es": "Un curso inventado de actualización en seguridad alimentaria para 240 personas podría darse (A) en forma presencial en las dos plantas: 12 sesiones, USD 9.600 con horas extra incluidas; (B) en línea en vivo: 8 sesiones, USD 4.100, pero 60 operarios/as comparten 5 computadoras; o (C) como curso virtual a ritmo propio: licencia de USD 6.500, con un 58 % de finalización el año pasado."
+        },
+        "steps": [
+          {
+            "en": "Read the invented case: An invented food-safety refresher for 240 employees could run (A) in person at both plants: 12 sessions, USD 9,600 including overtime; (B) live online: 8 sessions, USD 4,100, but 60 line workers share 5 computers; or (C) self-paced e-learning: USD 6,500 license, with 58% completion last year.",
+            "es": "Lee el caso inventado: Un curso inventado de actualización en seguridad alimentaria para 240 personas podría darse (A) en forma presencial en las dos plantas: 12 sesiones, USD 9.600 con horas extra incluidas; (B) en línea en vivo: 8 sesiones, USD 4.100, pero 60 operarios/as comparten 5 computadoras; o (C) como curso virtual a ritmo propio: licencia de USD 6.500, con un 58 % de finalización el año pasado."
+          },
+          {
+            "en": "Write your own first recommendation in two lines, before asking the AI.",
+            "es": "Escribe tu propia primera recomendación en dos líneas, antes de preguntarle a la IA."
+          },
+          {
+            "en": "Ask the assistant to compare the options with pros, cons and what information is missing.",
+            "es": "Pídele al asistente que compare las opciones con ventajas, desventajas y qué información falta."
+          },
+          {
+            "en": "Compare with your recommendation. Keep what adds a real argument; discard what is generic.",
+            "es": "Compara con tu recomendación. Quédate con lo que suma un argumento real; descarta lo genérico."
+          }
+        ],
+        "output": {
+          "en": "A short comparison table and your final recommendation, in your words.",
+          "es": "Una tabla comparativa breve y tu recomendación final, con tus palabras."
+        },
+        "review": {
+          "en": "Any fact the comparison relies on (prices, rules, figures) must be checked in a source before it counts.",
+          "es": "Cualquier dato en que se apoye la comparación (precios, reglas, cifras) se comprueba en una fuente antes de que cuente."
+        },
+        "success": {
+          "en": "Your recommendation is clearer than before, and you can say which AI argument you rejected and why.",
+          "es": "Tu recomendación es más clara que antes, y puedes decir qué argumento de la IA rechazaste y por qué."
+        },
+        "mobile": {
+          "en": "Ask for the comparison as a list instead of a table.",
+          "es": "Pide la comparación como lista en lugar de tabla."
+        },
+        "prompt": {
+          "en": "My role: training and development specialist. The task: evaluate modes of training delivery, such as in-person or virtual, to optimize training effectiveness, training costs, or environmental impacts.\nInvented case: [paste the practice material]. Options: [A, B, C].\nCompare the options: pros, cons, risks and what information is missing to decide. Do not recommend one; I will decide. Flag any figure I should verify.",
+          "es": "Trabajo como especialista en capacitación y desarrollo en esta tarea: evaluar modalidades de capacitación, como presencial o virtual, para optimizar su eficacia, sus costos o su impacto ambiental.\nCaso inventado: [pega el material de práctica]. Opciones: [A, B, C].\nCompara las opciones: ventajas, desventajas, riesgos y qué información falta para decidir. No recomiendes ninguna; decido yo. Marca cualquier cifra que deba verificar."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Compare training formats by what they cost per person who actually completes them and by who can really take part, not by the headline price.",
+          "es": "Comparar modalidades de capacitación según lo que cuestan por persona que realmente termina y según quién puede participar de verdad, no por el precio de portada."
+        },
+        "skills": [
+          "verify",
+          "brief"
+        ],
+        "prerequisites": [
+          "verify"
+        ],
+        "assist": {
+          "en": "An AI assistant can lay out each option’s cost per person, reach and risks in a table, and list the information still missing to decide.",
+          "es": "Un asistente de IA puede ordenar en una tabla el costo por persona, el alcance y los riesgos de cada opción, y listar la información que todavía falta para decidir."
+        },
+        "human_responsibility": {
+          "en": "You recalculate every figure, check whether people can actually access each format, and decide with your manager; this is mandatory training that an audit will check.",
+          "es": "Tú recalculas cada cifra, compruebas si las personas pueden acceder de verdad a cada modalidad y decides con tu jefe/a; es una capacitación obligatoria que una auditoría va a revisar."
+        },
+        "practice_data": {
+          "en": "Food-safety refresher (invented), Corvel Foods: 240 employees must complete it by June 30; the plant audit checks completion records.\nWho: 180 have a computer or company tablet; 60 line workers don’t and share 5 computers in the break room.\nOption A — In person at both plants: 12 sessions of 20 people, 2 hours each, USD 9,600 including overtime.\nOption B — Live online: 8 sessions of 30 seats, 90 minutes each, USD 4,100. Line workers would join from the 5 shared computers.\nOption C — Self-paced e-learning: USD 6,500 license for 240 users. Last year 58% completed it; no reminders were sent.\nLast year’s in-person session for new hires: 96% attendance.",
+          "es": "Actualización en seguridad alimentaria (inventada), Corvel Foods: 240 personas deben completarla antes del 30 de junio; la auditoría de planta revisa los registros de finalización.\nQuiénes: 180 tienen computadora o tableta de la empresa; 60 operarios/as de línea no la tienen y comparten 5 computadoras en la sala de descanso.\nOpción A — Presencial en las dos plantas: 12 sesiones de 20 personas, de 2 horas cada una, USD 9.600 con horas extra incluidas.\nOpción B — En línea en vivo: 8 sesiones de 30 lugares, de 90 minutos cada una, USD 4.100. El personal de línea se conectaría desde las 5 computadoras compartidas.\nOpción C — Curso virtual a ritmo propio: licencia de USD 6.500 para 240 usuarios. El año pasado lo terminó el 58 %; no se enviaron recordatorios.\nSesión presencial del año pasado para ingresantes: 96 % de asistencia."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example): Cost per person: A USD 40 (9,600 ÷ 240); B about USD 17; C about USD 27, but at last year’s 58% only about 139 people finish, so about USD 47 per person who completes. B’s real problem is access: 8 sessions × 5 shared computers = at most 40 seats for 60 line workers. Option to bring to the manager: C for the 180 with a device, with reminders, plus 3 in-person sessions for the 60 line workers (cost to be quoted). The AI first ranked B “cheapest and best” and divided C’s cost by 240 only; recalculating and counting computers changed the picture.",
+          "es": "Ejemplo (ejemplo de FUTURO): Costo por persona: A USD 40 (9.600 ÷ 240); B unos USD 17; C unos USD 27, pero con el 58 % del año pasado solo terminan unas 139 personas, o sea unos USD 47 por persona que completa. El problema real de B es el acceso: 8 sesiones × 5 computadoras compartidas = 40 lugares como máximo para 60 operarios/as. Opción para llevar al jefe: C para las 180 personas con dispositivo, con recordatorios, más 3 sesiones presenciales para las 60 de línea (costo a cotizar). La IA primero eligió B como «la más barata y mejor» y dividió el costo de C solo por 240; recalcular y contar computadoras cambió el panorama."
+        },
+        "common_mistakes": [
+          {
+            "en": "Comparing total cost instead of cost per person who actually completes.",
+            "es": "Comparar el costo total en lugar del costo por persona que realmente termina."
+          },
+          {
+            "en": "Assuming everyone has a device and time to log in.",
+            "es": "Dar por hecho que todo el mundo tiene un dispositivo y tiempo para conectarse."
+          },
+          {
+            "en": "Letting the AI pick the option instead of asking it for trade-offs.",
+            "es": "Dejar que la IA elija la opción en lugar de pedirle ventajas y desventajas."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "You recalculated the cost per person and per completer for each option.",
+            "es": "Recalculaste el costo por persona y por persona que termina en cada opción."
+          },
+          {
+            "en": "Access for the 60 line workers is answered with numbers, not assumptions.",
+            "es": "El acceso de las 60 personas de línea se responde con números, no con supuestos."
+          },
+          {
+            "en": "The comparison names what is still unknown (for example, the price of a mixed option).",
+            "es": "La comparación nombra lo que todavía no se sabe (por ejemplo, el precio de una opción mixta)."
+          },
+          {
+            "en": "Your recommendation is yours, in two lines, with its main risk.",
+            "es": "La recomendación es tuya, en dos líneas, con su riesgo principal."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Model a mixed option and test how sensitive the decision is to the completion rate, which is the figure you are least sure of.",
+            "es": "Modelar una opción mixta y probar cuánto depende la decisión de la tasa de finalización, que es la cifra de la que menos seguro/a estás."
+          },
+          "steps": [
+            {
+              "en": "Ask for a spreadsheet layout with formulas (not results) for cost per completer in each option, including a mixed one.",
+              "es": "Pide el diseño de una hoja de cálculo con fórmulas (no resultados) para el costo por persona que termina en cada opción, incluida una mixta."
+            },
+            {
+              "en": "Change C’s completion from 58% to 75% and to 45%, and see whether the ranking changes.",
+              "es": "Cambia la finalización de C del 58 % al 75 % y al 45 %, y mira si cambia el orden."
+            },
+            {
+              "en": "Write a one-paragraph proposal with the risk you accept and what you will measure by June 30.",
+              "es": "Escribe una propuesta de un párrafo con el riesgo que aceptas y qué vas a medir antes del 30 de junio."
+            }
+          ],
+          "prompt": {
+            "en": "Options (invented): [option, cost, sessions, seats, constraints]. People: [number, devices, shifts]. Deadline: [date]. Build a spreadsheet layout with formulas (not results) for cost per person, seats available for each group and cost per completer at a completion rate in [cell]. List the data that is missing. Don’t recommend an option; I will decide.",
+            "es": "Opciones (inventadas): [opción, costo, sesiones, lugares, condiciones]. Personas: [cantidad, dispositivos, turnos]. Plazo: [fecha]. Arma el diseño de una hoja de cálculo con fórmulas (no resultados) para el costo por persona, los lugares disponibles para cada grupo y el costo por persona que termina con la tasa de finalización de [celda]. Lista los datos que faltan. No recomiendes una opción; decido yo."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Compare formats for one course at your workplace with an approved tool, using only totals and headcounts, and check the figures with finance before proposing.",
+            "es": "Compara modalidades para un curso de tu trabajo con una herramienta aprobada, usando solo totales y cantidades de personas, y verifica las cifras con finanzas antes de proponer."
+          },
+          "simulated": {
+            "en": "Invent a second case (for example, a forklift refresher for 45 drivers on three shifts) and compare two formats.",
+            "es": "Inventa un segundo caso (por ejemplo, un repaso de montacargas para 45 conductores/as en tres turnos) y compara dos modalidades."
+          }
+        },
+        "privacy": {
+          "en": "Don’t paste vendor contracts, individual salary or overtime data, or employee lists; work with totals and invented figures.",
+          "es": "No pegues contratos con proveedores, datos individuales de sueldo u horas extra ni listas de personal; trabaja con totales y cifras inventadas."
+        },
+        "starter_prompt": {
+          "en": "I work as a training specialist and I'm practising with invented figures for a mandatory course. Help me compare three training formats.\nFor each option, calculate the cost per person who is likely to complete it, using only the figures below (including any past completion or attendance data), and show every calculation. Check whether each group of employees can actually take part, given the devices they have.\nDon't pick the option: lay out the trade-offs for my manager and me, and list what still needs a quote.\nEnd by telling me what you are least sure about.\n\n{material}",
+          "es": "Trabajo como especialista en capacitación y estoy practicando con cifras inventadas de un curso obligatorio. Ayúdame a comparar tres modalidades.\nPara cada opción, calcula el costo por persona que probablemente lo termine, usando solo las cifras que siguen (incluidos los datos anteriores de finalización o asistencia), y muestra cada cálculo. Revisa si cada grupo de personas puede participar de verdad, según los dispositivos que tiene.\nNo elijas la opción: expón las ventajas y desventajas para mi jefe/a y para mí, y lista lo que todavía necesita presupuesto.\nTermina diciéndome de qué estás menos seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 3,
+          "error_type": "omitted_data",
+          "ai_answer": {
+            "en": "Comparison for the food-safety refresher (240 people by June 30):\nA · In person: USD 9,600 ÷ 240 = USD 40 per person. The most expensive, but last year's in-person session had 96% attendance.\nB · Live online: USD 4,100 ÷ 240 ≈ USD 17 per person. The cheapest, but the 60 line workers would share 5 computers: 8 sessions × 5 = at most 40 of them can join.\nC · Self-paced: USD 6,500 ÷ 240 ≈ USD 27 per person who completes. Works for the 180 with a device.\nTrade-offs for you and your manager: C for the 180 with devices, plus in-person sessions for the 60 line workers, looks like the best mix of cost and access. The in-person sessions for that group still need a quote.\nLeast sure: whether the 96% attendance from new-hire sessions applies to this refresher.",
+            "es": "Comparación para la actualización en seguridad alimentaria (240 personas antes del 30 de junio):\nA · Presencial: USD 9.600 ÷ 240 = USD 40 por persona. La más cara, pero la sesión presencial del año pasado tuvo 96 % de asistencia.\nB · En línea en vivo: USD 4.100 ÷ 240 ≈ USD 17 por persona. La más barata, pero las 60 personas de línea compartirían 5 computadoras: 8 sesiones × 5 = como máximo 40 de ellas pueden conectarse.\nC · A ritmo propio: USD 6.500 ÷ 240 ≈ USD 27 por persona que lo termina. Sirve para las 180 que tienen dispositivo.\nVentajas y desventajas para ti y tu jefe/a: C para las 180 con dispositivo, más sesiones presenciales para las 60 personas de línea, parece la mejor combinación de costo y acceso. Las sesiones presenciales de ese grupo todavía necesitan presupuesto.\nMenos seguro: si el 96 % de asistencia de las sesiones de ingresantes vale para esta actualización."
+          },
+          "question": {
+            "en": "What did the AI get wrong in this comparison?",
+            "es": "¿En qué se equivocó la IA en esta comparación?"
+          },
+          "options": [
+            {
+              "en": "C's USD 27 assumes all 240 finish; at last year's 58% about 139 people complete, so it is about USD 47 per person who completes.",
+              "es": "Los USD 27 de C suponen que terminan las 240 personas; con el 58 % del año pasado terminan unas 139, así que son unos USD 47 por persona que lo termina."
+            },
+            {
+              "en": "B's access check is wrong: 8 sessions × 30 seats = 240 seats, enough for everyone.",
+              "es": "La revisión de acceso de B está mal: 8 sesiones × 30 lugares = 240 lugares, suficientes para todos."
+            },
+            {
+              "en": "A's cost per person should be USD 80, because each session lasts 2 hours.",
+              "es": "El costo por persona de A debería ser USD 80, porque cada sesión dura 2 horas."
+            }
+          ],
+          "correct": 0,
+          "feedback": {
+            "what": {
+              "en": "It labeled USD 6,500 ÷ 240 ≈ USD 27 as the cost “per person who completes”, but it divided by everyone enrolled. Last year only 58% finished: about 139 people, so about USD 47 each.",
+              "es": "Llamó «por persona que lo termina» a USD 6.500 ÷ 240 ≈ USD 27, pero dividió por todas las personas inscritas. El año pasado terminó solo el 58 %: unas 139 personas, o sea unos USD 47 cada una."
+            },
+            "why": {
+              "en": "The audit checks completion records. A format that looks cheap per head but leaves about 100 people unfinished can fail the audit and need a second round.",
+              "es": "La auditoría revisa los registros de finalización. Una modalidad que parece barata por persona pero deja a unas 100 personas sin terminar puede no pasar la auditoría y obligar a una segunda vuelta."
+            },
+            "check": {
+              "en": "Find every completion figure in the material: C's line says 58% finished last year with no reminders. 240 × 0.58 ≈ 139; 6,500 ÷ 139 ≈ 47.",
+              "es": "Busca cada dato de finalización en el material: la línea de C dice que el año pasado terminó el 58 %, sin recordatorios. 240 × 0,58 ≈ 139; 6.500 ÷ 139 ≈ 47."
+            },
+            "fix": {
+              "en": "Correct C to about USD 47 per completer at last year's rate, and ask the AI how reminders could change that figure, marking it as an assumption to test.",
+              "es": "Corrige C a unos USD 47 por persona que termina con la tasa del año pasado, y pregúntale a la IA cómo podrían cambiar esa cifra los recordatorios, marcándolo como un supuesto a probar."
+            },
+            "lesson": {
+              "en": "When a label says “per person who completes”, check that the divisor really counts completers.",
+              "es": "Cuando una etiqueta dice «por persona que termina», comprueba que el divisor cuente de verdad a quienes terminan."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "USD 6,500 ÷ 240 ≈ USD 27 per person who completes",
+              "es": "USD 6.500 ÷ 240 ≈ USD 27 por persona que lo termina"
+            },
+            "material": {
+              "en": "Last year 58% completed it",
+              "es": "El año pasado lo terminó el 58 %"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "training-specialist:t4",
+      "statement": {
+        "en": "Offer specific training programs to help workers maintain or improve job skills.",
+        "es": "Ofrecer programas de capacitación específicos para ayudar a los trabajadores a mantener o mejorar sus competencias laborales."
+      },
+      "onet_task_id": "97",
+      "onet_importance": 4.43,
+      "source_id": "onet-31-tasks",
+      "mode": "assist",
+      "archetype": "draft",
+      "mode_note": {
+        "en": "AI can draft the announcement of a course and adapt it to different audiences. You check dates, seats and who can sign up, and that it doesn't promise results the course can't deliver.",
+        "es": "La IA puede redactar el anuncio de un curso y adaptarlo a distintos públicos. Tú compruebas fechas, cupos y quién puede inscribirse, y que no prometa resultados que el curso no puede dar."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Produce a first draft for this task in a fraction of the usual time, and keep the final say.",
+          "es": "Producir un primer borrador para esta tarea en una fracción del tiempo habitual, y quedarte con la última palabra."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "A new invented 4-week spreadsheet basics course for office staff: Tuesdays 2–3 p.m., starting March 10, 15 seats. Last year's version had only 6 sign-ups because people thought it was just for the finance team.",
+          "es": "Un nuevo curso inventado de 4 semanas de hojas de cálculo básicas para el personal de oficina: martes de 14 a 15 h, desde el 10 de marzo, 15 cupos. La edición del año pasado tuvo solo 6 inscripciones porque la gente creyó que era únicamente para el equipo de finanzas."
+        },
+        "steps": [
+          {
+            "en": "Read the invented material: A new invented 4-week spreadsheet basics course for office staff: Tuesdays 2–3 p.m., starting March 10, 15 seats. Last year's version had only 6 sign-ups because people thought it was just for the finance team.",
+            "es": "Lee el material inventado: Un nuevo curso inventado de 4 semanas de hojas de cálculo básicas para el personal de oficina: martes de 14 a 15 h, desde el 10 de marzo, 15 cupos. La edición del año pasado tuvo solo 6 inscripciones porque la gente creyó que era únicamente para el equipo de finanzas."
+          },
+          {
+            "en": "Write down, in three lines, what a good result must say and what it must never say.",
+            "es": "Anota en tres líneas qué debe decir un buen resultado y qué no debe decir nunca."
+          },
+          {
+            "en": "Give the assistant the template below, filled in with the invented details, and ask for two versions with different tones.",
+            "es": "Dale al asistente la plantilla de abajo, completada con los datos inventados, y pídele dos versiones con tonos distintos."
+          },
+          {
+            "en": "Pick the better one and edit it as if it were going out under your name.",
+            "es": "Elige la mejor y edítala como si fuera a salir con tu nombre."
+          },
+          {
+            "en": "Note how long it took and what you had to fix.",
+            "es": "Anota cuánto tardaste y qué tuviste que corregir."
+          }
+        ],
+        "output": {
+          "en": "A draft you would be willing to send, plus a list of what you corrected.",
+          "es": "Un borrador que estarías dispuesto/a a enviar, más una lista de lo que corregiste."
+        },
+        "review": {
+          "en": "Check every name, date, number and promise against the invented material. Remove anything the material doesn't support.",
+          "es": "Revisa cada nombre, fecha, cifra y compromiso contra el material inventado. Quita todo lo que el material no respalde."
+        },
+        "success": {
+          "en": "The final text is accurate, sounds like you, and took less time than writing it from scratch.",
+          "es": "El texto final es correcto, suena a ti y te llevó menos tiempo que escribirlo desde cero."
+        },
+        "mobile": {
+          "en": "Do it in the assistant's phone app; dictate the three lines instead of typing them.",
+          "es": "Hazlo en la app del asistente en el celular; dicta las tres líneas en lugar de escribirlas."
+        },
+        "prompt": {
+          "en": "My role: training and development specialist. The task: offer specific training programs to help workers maintain or improve job skills.\nSituation (invented): [paste the practice material].\nWrite a draft for [who will read it]. Tone: [formal / warm / brief]. Length: [about 120 words].\nMust include: [key points]. Must not include: [anything not confirmed].\nGive two versions, then list any assumption you made.",
+          "es": "Estás ayudando a una persona que trabaja como especialista en capacitación y desarrollo con esta tarea: ofrecer programas de capacitación específicos para ayudar a los trabajadores a mantener o mejorar sus competencias laborales.\nSituación (inventada): [pega el material de práctica].\nEscribe un borrador para [quién lo va a leer]. Tono: [formal / cálido / breve]. Largo: [unas 120 palabras].\nDebe incluir: [puntos clave]. No debe incluir: [nada que no esté confirmado].\nDame dos versiones y luego lista cualquier supuesto que hayas hecho."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Write a course announcement that answers “is this for me?” in the first lines, with every date and seat right and no promise the course can’t keep.",
+          "es": "Escribir el anuncio de un curso que responda «¿esto es para mí?» en las primeras líneas, con cada fecha y cupo correctos y sin promesas que el curso no pueda cumplir."
+        },
+        "skills": [
+          "brief",
+          "verify"
+        ],
+        "prerequisites": [
+          "brief"
+        ],
+        "assist": {
+          "en": "An AI assistant can draft the announcement, adapt it to different channels (an email, a two-line chat message, a poster) and suggest subject lines that address last year’s misunderstanding.",
+          "es": "Un asistente de IA puede redactar el anuncio, adaptarlo a distintos canales (un correo, un mensaje de dos líneas para el chat, un afiche) y sugerir asuntos que despejen el malentendido del año pasado."
+        },
+        "human_responsibility": {
+          "en": "You check dates, times, seats, the sign-up deadline and who can join, and you remove any promise about results the course can’t deliver.",
+          "es": "Tú compruebas fechas, horarios, cupos, el plazo de inscripción y quién puede anotarse, y quitas cualquier promesa de resultados que el curso no pueda dar."
+        },
+        "practice_data": {
+          "en": "Course (invented): “Spreadsheets without fear”, Corvel Foods head office.\nFour sessions, Tuesdays 2:00–3:00 p.m.: March 10, 17, 24 and 31. Room B2, or join online.\nWho can join: any office staff, no experience needed; manager’s OK required because it runs during work hours.\nSeats: 15. Sign-up closes March 5 or when full, through the training form on the intranet.\nContent: entering and sorting data, simple formulas (sum, average), filters and a basic chart. Bring a laptop or use a training-room computer.\nNot covered: macros, pivot tables, finance reports.\nBackground: last year only 6 people signed up; feedback said “I thought it was only for finance.”\nYou need: (1) an all-staff email, (2) a short message for the sales and HR team chats.",
+          "es": "Curso (inventado): «Hojas de cálculo sin miedo», oficina central de Corvel Foods.\nCuatro sesiones, martes de 14:00 a 15:00: 10, 17, 24 y 31 de marzo. Sala B2 o en línea.\nQuién puede anotarse: cualquier persona de oficina, sin experiencia previa; hace falta el visto bueno de su jefe/a porque es en horario laboral.\nCupos: 15. La inscripción cierra el 5 de marzo o al completarse, con el formulario de capacitación de la intranet.\nContenido: cargar y ordenar datos, fórmulas simples (suma, promedio), filtros y un gráfico básico. Trae tu computadora portátil o usa una de la sala de capacitación.\nNo incluye: macros, tablas dinámicas ni informes financieros.\nAntecedente: el año pasado se anotaron solo 6 personas; los comentarios decían «creí que era solo para finanzas».\nNecesitas: (1) un correo para todo el personal, (2) un mensaje breve para los chats de los equipos de ventas y RR. HH."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example), all-staff email: “Subject: Spreadsheets without fear — open to all office staff. If you use spreadsheets now and then, or avoid them, this course is for you. No experience needed, and it’s not just for finance: we’ll practice sorting lists, simple formulas, filters and a basic chart. Four Tuesdays, 2–3 p.m., March 10 to 31, in Room B2 or online. 15 seats: sign up on the intranet training form by March 5, with your manager’s OK.” The AI’s draft promised people would “master spreadsheets in four weeks” and said “no sign-up needed”; checking against the facts removed both.",
+          "es": "Ejemplo (ejemplo de FUTURO), correo general: «Asunto: Hojas de cálculo sin miedo, abierto a todo el personal de oficina. Si usas hojas de cálculo de vez en cuando, o las evitas, este curso es para ti. No hace falta experiencia y no es solo para finanzas: practicaremos ordenar listas, fórmulas simples, filtros y un gráfico básico. Cuatro martes, de 14 a 15 h, del 10 al 31 de marzo, sala B2 o en línea. 15 cupos: inscríbete en el formulario de la intranet hasta el 5 de marzo, con el visto bueno de tu jefe/a.» El borrador de la IA prometía «dominar las hojas de cálculo en cuatro semanas» y decía «sin inscripción»; comparar con los datos quitó ambas cosas."
+        },
+        "common_mistakes": [
+          {
+            "en": "Promising outcomes (“master”, “become an expert”) that a four-hour course can’t deliver.",
+            "es": "Prometer resultados («dominar», «volverte experto/a») que un curso de cuatro horas no puede dar."
+          },
+          {
+            "en": "A date, time or sign-up deadline that changes between versions.",
+            "es": "Una fecha, un horario o un plazo de inscripción que cambia de una versión a otra."
+          },
+          {
+            "en": "Sending the same text to every audience instead of answering each group’s doubt.",
+            "es": "Mandar el mismo texto a todos los públicos en lugar de responder la duda de cada grupo."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "All four dates are Tuesdays and match the facts.",
+            "es": "Las cuatro fechas son martes y coinciden con los datos."
+          },
+          {
+            "en": "Within the first two lines, a reader knows it is open to all office staff.",
+            "es": "En las dos primeras líneas, quien lee sabe que está abierto a todo el personal de oficina."
+          },
+          {
+            "en": "Nothing promises a result or a skill level.",
+            "es": "Nada promete un resultado ni un nivel de habilidad."
+          },
+          {
+            "en": "Every version includes how to sign up and the deadline.",
+            "es": "Cada versión dice cómo inscribirse y el plazo."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Plan a small campaign to fill the 15 seats and find out which message worked, instead of sending one email and hoping.",
+            "es": "Planificar una pequeña campaña para llenar los 15 cupos y saber qué mensaje funcionó, en lugar de mandar un correo y esperar."
+          },
+          "steps": [
+            {
+              "en": "Ask for three versions aimed at three groups (sales, HR, warehouse office), each answering that group’s main doubt in the first sentence.",
+              "es": "Pide tres versiones para tres grupos (ventas, RR. HH., oficina del almacén), cada una con la duda principal de ese grupo respondida en la primera oración."
+            },
+            {
+              "en": "Add a “How did you hear about it?” question to the sign-up form so you can tell which version brought people in.",
+              "es": "Agrega al formulario la pregunta «¿Cómo te enteraste?» para saber qué versión trajo a cada persona."
+            },
+            {
+              "en": "Decide now what you will do if fewer than 8 people have signed up by March 3.",
+              "es": "Decide ahora qué harás si el 3 de marzo hay menos de 8 personas anotadas."
+            }
+          ],
+          "prompt": {
+            "en": "Course facts (only these are true): [dates, times, place, seats, who can join, deadline, content, what it doesn’t cover]. Audience: [group], whose main doubt is [doubt]. Write a [channel] message under [n] words that answers that doubt in the first sentence. Don’t promise results or skill levels. After the text, list every fact you used so I can check it.",
+            "es": "Datos del curso (solo estos son ciertos): [fechas, horarios, lugar, cupos, quién puede anotarse, plazo, contenido, qué no incluye]. Público: [grupo], cuya duda principal es [duda]. Escribe un mensaje para [canal] de menos de [n] palabras que responda esa duda en la primera oración. No prometas resultados ni niveles de habilidad. Después del texto, lista cada dato que usaste para que lo compruebe."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Draft the announcement for your next course with a tool your workplace has approved, and have the course owner check dates and seats before it goes out.",
+            "es": "Redacta el anuncio de tu próximo curso con una herramienta que tu trabajo aprobó, y pide a la persona responsable del curso que revise fechas y cupos antes de enviarlo."
+          },
+          "simulated": {
+            "en": "Invent another course (for example, a two-session first-aid refresher with 12 seats) and write versions for two audiences with different doubts.",
+            "es": "Inventa otro curso (por ejemplo, un repaso de primeros auxilios de dos sesiones con 12 cupos) y escribe versiones para dos públicos con dudas distintas."
+          }
+        },
+        "privacy": {
+          "en": "Don’t paste past participant lists or individual feedback with names; summarize them in general terms.",
+          "es": "No pegues listas de participantes anteriores ni comentarios individuales con nombres; resúmelos en términos generales."
+        },
+        "starter_prompt": {
+          "en": "I work as a training specialist and I'm practising with an invented course. Help me write (1) an all-staff email and (2) a short message for the sales and HR team chats.\nThe first lines must answer “is this for me?”, using last year's feedback. Use only the course details below; copy every date, time, seat count, deadline and sign-up step exactly, and keep them the same in both texts.\nDon't promise results the course content doesn't cover.\nAfter the drafts, tell me what you are least sure about.\n\n{material}",
+          "es": "Trabajo como especialista en capacitación y estoy practicando con un curso inventado. Ayúdame a escribir (1) un correo para todo el personal y (2) un mensaje breve para los chats de los equipos de ventas y RR. HH.\nLas primeras líneas tienen que responder «¿esto es para mí?», usando los comentarios del año pasado. Usa solo los datos del curso que siguen; copia exactamente cada fecha, horario, cantidad de cupos, plazo y paso de inscripción, y mantenlos iguales en los dos textos.\nNo prometas resultados que el contenido del curso no cubre.\nDespués de los borradores, dime de qué estás menos seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "invented_commitment",
+          "ai_answer": {
+            "en": "Draft 1, all-staff email:\nSubject: Spreadsheets without fear, open to all office staff\nDo you use spreadsheets now and then, or avoid them? This course is for you. No experience needed, and it's not just for finance.\nFour Tuesdays, 2:00–3:00 p.m.: March 10, 17, 24 and 31, in Room B2 or online. Bring a laptop or use a training-room computer.\nBy the end you'll handle everything from simple formulas to pivot tables with confidence.\n15 seats. Sign up on the intranet training form by March 5, with your manager's OK, since it runs during work hours.\nDraft 2, team chats:\nNot just for finance! Four one-hour Tuesday sessions from March 10, beginners welcome. 15 seats; sign up on the intranet training form by March 5.\nLeast sure: whether online participants get a separate link.",
+            "es": "Borrador 1, correo para todo el personal:\nAsunto: Hojas de cálculo sin miedo, abierto a todo el personal de oficina\n¿Usas hojas de cálculo de vez en cuando, o las evitas? Este curso es para ti. No necesitas experiencia y no es solo para finanzas.\nCuatro martes, de 14:00 a 15:00: 10, 17, 24 y 31 de marzo, en la sala B2 o en línea. Trae tu portátil o usa una computadora de la sala de capacitación.\nAl terminar vas a manejar con confianza desde fórmulas simples hasta tablas dinámicas.\n15 cupos. Inscríbete con el formulario de capacitación de la intranet antes del 5 de marzo, con el visto bueno de tu jefe/a, porque es en horario laboral.\nBorrador 2, chats de los equipos:\n¡No es solo para finanzas! Cuatro sesiones de una hora los martes desde el 10 de marzo, sin experiencia previa. 15 cupos; inscripción en el formulario de la intranet hasta el 5 de marzo.\nMenos seguro: si quienes participan en línea reciben un enlace aparte."
+          },
+          "question": {
+            "en": "What did the AI get wrong in these drafts?",
+            "es": "¿En qué se equivocó la IA en estos borradores?"
+          },
+          "options": [
+            {
+              "en": "It says the course is “not just for finance”, which the course details don't support.",
+              "es": "Dice que el curso «no es solo para finanzas», algo que los datos del curso no respaldan."
+            },
+            {
+              "en": "It promises pivot tables, which the course details list under “Not covered”.",
+              "es": "Promete tablas dinámicas, que los datos del curso ponen en «No incluye»."
+            },
+            {
+              "en": "It gives March 5 as the sign-up deadline, but sign-up stays open until the first session on March 10.",
+              "es": "Pone el 5 de marzo como cierre de inscripción, pero la inscripción sigue abierta hasta la primera sesión, el 10 de marzo."
+            }
+          ],
+          "correct": 1,
+          "feedback": {
+            "what": {
+              "en": "The email says “you'll handle everything from simple formulas to pivot tables”. The course details list pivot tables under “Not covered”, next to macros and finance reports.",
+              "es": "El correo dice «vas a manejar desde fórmulas simples hasta tablas dinámicas». Los datos del curso ponen las tablas dinámicas en «No incluye», junto a las macros y los informes financieros."
+            },
+            "why": {
+              "en": "People who sign up for pivot tables will leave disappointed after four hours, and next year's announcement will be trusted less.",
+              "es": "Quien se anote por las tablas dinámicas se irá decepcionado después de cuatro horas, y el anuncio del año que viene generará menos confianza."
+            },
+            "check": {
+              "en": "Compare every promise about results with the “Content” and “Not covered” lines: sorting, simple formulas, filters and a basic chart are in; pivot tables are explicitly out.",
+              "es": "Compara cada promesa de resultados con las líneas «Contenido» y «No incluye»: ordenar, fórmulas simples, filtros y un gráfico básico están; las tablas dinámicas quedan afuera de forma explícita."
+            },
+            "fix": {
+              "en": "Replace the sentence with what the course covers: “We'll practice sorting lists, simple formulas, filters and a basic chart.” Then check both drafts again line by line.",
+              "es": "Reemplaza la frase por lo que cubre el curso: «Vamos a practicar cómo ordenar listas, fórmulas simples, filtros y un gráfico básico». Después revisa otra vez los dos borradores línea por línea."
+            },
+            "lesson": {
+              "en": "Check every promise in an announcement against what the course actually covers, including what it says it won't.",
+              "es": "Revisa cada promesa de un anuncio contra lo que el curso cubre de verdad, incluido lo que dice que no cubre."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "By the end you'll handle everything from simple formulas to pivot tables with confidence.",
+              "es": "Al terminar vas a manejar con confianza desde fórmulas simples hasta tablas dinámicas."
+            },
+            "material": {
+              "en": "Not covered: macros, pivot tables, finance reports.",
+              "es": "No incluye: macros, tablas dinámicas ni informes financieros."
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "training-specialist:t5",
+      "statement": {
+        "en": "Assess training needs through surveys, interviews with employees, focus groups, or consultation with managers, instructors, or customer representatives.",
+        "es": "Evaluar las necesidades de capacitación mediante encuestas, entrevistas con empleados, grupos focales o consultas con gerentes, instructores o representantes de clientes."
+      },
+      "onet_task_id": "103",
+      "onet_importance": 4.43,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "summarize",
+      "mode_note": {
+        "en": "AI can group open-ended answers and draft a needs summary, but it may overstate a theme or miss a quiet one. Check counts and quotes against the raw answers.",
+        "es": "La IA puede agrupar respuestas abiertas y redactar un resumen de necesidades, pero puede exagerar un tema o pasar por alto uno minoritario. Comprueba los conteos y las citas contra las respuestas originales."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Turn long material into the few points that matter, and catch what a summary leaves out.",
+          "es": "Convertir material largo en los pocos puntos que importan, y detectar lo que un resumen deja afuera."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "32 invented survey answers from warehouse team leads: 19 mention trouble with the new scanning system, 11 ask for a forklift refresher, 6 complain that training is scheduled during night shifts, and 2 say training is “a waste of time”.",
+          "es": "32 respuestas inventadas de una encuesta a líderes de equipo del almacén: 19 mencionan problemas con el nuevo sistema de escaneo, 11 piden un repaso de manejo de montacargas, 6 se quejan de que la capacitación se programa en el turno noche y 2 dicen que capacitarse es «una pérdida de tiempo»."
+        },
+        "steps": [
+          {
+            "en": "Read the invented material: 32 invented survey answers from warehouse team leads: 19 mention trouble with the new scanning system, 11 ask for a forklift refresher, 6 complain that training is scheduled during night shifts, and 2 say training is “a waste of time”.",
+            "es": "Lee el material inventado: 32 respuestas inventadas de una encuesta a líderes de equipo del almacén: 19 mencionan problemas con el nuevo sistema de escaneo, 11 piden un repaso de manejo de montacargas, 6 se quejan de que la capacitación se programa en el turno noche y 2 dicen que capacitarse es «una pérdida de tiempo»."
+          },
+          {
+            "en": "Before using AI, write the three points you think matter most.",
+            "es": "Antes de usar IA, escribe los tres puntos que te parecen más importantes."
+          },
+          {
+            "en": "Ask the assistant for a summary in the shape the reader needs (the worked example shows one), quoting the line each point comes from.",
+            "es": "Pídele al asistente un resumen con la forma que necesita quien lo va a leer (el ejemplo resuelto muestra una), citando la línea de donde sale cada punto."
+          },
+          {
+            "en": "Compare its summary with your three points. Find anything it missed, added or overstated.",
+            "es": "Compara su resumen con tus tres puntos. Busca lo que omitió, agregó o exageró."
+          }
+        ],
+        "output": {
+          "en": "A short summary in the shape the reader needs, with the source line for each point, and a note of what the AI missed.",
+          "es": "Un resumen breve con la forma que necesita quien lo va a leer, con la línea de origen de cada punto, y una nota de lo que omitió la IA."
+        },
+        "review": {
+          "en": "Every point must trace back to a line in the material. Anything without a source is deleted.",
+          "es": "Cada punto tiene que salir de una línea del material. Lo que no tenga fuente se borra."
+        },
+        "success": {
+          "en": "Someone who didn't read the material could act on your summary without being misled.",
+          "es": "Alguien que no leyó el material podría actuar con tu resumen sin que lo induzca a error."
+        },
+        "mobile": {
+          "en": "Paste the material into the phone app; use the voice note for your own three points.",
+          "es": "Pega el material en la app del celular; usa una nota de voz para tus tres puntos."
+        },
+        "prompt": {
+          "en": "Summarize the invented material below for someone whose role is: training and development specialist.\nUse the shape that reader needs: [for example 1) decisions, 2) open questions, 3) next steps with an owner — or a three-line handoff, or agreed / disputed / unknown].\nAfter each point, quote the exact line it comes from. If something is unclear, say so instead of guessing.\n\n[paste the practice material]",
+          "es": "Resume el material inventado de abajo para una persona que trabaja como especialista en capacitación y desarrollo.\nUsa la forma que necesita quien lo va a leer: [por ejemplo 1) decisiones, 2) preguntas abiertas, 3) próximos pasos con responsable — o un traspaso de tres líneas, o acordado / en disputa / sin saber].\nDespués de cada punto, cita la línea exacta de donde sale. Si algo no está claro, dilo en lugar de adivinar.\n\n[pega el material de práctica]"
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Group open-ended survey answers into training needs with AI help, and recount every theme so a loud or quiet group isn’t misrepresented.",
+          "es": "Agrupar respuestas abiertas de una encuesta en necesidades de capacitación con ayuda de IA, y volver a contar cada tema para que ningún grupo, ruidoso o silencioso, quede mal representado."
+        },
+        "skills": [
+          "verify",
+          "brief"
+        ],
+        "prerequisites": [
+          "verify",
+          "privacy"
+        ],
+        "assist": {
+          "en": "An AI assistant can group open-ended answers into themes, count them and pull out a representative quote for each.",
+          "es": "Un asistente de IA puede agrupar respuestas abiertas por temas, contarlas y elegir una cita representativa de cada uno."
+        },
+        "human_responsibility": {
+          "en": "You recount each theme against the raw answers, check every quote is real and attributed to the right answer, and decide which needs call for training and which are scheduling or management issues.",
+          "es": "Tú vuelves a contar cada tema contra las respuestas originales, compruebas que cada cita exista y corresponda a la respuesta correcta, y decides qué necesidades piden capacitación y cuáles son problemas de horarios o de gestión."
+        },
+        "practice_data": {
+          "en": "Survey (invented) of 32 warehouse team leads at Corvel Foods: “What training would help your team most?” Your own tally: 19 mention the new scanning system, 11 ask for a forklift refresher, 6 say training is always scheduled when the night shift can’t attend, 2 say training is a waste of time. Some answers mention more than one theme.\nSample answers:\n#04 “Scanner freezes when we do batch picks, nobody showed us the reset.”\n#09 “Forklift refresher please, we have 3 new drivers.”\n#12 “Night shift never gets training, it’s always at 10 a.m.”\n#17 “The scanner thing again. And night shift can’t attend anything.”\n#21 “Honestly, training is a waste of time, we learn on the job.”\n#26 “Need the scanner returns screen explained.”\n#30 “Forklift refresher, and do it on our shift.”",
+          "es": "Encuesta (inventada) a 32 líderes de equipo del almacén de Corvel Foods: «¿Qué capacitación ayudaría más a tu equipo?» Tu propio conteo: 19 mencionan el nuevo sistema de escaneo, 11 piden un repaso de montacargas, 6 dicen que la capacitación siempre se programa cuando el turno noche no puede asistir, 2 dicen que capacitarse es una pérdida de tiempo. Algunas respuestas mencionan más de un tema.\nRespuestas de muestra:\n#04 «El escáner se traba cuando hacemos preparación por lotes, nadie nos mostró cómo reiniciarlo.»\n#09 «Un repaso de montacargas, por favor, tenemos 3 conductores nuevos.»\n#12 «El turno noche nunca recibe capacitación, siempre es a las 10 de la mañana.»\n#17 «Otra vez lo del escáner. Y el turno noche no puede ir a nada.»\n#21 «La verdad, capacitarse es perder el tiempo, se aprende trabajando.»\n#26 «Necesitamos que nos expliquen la pantalla de devoluciones del escáner.»\n#30 «Repaso de montacargas, y que sea en nuestro turno.»"
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example): (1) Scanning system: 19 of 32 leads (59%); specific gaps: freeze and reset in batch picks (#04), returns screen (#26). (2) Forklift refresher: 11 of 32, partly driven by new drivers (#09). (3) Access: 6 of 32 say the night shift can’t attend (#12, #17); this affects every course, not just one. (4) 2 of 32 doubt training’s value (#21): worth a conversation, not a headline. The AI’s summary said “most leads want forklift training” and called the night-shift issue “a minority, low priority”; recounting against the raw answers corrected both.",
+          "es": "Ejemplo (ejemplo de FUTURO): (1) Sistema de escaneo: 19 de 32 líderes (59 %); vacíos concretos: bloqueo y reinicio en la preparación por lotes (#04), pantalla de devoluciones (#26). (2) Repaso de montacargas: 11 de 32, en parte por conductores nuevos (#09). (3) Acceso: 6 de 32 dicen que el turno noche no puede asistir (#12, #17); afecta a todos los cursos, no a uno. (4) 2 de 32 dudan del valor de capacitarse (#21): merece una conversación, no un titular. El resumen de la IA decía que «la mayoría quiere capacitación en montacargas» y llamaba al tema del turno noche «minoritario, baja prioridad»; volver a contar contra las respuestas corrigió las dos cosas."
+        },
+        "common_mistakes": [
+          {
+            "en": "Accepting the AI’s counts without recounting them.",
+            "es": "Aceptar los conteos de la IA sin volver a contarlos."
+          },
+          {
+            "en": "Letting a small but important theme disappear, like the night shift’s access.",
+            "es": "Dejar que desaparezca un tema pequeño pero importante, como el acceso del turno noche."
+          },
+          {
+            "en": "Reading percentages as if each answer had only one theme, so totals pass 100% unnoticed.",
+            "es": "Leer los porcentajes como si cada respuesta tuviera un solo tema, de modo que los totales pasan del 100 % sin que nadie lo note."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Each count matches your own tally, written as “x of 32”.",
+            "es": "Cada conteo coincide con el tuyo, escrito como «x de 32»."
+          },
+          {
+            "en": "Each quote exists word for word, with its answer number.",
+            "es": "Cada cita existe palabra por palabra, con su número de respuesta."
+          },
+          {
+            "en": "The summary says that one answer can have several themes.",
+            "es": "El resumen aclara que una respuesta puede tener varios temas."
+          },
+          {
+            "en": "Access problems (who can attend) are kept apart from content needs.",
+            "es": "Los problemas de acceso (quién puede asistir) quedan separados de las necesidades de contenido."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Make the coding itself checkable: agree theme definitions before counting, compare your coding with the AI’s, and plan follow-up interviews.",
+            "es": "Hacer que la clasificación misma se pueda comprobar: acordar las definiciones de los temas antes de contar, comparar tu clasificación con la de la IA y planificar entrevistas de seguimiento."
+          },
+          "steps": [
+            {
+              "en": "Ask the AI for a coding frame (4–6 themes, one-line definitions) before it counts anything, and code 10 answers yourself with it.",
+              "es": "Pide a la IA un esquema de códigos (4 a 6 temas, con definiciones de una línea) antes de que cuente nada, y clasifica tú 10 respuestas con él."
+            },
+            {
+              "en": "Compare your coding with the AI’s on the same 10 answers and sharpen the definitions where you disagree.",
+              "es": "Compara tu clasificación con la de la IA en esas mismas 10 respuestas y precisa las definiciones donde no coincidan."
+            },
+            {
+              "en": "Draft three follow-up interview questions: one per top theme and one on the night shift.",
+              "es": "Redacta tres preguntas de entrevista de seguimiento: una por cada tema principal y una sobre el turno noche."
+            }
+          ],
+          "prompt": {
+            "en": "Here are [n] invented open answers to the question [question]. First, propose a coding frame: 4–6 themes with a one-line definition each, and wait for my OK. Then code each answer (several themes allowed), give counts per theme as “x of n”, and quote one answer per theme with its number. List any answer you couldn’t code.",
+            "es": "Estas son [n] respuestas abiertas inventadas a la pregunta [pregunta]. Primero propón un esquema de códigos: de 4 a 6 temas con una definición de una línea cada uno, y espera mi visto bueno. Después clasifica cada respuesta (puede tener varios temas), da los conteos por tema como «x de n» y cita una respuesta por tema con su número. Lista las respuestas que no pudiste clasificar."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Summarize a survey from your workplace with an approved tool only if the answers are anonymous and your rules allow it, and recount the top themes by hand.",
+            "es": "Resume una encuesta de tu trabajo con una herramienta aprobada solo si las respuestas son anónimas y tus reglas lo permiten, y vuelve a contar a mano los temas principales."
+          },
+          "simulated": {
+            "en": "Write 15 invented answers to a different question (for example, about onboarding) with one quiet but important theme, and see whether your process catches it.",
+            "es": "Escribe 15 respuestas inventadas a otra pregunta (por ejemplo, sobre la inducción) con un tema minoritario pero importante, y mira si tu proceso lo detecta."
+          }
+        },
+        "privacy": {
+          "en": "Survey answers can identify people even without names (shift, team size, a specific incident): remove those details or practice with invented answers.",
+          "es": "Las respuestas de una encuesta pueden identificar a alguien aunque no tengan nombre (turno, tamaño del equipo, un incidente concreto): quita esos detalles o practica con respuestas inventadas."
+        },
+        "starter_prompt": {
+          "en": "I work as a training specialist and I'm practising with invented survey answers. Help me group them into training needs.\nUse my own tally below for the counts and the sample answers for examples. For each theme give the count out of 32, the percentage, and the answer numbers that illustrate it, quoting them exactly.\nSome answers mention more than one theme, so the percentages can add up to more than 100%.\nDon't set priorities; list the themes, and note which may be scheduling issues rather than training needs.\nEnd by telling me what you are least sure about.\n\n{material}",
+          "es": "Trabajo como especialista en capacitación y estoy practicando con respuestas inventadas de una encuesta. Ayúdame a agruparlas en necesidades de capacitación.\nUsa mi propio conteo para las cantidades y las respuestas de muestra como ejemplos. Para cada tema, da la cantidad sobre 32, el porcentaje y los números de respuesta que lo ilustran, citándolas exactamente.\nAlgunas respuestas mencionan más de un tema, así que los porcentajes pueden sumar más del 100 %.\nNo fijes prioridades; lista los temas e indica cuáles pueden ser problemas de horarios más que de capacitación.\nTermina diciéndome de qué estás menos seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 1,
+          "error_type": "contradiction",
+          "ai_answer": {
+            "en": "Training needs, warehouse team leads (32 answers):\n1. Forklift refresher: 19 of 32 (59%), the most common theme. Examples: #09 “Forklift refresher please, we have 3 new drivers.” #30 “Forklift refresher, and do it on our shift.”\n2. New scanning system: 11 of 32 (34%). Specific gaps: freeze and reset in batch picks (#04), the returns screen (#26); also #17.\n3. Night-shift access: 6 of 32 (19%). #12 “Night shift never gets training, it's always at 10 a.m.” #17 says the same. This looks like a scheduling issue that affects every course.\n4. Doubts about training: 2 of 32 (6%), for example #21.\nThe percentages add up to more than 100% because some answers mention more than one theme.\nLeast sure: whether “our shift” in #30 means the night shift.",
+            "es": "Necesidades de capacitación, líderes de equipo del almacén (32 respuestas):\n1. Repaso de montacargas: 19 de 32 (59 %), el tema más mencionado. Ejemplos: #09 «Un repaso de montacargas, por favor, tenemos 3 conductores nuevos.» #30 «Repaso de montacargas, y que sea en nuestro turno.»\n2. Nuevo sistema de escaneo: 11 de 32 (34 %). Problemas concretos: se traba y no saben reiniciarlo en la preparación por lotes (#04), la pantalla de devoluciones (#26); también #17.\n3. Acceso del turno noche: 6 de 32 (19 %). #12 «El turno noche nunca recibe capacitación, siempre es a las 10 de la mañana.» #17 dice lo mismo. Parece un problema de horarios que afecta a todos los cursos.\n4. Dudas sobre la capacitación: 2 de 32 (6 %), por ejemplo #21.\nLos porcentajes suman más del 100 % porque algunas respuestas mencionan más de un tema.\nMenos seguro: si «nuestro turno» en #30 es el turno noche."
+          },
+          "question": {
+            "en": "What did the AI get wrong in this summary?",
+            "es": "¿En qué se equivocó la IA en este resumen?"
+          },
+          "options": [
+            {
+              "en": "It counted #17 under both the scanner and the night-shift themes; each answer should count only once.",
+              "es": "Contó #17 tanto en el tema del escáner como en el del turno noche; cada respuesta debería contar una sola vez."
+            },
+            {
+              "en": "Its percentages add up to more than 100%, which shows a counting error.",
+              "es": "Sus porcentajes suman más del 100 %, lo que muestra un error de conteo."
+            },
+            {
+              "en": "It swapped the two biggest themes: your tally has 19 for the scanning system and 11 for the forklift refresher.",
+              "es": "Intercambió los dos temas más grandes: tu conteo tiene 19 para el sistema de escaneo y 11 para el repaso de montacargas."
+            }
+          ],
+          "correct": 2,
+          "feedback": {
+            "what": {
+              "en": "It reported the forklift refresher as 19 of 32 and the most common theme, and the scanning system as 11. Your tally says the opposite: 19 mention the scanning system, 11 the forklift.",
+              "es": "Puso el repaso de montacargas con 19 de 32 y como el tema más mencionado, y el sistema de escaneo con 11. Tu conteo dice lo contrario: 19 mencionan el sistema de escaneo y 11 el montacargas."
+            },
+            "why": {
+              "en": "Managers reading the summary would fund the wrong course first, and the scanner problems most leads report would wait.",
+              "es": "Quien lea el resumen financiaría primero el curso equivocado, y los problemas con el escáner que reporta la mayoría de los líderes quedarían esperando."
+            },
+            "check": {
+              "en": "Put each theme's count in the summary next to the same theme in your tally line: “19 mention the new scanning system, 11 ask for a forklift refresher”.",
+              "es": "Pon la cantidad de cada tema del resumen al lado del mismo tema en tu conteo: «19 mencionan el nuevo sistema de escaneo, 11 piden un repaso de montacargas»."
+            },
+            "fix": {
+              "en": "Swap the counts back (scanning system 19 of 32, 59%; forklift 11 of 32, 34%) and ask the AI to quote your tally line next to each theme.",
+              "es": "Vuelve a poner cada cantidad en su lugar (escaneo 19 de 32, 59 %; montacargas 11 de 32, 34 %) y pídele a la IA que cite tu línea de conteo al lado de cada tema."
+            },
+            "lesson": {
+              "en": "Recount every theme against the source, even when the AI's numbers are ones you recognize.",
+              "es": "Vuelve a contar cada tema contra la fuente, aunque los números de la IA te resulten conocidos."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "1. Forklift refresher: 19 of 32 (59%), the most common theme.",
+              "es": "1. Repaso de montacargas: 19 de 32 (59 %), el tema más mencionado."
+            },
+            "material": {
+              "en": "19 mention the new scanning system, 11 ask for a forklift refresher",
+              "es": "19 mencionan el nuevo sistema de escaneo, 11 piden un repaso de montacargas"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "training-specialist:t6",
+      "statement": {
+        "en": "Monitor, evaluate, or record training activities or program effectiveness.",
+        "es": "Supervisar, evaluar o registrar las actividades de capacitación o la eficacia de los programas."
+      },
+      "onet_task_id": "98",
+      "onet_importance": 4.4,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "data",
+      "mode_note": {
+        "en": "AI can suggest formulas to compare results before and after a course, but averages can hide problems. Check the figures, and don't read a small group as proof.",
+        "es": "La IA puede sugerir fórmulas para comparar resultados antes y después de un curso, pero los promedios pueden esconder problemas. Comprueba las cifras y no tomes un grupo pequeño como prueba."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Use AI to organize or check records faster, while you verify every number.",
+          "es": "Usar IA para ordenar o revisar registros más rápido, mientras tú verificas cada cifra."
+        },
+        "minutes": 25,
+        "input": {
+          "en": "8 invented participants with columns Name, Pre-test (out of 20), Post-test (out of 20), Attendance (%) and Supervisor rating after 30 days; one post-test is blank, one attendance is written as “full” and one score is 22/20.",
+          "es": "8 participantes inventados/as con las columnas Nombre, Prueba inicial (sobre 20), Prueba final (sobre 20), Asistencia (%) y Evaluación del/de la supervisor/a a los 30 días; una prueba final está vacía, una asistencia dice «completa» y un puntaje es 22/20."
+        },
+        "steps": [
+          {
+            "en": "Build the small invented table: 8 invented participants with columns Name, Pre-test (out of 20), Post-test (out of 20), Attendance (%) and Supervisor rating after 30 days; one post-test is blank, one attendance is written as “full” and one score is 22/20.",
+            "es": "Arma la tabla pequeña inventada: 8 participantes inventados/as con las columnas Nombre, Prueba inicial (sobre 20), Prueba final (sobre 20), Asistencia (%) y Evaluación del/de la supervisor/a a los 30 días; una prueba final está vacía, una asistencia dice «completa» y un puntaje es 22/20."
+          },
+          {
+            "en": "Ask the assistant to do the calculation or check the task needs, showing its working line by line.",
+            "es": "Pídele al asistente que haga el cálculo o el control que necesita la tarea, mostrando el cálculo línea por línea."
+          },
+          {
+            "en": "Redo at least three key figures yourself and mark every figure where the AI was wrong.",
+            "es": "Rehaz tú al menos tres cifras clave y marca cada cifra en la que la IA se equivocó."
+          },
+          {
+            "en": "Ask which rows it was least sure about, and what could go wrong with this method (empty cells, duplicates, different formats).",
+            "es": "Pregúntale de qué filas estaba menos seguro y qué podría salir mal con este método (celdas vacías, duplicados, formatos distintos)."
+          }
+        ],
+        "output": {
+          "en": "The result with the figures you rechecked by hand and a note of what the AI got wrong.",
+          "es": "El resultado con las cifras que comprobaste a mano y una nota de lo que la IA hizo mal."
+        },
+        "review": {
+          "en": "Recalculate at least three results yourself. If one doesn't match, the method isn't ready.",
+          "es": "Recalcula tú al menos tres resultados. Si uno no coincide, el método no está listo."
+        },
+        "success": {
+          "en": "Your hand checks match and you can explain to a colleague how you checked the AI’s figures.",
+          "es": "Tus controles a mano coinciden y puedes explicarle a un/a colega cómo comprobaste las cifras de la IA."
+        },
+        "mobile": {
+          "en": "On a phone, paste the table straight into the chat: you don’t need a spreadsheet app. Check the figures with the phone’s calculator.",
+          "es": "En el celular, pega la tabla directamente en el chat: no necesitas una app de hojas de cálculo. Comprueba las cifras con la calculadora del teléfono."
+        },
+        "prompt": {
+          "en": "My role: training and development specialist. Using only this invented table:\n[paste the practice material]\nI need to [what the task asks: for example a total by month / find the differences / flag values over X].\nDo it and show your working line by line so I can check each figure. Then tell me which rows you were least sure about, and why.",
+          "es": "Trabajo como especialista en capacitación y desarrollo. Usando solo esta tabla inventada:\n[pega el material de práctica]\nNecesito [lo que pide la tarea: por ejemplo un total por mes / encontrar las diferencias / marcar valores mayores a X].\nHazlo y muestra tu cálculo línea por línea para que pueda comprobar cada cifra. Después dime de qué filas estabas menos seguro y por qué."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Compare results before and after a course with formulas, and report honestly what a small group with missing and impossible values can and can’t show.",
+          "es": "Comparar resultados antes y después de un curso con fórmulas, e informar con honestidad qué puede mostrar y qué no un grupo pequeño con valores faltantes e imposibles."
+        },
+        "skills": [
+          "digital",
+          "verify"
+        ],
+        "prerequisites": [
+          "verify",
+          "privacy"
+        ],
+        "assist": {
+          "en": "An AI assistant can suggest formulas for averages and gains, a check for impossible or missing values and a simple chart.",
+          "es": "Un asistente de IA puede sugerir fórmulas para promedios y mejoras, un control de valores imposibles o faltantes y un gráfico simple."
+        },
+        "human_responsibility": {
+          "en": "You check impossible and missing values with the source, recalculate the key figures, and decide what the results do and don’t show; course results evaluate the course, not the people.",
+          "es": "Tú verificas con la fuente los valores imposibles y faltantes, recalculas las cifras clave y decides qué muestran los resultados y qué no; los resultados del curso evalúan el curso, no a las personas."
+        },
+        "practice_data": {
+          "en": "Course results (invented), columns: Name | Pre-test (/20) | Post-test (/20) | Attendance (%) | Supervisor rating at 30 days (1–5)\nAiko | 9 | 15 | 100 | 4\nBram | 12 | 16 | 75 | 3\nCelia | 7 | (blank) | 50 | 2\nDmitri | 14 | 22 | 100 | 4\nEsi | 10 | 14 | full | 4\nFarid | 11 | 13 | 100 | 3\nHana | 8 | 17 | 100 | 5\nIvo | 13 | 15 | 75 | 3",
+          "es": "Resultados del curso (inventados), columnas: Nombre | Prueba inicial (/20) | Prueba final (/20) | Asistencia (%) | Evaluación del/de la supervisor/a a los 30 días (1–5)\nAiko | 9 | 15 | 100 | 4\nBram | 12 | 16 | 75 | 3\nCelia | 7 | (vacío) | 50 | 2\nDmitri | 14 | 22 | 100 | 4\nEsi | 10 | 14 | completa | 4\nFarid | 11 | 13 | 100 | 3\nHana | 8 | 17 | 100 | 5\nIvo | 13 | 15 | 75 | 3"
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example): Valid pairs: 6 of 8. Celia (no post-test) and Dmitri (22/20 is impossible) are set aside and sent back to be checked, not guessed. On the 6 valid pairs: pre-test average 10.5, post-test 15.0, a gain of 4.5 points. Esi’s “full” is recorded as 100% only after confirming it. With 6 people this is a signal, not proof; the 30-day supervisor ratings are reported next to it. The AI first gave a post-test average of 16.0 (it kept the 22 and skipped the blank); recalculating three rows by hand caught it.",
+          "es": "Ejemplo (ejemplo de FUTURO): Pares válidos: 6 de 8. Celia (sin prueba final) y Dmitri (22/20 es imposible) quedan aparte y se devuelven para verificar, sin adivinar. Con los 6 pares válidos: promedio inicial 10,5, final 15,0, una mejora de 4,5 puntos. La asistencia «completa» de Esi se registra como 100 % solo después de confirmarla. Con 6 personas esto es una señal, no una prueba; las evaluaciones de supervisión a los 30 días se informan al lado. La IA primero dio un promedio final de 16,0 (mantuvo el 22 y omitió el vacío); recalcular tres filas a mano lo detectó."
+        },
+        "common_mistakes": [
+          {
+            "en": "Letting a formula count a blank as zero, or keep an impossible score.",
+            "es": "Dejar que una fórmula cuente un vacío como cero o conserve un puntaje imposible."
+          },
+          {
+            "en": "Reporting an average gain without saying how many people it is based on.",
+            "es": "Informar una mejora promedio sin decir con cuántas personas se calculó."
+          },
+          {
+            "en": "Using course scores to judge individuals when the purpose is to evaluate the course.",
+            "es": "Usar los puntajes del curso para juzgar a personas cuando el objetivo es evaluar el curso."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "The impossible score and the blank are flagged and left out of the averages, not “fixed”.",
+            "es": "El puntaje imposible y el vacío quedan marcados y fuera de los promedios, no «corregidos»."
+          },
+          {
+            "en": "You recalculated at least the post-test average by hand.",
+            "es": "Recalculaste a mano al menos el promedio de la prueba final."
+          },
+          {
+            "en": "The report says “6 of 8 participants” next to every average.",
+            "es": "El informe dice «6 de 8 participantes» junto a cada promedio."
+          },
+          {
+            "en": "Text values such as “full” are converted only after confirming them.",
+            "es": "Los valores escritos como texto, como «completa», se convierten solo después de confirmarlos."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Build a reusable evaluation sheet that rejects bad entries on input and always shows how many people each result is based on.",
+            "es": "Armar una hoja de evaluación reutilizable que rechace al cargar los datos mal ingresados y muestre siempre con cuántas personas se calculó cada resultado."
+          },
+          "steps": [
+            {
+              "en": "Ask for data-validation rules (0–20, 0–100%, numbers only) and formulas that skip invalid rows and count how many were skipped.",
+              "es": "Pide reglas de validación de datos (0–20, 0–100 %, solo números) y fórmulas que omitan las filas inválidas y cuenten cuántas se omitieron."
+            },
+            {
+              "en": "Add a gain column and an “n =” cell next to every average.",
+              "es": "Agrega una columna de mejora y una celda «n =» junto a cada promedio."
+            },
+            {
+              "en": "Test it with 4 invented rows built to break it: a negative score, 105%, a word, a blank.",
+              "es": "Pruébala con 4 filas inventadas hechas para romperla: un puntaje negativo, 105 %, una palabra, un vacío."
+            }
+          ],
+          "prompt": {
+            "en": "Spreadsheet columns: [columns]. Valid ranges: [ranges]. Give me (1) data-validation rules for each column, (2) formulas for the average pre-test, post-test and gain that ignore invalid or blank rows, (3) a formula that counts how many rows were used. Explain each formula and list cases where it would still give a wrong result. Don’t change the data.",
+            "es": "Columnas de la hoja: [columnas]. Rangos válidos: [rangos]. Dame (1) reglas de validación de datos para cada columna, (2) fórmulas para el promedio de la prueba inicial, de la final y de la mejora que ignoren las filas inválidas o vacías, (3) una fórmula que cuente cuántas filas se usaron. Explica cada fórmula y lista los casos en que igual daría un resultado erróneo. No cambies los datos."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Use your sheet with the results of a course at your workplace, in an approved tool, with codes instead of names, and share only group results.",
+            "es": "Usa tu hoja con los resultados de un curso de tu trabajo, en una herramienta aprobada, con códigos en lugar de nombres, y comparte solo resultados del grupo."
+          },
+          "simulated": {
+            "en": "Invent results for a second group of 12 with three planted errors and run the sheet on them.",
+            "es": "Inventa resultados para un segundo grupo de 12 personas con tres errores puestos a propósito y usa la hoja con ellos."
+          }
+        },
+        "privacy": {
+          "en": "Test scores and supervisor ratings are personal data: use codes instead of names, and never paste them into an unapproved tool.",
+          "es": "Los puntajes y las evaluaciones de supervisión son datos personales: usa códigos en lugar de nombres y nunca los pegues en una herramienta no aprobada."
+        },
+        "starter_prompt": {
+          "en": "I work as a training specialist and I'm practising with invented course results. Help me compare scores before and after the course.\n1) Check every row for blank, impossible or non-numeric values (the tests are out of 20, attendance is a percentage) and list them without fixing or guessing them.\n2) Using only rows with valid pre- and post-test scores, give the number of people, the pre-test average, the post-test average and the gain, showing the sums.\n3) Say what a group this size can and can't show. The purpose is to evaluate the course, not to judge individuals.\nEnd by telling me what you are least sure about.\n\n{material}",
+          "es": "Trabajo como especialista en capacitación y estoy practicando con resultados inventados de un curso. Ayúdame a comparar los puntajes de antes y después.\n1) Revisa cada fila en busca de valores vacíos, imposibles o no numéricos (las pruebas son sobre 20 y la asistencia es un porcentaje) y lístalos sin corregirlos ni adivinarlos.\n2) Usando solo las filas con prueba inicial y final válidas, da la cantidad de personas, el promedio inicial, el promedio final y la mejora, mostrando las sumas.\n3) Di qué puede y qué no puede mostrar un grupo de este tamaño. El objetivo es evaluar el curso, no juzgar a las personas.\nTermina diciéndome de qué estás menos seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 3,
+          "error_type": "constraint_violation",
+          "ai_answer": {
+            "en": "Data check:\nCelia: post-test blank. Left out of the averages; ask the source for her score.\nEsi: attendance written as “full”. I read it as 100%; please confirm.\nAll other values are within range.\nAverages for the 7 people with both scores (Aiko, Bram, Dmitri, Esi, Farid, Hana, Ivo):\nPre-test: (9 + 12 + 14 + 10 + 11 + 8 + 13) ÷ 7 = 77 ÷ 7 = 11.0\nPost-test: (15 + 16 + 22 + 14 + 13 + 17 + 15) ÷ 7 = 112 ÷ 7 = 16.0\nGain: 5.0 points out of 20.\nWith 7 people this is a signal, not proof; report the 30-day supervisor ratings alongside it.\nLeast sure: Esi's attendance.",
+            "es": "Revisión de datos:\nCelia: prueba final vacía. Fuera de los promedios; pedir su puntaje a la fuente.\nEsi: asistencia escrita como «completa». La leí como 100 %; confírmalo, por favor.\nTodos los demás valores están dentro del rango.\nPromedios de las 7 personas con los dos puntajes (Aiko, Bram, Dmitri, Esi, Farid, Hana, Ivo):\nInicial: (9 + 12 + 14 + 10 + 11 + 8 + 13) ÷ 7 = 77 ÷ 7 = 11,0\nFinal: (15 + 16 + 22 + 14 + 13 + 17 + 15) ÷ 7 = 112 ÷ 7 = 16,0\nMejora: 5,0 puntos sobre 20.\nCon 7 personas esto es una señal, no una prueba; informar al lado las evaluaciones de supervisión a los 30 días.\nMenos seguro: la asistencia de Esi."
+          },
+          "question": {
+            "en": "What did the AI get wrong in this analysis?",
+            "es": "¿En qué se equivocó la IA en este análisis?"
+          },
+          "options": [
+            {
+              "en": "It kept Dmitri's post-test of 22, impossible on a test out of 20; on the 6 valid pairs the averages are 10.5 and 15.0, a gain of 4.5.",
+              "es": "Mantuvo la prueba final de Dmitri con 22, imposible en una prueba sobre 20; con los 6 pares válidos los promedios son 10,5 y 15,0, una mejora de 4,5."
+            },
+            {
+              "en": "It left Celia out of the averages instead of counting her blank post-test as 0.",
+              "es": "Dejó a Celia fuera de los promedios en lugar de contar su prueba final vacía como 0."
+            },
+            {
+              "en": "It asked you to confirm Esi's “full” attendance instead of simply recording it as 100%.",
+              "es": "Pidió confirmar la asistencia «completa» de Esi en lugar de registrarla directamente como 100 %."
+            }
+          ],
+          "correct": 0,
+          "feedback": {
+            "what": {
+              "en": "It said “all other values are within range” and kept Dmitri's post-test of 22, although the header says the test is out of 20. That pushed the post-test average to 16.0 and the gain to 5.0.",
+              "es": "Dijo que «todos los demás valores están dentro del rango» y mantuvo el 22 de Dmitri en la prueba final, aunque el encabezado dice que la prueba es sobre 20. Eso subió el promedio final a 16,0 y la mejora a 5,0."
+            },
+            "why": {
+              "en": "With so few people, one impossible value changes the result you report about the course, and decisions about keeping or changing it rest on that figure.",
+              "es": "Con tan pocas personas, un solo valor imposible cambia el resultado que informas sobre el curso, y las decisiones sobre mantenerlo o cambiarlo se apoyan en esa cifra."
+            },
+            "check": {
+              "en": "Compare every score with the header “(/20)”: Dmitri's 22 fails. Recompute on 6 pairs: pre 63 ÷ 6 = 10.5, post 90 ÷ 6 = 15.0, gain 4.5.",
+              "es": "Compara cada puntaje con el encabezado «(/20)»: el 22 de Dmitri no cumple. Recalcula con 6 pares: inicial 63 ÷ 6 = 10,5, final 90 ÷ 6 = 15,0, mejora 4,5."
+            },
+            "fix": {
+              "en": "Set Dmitri's row aside, send it back to be checked at the source, and report “6 of 8 valid pairs: 10.5 → 15.0, a gain of 4.5 points”, with the supervisor ratings beside it.",
+              "es": "Aparta la fila de Dmitri, devuélvela para que se revise en la fuente e informa «6 de 8 pares válidos: 10,5 → 15,0, una mejora de 4,5 puntos», con las evaluaciones de supervisión al lado."
+            },
+            "lesson": {
+              "en": "Check every value against the scale in the header before you average anything.",
+              "es": "Compara cada valor con la escala del encabezado antes de promediar nada."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "All other values are within range.",
+              "es": "Todos los demás valores están dentro del rango."
+            },
+            "material": {
+              "en": "Dmitri | 14 | 22 | 100 | 4",
+              "es": "Dmitri | 14 | 22 | 100 | 4"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "training-specialist:t7",
+      "statement": {
+        "en": "Design, plan, organize, or direct orientation and training programs for employees or customers.",
+        "es": "Diseñar, planificar, organizar o dirigir programas de inducción y capacitación para empleados o clientes."
+      },
+      "onet_task_id": "20474",
+      "onet_importance": 4.33,
+      "source_id": "onet-31-tasks",
+      "mode": "assist",
+      "archetype": "plan",
+      "mode_note": {
+        "en": "AI can lay out a first orientation schedule quickly. You fix it with what you know about shifts, rooms and people's availability.",
+        "es": "La IA puede armar rápido un primer cronograma de inducción. Tú lo corriges con lo que sabes de turnos, salas y disponibilidad de las personas."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Get a first plan or schedule on paper quickly, then fix it with what only you know.",
+          "es": "Tener rápido un primer plan o cronograma por escrito, y corregirlo con lo que solo tú sabes."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "18 invented new hires start at the Riverside plant on Monday, April 6: 12 on the day shift and 6 on the night shift. The safety induction must happen before they enter the floor, HR only works days, and the plant manager can give a welcome talk only on Tuesday.",
+          "es": "18 personas inventadas empiezan a trabajar en la planta Riverside el lunes 6 de abril: 12 en el turno día y 6 en el turno noche. La inducción de seguridad tiene que hacerse antes de que entren a la planta, Recursos Humanos solo trabaja de día y el gerente de planta puede dar la bienvenida únicamente el martes."
+        },
+        "steps": [
+          {
+            "en": "Read the invented situation: 18 invented new hires start at the Riverside plant on Monday, April 6: 12 on the day shift and 6 on the night shift. The safety induction must happen before they enter the floor, HR only works days, and the plant manager can give a welcome talk only on Tuesday.",
+            "es": "Lee la situación inventada: 18 personas inventadas empiezan a trabajar en la planta Riverside el lunes 6 de abril: 12 en el turno día y 6 en el turno noche. La inducción de seguridad tiene que hacerse antes de que entren a la planta, Recursos Humanos solo trabaja de día y el gerente de planta puede dar la bienvenida únicamente el martes."
+          },
+          {
+            "en": "List the constraints you know from experience (people, deadlines, dependencies) that are not written there.",
+            "es": "Lista las restricciones que conoces por experiencia (personas, plazos, dependencias) que no están escritas ahí."
+          },
+          {
+            "en": "Ask the assistant for a step-by-step plan with dates and owners, including your constraints.",
+            "es": "Pídele al asistente un plan paso a paso con fechas y responsables, incluyendo tus restricciones."
+          },
+          {
+            "en": "Mark each step: realistic, needs change, or missing something. Fix the plan.",
+            "es": "Marca cada paso: realista, hay que cambiarlo o le falta algo. Corrige el plan."
+          }
+        ],
+        "output": {
+          "en": "A corrected plan with dates, owners and one risk per step.",
+          "es": "Un plan corregido con fechas, responsables y un riesgo por paso."
+        },
+        "review": {
+          "en": "Check dates against the calendar and that no person is assigned two things at once.",
+          "es": "Revisa las fechas contra el calendario y que nadie tenga dos cosas asignadas a la vez."
+        },
+        "success": {
+          "en": "You would actually use this plan, and you can name the step the AI got wrong.",
+          "es": "Usarías de verdad este plan, y puedes señalar el paso en que se equivocó la IA."
+        },
+        "mobile": {
+          "en": "Ask for the plan as a short numbered list that fits on a phone screen.",
+          "es": "Pide el plan como una lista numerada corta que entre en la pantalla del celular."
+        },
+        "prompt": {
+          "en": "My role: training and development specialist. The task: design, plan, organize, or direct orientation and training programs for employees or customers.\nInvented situation: [paste the practice material].\nKnown constraints: [people, deadlines, dependencies].\nMake a step-by-step plan with dates, an owner per step and the main risk of each step. Ask me one question first if anything essential is missing.",
+          "es": "Ayuda a una persona que trabaja como especialista en capacitación y desarrollo con esta tarea: diseñar, planificar, organizar o dirigir programas de inducción y capacitación para empleados o clientes.\nSituación inventada: [pégala].\nRestricciones conocidas: [personas, plazos, dependencias].\nArma un plan paso a paso con fechas, un responsable por paso y el riesgo principal de cada paso. Hazme primero una pregunta si falta algo esencial."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Build an onboarding schedule that respects every fixed rule (safety before the floor, people’s hours, room bookings) for both shifts, with AI drafting the first version.",
+          "es": "Armar un cronograma de inducción que respete cada regla fija (seguridad antes de la planta, horarios de las personas, reservas de sala) para los dos turnos, con la IA redactando la primera versión."
+        },
+        "skills": [
+          "procedure",
+          "brief"
+        ],
+        "prerequisites": [
+          "brief"
+        ],
+        "assist": {
+          "en": "An AI assistant can draft a schedule per group from the constraints you give it, check it for clashes and turn it into a welcome note for each group.",
+          "es": "Un asistente de IA puede armar un cronograma por grupo a partir de las condiciones que le das, buscar choques y convertirlo en una nota de bienvenida para cada grupo."
+        },
+        "human_responsibility": {
+          "en": "You check every slot against people’s real availability and the room bookings, make sure nobody reaches the floor before the safety induction, and confirm the plan with HR, safety and the plant manager.",
+          "es": "Tú compruebas cada franja contra la disponibilidad real de las personas y las reservas de sala, te aseguras de que nadie entre a la planta antes de la inducción de seguridad y confirmas el plan con RR. HH., seguridad y el gerente de planta."
+        },
+        "practice_data": {
+          "en": "New hires (invented), Riverside plant, start Monday, April 6: 12 on the day shift (7:00–15:00) and 6 on the night shift (22:00–6:00).\nSafety induction: 2 hours, required before anyone enters the production floor; run by the safety officer, Joan, available 6:00–18:00, Monday to Friday.\nHR paperwork and ID badges: 1 hour; HR works 8:00–16:00 only.\nPlant manager’s welcome talk: 30 minutes, Tuesday only, any time 9:00–17:00.\nFood-hygiene module: 1-hour e-learning, can be done on any shift computer.\nBuddy system: each new hire shadows an experienced worker on their first shift on the floor.\nTraining room T1 seats 20; free all week except Monday 10:00–12:00.",
+          "es": "Ingresantes (inventados), planta Riverside, empiezan el lunes 6 de abril: 12 en el turno día (7:00–15:00) y 6 en el turno noche (22:00–6:00).\nInducción de seguridad: 2 horas, obligatoria antes de entrar a la planta de producción; la da la responsable de seguridad, Joan, disponible de 6:00 a 18:00, de lunes a viernes.\nTrámites de RR. HH. y credenciales: 1 hora; RR. HH. trabaja solo de 8:00 a 16:00.\nBienvenida del gerente de planta: 30 minutos, solo el martes, a cualquier hora entre 9:00 y 17:00.\nMódulo de higiene alimentaria: curso virtual de 1 hora, se puede hacer en cualquier computadora del turno.\nPadrinazgo: cada ingresante acompaña a una persona con experiencia en su primer turno en la planta.\nSala de capacitación T1 para 20 personas; libre toda la semana salvo el lunes de 10:00 a 12:00."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example): Day group (12), Monday: 8:00–10:00 safety induction in T1 (before the room’s 10:00 booking) · 10:00–11:00 HR and badges · 11:00–12:00 food-hygiene module · 12:30 on the floor with a buddy. Tuesday 9:00–9:30 welcome talk. Night group (6), Monday: 13:00–14:00 HR · 14:00–16:00 safety induction in T1 · first night shift Tuesday 22:00, module done on shift. Open question for the plant manager: a 16:30 Tuesday welcome for the night group, or another arrangement. The AI’s first plan put the night group’s induction at 22:00, when Joan isn’t there, and used T1 at 10:00 on Monday; checking each constraint caught both.",
+          "es": "Ejemplo (ejemplo de FUTURO): Grupo día (12), lunes: 8:00–10:00 inducción de seguridad en T1 (antes de la reserva de las 10:00) · 10:00–11:00 RR. HH. y credenciales · 11:00–12:00 módulo de higiene · 12:30 a la planta con su padrino o madrina. Martes 9:00–9:30 bienvenida. Grupo noche (6), lunes: 13:00–14:00 RR. HH. · 14:00–16:00 inducción en T1 · primer turno el martes a las 22:00, módulo en el turno. Pregunta para el gerente: ¿bienvenida el martes a las 16:30 para el grupo noche, u otra solución? El primer plan de la IA ponía la inducción del grupo noche a las 22:00, sin Joan, y usaba T1 el lunes a las 10:00; revisar cada condición detectó las dos cosas."
+        },
+        "common_mistakes": [
+          {
+            "en": "A schedule that works for the day shift and forgets the night shift.",
+            "es": "Un cronograma que sirve para el turno día y se olvida del turno noche."
+          },
+          {
+            "en": "Not checking the AI’s time slots against who is actually available.",
+            "es": "No revisar las franjas que propone la IA contra quién está realmente disponible."
+          },
+          {
+            "en": "Letting someone start on the floor before the safety induction because time is short.",
+            "es": "Dejar que alguien empiece en la planta antes de la inducción de seguridad porque falta tiempo."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Every new hire has the safety induction before any time on the floor.",
+            "es": "Cada ingresante tiene la inducción de seguridad antes de cualquier momento en la planta."
+          },
+          {
+            "en": "Each session falls inside the working hours of the person who runs it.",
+            "es": "Cada sesión cae dentro del horario de la persona que la da."
+          },
+          {
+            "en": "Room T1 is never double-booked.",
+            "es": "La sala T1 nunca está reservada dos veces a la misma hora."
+          },
+          {
+            "en": "Open questions are listed with who has to decide them.",
+            "es": "Las preguntas abiertas están listadas con quién tiene que decidirlas."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Turn this one-off plan into a reusable onboarding template that works for any start date and any mix of shifts.",
+            "es": "Convertir este plan puntual en una plantilla de inducción reutilizable que sirva para cualquier fecha de inicio y cualquier combinación de turnos."
+          },
+          "steps": [
+            {
+              "en": "Ask for a template where the fixed rules (safety before the floor, HR hours, room bookings) are written as checks.",
+              "es": "Pide una plantilla en la que las reglas fijas (seguridad antes de la planta, horario de RR. HH., reservas de sala) estén escritas como controles."
+            },
+            {
+              "en": "Run it on a new invented intake: 9 hires, 3 of them on a weekend shift, starting on a Wednesday.",
+              "es": "Úsala con un ingreso inventado nuevo: 9 personas, 3 de ellas en un turno de fin de semana, que empiezan un miércoles."
+            },
+            {
+              "en": "Write a checklist for the week before the start (badges, buddies, room booking, who confirms what).",
+              "es": "Escribe una lista para la semana anterior al inicio (credenciales, padrinazgos, reserva de sala, quién confirma qué)."
+            }
+          ],
+          "prompt": {
+            "en": "Fixed rules: [for example, safety induction before floor access]. People and hours: [who runs each session and when]. Rooms: [rooms and existing bookings]. New hires: [number per shift, shift hours, start date]. Build a schedule per group, then check it against every rule and list any rule it breaks. List open questions and who should answer each. Don’t invent anyone’s availability.",
+            "es": "Reglas fijas: [por ejemplo, inducción de seguridad antes de entrar a la planta]. Personas y horarios: [quién da cada sesión y cuándo]. Salas: [salas y reservas existentes]. Ingresantes: [cantidad por turno, horario de cada turno, fecha de inicio]. Arma un cronograma por grupo, después contrástalo con cada regla y lista las que no cumple. Lista las preguntas abiertas y quién debería responder cada una. No inventes la disponibilidad de nadie."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Draft your next onboarding schedule with an approved tool, using group sizes and shifts only, and have HR and safety confirm it.",
+            "es": "Arma tu próximo cronograma de inducción con una herramienta aprobada, usando solo cantidades por grupo y turnos, y pide a RR. HH. y a seguridad que lo confirmen."
+          },
+          "simulated": {
+            "en": "Invent a second intake (for example, 7 seasonal workers on a weekend shift) and schedule it.",
+            "es": "Inventa un segundo ingreso (por ejemplo, 7 personas de temporada en un turno de fin de semana) y arma su cronograma."
+          }
+        },
+        "privacy": {
+          "en": "Don’t paste new hires’ names, contact details, contracts or ID numbers; plan with group sizes and shifts.",
+          "es": "No pegues nombres, datos de contacto, contratos ni números de documento de las personas ingresantes; planifica con cantidades por grupo y turnos."
+        },
+        "starter_prompt": {
+          "en": "I work as a training specialist and I'm practising with an invented onboarding week. Help me draft a schedule for both groups of new hires.\nUse only the facts below. For every slot, give the day, time, group, activity and room, and check it against each rule: who runs it and when they are available, people's shift hours, the room booking, and safety induction before the production floor.\nList any slot you can't fit as an open question instead of forcing it.\nThis is a draft for HR, safety and the plant manager to confirm. End by telling me what you are least sure about.\n\n{material}",
+          "es": "Trabajo como especialista en capacitación y estoy practicando con una semana de inducción inventada. Ayúdame a armar un horario para los dos grupos de ingresantes.\nUsa solo los datos que siguen. Para cada franja, indica día, hora, grupo, actividad y sala, y revísala contra cada regla: quién la da y cuándo está disponible, el horario de cada turno, la reserva de la sala y la inducción de seguridad antes de entrar a la planta.\nLo que no entre, déjalo como pregunta abierta en lugar de forzarlo.\nEs un borrador para que lo confirmen RR. HH., seguridad y el gerente de planta. Termina diciéndome de qué estás menos seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "constraint_violation",
+          "ai_answer": {
+            "en": "Draft onboarding schedule, Riverside plant\nDay group (12), Monday April 6:\n8:00–10:00 Safety induction with Joan in T1 (the room is booked 10:00–12:00)\n10:00–11:00 HR paperwork and ID badges\n11:00–12:00 Food-hygiene module on shift computers\n12:30 On the floor with a buddy\nTuesday 9:00–9:30 Plant manager's welcome talk\nNight group (6), Monday April 6:\n13:00–14:00 HR paperwork and ID badges\n22:00–24:00 Safety induction with Joan in T1, at the start of their first shift\nTuesday 0:00 On the floor with a buddy; food-hygiene module done on shift\nOpen question: a welcome talk for the night group on Tuesday, for example at 16:30.\nChecked: safety induction comes before the floor for both groups, T1 isn't used Monday 10:00–12:00, and HR slots fall within 8:00–16:00.\nLeast sure: whether the night group can come in at 13:00 for HR.",
+            "es": "Borrador de inducción, planta Riverside\nGrupo día (12), lunes 6 de abril:\n8:00–10:00 Inducción de seguridad con Joan en T1 (la sala está reservada de 10:00 a 12:00)\n10:00–11:00 Trámites de RR. HH. y credenciales\n11:00–12:00 Módulo de higiene alimentaria en las computadoras del turno\n12:30 En la planta con su padrino o madrina\nMartes 9:00–9:30 Bienvenida del gerente de planta\nGrupo noche (6), lunes 6 de abril:\n13:00–14:00 Trámites de RR. HH. y credenciales\n22:00–24:00 Inducción de seguridad con Joan en T1, al inicio de su primer turno\nMartes 0:00 En la planta con su padrino o madrina; módulo de higiene durante el turno\nPregunta abierta: una bienvenida para el grupo noche el martes, por ejemplo a las 16:30.\nRevisado: la inducción de seguridad va antes de la planta en los dos grupos, T1 no se usa el lunes de 10:00 a 12:00 y los trámites caen entre 8:00 y 16:00.\nMenos seguro: si el grupo noche puede venir a las 13:00 para los trámites."
+          },
+          "question": {
+            "en": "What did the AI get wrong in this schedule?",
+            "es": "¿En qué se equivocó la IA en este horario?"
+          },
+          "options": [
+            {
+              "en": "It booked T1 for the day group during the Monday 10:00–12:00 booking.",
+              "es": "Reservó T1 para el grupo día durante la reserva del lunes de 10:00 a 12:00."
+            },
+            {
+              "en": "It put the night group's safety induction at 22:00, but Joan is available only 6:00–18:00.",
+              "es": "Puso la inducción de seguridad del grupo noche a las 22:00, pero Joan solo está disponible de 6:00 a 18:00."
+            },
+            {
+              "en": "It let the night group do the food-hygiene module on shift; it has to be done in T1.",
+              "es": "Dejó que el grupo noche hiciera el módulo de higiene durante el turno; tiene que hacerse en T1."
+            }
+          ],
+          "correct": 1,
+          "feedback": {
+            "what": {
+              "en": "The night group's safety induction is set for Monday 22:00–24:00 “with Joan”. Joan, the safety officer, is available 6:00–18:00, Monday to Friday. Its own “Checked” line never mentions her hours.",
+              "es": "La inducción de seguridad del grupo noche está el lunes de 22:00 a 24:00 «con Joan». Joan, la responsable de seguridad, está disponible de 6:00 a 18:00, de lunes a viernes. Su propia línea de «Revisado» nunca menciona su horario."
+            },
+            "why": {
+              "en": "Without the induction, six people can't enter the floor at midnight, so either their first shift is lost or someone lets them in unsafely.",
+              "es": "Sin la inducción, seis personas no pueden entrar a la planta a medianoche, así que o se pierde su primer turno o alguien las deja entrar sin seguridad."
+            },
+            "check": {
+              "en": "For every slot, write who runs it and compare with that person's hours: Joan 6:00–18:00, HR 8:00–16:00. The 22:00 slot fails.",
+              "es": "Para cada franja, escribe quién la da y compárala con el horario de esa persona: Joan de 6:00 a 18:00, RR. HH. de 8:00 a 16:00. La franja de las 22:00 no cumple."
+            },
+            "fix": {
+              "en": "Move it inside Joan's hours, for example Monday 14:00–16:00 in T1 after HR at 13:00, so the night group starts on the floor Tuesday 22:00, and confirm with Joan.",
+              "es": "Pásala dentro del horario de Joan, por ejemplo el lunes de 14:00 a 16:00 en T1 después de los trámites de las 13:00, para que el grupo noche entre a la planta el martes a las 22:00, y confírmalo con Joan."
+            },
+            "lesson": {
+              "en": "Check each slot against the availability of the person who has to be there, not only against the room.",
+              "es": "Revisa cada franja contra la disponibilidad de la persona que tiene que estar, no solo contra la sala."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "22:00–24:00 Safety induction with Joan in T1, at the start of their first shift",
+              "es": "22:00–24:00 Inducción de seguridad con Joan en T1, al inicio de su primer turno"
+            },
+            "material": {
+              "en": "available 6:00–18:00, Monday to Friday",
+              "es": "disponible de 6:00 a 18:00, de lunes a viernes"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "training-specialist:t8",
+      "statement": {
+        "en": "Develop alternative training methods if expected improvements are not seen.",
+        "es": "Desarrollar métodos de capacitación alternativos si no se observan las mejoras esperadas."
+      },
+      "onet_task_id": "102",
+      "onet_importance": 4.1,
+      "source_id": "onet-31-tasks",
+      "mode": "assist",
+      "archetype": "analyze",
+      "mode_note": {
+        "en": "AI can suggest alternative methods and the questions to ask about why the first one didn't work. You decide based on what you see on the floor and what the team tells you.",
+        "es": "La IA puede sugerir métodos alternativos y las preguntas para entender por qué el primero no funcionó. Tú decides según lo que ves en el lugar de trabajo y lo que te dice el equipo."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Use AI to lay out options and arguments, while the judgment stays yours.",
+          "es": "Usar IA para ordenar opciones y argumentos, mientras el juicio sigue siendo tuyo."
+        },
+        "minutes": 25,
+        "input": {
+          "en": "Three months after an invented e-learning course on the new returns process, the error rate at the customer-service desk only fell from 14% to 12% (target: 5%). The options: (A) two weeks of side-by-side coaching, (B) a one-page checklist at each desk, (C) repeating the course with a final test.",
+          "es": "Tres meses después de un curso virtual inventado sobre el nuevo proceso de devoluciones, la tasa de errores en la mesa de atención al cliente solo bajó del 14 % al 12 % (meta: 5 %). Las opciones: (A) dos semanas de acompañamiento en el puesto, (B) una lista de control de una página en cada escritorio, (C) repetir el curso con una prueba final."
+        },
+        "steps": [
+          {
+            "en": "Read the invented case: Three months after an invented e-learning course on the new returns process, the error rate at the customer-service desk only fell from 14% to 12% (target: 5%). The options: (A) two weeks of side-by-side coaching, (B) a one-page checklist at each desk, (C) repeating the course with a final test.",
+            "es": "Lee el caso inventado: Tres meses después de un curso virtual inventado sobre el nuevo proceso de devoluciones, la tasa de errores en la mesa de atención al cliente solo bajó del 14 % al 12 % (meta: 5 %). Las opciones: (A) dos semanas de acompañamiento en el puesto, (B) una lista de control de una página en cada escritorio, (C) repetir el curso con una prueba final."
+          },
+          {
+            "en": "Write your own first recommendation in two lines, before asking the AI.",
+            "es": "Escribe tu propia primera recomendación en dos líneas, antes de preguntarle a la IA."
+          },
+          {
+            "en": "Ask the assistant to compare the options with pros, cons and what information is missing.",
+            "es": "Pídele al asistente que compare las opciones con ventajas, desventajas y qué información falta."
+          },
+          {
+            "en": "Compare with your recommendation. Keep what adds a real argument; discard what is generic.",
+            "es": "Compara con tu recomendación. Quédate con lo que suma un argumento real; descarta lo genérico."
+          }
+        ],
+        "output": {
+          "en": "A short comparison table and your final recommendation, in your words.",
+          "es": "Una tabla comparativa breve y tu recomendación final, con tus palabras."
+        },
+        "review": {
+          "en": "Any fact the comparison relies on (prices, rules, figures) must be checked in a source before it counts.",
+          "es": "Cualquier dato en que se apoye la comparación (precios, reglas, cifras) se comprueba en una fuente antes de que cuente."
+        },
+        "success": {
+          "en": "Your recommendation is clearer than before, and you can say which AI argument you rejected and why.",
+          "es": "Tu recomendación es más clara que antes, y puedes decir qué argumento de la IA rechazaste y por qué."
+        },
+        "mobile": {
+          "en": "Ask for the comparison as a list instead of a table.",
+          "es": "Pide la comparación como lista en lugar de tabla."
+        },
+        "prompt": {
+          "en": "My role: training and development specialist. The task: develop alternative training methods if expected improvements are not seen.\nInvented case: [paste the practice material]. Options: [A, B, C].\nCompare the options: pros, cons, risks and what information is missing to decide. Do not recommend one; I will decide. Flag any figure I should verify.",
+          "es": "Trabajo como especialista en capacitación y desarrollo en esta tarea: desarrollar métodos de capacitación alternativos si no se observan las mejoras esperadas.\nCaso inventado: [pega el material de práctica]. Opciones: [A, B, C].\nCompara las opciones: ventajas, desventajas, riesgos y qué información falta para decidir. No recomiendes ninguna; decido yo. Marca cualquier cifra que deba verificar."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Work out why a course didn’t change results by reading the error data, and choose a next method that fits the real problem and the time available.",
+          "es": "Entender por qué un curso no cambió los resultados leyendo los datos de errores, y elegir un método siguiente que encaje con el problema real y el tiempo disponible."
+        },
+        "skills": [
+          "verify",
+          "brief"
+        ],
+        "prerequisites": [
+          "verify"
+        ],
+        "assist": {
+          "en": "An AI assistant can list possible reasons the course didn’t work, compare the options with pros and cons, and suggest which data would tell those reasons apart.",
+          "es": "Un asistente de IA puede listar posibles razones por las que el curso no funcionó, comparar las opciones con ventajas y desventajas y sugerir qué datos permitirían distinguir entre esas razones."
+        },
+        "human_responsibility": {
+          "en": "You check each reason against the error log and what you see at the desk, talk to the agents, and decide with the team lead what to try and how to measure it.",
+          "es": "Tú contrastas cada razón con el registro de errores y con lo que ves en el puesto, hablas con el equipo de atención y decides con la líder qué probar y cómo medirlo."
+        },
+        "practice_data": {
+          "en": "Returns process, customer-service desk (invented), Corvel Foods: 9 agents, about 600 returns a month.\nError rate: 14% before the e-learning course; 12% three months after; target 5%.\nError log, last month (72 errors): 31 wrong refund code, 22 missing photo of the damaged item, 12 returns accepted after the 30-day limit, 7 other.\nCourse data: 100% completed the e-learning; average final quiz 88%.\nWhat agents said: “The quiz was easy, but the screen in the course isn’t the one we use” (2 agents). “I check the code list only when I remember” (1 agent).\nOptions: (A) two weeks of side-by-side coaching (about 20 hours of the team lead’s time); (B) a one-page checklist at each desk; (C) repeat the course with a final test.\nConstraint: the team lead has 5 free hours a week.",
+          "es": "Proceso de devoluciones, mesa de atención al cliente (inventada), Corvel Foods: 9 agentes, unas 600 devoluciones por mes.\nTasa de errores: 14 % antes del curso virtual; 12 % tres meses después; meta 5 %.\nRegistro de errores del último mes (72 errores): 31 código de reembolso equivocado, 22 falta la foto del producto dañado, 12 devoluciones aceptadas después del plazo de 30 días, 7 otros.\nDatos del curso: el 100 % lo completó; promedio de la prueba final 88 %.\nLo que dijo el equipo: «La prueba era fácil, pero la pantalla del curso no es la que usamos» (2 agentes). «Reviso la lista de códigos solo cuando me acuerdo» (1 agente).\nOpciones: (A) dos semanas de acompañamiento en el puesto (unas 20 horas de la líder de equipo); (B) una lista de control de una página en cada escritorio; (C) repetir el curso con una prueba final.\nCondición: la líder de equipo tiene 5 horas libres por semana."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example): The errors aren’t about knowing the rules (quiz 88%) but about applying them at the desk: 53 of 72 are a wrong code or a missing photo. Repeating the course (C) targets knowledge, so it fits worst. My call: B now (refund codes and a “photo attached?” step on one page), plus short coaching on the real screen within the lead’s 5 hours a week, not the 20 hours A needs in two weeks. Measure errors by type for 4 weeks. The AI recommended A without noticing the 5-hour limit and called the 12 late returns “the main issue”; checking the log corrected both.",
+          "es": "Ejemplo (ejemplo de FUTURO): Los errores no vienen de desconocer las reglas (prueba 88 %) sino de aplicarlas en el puesto: 53 de 72 son un código equivocado o una foto faltante. Repetir el curso (C) apunta al conocimiento: es la que peor encaja. Mi decisión: B ya (códigos y un paso «¿foto adjunta?» en una página), más acompañamiento breve en la pantalla real dentro de las 5 horas semanales de la líder, no las 20 que A necesita en dos semanas. Medir errores por tipo durante 4 semanas. La IA recomendó A sin ver el límite de 5 horas y llamó «problema principal» a las 12 devoluciones fuera de plazo; revisar el registro corrigió ambas cosas."
+        },
+        "common_mistakes": [
+          {
+            "en": "Repeating the same kind of training when the problem is applying it, not knowing it.",
+            "es": "Repetir el mismo tipo de capacitación cuando el problema es aplicarla, no conocerla."
+          },
+          {
+            "en": "Choosing an option that needs more time or people than you have.",
+            "es": "Elegir una opción que necesita más tiempo o personas de las que tienes."
+          },
+          {
+            "en": "Not deciding beforehand how you will know the new method worked.",
+            "es": "No decidir de antemano cómo vas a saber si el nuevo método funcionó."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Your choice points to specific numbers in the error log.",
+            "es": "Tu elección se apoya en números concretos del registro de errores."
+          },
+          {
+            "en": "The plan fits the team lead’s 5 hours a week.",
+            "es": "El plan entra en las 5 horas semanales de la líder de equipo."
+          },
+          {
+            "en": "You set a measure and a date to review it.",
+            "es": "Fijaste una medida y una fecha para revisarla."
+          },
+          {
+            "en": "The decision and its reasons are yours, in under five lines.",
+            "es": "La decisión y sus razones son tuyas, en menos de cinco líneas."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Design a small, fair test of two methods before rolling one out to everybody, and be clear about what such a small test can’t prove.",
+            "es": "Diseñar una prueba pequeña y justa de dos métodos antes de extender uno a todo el equipo, y tener claro qué no puede demostrar una prueba tan pequeña."
+          },
+          "steps": [
+            {
+              "en": "Ask the AI to propose a 4-week pilot comparing B alone with B plus coaching, and what to measure each week.",
+              "es": "Pide a la IA una prueba piloto de 4 semanas que compare B sola con B más acompañamiento, y qué medir cada semana."
+            },
+            {
+              "en": "Check whether 9 agents and about 600 returns a month are enough to see a difference, and write down the limits.",
+              "es": "Comprueba si 9 agentes y unas 600 devoluciones por mes alcanzan para ver una diferencia, y anota los límites."
+            },
+            {
+              "en": "Write, before starting, which result would make you switch, stop or extend the method.",
+              "es": "Escribe, antes de empezar, qué resultado te haría cambiar, frenar o extender el método."
+            }
+          ],
+          "prompt": {
+            "en": "Situation (invented): [process, team size, volume]. Before and after: [rates]. Error log by type: [counts]. Constraints: [time, people]. Options: [A, B, C]. For each option, say which error types it addresses and how much time it needs. Propose a 4-week pilot comparing two options and what to measure. Say what this data can’t tell us. Don’t pick the final option.",
+            "es": "Situación (inventada): [proceso, tamaño del equipo, volumen]. Antes y después: [tasas]. Registro de errores por tipo: [conteos]. Condiciones: [tiempo, personas]. Opciones: [A, B, C]. Para cada opción, di a qué tipos de error apunta y cuánto tiempo necesita. Propón una prueba piloto de 4 semanas que compare dos opciones y qué medir. Di qué no pueden decirnos estos datos. No elijas la opción final."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Take one course at your workplace that didn’t change results, analyze it with an approved tool using error counts by type, and review the plan with the process owner.",
+            "es": "Toma un curso de tu trabajo que no cambió los resultados, analízalo con una herramienta aprobada usando conteos de errores por tipo, y revisa el plan con la persona responsable del proceso."
+          },
+          "simulated": {
+            "en": "Invent a second case (for example, a safety course after which near-misses didn’t drop) and run the same analysis.",
+            "es": "Inventa un segundo caso (por ejemplo, un curso de seguridad después del cual no bajaron los cuasi accidentes) y haz el mismo análisis."
+          }
+        },
+        "privacy": {
+          "en": "Don’t paste error records linked to individual agents or customers’ return details; use counts by type.",
+          "es": "No pegues registros de errores vinculados a agentes con nombre ni datos de las devoluciones de clientes; usa conteos por tipo."
+        },
+        "starter_prompt": {
+          "en": "I work as a training specialist and I'm practising with invented data about a course that didn't reach its target. Help me analyse it.\n1) Group the error log by type and say which errors point to knowing the rules and which to applying them at the desk; show the counts.\n2) For each option, A, B and C, say which errors it addresses and whether it fits the team lead's available time; show the hours.\n3) Suggest how to measure whether the next method works.\nDon't decide for me; lay out the trade-offs. End by telling me what you are least sure about.\n\n{material}",
+          "es": "Trabajo como especialista en capacitación y estoy practicando con datos inventados de un curso que no alcanzó su meta. Ayúdame a analizarlo.\n1) Agrupa el registro de errores por tipo y di qué errores apuntan a conocer las reglas y cuáles a aplicarlas en el puesto; muestra las cantidades.\n2) Para cada opción, A, B y C, di qué errores ataca y si entra en el tiempo disponible de la líder de equipo; muestra las horas.\n3) Sugiere cómo medir si el nuevo método funciona.\nNo decidas por mí; expón las ventajas y desventajas. Termina diciéndome de qué estás menos seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 3,
+          "error_type": "calculation",
+          "ai_answer": {
+            "en": "Error log, last month (72 errors):\nWrong refund code 31 + missing photo 22 = 53 of 72 (74%): applying rules at the desk. Late returns 12, other 7.\nCourse: 100% completion and an 88% quiz average, so agents know the rules; the gap is in applying them, partly on a screen the course didn't show (2 agents).\nOptions:\nA · Two weeks of side-by-side coaching on the real screen: targets codes and photos. About 20 hours of the team lead's time over two weeks, which fits within her 5 free hours a week.\nB · One-page checklist at each desk: targets codes and photos; needs almost no time.\nC · Repeat the course with a final test: targets knowledge, which doesn't seem to be the problem.\nA and B together cover the 53 errors; C fits worst.\nMeasure: errors by type every week for 4 weeks, against today's 12% and the 5% target.\nLeast sure: what is behind the 7 “other” errors.",
+            "es": "Registro del último mes (72 errores):\nCódigo de reembolso equivocado 31 + falta la foto 22 = 53 de 72 (74 %): aplicar reglas en el puesto. Fuera de plazo 12, otros 7.\nCurso: 100 % de finalización y 88 % de promedio en la prueba, así que conocen las reglas; la brecha está en aplicarlas, en parte en una pantalla que el curso no mostró (2 agentes).\nOpciones:\nA · Dos semanas de acompañamiento con la pantalla real: ataca códigos y fotos. Unas 20 horas de la líder de equipo en dos semanas, que entran en sus 5 horas libres por semana.\nB · Lista de control de una página en cada escritorio: ataca códigos y fotos; casi no requiere tiempo.\nC · Repetir el curso con prueba final: ataca el conocimiento, que no parece ser el problema.\nA y B juntas cubren los 53 errores; C es la que peor encaja.\nMedición: errores por tipo cada semana durante 4 semanas, contra el 12 % actual y la meta del 5 %.\nMenos seguro: qué hay detrás de los 7 errores «otros»."
+          },
+          "question": {
+            "en": "What did the AI get wrong in this analysis?",
+            "es": "¿En qué se equivocó la IA en este análisis?"
+          },
+          "options": [
+            {
+              "en": "It says A fits, but about 20 hours in two weeks is about 10 hours a week, and the team lead has only 5 free hours a week.",
+              "es": "Dice que A entra, pero unas 20 horas en dos semanas son unas 10 horas por semana, y la líder de equipo tiene solo 5 horas libres por semana."
+            },
+            {
+              "en": "It says 53 of 72 errors are a wrong code or a missing photo; the log gives a different figure.",
+              "es": "Dice que 53 de 72 errores son de código equivocado o falta de foto; el registro da otra cifra."
+            },
+            {
+              "en": "It rules out repeating the course, although the 88% quiz average shows agents don't know the rules.",
+              "es": "Descarta repetir el curso, aunque el 88 % de promedio en la prueba muestra que el equipo no conoce las reglas."
+            }
+          ],
+          "correct": 0,
+          "feedback": {
+            "what": {
+              "en": "It says option A's 20 hours over two weeks “fits within her 5 free hours a week”. Two weeks of 5 hours is 10 hours, half of what A needs; spread over two weeks, A takes about 10 hours a week.",
+              "es": "Dice que las 20 horas de la opción A en dos semanas «entran en sus 5 horas libres por semana». Dos semanas de 5 horas son 10 horas, la mitad de lo que necesita A; repartida en dos semanas, A pide unas 10 horas por semana."
+            },
+            "why": {
+              "en": "A plan that needs twice the time available will slip or be cut short, and then the method looks like it failed when it was never delivered.",
+              "es": "Un plan que necesita el doble del tiempo disponible se atrasa o se corta, y después parece que el método falló cuando en realidad nunca se aplicó."
+            },
+            "check": {
+              "en": "Put the two lines together: option A “about 20 hours of the team lead's time” over two weeks, and the constraint “5 free hours a week”. 20 ÷ 2 = 10 > 5.",
+              "es": "Junta las dos líneas: la opción A «unas 20 horas de la líder de equipo» en dos semanas, y la condición «5 horas libres por semana». 20 ÷ 2 = 10 > 5."
+            },
+            "fix": {
+              "en": "Mark A as not fitting as designed, and ask the AI for a version within 5 hours a week, for example B now plus short coaching on the real screen, measured by error type for 4 weeks.",
+              "es": "Marca que A no entra tal como está, y pídele a la IA una versión dentro de 5 horas por semana, por ejemplo B ahora más acompañamiento breve con la pantalla real, medido por tipo de error durante 4 semanas."
+            },
+            "lesson": {
+              "en": "Convert every option's cost into the same unit as the limit before saying it fits.",
+              "es": "Pasa el costo de cada opción a la misma unidad que el límite antes de decir que entra."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "which fits within her 5 free hours a week",
+              "es": "que entran en sus 5 horas libres por semana"
+            },
+            "material": {
+              "en": "Constraint: the team lead has 5 free hours a week.",
+              "es": "Condición: la líder de equipo tiene 5 horas libres por semana."
+            }
+          }
+        }
+      }
+    }
+  ],
+  "exposure": {
+    "isco08": "2424",
+    "gradient": "Exposed: Gradient 2",
+    "mean": 0.41,
+    "highest": [
+      {
+        "task": "Gathering, investigating and researching background materials to gain an understanding of various subject matters and systems",
+        "score": 0.61
+      },
+      {
+        "task": "Preparing and developing instructional training material and aids such as handbooks, visual aids, online tutorials, demonstration models and supporting training reference documentation",
+        "score": 0.49
+      },
+      {
+        "task": "Promoting internal and external training and development, and evaluating these promotional activities",
+        "score": 0.38
+      }
+    ],
+    "lowest": [
+      {
+        "task": "Monitoring and performing ongoing evaluation and assessment of internal and external training quality and effectiveness, and reviewing and modifying training objectives, methods and course deliverables",
+        "score": 0.35
+      },
+      {
+        "task": "Identifying training needs and requirements of individuals and organizations",
+        "score": 0.35
+      },
+      {
+        "task": "Liaising with external training providers to arrange delivery of specific training and development programmes",
+        "score": 0.35
+      }
+    ],
+    "source_id": "ilo-2025-genai-index"
+  },
+  "scenario": {
+    "en": "Practice setting: you work on the training team at Corvel Foods, an invented food manufacturer with 600 employees across two plants and a head office. Every name, course and figure in these exercises is made up.",
+    "es": "Escenario de práctica: trabajas en el equipo de capacitación de Corvel Foods, una fábrica de alimentos inventada con 600 personas en dos plantas y una oficina central. Todos los nombres, cursos y cifras de estos ejercicios son inventados."
+  },
+  "sources": [
+    "onet-31-tasks",
+    "onet-31-ratings",
+    "onet-31-titles",
+    "futuro-editorial",
+    "ilo-2025-genai-index"
+  ],
+  "review": {
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

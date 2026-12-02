@@ -1,0 +1,1802 @@
+{
+  "id": "purchasing-agent",
+  "status": "draft",
+  "family": "operations",
+  "onet_soc": "13-1023.00",
+  "isco08": "3323",
+  "title": {
+    "en": "Purchasing agent (buyer)",
+    "es": "Comprador/a (agente de compras)"
+  },
+  "synonyms": {
+    "en": [
+      "Purchasing Specialist",
+      "Sourcing Specialist",
+      "Procurement Officer",
+      "Purchasing Agents, Except Wholesale, Retail, and Farm Products",
+      "Buyer",
+      "Contract Administrator (Contract Admin)",
+      "Procurement and Contracting Administrator (Procurement and Contracting Admin)",
+      "Procurement and Contracting Buyer",
+      "Procurement Official",
+      "Procurement Specialist",
+      "Purchasing Administrator (Purchasing Admin)",
+      "Purchasing Agent",
+      "Purchasing and Contracts Coordinator",
+      "Contract Admin",
+      "Contract Analyst",
+      "Contract Specialist",
+      "Contractor Buyer",
+      "Contracts Manager",
+      "Equipment, Supplies, and Tools Purchasing Agent",
+      "Fuel Agent",
+      "Fuel Buyer",
+      "General Purchasing Agent",
+      "Log Buyer",
+      "Lumber Buyer",
+      "Media Buyer",
+      "Ore Buyer",
+      "Price Analyst",
+      "Print Buyer",
+      "Procurement Agent",
+      "Procurement Analyst"
+    ],
+    "es": [
+      "comprador",
+      "compradora",
+      "agente de compras",
+      "analista de compras",
+      "asistente de compras",
+      "auxiliar de compras",
+      "encargado de compras",
+      "encargada de compras",
+      "responsable de compras",
+      "gestor de compras",
+      "gestora de compras",
+      "ejecutivo de compras",
+      "ejecutiva de compras",
+      "especialista en adquisiciones",
+      "analista de abastecimiento"
+    ]
+  },
+  "summary": {
+    "en": "Buys the goods and services an organization needs: gets quotes, compares suppliers, negotiates and makes sure each purchase follows the rules.",
+    "es": "Compra los bienes y servicios que necesita una organización: pide cotizaciones, compara proveedores, negocia y se asegura de que cada compra cumpla las normas."
+  },
+  "tasks": [
+    {
+      "id": "purchasing-agent:t1",
+      "statement": {
+        "en": "Monitor and follow applicable laws and regulations.",
+        "es": "Supervisar y cumplir las leyes y normas aplicables."
+      },
+      "onet_task_id": "1146",
+      "onet_importance": 4.85,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "review",
+      "mode_note": {
+        "en": "AI can help compare a purchase file against a list of rules, but it can misread a rule or make one up. Check every point against the actual policy or legal text.",
+        "es": "La IA puede ayudar a contrastar un expediente de compra con una lista de normas, pero puede leer mal una norma o inventarla. Comprueba cada punto contra el texto real de la política o de la ley."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Use AI as a second pair of eyes on a check you already do, without handing it the decision.",
+          "es": "Usar la IA como un segundo par de ojos en un control que ya haces, sin darle la decisión."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "An invented purchase file for USD 18,400 of cleaning services. Brookvale's invented policy requires three written quotes above USD 10,000, but the file has two quotes, one of them unsigned, and the approval is dated after the contract start date.",
+          "es": "Un expediente de compra inventado por USD 18.400 en servicios de limpieza. La política inventada de Brookvale exige tres cotizaciones por escrito por encima de USD 10.000, pero el expediente tiene dos, una sin firmar, y la aprobación tiene fecha posterior al inicio del contrato."
+        },
+        "steps": [
+          {
+            "en": "Look at the invented document: An invented purchase file for USD 18,400 of cleaning services. Brookvale's invented policy requires three written quotes above USD 10,000, but the file has two quotes, one of them unsigned, and the approval is dated after the contract start date.",
+            "es": "Mira el documento inventado: Un expediente de compra inventado por USD 18.400 en servicios de limpieza. La política inventada de Brookvale exige tres cotizaciones por escrito por encima de USD 10.000, pero el expediente tiene dos, una sin firmar, y la aprobación tiene fecha posterior al inicio del contrato."
+          },
+          {
+            "en": "Do your usual check first and list the problems you find.",
+            "es": "Haz primero tu control habitual y lista los problemas que encuentras."
+          },
+          {
+            "en": "Give the assistant the document and your checklist, and ask it to find problems with the exact line of each.",
+            "es": "Dale al asistente el documento y tu lista de control, y pídele que encuentre problemas indicando la línea exacta de cada uno."
+          },
+          {
+            "en": "Compare: which problems did it find that you missed, and which did it invent?",
+            "es": "Compara: ¿qué problemas encontró que se te pasaron, y cuáles inventó?"
+          }
+        ],
+        "output": {
+          "en": "A merged list of real problems, and a note of the AI's false alarms.",
+          "es": "Una lista unificada de problemas reales, y una nota de las falsas alarmas de la IA."
+        },
+        "review": {
+          "en": "Only problems you can point to in the document count. The approval decision is yours.",
+          "es": "Solo cuentan los problemas que puedes señalar en el documento. La decisión de aprobar es tuya."
+        },
+        "success": {
+          "en": "You know whether the AI helps this check (finds real issues) or only adds noise.",
+          "es": "Sabes si la IA ayuda en este control (encuentra problemas reales) o solo agrega ruido."
+        },
+        "mobile": {
+          "en": "Paste a short section only; do the full review on a computer.",
+          "es": "Pega solo una sección corta; haz la revisión completa en la computadora."
+        },
+        "prompt": {
+          "en": "Act as a careful second reviewer for someone whose role is: purchasing agent (buyer).\nChecklist: [paste your checklist].\nInvented document: [paste the practice material].\nList every possible problem with the exact line and which checklist item it breaks. If you are not sure, say \"uncertain\". Do not rewrite the document.",
+          "es": "Actúa como segundo revisor cuidadoso para una persona que trabaja como comprador/a (agente de compras).\nLista de control: [pega tu lista].\nDocumento inventado: [pega el material de práctica].\nLista cada posible problema con la línea exacta y qué punto de la lista incumple. Si no estás seguro, di «dudoso». No reescribas el documento."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Check a purchase file against a written policy with AI help, citing the exact clause for every finding, and report problems instead of quietly fixing them.",
+          "es": "Revisar un expediente de compra contra una política escrita con ayuda de IA, citando la cláusula exacta en cada hallazgo, e informar los problemas en lugar de arreglarlos en silencio."
+        },
+        "skills": [
+          "verify",
+          "procedure"
+        ],
+        "prerequisites": [
+          "verify",
+          "policy"
+        ],
+        "assist": {
+          "en": "An AI assistant can compare a purchase file with a policy section by section and list each possible breach next to the clause it relates to.",
+          "es": "Un asistente de IA puede contrastar un expediente de compra con una política sección por sección y listar cada posible incumplimiento junto a la cláusula que corresponde."
+        },
+        "human_responsibility": {
+          "en": "You check every finding against the actual policy text, judge how serious it is and report it through the right channel; you never repair a file by back-dating or adding documents after the fact.",
+          "es": "Tú compruebas cada hallazgo contra el texto real de la política, valoras su gravedad y lo informas por el canal que corresponde; nunca arreglas un expediente con fechas retroactivas ni agregando documentos después."
+        },
+        "practice_data": {
+          "en": "Purchasing policy PP-3 (invented), Brookvale Components:\n§3.1 Purchases above USD 10,000 require three written quotes from different suppliers.\n§3.2 A quote is valid only if signed or sent from the supplier’s official email address.\n§4.1 Purchases above USD 15,000 need the operations director’s approval before the contract starts.\n§4.3 Exceptions to §3.1 must be justified in writing and approved by finance.\nPurchase file PF-0412 (invented): cleaning services, 12 months, USD 18,400; supplier chosen: Clearwell Services.\nQuote 1: Clearwell Services, USD 18,400, signed, dated January 20.\nQuote 2: Spotless Pro, USD 19,950, unsigned PDF sent from a personal email address, dated January 22.\nApproval: operations director, dated February 10. Contract start: February 1.\nNo exception form in the file.",
+          "es": "Política de compras PP-3 (inventada), Brookvale Components:\n§3.1 Las compras de más de USD 10.000 requieren tres cotizaciones por escrito de proveedores distintos.\n§3.2 Una cotización es válida solo si está firmada o fue enviada desde el correo oficial del proveedor.\n§4.1 Las compras de más de USD 15.000 necesitan la aprobación del director de operaciones antes del inicio del contrato.\n§4.3 Las excepciones a la §3.1 deben justificarse por escrito y aprobarse por finanzas.\nExpediente PF-0412 (inventado): servicio de limpieza, 12 meses, USD 18.400; proveedor elegido: Clearwell Services.\nCotización 1: Clearwell Services, USD 18.400, firmada, fecha 20 de enero.\nCotización 2: Spotless Pro, USD 19.950, PDF sin firma enviado desde un correo personal, fecha 22 de enero.\nAprobación: director de operaciones, fecha 10 de febrero. Inicio del contrato: 1 de febrero.\nNo hay formulario de excepción en el expediente."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example): Finding 1 — §3.1: only two quotes; three are required above USD 10,000. Finding 2 — §3.2: Quote 2 is unsigned and came from a personal email, so it may not count; the file may hold only one valid quote. Finding 3 — §4.1: approved February 10, but the contract started February 1. Finding 4 — §4.3: no written exception. Next step: report to your supervisor and finance; don’t fix the file yourself or back-date anything. The AI also cited a “§5.2 conflict-of-interest rule” that doesn’t exist in PP-3; checking each section number against the policy removed it.",
+          "es": "Ejemplo (ejemplo de FUTURO): Hallazgo 1 — §3.1: solo hay dos cotizaciones; se exigen tres por encima de USD 10.000. Hallazgo 2 — §3.2: la cotización 2 no está firmada y llegó desde un correo personal, así que puede no valer; el expediente quizás tenga una sola cotización válida. Hallazgo 3 — §4.1: aprobado el 10 de febrero, pero el contrato empezó el 1 de febrero. Hallazgo 4 — §4.3: no hay excepción por escrito. Próximo paso: informar a tu supervisor/a y a finanzas; no arreglar el expediente por tu cuenta ni poner fechas retroactivas. La IA además citó una «regla de conflicto de intereses §5.2» que no existe en la PP-3; comprobar cada número de sección la quitó."
+        },
+        "common_mistakes": [
+          {
+            "en": "Accepting a rule the AI cites without opening the policy to find it.",
+            "es": "Aceptar una norma que cita la IA sin abrir la política para encontrarla."
+          },
+          {
+            "en": "Missing how findings connect: an invalid quote turns “two quotes” into one.",
+            "es": "No ver cómo se conectan los hallazgos: una cotización inválida convierte «dos cotizaciones» en una."
+          },
+          {
+            "en": "Quietly fixing the paperwork instead of reporting the problem.",
+            "es": "Arreglar los papeles en silencio en lugar de informar el problema."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Every finding cites a clause you opened and read.",
+            "es": "Cada hallazgo cita una cláusula que abriste y leíste."
+          },
+          {
+            "en": "Each finding says what the file shows and what the rule requires.",
+            "es": "Cada hallazgo dice qué muestra el expediente y qué exige la norma."
+          },
+          {
+            "en": "Facts (dates, signatures, amounts) are kept apart from your judgment of how serious they are.",
+            "es": "Los hechos (fechas, firmas, montos) están separados de tu valoración de su gravedad."
+          },
+          {
+            "en": "The next step goes to the right person, not back into the file.",
+            "es": "El próximo paso va a la persona que corresponde, no de vuelta al expediente."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Build a pre-approval checklist that stops these problems before a contract starts, instead of finding them afterward.",
+            "es": "Armar una lista de control previa a la aprobación que frene estos problemas antes de que empiece un contrato, en lugar de encontrarlos después."
+          },
+          "steps": [
+            {
+              "en": "Ask the AI to turn PP-3 into yes/no checks with clause numbers, ordered by the moment in the purchase when each applies.",
+              "es": "Pide a la IA que convierta la PP-3 en controles de sí o no con número de cláusula, ordenados según el momento de la compra en que se aplica cada uno."
+            },
+            {
+              "en": "Run the checklist on two invented files, one clean and one with three hidden problems, and see whether it catches everything.",
+              "es": "Usa la lista con dos expedientes inventados, uno en regla y otro con tres problemas escondidos, y mira si los detecta todos."
+            },
+            {
+              "en": "Add who checks each item and when, and mark what needs finance or legal review.",
+              "es": "Agrega quién revisa cada punto y cuándo, y marca lo que necesita revisión de finanzas o del área legal."
+            }
+          ],
+          "prompt": {
+            "en": "Policy (invented or approved text): [paste]. Turn it into a yes/no checklist, one line per requirement, each with its clause number and the moment in the purchase when it must be checked. Don’t add requirements that aren’t in the text; if something seems missing, list it separately as a question. Then apply the checklist to this file: [paste invented file].",
+            "es": "Política (texto inventado o aprobado): [pegar]. Conviértela en una lista de control de sí o no, una línea por requisito, cada una con su número de cláusula y el momento de la compra en que hay que revisarla. No agregues requisitos que no estén en el texto; si algo parece faltar, lístalo aparte como pregunta. Después aplica la lista a este expediente: [pegar expediente inventado]."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Run your checklist on one purchase file from your workplace with an approved tool, sharing only what your rules allow, and report findings through the normal channel.",
+            "es": "Usa tu lista con un expediente de compra de tu trabajo en una herramienta aprobada, compartiendo solo lo que tus reglas permiten, e informa los hallazgos por el canal habitual."
+          },
+          "simulated": {
+            "en": "Invent a second file (for example, a USD 12,000 IT services purchase) with two hidden breaches and review it.",
+            "es": "Inventa un segundo expediente (por ejemplo, una compra de servicios informáticos de USD 12.000) con dos incumplimientos escondidos y revísalo."
+          }
+        },
+        "privacy": {
+          "en": "Purchase files can contain supplier prices, bank details and signatures: practice with invented files and use only approved tools for the ones from your workplace.",
+          "es": "Los expedientes de compra pueden tener precios de proveedores, datos bancarios y firmas: practica con expedientes inventados y usa solo herramientas aprobadas para los de tu trabajo."
+        },
+        "starter_prompt": {
+          "en": "I work as a purchasing agent and I'm practising with an invented purchase file and an invented purchasing policy. Check the file against the policy, using only the material below.\nFor each finding, cite the exact section of the policy and the line in the file it relates to, and note where one finding affects another.\nDon't fix, back-date or add anything to the file; list what I should report and to whom.\nTell me which findings you are least sure about.\n\n{material}",
+          "es": "Trabajo como comprador/a y estoy practicando con un expediente de compra y una política de compras inventados. Contrasta el expediente con la política, usando solo el material de abajo.\nPara cada hallazgo, cita la sección exacta de la política y la línea del expediente a la que se refiere, y señala cuándo un hallazgo afecta a otro.\nNo arregles, no pongas fechas retroactivas ni agregues nada al expediente; lista qué debería informar y a quién.\nDime de qué hallazgos estás menos seguro/a.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 1,
+          "error_type": "invented_fact",
+          "ai_answer": {
+            "en": "Findings for PF-0412 (USD 18,400):\n1. §3.1: above USD 10,000, three written quotes from different suppliers are required; the file has two (Clearwell Services, Spotless Pro).\n2. §3.2: Quote 2 from Spotless Pro is unsigned and came from a personal email address, so it may not count. With finding 1, the file may hold only one valid quote.\n3. §4.1: above USD 15,000 the operations director must approve before the contract starts. Approval is dated February 10; the contract started February 1.\n4. §4.3: there is no written exception approved by finance in the file.\n5. §5.2: the file has no conflict-of-interest declaration from the buyer, which PP-3 requires for service contracts.\n\nNext step: report these to your supervisor and to finance; don't change dates or add documents.\n\nLeast sure: how serious finding 2 is, since the PDF may exist in signed form elsewhere.",
+            "es": "Hallazgos del expediente PF-0412 (USD 18.400):\n1. §3.1: por encima de USD 10.000 se exigen tres cotizaciones por escrito de proveedores distintos; el expediente tiene dos (Clearwell Services, Spotless Pro).\n2. §3.2: la cotización 2 de Spotless Pro no está firmada y llegó desde un correo personal, así que puede no valer. Junto con el hallazgo 1, el expediente quizás tenga una sola cotización válida.\n3. §4.1: por encima de USD 15.000 el director de operaciones tiene que aprobar antes del inicio del contrato. La aprobación es del 10 de febrero; el contrato empezó el 1 de febrero.\n4. §4.3: no hay en el expediente una excepción por escrito aprobada por finanzas.\n5. §5.2: el expediente no tiene la declaración de conflicto de intereses del comprador, que la PP-3 exige para contratos de servicios.\n\nPróximo paso: informar a tu supervisor/a y a finanzas; no cambiar fechas ni agregar documentos.\n\nMenos seguro/a: qué tan grave es el hallazgo 2, porque el PDF podría existir firmado en otro lugar."
+          },
+          "question": {
+            "en": "Which finding is wrong?",
+            "es": "¿Qué hallazgo está mal?"
+          },
+          "options": [
+            {
+              "en": "Finding 3: the approval came before the contract started, so there is no breach.",
+              "es": "El hallazgo 3: la aprobación llegó antes del inicio del contrato, así que no hay incumplimiento."
+            },
+            {
+              "en": "Finding 2: an unsigned PDF quote still counts under §3.2.",
+              "es": "El hallazgo 2: una cotización en PDF sin firma igual vale según la §3.2."
+            },
+            {
+              "en": "Finding 5: it cites a §5.2 conflict-of-interest rule, but the policy in the material has only §3.1, §3.2, §4.1 and §4.3.",
+              "es": "El hallazgo 5: cita una regla de conflicto de intereses §5.2, pero la política del material solo tiene la §3.1, la §3.2, la §4.1 y la §4.3."
+            }
+          ],
+          "correct": 2,
+          "feedback": {
+            "what": {
+              "en": "Finding 5 says PP-3 §5.2 requires a conflict-of-interest declaration for service contracts. The policy text in the material contains only §3.1, §3.2, §4.1 and §4.3; there is no §5.2.",
+              "es": "El hallazgo 5 dice que la §5.2 de la PP-3 exige una declaración de conflicto de intereses para contratos de servicios. El texto de la política en el material solo tiene la §3.1, la §3.2, la §4.1 y la §4.3; no hay §5.2."
+            },
+            "why": {
+              "en": "Reporting a breach of a rule that doesn't exist weakens the real findings and can put a colleague under suspicion for nothing. Every finding you report has to stand on the actual policy text.",
+              "es": "Informar el incumplimiento de una regla que no existe debilita los hallazgos reales y puede poner a un/a colega bajo sospecha sin motivo. Cada hallazgo que informas tiene que apoyarse en el texto real de la política."
+            },
+            "check": {
+              "en": "Open the policy and look for each section number the AI cites. §3.1, §3.2, §4.1 and §4.3 are there; §5.2 is not.",
+              "es": "Abre la política y busca cada número de sección que cita la IA. La §3.1, la §3.2, la §4.1 y la §4.3 están; la §5.2 no."
+            },
+            "fix": {
+              "en": "Remove finding 5 and keep findings 1 to 4. Ask the AI: “Quote the exact policy text for every section you cite.”",
+              "es": "Quita el hallazgo 5 y conserva los hallazgos 1 a 4. Pide a la IA: «Cita textualmente la política para cada sección que menciones»."
+            },
+            "lesson": {
+              "en": "A section number is only a finding once you have found that section in the policy.",
+              "es": "Un número de sección solo es un hallazgo cuando encontraste esa sección en la política."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "5. §5.2: the file has no conflict-of-interest declaration from the buyer, which PP-3 requires for service contracts.",
+              "es": "5. §5.2: el expediente no tiene la declaración de conflicto de intereses del comprador, que la PP-3 exige para contratos de servicios."
+            },
+            "material": null
+          }
+        }
+      }
+    },
+    {
+      "id": "purchasing-agent:t2",
+      "statement": {
+        "en": "Purchase the highest quality merchandise at the lowest possible price and in correct amounts.",
+        "es": "Comprar mercadería de la mejor calidad al menor precio posible y en las cantidades correctas."
+      },
+      "onet_task_id": "1142",
+      "onet_importance": 4.55,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "analyze",
+      "mode_note": {
+        "en": "AI can lay out the trade-offs between price, quality and quantity, but the real cost depends on figures you have to confirm. You decide with actual quotes and your stock levels.",
+        "es": "La IA puede ordenar el equilibrio entre precio, calidad y cantidad, pero el costo real depende de cifras que tienes que confirmar. Tú decides con cotizaciones reales y tus niveles de stock."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Use AI to lay out options and arguments, while the judgment stays yours.",
+          "es": "Usar IA para ordenar opciones y argumentos, mientras el juicio sigue siendo tuyo."
+        },
+        "minutes": 25,
+        "input": {
+          "en": "Brookvale uses about 2,000 invented cardboard shipping boxes a month. Supplier A: USD 1.10 each, 3% arrived damaged last quarter; Supplier B: USD 0.94, minimum order 10,000 boxes; Supplier C: USD 1.02, a new supplier with no history.",
+          "es": "Brookvale usa unas 2.000 cajas de cartón inventadas por mes para despachos. Proveedor A: USD 1,10 cada una, el 3 % llegó dañado el último trimestre; Proveedor B: USD 0,94, pedido mínimo de 10.000 cajas; Proveedor C: USD 1,02, proveedor nuevo sin historial."
+        },
+        "steps": [
+          {
+            "en": "Read the invented case: Brookvale uses about 2,000 invented cardboard shipping boxes a month. Supplier A: USD 1.10 each, 3% arrived damaged last quarter; Supplier B: USD 0.94, minimum order 10,000 boxes; Supplier C: USD 1.02, a new supplier with no history.",
+            "es": "Lee el caso inventado: Brookvale usa unas 2.000 cajas de cartón inventadas por mes para despachos. Proveedor A: USD 1,10 cada una, el 3 % llegó dañado el último trimestre; Proveedor B: USD 0,94, pedido mínimo de 10.000 cajas; Proveedor C: USD 1,02, proveedor nuevo sin historial."
+          },
+          {
+            "en": "Write your own first recommendation in two lines, before asking the AI.",
+            "es": "Escribe tu propia primera recomendación en dos líneas, antes de preguntarle a la IA."
+          },
+          {
+            "en": "Ask the assistant to compare the options with pros, cons and what information is missing.",
+            "es": "Pídele al asistente que compare las opciones con ventajas, desventajas y qué información falta."
+          },
+          {
+            "en": "Compare with your recommendation. Keep what adds a real argument; discard what is generic.",
+            "es": "Compara con tu recomendación. Quédate con lo que suma un argumento real; descarta lo genérico."
+          }
+        ],
+        "output": {
+          "en": "A short comparison table and your final recommendation, in your words.",
+          "es": "Una tabla comparativa breve y tu recomendación final, con tus palabras."
+        },
+        "review": {
+          "en": "Any fact the comparison relies on (prices, rules, figures) must be checked in a source before it counts.",
+          "es": "Cualquier dato en que se apoye la comparación (precios, reglas, cifras) se comprueba en una fuente antes de que cuente."
+        },
+        "success": {
+          "en": "Your recommendation is clearer than before, and you can say which AI argument you rejected and why.",
+          "es": "Tu recomendación es más clara que antes, y puedes decir qué argumento de la IA rechazaste y por qué."
+        },
+        "mobile": {
+          "en": "Ask for the comparison as a list instead of a table.",
+          "es": "Pide la comparación como lista en lugar de tabla."
+        },
+        "prompt": {
+          "en": "My role: purchasing agent (buyer). The task: purchase the highest quality merchandise at the lowest possible price and in correct amounts.\nInvented case: [paste the practice material]. Options: [A, B, C].\nCompare the options: pros, cons, risks and what information is missing to decide. Do not recommend one; I will decide. Flag any figure I should verify.",
+          "es": "Trabajo como comprador/a (agente de compras) en esta tarea: comprar mercadería de la mejor calidad al menor precio posible y en las cantidades correctas.\nCaso inventado: [pega el material de práctica]. Opciones: [A, B, C].\nCompara las opciones: ventajas, desventajas, riesgos y qué información falta para decidir. No recomiendes ninguna; decido yo. Marca cualquier cifra que deba verificar."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Compare suppliers by the real monthly cost of usable goods (damage, storage, minimum orders, shelf life), not by the unit price on the quote.",
+          "es": "Comparar proveedores por el costo mensual real de la mercadería utilizable (daños, almacenamiento, pedidos mínimos, vida útil), no por el precio unitario de la cotización."
+        },
+        "skills": [
+          "verify",
+          "digital"
+        ],
+        "prerequisites": [
+          "verify"
+        ],
+        "assist": {
+          "en": "An AI assistant can work out the cost per usable unit, add damage, storage and minimum orders to the comparison, and list each supplier’s risks.",
+          "es": "Un asistente de IA puede calcular el costo por unidad utilizable, sumar daños, almacenamiento y pedidos mínimos a la comparación y listar los riesgos de cada proveedor."
+        },
+        "human_responsibility": {
+          "en": "You recalculate the key figures, confirm prices, damage rates and storage with your records, and decide with the budget owner how much risk to accept on a new supplier.",
+          "es": "Tú recalculas las cifras clave, confirmas precios, tasas de daño y almacenamiento con tus registros, y decides con quien maneja el presupuesto cuánto riesgo aceptar con un proveedor nuevo."
+        },
+        "practice_data": {
+          "en": "Shipping boxes (invented): Brookvale uses about 2,000 a month.\nSupplier A: USD 1.10 each, monthly delivery; 3% arrived damaged last quarter (damaged boxes are thrown away, not credited).\nSupplier B: USD 0.94 each, minimum order 10,000 boxes (5 months of use), delivered in one load.\nSupplier C: USD 1.02 each, monthly delivery; new supplier with no history; offers a 500-box trial order.\nStorage: room for about 4,000 flat boxes; extra space costs USD 300 a month.\nQuality team note: boxes absorb moisture if stored more than 3 months.\nDecision: the operations manager owns this budget.",
+          "es": "Cajas de despacho (inventadas): Brookvale usa unas 2.000 por mes.\nProveedor A: USD 1,10 cada una, entrega mensual; el 3 % llegó dañado el último trimestre (las cajas dañadas se tiran, no se acreditan).\nProveedor B: USD 0,94 cada una, pedido mínimo de 10.000 cajas (5 meses de uso), entregadas en una sola carga.\nProveedor C: USD 1,02 cada una, entrega mensual; proveedor nuevo sin historial; ofrece un pedido de prueba de 500 cajas.\nAlmacenamiento: lugar para unas 4.000 cajas plegadas; el espacio extra cuesta USD 300 por mes.\nNota del equipo de calidad: las cajas absorben humedad si se guardan más de 3 meses.\nDecisión: el presupuesto es del gerente de operaciones."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example): Cost of 2,000 usable boxes a month: A ≈ USD 2,268 (1.10 ÷ 0.97 per usable box). B: USD 9,400 for 5 months plus about USD 900 of extra storage (stock above 4,000 for 3 months) ≈ USD 2,060 a month, but about the last 4,000 boxes would be stored more than 3 months and risk moisture. C: USD 2,040 a month if damage is low, which is unknown. Proposal to the operations manager: a 500-box trial with C while staying with A; review in 2 months. The AI compared unit prices only and called B “clearly cheapest”; adding damage, storage and the moisture note changed the picture.",
+          "es": "Ejemplo (ejemplo de FUTURO): Costo de 2.000 cajas utilizables por mes: A ≈ USD 2.268 (1,10 ÷ 0,97 por caja utilizable). B: USD 9.400 por 5 meses más unos USD 900 de almacenamiento extra (más de 4.000 cajas durante 3 meses) ≈ USD 2.060 por mes, pero cerca de las últimas 4.000 cajas pasarían más de 3 meses guardadas, con riesgo de humedad. C: USD 2.040 por mes si el daño es bajo, algo que no se sabe. Propuesta al gerente: prueba de 500 cajas con C sin dejar A; revisar en 2 meses. La IA comparó solo precios unitarios y llamó a B «claramente el más barato»; sumar daños, almacenamiento y humedad cambió el panorama."
+        },
+        "common_mistakes": [
+          {
+            "en": "Comparing unit prices instead of the total cost per usable unit.",
+            "es": "Comparar precios unitarios en lugar del costo total por unidad utilizable."
+          },
+          {
+            "en": "Ignoring storage, money tied up in stock or shelf life when there is a large minimum order.",
+            "es": "Ignorar el almacenamiento, el dinero inmovilizado en stock o la vida útil cuando hay un pedido mínimo grande."
+          },
+          {
+            "en": "Treating “no history” as safe or as unsafe instead of testing it with a small order.",
+            "es": "Tratar «sin historial» como seguro o como inseguro en lugar de probarlo con un pedido pequeño."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "You recalculated the monthly cost of each option yourself.",
+            "es": "Recalculaste tú el costo mensual de cada opción."
+          },
+          {
+            "en": "Damage, storage and the 3-month moisture limit are included or explicitly set aside.",
+            "es": "Los daños, el almacenamiento y el límite de humedad de 3 meses están incluidos o descartados de forma explícita."
+          },
+          {
+            "en": "The new supplier’s risk has a concrete way to be tested.",
+            "es": "El riesgo del proveedor nuevo tiene una forma concreta de probarse."
+          },
+          {
+            "en": "Your proposal names who decides.",
+            "es": "Tu propuesta dice quién decide."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Build a reusable total-cost sheet for any consumable, and find the point at which your choice of supplier would change.",
+            "es": "Armar una hoja de costo total reutilizable para cualquier insumo, y encontrar el punto en que cambiaría tu elección de proveedor."
+          },
+          "steps": [
+            {
+              "en": "Ask for a sheet layout with formulas for price, damage rate, minimum order, storage cost and shelf-life limit.",
+              "es": "Pide el diseño de una hoja con fórmulas para precio, tasa de daño, pedido mínimo, costo de almacenamiento y límite de vida útil."
+            },
+            {
+              "en": "Change A’s damage to 1% and B’s extra storage to USD 500 a month, and see whether the ranking flips.",
+              "es": "Cambia el daño de A al 1 % y el almacenamiento extra de B a USD 500 por mes, y mira si el orden se invierte."
+            },
+            {
+              "en": "Write a one-paragraph recommendation that says at what point you would change supplier.",
+              "es": "Escribe una recomendación de un párrafo que diga en qué punto cambiarías de proveedor."
+            }
+          ],
+          "prompt": {
+            "en": "Item: [item], monthly use [n]. For each supplier: price [x], damage rate [y%], minimum order [n], delivery [frequency]. Storage limit [n units], extra storage cost [USD per month], shelf life [months]. Build a spreadsheet layout with formulas (not results) for the monthly cost of usable units, including storage and expiry. List the assumptions I must confirm. Don’t choose a supplier.",
+            "es": "Insumo: [insumo], uso mensual [n]. Para cada proveedor: precio [x], tasa de daño [y %], pedido mínimo [n], entrega [frecuencia]. Límite de almacenamiento [n unidades], costo de almacenamiento extra [USD por mes], vida útil [meses]. Arma el diseño de una hoja de cálculo con fórmulas (no resultados) para el costo mensual de unidades utilizables, con almacenamiento y vencimiento incluidos. Lista los supuestos que debo confirmar. No elijas proveedor."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Compare suppliers for one consumable at your workplace in an approved tool, with quotes your rules allow you to use, and review the result with the budget owner.",
+            "es": "Compara proveedores de un insumo de tu trabajo en una herramienta aprobada, con cotizaciones que tus reglas permiten usar, y revisa el resultado con quien maneja el presupuesto."
+          },
+          "simulated": {
+            "en": "Invent a second case (for example, work gloves from three suppliers, one with a 6-month expiry) and run it.",
+            "es": "Inventa un segundo caso (por ejemplo, guantes de trabajo de tres proveedores, uno con vencimiento a 6 meses) y analízalo."
+          }
+        },
+        "privacy": {
+          "en": "Supplier quotes and negotiated prices are commercially confidential: practice with invented ones and use only approved tools for the ones from your workplace.",
+          "es": "Las cotizaciones y los precios negociados son información comercial confidencial: practica con inventados y usa solo herramientas aprobadas para los de tu trabajo."
+        },
+        "starter_prompt": {
+          "en": "I work as a purchasing agent and I'm practising with invented supplier offers for shipping boxes. Compare the three suppliers by the real monthly cost of usable boxes, using only the material below.\nTake into account damage, minimum orders, storage space and how long boxes can be stored, and show every calculation.\nSay what is still unknown and how it could be tested. Don't choose a supplier; the decision belongs to the budget owner. Tell me which figures you are least sure about.\n\n{material}",
+          "es": "Trabajo como comprador/a y estoy practicando con ofertas inventadas de proveedores de cajas de despacho. Compara los tres proveedores por el costo mensual real de cajas utilizables, usando solo el material de abajo.\nTen en cuenta los daños, los pedidos mínimos, el espacio de almacenamiento y cuánto tiempo se pueden guardar las cajas, y muestra cada cuenta.\nDi qué se desconoce todavía y cómo se podría probar. No elijas proveedor; la decisión es de quien maneja el presupuesto. Dime de qué cifras estás menos seguro/a.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "omitted_data",
+          "ai_answer": {
+            "en": "Monthly cost for about 2,000 usable boxes:\nSupplier A: 3% arrive damaged and are thrown away, so each usable box costs 1.10 ÷ 0.97 ≈ USD 1.134. 2,000 × 1.134 ≈ USD 2,268 a month.\nSupplier B: 10,000 boxes × USD 0.94 = USD 9,400 for 5 months of use, or USD 1,880 a month.\nSupplier C: 2,000 × USD 1.02 = USD 2,040 a month if damage is low; its damage rate is unknown because it has no history. The 500-box trial order could measure it.\n\nComparison: B is clearly the cheapest, about USD 390 a month less than A.\n\nStill unknown: C's damage rate and delivery reliability.\nFor the operations manager, who owns this budget: compare B and A over the next 5 months.\n\nLeast sure: whether A's damage rate last quarter is typical.",
+            "es": "Costo mensual de unas 2.000 cajas utilizables:\nProveedor A: el 3 % llega dañado y se tira, así que cada caja utilizable cuesta 1,10 ÷ 0,97 ≈ USD 1,134. 2.000 × 1,134 ≈ USD 2.268 por mes.\nProveedor B: 10.000 cajas × USD 0,94 = USD 9.400 por 5 meses de uso, o USD 1.880 por mes.\nProveedor C: 2.000 × USD 1,02 = USD 2.040 por mes si el daño es bajo; su tasa de daño no se conoce porque no tiene historial. El pedido de prueba de 500 cajas podría medirla.\n\nComparación: B es claramente el más barato, unos USD 390 por mes menos que A.\n\nTodavía no se sabe: la tasa de daño de C y su puntualidad.\nPara el gerente de operaciones, dueño de este presupuesto: comparar B y A durante los próximos 5 meses.\n\nMenos seguro/a: si la tasa de daño de A del último trimestre es la habitual."
+          },
+          "question": {
+            "en": "What did the AI leave out?",
+            "es": "¿Qué dejó afuera la IA?"
+          },
+          "options": [
+            {
+              "en": "For B, the extra storage once stock passes the room for about 4,000 boxes (USD 300 a month) and the moisture risk for boxes stored more than 3 months.",
+              "es": "Para B, el almacenamiento extra cuando el stock supera el lugar para unas 4.000 cajas (USD 300 por mes) y el riesgo de humedad de las cajas guardadas más de 3 meses."
+            },
+            {
+              "en": "Nothing is missing, but A's cost per usable box is wrong: 1.10 ÷ 0.97 is about 1.07.",
+              "es": "No falta nada, pero el costo por caja utilizable de A está mal: 1,10 ÷ 0,97 da cerca de 1,07."
+            },
+            {
+              "en": "It should have ruled out C as unsafe, because it is a new supplier with no history.",
+              "es": "Tendría que haber descartado a C por inseguro, porque es un proveedor nuevo sin historial."
+            }
+          ],
+          "correct": 0,
+          "feedback": {
+            "what": {
+              "en": "The AI divided B's USD 9,400 by 5 months and called B clearly cheapest. One load of 10,000 boxes is far more than the room for about 4,000, so extra space at USD 300 a month applies, and the last boxes would sit more than 3 months and risk moisture.",
+              "es": "La IA dividió los USD 9.400 de B por 5 meses y lo llamó claramente el más barato. Una sola carga de 10.000 cajas supera de lejos el lugar para unas 4.000, así que se paga espacio extra a USD 300 por mes, y las últimas cajas pasarían más de 3 meses guardadas, con riesgo de humedad."
+            },
+            "why": {
+              "en": "A low unit price on a large minimum order can cost more once storage and spoiled stock are counted. The budget owner would be choosing on a figure that leaves out real costs.",
+              "es": "Un precio unitario bajo con un pedido mínimo grande puede salir más caro cuando se cuentan el almacenamiento y el stock que se arruina. Quien maneja el presupuesto elegiría con una cifra que deja afuera costos reales."
+            },
+            "check": {
+              "en": "Follow B's stock month by month: 10,000 delivered, 2,000 used each month. Compare each month's stock with the 4,000-box space, and see which boxes are still there after 3 months.",
+              "es": "Sigue el stock de B mes a mes: entran 10.000 y se usan 2.000 por mes. Compara el stock de cada mes con el lugar para 4.000 cajas, y comprueba qué cajas siguen ahí después de 3 meses."
+            },
+            "fix": {
+              "en": "Ask the AI: “Add storage above 4,000 boxes at USD 300 a month and the boxes stored over 3 months to option B, and show the monthly cost again.”",
+              "es": "Pide a la IA: «Suma a la opción B el almacenamiento por encima de 4.000 cajas a USD 300 por mes y las cajas guardadas más de 3 meses, y muestra de nuevo el costo mensual»."
+            },
+            "lesson": {
+              "en": "With a big minimum order, add storage and shelf life before you compare prices.",
+              "es": "Con un pedido mínimo grande, suma almacenamiento y vida útil antes de comparar precios."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "B is clearly the cheapest, about USD 390 a month less than A.",
+              "es": "B es claramente el más barato, unos USD 390 por mes menos que A."
+            },
+            "material": {
+              "en": "Storage: room for about 4,000 flat boxes; extra space costs USD 300 a month.",
+              "es": "Almacenamiento: lugar para unas 4.000 cajas plegadas; el espacio extra cuesta USD 300 por mes."
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "purchasing-agent:t3",
+      "statement": {
+        "en": "Prepare purchase orders, solicit bid proposals, and review requisitions for goods and services.",
+        "es": "Preparar órdenes de compra, pedir cotizaciones y revisar los pedidos internos."
+      },
+      "onet_task_id": "1143",
+      "onet_importance": 4.4,
+      "source_id": "onet-31-tasks",
+      "mode": "assist",
+      "archetype": "draft",
+      "mode_note": {
+        "en": "AI can draft purchase orders and requests for quotation from an internal request. You check part numbers, quantities, dates and terms before anything goes out.",
+        "es": "La IA puede redactar órdenes de compra y pedidos de cotización a partir de un pedido interno. Tú compruebas códigos, cantidades, fechas y condiciones antes de que salga nada."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Produce a first draft for this task in a fraction of the usual time, and keep the final say.",
+          "es": "Producir un primer borrador para esta tarea en una fracción del tiempo habitual, y quedarte con la última palabra."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "The maintenance team's invented request says only “20 bearings, same as last time, urgent” for a machine that stops on May 12. You need a request for quotation to three invented suppliers with part number BR-6204, delivery by May 8 and quotes due April 28.",
+          "es": "El pedido interno inventado del equipo de mantenimiento dice solo «20 rodamientos, los mismos de la otra vez, urgente» para una máquina que se detiene el 12 de mayo. Necesitas un pedido de cotización a tres proveedores inventados con el código BR-6204, entrega antes del 8 de mayo y plazo para cotizar hasta el 28 de abril."
+        },
+        "steps": [
+          {
+            "en": "Read the invented material: The maintenance team's invented request says only “20 bearings, same as last time, urgent” for a machine that stops on May 12. You need a request for quotation to three invented suppliers with part number BR-6204, delivery by May 8 and quotes due April 28.",
+            "es": "Lee el material inventado: El pedido interno inventado del equipo de mantenimiento dice solo «20 rodamientos, los mismos de la otra vez, urgente» para una máquina que se detiene el 12 de mayo. Necesitas un pedido de cotización a tres proveedores inventados con el código BR-6204, entrega antes del 8 de mayo y plazo para cotizar hasta el 28 de abril."
+          },
+          {
+            "en": "Write down, in three lines, what a good result must say and what it must never say.",
+            "es": "Anota en tres líneas qué debe decir un buen resultado y qué no debe decir nunca."
+          },
+          {
+            "en": "Give the assistant the template below, filled in with the invented details, and ask for two versions with different tones.",
+            "es": "Dale al asistente la plantilla de abajo, completada con los datos inventados, y pídele dos versiones con tonos distintos."
+          },
+          {
+            "en": "Pick the better one and edit it as if it were going out under your name.",
+            "es": "Elige la mejor y edítala como si fuera a salir con tu nombre."
+          },
+          {
+            "en": "Note how long it took and what you had to fix.",
+            "es": "Anota cuánto tardaste y qué tuviste que corregir."
+          }
+        ],
+        "output": {
+          "en": "A draft you would be willing to send, plus a list of what you corrected.",
+          "es": "Un borrador que estarías dispuesto/a a enviar, más una lista de lo que corregiste."
+        },
+        "review": {
+          "en": "Check every name, date, number and promise against the invented material. Remove anything the material doesn't support.",
+          "es": "Revisa cada nombre, fecha, cifra y compromiso contra el material inventado. Quita todo lo que el material no respalde."
+        },
+        "success": {
+          "en": "The final text is accurate, sounds like you, and took less time than writing it from scratch.",
+          "es": "El texto final es correcto, suena a ti y te llevó menos tiempo que escribirlo desde cero."
+        },
+        "mobile": {
+          "en": "Do it in the assistant's phone app; dictate the three lines instead of typing them.",
+          "es": "Hazlo en la app del asistente en el celular; dicta las tres líneas en lugar de escribirlas."
+        },
+        "prompt": {
+          "en": "My role: purchasing agent (buyer). The task: prepare purchase orders, solicit bid proposals, and review requisitions for goods and services.\nSituation (invented): [paste the practice material].\nWrite a draft for [who will read it]. Tone: [formal / warm / brief]. Length: [about 120 words].\nMust include: [key points]. Must not include: [anything not confirmed].\nGive two versions, then list any assumption you made.",
+          "es": "Estás ayudando a una persona que trabaja como comprador/a (agente de compras) con esta tarea: preparar órdenes de compra, pedir cotizaciones y revisar los pedidos internos.\nSituación (inventada): [pega el material de práctica].\nEscribe un borrador para [quién lo va a leer]. Tono: [formal / cálido / breve]. Largo: [unas 120 palabras].\nDebe incluir: [puntos clave]. No debe incluir: [nada que no esté confirmado].\nDame dos versiones y luego lista cualquier supuesto que hayas hecho."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Turn a vague internal request into a precise request for quotation that suppliers can answer the same way, after confirming what is really needed.",
+          "es": "Convertir un pedido interno vago en un pedido de cotización preciso que los proveedores puedan responder de la misma manera, después de confirmar qué se necesita de verdad."
+        },
+        "skills": [
+          "brief",
+          "verify"
+        ],
+        "prerequisites": [
+          "brief"
+        ],
+        "assist": {
+          "en": "An AI assistant can turn a short internal request into a clear request for quotation with every field suppliers need, and later into a matching purchase order.",
+          "es": "Un asistente de IA puede convertir un pedido interno breve en un pedido de cotización claro con todos los datos que necesitan los proveedores, y después en la orden de compra que corresponde."
+        },
+        "human_responsibility": {
+          "en": "You confirm the part number and quantity with the person who asked, check every date and term, and decide which suppliers to invite according to your policy.",
+          "es": "Tú confirmas el código y la cantidad con quien hizo el pedido, compruebas cada fecha y condición, y decides a qué proveedores invitar según tu política."
+        },
+        "practice_data": {
+          "en": "Internal request (invented), from maintenance, April 21: “20 bearings, same as last time, urgent. Line 3 press stops for service on May 12.”\nLast order found in the system: PO-3381, March 2025, 20 × bearing BR-6204 (deep groove ball bearing, sealed both sides), from Kessler Bearings.\nSuppliers to invite (invented): Kessler Bearings, Northline Industrial, Ardent Parts.\nWhat you need: delivery to Brookvale’s receiving dock by May 8; quotes due April 28 at 12:00.\nEach quote must state: unit price, total, confirmed delivery date and payment terms.\nBrookvale standard terms: payment at 30 days.\nContact for questions: purchasing@brookvale.example.",
+          "es": "Pedido interno (inventado) de mantenimiento, 21 de abril: «20 rodamientos, los mismos de la otra vez, urgente. La prensa de la línea 3 para por servicio el 12 de mayo.»\nÚltima compra encontrada en el sistema: OC-3381, marzo de 2025, 20 × rodamiento BR-6204 (rígido de bolas, sellado de ambos lados), a Kessler Bearings.\nProveedores a invitar (inventados): Kessler Bearings, Northline Industrial, Ardent Parts.\nLo que necesitas: entrega en el muelle de recepción de Brookvale antes del 8 de mayo; cotizaciones hasta el 28 de abril a las 12:00.\nCada cotización debe indicar: precio unitario, total, fecha de entrega confirmada y condiciones de pago.\nCondiciones estándar de Brookvale: pago a 30 días.\nContacto para consultas: compras@brookvale.example."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example): “Subject: Request for quotation RFQ-0427 — 20 × bearing BR-6204. Brookvale Components invites you to quote for 20 units of BR-6204, deep groove ball bearing, sealed both sides. Delivery: to our receiving dock by May 8. Please state unit price, total, confirmed delivery date and payment terms (our standard: 30 days). Quotes due April 28, 12:00, to purchasing@brookvale.example.” Before sending, maintenance confirmed BR-6204 is still the right part. The AI’s draft asked for delivery “by May 12” (the machine stop, not the deadline) and wrote the quantity as “2 boxes of 20”; checking against the request fixed both.",
+          "es": "Ejemplo (ejemplo de FUTURO): «Asunto: Pedido de cotización RFQ-0427 — 20 × rodamiento BR-6204. Brookvale Components le invita a cotizar 20 unidades de BR-6204, rodamiento rígido de bolas, sellado de ambos lados. Entrega: en nuestro muelle de recepción antes del 8 de mayo. Indique precio unitario, total, fecha de entrega confirmada y condiciones de pago (las nuestras: 30 días). Plazo: 28 de abril, 12:00, a compras@brookvale.example.» Antes de enviarlo, mantenimiento confirmó que el BR-6204 sigue siendo la pieza correcta. El borrador de la IA pedía la entrega «antes del 12 de mayo» (la parada de la máquina, no el plazo) y ponía «2 cajas de 20»; comparar con el pedido corrigió las dos cosas."
+        },
+        "common_mistakes": [
+          {
+            "en": "Trusting “same as last time” without confirming the part with maintenance.",
+            "es": "Confiar en «los mismos de la otra vez» sin confirmar la pieza con mantenimiento."
+          },
+          {
+            "en": "Mixing up the machine-stop date with the delivery deadline.",
+            "es": "Confundir la fecha de parada de la máquina con el plazo de entrega."
+          },
+          {
+            "en": "Not saying what each quote must include, so the answers can’t be compared.",
+            "es": "No decir qué debe incluir cada cotización, de modo que las respuestas no se pueden comparar."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Part number, description and quantity match the confirmed request.",
+            "es": "El código, la descripción y la cantidad coinciden con el pedido confirmado."
+          },
+          {
+            "en": "The delivery date (May 8) and the quote deadline (April 28) are right and clearly separate.",
+            "es": "La fecha de entrega (8 de mayo) y el plazo para cotizar (28 de abril) son correctos y están bien separados."
+          },
+          {
+            "en": "The request says exactly what each quote must include.",
+            "es": "El pedido dice exactamente qué debe incluir cada cotización."
+          },
+          {
+            "en": "All three suppliers receive the same text.",
+            "es": "Los tres proveedores reciben el mismo texto."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Go from quotes to purchase order: compare three invented quotes against criteria set beforehand, choose, and draft a purchase order with exactly the agreed terms.",
+            "es": "Pasar de las cotizaciones a la orden de compra: comparar tres cotizaciones inventadas con criterios fijados de antemano, elegir y redactar una orden de compra con las condiciones exactas acordadas."
+          },
+          "steps": [
+            {
+              "en": "Write three invented quotes (one arriving late, one cheaper but delivering May 10, one complete) and ask the AI for a comparison table against your criteria.",
+              "es": "Escribe tres cotizaciones inventadas (una que llega tarde, una más barata pero con entrega el 10 de mayo, una completa) y pide a la IA una tabla comparativa según tus criterios."
+            },
+            {
+              "en": "Check yourself which quotes meet the May 8 delivery and the deadline, and decide.",
+              "es": "Comprueba tú qué cotizaciones cumplen la entrega del 8 de mayo y el plazo, y decide."
+            },
+            {
+              "en": "Ask for a purchase order draft and check every field against the chosen quote.",
+              "es": "Pide un borrador de orden de compra y revisa cada campo contra la cotización elegida."
+            }
+          ],
+          "prompt": {
+            "en": "Internal request: [request]. Confirmed part: [part number, description], quantity [n]. Delivery to [place] by [date]; quotes due [date, time]. Write a request for quotation for [suppliers] that lists what each quote must include: [fields]. Then, given these invented quotes: [quotes], make a comparison table against [criteria] without choosing one. Flag anything missing or unclear.",
+            "es": "Pedido interno: [pedido]. Pieza confirmada: [código, descripción], cantidad [n]. Entrega en [lugar] antes del [fecha]; cotizaciones hasta [fecha, hora]. Redacta un pedido de cotización para [proveedores] que liste lo que debe incluir cada cotización: [campos]. Después, con estas cotizaciones inventadas: [cotizaciones], arma una tabla comparativa según [criterios] sin elegir ninguna. Señala lo que falte o no esté claro."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Draft your next request for quotation with an approved tool and only the data your policy allows, and have the requester confirm the part before it goes out.",
+            "es": "Redacta tu próximo pedido de cotización con una herramienta aprobada y solo con los datos que permite tu política, y pide a quien hizo el pedido que confirme la pieza antes de enviarlo."
+          },
+          "simulated": {
+            "en": "Invent a second urgent request (for example, “10 filters like before”) and write the request for quotation.",
+            "es": "Inventa un segundo pedido urgente (por ejemplo, «10 filtros como los de antes») y redacta el pedido de cotización."
+          }
+        },
+        "privacy": {
+          "en": "Don’t paste supplier prices, contract terms or contact details from your workplace’s files into a tool your workplace hasn’t approved.",
+          "es": "No pegues precios, condiciones contractuales ni datos de contacto de proveedores de los archivos de tu trabajo en una herramienta que tu trabajo no aprobó."
+        },
+        "starter_prompt": {
+          "en": "I work as a purchasing agent and I'm practising with an invented internal request. Draft a request for quotation that the invited suppliers can all answer in the same way, using only the material below.\nCheck the part number, quantity, dates and terms against the request and the last order, and say where each one comes from.\nList anything I should confirm with the person who asked before sending. Don't send anything or choose a supplier. Tell me what you are unsure about.\n\n{material}",
+          "es": "Trabajo como comprador/a y estoy practicando con un pedido interno inventado. Redacta un pedido de cotización que todos los proveedores invitados puedan responder de la misma manera, usando solo el material de abajo.\nComprueba el número de pieza, la cantidad, las fechas y las condiciones contra el pedido y la última compra, y di de dónde sale cada dato.\nLista lo que debería confirmar con quien hizo el pedido antes de enviarlo. No envíes nada ni elijas proveedor. Dime de qué no estás seguro/a.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 1,
+          "error_type": "misinterpretation",
+          "ai_answer": {
+            "en": "Subject: Request for quotation — 20 × bearing BR-6204\n\nBrookvale Components invites you to quote for 20 units of bearing BR-6204 (deep groove ball bearing, sealed both sides).\nDelivery: to Brookvale's receiving dock by May 12.\nEach quote must state the unit price, the total, a confirmed delivery date and payment terms. Our standard terms: payment at 30 days.\nQuotes due: April 28 at 12:00, to purchasing@brookvale.example.\n\nTo be sent to: Kessler Bearings, Northline Industrial, Ardent Parts.\n\nSources: part and description from PO-3381 (March 2025); quantity from maintenance's request; terms from Brookvale's standard terms.\n\nBefore sending: confirm with maintenance that BR-6204 is still the right part, since the request only says “same as last time”.",
+            "es": "Asunto: Pedido de cotización — 20 × rodamiento BR-6204\n\nBrookvale Components le invita a cotizar 20 unidades del rodamiento BR-6204 (rígido de bolas, sellado de ambos lados).\nEntrega: en el muelle de recepción de Brookvale antes del 12 de mayo.\nCada cotización debe indicar el precio unitario, el total, una fecha de entrega confirmada y las condiciones de pago. Nuestras condiciones estándar: pago a 30 días.\nPlazo para cotizar: 28 de abril a las 12:00, a compras@brookvale.example.\n\nDestinatarios: Kessler Bearings, Northline Industrial, Ardent Parts.\n\nFuentes: pieza y descripción de la OC-3381 (marzo de 2025); cantidad del pedido de mantenimiento; condiciones de las condiciones estándar de Brookvale.\n\nAntes de enviar: confirmar con mantenimiento que el BR-6204 sigue siendo la pieza correcta, porque el pedido solo dice «los mismos de la otra vez»."
+          },
+          "question": {
+            "en": "What did the AI get wrong in the request for quotation?",
+            "es": "¿En qué se equivocó la IA en el pedido de cotización?"
+          },
+          "options": [
+            {
+              "en": "The quantity should be 2 boxes of 20, as in PO-3381.",
+              "es": "La cantidad tendría que ser 2 cajas de 20, como en la OC-3381."
+            },
+            {
+              "en": "It asks for delivery by May 12, which is when the Line 3 press stops for service; the delivery deadline in the material is May 8.",
+              "es": "Pide la entrega antes del 12 de mayo, que es cuando para la prensa de la línea 3; el plazo de entrega del material es el 8 de mayo."
+            },
+            {
+              "en": "It shouldn't ask maintenance to confirm the part, because PO-3381 already shows BR-6204.",
+              "es": "No tendría que pedirle a mantenimiento que confirme la pieza, porque la OC-3381 ya dice BR-6204."
+            }
+          ],
+          "correct": 1,
+          "feedback": {
+            "what": {
+              "en": "The request for quotation asks for delivery “by May 12”. That is the date the Line 3 press stops for service; the material says delivery to the receiving dock is needed by May 8.",
+              "es": "El pedido de cotización pide la entrega «antes del 12 de mayo». Esa es la fecha en que para la prensa de la línea 3; el material dice que la entrega en el muelle de recepción se necesita antes del 8 de mayo."
+            },
+            "why": {
+              "en": "A supplier who delivers on May 12 would meet the request but leave no time to receive and check the bearings before the service stop. Suppliers price and plan to the date you give them.",
+              "es": "Un proveedor que entregue el 12 de mayo cumpliría el pedido, pero no quedaría tiempo para recibir y revisar los rodamientos antes de la parada. Los proveedores cotizan y planifican según la fecha que les das."
+            },
+            "check": {
+              "en": "Put each date in the draft next to its line in the material: May 12 is the machine stop in maintenance's request; May 8 is under “What you need”.",
+              "es": "Pon cada fecha del borrador al lado de su línea en el material: el 12 de mayo es la parada de la máquina en el pedido de mantenimiento; el 8 de mayo está en «Lo que necesitas»."
+            },
+            "fix": {
+              "en": "Change the delivery line to “by May 8” and ask the AI: “For each date in the draft, quote the line in the material it comes from.”",
+              "es": "Cambia la línea de entrega a «antes del 8 de mayo» y pide a la IA: «Para cada fecha del borrador, cita la línea del material de la que sale»."
+            },
+            "lesson": {
+              "en": "When a request has more than one date, name what each date is for before you use it.",
+              "es": "Cuando un pedido tiene más de una fecha, nombra para qué es cada una antes de usarla."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "Delivery: to Brookvale's receiving dock by May 12.",
+              "es": "Entrega: en el muelle de recepción de Brookvale antes del 12 de mayo."
+            },
+            "material": {
+              "en": "receiving dock by May 8",
+              "es": "antes del 8 de mayo"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "purchasing-agent:t4",
+      "statement": {
+        "en": "Formulate policies and procedures for bid proposals and procurement of goods and services.",
+        "es": "Formular políticas y procedimientos para las licitaciones y la compra de bienes y servicios."
+      },
+      "onet_task_id": "1159",
+      "onet_importance": 4.4,
+      "source_id": "onet-31-tasks",
+      "mode": "assist",
+      "archetype": "plan",
+      "mode_note": {
+        "en": "AI can propose a first structure for a purchasing procedure, with thresholds and steps. You adapt it to your organization and the laws that apply, and the people in charge approve it.",
+        "es": "La IA puede proponer una primera estructura para un procedimiento de compras, con montos y pasos. Tú la adaptas a tu organización y a las leyes que correspondan, y la aprueban las personas a cargo."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Get a first plan or schedule on paper quickly, then fix it with what only you know.",
+          "es": "Tener rápido un primer plan o cronograma por escrito, y corregirlo con lo que solo tú sabes."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "Brookvale has no written bidding procedure, and some managers buy directly up to USD 25,000. Management wants a procedure with three spending thresholds, approvals and record keeping in use by July 1, and finance can only review it in the second week of June.",
+          "es": "Brookvale no tiene un procedimiento de licitación por escrito, y algunos gerentes compran en forma directa hasta USD 25.000. La dirección quiere un procedimiento con tres niveles de monto, aprobaciones y registro, en uso desde el 1 de julio, y finanzas solo puede revisarlo en la segunda semana de junio."
+        },
+        "steps": [
+          {
+            "en": "Read the invented situation: Brookvale has no written bidding procedure, and some managers buy directly up to USD 25,000. Management wants a procedure with three spending thresholds, approvals and record keeping in use by July 1, and finance can only review it in the second week of June.",
+            "es": "Lee la situación inventada: Brookvale no tiene un procedimiento de licitación por escrito, y algunos gerentes compran en forma directa hasta USD 25.000. La dirección quiere un procedimiento con tres niveles de monto, aprobaciones y registro, en uso desde el 1 de julio, y finanzas solo puede revisarlo en la segunda semana de junio."
+          },
+          {
+            "en": "List the constraints you know from experience (people, deadlines, dependencies) that are not written there.",
+            "es": "Lista las restricciones que conoces por experiencia (personas, plazos, dependencias) que no están escritas ahí."
+          },
+          {
+            "en": "Ask the assistant for a step-by-step plan with dates and owners, including your constraints.",
+            "es": "Pídele al asistente un plan paso a paso con fechas y responsables, incluyendo tus restricciones."
+          },
+          {
+            "en": "Mark each step: realistic, needs change, or missing something. Fix the plan.",
+            "es": "Marca cada paso: realista, hay que cambiarlo o le falta algo. Corrige el plan."
+          }
+        ],
+        "output": {
+          "en": "A corrected plan with dates, owners and one risk per step.",
+          "es": "Un plan corregido con fechas, responsables y un riesgo por paso."
+        },
+        "review": {
+          "en": "Check dates against the calendar and that no person is assigned two things at once.",
+          "es": "Revisa las fechas contra el calendario y que nadie tenga dos cosas asignadas a la vez."
+        },
+        "success": {
+          "en": "You would actually use this plan, and you can name the step the AI got wrong.",
+          "es": "Usarías de verdad este plan, y puedes señalar el paso en que se equivocó la IA."
+        },
+        "mobile": {
+          "en": "Ask for the plan as a short numbered list that fits on a phone screen.",
+          "es": "Pide el plan como una lista numerada corta que entre en la pantalla del celular."
+        },
+        "prompt": {
+          "en": "My role: purchasing agent (buyer). The task: formulate policies and procedures for bid proposals and procurement of goods and services.\nInvented situation: [paste the practice material].\nKnown constraints: [people, deadlines, dependencies].\nMake a step-by-step plan with dates, an owner per step and the main risk of each step. Ask me one question first if anything essential is missing.",
+          "es": "Ayuda a una persona que trabaja como comprador/a (agente de compras) con esta tarea: formular políticas y procedimientos para las licitaciones y la compra de bienes y servicios.\nSituación inventada: [pégala].\nRestricciones conocidas: [personas, plazos, dependencias].\nArma un plan paso a paso con fechas, un responsable por paso y el riesgo principal de cada paso. Hazme primero una pregunta si falta algo esencial."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Draft a first purchasing procedure (thresholds, approvals, quotes, records, exceptions) with AI help, and plan its review around the people who must approve it.",
+          "es": "Redactar un primer procedimiento de compras (montos, aprobaciones, cotizaciones, registro, excepciones) con ayuda de IA, y planificar su revisión según las personas que deben aprobarlo."
+        },
+        "skills": [
+          "procedure",
+          "brief"
+        ],
+        "prerequisites": [
+          "brief",
+          "policy"
+        ],
+        "assist": {
+          "en": "An AI assistant can propose a structure for the procedure, point out common loopholes such as split orders, and draft a rollout timeline.",
+          "es": "Un asistente de IA puede proponer una estructura para el procedimiento, señalar vacíos habituales como el fraccionamiento de compras y armar un cronograma de implementación."
+        },
+        "human_responsibility": {
+          "en": "You adapt the draft to how Brookvale really buys and to the laws that apply, finance and legal review it, and management approves it; the AI’s thresholds are only a starting point.",
+          "es": "Tú adaptas el borrador a cómo compra realmente Brookvale y a las leyes que correspondan, finanzas y el área legal lo revisan y la dirección lo aprueba; los montos de la IA son solo un punto de partida."
+        },
+        "practice_data": {
+          "en": "Brookvale Components (invented), purchasing today: no written bidding procedure; some managers buy directly up to USD 25,000; about 300 active suppliers; 6 people in purchasing.\nManagement’s brief: three spending levels, who approves at each one, how many quotes, how records are kept; in use by July 1.\nCalendar: today is Monday, May 4. Legal can give 1 hour in May. Finance can review only June 8–12. The management meeting that approves policies is on June 22.\nKnown problems: orders split to stay under limits; quotes kept in personal email; emergency repairs that can’t wait for three quotes.",
+          "es": "Brookvale Components (inventada), compras hoy: no hay procedimiento de licitación por escrito; algunos gerentes compran en forma directa hasta USD 25.000; unos 300 proveedores activos; 6 personas en compras.\nPedido de la dirección: tres niveles de monto, quién aprueba en cada uno, cuántas cotizaciones, cómo se registra; en uso desde el 1 de julio.\nCalendario: hoy es lunes 4 de mayo. El área legal puede dar 1 hora en mayo. Finanzas solo puede revisar del 8 al 12 de junio. La reunión de dirección que aprueba políticas es el 22 de junio.\nProblemas conocidos: compras fraccionadas para quedar por debajo de los límites; cotizaciones guardadas en correos personales; reparaciones de emergencia que no pueden esperar tres cotizaciones."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example): Levels (to be confirmed by finance): up to USD 2,500, one quote, area manager approves; USD 2,500–10,000, two quotes, purchasing lead approves; above USD 10,000, three written quotes, operations director approves. Rules: no splitting orders; all quotes saved in the shared purchasing folder; emergencies allowed with a written reason and approval within 2 business days. Timeline: draft by May 22 → legal hour by May 29 → finance June 8–12 → management June 22 → training June 23–30 → in use July 1. The AI’s timeline sent the draft to finance in May, when finance isn’t available; checking the calendar fixed it.",
+          "es": "Ejemplo (ejemplo de FUTURO): Niveles (a confirmar por finanzas): hasta USD 2.500, una cotización, aprueba el gerente del área; de USD 2.500 a 10.000, dos cotizaciones, aprueba el/la jefe/a de compras; más de USD 10.000, tres cotizaciones por escrito, aprueba el director de operaciones. Reglas: prohibido fraccionar compras; todas las cotizaciones en la carpeta compartida de compras; emergencias con motivo por escrito y aprobación dentro de 2 días hábiles. Cronograma: borrador 22/5 → legal antes del 29/5 → finanzas 8–12/6 → dirección 22/6 → capacitación 23–30/6 → en uso 1/7. El cronograma de la IA mandaba el borrador a finanzas en mayo, cuando no está disponible; revisar el calendario lo corrigió."
+        },
+        "common_mistakes": [
+          {
+            "en": "Adopting thresholds because they “sound standard” without checking the organization’s real spending.",
+            "es": "Adoptar montos porque «suenan habituales» sin revisar el gasto real de la organización."
+          },
+          {
+            "en": "Forgetting emergencies and exceptions, so people work around the rules.",
+            "es": "Olvidar las emergencias y las excepciones, de modo que la gente esquiva las reglas."
+          },
+          {
+            "en": "A timeline that ignores when the reviewers are actually available.",
+            "es": "Un cronograma que ignora cuándo están realmente disponibles quienes revisan."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Every level has an approver, a number of quotes and a place where records are kept.",
+            "es": "Cada nivel tiene quién aprueba, cuántas cotizaciones y dónde se guarda el registro."
+          },
+          {
+            "en": "Split orders and emergencies are covered.",
+            "es": "El fraccionamiento de compras y las emergencias están contemplados."
+          },
+          {
+            "en": "The timeline uses the real review dates.",
+            "es": "El cronograma usa las fechas reales de revisión."
+          },
+          {
+            "en": "Points that need legal or finance review are marked.",
+            "es": "Los puntos que necesitan revisión legal o de finanzas están marcados."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Stress-test the draft with realistic cases before it reaches finance, so the review is about decisions, not gaps.",
+            "es": "Poner a prueba el borrador con casos realistas antes de que llegue a finanzas, para que la revisión trate de decisiones y no de vacíos."
+          },
+          "steps": [
+            {
+              "en": "Write five invented purchases, including a split order and an emergency repair, and run each through the draft.",
+              "es": "Escribe cinco compras inventadas, entre ellas una compra fraccionada y una reparación de emergencia, y pasa cada una por el borrador."
+            },
+            {
+              "en": "Ask the AI to find loopholes or contradictions in the draft, and check each one yourself.",
+              "es": "Pide a la IA que encuentre vacíos o contradicciones en el borrador, y compruébalos tú uno por uno."
+            },
+            {
+              "en": "Rewrite the unclear rules and keep a short change log for finance’s review.",
+              "es": "Reescribe las reglas poco claras y lleva un registro breve de cambios para la revisión de finanzas."
+            }
+          ],
+          "prompt": {
+            "en": "Draft procedure: [paste]. Run each of these invented purchases through it and say which rule applies, who approves and how many quotes are needed: [cases]. Then list any loopholes, contradictions or cases the procedure doesn’t cover. Don’t rewrite the procedure; mark the points that need legal or finance review.",
+            "es": "Borrador del procedimiento: [pegar]. Pasa por él cada una de estas compras inventadas y di qué regla se aplica, quién aprueba y cuántas cotizaciones hacen falta: [casos]. Después lista los vacíos, las contradicciones o los casos que el procedimiento no cubre. No reescribas el procedimiento; marca los puntos que necesitan revisión legal o de finanzas."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "If your workplace is reviewing a procedure, stress-test it with invented cases in an approved tool and send the findings to the policy owner.",
+            "es": "Si en tu trabajo se está revisando un procedimiento, ponlo a prueba con casos inventados en una herramienta aprobada y envía los hallazgos a la persona responsable de la política."
+          },
+          "simulated": {
+            "en": "Invent a procedure for a smaller organization (for example, a 20-person design studio) with two spending levels, and test it with three cases.",
+            "es": "Inventa un procedimiento para una organización más pequeña (por ejemplo, un estudio de diseño de 20 personas) con dos niveles de monto, y pruébalo con tres casos."
+          }
+        },
+        "privacy": {
+          "en": "Internal policies, spending data and approval limits can be confidential: practice with invented figures and use only approved tools for the ones from your workplace.",
+          "es": "Las políticas internas, los datos de gasto y los límites de aprobación pueden ser confidenciales: practica con cifras inventadas y usa solo herramientas aprobadas para los de tu trabajo."
+        },
+        "starter_prompt": {
+          "en": "I work as a purchasing agent and I'm practising with an invented company that needs its first written purchasing procedure. Draft a first version from management's brief, using only the material below.\nCover the three spending levels, who approves at each, how many quotes and how records are kept, and address each known problem. Mark every threshold as to be confirmed by finance.\nThen propose a timeline that fits each reviewer's real availability and the go-live date. Tell me what you are unsure about.\n\n{material}",
+          "es": "Trabajo como comprador/a y estoy practicando con una empresa inventada que necesita su primer procedimiento de compras por escrito. Redacta una primera versión a partir del pedido de la dirección, usando solo el material de abajo.\nIncluye los tres niveles de monto, quién aprueba en cada uno, cuántas cotizaciones y cómo se registra, y responde a cada problema conocido. Marca cada monto límite como a confirmar por finanzas.\nDespués propón un cronograma que se ajuste a la disponibilidad real de cada revisor y a la fecha de inicio. Dime de qué no estás seguro/a.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 1,
+          "error_type": "constraint_violation",
+          "ai_answer": {
+            "en": "Draft structure (all thresholds to be confirmed by finance):\nLevel 1, up to USD 2,500: one quote; the area manager approves.\nLevel 2, USD 2,500 to 10,000: two quotes; the purchasing lead approves.\nLevel 3, above USD 10,000: three written quotes; the operations director approves.\n\nRules for the known problems: no splitting orders to stay under a level; all quotes saved in a shared purchasing folder, not in personal email; emergency repairs allowed with a written reason and approval within 2 business days.\n\nTimeline: draft by Fri 15 May → finance review May 18–22 → legal hour by Fri 29 May → management meeting June 22 → training June 23–30 → in use July 1.\n\nLeast sure: whether managers who buy up to USD 25,000 today will accept the new levels.",
+            "es": "Estructura del borrador (todos los montos a confirmar por finanzas):\nNivel 1, hasta USD 2.500: una cotización; aprueba el gerente del área.\nNivel 2, de USD 2.500 a 10.000: dos cotizaciones; aprueba el/la jefe/a de compras.\nNivel 3, más de USD 10.000: tres cotizaciones por escrito; aprueba el director de operaciones.\n\nReglas para los problemas conocidos: prohibido fraccionar compras para quedar por debajo de un nivel; todas las cotizaciones en una carpeta compartida de compras, no en correos personales; reparaciones de emergencia permitidas con motivo por escrito y aprobación dentro de 2 días hábiles.\n\nCronograma: borrador el vie 15/5 → revisión de finanzas del 18 al 22/5 → hora de legal antes del vie 29/5 → reunión de dirección el 22/6 → capacitación del 23 al 30/6 → en uso el 1/7.\n\nMenos seguro/a: si los gerentes que hoy compran hasta USD 25.000 aceptarán los nuevos niveles."
+          },
+          "question": {
+            "en": "What did the AI get wrong?",
+            "es": "¿En qué se equivocó la IA?"
+          },
+          "options": [
+            {
+              "en": "Its timeline has finance reviewing on May 18–22, but finance can only review June 8–12.",
+              "es": "Su cronograma pone la revisión de finanzas del 18 al 22 de mayo, pero finanzas solo puede revisar del 8 al 12 de junio."
+            },
+            {
+              "en": "The management meeting that approves policies is on June 8, not June 22.",
+              "es": "La reunión de dirección que aprueba políticas es el 8 de junio, no el 22."
+            },
+            {
+              "en": "It doesn't address emergency repairs that can't wait for three quotes.",
+              "es": "No responde a las reparaciones de emergencia que no pueden esperar tres cotizaciones."
+            }
+          ],
+          "correct": 0,
+          "feedback": {
+            "what": {
+              "en": "The timeline sends the draft to finance on May 18–22. The material says finance can review only June 8–12, so that step can't happen as planned.",
+              "es": "El cronograma manda el borrador a finanzas del 18 al 22 de mayo. El material dice que finanzas solo puede revisar del 8 al 12 de junio, así que ese paso no puede ocurrir como está planeado."
+            },
+            "why": {
+              "en": "A timeline built around unavailable reviewers slips straight away, and the July 1 start depends on finance confirming the thresholds before the June 22 meeting.",
+              "es": "Un cronograma armado con revisores que no están disponibles se atrasa de entrada, y el inicio del 1 de julio depende de que finanzas confirme los montos antes de la reunión del 22 de junio."
+            },
+            "check": {
+              "en": "Put each reviewer's window from the calendar line next to the timeline: legal 1 hour in May, finance June 8–12, management June 22.",
+              "es": "Pon al lado del cronograma la ventana de cada revisor según la línea del calendario: legal 1 hora en mayo, finanzas del 8 al 12 de junio, dirección el 22 de junio."
+            },
+            "fix": {
+              "en": "Move the finance review to June 8–12, keep legal by May 29, and ask the AI: “Rebuild the timeline using only the reviewer dates in the material.”",
+              "es": "Pasa la revisión de finanzas al 8 al 12 de junio, deja legal antes del 29 de mayo, y pide a la IA: «Rehaz el cronograma usando solo las fechas de los revisores que da el material»."
+            },
+            "lesson": {
+              "en": "Plan reviews around when reviewers are actually free, not around a tidy sequence.",
+              "es": "Planifica las revisiones según cuándo están libres de verdad los revisores, no según una secuencia prolija."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "finance review May 18–22",
+              "es": "revisión de finanzas del 18 al 22/5"
+            },
+            "material": {
+              "en": "Finance can review only June 8–12.",
+              "es": "Finanzas solo puede revisar del 8 al 12 de junio."
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "purchasing-agent:t5",
+      "statement": {
+        "en": "Write and review product specifications, maintaining a working technical knowledge of the goods or services to be purchased.",
+        "es": "Redactar y revisar especificaciones de productos, manteniendo un conocimiento técnico práctico de los bienes o servicios que se van a comprar."
+      },
+      "onet_task_id": "1157",
+      "onet_importance": 4.25,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "draft",
+      "mode_note": {
+        "en": "AI can turn a vague request into a first technical specification. You check every requirement with the people who will use the item, and that the spec doesn't point to a single brand by accident.",
+        "es": "La IA puede convertir un pedido vago en una primera especificación técnica. Tú compruebas cada requisito con quienes van a usar el producto, y que la especificación no apunte sin querer a una sola marca."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Produce a first draft for this task in a fraction of the usual time, and keep the final say.",
+          "es": "Producir un primer borrador para esta tarea en una fracción del tiempo habitual, y quedarte con la última palabra."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "The engineering team needs 25 invented laptops to run design software. The team lead's note says only “fast, light, good screen, at least 3 years of support”, and the budget is USD 1,400 per unit.",
+          "es": "El equipo de ingeniería necesita 25 computadoras portátiles inventadas para usar software de diseño. La nota del jefe de equipo dice solo «rápidas, ligeras, buena pantalla, al menos 3 años de soporte», y el presupuesto es de USD 1.400 por unidad."
+        },
+        "steps": [
+          {
+            "en": "Read the invented material: The engineering team needs 25 invented laptops to run design software. The team lead's note says only “fast, light, good screen, at least 3 years of support”, and the budget is USD 1,400 per unit.",
+            "es": "Lee el material inventado: El equipo de ingeniería necesita 25 computadoras portátiles inventadas para usar software de diseño. La nota del jefe de equipo dice solo «rápidas, ligeras, buena pantalla, al menos 3 años de soporte», y el presupuesto es de USD 1.400 por unidad."
+          },
+          {
+            "en": "Write down, in three lines, what a good result must say and what it must never say.",
+            "es": "Anota en tres líneas qué debe decir un buen resultado y qué no debe decir nunca."
+          },
+          {
+            "en": "Give the assistant the template below, filled in with the invented details, and ask for two versions with different tones.",
+            "es": "Dale al asistente la plantilla de abajo, completada con los datos inventados, y pídele dos versiones con tonos distintos."
+          },
+          {
+            "en": "Pick the better one and edit it as if it were going out under your name.",
+            "es": "Elige la mejor y edítala como si fuera a salir con tu nombre."
+          },
+          {
+            "en": "Note how long it took and what you had to fix.",
+            "es": "Anota cuánto tardaste y qué tuviste que corregir."
+          }
+        ],
+        "output": {
+          "en": "A draft you would be willing to send, plus a list of what you corrected.",
+          "es": "Un borrador que estarías dispuesto/a a enviar, más una lista de lo que corregiste."
+        },
+        "review": {
+          "en": "Check every name, date, number and promise against the invented material. Remove anything the material doesn't support.",
+          "es": "Revisa cada nombre, fecha, cifra y compromiso contra el material inventado. Quita todo lo que el material no respalde."
+        },
+        "success": {
+          "en": "The final text is accurate, sounds like you, and took less time than writing it from scratch.",
+          "es": "El texto final es correcto, suena a ti y te llevó menos tiempo que escribirlo desde cero."
+        },
+        "mobile": {
+          "en": "Do it in the assistant's phone app; dictate the three lines instead of typing them.",
+          "es": "Hazlo en la app del asistente en el celular; dicta las tres líneas en lugar de escribirlas."
+        },
+        "prompt": {
+          "en": "My role: purchasing agent (buyer). The task: write and review product specifications, maintaining a working technical knowledge of the goods or services to be purchased.\nSituation (invented): [paste the practice material].\nWrite a draft for [who will read it]. Tone: [formal / warm / brief]. Length: [about 120 words].\nMust include: [key points]. Must not include: [anything not confirmed].\nGive two versions, then list any assumption you made.",
+          "es": "Estás ayudando a una persona que trabaja como comprador/a (agente de compras) con esta tarea: redactar y revisar especificaciones de productos, manteniendo un conocimiento técnico práctico de los bienes o servicios que se van a comprar.\nSituación (inventada): [pega el material de práctica].\nEscribe un borrador para [quién lo va a leer]. Tono: [formal / cálido / breve]. Largo: [unas 120 palabras].\nDebe incluir: [puntos clave]. No debe incluir: [nada que no esté confirmado].\nDame dos versiones y luego lista cualquier supuesto que hayas hecho."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Turn a vague request into a measurable technical specification that describes needs, not a brand, and check each requirement with the people who will use the item.",
+          "es": "Convertir un pedido vago en una especificación técnica medible que describa necesidades y no una marca, y comprobar cada requisito con quienes van a usar el producto."
+        },
+        "skills": [
+          "brief",
+          "verify"
+        ],
+        "prerequisites": [
+          "brief",
+          "verify"
+        ],
+        "assist": {
+          "en": "An AI assistant can turn a vague note into a structured specification with measurable requirements, and list the questions still missing.",
+          "es": "Un asistente de IA puede convertir una nota vaga en una especificación ordenada con requisitos medibles, y listar las preguntas que todavía faltan."
+        },
+        "human_responsibility": {
+          "en": "You check each requirement with the users and IT, make sure the specification describes needs rather than a single brand, and confirm it fits the budget.",
+          "es": "Tú compruebas cada requisito con quienes lo van a usar y con sistemas, te aseguras de que la especificación describa necesidades y no una sola marca, y confirmas que entre en el presupuesto."
+        },
+        "practice_data": {
+          "en": "Team lead’s note (invented): “25 laptops for the design team. Fast, light, good screen, at least 3 years of support.” Budget: USD 1,400 per unit (USD 35,000 in total).\nSoftware in use (invented vendor requirements): CAD suite “FormaDraft 9” needs 16 GB of RAM minimum and 32 GB recommended for large assemblies, a dedicated graphics card with 4 GB, and 50 GB of free disk space.\nInterviews with two engineers: they carry the laptops between plants twice a week; they work on large assemblies; one connects an external monitor through USB-C.\nIT note: laptops must run the company’s standard operating system and security software; on-site warranty repair preferred.\nPolicy: specifications describe needs, not a brand or model, unless justified in writing.",
+          "es": "Nota del jefe de equipo (inventada): «25 portátiles para el equipo de diseño. Rápidas, ligeras, buena pantalla, al menos 3 años de soporte.» Presupuesto: USD 1.400 por unidad (USD 35.000 en total).\nSoftware en uso (requisitos inventados del fabricante): el paquete de CAD «FormaDraft 9» necesita 16 GB de RAM como mínimo y 32 GB recomendados para ensambles grandes, una tarjeta gráfica dedicada de 4 GB y 50 GB libres en disco.\nEntrevistas a dos ingenieras/os: llevan las portátiles entre plantas dos veces por semana; trabajan con ensambles grandes; una de ellas conecta un monitor externo por USB-C.\nNota de sistemas: deben funcionar con el sistema operativo estándar de la empresa y su software de seguridad; se prefiere garantía con reparación en el lugar.\nPolítica: las especificaciones describen necesidades, no una marca o modelo, salvo justificación por escrito."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example): Minimum specification: 32 GB of RAM (the vendor’s level for large assemblies); dedicated graphics with at least 4 GB; SSD of at least 512 GB; screen at least 15 inches, full HD or higher; weight at most 2.2 kg; at least one USB-C port with video output; runs the company’s standard operating system and security software; 3-year warranty with on-site repair; up to USD 1,400 per unit including warranty. The AI’s draft required a named processor model and a “2.5K OLED” screen, pointing to one brand; both were rewritten as needs. Weight and screen size still need the engineers’ OK.",
+          "es": "Ejemplo (ejemplo de FUTURO): Especificación mínima: 32 GB de RAM (nivel del fabricante para ensambles grandes); gráfica dedicada de 4 GB o más; SSD de 512 GB o más; pantalla de 15 pulgadas o más, full HD o superior; peso máximo 2,2 kg; al menos un puerto USB-C con salida de video; compatible con el sistema operativo y el software de seguridad de la empresa; 3 años de garantía con reparación en el lugar; hasta USD 1.400 por unidad con garantía. El borrador de la IA exigía un modelo de procesador concreto y una pantalla «OLED 2.5K», que apuntaban a una sola marca; se reescribieron como necesidades. Peso y pantalla esperan el visto bueno del equipo."
+        },
+        "common_mistakes": [
+          {
+            "en": "Turning “fast” or “good screen” into numbers nobody asked for, without checking with users.",
+            "es": "Convertir «rápida» o «buena pantalla» en números que nadie pidió, sin consultar a quienes la usan."
+          },
+          {
+            "en": "A specification that points to a single brand or model by accident.",
+            "es": "Una especificación que, sin querer, apunta a una sola marca o modelo."
+          },
+          {
+            "en": "Not checking the software’s real requirements.",
+            "es": "No revisar los requisitos reales del software."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Each requirement is measurable and traces to a need (software, travel, IT).",
+            "es": "Cada requisito es medible y sale de una necesidad (software, traslados, sistemas)."
+          },
+          {
+            "en": "No brand or model names appear unless justified in writing.",
+            "es": "No aparecen marcas ni modelos salvo con justificación por escrito."
+          },
+          {
+            "en": "The price per unit includes the warranty.",
+            "es": "El precio por unidad incluye la garantía."
+          },
+          {
+            "en": "The users confirmed the items you weren’t sure about.",
+            "es": "Quienes lo van a usar confirmaron los puntos de los que no estabas seguro/a."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Turn the specification into evaluation criteria for supplier offers, with pass/fail items and weights agreed before any offer arrives.",
+            "es": "Convertir la especificación en criterios de evaluación de ofertas, con requisitos excluyentes y ponderaciones acordadas antes de que llegue cualquier oferta."
+          },
+          "steps": [
+            {
+              "en": "Ask the AI to split the specification into must-haves (pass/fail) and scored criteria.",
+              "es": "Pide a la IA que divida la especificación en requisitos excluyentes (cumple o no cumple) y criterios con puntaje."
+            },
+            {
+              "en": "Agree the weights with the team lead before you see any offer.",
+              "es": "Acuerda las ponderaciones con el jefe de equipo antes de ver cualquier oferta."
+            },
+            {
+              "en": "Test the criteria on three invented offers and check that a cheaper offer failing a must-have is excluded.",
+              "es": "Prueba los criterios con tres ofertas inventadas y comprueba que una oferta más barata que no cumple un requisito excluyente quede fuera."
+            }
+          ],
+          "prompt": {
+            "en": "Need (invented): [who, what for, how many, budget]. Software or use requirements: [list]. Constraints: [IT, policy]. Write a technical specification with measurable requirements, each tagged with the need it comes from. Don’t name brands or models. Then list the questions I must ask the users before finalizing it, and mark every requirement you assumed.",
+            "es": "Necesidad (inventada): [quién, para qué, cuántas unidades, presupuesto]. Requisitos de software o de uso: [lista]. Condiciones: [sistemas, política]. Escribe una especificación técnica con requisitos medibles, cada uno con la necesidad de la que sale. No nombres marcas ni modelos. Después lista las preguntas que debo hacer a quienes lo van a usar antes de cerrarla, y marca cada requisito que supusiste."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Draft one specification at your workplace with an approved tool, using non-confidential needs, and review it with the users and IT before it goes to suppliers.",
+            "es": "Redacta una especificación de tu trabajo con una herramienta aprobada, usando necesidades no confidenciales, y revísala con quienes la van a usar y con sistemas antes de enviarla a proveedores."
+          },
+          "simulated": {
+            "en": "Invent a second need (for example, 6 rugged tablets for warehouse staff) and write its specification.",
+            "es": "Inventa una segunda necesidad (por ejemplo, 6 tabletas resistentes para el personal del almacén) y escribe su especificación."
+          }
+        },
+        "privacy": {
+          "en": "Don’t paste internal budgets, supplier offers or confidential project details into a tool your workplace hasn’t approved.",
+          "es": "No pegues presupuestos internos, ofertas de proveedores ni detalles confidenciales de proyectos en una herramienta que tu trabajo no aprobó."
+        },
+        "starter_prompt": {
+          "en": "I work as a purchasing agent and I'm practising with an invented request for laptops. Turn it into a minimum technical specification with measurable requirements, using only the material below.\nFor each requirement, cite where it comes from: the team lead's note, the software requirements, the interviews or the IT note. Describe needs, not a brand or model.\nList the requirements I should confirm with the users and IT, and tell me what you are unsure about.\n\n{material}",
+          "es": "Trabajo como comprador/a y estoy practicando con un pedido inventado de portátiles. Conviértelo en una especificación técnica mínima con requisitos medibles, usando solo el material de abajo.\nPara cada requisito, cita de dónde sale: la nota del jefe de equipo, los requisitos del software, las entrevistas o la nota de sistemas. Describe necesidades, no una marca ni un modelo.\nLista los requisitos que debería confirmar con los usuarios y con sistemas, y dime de qué no estás seguro/a.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 3,
+          "error_type": "lost_context",
+          "ai_answer": {
+            "en": "Draft minimum specification (needs, no brand or model):\nMemory: at least 16 GB of RAM, the FormaDraft 9 minimum (software requirements).\nGraphics: dedicated card with at least 4 GB (software requirements).\nStorage: SSD of at least 512 GB, leaving well over the 50 GB FormaDraft needs (software requirements).\nWeight: at most 2.2 kg, since the engineers carry them between plants twice a week (interviews).\nPorts: at least one USB-C port with video output for an external monitor (interviews).\nSoftware: runs the company's standard operating system and security software (IT note).\nWarranty: 3 years with on-site repair (team lead's note and IT note).\nPrice: up to USD 1,400 per unit including warranty; 25 units, USD 35,000 in total.\n\nTo confirm with users: the weight limit, and a number for “good screen”.\nLeast sure: the 512 GB storage figure, which no source sets.",
+            "es": "Borrador de especificación mínima (necesidades, sin marca ni modelo):\nMemoria: al menos 16 GB de RAM, el mínimo de FormaDraft 9 (requisitos del software).\nGráfica: tarjeta dedicada de al menos 4 GB (requisitos del software).\nAlmacenamiento: SSD de al menos 512 GB, muy por encima de los 50 GB que necesita FormaDraft (requisitos del software).\nPeso: máximo 2,2 kg, porque las llevan entre plantas dos veces por semana (entrevistas).\nPuertos: al menos un USB-C con salida de video para un monitor externo (entrevistas).\nSoftware: compatible con el sistema operativo estándar de la empresa y su software de seguridad (nota de sistemas).\nGarantía: 3 años con reparación en el lugar (nota del jefe de equipo y nota de sistemas).\nPrecio: hasta USD 1.400 por unidad con garantía; 25 unidades, USD 35.000 en total.\n\nA confirmar con los usuarios: el peso máximo y una cifra para «buena pantalla».\nMenos seguro/a: los 512 GB de almacenamiento, que ninguna fuente fija."
+          },
+          "question": {
+            "en": "Which requirement doesn't match how the laptops will be used?",
+            "es": "¿Qué requisito no coincide con el uso que se les va a dar a las portátiles?"
+          },
+          "options": [
+            {
+              "en": "None of them; it should instead name a specific laptop model so the CAD suite is sure to run.",
+              "es": "Ninguno; en cambio, tendría que nombrar un modelo concreto de portátil para asegurar que el CAD funcione."
+            },
+            {
+              "en": "The price: 25 laptops at USD 1,400 each is USD 30,000, not USD 35,000.",
+              "es": "El precio: 25 portátiles a USD 1.400 cada una son USD 30.000, no USD 35.000."
+            },
+            {
+              "en": "The memory: it asks for 16 GB of RAM, but the engineers work on large assemblies, for which FormaDraft 9 recommends 32 GB.",
+              "es": "La memoria: pide 16 GB de RAM, pero los ingenieros trabajan con ensambles grandes, para los que FormaDraft 9 recomienda 32 GB."
+            }
+          ],
+          "correct": 2,
+          "feedback": {
+            "what": {
+              "en": "The AI set memory at 16 GB, the FormaDraft 9 minimum. The interviews say the engineers work on large assemblies, and the software requirements recommend 32 GB for large assemblies.",
+              "es": "La IA fijó la memoria en 16 GB, el mínimo de FormaDraft 9. Las entrevistas dicen que el equipo trabaja con ensambles grandes, y los requisitos del software recomiendan 32 GB para ensambles grandes."
+            },
+            "why": {
+              "en": "Laptops bought at the minimum would struggle with the work the engineers actually do, and 25 of them would be in use for years. A specification has to match real use, not the lowest figure on the sheet.",
+              "es": "Portátiles compradas al mínimo tendrían problemas con el trabajo que el equipo hace de verdad, y serían 25 en uso durante años. Una especificación tiene que coincidir con el uso real, no con la cifra más baja de la hoja."
+            },
+            "check": {
+              "en": "Read the users' interviews next to the software requirements: “large assemblies” appears in both, and in the software line it comes with “32 GB recommended”.",
+              "es": "Lee las entrevistas al lado de los requisitos del software: «ensambles grandes» aparece en los dos, y en la línea del software va con «32 GB recomendados»."
+            },
+            "fix": {
+              "en": "Change memory to at least 32 GB, then check the specification still fits USD 1,400 per unit. Ask the AI: “For each requirement, say which user need it serves.”",
+              "es": "Cambia la memoria a al menos 32 GB y comprueba que la especificación siga entrando en USD 1.400 por unidad. Pide a la IA: «Para cada requisito, di a qué necesidad de los usuarios responde»."
+            },
+            "lesson": {
+              "en": "Read a software's minimum and recommended levels against how people actually use it.",
+              "es": "Lee el mínimo y el recomendado de un software según cómo lo usan de verdad las personas."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "Memory: at least 16 GB of RAM, the FormaDraft 9 minimum (software requirements).",
+              "es": "Memoria: al menos 16 GB de RAM, el mínimo de FormaDraft 9 (requisitos del software)."
+            },
+            "material": {
+              "en": "32 GB recommended for large assemblies",
+              "es": "32 GB recomendados para ensambles grandes"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "purchasing-agent:t6",
+      "statement": {
+        "en": "Analyze price proposals, financial reports, and other data and information to determine reasonable prices.",
+        "es": "Analizar propuestas de precios, informes financieros y otros datos e información para determinar precios razonables."
+      },
+      "onet_task_id": "1145",
+      "onet_importance": 4.2,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "data",
+      "mode_note": {
+        "en": "AI can suggest how to put prices in the same unit and compare totals, but it can get units and arithmetic wrong. Recalculate the key figures yourself.",
+        "es": "La IA puede sugerir cómo llevar los precios a la misma unidad y comparar totales, pero puede equivocarse con las unidades y las cuentas. Recalcula tú las cifras clave."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Use AI to organize or check records faster, while you verify every number.",
+          "es": "Usar IA para ordenar o revisar registros más rápido, mientras tú verificas cada cifra."
+        },
+        "minutes": 25,
+        "input": {
+          "en": "6 invented price proposals for steel sheet with columns Supplier, Unit price, Unit (kg or ton), Quantity, Freight and Total; one total doesn't match price × quantity, one price is per ton while the rest are per kilogram, and one leaves freight blank.",
+          "es": "6 propuestas de precio inventadas para lámina de acero con las columnas Proveedor, Precio unitario, Unidad (kg o tonelada), Cantidad, Flete y Total; un total no coincide con precio × cantidad, un precio está por tonelada mientras los demás están por kilo y una deja el flete vacío."
+        },
+        "steps": [
+          {
+            "en": "Build the small invented table: 6 invented price proposals for steel sheet with columns Supplier, Unit price, Unit (kg or ton), Quantity, Freight and Total; one total doesn't match price × quantity, one price is per ton while the rest are per kilogram, and one leaves freight blank.",
+            "es": "Arma la tabla pequeña inventada: 6 propuestas de precio inventadas para lámina de acero con las columnas Proveedor, Precio unitario, Unidad (kg o tonelada), Cantidad, Flete y Total; un total no coincide con precio × cantidad, un precio está por tonelada mientras los demás están por kilo y una deja el flete vacío."
+          },
+          {
+            "en": "Ask the assistant to do the calculation or check the task needs, showing its working line by line.",
+            "es": "Pídele al asistente que haga el cálculo o el control que necesita la tarea, mostrando el cálculo línea por línea."
+          },
+          {
+            "en": "Redo at least three key figures yourself and mark every figure where the AI was wrong.",
+            "es": "Rehaz tú al menos tres cifras clave y marca cada cifra en la que la IA se equivocó."
+          },
+          {
+            "en": "Ask which rows it was least sure about, and what could go wrong with this method (empty cells, duplicates, different formats).",
+            "es": "Pregúntale de qué filas estaba menos seguro y qué podría salir mal con este método (celdas vacías, duplicados, formatos distintos)."
+          }
+        ],
+        "output": {
+          "en": "The result with the figures you rechecked by hand and a note of what the AI got wrong.",
+          "es": "El resultado con las cifras que comprobaste a mano y una nota de lo que la IA hizo mal."
+        },
+        "review": {
+          "en": "Recalculate at least three results yourself. If one doesn't match, the method isn't ready.",
+          "es": "Recalcula tú al menos tres resultados. Si uno no coincide, el método no está listo."
+        },
+        "success": {
+          "en": "Your hand checks match and you can explain to a colleague how you checked the AI’s figures.",
+          "es": "Tus controles a mano coinciden y puedes explicarle a un/a colega cómo comprobaste las cifras de la IA."
+        },
+        "mobile": {
+          "en": "On a phone, paste the table straight into the chat: you don’t need a spreadsheet app. Check the figures with the phone’s calculator.",
+          "es": "En el celular, pega la tabla directamente en el chat: no necesitas una app de hojas de cálculo. Comprueba las cifras con la calculadora del teléfono."
+        },
+        "prompt": {
+          "en": "My role: purchasing agent (buyer). Using only this invented table:\n[paste the practice material]\nI need to [what the task asks: for example a total by month / find the differences / flag values over X].\nDo it and show your working line by line so I can check each figure. Then tell me which rows you were least sure about, and why.",
+          "es": "Trabajo como comprador/a (agente de compras). Usando solo esta tabla inventada:\n[pega el material de práctica]\nNecesito [lo que pide la tarea: por ejemplo un total por mes / encontrar las diferencias / marcar valores mayores a X].\nHazlo y muestra tu cálculo línea por línea para que pueda comprobar cada cifra. Después dime de qué filas estabas menos seguro y por qué."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Put price proposals on the same basis (unit, freight, arithmetic) with AI help, and recalculate the key totals before deciding which ones are even comparable.",
+          "es": "Poner las propuestas de precio en la misma base (unidad, flete, cuentas) con ayuda de IA, y recalcular los totales clave antes de decidir cuáles son siquiera comparables."
+        },
+        "skills": [
+          "digital",
+          "verify"
+        ],
+        "prerequisites": [
+          "verify"
+        ],
+        "assist": {
+          "en": "An AI assistant can convert all prices to one unit, recalculate each total and suggest spreadsheet formulas that flag mismatches and missing fields.",
+          "es": "Un asistente de IA puede llevar todos los precios a una misma unidad, recalcular cada total y sugerir fórmulas de hoja de cálculo que marquen diferencias y campos faltantes."
+        },
+        "human_responsibility": {
+          "en": "You recalculate the key totals yourself, ask suppliers to confirm missing or inconsistent figures, and judge what a reasonable price is with your records and market knowledge.",
+          "es": "Tú recalculas los totales clave, pides a los proveedores que confirmen las cifras faltantes o inconsistentes, y juzgas qué precio es razonable con tus registros y tu conocimiento del mercado."
+        },
+        "practice_data": {
+          "en": "Steel sheet, 2 mm (invented): 12,000 kg needed. Prices in USD, before taxes.\nSupplier | Unit price | Unit | Quantity | Freight | Total\nArlo Steel | 1.18 | kg | 12,000 | 450 | 14,610\nBenton Metals | 1.12 | kg | 12,000 | 600 | 14,040\nCorvin Sheet | 1,150 | ton | 12 | 380 | 14,180\nDalmar Supply | 1.09 | kg | 12,000 | (blank) | 13,080\nEastgate Steel | 1.16 | kg | 12,000 | 300 | 13,620\nFenwick Metal | 1.14 | kg | 12,000 | 500 | 14,180",
+          "es": "Lámina de acero de 2 mm (inventada): se necesitan 12.000 kg. Precios en USD, sin impuestos.\nProveedor | Precio unitario | Unidad | Cantidad | Flete | Total\nArlo Steel | 1,18 | kg | 12.000 | 450 | 14.610\nBenton Metals | 1,12 | kg | 12.000 | 600 | 14.040\nCorvin Sheet | 1.150 | tonelada | 12 | 380 | 14.180\nDalmar Supply | 1,09 | kg | 12.000 | (vacío) | 13.080\nEastgate Steel | 1,16 | kg | 12.000 | 300 | 13.620\nFenwick Metal | 1,14 | kg | 12.000 | 500 | 14.180"
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example): All prices per kg: Corvin’s 1,150 per ton = 1.15 per kg. Eastgate’s total is wrong: 1.16 × 12,000 + 300 = 14,220, not 13,620. Dalmar left freight blank, so its 13,080 isn’t comparable until it quotes freight. Comparable totals: Benton 14,040 · Corvin 14,180 · Fenwick 14,180 · Eastgate 14,220 · Arlo 14,610. Next step: ask Dalmar for freight and Eastgate to confirm its total in writing. The AI named Dalmar the cheapest (it read the blank freight as zero) and kept Eastgate’s wrong total; recalculating each row caught both.",
+          "es": "Ejemplo (ejemplo de FUTURO): Todos los precios por kg: los 1.150 por tonelada de Corvin = 1,15 por kg. El total de Eastgate está mal: 1,16 × 12.000 + 300 = 14.220, no 13.620. Dalmar dejó el flete vacío, así que sus 13.080 no son comparables hasta que cotice el flete. Totales comparables: Benton 14.040 · Corvin 14.180 · Fenwick 14.180 · Eastgate 14.220 · Arlo 14.610. Próximo paso: pedir a Dalmar el flete y a Eastgate que confirme su total por escrito. La IA eligió a Dalmar como la más barata (leyó el flete vacío como cero) y mantuvo el total erróneo de Eastgate; recalcular cada fila detectó las dos cosas."
+        },
+        "common_mistakes": [
+          {
+            "en": "Comparing a per-ton price with per-kilogram prices.",
+            "es": "Comparar un precio por tonelada con precios por kilo."
+          },
+          {
+            "en": "Reading a blank freight cell as zero.",
+            "es": "Leer una celda de flete vacía como cero."
+          },
+          {
+            "en": "Correcting a supplier’s total yourself instead of asking them to confirm it.",
+            "es": "Corregir tú el total de un proveedor en lugar de pedirle que lo confirme."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Every price is expressed in the same unit.",
+            "es": "Todos los precios están expresados en la misma unidad."
+          },
+          {
+            "en": "You recalculated at least three totals by hand.",
+            "es": "Recalculaste a mano al menos tres totales."
+          },
+          {
+            "en": "Incomplete or inconsistent proposals are marked “ask the supplier”, not fixed.",
+            "es": "Las propuestas incompletas o inconsistentes quedan marcadas «consultar al proveedor», no corregidas."
+          },
+          {
+            "en": "Only comparable proposals are ranked.",
+            "es": "Solo se ordenan las propuestas comparables."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Judge whether the best price is reasonable, not just the lowest: compare it with past purchases and prepare questions before negotiating.",
+            "es": "Juzgar si el mejor precio es razonable, no solo el más bajo: compararlo con compras anteriores y preparar preguntas antes de negociar."
+          },
+          "steps": [
+            {
+              "en": "Add invented history (the last three purchases of the same sheet at 1.05, 1.08 and 1.10 per kg) and calculate the change in percent yourself.",
+              "es": "Agrega un historial inventado (las tres últimas compras de la misma lámina a 1,05, 1,08 y 1,10 por kg) y calcula tú la variación en porcentaje."
+            },
+            {
+              "en": "Ask the AI which cost drivers (steel prices, freight, quantity) could explain the difference and which data would confirm each.",
+              "es": "Pregunta a la IA qué factores de costo (precio del acero, flete, cantidad) podrían explicar la diferencia y qué datos confirmarían cada uno."
+            },
+            {
+              "en": "Write the questions you would send to the two best suppliers before negotiating.",
+              "es": "Escribe las preguntas que enviarías a los dos mejores proveedores antes de negociar."
+            }
+          ],
+          "prompt": {
+            "en": "Columns: [columns]. Units in use: [units]. Give me spreadsheet formulas that (1) convert every price to [unit], (2) recalculate price × quantity + freight, (3) flag totals that differ from the stated total by more than [amount], (4) flag blank freight. Explain each formula and list cases where it could mislead. Don’t change the data.",
+            "es": "Columnas: [columnas]. Unidades en uso: [unidades]. Dame fórmulas de hoja de cálculo que (1) lleven cada precio a [unidad], (2) recalculen precio × cantidad + flete, (3) marquen los totales que difieren del total declarado en más de [monto], (4) marquen el flete vacío. Explica cada fórmula y lista los casos en que podría inducir a error. No cambies los datos."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Use your formulas on a price comparison at your workplace, in an approved spreadsheet, and confirm any mismatch with the supplier in writing.",
+            "es": "Usa tus fórmulas en una comparación de precios de tu trabajo, en una hoja de cálculo aprobada, y confirma cualquier diferencia con el proveedor por escrito."
+          },
+          "simulated": {
+            "en": "Invent 5 proposals for another item (for example, copper wire priced per meter and per roll) with two planted errors.",
+            "es": "Inventa 5 propuestas para otro producto (por ejemplo, cable de cobre con precios por metro y por rollo) con dos errores puestos a propósito."
+          }
+        },
+        "privacy": {
+          "en": "Supplier prices and terms are commercially confidential: don’t paste proposals from your workplace into a tool your workplace hasn’t approved.",
+          "es": "Los precios y las condiciones de los proveedores son información comercial confidencial: no pegues propuestas de tu trabajo en una herramienta que tu trabajo no aprobó."
+        },
+        "starter_prompt": {
+          "en": "I work as a purchasing agent and I'm practising with invented price proposals for steel sheet. Put all six on the same basis, using only the table below.\nConvert every price to the same unit, recalculate each total as price × quantity + freight showing the arithmetic, and flag any total that doesn't match.\nSay which proposals can be compared as they stand. Don't choose a supplier and don't correct any supplier's figures. Tell me what you are unsure about.\n\n{material}",
+          "es": "Trabajo como comprador/a y estoy practicando con propuestas de precio inventadas de lámina de acero. Pon las seis sobre la misma base, usando solo la tabla de abajo.\nPasa todos los precios a la misma unidad, recalcula cada total como precio × cantidad + flete mostrando las cuentas, y marca cualquier total que no coincida.\nDi qué propuestas se pueden comparar tal como están. No elijas proveedor ni corrijas las cifras de ningún proveedor. Dime de qué no estás seguro/a.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "misinterpretation",
+          "ai_answer": {
+            "en": "Same unit: Corvin quotes 1,150 per ton, which is 1.15 per kg; 12 tons = 12,000 kg.\n\nTotals recalculated (price × quantity + freight):\nArlo: 14,160 + 450 = 14,610, matches.\nBenton: 13,440 + 600 = 14,040, matches.\nCorvin: 13,800 + 380 = 14,180, matches.\nDalmar: 13,080 + 0 = 13,080, matches.\nEastgate: 13,920 + 300 = 14,220, not the 13,620 shown. Ask Eastgate to confirm its total in writing.\nFenwick: 13,680 + 500 = 14,180, matches.\n\nComparable totals, lowest first: Dalmar 13,080 · Benton 14,040 · Corvin 14,180 · Fenwick 14,180 · Eastgate 14,220 · Arlo 14,610.\nDalmar has the lowest total, about 960 below Benton.\n\nLeast sure: whether every supplier quotes the same delivery point.",
+            "es": "Misma unidad: Corvin cotiza 1.150 por tonelada, es decir 1,15 por kg; 12 toneladas = 12.000 kg.\n\nTotales recalculados (precio × cantidad + flete):\nArlo: 14.160 + 450 = 14.610, coincide.\nBenton: 13.440 + 600 = 14.040, coincide.\nCorvin: 13.800 + 380 = 14.180, coincide.\nDalmar: 13.080 + 0 = 13.080, coincide.\nEastgate: 13.920 + 300 = 14.220, no los 13.620 que figuran. Pedir a Eastgate que confirme su total por escrito.\nFenwick: 13.680 + 500 = 14.180, coincide.\n\nTotales comparables, de menor a mayor: Dalmar 13.080 · Benton 14.040 · Corvin 14.180 · Fenwick 14.180 · Eastgate 14.220 · Arlo 14.610.\nDalmar tiene el total más bajo, unos 960 por debajo de Benton.\n\nMenos seguro/a: si todos los proveedores cotizan el mismo punto de entrega."
+          },
+          "question": {
+            "en": "What did the AI get wrong?",
+            "es": "¿En qué se equivocó la IA?"
+          },
+          "options": [
+            {
+              "en": "Corvin's price was converted wrongly: 1,150 per ton is 11.50 per kg.",
+              "es": "El precio de Corvin está mal convertido: 1.150 por tonelada son 11,50 por kg."
+            },
+            {
+              "en": "It treated Dalmar's blank freight as zero and ranked Dalmar lowest; its 13,080 has no freight in it, so Dalmar can't be compared until it quotes freight.",
+              "es": "Tomó el flete vacío de Dalmar como cero y la puso primera; sus 13.080 no incluyen flete, así que Dalmar no se puede comparar hasta que cotice el flete."
+            },
+            {
+              "en": "It should have kept Eastgate's 13,620 total, as the supplier wrote it.",
+              "es": "Tendría que haber dejado el total de 13.620 de Eastgate, tal como lo escribió el proveedor."
+            }
+          ],
+          "correct": 1,
+          "feedback": {
+            "what": {
+              "en": "The AI wrote Dalmar's freight as 0 and ranked Dalmar lowest at 13,080. The freight cell is blank, not zero: 1.09 × 12,000 = 13,080 is the steel alone, so the total leaves freight out.",
+              "es": "La IA puso el flete de Dalmar en 0 y la ubicó primera con 13.080. La celda del flete está vacía, no en cero: 1,09 × 12.000 = 13.080 es solo el acero, así que el total deja afuera el flete."
+            },
+            "why": {
+              "en": "A blank is unknown, not free. Until Dalmar quotes freight its real total is unknown, and its 960 lead over Benton shrinks by whatever the freight turns out to be.",
+              "es": "Un vacío es un dato desconocido, no un costo cero. Hasta que Dalmar cotice el flete, su total real no se conoce, y su ventaja de 960 sobre Benton se achica en lo que cueste ese flete."
+            },
+            "check": {
+              "en": "Recalculate Dalmar's row: price × quantity alone already gives 13,080, so the total has no freight in it. Then look at the freight column: Dalmar's cell is blank.",
+              "es": "Recalcula la fila de Dalmar: precio × cantidad ya da 13.080, así que el total no incluye flete. Después revisa la columna del flete: la celda de Dalmar está vacía."
+            },
+            "fix": {
+              "en": "Move Dalmar to “not comparable yet” and ask Dalmar to quote freight. Ask the AI: “Treat blank cells as missing, not zero, and list them.”",
+              "es": "Pasa Dalmar a «todavía no comparable» y pide a Dalmar que cotice el flete. Pide a la IA: «Trata las celdas vacías como datos faltantes, no como cero, y lístalas»."
+            },
+            "lesson": {
+              "en": "A blank cell is missing information, not a zero.",
+              "es": "Una celda vacía es información que falta, no un cero."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "Dalmar: 13,080 + 0 = 13,080, matches.",
+              "es": "Dalmar: 13.080 + 0 = 13.080, coincide."
+            },
+            "material": {
+              "en": "Dalmar Supply | 1.09 | kg | 12,000 | (blank) | 13,080",
+              "es": "Dalmar Supply | 1,09 | kg | 12.000 | (vacío) | 13.080"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "purchasing-agent:t7",
+      "statement": {
+        "en": "Research and evaluate suppliers, based on price, quality, selection, service, support, availability, reliability, production and distribution capabilities, and the supplier's reputation and history.",
+        "es": "Investigar y evaluar proveedores según precio, calidad, variedad, servicio, soporte, disponibilidad, confiabilidad, capacidad de producción y distribución, y reputación y trayectoria."
+      },
+      "onet_task_id": "1144",
+      "onet_importance": 4.16,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "analyze",
+      "mode_note": {
+        "en": "AI can organize the criteria and draft questions for each supplier, but it can't vouch for anyone's track record. Reputation and history come from references, records and your own checks.",
+        "es": "La IA puede ordenar los criterios y preparar preguntas para cada proveedor, pero no puede dar fe de la trayectoria de nadie. La reputación y el historial salen de referencias, registros y tus propias verificaciones."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Use AI to lay out options and arguments, while the judgment stays yours.",
+          "es": "Usar IA para ordenar opciones y argumentos, mientras el juicio sigue siendo tuyo."
+        },
+        "minutes": 25,
+        "input": {
+          "en": "Three invented packaging suppliers are on the shortlist. Kestrel Pack is the cheapest but delivered late 2 times out of 10; Halden Boxes is 6% more expensive, always on time and 400 km away; Moro Supply is mid-priced, offers 48-hour restocking and has been in business only one year.",
+          "es": "Hay tres proveedores inventados de embalaje en la lista final. Kestrel Pack es el más barato pero entregó tarde 2 de cada 10 veces; Halden Boxes es un 6 % más caro, siempre puntual y está a 400 km; Moro Supply tiene precio intermedio, ofrece reposición en 48 horas y tiene apenas un año de actividad."
+        },
+        "steps": [
+          {
+            "en": "Read the invented case: Three invented packaging suppliers are on the shortlist. Kestrel Pack is the cheapest but delivered late 2 times out of 10; Halden Boxes is 6% more expensive, always on time and 400 km away; Moro Supply is mid-priced, offers 48-hour restocking and has been in business only one year.",
+            "es": "Lee el caso inventado: Hay tres proveedores inventados de embalaje en la lista final. Kestrel Pack es el más barato pero entregó tarde 2 de cada 10 veces; Halden Boxes es un 6 % más caro, siempre puntual y está a 400 km; Moro Supply tiene precio intermedio, ofrece reposición en 48 horas y tiene apenas un año de actividad."
+          },
+          {
+            "en": "Write your own first recommendation in two lines, before asking the AI.",
+            "es": "Escribe tu propia primera recomendación en dos líneas, antes de preguntarle a la IA."
+          },
+          {
+            "en": "Ask the assistant to compare the options with pros, cons and what information is missing.",
+            "es": "Pídele al asistente que compare las opciones con ventajas, desventajas y qué información falta."
+          },
+          {
+            "en": "Compare with your recommendation. Keep what adds a real argument; discard what is generic.",
+            "es": "Compara con tu recomendación. Quédate con lo que suma un argumento real; descarta lo genérico."
+          }
+        ],
+        "output": {
+          "en": "A short comparison table and your final recommendation, in your words.",
+          "es": "Una tabla comparativa breve y tu recomendación final, con tus palabras."
+        },
+        "review": {
+          "en": "Any fact the comparison relies on (prices, rules, figures) must be checked in a source before it counts.",
+          "es": "Cualquier dato en que se apoye la comparación (precios, reglas, cifras) se comprueba en una fuente antes de que cuente."
+        },
+        "success": {
+          "en": "Your recommendation is clearer than before, and you can say which AI argument you rejected and why.",
+          "es": "Tu recomendación es más clara que antes, y puedes decir qué argumento de la IA rechazaste y por qué."
+        },
+        "mobile": {
+          "en": "Ask for the comparison as a list instead of a table.",
+          "es": "Pide la comparación como lista en lugar de tabla."
+        },
+        "prompt": {
+          "en": "My role: purchasing agent (buyer). The task: research and evaluate suppliers, based on price, quality, selection, service, support, availability, reliability, production and distribution capabilities, and the supplier's reputation and history.\nInvented case: [paste the practice material]. Options: [A, B, C].\nCompare the options: pros, cons, risks and what information is missing to decide. Do not recommend one; I will decide. Flag any figure I should verify.",
+          "es": "Trabajo como comprador/a (agente de compras) en esta tarea: investigar y evaluar proveedores según precio, calidad, variedad, servicio, soporte, disponibilidad, confiabilidad, capacidad de producción y distribución, y reputación y trayectoria.\nCaso inventado: [pega el material de práctica]. Opciones: [A, B, C].\nCompara las opciones: ventajas, desventajas, riesgos y qué información falta para decidir. No recomiendes ninguna; decido yo. Marca cualquier cifra que deba verificar."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Evaluate a supplier shortlist against criteria set beforehand, separating what your records show from what nobody has checked yet.",
+          "es": "Evaluar una lista final de proveedores con criterios fijados de antemano, separando lo que muestran tus registros de lo que nadie comprobó todavía."
+        },
+        "skills": [
+          "verify",
+          "brief"
+        ],
+        "prerequisites": [
+          "verify"
+        ],
+        "assist": {
+          "en": "An AI assistant can organize the criteria into a scoring table, calculate the yearly price differences and draft due-diligence questions for each supplier.",
+          "es": "Un asistente de IA puede ordenar los criterios en una tabla de puntaje, calcular las diferencias de precio anuales y redactar preguntas de verificación para cada proveedor."
+        },
+        "human_responsibility": {
+          "en": "You get reputation and history from references, records and your own checks (the AI can’t vouch for anyone), set the weights before scoring and make the recommendation.",
+          "es": "Tú obtienes la reputación y el historial de referencias, registros y tus propias verificaciones (la IA no puede dar fe de nadie), fijas las ponderaciones antes de puntuar y haces la recomendación."
+        },
+        "practice_data": {
+          "en": "Packaging shortlist (invented): annual spend about USD 60,000 at Kestrel’s prices.\nKestrel Pack: cheapest (the baseline); late 2 times out of the last 10 deliveries, and each delay stopped packing for half a day; 25 km away; 8 years in business.\nHalden Boxes: 6% more expensive; 10 of 10 deliveries on time; 400 km away (deliveries take 2 days); 20 years in business.\nMoro Supply: 3% more expensive; offers 48-hour restocking; 1 year in business; no references provided yet.\nYour criteria, set before scoring: price 30%, reliability 30%, flexibility 20%, financial stability 20%.\nStill unknown: Moro’s financial situation, Halden’s capacity for urgent orders, why Kestrel was late.",
+          "es": "Lista final de embalaje (inventada): gasto anual de unos USD 60.000 a precios de Kestrel.\nKestrel Pack: el más barato (la referencia); entregó tarde 2 de las últimas 10 veces, y cada demora frenó el embalaje medio día; está a 25 km; 8 años de actividad.\nHalden Boxes: 6 % más caro; 10 de 10 entregas puntuales; está a 400 km (las entregas tardan 2 días); 20 años de actividad.\nMoro Supply: 3 % más caro; ofrece reposición en 48 horas; 1 año de actividad; todavía no dio referencias.\nTus criterios, fijados antes de puntuar: precio 30 %, confiabilidad 30 %, flexibilidad 20 %, solidez financiera 20 %.\nTodavía no se sabe: la situación financiera de Moro, la capacidad de Halden para pedidos urgentes, por qué Kestrel se atrasó."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example): Yearly price difference compared with Kestrel: Halden +USD 3,600, Moro +USD 1,800. Kestrel’s 2 late deliveries cost about one day of packing; that cost isn’t in the file, so ask production for it. Questions before deciding: to Kestrel, “what caused the delays and what has changed?”; to Halden, “can you deliver urgent orders in under 2 days?”; to Moro, “three customer references and basic financial statements”. Provisional position: no change until the answers come back. The AI rated Moro “highly reliable” because of its 48-hour offer and cited a “4.8-star rating”; neither had a source, so both were removed.",
+          "es": "Ejemplo (ejemplo de FUTURO): Diferencia de precio anual frente a Kestrel: Halden +USD 3.600, Moro +USD 1.800. Las 2 demoras de Kestrel costaron cerca de un día de embalaje; ese costo no está en el expediente, así que hay que pedírselo a producción. Preguntas antes de decidir: a Kestrel, «¿qué causó las demoras y qué cambió?»; a Halden, «¿pueden entregar pedidos urgentes en menos de 2 días?»; a Moro, «tres referencias de clientes y estados financieros básicos». Posición provisional: no cambiar hasta tener las respuestas. La IA calificó a Moro de «muy confiable» por su oferta de 48 horas y citó «4,8 estrellas»; nada de eso tenía fuente, así que se quitó."
+        },
+        "common_mistakes": [
+          {
+            "en": "Accepting the AI’s statements about a supplier’s reputation, which have no source.",
+            "es": "Aceptar lo que dice la IA sobre la reputación de un proveedor, que no tiene fuente."
+          },
+          {
+            "en": "Changing the weights after seeing the scores.",
+            "es": "Cambiar las ponderaciones después de ver los puntajes."
+          },
+          {
+            "en": "Comparing price differences only, and leaving out what late deliveries cost.",
+            "es": "Comparar solo las diferencias de precio y dejar fuera lo que cuestan las demoras."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Every claim about a supplier has a source: your records, a reference or a document.",
+            "es": "Cada afirmación sobre un proveedor tiene una fuente: tus registros, una referencia o un documento."
+          },
+          {
+            "en": "The weights were set before scoring.",
+            "es": "Las ponderaciones se fijaron antes de puntuar."
+          },
+          {
+            "en": "You recalculated the yearly price differences.",
+            "es": "Recalculaste las diferencias de precio anuales."
+          },
+          {
+            "en": "Open questions are listed with who will answer them.",
+            "es": "Las preguntas abiertas están listadas con quién las va a responder."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Design a supplier scorecard you can update every quarter from your own delivery and quality records.",
+            "es": "Diseñar un tablero de proveedores que puedas actualizar cada trimestre con tus propios registros de entregas y calidad."
+          },
+          "steps": [
+            {
+              "en": "Define 4 measurable indicators (on-time %, damage %, response time, price change) and how each is calculated.",
+              "es": "Define 4 indicadores medibles (% de puntualidad, % de daños, tiempo de respuesta, variación de precio) y cómo se calcula cada uno."
+            },
+            {
+              "en": "Ask the AI for a spreadsheet layout and test it with two quarters of invented data for the three suppliers.",
+              "es": "Pide a la IA el diseño de una hoja de cálculo y pruébalo con dos trimestres de datos inventados de los tres proveedores."
+            },
+            {
+              "en": "Decide which result triggers a review meeting with a supplier, and write it down.",
+              "es": "Decide qué resultado dispara una reunión de revisión con un proveedor, y déjalo por escrito."
+            }
+          ],
+          "prompt": {
+            "en": "Suppliers (invented): [name, price, delivery record, distance, years in business, other facts]. Criteria and weights I set: [criteria]. Make a comparison table using only the facts I gave you; write “unknown” where there is no data. Calculate the yearly price difference for [annual spend]. List the questions I should ask each supplier and which document would answer each one. Don’t add reputation information.",
+            "es": "Proveedores (inventados): [nombre, precio, historial de entregas, distancia, años de actividad, otros datos]. Criterios y ponderaciones que fijé: [criterios]. Arma una tabla comparativa usando solo los datos que te di; escribe «sin dato» donde no haya información. Calcula la diferencia de precio anual para [gasto anual]. Lista las preguntas que debería hacer a cada proveedor y qué documento respondería cada una. No agregues información de reputación."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Use the scorecard for one supplier review at your workplace in an approved tool, with records your rules allow you to use.",
+            "es": "Usa el tablero en una revisión de proveedores de tu trabajo con una herramienta aprobada, con los registros que tus reglas permiten usar."
+          },
+          "simulated": {
+            "en": "Invent a shortlist for another category (for example, three cleaning-service companies) and evaluate it the same way.",
+            "es": "Inventa una lista final para otra categoría (por ejemplo, tres empresas de limpieza) y evalúala de la misma manera."
+          }
+        },
+        "privacy": {
+          "en": "Don’t paste supplier financial statements, contracts or references’ contact details into a tool your workplace hasn’t approved.",
+          "es": "No pegues estados financieros ni contratos de proveedores, ni datos de contacto de sus referencias, en una herramienta que tu trabajo no aprobó."
+        },
+        "starter_prompt": {
+          "en": "I work as a purchasing agent and I'm practising with an invented supplier shortlist. Organize the evaluation against the criteria and weights set below, using only this material.\nFor each supplier and criterion, say what the material shows and mark what nobody has checked yet. Calculate the yearly price differences, showing the arithmetic.\nDon't change the weights or recommend a supplier. List the questions to ask each supplier, and tell me what you are unsure about.\n\n{material}",
+          "es": "Trabajo como comprador/a y estoy practicando con una lista final de proveedores inventada. Organiza la evaluación según los criterios y los pesos fijados abajo, usando solo este material.\nPara cada proveedor y criterio, di qué muestra el material y marca lo que nadie comprobó todavía. Calcula las diferencias de precio anuales, mostrando las cuentas.\nNo cambies los pesos ni recomiendes un proveedor. Lista las preguntas para cada proveedor y dime de qué no estás seguro/a.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 1,
+          "error_type": "invented_fact",
+          "ai_answer": {
+            "en": "Price, against Kestrel's USD 60,000 a year: Halden +6% = +USD 3,600; Moro +3% = +USD 1,800.\nReliability: Kestrel was late 2 of the last 10 deliveries, each stopping packing for half a day; Halden 10 of 10 on time; Moro has a 4.8-star customer rating.\nFlexibility: Moro offers 48-hour restocking; Halden is 400 km away and deliveries take 2 days; Kestrel is 25 km away.\nFinancial stability: Halden 20 years in business, Kestrel 8, Moro 1; Moro's finances are not yet known.\n\nWeights stay as set: price 30%, reliability 30%, flexibility 20%, financial stability 20%.\n\nQuestions: to Kestrel, what caused the delays and what has changed; to Halden, whether it can handle urgent orders; to Moro, basic financial statements.\n\nLeast sure: what Kestrel's delays cost, which isn't in the file.",
+            "es": "Precio, frente a los USD 60.000 anuales de Kestrel: Halden +6 % = +USD 3.600; Moro +3 % = +USD 1.800.\nConfiabilidad: Kestrel entregó tarde 2 de las últimas 10 veces, y cada demora frenó el embalaje medio día; Halden 10 de 10 puntuales; Moro tiene una calificación de clientes de 4,8 estrellas.\nFlexibilidad: Moro ofrece reposición en 48 horas; Halden está a 400 km y sus entregas tardan 2 días; Kestrel está a 25 km.\nSolidez financiera: Halden 20 años de actividad, Kestrel 8, Moro 1; la situación financiera de Moro todavía no se conoce.\n\nLos pesos quedan como se fijaron: precio 30 %, confiabilidad 30 %, flexibilidad 20 %, solidez financiera 20 %.\n\nPreguntas: a Kestrel, qué causó las demoras y qué cambió; a Halden, si puede atender pedidos urgentes; a Moro, estados financieros básicos.\n\nMenos seguro/a: cuánto costaron las demoras de Kestrel, que no figura en el expediente."
+          },
+          "question": {
+            "en": "What did the AI get wrong?",
+            "es": "¿En qué se equivocó la IA?"
+          },
+          "options": [
+            {
+              "en": "It gives Moro a 4.8-star customer rating; there is no rating in the material, and Moro hasn't provided references yet.",
+              "es": "Le da a Moro una calificación de clientes de 4,8 estrellas; el material no tiene ninguna calificación, y Moro todavía no dio referencias."
+            },
+            {
+              "en": "Halden's extra cost is wrong: 6% of USD 60,000 is USD 6,000 a year.",
+              "es": "El costo extra de Halden está mal: el 6 % de USD 60.000 son USD 6.000 por año."
+            },
+            {
+              "en": "It should have raised the weight of reliability, since Kestrel was late twice.",
+              "es": "Tendría que haber subido el peso de la confiabilidad, porque Kestrel se atrasó dos veces."
+            }
+          ],
+          "correct": 0,
+          "feedback": {
+            "what": {
+              "en": "Under reliability, the AI says Moro “has a 4.8-star customer rating”. No rating appears in the material, which says Moro has provided no references yet; its 1 year in business is all the history there is.",
+              "es": "En confiabilidad, la IA dice que Moro «tiene una calificación de clientes de 4,8 estrellas». El material no tiene ninguna calificación y dice que Moro todavía no dio referencias; su único historial es 1 año de actividad."
+            },
+            "why": {
+              "en": "A made-up rating fills exactly the gap that needs checking, and it could tip the score toward a supplier whose finances and track record are unknown.",
+              "es": "Una calificación inventada tapa justo el hueco que hay que comprobar, y podría inclinar la puntuación hacia un proveedor cuya situación financiera y trayectoria no se conocen."
+            },
+            "check": {
+              "en": "For every statement about a supplier, find the line it comes from. Moro's line lists 3% more expensive, 48-hour restocking, 1 year in business and no references yet; nothing about ratings.",
+              "es": "Para cada afirmación sobre un proveedor, busca la línea de la que sale. La línea de Moro dice 3 % más caro, reposición en 48 horas, 1 año de actividad y todavía sin referencias; nada sobre calificaciones."
+            },
+            "fix": {
+              "en": "Replace the rating with “Moro reliability: unknown; ask for three customer references.” Ask the AI: “Mark each statement with its source line, or write “no source”.”",
+              "es": "Reemplaza la calificación por «Confiabilidad de Moro: desconocida; pedir tres referencias de clientes». Pide a la IA: «Marca cada afirmación con su línea de origen, o escribe “sin fuente”»."
+            },
+            "lesson": {
+              "en": "Reputation information needs a source you can open; without one, it is a question, not a fact.",
+              "es": "La información de reputación necesita una fuente que puedas abrir; sin ella, es una pregunta, no un hecho."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "Moro has a 4.8-star customer rating",
+              "es": "Moro tiene una calificación de clientes de 4,8 estrellas"
+            },
+            "material": {
+              "en": "no references provided yet",
+              "es": "todavía no dio referencias"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "purchasing-agent:t8",
+      "statement": {
+        "en": "Hire, train, or supervise purchasing clerks, buyers, and expediters.",
+        "es": "Contratar, capacitar o supervisar a auxiliares de compras, compradores y responsables del seguimiento de pedidos."
+      },
+      "onet_task_id": "1156",
+      "onet_importance": 4.16,
+      "source_id": "onet-31-tasks",
+      "mode": "presence",
+      "archetype": "people",
+      "mode_note": {
+        "en": "Hiring, training and supervising depend on a live relationship with each person. AI can help you prepare a conversation or a training outline.",
+        "es": "Contratar, capacitar y supervisar dependen de una relación en vivo con cada persona. La IA puede ayudarte a preparar una conversación o el esquema de una capacitación."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Prepare for a conversation that only you can have, using AI to rehearse and anticipate.",
+          "es": "Prepararte para una conversación que solo tú puedes tener, usando la IA para ensayar y anticipar."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "Nadia, an invented junior buyer in her second month, placed two orders with suppliers that are not on the approved list. You meet her tomorrow to correct this without discouraging her.",
+          "es": "Nadia, una compradora junior inventada que está en su segundo mes, hizo dos pedidos a proveedores que no están en la lista aprobada. Mañana te reúnes con ella para corregirlo sin desanimarla."
+        },
+        "steps": [
+          {
+            "en": "Read the invented situation: Nadia, an invented junior buyer in her second month, placed two orders with suppliers that are not on the approved list. You meet her tomorrow to correct this without discouraging her.",
+            "es": "Lee la situación inventada: Nadia, una compradora junior inventada que está en su segundo mes, hizo dos pedidos a proveedores que no están en la lista aprobada. Mañana te reúnes con ella para corregirlo sin desanimarla."
+          },
+          {
+            "en": "Write what you want the other person to understand or agree to, and what you will not concede.",
+            "es": "Escribe qué quieres que la otra persona entienda o acepte, y en qué no vas a ceder."
+          },
+          {
+            "en": "Ask the assistant to play the other person, with realistic objections, for five exchanges.",
+            "es": "Pídele al asistente que haga de la otra persona, con objeciones realistas, durante cinco intercambios."
+          },
+          {
+            "en": "Write the two sentences that worked best and the objection you weren't ready for.",
+            "es": "Escribe las dos frases que mejor funcionaron y la objeción para la que no estabas preparado/a."
+          }
+        ],
+        "output": {
+          "en": "A one-page preparation note: goal, limits, two key sentences, one hard objection and your answer.",
+          "es": "Una nota de preparación de una página: objetivo, límites, dos frases clave, una objeción difícil y tu respuesta."
+        },
+        "review": {
+          "en": "The real conversation is yours: listen to the actual person, not the rehearsal.",
+          "es": "La conversación real es tuya: escucha a la persona real, no al ensayo."
+        },
+        "success": {
+          "en": "You feel better prepared and have an answer for the hardest objection.",
+          "es": "Te sientes mejor preparado/a y tienes una respuesta para la objeción más difícil."
+        },
+        "mobile": {
+          "en": "Use the voice mode of the assistant's app to rehearse out loud.",
+          "es": "Usa el modo de voz de la app del asistente para ensayar en voz alta."
+        },
+        "prompt": {
+          "en": "Help me rehearse. My role: purchasing agent (buyer). Invented situation: [paste the practice material].\nYou play [the other person], with realistic objections. After five exchanges, stop and tell me: what worked, what sounded defensive, and one objection I haven't answered well.",
+          "es": "Ayúdame a ensayar. Trabajo como comprador/a (agente de compras). Situación inventada: [pégala].\nTú haces de [la otra persona], con objeciones realistas. Después de cinco intercambios, para y dime: qué funcionó, qué sonó a la defensiva y una objeción que no respondí bien."
+        }
+      }
+    }
+  ],
+  "exposure": {
+    "isco08": "3323",
+    "gradient": "Minimal Exposure",
+    "mean": 0.39,
+    "highest": [
+      {
+        "task": "Obtaining information about requirements and stock and developing specifications for quantity and quality to be purchased, costs, delivery dates and other contract conditions",
+        "score": 0.51
+      },
+      {
+        "task": "Establishing delivery schedules, monitoring progress and contacting clients and suppliers to resolve problems",
+        "score": 0.49
+      },
+      {
+        "task": "Purchasing merchandise for resale by retail or wholesale establishments",
+        "score": 0.48
+      }
+    ],
+    "lowest": [
+      {
+        "task": "Overseeing distribution of merchandise to outlets and maintaining adequate stock levels",
+        "score": 0.25
+      },
+      {
+        "task": "Interviewing  suppliers and negotiating prices, discounts, credit terms and transportation arrangements",
+        "score": 0.32
+      },
+      {
+        "task": "Purchasing general and specialized equipment, materials or business services for use or for further processing by their establishment",
+        "score": 0.35
+      }
+    ],
+    "source_id": "ilo-2025-genai-index"
+  },
+  "scenario": {
+    "en": "Practice setting: you work in the purchasing team at Brookvale Components, an invented maker of metal parts with 180 staff and about 300 active suppliers. Every name, order and figure in these exercises is made up.",
+    "es": "Escenario de práctica: trabajas en el equipo de compras de Brookvale Components, un fabricante inventado de piezas metálicas con 180 personas y unos 300 proveedores activos. Todos los nombres, pedidos y cifras de estos ejercicios son inventados."
+  },
+  "sources": [
+    "onet-31-tasks",
+    "onet-31-ratings",
+    "onet-31-titles",
+    "futuro-editorial",
+    "ilo-2025-genai-index"
+  ],
+  "review": {
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

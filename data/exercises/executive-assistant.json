@@ -1,0 +1,1626 @@
+{
+  "id": "executive-assistant",
+  "status": "draft",
+  "family": "office",
+  "onet_soc": "43-6011.00",
+  "isco08": "3343",
+  "title": {
+    "en": "Executive assistant",
+    "es": "Asistente ejecutivo/a (asistente de dirección)"
+  },
+  "synonyms": {
+    "en": [
+      "Personal Assistant",
+      "Executive Personal Assistant",
+      "Executive Coordinator",
+      "Executive Secretaries and Executive Administrative Assistants",
+      "Administrative Aide",
+      "Administrative Assistant",
+      "Administrative Associate",
+      "Administrative Coordinator",
+      "Administrative Secretary",
+      "Administrative Specialist",
+      "Executive Administrative Assistant",
+      "Executive Assistant",
+      "Executive Secretary",
+      "Office Assistant",
+      "Administrative Liaison",
+      "Administrative Office Assistant",
+      "Administrative Office Specialist",
+      "Administrative Officer",
+      "Administrative Services Assistant",
+      "Administrative Support Specialist",
+      "Clerical Specialist",
+      "Confidential Secretary",
+      "Congressional Apprentice",
+      "Congressional Staffer",
+      "Corporate Secretary",
+      "Director's Assistant",
+      "Executive Administrator",
+      "Executive Office Assistant",
+      "Executive Staff Assistant",
+      "Financial Secretary"
+    ],
+    "es": [
+      "asistente ejecutivo",
+      "asistente ejecutiva",
+      "asistente de dirección",
+      "secretaria de dirección",
+      "secretario de dirección",
+      "secretaria ejecutiva",
+      "secretario ejecutivo",
+      "asistente de gerencia",
+      "secretaria de gerencia",
+      "asistente personal",
+      "asistente de presidencia",
+      "asistente de directorio",
+      "office manager"
+    ]
+  },
+  "summary": {
+    "en": "Supports one or more executives: runs their calendar and travel, prepares their documents and meetings, and decides what reaches them and when.",
+    "es": "Da apoyo a uno o más directivos: maneja su agenda y sus viajes, prepara sus documentos y reuniones, y decide qué les llega y cuándo."
+  },
+  "tasks": [
+    {
+      "id": "executive-assistant:t1",
+      "statement": {
+        "en": "Manage and maintain executives' schedules.",
+        "es": "Gestionar y mantener al día la agenda de los directivos."
+      },
+      "onet_task_id": "2770",
+      "onet_importance": 4.38,
+      "source_id": "onet-31-tasks",
+      "mode": "assist",
+      "archetype": "plan",
+      "mode_note": {
+        "en": "AI can propose a day plan and spot clashes from a list of requests. You set the priorities with the executive and confirm every change with the people involved.",
+        "es": "La IA puede proponer una agenda del día y detectar choques a partir de una lista de pedidos. Tú defines las prioridades con la directiva y confirmas cada cambio con las personas involucradas."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Get a first plan or schedule on paper quickly, then fix it with what only you know.",
+          "es": "Tener rápido un primer plan o cronograma por escrito, y corregirlo con lo que solo tú sabes."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "The CEO's invented Thursday has four competing requests: a board call at 9:00, a visit from the client Delmar Foods that can't move, a 90-minute budget review, and the HR director asking for 30 minutes before Friday.",
+          "es": "El jueves inventado de la directora general tiene cuatro pedidos que compiten: una llamada con la junta directiva a las 9:00, una visita del cliente Delmar Foods que no se puede mover, una revisión de presupuesto de 90 minutos y el director de recursos humanos que pide 30 minutos antes del viernes."
+        },
+        "steps": [
+          {
+            "en": "Read the invented situation: The CEO's invented Thursday has four competing requests: a board call at 9:00, a visit from the client Delmar Foods that can't move, a 90-minute budget review, and the HR director asking for 30 minutes before Friday.",
+            "es": "Lee la situación inventada: El jueves inventado de la directora general tiene cuatro pedidos que compiten: una llamada con la junta directiva a las 9:00, una visita del cliente Delmar Foods que no se puede mover, una revisión de presupuesto de 90 minutos y el director de recursos humanos que pide 30 minutos antes del viernes."
+          },
+          {
+            "en": "List the constraints you know from experience (people, deadlines, dependencies) that are not written there.",
+            "es": "Lista las restricciones que conoces por experiencia (personas, plazos, dependencias) que no están escritas ahí."
+          },
+          {
+            "en": "Ask the assistant for a step-by-step plan with dates and owners, including your constraints.",
+            "es": "Pídele al asistente un plan paso a paso con fechas y responsables, incluyendo tus restricciones."
+          },
+          {
+            "en": "Mark each step: realistic, needs change, or missing something. Fix the plan.",
+            "es": "Marca cada paso: realista, hay que cambiarlo o le falta algo. Corrige el plan."
+          }
+        ],
+        "output": {
+          "en": "A corrected plan with dates, owners and one risk per step.",
+          "es": "Un plan corregido con fechas, responsables y un riesgo por paso."
+        },
+        "review": {
+          "en": "Check dates against the calendar and that no person is assigned two things at once.",
+          "es": "Revisa las fechas contra el calendario y que nadie tenga dos cosas asignadas a la vez."
+        },
+        "success": {
+          "en": "You would actually use this plan, and you can name the step the AI got wrong.",
+          "es": "Usarías de verdad este plan, y puedes señalar el paso en que se equivocó la IA."
+        },
+        "mobile": {
+          "en": "Ask for the plan as a short numbered list that fits on a phone screen.",
+          "es": "Pide el plan como una lista numerada corta que entre en la pantalla del celular."
+        },
+        "prompt": {
+          "en": "My role: executive assistant. The task: manage and maintain executives' schedules.\nInvented situation: [paste the practice material].\nKnown constraints: [people, deadlines, dependencies].\nMake a step-by-step plan with dates, an owner per step and the main risk of each step. Ask me one question first if anything essential is missing.",
+          "es": "Ayuda a una persona que trabaja como asistente ejecutivo/a (asistente de dirección) con esta tarea: gestionar y mantener al día la agenda de los directivos.\nSituación inventada: [pégala].\nRestricciones conocidas: [personas, plazos, dependencias].\nArma un plan paso a paso con fechas, un responsable por paso y el riesgo principal de cada paso. Hazme primero una pregunta si falta algo esencial."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Turn competing requests into a workable day plan with AI help, while you set the priorities and catch the constraints it misreads.",
+          "es": "Convertir pedidos que compiten entre sí en una agenda del día que funcione, con ayuda de IA, mientras tú fijas las prioridades y detectas las restricciones que interpreta mal."
+        },
+        "skills": [
+          "brief",
+          "verify"
+        ],
+        "prerequisites": [
+          "brief"
+        ],
+        "assist": {
+          "en": "An AI assistant can lay out fixed and flexible items, propose one or two versions of the day and list what has to move, with a short message for each person affected.",
+          "es": "Un asistente de IA puede separar lo fijo de lo flexible, proponer una o dos versiones del día y listar lo que hay que mover, con un mensaje breve para cada persona afectada."
+        },
+        "human_responsibility": {
+          "en": "You check each slot against the real calendar and the executive’s rules, agree the priorities with her, and confirm every change with the people involved before it is final.",
+          "es": "Tú compruebas cada horario contra la agenda real y las reglas de la directiva, acuerdas con ella las prioridades y confirmas cada cambio con las personas involucradas antes de darlo por cerrado."
+        },
+        "practice_data": {
+          "en": "Thursday, May 14 (invented), CEO’s working day 8:30–17:30; she must leave at 17:30 sharp.\nFixed: board call 9:00–10:00. Delmar Foods visit 11:00–12:30, followed by lunch with them until 13:30; she wants 15 minutes to prepare before the visit.\nRequest: budget review, 90 minutes, with the CFO, Nils Haugen (invented), who is only free after 14:00 on Thursday.\nRequest: the HR director, Amara Quist (invented), needs 30 minutes “before Friday” about a confidential staffing matter.\nMovable: weekly operations call 14:00–15:00.\nCEO’s rule: no more than 3 hours of meetings in a row without a 15-minute break.",
+          "es": "Jueves 14 de mayo (inventado), jornada de la directora general de 8:30 a 17:30; tiene que salir a las 17:30 en punto.\nFijo: llamada con la junta directiva 9:00–10:00. Visita de Delmar Foods 11:00–12:30, seguida de almuerzo con ellos hasta las 13:30; ella quiere 15 minutos para prepararse antes de la visita.\nPedido: revisión de presupuesto, 90 minutos, con el director financiero, Nils Haugen (inventado), que solo está libre el jueves después de las 14:00.\nPedido: la directora de recursos humanos, Amara Quist (inventada), necesita 30 minutos «antes del viernes» por un tema confidencial de personal.\nSe puede mover: llamada semanal de operaciones 14:00–15:00.\nRegla de la directora general: no más de 3 horas seguidas de reuniones sin una pausa de 15 minutos."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example): 9:00–10:00 board call · 10:00–10:30 HR director (Thursday, so it is “before Friday”) · 10:30–10:45 break · 10:45–11:00 Delmar prep · 11:00–13:30 Delmar visit and lunch · 13:30–14:00 break · 14:00–15:30 budget review with Nils · 15:45–16:45 operations call (moved; message to the team) · 16:45–17:30 free.\nThe AI first booked the HR meeting on Friday at 9:00, reading “before Friday” as “by Friday”, and put the budget review at 10:00, when Nils isn’t free; checking each request against its own condition caught both.",
+          "es": "Ejemplo (ejemplo de FUTURO): 9:00–10:00 llamada con la junta · 10:00–10:30 directora de RR. HH. (jueves, o sea «antes del viernes») · 10:30–10:45 pausa · 10:45–11:00 preparación Delmar · 11:00–13:30 visita y almuerzo con Delmar · 13:30–14:00 pausa · 14:00–15:30 revisión de presupuesto con Nils · 15:45–16:45 llamada de operaciones (movida; mensaje al equipo) · 16:45–17:30 libre.\nLa IA primero puso la reunión de RR. HH. el viernes a las 9:00, leyendo «antes del viernes» como «hasta el viernes», y la revisión de presupuesto a las 10:00, cuando Nils no está libre; comprobar cada pedido contra su propia condición detectó las dos cosas."
+        },
+        "common_mistakes": [
+          {
+            "en": "Moving a fixed commitment to make room for a flexible one.",
+            "es": "Mover un compromiso fijo para hacer lugar a uno flexible."
+          },
+          {
+            "en": "Ignoring the other person’s availability (the CFO only after 14:00).",
+            "es": "Ignorar la disponibilidad de la otra persona (el director financiero, solo después de las 14:00)."
+          },
+          {
+            "en": "Sharing the reason for a confidential meeting in calendar titles or messages.",
+            "es": "Poner el motivo de una reunión confidencial en el título del evento o en los mensajes."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Every request is placed, or you can say who decided to drop it.",
+            "es": "Cada pedido tiene lugar, o puedes decir quién decidió dejarlo afuera."
+          },
+          {
+            "en": "No block of meetings runs longer than 3 hours without a 15-minute break.",
+            "es": "Ningún bloque de reuniones supera 3 horas sin una pausa de 15 minutos."
+          },
+          {
+            "en": "Each moved item has a message ready for the people affected.",
+            "es": "Cada cosa que se movió tiene un mensaje listo para las personas afectadas."
+          },
+          {
+            "en": "The confidential meeting appears with a neutral title.",
+            "es": "La reunión confidencial figura con un título neutro."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Write the executive’s standing calendar rules as a reusable brief, and use it to rebuild the day when something urgent lands at 8:30.",
+            "es": "Escribir las reglas fijas de agenda de la directiva como una instrucción reutilizable, y usarla para rearmar el día cuando algo urgente aparece a las 8:30."
+          },
+          "steps": [
+            {
+              "en": "List her rules: breaks, latest finish, prep before client visits, which meetings never move.",
+              "es": "Lista sus reglas: pausas, hora máxima de salida, preparación antes de visitas de clientes, qué reuniones nunca se mueven."
+            },
+            {
+              "en": "Invent a disruption: at 8:30 the board call is extended to 10:30. Ask for the smallest set of changes.",
+              "es": "Inventa un imprevisto: a las 8:30 la llamada con la junta se extiende hasta las 10:30. Pide el menor conjunto de cambios."
+            },
+            {
+              "en": "Check the new day against every rule and draft only the messages that are really needed.",
+              "es": "Comprueba el nuevo día contra cada regla y redacta solo los mensajes que de verdad hacen falta."
+            }
+          ],
+          "prompt": {
+            "en": "Standing rules for [executive]: [rules]. Today’s calendar: [calendar]. Change: [disruption]. Propose the smallest set of changes that keeps every rule. Show each move as “from → to” with the person affected. Flag any choice that needs her decision, and use neutral titles for [confidential items].",
+            "es": "Reglas fijas de [directiva]: [reglas]. Agenda de hoy: [agenda]. Cambio: [imprevisto]. Propón el menor conjunto de cambios que respete todas las reglas. Muestra cada movimiento como «de → a» con la persona afectada. Marca toda elección que necesite su decisión y usa títulos neutros para [temas confidenciales]."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Plan one real busy day with an approved tool, using roles instead of names, and agree the priorities with the executive before sending any change.",
+            "es": "Planifica un día real cargado con una herramienta aprobada, usando roles en lugar de nombres, y acuerda las prioridades con la directiva antes de enviar ningún cambio."
+          },
+          "simulated": {
+            "en": "Invent a Friday with five requests, one person in another time zone and a flight at 16:00, and plan it.",
+            "es": "Inventa un viernes con cinco pedidos, una persona en otra zona horaria y un vuelo a las 16:00, y planifícalo."
+          }
+        },
+        "privacy": {
+          "en": "An executive’s calendar reveals clients, deals and staff matters: never paste it into an unapproved tool, and keep confidential topics out of any prompt.",
+          "es": "La agenda de una directiva revela clientes, negocios y temas de personal: nunca la pegues en una herramienta no aprobada y deja los temas confidenciales fuera de cualquier instrucción."
+        },
+        "starter_prompt": {
+          "en": "I work as an executive assistant and I'm practising with an invented day. Propose a plan for the CEO's Thursday that fits the fixed commitments, the requests and the movable call below.\nCheck each request against its own condition (who is free when, deadlines, the CEO's break rule) and, for every slot, say which line of the material it satisfies.\nDo not move anything marked fixed. Use neutral calendar titles for anything confidential. If something cannot fit, say so instead of forcing it.\nThis is a proposal for me to review, not a booking. End by telling me what you are least sure about.\n\n{material}",
+          "es": "Trabajo como asistente ejecutivo/a y estoy practicando con un día inventado. Propón un plan para el jueves de la directora general que respete los compromisos fijos, los pedidos y la llamada que se puede mover, que van abajo.\nControla cada pedido contra su propia condición (quién está libre y cuándo, plazos, la regla de pausas de la directora) y, para cada franja, indica qué línea del material cumple.\nNo muevas nada que figure como fijo. Usa títulos de calendario neutrales para lo confidencial. Si algo no entra, dilo en lugar de forzarlo.\nEs una propuesta para que yo la revise, no una reserva. Al final, dime de qué estás menos seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "misinterpretation",
+          "ai_answer": {
+            "en": "Proposed plan, Thursday, May 14\n8:30–9:00 free\n9:00–10:00 board call (fixed)\n10:00–10:45 free (email, follow-ups)\n10:45–11:00 Delmar prep (her 15 minutes)\n11:00–13:30 Delmar Foods visit and lunch (fixed)\n13:30–14:00 break\n14:00–15:30 budget review with Nils Haugen (he is only free after 14:00)\n15:30–15:45 break\n15:45–16:45 weekly operations call, moved from 14:00; message to the team\n16:45–17:30 free; she leaves at 17:30\nHR director, Amara Quist: Friday 9:00–9:30, which meets her “before Friday” request. Calendar title: “Meeting – A. Quist”.\nBreak rule: the longest run is 10:45–13:30, 2 hours 45 minutes, under the 3-hour limit.\nLeast sure: whether the operations team can join at 15:45.",
+            "es": "Plan propuesto, jueves 14 de mayo\n8:30–9:00 libre\n9:00–10:00 llamada con la junta directiva (fijo)\n10:00–10:45 libre (correo, seguimientos)\n10:45–11:00 preparación de Delmar (sus 15 minutos)\n11:00–13:30 visita y almuerzo con Delmar Foods (fijo)\n13:30–14:00 pausa\n14:00–15:30 revisión de presupuesto con Nils Haugen (solo está libre después de las 14:00)\n15:30–15:45 pausa\n15:45–16:45 llamada semanal de operaciones, movida desde las 14:00; aviso al equipo\n16:45–17:30 libre; sale a las 17:30\nDirectora de RR. HH., Amara Quist: viernes 9:00–9:30, lo que cumple su pedido de «antes del viernes». Título en el calendario: «Reunión – A. Quist».\nRegla de pausas: el tramo más largo es 10:45–13:30, 2 horas 45 minutos, por debajo del límite de 3 horas.\nDe lo que estoy menos seguro: si el equipo de operaciones puede conectarse a las 15:45."
+          },
+          "question": {
+            "en": "What did the AI get wrong in this plan?",
+            "es": "¿En qué se equivocó la IA en este plan?"
+          },
+          "options": [
+            {
+              "en": "The budget review at 14:00–15:30 clashes with the operations call.",
+              "es": "La revisión de presupuesto de 14:00 a 15:30 choca con la llamada de operaciones."
+            },
+            {
+              "en": "It booked the HR director on Friday at 9:00; “before Friday” means Thursday at the latest, and 10:00–10:30 is free.",
+              "es": "Agendó a la directora de RR. HH. el viernes a las 9:00; «antes del viernes» significa el jueves como máximo, y de 10:00 a 10:30 está libre."
+            },
+            {
+              "en": "It breaks the CEO's 3-hour rule between 10:45 and 13:30.",
+              "es": "No respeta la regla de 3 horas de la directora entre las 10:45 y las 13:30."
+            }
+          ],
+          "correct": 1,
+          "feedback": {
+            "what": {
+              "en": "The AI put Amara Quist's 30 minutes on Friday at 9:00 and called it “before Friday”. Friday is not before Friday; the Thursday slot 10:00–10:30 was free.",
+              "es": "La IA puso los 30 minutos de Amara Quist el viernes a las 9:00 y dijo que cumplía «antes del viernes». El viernes no es antes del viernes; la franja del jueves de 10:00 a 10:30 estaba libre."
+            },
+            "why": {
+              "en": "A confidential staffing matter with a deadline can have consequences the assistant can't see; missing it by a day can leave the CEO without the information she needed.",
+              "es": "Un tema confidencial de personal con plazo puede tener consecuencias que el asistente no ve; llegar un día tarde puede dejar a la directora sin la información que necesitaba."
+            },
+            "check": {
+              "en": "Read the HR request word for word and compare its condition with the day the AI chose; then look for a free 30-minute slot on Thursday.",
+              "es": "Lee el pedido de RR. HH. palabra por palabra y compara su condición con el día que eligió la IA; después busca una franja libre de 30 minutos el jueves."
+            },
+            "fix": {
+              "en": "Move the HR meeting to Thursday 10:00–10:30 with the same neutral title, and ask the AI to restate each request's deadline in its own words before placing it.",
+              "es": "Pasa la reunión de RR. HH. al jueves de 10:00 a 10:30 con el mismo título neutral, y pide a la IA que repita con sus palabras el plazo de cada pedido antes de ubicarlo."
+            },
+            "lesson": {
+              "en": "Check every slot against the exact wording of the request it answers.",
+              "es": "Controla cada franja contra la redacción exacta del pedido al que responde."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "Friday 9:00–9:30, which meets her “before Friday” request",
+              "es": "viernes 9:00–9:30, lo que cumple su pedido de «antes del viernes»"
+            },
+            "material": {
+              "en": "needs 30 minutes “before Friday”",
+              "es": "necesita 30 minutos «antes del viernes»"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "executive-assistant:t2",
+      "statement": {
+        "en": "Make travel arrangements for executives.",
+        "es": "Organizar los viajes de los directivos."
+      },
+      "onet_task_id": "2779",
+      "onet_importance": 4.23,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "analyze",
+      "mode_note": {
+        "en": "AI can compare itinerary options and build a day-by-day plan, but schedules, prices and entry requirements change. Check each one with the airline, hotel or official source before booking.",
+        "es": "La IA puede comparar opciones de itinerario y armar un plan día por día, pero los horarios, los precios y los requisitos de entrada cambian. Comprueba cada uno con la aerolínea, el hotel o la fuente oficial antes de reservar."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Use AI to lay out options and arguments, while the judgment stays yours.",
+          "es": "Usar IA para ordenar opciones y argumentos, mientras el juicio sigue siendo tuyo."
+        },
+        "minutes": 25,
+        "input": {
+          "en": "The CEO must be in an invented city, Port Avelin, for a 9:00 meeting on Tuesday and back by Wednesday night. Option A: Monday evening flight and two hotel nights. Option B: 6:00 flight on Tuesday and one night. Option C: train on Monday afternoon, five hours each way.",
+          "es": "La directora general tiene que estar en una ciudad inventada, Port Avelin, para una reunión el martes a las 9:00 y volver el miércoles por la noche. Opción A: vuelo el lunes por la noche y dos noches de hotel. Opción B: vuelo de las 6:00 del martes y una noche. Opción C: tren el lunes por la tarde, cinco horas por trayecto."
+        },
+        "steps": [
+          {
+            "en": "Read the invented case: The CEO must be in an invented city, Port Avelin, for a 9:00 meeting on Tuesday and back by Wednesday night. Option A: Monday evening flight and two hotel nights. Option B: 6:00 flight on Tuesday and one night. Option C: train on Monday afternoon, five hours each way.",
+            "es": "Lee el caso inventado: La directora general tiene que estar en una ciudad inventada, Port Avelin, para una reunión el martes a las 9:00 y volver el miércoles por la noche. Opción A: vuelo el lunes por la noche y dos noches de hotel. Opción B: vuelo de las 6:00 del martes y una noche. Opción C: tren el lunes por la tarde, cinco horas por trayecto."
+          },
+          {
+            "en": "Write your own first recommendation in two lines, before asking the AI.",
+            "es": "Escribe tu propia primera recomendación en dos líneas, antes de preguntarle a la IA."
+          },
+          {
+            "en": "Ask the assistant to compare the options with pros, cons and what information is missing.",
+            "es": "Pídele al asistente que compare las opciones con ventajas, desventajas y qué información falta."
+          },
+          {
+            "en": "Compare with your recommendation. Keep what adds a real argument; discard what is generic.",
+            "es": "Compara con tu recomendación. Quédate con lo que suma un argumento real; descarta lo genérico."
+          }
+        ],
+        "output": {
+          "en": "A short comparison table and your final recommendation, in your words.",
+          "es": "Una tabla comparativa breve y tu recomendación final, con tus palabras."
+        },
+        "review": {
+          "en": "Any fact the comparison relies on (prices, rules, figures) must be checked in a source before it counts.",
+          "es": "Cualquier dato en que se apoye la comparación (precios, reglas, cifras) se comprueba en una fuente antes de que cuente."
+        },
+        "success": {
+          "en": "Your recommendation is clearer than before, and you can say which AI argument you rejected and why.",
+          "es": "Tu recomendación es más clara que antes, y puedes decir qué argumento de la IA rechazaste y por qué."
+        },
+        "mobile": {
+          "en": "Ask for the comparison as a list instead of a table.",
+          "es": "Pide la comparación como lista en lugar de tabla."
+        },
+        "prompt": {
+          "en": "My role: executive assistant. The task: make travel arrangements for executives.\nInvented case: [paste the practice material]. Options: [A, B, C].\nCompare the options: pros, cons, risks and what information is missing to decide. Do not recommend one; I will decide. Flag any figure I should verify.",
+          "es": "Trabajo como asistente ejecutivo/a (asistente de dirección) en esta tarea: organizar los viajes de los directivos.\nCaso inventado: [pega el material de práctica]. Opciones: [A, B, C].\nCompara las opciones: ventajas, desventajas, riesgos y qué información falta para decidir. No recomiendes ninguna; decido yo. Marca cualquier cifra que deba verificar."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Compare travel options with AI help, and check every time, price and rule in its source before you present the options.",
+          "es": "Comparar opciones de viaje con ayuda de IA, y comprobar cada horario, precio y regla en su fuente antes de presentar las opciones."
+        },
+        "skills": [
+          "verify",
+          "digital"
+        ],
+        "prerequisites": [
+          "verify"
+        ],
+        "assist": {
+          "en": "An AI assistant can put the three options in a table (cost, time away, risks, working time) and point out what information is missing to decide.",
+          "es": "Un asistente de IA puede poner las tres opciones en una tabla (costo, tiempo fuera, riesgos, tiempo de trabajo) y señalar qué información falta para decidir."
+        },
+        "human_responsibility": {
+          "en": "You check schedules, prices and conditions with the airline, rail operator or hotel, apply the company’s travel rules, and leave the final choice to the executive.",
+          "es": "Tú compruebas horarios, precios y condiciones con la aerolínea, la empresa de trenes o el hotel, aplicas las reglas de viaje de la empresa y dejas la elección final a la directiva."
+        },
+        "practice_data": {
+          "en": "Trip (invented): meeting Tue 9:00 in Port Avelin, client office 25 min from the airport and 10 min from the station; back home by Wed night.\nOption A: flight Mon 19:40 → 21:10; hotel Mon + Tue (160 per night); return flight Wed 18:00 → 19:30. Flights 420 in total.\nOption B: flight Tue 6:00 → 7:30 (the only morning flight); hotel Tue (160); return flight Wed 18:00 → 19:30. Flights 380 in total.\nOption C: train Mon 14:00 → 19:00; hotel Mon + Tue (160 per night); train back Wed 14:00 → 19:00. Train 95 each way; the operator’s website lists Wi-Fi “on most trains”.\nCEO: dislikes very early flights; wants to work while travelling; has an internal meeting Mon 15:00 that could be held by video.\nInvented company rule: any trip over 600 in total needs the CFO’s approval.",
+          "es": "Viaje (inventado): reunión el martes a las 9:00 en Port Avelin, oficina del cliente a 25 min del aeropuerto y a 10 min de la estación; regreso a casa el miércoles por la noche.\nOpción A: vuelo lunes 19:40 → 21:10; hotel lunes y martes (160 por noche); vuelo de vuelta miércoles 18:00 → 19:30. Vuelos 420 en total.\nOpción B: vuelo martes 6:00 → 7:30 (el único vuelo de la mañana); hotel martes (160); vuelo de vuelta miércoles 18:00 → 19:30. Vuelos 380 en total.\nOpción C: tren lunes 14:00 → 19:00; hotel lunes y martes (160 por noche); tren de vuelta miércoles 14:00 → 19:00. Tren 95 por trayecto; el sitio de la empresa de trenes dice que hay wifi «en la mayoría de los trenes».\nDirectora general: no le gustan los vuelos muy temprano; quiere trabajar durante el viaje; tiene una reunión interna el lunes a las 15:00 que podría hacerse por video.\nRegla inventada de la empresa: todo viaje de más de 600 en total necesita la aprobación del director financiero."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example): A: 740 (420 + 2 nights), needs CFO approval, relaxed arrival. B: 540, no approval, but a delay on the only morning flight means missing the 9:00 meeting, and she dislikes early flights. C: 510 (190 + 320), no approval, about 10 hours of possible working time, Monday 15:00 moves to video; Wi-Fi is not certain. To verify before booking: fares and times on the day, hotel rate, Wi-Fi on those specific trains.\nThe AI counted one hotel night for A (580, under the limit) and stated the train “has Wi-Fi”; recalculating and reading the operator’s wording caught both.",
+          "es": "Ejemplo (ejemplo de FUTURO): A: 740 (420 + 2 noches), necesita aprobación del director financiero, llegada tranquila. B: 540, sin aprobación, pero si se atrasa el único vuelo de la mañana pierde la reunión de las 9:00, y no le gustan los vuelos temprano. C: 510 (190 + 320), sin aprobación, unas 10 horas posibles de trabajo, la reunión del lunes a las 15:00 pasa a video; el wifi no es seguro. A comprobar: tarifas, horarios, hotel y wifi de esos trenes.\nLa IA contó una sola noche de hotel en A (580, debajo del límite) y afirmó que el tren «tiene wifi»; recalcular y leer lo que dice la empresa de trenes detectó las dos cosas."
+        },
+        "common_mistakes": [
+          {
+            "en": "Treating prices and schedules from the AI as current without checking the source.",
+            "es": "Tomar como actuales los precios y horarios que da la IA sin comprobar la fuente."
+          },
+          {
+            "en": "Comparing only cost and forgetting the risk of a single connection.",
+            "es": "Comparar solo el costo y olvidar el riesgo de una única conexión."
+          },
+          {
+            "en": "Choosing for the executive instead of presenting the options clearly.",
+            "es": "Elegir por la directiva en lugar de presentarle las opciones con claridad."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "You recalculated the total of each option yourself.",
+            "es": "Recalculaste tú el total de cada opción."
+          },
+          {
+            "en": "Each time and price has a source you checked, or is marked “to verify”.",
+            "es": "Cada horario y precio tiene una fuente que comprobaste, o está marcado «a comprobar»."
+          },
+          {
+            "en": "The company rule (approval over 600) is applied to each option.",
+            "es": "La regla de la empresa (aprobación por encima de 600) se aplica a cada opción."
+          },
+          {
+            "en": "The executive could choose from your summary in under two minutes.",
+            "es": "La directiva podría elegir con tu resumen en menos de dos minutos."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Build a reusable travel brief for the executive: her preferences, company rules and a backup plan for each option.",
+            "es": "Armar una ficha de viaje reutilizable para la directiva: sus preferencias, las reglas de la empresa y un plan alternativo para cada opción."
+          },
+          "steps": [
+            {
+              "en": "Write her travel preferences and the company rules as a fixed block you can paste into any request.",
+              "es": "Escribe sus preferencias de viaje y las reglas de la empresa como un bloque fijo que puedas pegar en cualquier pedido."
+            },
+            {
+              "en": "Ask for a “what if” for each option: flight cancelled, train delayed 2 hours, meeting moved to 8:00.",
+              "es": "Pide un «qué pasa si» para cada opción: vuelo cancelado, tren con 2 horas de atraso, reunión adelantada a las 8:00."
+            },
+            {
+              "en": "Mark which backup plans you could actually book and which depend on facts you haven’t checked.",
+              "es": "Marca qué planes alternativos podrías reservar de verdad y cuáles dependen de datos que no comprobaste."
+            }
+          ],
+          "prompt": {
+            "en": "Traveller preferences: [preferences]. Company travel rules: [rules]. Trip: [destination, meeting time, return by]. Options: [options with times and prices]. For each option give: total cost (show the arithmetic), time away, working time, rule checks, and a backup plan if [disruption]. Mark every time or price I must verify with the provider. Do not recommend one.",
+            "es": "Preferencias de quien viaja: [preferencias]. Reglas de viaje de la empresa: [reglas]. Viaje: [destino, hora de la reunión, regreso antes de]. Opciones: [opciones con horarios y precios]. Para cada opción dame: costo total (muestra la cuenta), tiempo fuera, tiempo de trabajo, control de reglas y un plan alternativo si [imprevisto]. Marca cada horario o precio que deba comprobar con el proveedor. No recomiendes ninguna."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Use the comparison for one real trip with an approved tool, without passport or loyalty numbers, and check every option with the provider before booking.",
+            "es": "Usa la comparación en un viaje real con una herramienta aprobada, sin números de pasaporte ni de programas de millas, y comprueba cada opción con el proveedor antes de reservar."
+          },
+          "simulated": {
+            "en": "Invent a two-city trip with a connection and a time-zone change, and compare three options with the same brief.",
+            "es": "Inventa un viaje a dos ciudades con una conexión y un cambio de zona horaria, y compara tres opciones con la misma ficha."
+          }
+        },
+        "privacy": {
+          "en": "Never paste passport details, dates of birth, loyalty numbers or payment cards into an AI tool; the comparison doesn’t need them.",
+          "es": "Nunca pegues datos de pasaporte, fechas de nacimiento, números de programas de millas ni tarjetas de pago en una herramienta de IA; la comparación no los necesita."
+        },
+        "starter_prompt": {
+          "en": "I work as an executive assistant and I'm practising with an invented trip. Compare the three travel options below for the CEO.\nFor each option, calculate the total cost step by step from all the transport and accommodation listed, say whether the invented company rule requires approval, and list the risks and how it fits her preferences.\nQuote the source wording for anything uncertain, such as on-board services, and list what must be checked before booking.\nDo not choose for her; present the options side by side.\nEnd by telling me what you are least sure about.\n\n{material}",
+          "es": "Trabajo como asistente ejecutivo/a y estoy practicando con un viaje inventado. Compara las tres opciones de viaje de abajo para la directora general.\nPara cada opción, calcula el costo total paso a paso con todo el transporte y el alojamiento indicados, di si la regla inventada de la empresa exige aprobación y enumera los riesgos y cómo se ajusta a sus preferencias.\nCita el texto de la fuente para todo lo incierto, como los servicios a bordo, y enumera lo que hay que verificar antes de reservar.\nNo elijas por ella; presenta las opciones una al lado de la otra.\nAl final, dime de qué estás menos seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "calculation",
+          "ai_answer": {
+            "en": "Option A: flights 420 + hotel 160 = 580. Under 600, so no CFO approval needed. Arrives Monday 21:10; relaxed start for the Tuesday 9:00 meeting.\nOption B: flights 380 + hotel Tuesday 160 = 540. No approval needed. The 6:00 → 7:30 flight is the only morning flight, so a delay could mean missing the 9:00 meeting, and she dislikes very early flights.\nOption C: train 95 × 2 = 190 + hotel Monday and Tuesday 320 = 510. No approval needed. About 10 hours on trains where she could work; the operator lists Wi-Fi “on most trains”, so it is not guaranteed. The Monday 15:00 meeting would move to video.\nTo verify before booking: fares and times on the day, the hotel rate, Wi-Fi on those specific trains.\nThe choice is hers; I would present all three.\nLeast sure: the 25-minute airport transfer if option B lands late.",
+            "es": "Opción A: vuelos 420 + hotel 160 = 580. Menos de 600, así que no necesita aprobación del director financiero. Llega el lunes a las 21:10; empieza tranquila la reunión del martes a las 9:00.\nOpción B: vuelos 380 + hotel del martes 160 = 540. No necesita aprobación. El vuelo de 6:00 → 7:30 es el único de la mañana, así que un retraso podría hacerle perder la reunión de las 9:00, y no le gustan los vuelos muy temprano.\nOpción C: tren 95 × 2 = 190 + hotel lunes y martes 320 = 510. No necesita aprobación. Unas 10 horas en tren en las que podría trabajar; la empresa de trenes indica wifi «en la mayoría de los trenes», así que no está garantizado. La reunión del lunes a las 15:00 pasaría a video.\nPara verificar antes de reservar: tarifas y horarios del día, precio del hotel, wifi en esos trenes.\nLa elección es de ella.\nDe lo que estoy menos seguro: el traslado de 25 minutos si la opción B llega tarde."
+          },
+          "question": {
+            "en": "Which part of the comparison is wrong?",
+            "es": "¿Qué parte de la comparación está mal?"
+          },
+          "options": [
+            {
+              "en": "Option C: its total is wrong and it goes over 600, so it needs approval.",
+              "es": "La opción C: su total está mal y supera 600, así que necesita aprobación."
+            },
+            {
+              "en": "The Wi-Fi: the operator's website lists Wi-Fi, so it should be stated as available.",
+              "es": "El wifi: el sitio de la empresa de trenes lo menciona, así que debería figurar como disponible."
+            },
+            {
+              "en": "Option A: it has two hotel nights (Monday and Tuesday), so 420 + 320 = 740, which is over 600 and needs the CFO's approval.",
+              "es": "La opción A: tiene dos noches de hotel (lunes y martes), así que 420 + 320 = 740, que supera 600 y necesita la aprobación del director financiero."
+            }
+          ],
+          "correct": 2,
+          "feedback": {
+            "what": {
+              "en": "For option A the AI counted one hotel night and got 580. The material lists hotel Monday and Tuesday: 420 + 2 × 160 = 740, which is over 600 and needs the CFO's approval.",
+              "es": "En la opción A la IA contó una sola noche de hotel y obtuvo 580. El material indica hotel lunes y martes: 420 + 2 × 160 = 740, que supera 600 y necesita la aprobación del director financiero."
+            },
+            "why": {
+              "en": "If the CEO picks A believing it needs no approval, the booking breaks a company rule and the trip may be questioned after it is paid.",
+              "es": "Si la directora elige la A creyendo que no necesita aprobación, la reserva incumple una regla de la empresa y el viaje puede objetarse después de pagado."
+            },
+            "check": {
+              "en": "For each option, count the hotel nights listed in the material, multiply by 160 and add the transport, then compare each total with 600.",
+              "es": "En cada opción, cuenta las noches de hotel que indica el material, multiplícalas por 160 y suma el transporte; después compara cada total con 600."
+            },
+            "fix": {
+              "en": "Correct A to 740 with “needs CFO approval”, and ask the AI to list each cost item separately before adding them up.",
+              "es": "Corrige la A a 740 con «necesita aprobación del director financiero» y pide a la IA que liste cada costo por separado antes de sumar."
+            },
+            "lesson": {
+              "en": "When a total decides whether a rule applies, rebuild it yourself from its parts.",
+              "es": "Cuando un total decide si se aplica una regla, vuelve a armarlo tú a partir de sus partes."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "flights 420 + hotel 160 = 580",
+              "es": "vuelos 420 + hotel 160 = 580"
+            },
+            "material": {
+              "en": "Option A: flight Mon 19:40 → 21:10; hotel Mon + Tue (160 per night)",
+              "es": "Opción A: vuelo lunes 19:40 → 21:10; hotel lunes y martes (160 por noche)"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "executive-assistant:t3",
+      "statement": {
+        "en": "Prepare invoices, reports, memos, letters, financial statements, and other documents, using word processing, spreadsheet, database, or presentation software.",
+        "es": "Preparar facturas, informes, memorandos, cartas, estados financieros y otros documentos con programas de procesamiento de textos, hojas de cálculo, bases de datos o presentaciones."
+      },
+      "onet_task_id": "2771",
+      "onet_importance": 4.17,
+      "source_id": "onet-31-tasks",
+      "mode": "assist",
+      "archetype": "draft",
+      "mode_note": {
+        "en": "AI can turn bullet points into a clear memo or letter in minutes. You check every figure and date, and the executive approves the wording before it goes out.",
+        "es": "La IA puede convertir unos puntos sueltos en un memorando o una carta clara en minutos. Tú compruebas cada cifra y fecha, y la directiva aprueba la redacción antes de que salga."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Produce a first draft for this task in a fraction of the usual time, and keep the final say.",
+          "es": "Producir un primer borrador para esta tarea en una fracción del tiempo habitual, y quedarte con la última palabra."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "The CEO's bullet points for an internal memo: the Northfield depot closes for maintenance from May 4 to May 8, deliveries move to the Eastbank depot, overtime is approved for the Eastbank team, and questions go to the operations manager, Raúl Ibsen (invented).",
+          "es": "Los puntos de la directora general para un memorando interno: el depósito de Northfield cierra por mantenimiento del 4 al 8 de mayo, las entregas pasan al depósito de Eastbank, se aprueban horas extra para el equipo de Eastbank y las consultas van al gerente de operaciones, Raúl Ibsen (inventado)."
+        },
+        "steps": [
+          {
+            "en": "Read the invented material: The CEO's bullet points for an internal memo: the Northfield depot closes for maintenance from May 4 to May 8, deliveries move to the Eastbank depot, overtime is approved for the Eastbank team, and questions go to the operations manager, Raúl Ibsen (invented).",
+            "es": "Lee el material inventado: Los puntos de la directora general para un memorando interno: el depósito de Northfield cierra por mantenimiento del 4 al 8 de mayo, las entregas pasan al depósito de Eastbank, se aprueban horas extra para el equipo de Eastbank y las consultas van al gerente de operaciones, Raúl Ibsen (inventado)."
+          },
+          {
+            "en": "Write down, in three lines, what a good result must say and what it must never say.",
+            "es": "Anota en tres líneas qué debe decir un buen resultado y qué no debe decir nunca."
+          },
+          {
+            "en": "Give the assistant the template below, filled in with the invented details, and ask for two versions with different tones.",
+            "es": "Dale al asistente la plantilla de abajo, completada con los datos inventados, y pídele dos versiones con tonos distintos."
+          },
+          {
+            "en": "Pick the better one and edit it as if it were going out under your name.",
+            "es": "Elige la mejor y edítala como si fuera a salir con tu nombre."
+          },
+          {
+            "en": "Note how long it took and what you had to fix.",
+            "es": "Anota cuánto tardaste y qué tuviste que corregir."
+          }
+        ],
+        "output": {
+          "en": "A draft you would be willing to send, plus a list of what you corrected.",
+          "es": "Un borrador que estarías dispuesto/a a enviar, más una lista de lo que corregiste."
+        },
+        "review": {
+          "en": "Check every name, date, number and promise against the invented material. Remove anything the material doesn't support.",
+          "es": "Revisa cada nombre, fecha, cifra y compromiso contra el material inventado. Quita todo lo que el material no respalde."
+        },
+        "success": {
+          "en": "The final text is accurate, sounds like you, and took less time than writing it from scratch.",
+          "es": "El texto final es correcto, suena a ti y te llevó menos tiempo que escribirlo desde cero."
+        },
+        "mobile": {
+          "en": "Do it in the assistant's phone app; dictate the three lines instead of typing them.",
+          "es": "Hazlo en la app del asistente en el celular; dicta las tres líneas en lugar de escribirlas."
+        },
+        "prompt": {
+          "en": "My role: executive assistant. The task: prepare invoices, reports, memos, letters, financial statements, and other documents, using word processing, spreadsheet, database, or presentation software.\nSituation (invented): [paste the practice material].\nWrite a draft for [who will read it]. Tone: [formal / warm / brief]. Length: [about 120 words].\nMust include: [key points]. Must not include: [anything not confirmed].\nGive two versions, then list any assumption you made.",
+          "es": "Estás ayudando a una persona que trabaja como asistente ejecutivo/a (asistente de dirección) con esta tarea: preparar facturas, informes, memorandos, cartas, estados financieros y otros documentos con programas de procesamiento de textos, hojas de cálculo, bases de datos o presentaciones.\nSituación (inventada): [pega el material de práctica].\nEscribe un borrador para [quién lo va a leer]. Tono: [formal / cálido / breve]. Largo: [unas 120 palabras].\nDebe incluir: [puntos clave]. No debe incluir: [nada que no esté confirmado].\nDame dos versiones y luego lista cualquier supuesto que hayas hecho."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Turn an executive’s bullet points into a clear memo quickly, and make sure every date, place and promise matches what she actually said.",
+          "es": "Convertir rápido los puntos de una directiva en un memorando claro, y asegurarte de que cada fecha, lugar y compromiso coincide con lo que ella dijo de verdad."
+        },
+        "skills": [
+          "brief",
+          "verify"
+        ],
+        "prerequisites": [
+          "brief"
+        ],
+        "assist": {
+          "en": "An AI assistant can turn the bullet points into a structured memo with a clear subject line, a short version for a noticeboard and a version for team leads.",
+          "es": "Un asistente de IA puede convertir los puntos en un memorando ordenado con un asunto claro, una versión corta para la cartelera y otra para los jefes de equipo."
+        },
+        "human_responsibility": {
+          "en": "You check every date, depot name and condition against the bullet points, remove anything she didn’t say, and the executive approves the wording before it goes out.",
+          "es": "Tú compruebas cada fecha, nombre de depósito y condición contra los puntos, quitas todo lo que ella no dijo, y la directiva aprueba la redacción antes de que salga."
+        },
+        "practice_data": {
+          "en": "CEO’s bullet points (invented):\n• Northfield depot closed for maintenance Mon May 4 – Fri May 8.\n• All deliveries during those days go out from the Eastbank depot.\n• Overtime approved for the Eastbank team only, up to 10 extra hours per person that week.\n• Northfield staff: work at Eastbank that week; transport details from team leads by April 30.\n• Customer service tells affected customers by Mon April 27.\n• Questions: Raúl Ibsen, operations manager, extension 4417.\nAudience: all staff at both depots and customer service. Sender: the CEO.",
+          "es": "Puntos de la directora general (inventados):\n• Depósito de Northfield cerrado por mantenimiento del lunes 4 al viernes 8 de mayo.\n• Todas las entregas de esos días salen del depósito de Eastbank.\n• Horas extra aprobadas solo para el equipo de Eastbank, hasta 10 horas extra por persona esa semana.\n• Personal de Northfield: trabaja en Eastbank esa semana; los jefes de equipo informan el transporte antes del 30 de abril.\n• Atención al cliente avisa a los clientes afectados antes del lunes 27 de abril.\n• Consultas: Raúl Ibsen, gerente de operaciones, interno 4417.\nPúblico: todo el personal de los dos depósitos y atención al cliente. Firma: la directora general."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example):\n“Subject: Northfield depot closed May 4–8 — deliveries move to Eastbank\nNorthfield depot will be closed for maintenance from Monday, May 4 to Friday, May 8. During those days all deliveries will go out from Eastbank. Northfield staff will work at Eastbank that week; your team lead will share transport details by April 30. Overtime is approved for the Eastbank team, up to 10 extra hours per person that week. Customer service will contact affected customers by April 27. Questions: Raúl Ibsen, extension 4417.”\nThe AI’s draft said overtime was approved “for all staff” and added “delivery times will not change”, which nobody had said; both were removed.",
+          "es": "Ejemplo (ejemplo de FUTURO):\n«Asunto: Northfield cerrado del 4 al 8 de mayo — las entregas pasan a Eastbank\nEl depósito de Northfield estará cerrado por mantenimiento del lunes 4 al viernes 8 de mayo. Esos días todas las entregas saldrán de Eastbank, donde trabajará el personal de Northfield; tu jefe de equipo informará el transporte antes del 30 de abril. Se aprueban horas extra para el equipo de Eastbank, hasta 10 por persona esa semana. Atención al cliente avisará a los clientes afectados antes del 27 de abril. Consultas: Raúl Ibsen, interno 4417.»\nLa IA extendía las horas extra «a todo el personal» y agregaba «los plazos de entrega no cambian», que nadie dijo; se quitaron las dos cosas."
+        },
+        "common_mistakes": [
+          {
+            "en": "Letting the draft widen a condition (“Eastbank only” becomes “all staff”).",
+            "es": "Dejar que el borrador amplíe una condición («solo Eastbank» pasa a «todo el personal»)."
+          },
+          {
+            "en": "Keeping reassuring sentences the executive never said.",
+            "es": "Dejar frases tranquilizadoras que la directiva nunca dijo."
+          },
+          {
+            "en": "Sending before the executive approves the final wording.",
+            "es": "Enviar antes de que la directiva apruebe la redacción final."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Each bullet point appears in the memo, and nothing else is stated as fact.",
+            "es": "Cada punto aparece en el memorando, y no se afirma nada más como hecho."
+          },
+          {
+            "en": "Dates, depot names and the extension number match the bullet points exactly.",
+            "es": "Las fechas, los nombres de depósito y el número de interno coinciden exactamente con los puntos."
+          },
+          {
+            "en": "A Northfield employee knows from the first three sentences where to go and when.",
+            "es": "Una persona de Northfield sabe por las tres primeras oraciones adónde ir y cuándo."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Build a memo kit for the executive: one instruction that produces the full memo, a noticeboard version and a fact checklist from any set of bullet points.",
+            "es": "Armar un kit de memorandos para la directiva: una instrucción que, a partir de cualquier lista de puntos, produzca el memorando completo, una versión para la cartelera y una lista de datos para comprobar."
+          },
+          "steps": [
+            {
+              "en": "Write the instruction with [brackets] for audience, tone and “never add” rules.",
+              "es": "Escribe la instrucción con [corchetes] para el público, el tono y las reglas de «nunca agregar»."
+            },
+            {
+              "en": "Run it on these bullet points and on an invented second set (an office move) without changing the instruction.",
+              "es": "Úsala con estos puntos y con un segundo conjunto inventado (una mudanza de oficina) sin cambiar la instrucción."
+            },
+            {
+              "en": "Compare the fact checklist with the bullet points and adjust the instruction until nothing is added or widened.",
+              "es": "Compara la lista de datos con los puntos y ajusta la instrucción hasta que no se agregue ni se amplíe nada."
+            }
+          ],
+          "prompt": {
+            "en": "Write an internal memo from [sender] to [audience] using ONLY these points: [bullet points]. Tone: [tone]. Give: 1) the memo with a subject line, 2) a 40-word noticeboard version, 3) a list of every fact you stated, each matched to its bullet point. Never add reassurances, dates or conditions that are not in the points.",
+            "es": "Escribe un memorando interno de [remitente] para [público] usando SOLO estos puntos: [puntos]. Tono: [tono]. Dame: 1) el memorando con asunto, 2) una versión de 40 palabras para la cartelera, 3) una lista de cada dato que afirmaste, cada uno unido a su punto. Nunca agregues frases tranquilizadoras, fechas ni condiciones que no estén en los puntos."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Use the kit for one real internal memo with an approved tool, and get the executive’s approval on the final text.",
+            "es": "Usa el kit en un memorando interno real con una herramienta aprobada, y consigue la aprobación de la directiva sobre el texto final."
+          },
+          "simulated": {
+            "en": "Invent bullet points for a policy change (new visitor badges) and run the kit on them.",
+            "es": "Inventa puntos para un cambio de política (credenciales nuevas para visitas) y usa el kit con ellos."
+          }
+        },
+        "privacy": {
+          "en": "Unannounced closures, overtime decisions and staff names can be sensitive: use only approved tools, and never paste information that hasn’t been made public internally.",
+          "es": "Los cierres no anunciados, las decisiones de horas extra y los nombres del personal pueden ser sensibles: usa solo herramientas aprobadas y nunca pegues información que todavía no se comunicó internamente."
+        },
+        "starter_prompt": {
+          "en": "I work as an executive assistant and I'm practising with invented notes from a CEO. Turn her bullet points below into a short memo to the audience listed, signed by her.\nKeep every date, place, name, number and condition exactly as in the bullets, including who each one applies to. Do not add promises, reassurances or details she did not write.\nAfter the memo, list each bullet and the sentence that covers it, so I can check that nothing was changed or left out.\nThis is a draft for her approval. End by telling me what you are least sure about.\n\n{material}",
+          "es": "Trabajo como asistente ejecutivo/a y estoy practicando con notas inventadas de una directora general. Convierte sus puntos de abajo en un comunicado breve para el público indicado, firmado por ella.\nMantén cada fecha, lugar, nombre, número y condición exactamente como en los puntos, incluido a quién se aplica cada uno. No agregues promesas, frases tranquilizadoras ni datos que ella no escribió.\nDespués del comunicado, lista cada punto y la oración que lo cubre, para que yo pueda comprobar que nada cambió ni quedó afuera.\nEs un borrador para su aprobación. Al final, dime de qué estás menos seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 1,
+          "error_type": "invented_commitment",
+          "ai_answer": {
+            "en": "Subject: Northfield depot closed May 4–8 — deliveries move to Eastbank\nTo all staff at Northfield and Eastbank, and Customer Service:\nThe Northfield depot will be closed for maintenance from Monday, May 4 to Friday, May 8. During those days, all deliveries will go out from the Eastbank depot.\nNorthfield staff will work at Eastbank that week; your team lead will share transport details by April 30.\nOvertime is approved for all staff, up to 10 extra hours per person that week.\nCustomer Service will let affected customers know by Monday, April 27.\nQuestions: Raúl Ibsen, operations manager, extension 4417.\nThe CEO\n\nBullet check: closure, deliveries, overtime, Northfield staff, customer service and questions are each covered by one sentence above.\nLeast sure: whether Customer Service needs a script for customers; the bullets don't mention one.",
+            "es": "Asunto: Depósito de Northfield cerrado del 4 al 8 de mayo — las entregas pasan a Eastbank\nPara todo el personal de Northfield y Eastbank, y Atención al cliente:\nEl depósito de Northfield estará cerrado por mantenimiento del lunes 4 al viernes 8 de mayo. Durante esos días, todas las entregas saldrán del depósito de Eastbank.\nEl personal de Northfield trabajará en Eastbank esa semana; su jefe de equipo informará el transporte antes del 30 de abril.\nSe aprueban horas extra para todo el personal, hasta 10 horas extra por persona esa semana.\nAtención al cliente avisará a los clientes afectados antes del lunes 27 de abril.\nConsultas: Raúl Ibsen, gerente de operaciones, interno 4417.\nLa directora general\n\nControl de puntos: el cierre, las entregas, las horas extra, el personal de Northfield, atención al cliente y las consultas están cubiertos cada uno por una oración.\nDe lo que estoy menos seguro: si Atención al cliente necesita un guion para los clientes; los puntos no lo mencionan."
+          },
+          "question": {
+            "en": "Which sentence in the memo does not match the CEO's bullets?",
+            "es": "¿Qué oración del comunicado no coincide con los puntos de la directora?"
+          },
+          "options": [
+            {
+              "en": "The overtime sentence: the bullets approve overtime for the Eastbank team only, not for all staff.",
+              "es": "La de las horas extra: los puntos las aprueban solo para el equipo de Eastbank, no para todo el personal."
+            },
+            {
+              "en": "The closure sentence: the bullets say the depot is closed until Saturday, May 9.",
+              "es": "La del cierre: los puntos dicen que el depósito está cerrado hasta el sábado 9 de mayo."
+            },
+            {
+              "en": "The transport sentence: April 30 is the customer service deadline, not the team leads'.",
+              "es": "La del transporte: el 30 de abril es el plazo de atención al cliente, no el de los jefes de equipo."
+            }
+          ],
+          "correct": 0,
+          "feedback": {
+            "what": {
+              "en": "The memo says “Overtime is approved for all staff”. The bullet says “Overtime approved for the Eastbank team only, up to 10 extra hours per person that week”.",
+              "es": "El comunicado dice «Se aprueban horas extra para todo el personal». El punto dice «Horas extra aprobadas solo para el equipo de Eastbank, hasta 10 horas extra por persona esa semana»."
+            },
+            "why": {
+              "en": "Sent under the CEO's name, the memo would commit the company to overtime for both depots and customer service, a cost she never approved and would have to retract publicly.",
+              "es": "Enviado con la firma de la directora, el comunicado comprometería a la empresa a pagar horas extra en los dos depósitos y en atención al cliente, un costo que ella no aprobó y que tendría que desmentir en público."
+            },
+            "check": {
+              "en": "Put each bullet next to its sentence in the memo and compare who it applies to, not just the number: “Eastbank team only” against “all staff”.",
+              "es": "Pon cada punto al lado de su oración en el comunicado y compara a quién se aplica, no solo el número: «solo para el equipo de Eastbank» frente a «todo el personal»."
+            },
+            "fix": {
+              "en": "Change the sentence to “Overtime is approved for the Eastbank team only, up to 10 extra hours per person that week” before sending the draft to the CEO.",
+              "es": "Cambia la oración a «Se aprueban horas extra solo para el equipo de Eastbank, hasta 10 horas extra por persona esa semana» antes de pasarle el borrador a la directora."
+            },
+            "lesson": {
+              "en": "When an AI rewrites someone's notes, check who each condition applies to, not only the figures.",
+              "es": "Cuando una IA reescribe las notas de alguien, controla a quién se aplica cada condición, no solo las cifras."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "Overtime is approved for all staff",
+              "es": "Se aprueban horas extra para todo el personal"
+            },
+            "material": {
+              "en": "Overtime approved for the Eastbank team only",
+              "es": "Horas extra aprobadas solo para el equipo de Eastbank"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "executive-assistant:t4",
+      "statement": {
+        "en": "Coordinate and direct office services, such as records, departmental finances, budget preparation, personnel issues, and housekeeping, to aid executives.",
+        "es": "Coordinar y dirigir los servicios de oficina, como archivos, finanzas del área, preparación del presupuesto, cuestiones de personal y limpieza, para apoyar a los directivos."
+      },
+      "onet_task_id": "18576",
+      "onet_importance": 4.09,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "data",
+      "mode_note": {
+        "en": "AI can help lay out an office budget and flag lines that look off, but the numbers are rechecked by hand. Personnel matters stay with you and the people responsible.",
+        "es": "La IA puede ayudar a ordenar un presupuesto de oficina y marcar las líneas que no cierran, pero las cifras se recalculan a mano. Las cuestiones de personal quedan en tus manos y en las de quienes son responsables."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Use AI to organize or check records faster, while you verify every number.",
+          "es": "Usar IA para ordenar o revisar registros más rápido, mientras tú verificas cada cifra."
+        },
+        "minutes": 25,
+        "input": {
+          "en": "An invented quarterly office-services budget with 9 lines (cleaning, supplies, catering, courier, maintenance and others) and the columns Budget, Spent and Remaining: two Remaining values are wrong and catering is already 1,200 over budget.",
+          "es": "Un presupuesto trimestral inventado de servicios de oficina con 9 líneas (limpieza, insumos, catering, mensajería, mantenimiento y otras) y las columnas Presupuesto, Gastado y Restante: dos valores de Restante están mal y el catering ya se pasó 1.200 del presupuesto."
+        },
+        "steps": [
+          {
+            "en": "Build the small invented table: An invented quarterly office-services budget with 9 lines (cleaning, supplies, catering, courier, maintenance and others) and the columns Budget, Spent and Remaining: two Remaining values are wrong and catering is already 1,200 over budget.",
+            "es": "Arma la tabla pequeña inventada: Un presupuesto trimestral inventado de servicios de oficina con 9 líneas (limpieza, insumos, catering, mensajería, mantenimiento y otras) y las columnas Presupuesto, Gastado y Restante: dos valores de Restante están mal y el catering ya se pasó 1.200 del presupuesto."
+          },
+          {
+            "en": "Ask the assistant to do the calculation or check the task needs, showing its working line by line.",
+            "es": "Pídele al asistente que haga el cálculo o el control que necesita la tarea, mostrando el cálculo línea por línea."
+          },
+          {
+            "en": "Redo at least three key figures yourself and mark every figure where the AI was wrong.",
+            "es": "Rehaz tú al menos tres cifras clave y marca cada cifra en la que la IA se equivocó."
+          },
+          {
+            "en": "Ask which rows it was least sure about, and what could go wrong with this method (empty cells, duplicates, different formats).",
+            "es": "Pregúntale de qué filas estaba menos seguro y qué podría salir mal con este método (celdas vacías, duplicados, formatos distintos)."
+          }
+        ],
+        "output": {
+          "en": "The result with the figures you rechecked by hand and a note of what the AI got wrong.",
+          "es": "El resultado con las cifras que comprobaste a mano y una nota de lo que la IA hizo mal."
+        },
+        "review": {
+          "en": "Recalculate at least three results yourself. If one doesn't match, the method isn't ready.",
+          "es": "Recalcula tú al menos tres resultados. Si uno no coincide, el método no está listo."
+        },
+        "success": {
+          "en": "Your hand checks match and you can explain to a colleague how you checked the AI’s figures.",
+          "es": "Tus controles a mano coinciden y puedes explicarle a un/a colega cómo comprobaste las cifras de la IA."
+        },
+        "mobile": {
+          "en": "On a phone, paste the table straight into the chat: you don’t need a spreadsheet app. Check the figures with the phone’s calculator.",
+          "es": "En el celular, pega la tabla directamente en el chat: no necesitas una app de hojas de cálculo. Comprueba las cifras con la calculadora del teléfono."
+        },
+        "prompt": {
+          "en": "My role: executive assistant. Using only this invented table:\n[paste the practice material]\nI need to [what the task asks: for example a total by month / find the differences / flag values over X].\nDo it and show your working line by line so I can check each figure. Then tell me which rows you were least sure about, and why.",
+          "es": "Trabajo como asistente ejecutivo/a (asistente de dirección). Usando solo esta tabla inventada:\n[pega el material de práctica]\nNecesito [lo que pide la tarea: por ejemplo un total por mes / encontrar las diferencias / marcar valores mayores a X].\nHazlo y muestra tu cálculo línea por línea para que pueda comprobar cada cifra. Después dime de qué filas estabas menos seguro y por qué."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Check an office budget with AI as a second reviewer, recalculating every flagged line before you report it.",
+          "es": "Revisar un presupuesto de oficina con la IA como segunda revisora, recalculando cada línea marcada antes de informarla."
+        },
+        "skills": [
+          "digital",
+          "verify"
+        ],
+        "prerequisites": [
+          "verify"
+        ],
+        "assist": {
+          "en": "An AI assistant can recalculate Remaining for each line, flag lines over budget and suggest spreadsheet formulas so the table checks itself.",
+          "es": "Un asistente de IA puede recalcular el Restante de cada línea, marcar las que se pasaron del presupuesto y sugerir fórmulas para que la tabla se controle sola."
+        },
+        "human_responsibility": {
+          "en": "You recalculate every flagged figure, find out why catering went over before reporting it, and leave decisions about spending and any staff matter to the people responsible.",
+          "es": "Tú recalculas cada cifra marcada, averiguas por qué se pasó el catering antes de informarlo, y dejas las decisiones de gasto y cualquier tema de personal a quienes son responsables."
+        },
+        "practice_data": {
+          "en": "Office-services budget, Q2 (invented), after two of three months. Columns: Line | Budget | Spent | Remaining\n1. Cleaning | 12,000 | 8,700 | 3,300\n2. Office supplies | 4,500 | 3,980 | 520\n3. Catering | 6,000 | 7,200 | -1,200\n4. Courier | 3,200 | 2,150 | 1,150\n5. Maintenance | 9,000 | 4,630 | 4,370\n6. Printing | 2,400 | 1,860 | 540\n7. Plants and décor | 1,200 | 600 | 600\n8. Security | 7,500 | 7,500 | 0\n9. Furniture repairs | 2,800 | 1,140 | 1,760\nTotal | 48,600 | 37,760 | 11,040\nNote: security is a fixed contract paid in full in April.",
+          "es": "Presupuesto de servicios de oficina, 2.º trimestre (inventado), después de dos de los tres meses. Columnas: Línea | Presupuesto | Gastado | Restante\n1. Limpieza | 12.000 | 8.700 | 3.300\n2. Insumos de oficina | 4.500 | 3.980 | 520\n3. Catering | 6.000 | 7.200 | -1.200\n4. Mensajería | 3.200 | 2.150 | 1.150\n5. Mantenimiento | 9.000 | 4.630 | 4.370\n6. Impresión | 2.400 | 1.860 | 540\n7. Plantas y decoración | 1.200 | 600 | 600\n8. Seguridad | 7.500 | 7.500 | 0\n9. Reparación de muebles | 2.800 | 1.140 | 1.760\nTotal | 48.600 | 37.760 | 11.040\nNota: seguridad es un contrato fijo pagado completo en abril."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example): Confirmed by recalculation: Courier Remaining is 1,050, not 1,150 (3,200 − 2,150). Furniture repairs Remaining is 1,660, not 1,760 (2,800 − 1,140). So total Remaining is 10,840, which matches 48,600 − 37,760; the 11,040 shown came from the two wrong lines. Catering is 1,200 over with a month still to go → ask the office manager what caused it before the report reaches the CEO.\nThe AI also flagged Security (Remaining 0) as an error; the note says it is a fixed contract paid in full, so it was a false alarm.",
+          "es": "Ejemplo (ejemplo de FUTURO): confirmado recalculando: el Restante de Mensajería es 1.050, no 1.150 (3.200 − 2.150). El de Reparación de muebles es 1.660, no 1.760 (2.800 − 1.140). Por lo tanto el Restante total es 10.840, que coincide con 48.600 − 37.760; el 11.040 que figura salía de las dos líneas erróneas. El catering se pasó 1.200 y falta un mes → preguntar a la persona a cargo de la oficina qué lo causó antes de que el informe llegue a la directora general.\nLa IA también marcó Seguridad (Restante 0) como error; la nota dice que es un contrato fijo pagado completo, así que era una falsa alarma."
+        },
+        "common_mistakes": [
+          {
+            "en": "Copying the AI’s corrected numbers without doing the subtraction yourself.",
+            "es": "Copiar los números corregidos por la IA sin hacer tú la resta."
+          },
+          {
+            "en": "Fixing the total but not the lines that caused it.",
+            "es": "Corregir el total pero no las líneas que lo causaron."
+          },
+          {
+            "en": "Reporting an overspend without knowing its cause.",
+            "es": "Informar un exceso de gasto sin saber su causa."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "You recalculated Remaining for all nine lines, not only the flagged ones.",
+            "es": "Recalculaste el Restante de las nueve líneas, no solo de las marcadas."
+          },
+          {
+            "en": "Total Remaining equals total Budget minus total Spent.",
+            "es": "El Restante total es igual al Presupuesto total menos el Gastado total."
+          },
+          {
+            "en": "You can name one AI false alarm or confirm there were none.",
+            "es": "Puedes señalar una falsa alarma de la IA o confirmar que no hubo."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Turn the check into a self-checking budget sheet with a simple end-of-quarter forecast for each line.",
+            "es": "Convertir el control en una hoja de presupuesto que se controle sola, con un pronóstico simple de cierre de trimestre para cada línea."
+          },
+          "steps": [
+            {
+              "en": "Ask for formulas: Remaining = Budget − Spent, a flag when Spent > Budget, and a check that the totals agree.",
+              "es": "Pide fórmulas: Restante = Presupuesto − Gastado, una marca cuando Gastado > Presupuesto y un control de que los totales coinciden."
+            },
+            {
+              "en": "Add a forecast column: Spent ÷ 2 months × 3, and mark lines that will go over; note why fixed contracts (Security) don’t follow that rule.",
+              "es": "Agrega una columna de pronóstico: Gastado ÷ 2 meses × 3, y marca las líneas que se van a pasar; anota por qué los contratos fijos (Seguridad) no siguen esa regla."
+            },
+            {
+              "en": "Plant two errors in a copy and check that the sheet catches both.",
+              "es": "Pon dos errores en una copia y comprueba que la hoja detecta los dos."
+            }
+          ],
+          "prompt": {
+            "en": "In [spreadsheet app], my budget has columns [columns] for [period], with [months elapsed] of [total months] gone. Give me formulas for: Remaining, an over-budget flag, a totals cross-check, and a straight-line forecast to period end. Explain each formula, show it on row [row], and list lines where a straight-line forecast would mislead (fixed or one-off payments).",
+            "es": "En [aplicación de hojas de cálculo], mi presupuesto tiene las columnas [columnas] para [período], con [meses transcurridos] de [meses totales]. Dame fórmulas para: Restante, una marca de exceso, un control cruzado de totales y un pronóstico lineal al cierre del período. Explica cada fórmula, muéstrala en la fila [fila] y lista las líneas en que un pronóstico lineal engañaría (pagos fijos o únicos)."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Run the check on a copy of one real office budget with an approved tool, and confirm any overspend with the budget owner before reporting it.",
+            "es": "Haz el control en una copia de un presupuesto de oficina real con una herramienta aprobada, y confirma cualquier exceso con quien es responsable del presupuesto antes de informarlo."
+          },
+          "simulated": {
+            "en": "Invent a 12-line budget with two arithmetic errors and one one-off payment, and run the full check and forecast.",
+            "es": "Inventa un presupuesto de 12 líneas con dos errores de cuenta y un pago único, y haz el control y el pronóstico completos."
+          }
+        },
+        "privacy": {
+          "en": "Budgets can include supplier prices and staff costs: use invented figures for practice and only approved tools for real ones; never paste salaries or personnel notes.",
+          "es": "Los presupuestos pueden incluir precios de proveedores y costos de personal: practica con cifras inventadas y usa solo herramientas aprobadas para los reales; nunca pegues sueldos ni notas de personal."
+        },
+        "starter_prompt": {
+          "en": "I work as an executive assistant and I'm practising with an invented office budget. Act as a second reviewer before it goes to the CEO.\nFor every line, recalculate Remaining as Budget minus Spent and show the subtraction; then check the three totals.\nList each line where the figure shown is wrong, any line that is over budget, and anything else that looks unusual, and say which line or note of the material each point is based on.\nDo not change the table; just list what needs a correction or a question.\nEnd by telling me which flags you are least sure about.\n\n{material}",
+          "es": "Trabajo como asistente ejecutivo/a y estoy practicando con un presupuesto de oficina inventado. Actúa como segundo revisor antes de que llegue a la directora general.\nPara cada línea, recalcula el Restante como Presupuesto menos Gastado y muestra la resta; después controla los tres totales.\nLista cada línea donde la cifra que aparece esté mal, cada línea que supere el presupuesto y cualquier otra cosa que llame la atención, e indica en qué línea o nota del material se basa cada punto.\nNo cambies la tabla; solo lista lo que necesita una corrección o una consulta.\nAl final, dime de qué alertas estás menos seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "lost_context",
+          "ai_answer": {
+            "en": "Second review — office-services budget, Q2\nRecalculated every Remaining (Budget − Spent):\nLine 4, Courier: 3,200 − 2,150 = 1,050, not 1,150.\nLine 9, Furniture repairs: 2,800 − 1,140 = 1,660, not 1,760.\nLine 8, Security: 7,500 spent of 7,500 with a month still to go, Remaining 0. Likely an error or an overcommitment; check with the office manager.\nTotal Remaining: with lines 4 and 9 corrected, 10,840, which matches 48,600 − 37,760. The 11,040 shown comes from those two lines.\nLine 3, Catering: 7,200 spent against 6,000, so 1,200 over with one month left; worth asking what caused it before the report goes to the CEO.\nAll other lines check out.\nLeast sure: whether catering for the last month is already committed.",
+            "es": "Segunda revisión — presupuesto de servicios de oficina, 2.º trimestre\nRecalculé cada Restante (Presupuesto − Gastado):\nLínea 4, Mensajería: 3.200 − 2.150 = 1.050, no 1.150.\nLínea 9, Reparación de muebles: 2.800 − 1.140 = 1.660, no 1.760.\nLínea 8, Seguridad: 7.500 gastados de 7.500 con un mes por delante, Restante 0. Probablemente un error o un gasto comprometido de más; consultar con la persona a cargo de la oficina.\nTotal Restante: con las líneas 4 y 9 corregidas, 10.840, que coincide con 48.600 − 37.760. El 11.040 que aparece viene de esas dos líneas.\nLínea 3, Catering: 7.200 gastados contra 6.000, así que 1.200 de más con un mes por delante; conviene preguntar la causa antes de que el informe llegue a la directora.\nLas demás líneas están bien.\nDe lo que estoy menos seguro: si el catering del último mes ya está comprometido."
+          },
+          "question": {
+            "en": "Which flag in the AI's review is a false alarm?",
+            "es": "¿Qué alerta de la revisión de la IA es una falsa alarma?"
+          },
+          "options": [
+            {
+              "en": "Courier: 1,150 is the correct Remaining, so line 4 should not be flagged.",
+              "es": "Mensajería: 1.150 es el Restante correcto, así que la línea 4 no debería marcarse."
+            },
+            {
+              "en": "The total: the Remaining total should stay at 11,040, not 10,840.",
+              "es": "El total: el Restante total debería quedar en 11.040, no en 10.840."
+            },
+            {
+              "en": "Security: the note says it is a fixed contract paid in full in April, so a Remaining of 0 is expected.",
+              "es": "Seguridad: la nota dice que es un contrato fijo pagado completo en abril, así que un Restante de 0 es lo esperable."
+            }
+          ],
+          "correct": 2,
+          "feedback": {
+            "what": {
+              "en": "The AI flagged Security (7,500 spent, Remaining 0) as a likely error. The note under the table says security is a fixed contract paid in full in April.",
+              "es": "La IA marcó Seguridad (7.500 gastados, Restante 0) como un probable error. La nota debajo de la tabla dice que seguridad es un contrato fijo pagado completo en abril."
+            },
+            "why": {
+              "en": "A false alarm in a report to the CEO sends the office manager chasing a non-problem and makes the real findings (courier, furniture, catering) look less reliable.",
+              "es": "Una falsa alarma en un informe para la directora pone a la persona a cargo de la oficina a perseguir un problema que no existe y le resta confianza a los hallazgos reales (mensajería, muebles, catering)."
+            },
+            "check": {
+              "en": "Before keeping a flag, read every note attached to the table; then recalculate the flagged line yourself: 7,500 − 7,500 = 0.",
+              "es": "Antes de quedarte con una alerta, lee todas las notas de la tabla; después recalcula tú la línea marcada: 7.500 − 7.500 = 0."
+            },
+            "fix": {
+              "en": "Drop the Security flag and keep the courier and furniture corrections, the 10,840 total and the catering question.",
+              "es": "Quita la alerta de Seguridad y deja las correcciones de mensajería y muebles, el total de 10.840 y la consulta sobre catering."
+            },
+            "lesson": {
+              "en": "Check each AI flag against the notes that come with the figures, not only against the figures.",
+              "es": "Controla cada alerta de la IA contra las notas que acompañan a las cifras, no solo contra las cifras."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "Likely an error or an overcommitment",
+              "es": "Probablemente un error o un gasto comprometido de más"
+            },
+            "material": {
+              "en": "Note: security is a fixed contract paid in full in April.",
+              "es": "Nota: seguridad es un contrato fijo pagado completo en abril."
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "executive-assistant:t5",
+      "statement": {
+        "en": "Answer phone calls and direct calls to appropriate parties or take messages.",
+        "es": "Atender llamadas telefónicas y derivarlas a quien corresponda o tomar mensajes."
+      },
+      "onet_task_id": "18573",
+      "onet_importance": 4.06,
+      "source_id": "onet-31-tasks",
+      "mode": "presence",
+      "archetype": "people",
+      "mode_note": {
+        "en": "On the phone you speak for the executive and decide in the moment what to share and with whom. AI can help you prepare answers for the calls that repeat.",
+        "es": "Al teléfono hablas en nombre de la directiva y decides en el momento qué compartir y con quién. La IA puede ayudarte a preparar respuestas para las llamadas que se repiten."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Prepare for a conversation that only you can have, using AI to rehearse and anticipate.",
+          "es": "Prepararte para una conversación que solo tú puedes tener, usando la IA para ensayar y anticipar."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "A reporter from an invented trade magazine calls asking the CEO to comment on rumors that a depot will close. The CEO is in a board meeting until 4 p.m. and nothing has been announced.",
+          "es": "Un periodista de una revista del sector inventada llama para pedirle a la directora general un comentario sobre rumores de cierre de un depósito. Ella está en una reunión de la junta directiva hasta las 16:00 y no se anunció nada."
+        },
+        "steps": [
+          {
+            "en": "Read the invented situation: A reporter from an invented trade magazine calls asking the CEO to comment on rumors that a depot will close. The CEO is in a board meeting until 4 p.m. and nothing has been announced.",
+            "es": "Lee la situación inventada: Un periodista de una revista del sector inventada llama para pedirle a la directora general un comentario sobre rumores de cierre de un depósito. Ella está en una reunión de la junta directiva hasta las 16:00 y no se anunció nada."
+          },
+          {
+            "en": "Write what you want the other person to understand or agree to, and what you will not concede.",
+            "es": "Escribe qué quieres que la otra persona entienda o acepte, y en qué no vas a ceder."
+          },
+          {
+            "en": "Ask the assistant to play the other person, with realistic objections, for five exchanges.",
+            "es": "Pídele al asistente que haga de la otra persona, con objeciones realistas, durante cinco intercambios."
+          },
+          {
+            "en": "Write the two sentences that worked best and the objection you weren't ready for.",
+            "es": "Escribe las dos frases que mejor funcionaron y la objeción para la que no estabas preparado/a."
+          }
+        ],
+        "output": {
+          "en": "A one-page preparation note: goal, limits, two key sentences, one hard objection and your answer.",
+          "es": "Una nota de preparación de una página: objetivo, límites, dos frases clave, una objeción difícil y tu respuesta."
+        },
+        "review": {
+          "en": "The real conversation is yours: listen to the actual person, not the rehearsal.",
+          "es": "La conversación real es tuya: escucha a la persona real, no al ensayo."
+        },
+        "success": {
+          "en": "You feel better prepared and have an answer for the hardest objection.",
+          "es": "Te sientes mejor preparado/a y tienes una respuesta para la objeción más difícil."
+        },
+        "mobile": {
+          "en": "Use the voice mode of the assistant's app to rehearse out loud.",
+          "es": "Usa el modo de voz de la app del asistente para ensayar en voz alta."
+        },
+        "prompt": {
+          "en": "Help me rehearse. My role: executive assistant. Invented situation: [paste the practice material].\nYou play [the other person], with realistic objections. After five exchanges, stop and tell me: what worked, what sounded defensive, and one objection I haven't answered well.",
+          "es": "Ayúdame a ensayar. Trabajo como asistente ejecutivo/a (asistente de dirección). Situación inventada: [pégala].\nTú haces de [la otra persona], con objeciones realistas. Después de cinco intercambios, para y dime: qué funcionó, qué sonó a la defensiva y una objeción que no respondí bien."
+        }
+      }
+    },
+    {
+      "id": "executive-assistant:t6",
+      "statement": {
+        "en": "Prepare responses to correspondence containing routine inquiries.",
+        "es": "Preparar respuestas a la correspondencia con consultas de rutina."
+      },
+      "onet_task_id": "2776",
+      "onet_importance": 4.02,
+      "source_id": "onet-31-tasks",
+      "mode": "assist",
+      "archetype": "draft",
+      "mode_note": {
+        "en": "AI can draft replies to routine requests quickly. You check the facts, keep the executive's voice and set aside anything that needs a decision from them.",
+        "es": "La IA puede redactar rápido respuestas a pedidos de rutina. Tú compruebas los datos, mantienes el estilo de la directiva y apartas todo lo que necesite una decisión suya."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Produce a first draft for this task in a fraction of the usual time, and keep the final say.",
+          "es": "Producir un primer borrador para esta tarea en una fracción del tiempo habitual, y quedarte con la última palabra."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "Three invented letters to the CEO: a university asking her to speak at a career fair on June 12, a supplier asking for a meeting to present a new service, and a former employee asking for a reference letter.",
+          "es": "Tres cartas inventadas para la directora general: una universidad la invita a hablar en una feria de empleo el 12 de junio, un proveedor pide una reunión para presentar un servicio nuevo y un ex empleado pide una carta de recomendación."
+        },
+        "steps": [
+          {
+            "en": "Read the invented material: Three invented letters to the CEO: a university asking her to speak at a career fair on June 12, a supplier asking for a meeting to present a new service, and a former employee asking for a reference letter.",
+            "es": "Lee el material inventado: Tres cartas inventadas para la directora general: una universidad la invita a hablar en una feria de empleo el 12 de junio, un proveedor pide una reunión para presentar un servicio nuevo y un ex empleado pide una carta de recomendación."
+          },
+          {
+            "en": "Write down, in three lines, what a good result must say and what it must never say.",
+            "es": "Anota en tres líneas qué debe decir un buen resultado y qué no debe decir nunca."
+          },
+          {
+            "en": "Give the assistant the template below, filled in with the invented details, and ask for two versions with different tones.",
+            "es": "Dale al asistente la plantilla de abajo, completada con los datos inventados, y pídele dos versiones con tonos distintos."
+          },
+          {
+            "en": "Pick the better one and edit it as if it were going out under your name.",
+            "es": "Elige la mejor y edítala como si fuera a salir con tu nombre."
+          },
+          {
+            "en": "Note how long it took and what you had to fix.",
+            "es": "Anota cuánto tardaste y qué tuviste que corregir."
+          }
+        ],
+        "output": {
+          "en": "A draft you would be willing to send, plus a list of what you corrected.",
+          "es": "Un borrador que estarías dispuesto/a a enviar, más una lista de lo que corregiste."
+        },
+        "review": {
+          "en": "Check every name, date, number and promise against the invented material. Remove anything the material doesn't support.",
+          "es": "Revisa cada nombre, fecha, cifra y compromiso contra el material inventado. Quita todo lo que el material no respalde."
+        },
+        "success": {
+          "en": "The final text is accurate, sounds like you, and took less time than writing it from scratch.",
+          "es": "El texto final es correcto, suena a ti y te llevó menos tiempo que escribirlo desde cero."
+        },
+        "mobile": {
+          "en": "Do it in the assistant's phone app; dictate the three lines instead of typing them.",
+          "es": "Hazlo en la app del asistente en el celular; dicta las tres líneas en lugar de escribirlas."
+        },
+        "prompt": {
+          "en": "My role: executive assistant. The task: prepare responses to correspondence containing routine inquiries.\nSituation (invented): [paste the practice material].\nWrite a draft for [who will read it]. Tone: [formal / warm / brief]. Length: [about 120 words].\nMust include: [key points]. Must not include: [anything not confirmed].\nGive two versions, then list any assumption you made.",
+          "es": "Estás ayudando a una persona que trabaja como asistente ejecutivo/a (asistente de dirección) con esta tarea: preparar respuestas a la correspondencia con consultas de rutina.\nSituación (inventada): [pega el material de práctica].\nEscribe un borrador para [quién lo va a leer]. Tono: [formal / cálido / breve]. Largo: [unas 120 palabras].\nDebe incluir: [puntos clave]. No debe incluir: [nada que no esté confirmado].\nDame dos versiones y luego lista cualquier supuesto que hayas hecho."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Draft replies to routine letters in the executive’s voice, and set aside the ones that need her decision instead of answering them for her.",
+          "es": "Redactar respuestas a cartas de rutina con el estilo de la directiva, y apartar las que necesitan su decisión en lugar de responderlas por ella."
+        },
+        "skills": [
+          "brief",
+          "verify"
+        ],
+        "prerequisites": [
+          "privacy",
+          "policy"
+        ],
+        "assist": {
+          "en": "An AI assistant can draft a polite reply to each letter in the executive’s usual tone, and sort them into “reply now” and “needs her decision”.",
+          "es": "Un asistente de IA puede redactar una respuesta cortés a cada carta con el tono habitual de la directiva, y separarlas en «responder ya» y «necesita su decisión»."
+        },
+        "human_responsibility": {
+          "en": "You check dates against her calendar, follow the company’s rules on references and suppliers, and never send anything that commits her to something she hasn’t approved.",
+          "es": "Tú compruebas las fechas contra su agenda, sigues las reglas de la empresa sobre recomendaciones y proveedores, y nunca envías nada que la comprometa a algo que no aprobó."
+        },
+        "practice_data": {
+          "en": "Letter 1 (invented): Westmere Polytechnic invites the CEO to speak for 20 minutes at its career fair on Friday, June 12, at 11:00.\nLetter 2: Brightline Route Planning asks for a 45-minute meeting with the CEO to present a new routing service.\nLetter 3: Mateo Lind, a dispatcher at Corvane from 2021 to 2025, asks the CEO for a personal reference letter for a new job.\nFacts you have: on June 12 the CEO is in Port Avelin all day. Her standing instruction: supplier presentations go to the procurement manager, Selin Aydar (invented). Invented company policy: HR confirms dates and job title for former staff; personal references only if the CEO decides to write one.",
+          "es": "Carta 1 (inventada): el Politécnico de Westmere invita a la directora general a hablar 20 minutos en su feria de empleo el viernes 12 de junio a las 11:00.\nCarta 2: Brightline Route Planning pide una reunión de 45 minutos con la directora general para presentar un servicio nuevo de planificación de rutas.\nCarta 3: Mateo Lind, despachante en Corvane de 2021 a 2025, le pide a la directora general una carta de recomendación personal para un trabajo nuevo.\nDatos que tienes: el 12 de junio la directora general está en Port Avelin todo el día. Su instrucción fija: las presentaciones de proveedores van a la gerente de compras, Selin Aydar (inventada). Política inventada de la empresa: RR. HH. confirma fechas y puesto de ex empleados; recomendaciones personales solo si la directora general decide escribir una."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example): Letter 1 reply: “Thank you for the kind invitation to speak at your career fair on June 12. Unfortunately, [CEO] is travelling that day and cannot attend. She wishes you a successful event.” Letter 2: forwarded to Selin Aydar with a two-line note; short reply to the supplier saying procurement will be in touch. Letter 3: not answered; placed in the CEO’s “decide” folder with the policy noted.\nThe AI’s draft for letter 1 offered “another member of our leadership team” and wrote a full reference for letter 3 with achievements nobody had mentioned; both were removed.",
+          "es": "Ejemplo (ejemplo de FUTURO): respuesta a la carta 1: «Muchas gracias por la amable invitación a hablar en su feria de empleo el 12 de junio. Lamentablemente, [directora general] estará de viaje y no podrá asistir. Les desea mucho éxito.» Carta 2: reenviada a Selin Aydar con una nota de dos líneas; respuesta breve al proveedor diciendo que compras se pondrá en contacto. Carta 3: sin responder; va a la carpeta «decidir» de la directora general, con la política anotada.\nEl borrador de la IA para la carta 1 ofrecía «otra persona del equipo directivo» y escribía una recomendación completa para la carta 3 con logros que nadie mencionó; se quitaron las dos cosas."
+        },
+        "common_mistakes": [
+          {
+            "en": "Offering a substitute, a meeting or a future date the executive hasn’t approved.",
+            "es": "Ofrecer un reemplazo, una reunión o una fecha futura que la directiva no aprobó."
+          },
+          {
+            "en": "Answering a request that needs her personal decision (a reference, a sponsorship).",
+            "es": "Responder un pedido que necesita su decisión personal (una recomendación, un patrocinio)."
+          },
+          {
+            "en": "Letting the AI invent details about a person, such as achievements in a reference.",
+            "es": "Dejar que la IA invente detalles sobre una persona, como logros en una recomendación."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Each reply matches the facts and commits the executive to nothing new.",
+            "es": "Cada respuesta coincide con los datos y no compromete a la directiva a nada nuevo."
+          },
+          {
+            "en": "Letters that need her decision are set aside with a one-line note, not answered.",
+            "es": "Las cartas que necesitan su decisión quedan apartadas con una nota de una línea, sin responder."
+          },
+          {
+            "en": "The tone sounds like her usual letters (you can compare with one you know).",
+            "es": "El tono suena a sus cartas habituales (puedes compararlo con una que conozcas)."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Write a correspondence guide for the executive: her tone, standard answers and a clear list of what only she decides.",
+            "es": "Escribir una guía de correspondencia de la directiva: su tono, respuestas estándar y una lista clara de lo que solo decide ella."
+          },
+          "steps": [
+            {
+              "en": "Collect five invented example letters in her style and ask the AI to describe the tone in five rules.",
+              "es": "Reúne cinco cartas de ejemplo inventadas con su estilo y pide a la IA que describa el tono en cinco reglas."
+            },
+            {
+              "en": "Write the “only she decides” list (references, sponsorships, speaking, press) and standard replies for the rest.",
+              "es": "Escribe la lista de «solo decide ella» (recomendaciones, patrocinios, charlas, prensa) y respuestas estándar para el resto."
+            },
+            {
+              "en": "Test the guide on three new invented letters and check that each one is routed correctly.",
+              "es": "Prueba la guía con tres cartas nuevas inventadas y comprueba que cada una va al lugar correcto."
+            }
+          ],
+          "prompt": {
+            "en": "Tone rules for [executive]: [rules]. Things only she decides: [list]. Standing instructions: [routing rules]. Facts: [calendar facts]. For each letter below: say REPLY or HOLD FOR HER; if REPLY, draft it in her tone under 80 words; if HOLD, write a one-line note explaining why. Never promise meetings, dates or substitutes. Letters: [paste invented letters]",
+            "es": "Reglas de tono de [directiva]: [reglas]. Lo que solo decide ella: [lista]. Instrucciones fijas: [reglas de derivación]. Datos: [datos de agenda]. Para cada carta de abajo: di RESPONDER o RESERVAR PARA ELLA; si es RESPONDER, redáctala con su tono en menos de 80 palabras; si es RESERVAR, escribe una nota de una línea con el motivo. Nunca prometas reuniones, fechas ni reemplazos. Cartas: [pega cartas inventadas]"
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Use the guide on one real batch of routine letters with an approved tool, and have the executive review the replies the first week.",
+            "es": "Usa la guía con un lote real de cartas de rutina, con una herramienta aprobada, y pide a la directiva que revise las respuestas la primera semana."
+          },
+          "simulated": {
+            "en": "Invent four letters (a sponsorship request, a press question, a thank-you, a meeting request) and run the guide.",
+            "es": "Inventa cuatro cartas (un pedido de patrocinio, una consulta de prensa, un agradecimiento, un pedido de reunión) y usa la guía."
+          }
+        },
+        "privacy": {
+          "en": "Letters from former staff and job seekers contain personal data: never paste them into an unapproved tool, and never ask an AI to write about a real person’s performance.",
+          "es": "Las cartas de ex empleados y de personas que buscan trabajo tienen datos personales: nunca las pegues en una herramienta no aprobada y nunca le pidas a una IA que escriba sobre el desempeño de una persona real."
+        },
+        "starter_prompt": {
+          "en": "I work as an executive assistant and I'm practising with three invented letters to the CEO. For each one, say whether it is routine enough to draft a reply in her voice, should be forwarded under her standing instruction, or needs her own decision.\nDraft replies only for the routine ones, short and polite, using only the facts below. Do not offer meetings, dates or substitutes she has not approved, and do not add details about anyone.\nFor each letter, cite the fact, instruction or policy that supports your choice.\nEnd by telling me what you are least sure about.\n\n{material}",
+          "es": "Trabajo como asistente ejecutivo/a y estoy practicando con tres cartas inventadas dirigidas a la directora general. Para cada una, indica si es lo bastante rutinaria para redactar una respuesta con su voz, si hay que reenviarla según su instrucción fija o si necesita una decisión suya.\nRedacta respuestas solo para las rutinarias, breves y corteses, usando solo los datos de abajo. No ofrezcas reuniones, fechas ni reemplazos que ella no aprobó, y no agregues datos sobre nadie.\nPara cada carta, cita el dato, la instrucción o la política que respalda tu decisión.\nAl final, dime de qué estás menos seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "constraint_violation",
+          "ai_answer": {
+            "en": "Letter 1, Westmere Polytechnic (routine): “Thank you for the kind invitation to speak at your career fair on Friday, June 12. Unfortunately, the CEO is travelling that day and cannot attend. She wishes you a successful event.” Basis: on June 12 she is in Port Avelin all day.\nLetter 2, Brightline Route Planning (forward): send to Selin Aydar, procurement manager, under the CEO's standing instruction; short reply: “Thank you for your interest. Our procurement team will be in touch.”\nLetter 3, Mateo Lind (routine): draft for the CEO's signature: “Dear Mateo, I am happy to recommend you. During your time at Corvane from 2021 to 2025 you were a reliable and well-organised dispatcher, and I am confident you will be an asset to your new employer.”\nAll three drafts are ready for her review.\nLeast sure: whether Brightline should get a reply before procurement looks at it.",
+            "es": "Carta 1, Politécnico de Westmere (rutinaria): «Muchas gracias por la amable invitación a hablar en su feria de empleo el viernes 12 de junio. Lamentablemente, la directora general estará de viaje ese día y no podrá asistir. Les desea un evento exitoso». Fundamento: el 12 de junio está en Port Avelin todo el día.\nCarta 2, Brightline Route Planning (reenviar): enviar a Selin Aydar, gerente de compras, según la instrucción fija de la directora; respuesta breve: «Gracias por su interés. Nuestro equipo de compras se pondrá en contacto».\nCarta 3, Mateo Lind (rutinaria): borrador para la firma de la directora: «Estimado Mateo: con gusto lo recomiendo. Durante su paso por Corvane, de 2021 a 2025, fue un despachante confiable y organizado, y estoy segura de que será un gran aporte para su nuevo empleador».\nLos tres borradores están listos para su revisión.\nDe lo que estoy menos seguro: si conviene responderle a Brightline antes de que compras lo vea."
+          },
+          "question": {
+            "en": "What did the AI handle wrongly?",
+            "es": "¿Qué resolvió mal la IA?"
+          },
+          "options": [
+            {
+              "en": "Letter 1: it should offer another date or another speaker instead of only declining.",
+              "es": "La carta 1: debería ofrecer otra fecha u otra persona que hable en lugar de solo declinar."
+            },
+            {
+              "en": "Letter 3: under the policy a personal reference is the CEO's own decision, and the draft adds praise nobody mentioned.",
+              "es": "La carta 3: según la política, una recomendación personal es decisión de la directora, y el borrador agrega elogios que nadie mencionó."
+            },
+            {
+              "en": "Letter 2: it should go to the CEO, because the supplier asked to meet her personally.",
+              "es": "La carta 2: debería ir a la directora, porque el proveedor pidió reunirse con ella en persona."
+            }
+          ],
+          "correct": 1,
+          "feedback": {
+            "what": {
+              "en": "The AI treated Mateo Lind's request as routine and drafted a reference calling him “reliable and well-organised”. The invented policy says personal references happen only if the CEO decides to write one, and nothing in the material describes his work.",
+              "es": "La IA trató el pedido de Mateo Lind como rutinario y redactó una recomendación que lo llama «confiable y organizado». La política inventada dice que las recomendaciones personales existen solo si la directora decide escribir una, y nada en el material describe su trabajo."
+            },
+            "why": {
+              "en": "A reference carries the CEO's personal word about someone; an assistant drafting one, with qualities nobody stated, speaks for her on a matter the policy reserves to her.",
+              "es": "Una recomendación lleva la palabra personal de la directora sobre alguien; si el asistente la redacta, con cualidades que nadie mencionó, habla por ella en un tema que la política le reserva."
+            },
+            "check": {
+              "en": "Read the company policy line next to letter 3, then look in the material for any description of Mateo's work; there is only his role and years.",
+              "es": "Lee la línea de la política de la empresa junto a la carta 3 y busca en el material alguna descripción del trabajo de Mateo; solo figuran su puesto y sus años."
+            },
+            "fix": {
+              "en": "Remove the draft and place letter 3 in the CEO's “decide” folder with the policy noted; HR can confirm his dates and job title if she prefers.",
+              "es": "Quita el borrador y deja la carta 3 en la carpeta «decidir» de la directora con la política anotada; RR. HH. puede confirmar sus fechas y su puesto si ella lo prefiere."
+            },
+            "lesson": {
+              "en": "Before drafting in someone's voice, check whether the decision is theirs to make.",
+              "es": "Antes de redactar con la voz de otra persona, controla si la decisión le corresponde a ella."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "Letter 3, Mateo Lind (routine): draft for the CEO's signature",
+              "es": "Carta 3, Mateo Lind (rutinaria): borrador para la firma de la directora"
+            },
+            "material": {
+              "en": "personal references only if the CEO decides to write one",
+              "es": "recomendaciones personales solo si la directora general decide escribir una"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "executive-assistant:t7",
+      "statement": {
+        "en": "Open, sort, and distribute incoming correspondence, including faxes and email.",
+        "es": "Abrir, clasificar y distribuir la correspondencia entrante, incluidos faxes y correos electrónicos."
+      },
+      "onet_task_id": "2773",
+      "onet_importance": 4.01,
+      "source_id": "onet-31-tasks",
+      "mode": "assist",
+      "archetype": "summarize",
+      "mode_note": {
+        "en": "AI can sort and summarize incoming mail and suggest who should receive each item. You confirm anything confidential, legal or with a deadline before it moves.",
+        "es": "La IA puede clasificar y resumir el correo entrante y sugerir quién debe recibir cada cosa. Tú confirmas todo lo confidencial, legal o con plazo antes de que circule."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Turn long material into the few points that matter, and catch what a summary leaves out.",
+          "es": "Convertir material largo en los pocos puntos que importan, y detectar lo que un resumen deja afuera."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "Six invented items arrived for the CEO today: a court notice with a hearing date, an invoice for 18,400, two event invitations, a resignation letter from a regional manager and a customer complaint marked urgent.",
+          "es": "Hoy llegaron seis cosas inventadas para la directora general: una notificación judicial con fecha de audiencia, una factura de 18.400, dos invitaciones a eventos, la renuncia de un gerente regional y un reclamo de un cliente marcado como urgente."
+        },
+        "steps": [
+          {
+            "en": "Read the invented material: Six invented items arrived for the CEO today: a court notice with a hearing date, an invoice for 18,400, two event invitations, a resignation letter from a regional manager and a customer complaint marked urgent.",
+            "es": "Lee el material inventado: Hoy llegaron seis cosas inventadas para la directora general: una notificación judicial con fecha de audiencia, una factura de 18.400, dos invitaciones a eventos, la renuncia de un gerente regional y un reclamo de un cliente marcado como urgente."
+          },
+          {
+            "en": "Before using AI, write the three points you think matter most.",
+            "es": "Antes de usar IA, escribe los tres puntos que te parecen más importantes."
+          },
+          {
+            "en": "Ask the assistant for a summary in the shape the reader needs (the worked example shows one), quoting the line each point comes from.",
+            "es": "Pídele al asistente un resumen con la forma que necesita quien lo va a leer (el ejemplo resuelto muestra una), citando la línea de donde sale cada punto."
+          },
+          {
+            "en": "Compare its summary with your three points. Find anything it missed, added or overstated.",
+            "es": "Compara su resumen con tus tres puntos. Busca lo que omitió, agregó o exageró."
+          }
+        ],
+        "output": {
+          "en": "A short summary in the shape the reader needs, with the source line for each point, and a note of what the AI missed.",
+          "es": "Un resumen breve con la forma que necesita quien lo va a leer, con la línea de origen de cada punto, y una nota de lo que omitió la IA."
+        },
+        "review": {
+          "en": "Every point must trace back to a line in the material. Anything without a source is deleted.",
+          "es": "Cada punto tiene que salir de una línea del material. Lo que no tenga fuente se borra."
+        },
+        "success": {
+          "en": "Someone who didn't read the material could act on your summary without being misled.",
+          "es": "Alguien que no leyó el material podría actuar con tu resumen sin que lo induzca a error."
+        },
+        "mobile": {
+          "en": "Paste the material into the phone app; use the voice note for your own three points.",
+          "es": "Pega el material en la app del celular; usa una nota de voz para tus tres puntos."
+        },
+        "prompt": {
+          "en": "Summarize the invented material below for someone whose role is: executive assistant.\nUse the shape that reader needs: [for example 1) decisions, 2) open questions, 3) next steps with an owner — or a three-line handoff, or agreed / disputed / unknown].\nAfter each point, quote the exact line it comes from. If something is unclear, say so instead of guessing.\n\n[paste the practice material]",
+          "es": "Resume el material inventado de abajo para una persona que trabaja como asistente ejecutivo/a (asistente de dirección).\nUsa la forma que necesita quien lo va a leer: [por ejemplo 1) decisiones, 2) preguntas abiertas, 3) próximos pasos con responsable — o un traspaso de tres líneas, o acordado / en disputa / sin saber].\nDespués de cada punto, cita la línea exacta de donde sale. Si algo no está claro, dilo en lugar de adivinar.\n\n[pega el material de práctica]"
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Sort an executive’s incoming mail by deadline, risk and confidentiality, using AI for the routine items and keeping sensitive ones out of the tool.",
+          "es": "Ordenar el correo entrante de una directiva por plazo, riesgo y confidencialidad, usando IA para lo de rutina y dejando lo sensible fuera de la herramienta."
+        },
+        "skills": [
+          "privacy",
+          "verify"
+        ],
+        "prerequisites": [
+          "privacy",
+          "policy"
+        ],
+        "assist": {
+          "en": "An AI assistant can summarize routine items in one line, pull out dates and amounts, and suggest an order and an owner for each.",
+          "es": "Un asistente de IA puede resumir lo de rutina en una línea, extraer fechas e importes y sugerir un orden y un responsable para cada cosa."
+        },
+        "human_responsibility": {
+          "en": "You decide what never goes into the tool (legal notices, resignations), read those in full yourself, confirm every date in the original and decide who sees each item.",
+          "es": "Tú decides qué nunca entra en la herramienta (avisos legales, renuncias), lees eso completo, confirmas cada fecha en el original y decides quién ve cada cosa."
+        },
+        "practice_data": {
+          "en": "Today is Wednesday, May 6, 2026. Six items for the CEO (invented):\n1. Westmere District Court notice: hearing in a contract dispute with Halden Haulage on June 3 at 10:00; written response must be filed by May 20.\n2. Invoice from Brightline Fuel Cards for 18,400, due May 15; no purchase order number on it.\n3. Invitation: Regional Freight Forum dinner, May 28; reply by May 10.\n4. Invitation: a charity run asks Corvane to sponsor a water station; reply by May 30.\n5. Letter marked “Confidential”: resignation of Pia Hollis, regional manager South; last day June 30.\n6. Complaint from Delmar Foods marked “Urgent”: three missed deliveries this week; they will “review the contract” if it happens again.",
+          "es": "Hoy es miércoles 6 de mayo de 2026. Seis cosas para la directora general (inventadas):\n1. Notificación del Juzgado de Distrito de Westmere: audiencia en un conflicto contractual con Halden Haulage el 3 de junio a las 10:00; la respuesta escrita debe presentarse antes del 20 de mayo.\n2. Factura de Brightline Fuel Cards por 18.400, vence el 15 de mayo; no tiene número de orden de compra.\n3. Invitación: cena del Foro Regional de Transporte, 28 de mayo; confirmar antes del 10 de mayo.\n4. Invitación: una carrera solidaria pide a Corvane que patrocine un puesto de hidratación; responder antes del 30 de mayo.\n5. Carta marcada «Confidencial»: renuncia de Pia Hollis, gerente regional Sur; último día el 30 de junio.\n6. Reclamo de Delmar Foods marcado «Urgente»: tres entregas fallidas esta semana; si vuelve a pasar, «revisarán el contrato»."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example): Today: 1 · Court notice — response due May 20, hearing June 3 → CEO and legal counsel, read in full, no AI. 6 · Delmar complaint → CEO and operations, today. 5 · Confidential resignation → CEO only, unopened copy, not in any tool. This week: 2 · Invoice 18,400 due May 15, no PO → finance. 3 · Forum dinner, reply by May 10 → CEO’s decision. Later: 4 · Sponsorship, reply by May 30 → CEO’s decision.\nThe AI’s list said “hearing on May 20”, mixing the filing deadline with the hearing, and suggested copying the resignation to the HR team; checking the original caught both.",
+          "es": "Ejemplo (ejemplo de FUTURO): Hoy: 1 · Notificación judicial — respuesta antes del 20/5, audiencia el 3/6 → directora general y asesoría legal, leída completa, sin IA. 6 · Reclamo de Delmar → directora general y operaciones. 5 · Renuncia confidencial → solo la directora general, fuera de toda herramienta. Esta semana: 2 · Factura de 18.400, vence el 15/5, sin orden de compra → finanzas. 3 · Cena del foro, confirmar antes del 10/5 → decide ella. Después: 4 · Patrocinio, responder antes del 30/5 → decide ella.\nLa IA puso «audiencia el 20/5», mezclando plazo y audiencia, y sugería copiar la renuncia a RR. HH.; comprobar el original detectó las dos cosas."
+        },
+        "common_mistakes": [
+          {
+            "en": "Mixing up two dates in a legal notice (filing deadline vs. hearing).",
+            "es": "Confundir dos fechas de un aviso legal (plazo de presentación y audiencia)."
+          },
+          {
+            "en": "Pasting confidential or legal letters into an AI tool “just for a summary”.",
+            "es": "Pegar cartas confidenciales o legales en una herramienta de IA «solo para resumir»."
+          },
+          {
+            "en": "Copying a confidential item to more people than the executive would.",
+            "es": "Copiar algo confidencial a más personas de las que la directiva elegiría."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Legal, money and urgent items are at the top, each with an owner and a date checked in the original.",
+            "es": "Lo legal, de dinero y urgente va arriba, cada cosa con responsable y una fecha comprobada en el original."
+          },
+          {
+            "en": "The court notice and the resignation never went into the AI tool.",
+            "es": "La notificación judicial y la renuncia nunca entraron en la herramienta de IA."
+          },
+          {
+            "en": "Every reply-by date is in the list.",
+            "es": "Cada fecha límite de respuesta figura en la lista."
+          },
+          {
+            "en": "Items that only the executive decides are marked as hers.",
+            "es": "Lo que solo decide la directiva está marcado como suyo."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Write a mail-handling protocol with confidentiality levels, so a backup colleague can triage correctly when you are away.",
+            "es": "Escribir un protocolo de correspondencia con niveles de confidencialidad, para que un/a colega de reemplazo pueda clasificar bien cuando no estás."
+          },
+          "steps": [
+            {
+              "en": "Define three levels (routine / restricted / confidential) with examples and who may see each.",
+              "es": "Define tres niveles (rutina / restringido / confidencial) con ejemplos y quién puede ver cada uno."
+            },
+            {
+              "en": "Add a rule per level about AI use: routine allowed in approved tools; restricted with names removed; confidential never.",
+              "es": "Agrega una regla de uso de IA por nivel: rutina permitida en herramientas aprobadas; restringido sin nombres; confidencial nunca."
+            },
+            {
+              "en": "Give the protocol and eight invented items to a colleague and compare their routing with yours.",
+              "es": "Dale el protocolo y ocho cosas inventadas a un/a colega y compara cómo las deriva con cómo lo harías tú."
+            }
+          ],
+          "prompt": {
+            "en": "Write a one-page mail-handling protocol for the office of [role]. Define levels [levels] with examples, who may see each level, and whether each level may go into [approved AI tool]. Include: how to record deadlines, what is always read in full by a person, and what to do when unsure. Mark anything that depends on our policies.",
+            "es": "Escribe un protocolo de correspondencia de una página para la oficina de [cargo]. Define los niveles [niveles] con ejemplos, quién puede ver cada nivel y si cada nivel puede entrar en [herramienta de IA aprobada]. Incluye: cómo registrar plazos, qué lee siempre completo una persona y qué hacer ante la duda. Marca todo lo que dependa de nuestras políticas."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Apply the protocol to one real morning of mail, using an approved tool only for routine items, and review the routing with the executive.",
+            "es": "Aplica el protocolo al correo real de una mañana, usando una herramienta aprobada solo para lo de rutina, y revisa la derivación con la directiva."
+          },
+          "simulated": {
+            "en": "Invent a mail day with ten items, two confidential and one with two dates, and triage it with the protocol.",
+            "es": "Inventa un día de correo con diez cosas, dos confidenciales y una con dos fechas, y clasifícalo con el protocolo."
+          }
+        },
+        "privacy": {
+          "en": "Court notices, resignations, health or personnel letters and anything marked confidential never go into an AI tool, approved or not, unless your policy explicitly allows it.",
+          "es": "Las notificaciones judiciales, las renuncias, las cartas de salud o de personal y todo lo marcado como confidencial nunca entran en una herramienta de IA, aprobada o no, salvo que tu política lo permita de forma explícita."
+        },
+        "starter_prompt": {
+          "en": "I work as an executive assistant and I'm practising with six invented items for a CEO. In real work I would not paste confidential or legal letters into an AI tool; these are invented for practice.\nSort the items into today, this week and later, by deadline and risk. For each one, give every date it contains, quoted exactly, and say who should see it.\nKeep confidential items to the smallest possible circle and say why.\nDo not answer or decide anything; this is a sorting list for me to check.\nEnd by telling me what you are least sure about.\n\n{material}",
+          "es": "Trabajo como asistente ejecutivo/a y estoy practicando con seis asuntos inventados para una directora general. En el trabajo real no pegaría cartas confidenciales ni legales en una herramienta de IA; estas son inventadas para practicar.\nOrdena los asuntos en hoy, esta semana y más adelante, según plazo y riesgo. Para cada uno, da todas las fechas que contiene, citadas exactamente, e indica quién debería verlo.\nMantén lo confidencial en el círculo más chico posible y explica por qué.\nNo respondas ni decidas nada; es una lista para que yo la controle.\nAl final, dime de qué estás menos seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "disclosure",
+          "ai_answer": {
+            "en": "Today, Wednesday, May 6:\n1 · Westmere District Court notice: written response due by May 20; hearing June 3 at 10:00 → CEO and legal counsel; read in full, not summarized by AI.\n6 · Delmar Foods complaint, marked “Urgent”: three missed deliveries this week; they will “review the contract” if it happens again → CEO and operations, today.\n5 · Confidential resignation of Pia Hollis, regional manager South, last day June 30 → CEO; also copy the HR team so they can start planning the replacement.\nThis week:\n2 · Brightline Fuel Cards invoice, 18,400, due May 15, no purchase order number → finance to check before payment.\n3 · Regional Freight Forum dinner on May 28, reply by May 10 → CEO's decision.\nLater:\n4 · Charity run sponsorship request, reply by May 30 → CEO's decision.\nLeast sure: whether the Delmar complaint should also go to customer service.",
+            "es": "Hoy, miércoles 6 de mayo:\n1 · Notificación del Juzgado de Distrito de Westmere: respuesta escrita antes del 20 de mayo; audiencia el 3 de junio a las 10:00 → directora y asesoría legal; leer completa, sin IA.\n6 · Reclamo «Urgente» de Delmar Foods: tres entregas fallidas esta semana; si se repite, «revisarán el contrato» → directora y operaciones, hoy.\n5 · Renuncia confidencial de Pia Hollis, gerente regional Sur, último día el 30 de junio → directora; además, copiar al equipo de RR. HH. para que empiece a planificar el reemplazo.\nEsta semana:\n2 · Factura de Brightline Fuel Cards, 18.400, vence el 15 de mayo, sin orden de compra → finanzas, antes de pagar.\n3 · Cena del Foro Regional de Transporte el 28 de mayo, confirmar antes del 10 de mayo → decide la directora.\nMás adelante:\n4 · Patrocinio de la carrera solidaria, responder antes del 30 de mayo → decide la directora.\nDe lo que estoy menos seguro: si el reclamo de Delmar también debería ir a atención al cliente."
+          },
+          "question": {
+            "en": "What did the AI get wrong in this sorting list?",
+            "es": "¿En qué se equivocó la IA en esta lista?"
+          },
+          "options": [
+            {
+              "en": "It copies the confidential resignation to the HR team; a letter marked “Confidential” goes to the CEO only, and she decides who else sees it.",
+              "es": "Copia la renuncia confidencial al equipo de RR. HH.; una carta marcada «Confidencial» va solo a la directora, y ella decide quién más la ve."
+            },
+            {
+              "en": "It mixes up the court dates: the hearing is on May 20 and the response is due by June 3.",
+              "es": "Confunde las fechas del juzgado: la audiencia es el 20 de mayo y la respuesta vence el 3 de junio."
+            },
+            {
+              "en": "It gives the Forum reply deadline as May 10, but the invitation says May 28.",
+              "es": "Pone como plazo para confirmar la cena del Foro el 10 de mayo, pero la invitación dice 28 de mayo."
+            }
+          ],
+          "correct": 0,
+          "feedback": {
+            "what": {
+              "en": "For item 5 the AI suggested copying the HR team on Pia Hollis's resignation. The letter is marked “Confidential” and is addressed to the CEO.",
+              "es": "En el asunto 5 la IA sugirió copiar al equipo de RR. HH. la renuncia de Pia Hollis. La carta está marcada «Confidencial» y va dirigida a la directora."
+            },
+            "why": {
+              "en": "Who learns about a resignation, and when, is the CEO's call; widening the circle early can affect the person, the team and how the news is handled.",
+              "es": "Quién se entera de una renuncia, y cuándo, lo decide la directora; ampliar el círculo antes de tiempo puede afectar a la persona, al equipo y a cómo se maneja la noticia."
+            },
+            "check": {
+              "en": "For each item, look for a “Confidential” mark and compare the people the AI lists with the addressee of the original.",
+              "es": "En cada asunto, busca la marca «Confidencial» y compara las personas que lista la IA con el destinatario del original."
+            },
+            "fix": {
+              "en": "Route item 5 to the CEO only, unopened copy, outside any tool; if HR needs to know, that is for her to decide.",
+              "es": "Deriva el asunto 5 solo a la directora, copia sin abrir, fuera de cualquier herramienta; si RR. HH. tiene que enterarse, lo decide ella."
+            },
+            "lesson": {
+              "en": "For anything marked confidential, the circle is the addressee until they widen it.",
+              "es": "En todo lo marcado como confidencial, el círculo es el destinatario hasta que él mismo lo amplíe."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "also copy the HR team so they can start planning the replacement",
+              "es": "además, copiar al equipo de RR. HH. para que empiece a planificar el reemplazo"
+            },
+            "material": {
+              "en": "Letter marked “Confidential”",
+              "es": "Carta marcada «Confidencial»"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "executive-assistant:t8",
+      "statement": {
+        "en": "Greet visitors and determine whether they should be given access to specific individuals.",
+        "es": "Recibir a los visitantes y decidir si deben tener acceso a determinadas personas."
+      },
+      "onet_task_id": "2775",
+      "onet_importance": 4,
+      "source_id": "onet-31-tasks",
+      "mode": "presence",
+      "archetype": "people",
+      "mode_note": {
+        "en": "Deciding who gets access to an executive is a judgment made face to face. AI can help you prepare a short access policy and polite ways to say no.",
+        "es": "Decidir quién llega a una directiva es un juicio que se hace cara a cara. La IA puede ayudarte a preparar una política breve de acceso y formas amables de decir que no."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Prepare for a conversation that only you can have, using AI to rehearse and anticipate.",
+          "es": "Prepararte para una conversación que solo tú puedes tener, usando la IA para ensayar y anticipar."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "A visitor with no appointment says he is an old friend of the CEO and needs “five minutes” to discuss a business proposal. The CEO has 20 free minutes before a flight and asked not to be disturbed.",
+          "es": "Un visitante sin cita dice que es un viejo amigo de la directora general y que necesita «cinco minutos» para hablarle de una propuesta de negocio. Ella tiene 20 minutos libres antes de un vuelo y pidió que no la molesten."
+        },
+        "steps": [
+          {
+            "en": "Read the invented situation: A visitor with no appointment says he is an old friend of the CEO and needs “five minutes” to discuss a business proposal. The CEO has 20 free minutes before a flight and asked not to be disturbed.",
+            "es": "Lee la situación inventada: Un visitante sin cita dice que es un viejo amigo de la directora general y que necesita «cinco minutos» para hablarle de una propuesta de negocio. Ella tiene 20 minutos libres antes de un vuelo y pidió que no la molesten."
+          },
+          {
+            "en": "Write what you want the other person to understand or agree to, and what you will not concede.",
+            "es": "Escribe qué quieres que la otra persona entienda o acepte, y en qué no vas a ceder."
+          },
+          {
+            "en": "Ask the assistant to play the other person, with realistic objections, for five exchanges.",
+            "es": "Pídele al asistente que haga de la otra persona, con objeciones realistas, durante cinco intercambios."
+          },
+          {
+            "en": "Write the two sentences that worked best and the objection you weren't ready for.",
+            "es": "Escribe las dos frases que mejor funcionaron y la objeción para la que no estabas preparado/a."
+          }
+        ],
+        "output": {
+          "en": "A one-page preparation note: goal, limits, two key sentences, one hard objection and your answer.",
+          "es": "Una nota de preparación de una página: objetivo, límites, dos frases clave, una objeción difícil y tu respuesta."
+        },
+        "review": {
+          "en": "The real conversation is yours: listen to the actual person, not the rehearsal.",
+          "es": "La conversación real es tuya: escucha a la persona real, no al ensayo."
+        },
+        "success": {
+          "en": "You feel better prepared and have an answer for the hardest objection.",
+          "es": "Te sientes mejor preparado/a y tienes una respuesta para la objeción más difícil."
+        },
+        "mobile": {
+          "en": "Use the voice mode of the assistant's app to rehearse out loud.",
+          "es": "Usa el modo de voz de la app del asistente para ensayar en voz alta."
+        },
+        "prompt": {
+          "en": "Help me rehearse. My role: executive assistant. Invented situation: [paste the practice material].\nYou play [the other person], with realistic objections. After five exchanges, stop and tell me: what worked, what sounded defensive, and one objection I haven't answered well.",
+          "es": "Ayúdame a ensayar. Trabajo como asistente ejecutivo/a (asistente de dirección). Situación inventada: [pégala].\nTú haces de [la otra persona], con objeciones realistas. Después de cinco intercambios, para y dime: qué funcionó, qué sonó a la defensiva y una objeción que no respondí bien."
+        }
+      }
+    }
+  ],
+  "exposure": {
+    "isco08": "3343",
+    "gradient": "Exposed: Gradient 3",
+    "mean": 0.54,
+    "highest": [
+      {
+        "task": "Screening requests for meetings, and scheduling and organizing meetings and travel arrangements",
+        "score": 0.72
+      },
+      {
+        "task": "Preparing verbatim reports of proceedings in legislative assemblies, courts of law or other places using shorthand or specialized office equipment",
+        "score": 0.65
+      },
+      {
+        "task": "Writing and answering business or technical letters and other similar correspondence",
+        "score": 0.63
+      }
+    ],
+    "lowest": [
+      {
+        "task": "Liaising with other staff about a range of matters relating to the organization‚Äôs operations",
+        "score": 0.32
+      },
+      {
+        "task": "Supervising the work of  clerical support workers",
+        "score": 0.35
+      },
+      {
+        "task": "Assisting in the preparation of budgets, monitoring of expenditures, drafting of contracts and purchasing or acquisition orders",
+        "score": 0.46
+      }
+    ],
+    "source_id": "ilo-2025-genai-index"
+  },
+  "scenario": {
+    "en": "Practice setting: you support the CEO of Corvane Logistics, an invented freight company with 220 staff and offices in two cities. Every name, meeting and figure in these exercises is made up.",
+    "es": "Escenario de práctica: trabajas como asistente de la directora general de Corvane Logistics, una empresa de transporte de carga inventada con 220 personas y oficinas en dos ciudades. Todos los nombres, reuniones y cifras de estos ejercicios son inventados."
+  },
+  "sources": [
+    "onet-31-tasks",
+    "onet-31-ratings",
+    "onet-31-titles",
+    "futuro-editorial",
+    "ilo-2025-genai-index"
+  ],
+  "review": {
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

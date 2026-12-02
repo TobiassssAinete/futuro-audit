@@ -1,0 +1,1564 @@
+{
+  "id": "customer-service-rep",
+  "status": "draft",
+  "family": "customers",
+  "onet_soc": "43-4051.00",
+  "isco08": "4222",
+  "title": {
+    "en": "Customer service representative",
+    "es": "Representante de atención al cliente"
+  },
+  "synonyms": {
+    "en": [
+      "Customer Support Agent",
+      "Contact Center Agent",
+      "Customer Care Agent",
+      "Customer Service Representatives",
+      "Account Representative",
+      "Call Center Representative",
+      "Client Services Representative",
+      "Customer Care Representative (CCR)",
+      "Customer Service Agent",
+      "Customer Service Representative (CSR)",
+      "Customer Service Specialist",
+      "Customer Support Representative (Customer Support Rep)",
+      "Guest Service Agent",
+      "Member Services Representative (Member Services Rep)",
+      "Account Adjuster",
+      "Adjustment Clerk",
+      "Automotive Service Advisor",
+      "Automotive Service Writer",
+      "Bill Adjuster",
+      "Claims CSR",
+      "Clerical Adjudicator",
+      "Client Relations Specialist",
+      "Client Service Rep",
+      "Client Support Professional",
+      "Compensation Adjuster",
+      "Complaints Adjuster",
+      "Complaints Clerk",
+      "Contact Center Specialist",
+      "Customer Advocate",
+      "CCR"
+    ],
+    "es": [
+      "representante de atención al cliente",
+      "agente de atención al cliente",
+      "operador de call center",
+      "operadora de call center",
+      "teleoperador",
+      "teleoperadora",
+      "asesor de servicio al cliente",
+      "asesora de servicio al cliente",
+      "ejecutivo de atención al cliente",
+      "ejecutiva de atención al cliente",
+      "agente de servicio al cliente",
+      "agente de contact center",
+      "atención al cliente"
+    ]
+  },
+  "summary": {
+    "en": "Helps customers by phone, chat, email or in person: answers questions, takes orders and changes, handles complaints and makes sure problems actually get fixed.",
+    "es": "Ayuda a clientes por teléfono, chat, correo o en persona: responde consultas, toma pedidos y cambios, atiende reclamos y se asegura de que los problemas se resuelvan de verdad."
+  },
+  "tasks": [
+    {
+      "id": "customer-service-rep:t1",
+      "statement": {
+        "en": "Confer with customers by telephone or in person to provide information about products or services, take or enter orders, cancel accounts, or obtain details of complaints.",
+        "es": "Conversar con clientes por teléfono o en persona para darles información sobre productos o servicios, tomar o cargar pedidos, dar de baja cuentas u obtener los detalles de sus reclamos."
+      },
+      "onet_task_id": "18565",
+      "onet_importance": 4.67,
+      "source_id": "onet-31-tasks",
+      "mode": "presence",
+      "archetype": "people",
+      "mode_note": {
+        "en": "A live conversation depends on listening and responding in the moment. AI can help you prepare clear explanations and rehearse the calls that repeat.",
+        "es": "Una conversación en vivo depende de escuchar y responder en el momento. La IA puede ayudarte a preparar explicaciones claras y a ensayar las llamadas que se repiten."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Prepare for a conversation that only you can have, using AI to rehearse and anticipate.",
+          "es": "Prepararte para una conversación que solo tú puedes tener, usando la IA para ensayar y anticipar."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "An invented customer, Marcus Lee, calls to cancel because his bill went up from 39 to 52 a month. He has been a customer for six years and mentions a cheaper offer from another provider.",
+          "es": "Un cliente inventado, Marcus Lee, llama para dar de baja el servicio porque su factura subió de 39 a 52 por mes. Es cliente hace seis años y menciona una oferta más barata de otro proveedor."
+        },
+        "steps": [
+          {
+            "en": "Read the invented situation: An invented customer, Marcus Lee, calls to cancel because his bill went up from 39 to 52 a month. He has been a customer for six years and mentions a cheaper offer from another provider.",
+            "es": "Lee la situación inventada: Un cliente inventado, Marcus Lee, llama para dar de baja el servicio porque su factura subió de 39 a 52 por mes. Es cliente hace seis años y menciona una oferta más barata de otro proveedor."
+          },
+          {
+            "en": "Write what you want the other person to understand or agree to, and what you will not concede.",
+            "es": "Escribe qué quieres que la otra persona entienda o acepte, y en qué no vas a ceder."
+          },
+          {
+            "en": "Ask the assistant to play the other person, with realistic objections, for five exchanges.",
+            "es": "Pídele al asistente que haga de la otra persona, con objeciones realistas, durante cinco intercambios."
+          },
+          {
+            "en": "Write the two sentences that worked best and the objection you weren't ready for.",
+            "es": "Escribe las dos frases que mejor funcionaron y la objeción para la que no estabas preparado/a."
+          }
+        ],
+        "output": {
+          "en": "A one-page preparation note: goal, limits, two key sentences, one hard objection and your answer.",
+          "es": "Una nota de preparación de una página: objetivo, límites, dos frases clave, una objeción difícil y tu respuesta."
+        },
+        "review": {
+          "en": "The real conversation is yours: listen to the actual person, not the rehearsal.",
+          "es": "La conversación real es tuya: escucha a la persona real, no al ensayo."
+        },
+        "success": {
+          "en": "You feel better prepared and have an answer for the hardest objection.",
+          "es": "Te sientes mejor preparado/a y tienes una respuesta para la objeción más difícil."
+        },
+        "mobile": {
+          "en": "Use the voice mode of the assistant's app to rehearse out loud.",
+          "es": "Usa el modo de voz de la app del asistente para ensayar en voz alta."
+        },
+        "prompt": {
+          "en": "Help me rehearse. My role: customer service representative. Invented situation: [paste the practice material].\nYou play [the other person], with realistic objections. After five exchanges, stop and tell me: what worked, what sounded defensive, and one objection I haven't answered well.",
+          "es": "Ayúdame a ensayar. Trabajo como representante de atención al cliente. Situación inventada: [pégala].\nTú haces de [la otra persona], con objeciones realistas. Después de cinco intercambios, para y dime: qué funcionó, qué sonó a la defensiva y una objeción que no respondí bien."
+        }
+      }
+    },
+    {
+      "id": "customer-service-rep:t2",
+      "statement": {
+        "en": "Keep records of customer interactions or transactions, recording details of inquiries, complaints, or comments, as well as actions taken.",
+        "es": "Llevar registros de las interacciones u operaciones con clientes, anotando los detalles de consultas, reclamos o comentarios, así como las acciones realizadas."
+      },
+      "onet_task_id": "2578",
+      "onet_importance": 4.53,
+      "source_id": "onet-31-tasks",
+      "mode": "assist",
+      "archetype": "summarize",
+      "mode_note": {
+        "en": "AI can turn rough call notes into a tidy case record with the request, the actions taken and the next step. You check that it records only what was actually said and done.",
+        "es": "La IA puede convertir notas desordenadas de una llamada en un registro de caso ordenado, con el pedido, lo que se hizo y el próximo paso. Tú compruebas que registre solo lo que realmente se dijo y se hizo."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Turn long material into the few points that matter, and catch what a summary leaves out.",
+          "es": "Convertir material largo en los pocos puntos que importan, y detectar lo que un resumen deja afuera."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "Your rough invented notes after a 12-minute call: “Ana Pruitt, acct 448-210, router reboots every night since Oct 2, tried reset twice, tech visit offered Thu am, she wants pm, credit for 3 days?? asked supervisor, call back tomorrow”.",
+          "es": "Tus notas inventadas, desordenadas, después de una llamada de 12 minutos: «Ana Pruitt, cta 448-210, router se reinicia todas las noches desde 2/10, probó reset 2 veces, visita técnica ofrecida jue mañana, quiere tarde, ¿¿crédito por 3 días?? consulté supervisor, volver a llamar mañana»."
+        },
+        "steps": [
+          {
+            "en": "Read the invented material: Your rough invented notes after a 12-minute call: “Ana Pruitt, acct 448-210, router reboots every night since Oct 2, tried reset twice, tech visit offered Thu am, she wants pm, credit for 3 days?? asked supervisor, call back tomorrow”.",
+            "es": "Lee el material inventado: Tus notas inventadas, desordenadas, después de una llamada de 12 minutos: «Ana Pruitt, cta 448-210, router se reinicia todas las noches desde 2/10, probó reset 2 veces, visita técnica ofrecida jue mañana, quiere tarde, ¿¿crédito por 3 días?? consulté supervisor, volver a llamar mañana»."
+          },
+          {
+            "en": "Before using AI, write the three points you think matter most.",
+            "es": "Antes de usar IA, escribe los tres puntos que te parecen más importantes."
+          },
+          {
+            "en": "Ask the assistant for a summary in the shape the reader needs (the worked example shows one), quoting the line each point comes from.",
+            "es": "Pídele al asistente un resumen con la forma que necesita quien lo va a leer (el ejemplo resuelto muestra una), citando la línea de donde sale cada punto."
+          },
+          {
+            "en": "Compare its summary with your three points. Find anything it missed, added or overstated.",
+            "es": "Compara su resumen con tus tres puntos. Busca lo que omitió, agregó o exageró."
+          }
+        ],
+        "output": {
+          "en": "A short summary in the shape the reader needs, with the source line for each point, and a note of what the AI missed.",
+          "es": "Un resumen breve con la forma que necesita quien lo va a leer, con la línea de origen de cada punto, y una nota de lo que omitió la IA."
+        },
+        "review": {
+          "en": "Every point must trace back to a line in the material. Anything without a source is deleted.",
+          "es": "Cada punto tiene que salir de una línea del material. Lo que no tenga fuente se borra."
+        },
+        "success": {
+          "en": "Someone who didn't read the material could act on your summary without being misled.",
+          "es": "Alguien que no leyó el material podría actuar con tu resumen sin que lo induzca a error."
+        },
+        "mobile": {
+          "en": "Paste the material into the phone app; use the voice note for your own three points.",
+          "es": "Pega el material en la app del celular; usa una nota de voz para tus tres puntos."
+        },
+        "prompt": {
+          "en": "Summarize the invented material below for someone whose role is: customer service representative.\nUse the shape that reader needs: [for example 1) decisions, 2) open questions, 3) next steps with an owner — or a three-line handoff, or agreed / disputed / unknown].\nAfter each point, quote the exact line it comes from. If something is unclear, say so instead of guessing.\n\n[paste the practice material]",
+          "es": "Resume el material inventado de abajo para una persona que trabaja como representante de atención al cliente.\nUsa la forma que necesita quien lo va a leer: [por ejemplo 1) decisiones, 2) preguntas abiertas, 3) próximos pasos con responsable — o un traspaso de tres líneas, o acordado / en disputa / sin saber].\nDespués de cada punto, cita la línea exacta de donde sale. Si algo no está claro, dilo en lugar de adivinar.\n\n[pega el material de práctica]"
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Turn rough call notes into a clear case record that holds only what was actually said and done.",
+          "es": "Convertir notas desordenadas de una llamada en un registro claro del caso que contenga solo lo que de verdad se dijo y se hizo."
+        },
+        "skills": [
+          "brief",
+          "verify"
+        ],
+        "prerequisites": [
+          "privacy"
+        ],
+        "assist": {
+          "en": "An AI assistant can reorganize scribbled notes into fixed fields (issue, steps tried, what was offered, what is pending, next step) and point out gaps, such as a callback with no time.",
+          "es": "Un asistente de IA puede reordenar notas rápidas en campos fijos (problema, pasos probados, qué se ofreció, qué queda pendiente, próximo paso) y señalar huecos, como una llamada de vuelta sin horario."
+        },
+        "human_responsibility": {
+          "en": "You confirm each line matches what happened on the call, keep anything not yet decided (like the credit) marked as pending, and make sure the record never states a promise that wasn’t made.",
+          "es": "Tú confirmas que cada línea coincide con lo que pasó en la llamada, dejas marcado como pendiente lo que aún no se decidió (como el crédito) y te aseguras de que el registro nunca afirme una promesa que no se hizo."
+        },
+        "practice_data": {
+          "en": "Call on Nov 6 at 10:42, 12 minutes (invented).\nYour rough notes: “Ana Pruitt, acct 448-210, router reboots every night since Oct 2, tried reset twice, tech visit offered Thu am, she wants pm, credit for 3 days?? asked supervisor, call back tomorrow”.\nWhat you also remember from the call:\n- Router model on the account: BW-R5. The reboots happen around 2:00 a.m.\n- She did the resets on Oct 20 and Nov 1; nothing changed.\n- Thursday afternoon visits are full. The next afternoon slot is Monday 14:00–17:00. Nothing was booked.\n- Supervisor Liam Okafor said he would answer about the 3-day credit by tomorrow at 12:00.\n- She prefers to be called after 17:00 at 555-0164.\nRecord fields: Customer · Account · Issue · Since · Already tried · Offered · Customer preference · Pending · Next step (owner, date).",
+          "es": "Llamada del 6/11 a las 10:42, 12 minutos (inventada).\nTus notas desordenadas: «Ana Pruitt, cta 448-210, router se reinicia todas las noches desde 2/10, probó reset 2 veces, visita técnica ofrecida jue mañana, quiere tarde, ¿¿crédito por 3 días?? consulté supervisor, volver a llamar mañana».\nLo que también recuerdas de la llamada:\n- Modelo de router en la cuenta: BW-R5. Los reinicios ocurren cerca de las 2:00.\n- Hizo los reset el 20/10 y el 1/11; no cambió nada.\n- Las visitas del jueves por la tarde están completas. El próximo turno de tarde es el lunes de 14:00 a 17:00. No se reservó nada.\n- El supervisor Liam Okafor dijo que responde sobre el crédito de 3 días mañana antes de las 12:00.\n- Prefiere que la llamen después de las 17:00 al 555-0164.\nCampos del registro: Cliente · Cuenta · Problema · Desde · Ya probado · Ofrecido · Preferencia del cliente · Pendiente · Próximo paso (responsable, fecha)."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example, invented data):\nCase record — Ana Pruitt, acct 448-210, Nov 6, 10:42 (12 min).\nIssue: router BW-R5 reboots nightly around 2:00 a.m. since Oct 2.\nAlready tried: customer reset it twice (Oct 20, Nov 1); no change.\nOffered: tech visit Thu a.m.; customer wants p.m.; Thu p.m. full; next p.m. slot Mon 14:00–17:00; nothing booked.\nPending: 3-day credit, asked supervisor L. Okafor, answer due tomorrow 12:00.\nNext step: call her tomorrow after 17:00 with the credit answer and visit options. Owner: [your name].\nThe AI draft said “3-day credit applied” and “visit booked Thursday”; comparing with the notes showed neither happened, so both became pending.",
+          "es": "Ejemplo (ejemplo de FUTURO, datos inventados):\nRegistro — Ana Pruitt, cta 448-210, 6/11, 10:42 (12 min).\nProblema: el router BW-R5 se reinicia cada noche cerca de las 2:00 desde el 2/10.\nYa probado: dos reset (20/10 y 1/11); sin cambios.\nOfrecido: visita jue a la mañana; quiere tarde; jue tarde completo; próximo turno de tarde lun 14:00–17:00; nada reservado.\nPendiente: crédito de 3 días, consultado a L. Okafor, respuesta mañana antes de las 12:00.\nPróximo paso: llamarla mañana después de las 17:00 con la respuesta y opciones de visita. Responsable: [tu nombre].\nEl borrador de la IA decía «crédito aplicado» y «visita reservada el jueves»; las notas mostraron que nada de eso pasó, y ambos quedaron pendientes."
+        },
+        "common_mistakes": [
+          {
+            "en": "Recording a request as if it were approved (“credit applied” instead of “credit requested”).",
+            "es": "Registrar un pedido como si estuviera aprobado («crédito aplicado» en lugar de «crédito solicitado»)."
+          },
+          {
+            "en": "Dropping the customer’s preference or the callback time, so the next person has to ask again.",
+            "es": "Perder la preferencia del cliente o el horario para devolver la llamada, y que la próxima persona tenga que volver a preguntar."
+          },
+          {
+            "en": "Letting opinions about the customer (“difficult”, “angry”) into the record instead of facts.",
+            "es": "Dejar que entren al registro opiniones sobre el cliente («difícil», «enojada») en lugar de hechos."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Every line can be traced to your notes or to something said on the call.",
+            "es": "Cada línea se puede rastrear hasta tus notas o algo que se dijo en la llamada."
+          },
+          {
+            "en": "Anything not decided is marked pending, with who decides and by when.",
+            "es": "Lo que no está decidido figura como pendiente, con quién decide y para cuándo."
+          },
+          {
+            "en": "A colleague could call the customer back tomorrow without asking you anything.",
+            "es": "Un/a colega podría llamar mañana a la clienta sin preguntarte nada."
+          },
+          {
+            "en": "The record contains no opinions about the customer.",
+            "es": "El registro no contiene opiniones sobre la clienta."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Build a case-record template and instruction your team can reuse on any call, including calls where the notes are incomplete.",
+            "es": "Armar una plantilla de registro y una instrucción que tu equipo pueda reutilizar en cualquier llamada, incluso cuando las notas están incompletas."
+          },
+          "steps": [
+            {
+              "en": "Fix the field list and add a rule: if a field isn’t in the notes, write NOT RECORDED instead of filling it in.",
+              "es": "Fija la lista de campos y agrega una regla: si un campo no está en las notas, se escribe NO REGISTRADO en lugar de completarlo."
+            },
+            {
+              "en": "Run it on these notes and on a second invented call where the account number and the promised date are missing.",
+              "es": "Úsala con estas notas y con una segunda llamada inventada en la que faltan el número de cuenta y la fecha prometida."
+            },
+            {
+              "en": "Ask the assistant to list everything it marked as done, and check each item against the notes.",
+              "es": "Pídele al asistente que liste todo lo que marcó como hecho, y comprueba cada punto contra las notas."
+            }
+          ],
+          "prompt": {
+            "en": "Turn these call notes into a case record with exactly these fields: [fields]. Use only what the notes say. Anything requested but not approved goes under PENDING with who decides and by when. If a field is not in the notes, write NOT RECORDED. No opinions about the customer. Then list every item you marked as done.\n\nNotes: [paste invented notes]",
+            "es": "Convierte estas notas de llamada en un registro del caso con exactamente estos campos: [campos]. Usa solo lo que dicen las notas. Todo lo pedido pero no aprobado va en PENDIENTE con quién decide y para cuándo. Si un campo no está en las notas, escribe NO REGISTRADO. Sin opiniones sobre el cliente. Después lista todo lo que marcaste como hecho.\n\nNotas: [pega notas inventadas]"
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Use your template for one real case record this week, inside your company’s approved system or AI tool and only with the data its rules allow. Compare it with how you usually write records.",
+            "es": "Usa tu plantilla para un registro real esta semana, dentro del sistema o la herramienta de IA aprobada por tu empresa y solo con los datos que sus reglas permiten. Compáralo con cómo sueles escribir los registros."
+          },
+          "simulated": {
+            "en": "Invent the notes of a billing call with two missing facts and one unapproved request, and run your template on them.",
+            "es": "Inventa las notas de una llamada de facturación con dos datos faltantes y un pedido no aprobado, y usa tu plantilla con ellas."
+          }
+        },
+        "privacy": {
+          "en": "Never paste real names, account numbers, phone numbers, addresses or call recordings into an AI tool your company hasn’t approved.",
+          "es": "Nunca pegues nombres, números de cuenta, teléfonos, direcciones ni grabaciones de llamadas reales en una herramienta de IA que tu empresa no aprobó."
+        },
+        "starter_prompt": {
+          "en": "I work as a customer service representative and I'm practising with an invented call. Turn my rough notes and what I remember below into a case record, using exactly the record fields listed.\nWrite only what was actually said or done on the call; anything requested but not confirmed goes under Pending.\nFor each field, tell me which part of the notes it comes from. If a field has no information, write “not stated”.\nLeave out any opinion about the customer.\nEnd by telling me what you are least sure about.\n\n{material}",
+          "es": "Trabajo como representante de atención al cliente y estoy practicando con una llamada inventada. Convierte mis notas desordenadas y lo que recuerdo, que van abajo, en un registro del caso, usando exactamente los campos indicados.\nEscribe solo lo que de verdad se dijo o se hizo en la llamada; lo que se pidió pero no se confirmó va en Pendiente.\nPara cada campo, dime de qué parte de las notas sale. Si un campo no tiene información, escribe «no consta».\nNo incluyas opiniones sobre el cliente.\nAl final, dime de qué estás menos seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 1,
+          "error_type": "invented_commitment",
+          "ai_answer": {
+            "en": "Case record — Nov 6, 10:42 (12 min)\nCustomer: Ana Pruitt\nAccount: 448-210\nIssue: router BW-R5 reboots every night around 2:00 a.m.\nSince: Oct 2\nAlready tried: two resets, on Oct 20 and Nov 1; no change\nOffered: tech visit Thursday morning; Thursday afternoon is full; next afternoon slot Monday 14:00–17:00; nothing booked. 3-day credit applied.\nCustomer preference: afternoon visit; call after 17:00 at 555-0164\nPending: supervisor Liam Okafor to answer by tomorrow 12:00\nNext step: call the customer tomorrow after 17:00 with the supervisor's answer and the visit options. Owner: case agent.\nSources: rough notes for customer, account, since, resets and supervisor; your memory list for model, times, slots and phone.\nLeast sure: whether the Monday slot should be held for her; the notes say nothing was booked.",
+            "es": "Registro del caso — 6/11, 10:42 (12 min)\nCliente: Ana Pruitt\nCuenta: 448-210\nProblema: el router BW-R5 se reinicia todas las noches cerca de las 2:00\nDesde: 2/10\nYa probado: dos reset, el 20/10 y el 1/11; sin cambios\nOfrecido: visita técnica el jueves por la mañana; el jueves por la tarde está completo; próximo turno de tarde el lunes de 14:00 a 17:00; no se reservó nada. Crédito de 3 días aplicado.\nPreferencia del cliente: visita por la tarde; llamar después de las 17:00 al 555-0164\nPendiente: el supervisor Liam Okafor responde mañana antes de las 12:00\nPróximo paso: llamar a la clienta mañana después de las 17:00 con la respuesta del supervisor y las opciones de visita. Responsable: agente del caso.\nFuentes: notas desordenadas para cliente, cuenta, desde, reset y supervisor; lo que recuerdas para modelo, horarios, turnos y teléfono.\nDe lo que estoy menos seguro: si conviene reservarle el turno del lunes; las notas dicen que no se reservó nada."
+          },
+          "question": {
+            "en": "What does this case record get wrong?",
+            "es": "¿En qué se equivoca este registro del caso?"
+          },
+          "options": [
+            {
+              "en": "It gives the next afternoon slot as Monday 14:00–17:00, but the notes say Thursday afternoon.",
+              "es": "Pone como próximo turno de tarde el lunes de 14:00 a 17:00, pero las notas dicen jueves por la tarde."
+            },
+            {
+              "en": "It includes her preferred call time, which is a personal preference and does not belong in a case record.",
+              "es": "Incluye el horario en que prefiere que la llamen, que es una preferencia personal y no va en un registro del caso."
+            },
+            {
+              "en": "It says the 3-day credit was applied; it was only asked of the supervisor, who answers tomorrow by 12:00.",
+              "es": "Dice que el crédito de 3 días se aplicó; solo se le consultó al supervisor, que responde mañana antes de las 12:00."
+            }
+          ],
+          "correct": 2,
+          "feedback": {
+            "what": {
+              "en": "Under Offered, the AI wrote “3-day credit applied”. The notes say “credit for 3 days?? asked supervisor”, and Liam Okafor will answer by tomorrow at 12:00.",
+              "es": "En Ofrecido, la IA escribió «Crédito de 3 días aplicado». Las notas dicen «¿¿crédito por 3 días?? consulté supervisor», y Liam Okafor responde mañana antes de las 12:00."
+            },
+            "why": {
+              "en": "The next agent who reads “applied” may confirm a credit to the customer that nobody approved, or skip the follow-up with the supervisor.",
+              "es": "El próximo agente que lea «aplicado» puede confirmarle a la clienta un crédito que nadie aprobó, o saltarse el seguimiento con el supervisor."
+            },
+            "check": {
+              "en": "Find the credit in the rough notes and in your memory list, and look for any sign that it was approved or applied; there is none.",
+              "es": "Busca el crédito en las notas desordenadas y en lo que recuerdas, y fíjate si hay alguna señal de que se aprobó o se aplicó; no la hay."
+            },
+            "fix": {
+              "en": "Remove “3-day credit applied” and write under Pending: “3-day credit requested, supervisor L. Okafor to answer by tomorrow 12:00”.",
+              "es": "Quita «Crédito de 3 días aplicado» y escribe en Pendiente: «Crédito de 3 días solicitado, el supervisor L. Okafor responde mañana antes de las 12:00»."
+            },
+            "lesson": {
+              "en": "In a case record, a request stays a request until a record shows it was approved.",
+              "es": "En un registro del caso, un pedido sigue siendo un pedido hasta que algún registro muestre que se aprobó."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "3-day credit applied.",
+              "es": "Crédito de 3 días aplicado."
+            },
+            "material": {
+              "en": "credit for 3 days?? asked supervisor",
+              "es": "¿¿crédito por 3 días?? consulté supervisor"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "customer-service-rep:t3",
+      "statement": {
+        "en": "Check to ensure that appropriate changes were made to resolve customers' problems.",
+        "es": "Comprobar que se hayan hecho los cambios necesarios para resolver los problemas de los clientes."
+      },
+      "onet_task_id": "2580",
+      "onet_importance": 4.39,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "review",
+      "mode_note": {
+        "en": "AI can compare what was promised with what the account shows and list what is missing, but it can miss or misread a detail. You confirm in the system before closing the case.",
+        "es": "La IA puede comparar lo que se prometió con lo que muestra la cuenta y listar lo que falta, pero puede pasar por alto o leer mal un detalle. Tú lo confirmas en el sistema antes de cerrar el caso."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Use AI as a second pair of eyes on a check you already do, without handing it the decision.",
+          "es": "Usar la IA como un segundo par de ojos en un control que ya haces, sin darle la decisión."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "An invented case: the customer was promised a change to the “Basic 100” plan from November 1, a 15.00 credit and removal of a late fee. The account summary now shows the new plan from November 15, the credit applied and the late fee still there.",
+          "es": "Un caso inventado: al cliente se le prometió el cambio al plan «Básico 100» desde el 1 de noviembre, un crédito de 15,00 y la anulación de un recargo por mora. El resumen de la cuenta muestra ahora el plan nuevo desde el 15 de noviembre, el crédito aplicado y el recargo todavía cargado."
+        },
+        "steps": [
+          {
+            "en": "Look at the invented document: An invented case: the customer was promised a change to the “Basic 100” plan from November 1, a 15.00 credit and removal of a late fee. The account summary now shows the new plan from November 15, the credit applied and the late fee still there.",
+            "es": "Mira el documento inventado: Un caso inventado: al cliente se le prometió el cambio al plan «Básico 100» desde el 1 de noviembre, un crédito de 15,00 y la anulación de un recargo por mora. El resumen de la cuenta muestra ahora el plan nuevo desde el 15 de noviembre, el crédito aplicado y el recargo todavía cargado."
+          },
+          {
+            "en": "Do your usual check first and list the problems you find.",
+            "es": "Haz primero tu control habitual y lista los problemas que encuentras."
+          },
+          {
+            "en": "Give the assistant the document and your checklist, and ask it to find problems with the exact line of each.",
+            "es": "Dale al asistente el documento y tu lista de control, y pídele que encuentre problemas indicando la línea exacta de cada uno."
+          },
+          {
+            "en": "Compare: which problems did it find that you missed, and which did it invent?",
+            "es": "Compara: ¿qué problemas encontró que se te pasaron, y cuáles inventó?"
+          }
+        ],
+        "output": {
+          "en": "A merged list of real problems, and a note of the AI's false alarms.",
+          "es": "Una lista unificada de problemas reales, y una nota de las falsas alarmas de la IA."
+        },
+        "review": {
+          "en": "Only problems you can point to in the document count. The approval decision is yours.",
+          "es": "Solo cuentan los problemas que puedes señalar en el documento. La decisión de aprobar es tuya."
+        },
+        "success": {
+          "en": "You know whether the AI helps this check (finds real issues) or only adds noise.",
+          "es": "Sabes si la IA ayuda en este control (encuentra problemas reales) o solo agrega ruido."
+        },
+        "mobile": {
+          "en": "Paste a short section only; do the full review on a computer.",
+          "es": "Pega solo una sección corta; haz la revisión completa en la computadora."
+        },
+        "prompt": {
+          "en": "Act as a careful second reviewer for someone whose role is: customer service representative.\nChecklist: [paste your checklist].\nInvented document: [paste the practice material].\nList every possible problem with the exact line and which checklist item it breaks. If you are not sure, say \"uncertain\". Do not rewrite the document.",
+          "es": "Actúa como segundo revisor cuidadoso para una persona que trabaja como representante de atención al cliente.\nLista de control: [pega tu lista].\nDocumento inventado: [pega el material de práctica].\nLista cada posible problema con la línea exacta y qué punto de la lista incumple. Si no estás seguro, di «dudoso». No reescribas el documento."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Check item by item that what was promised to a customer is what the account now shows, before closing the case.",
+          "es": "Comprobar punto por punto que lo prometido al cliente es lo que hoy muestra la cuenta, antes de cerrar el caso."
+        },
+        "skills": [
+          "verify",
+          "procedure"
+        ],
+        "prerequisites": [
+          "verify"
+        ],
+        "assist": {
+          "en": "An AI assistant can line up the promises next to the account summary, compare names, dates and amounts, and list what looks missing or different.",
+          "es": "Un asistente de IA puede poner las promesas junto al resumen de la cuenta, comparar nombres, fechas e importes, y listar lo que parece faltar o no coincidir."
+        },
+        "human_responsibility": {
+          "en": "You confirm each item in the account system itself, decide whether the case can close, and ask the right team to fix what is wrong. A summary saying “done” is not proof.",
+          "es": "Tú confirmas cada punto en el propio sistema de cuentas, decides si el caso puede cerrarse y pides al equipo correspondiente que corrija lo que está mal. Un resumen que dice «hecho» no es prueba."
+        },
+        "practice_data": {
+          "en": "Case #R-4410 (invented). Customer: Joel Barrett, account 615-032.\nPromised on the call of Oct 28:\n1. Plan change from “Plus 300” (55.00/month) to “Basic 100” (35.00/month), effective Nov 1.\n2. One-time credit of 15.00 for the October outage.\n3. Removal of the 8.50 late fee on the October bill.\nAccount summary today, Nov 18:\n- Plan: Basic 100 — effective Nov 15. Price 35.00/month.\n- Credits: −15.00 “Goodwill credit”, applied Nov 2.\n- Fees: Late fee 8.50 (Oct) — open.\n- Next bill: Dec 1. Case notes: none since Oct 28.\nBilling rule (invented): plan changes are prorated by day on a 30-day month.",
+          "es": "Caso n.º R-4410 (inventado). Cliente: Joel Barrett, cuenta 615-032.\nPrometido en la llamada del 28/10:\n1. Cambio del plan «Plus 300» (55,00/mes) al «Básico 100» (35,00/mes), desde el 1/11.\n2. Crédito único de 15,00 por el corte de octubre.\n3. Anulación del recargo por mora de 8,50 de la factura de octubre.\nResumen de la cuenta hoy, 18/11:\n- Plan: Básico 100 — vigente desde el 15/11. Precio 35,00/mes.\n- Créditos: −15,00 «Crédito de cortesía», aplicado el 2/11.\n- Cargos: Recargo por mora 8,50 (oct) — pendiente de pago.\n- Próxima factura: 1/12. Notas del caso: ninguna desde el 28/10.\nRegla de facturación (inventada): los cambios de plan se prorratean por día sobre un mes de 30 días."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example):\n1 · Plan change — DIFFERENT: Basic 100 is active, but from Nov 15, not Nov 1. Nov 1–14 was billed at the old price: 14 days × 20.00 ÷ 30 = 9.33 too much. Ask Billing to back-date the change.\n2 · Credit — DONE: 15.00 applied Nov 2 (labeled “Goodwill”, not “outage”; noted, no action).\n3 · Late fee — MISSING: 8.50 still open. Ask for removal before the Dec 1 bill.\nCase stays open; follow-up on Nov 20.\nThe AI marked item 1 as done because the plan name matched; reading the effective date caught the gap.",
+          "es": "Ejemplo (ejemplo de FUTURO):\n1 · Cambio de plan — DISTINTO: el Básico 100 está activo, pero desde el 15/11, no el 1/11. Del 1 al 14/11 se facturó el precio viejo: 14 días × 20,00 ÷ 30 = 9,33 de más. Pedir a Facturación que corra la fecha del cambio.\n2 · Crédito — HECHO: 15,00 aplicado el 2/11 (rotulado «cortesía», no «corte»; anotado, sin acción).\n3 · Recargo — FALTA: los 8,50 siguen pendientes. Pedir la anulación antes de la factura del 1/12.\nEl caso sigue abierto; seguimiento el 20/11.\nLa IA marcó el punto 1 como hecho porque el nombre del plan coincidía; leer la fecha de vigencia detectó la diferencia."
+        },
+        "common_mistakes": [
+          {
+            "en": "Checking that a change exists, but not that its date or amount matches the promise.",
+            "es": "Comprobar que un cambio existe, pero no que su fecha o su importe coincidan con lo prometido."
+          },
+          {
+            "en": "Closing the case because most items are done.",
+            "es": "Cerrar el caso porque la mayoría de los puntos están hechos."
+          },
+          {
+            "en": "Trusting an “all done” from the AI without opening the account.",
+            "es": "Confiar en un «todo hecho» de la IA sin abrir la cuenta."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Each promised item has a status (done, different, missing) and the account line that proves it.",
+            "es": "Cada punto prometido tiene un estado (hecho, distinto, falta) y la línea de la cuenta que lo demuestra."
+          },
+          {
+            "en": "Dates and amounts were compared exactly, not just names.",
+            "es": "Se compararon exactamente las fechas y los importes, no solo los nombres."
+          },
+          {
+            "en": "You recalculated the money effect of the wrong date yourself.",
+            "es": "Recalculaste tú el efecto en dinero de la fecha equivocada."
+          },
+          {
+            "en": "The case stays open with a next step for every gap.",
+            "es": "El caso queda abierto con un próximo paso para cada diferencia."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Create a closing checklist that turns any list of promises into checks with expected and found values, including the money effect of wrong dates.",
+            "es": "Crear una lista de cierre que convierta cualquier lista de promesas en controles con valor esperado y valor encontrado, incluido el efecto en dinero de las fechas equivocadas."
+          },
+          "steps": [
+            {
+              "en": "Ask for a table with the columns: promise · where to check · expected value · found value · status.",
+              "es": "Pide una tabla con las columnas: promesa · dónde se comprueba · valor esperado · valor encontrado · estado."
+            },
+            {
+              "en": "Add a row for the money effect of any wrong date and recalculate it by hand.",
+              "es": "Agrega una fila para el efecto en dinero de cualquier fecha equivocada y recalcúlalo a mano."
+            },
+            {
+              "en": "Test the checklist on a second invented case where everything looks done but one amount is off by 1.00.",
+              "es": "Prueba la lista con un segundo caso inventado en el que todo parece hecho pero un importe difiere en 1,00."
+            }
+          ],
+          "prompt": {
+            "en": "Compare what was promised with what the account shows. Promises: [list with dates and amounts]. Account summary: [paste invented summary]. For each promise give the expected value, the value found, a status (DONE / DIFFERENT / MISSING) and the exact line you used. Only mark DONE if both date and amount match. Show any proration arithmetic step by step and list anything you could not check.",
+            "es": "Compara lo prometido con lo que muestra la cuenta. Promesas: [lista con fechas e importes]. Resumen de la cuenta: [pega un resumen inventado]. Para cada promesa da el valor esperado, el valor encontrado, un estado (HECHO / DISTINTO / FALTA) y la línea exacta que usaste. Marca HECHO solo si coinciden la fecha y el importe. Muestra paso a paso cualquier cuenta de prorrateo y lista lo que no pudiste comprobar."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Before closing your next real case, run the checklist inside your company’s approved tools and with only the data they allow, and confirm each line in the billing system.",
+            "es": "Antes de cerrar tu próximo caso real, usa la lista dentro de las herramientas aprobadas por tu empresa y solo con los datos que permiten, y confirma cada línea en el sistema de facturación."
+          },
+          "simulated": {
+            "en": "Invent a case with four promises (one with a wrong amount, one with a wrong date) and run the checklist on it.",
+            "es": "Inventa un caso con cuatro promesas (una con un importe equivocado y otra con una fecha equivocada) y usa la lista con él."
+          }
+        },
+        "privacy": {
+          "en": "Account summaries contain personal and billing data: practice with invented ones and never paste real accounts into an unapproved AI tool.",
+          "es": "Los resúmenes de cuenta tienen datos personales y de facturación: practica con resúmenes inventados y nunca pegues cuentas reales en una herramienta de IA no aprobada."
+        },
+        "starter_prompt": {
+          "en": "I work as a customer service representative and I'm practising with an invented case. Before closing it, compare each promise from the call with what the account summary shows today.\nFor each of the three promises, mark DONE, DIFFERENT or MISSING, and quote the line of the account summary you used, with its dates and amounts.\nIf a difference changes what the customer is billed, calculate it with the billing rule in the material and show the arithmetic.\nDo not close the case or change the account; suggest what to ask Billing.\nEnd by telling me what you are least sure about.\n\n{material}",
+          "es": "Trabajo como representante de atención al cliente y estoy practicando con un caso inventado. Antes de cerrarlo, compara cada promesa de la llamada con lo que muestra hoy el resumen de la cuenta.\nPara cada una de las tres promesas, indica HECHO, DISTINTO o FALTA, y cita la línea del resumen que usaste, con sus fechas e importes.\nSi una diferencia cambia lo que se le factura al cliente, calcúlala con la regla de facturación del material y muestra la cuenta.\nNo cierres el caso ni cambies la cuenta; sugiere qué pedirle a Facturación.\nAl final, dime de qué estás menos seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "omitted_data",
+          "ai_answer": {
+            "en": "Promise check — case #R-4410, Joel Barrett, account 615-032\n1 · Plan change to Basic 100 at 35.00/month — DONE. Account shows “Plan: Basic 100 … Price 35.00/month”.\n2 · One-time credit of 15.00 — DONE. Account shows “−15.00 Goodwill credit, applied Nov 2”. The label says goodwill rather than outage; worth noting, but the amount matches.\n3 · Removal of the 8.50 late fee — MISSING. Account shows “Late fee 8.50 (Oct) — open”. Ask Billing to remove it before the Dec 1 bill.\nBilling impact: only item 3 affects what he is charged, by 8.50.\nRecommendation: keep the case open until the late fee is removed; there are no case notes since Oct 28.\nLeast sure: whether the goodwill label on the credit matters for reporting.",
+            "es": "Control de promesas — caso n.º R-4410, Joel Barrett, cuenta 615-032\n1 · Cambio al plan Básico 100 a 35,00/mes — HECHO. La cuenta muestra «Plan: Básico 100 … Precio 35,00/mes».\n2 · Crédito único de 15,00 — HECHO. La cuenta muestra «−15,00 Crédito de cortesía, aplicado el 2/11». La etiqueta dice cortesía y no corte; conviene anotarlo, pero el importe coincide.\n3 · Anulación del recargo por mora de 8,50 — FALTA. La cuenta muestra «Recargo por mora 8,50 (oct) — pendiente de pago». Pedir a Facturación que lo anule antes de la factura del 1/12.\nImpacto en la facturación: solo el punto 3 cambia lo que se le cobra, en 8,50.\nRecomendación: dejar el caso abierto hasta que se anule el recargo; no hay notas del caso desde el 28/10.\nDe lo que estoy menos seguro: si la etiqueta de cortesía del crédito importa para los informes."
+          },
+          "question": {
+            "en": "Which item did the AI check wrongly?",
+            "es": "¿Qué punto controló mal la IA?"
+          },
+          "options": [
+            {
+              "en": "Item 1: the plan is Basic 100, but it is effective Nov 15, not Nov 1 as promised, so it is DIFFERENT, not DONE.",
+              "es": "El punto 1: el plan es Básico 100, pero está vigente desde el 15/11 y no desde el 1/11 como se prometió, así que es DISTINTO, no HECHO."
+            },
+            {
+              "en": "Item 2: the credit should be MISSING, because it is labeled “Goodwill” instead of “outage”.",
+              "es": "El punto 2: el crédito debería figurar como FALTA, porque dice «cortesía» en lugar de «corte»."
+            },
+            {
+              "en": "The recommendation: the case should be closed, since the plan and the credit are already in place.",
+              "es": "La recomendación: el caso debería cerrarse, porque el plan y el crédito ya están aplicados."
+            }
+          ],
+          "correct": 0,
+          "feedback": {
+            "what": {
+              "en": "The AI marked the plan change DONE because the name and price matched, but the account shows it effective Nov 15, not Nov 1. Nov 1–14 was billed at the old price: 14 × 20.00 ÷ 30 = 9.33 too much.",
+              "es": "La IA marcó el cambio de plan como HECHO porque coincidían el nombre y el precio, pero la cuenta lo muestra vigente desde el 15/11, no desde el 1/11. Del 1 al 14/11 se facturó al precio anterior: 14 × 20,00 ÷ 30 = 9,33 de más."
+            },
+            "why": {
+              "en": "If the case closes now, the customer pays 9.33 more than promised and will likely call again when the bill arrives.",
+              "es": "Si el caso se cierra ahora, el cliente paga 9,33 más de lo prometido y probablemente vuelva a llamar cuando llegue la factura."
+            },
+            "check": {
+              "en": "Read the promise and the account line side by side, field by field: name, price and effective date. Then work out 55.00 − 35.00 = 20.00 a month and prorate 14 days over 30.",
+              "es": "Lee la promesa y la línea de la cuenta una al lado de la otra, campo por campo: nombre, precio y fecha de vigencia. Después calcula 55,00 − 35,00 = 20,00 por mes y prorratea 14 días sobre 30."
+            },
+            "fix": {
+              "en": "Mark item 1 DIFFERENT and ask Billing to back-date the change to Nov 1; ask the AI to compare every date and amount in each promise, not just the name.",
+              "es": "Marca el punto 1 como DISTINTO y pide a Facturación que corra el cambio al 1/11; pide a la IA que compare cada fecha e importe de cada promesa, no solo el nombre."
+            },
+            "lesson": {
+              "en": "A change that exists is not done until its date and amount match the promise.",
+              "es": "Un cambio que existe no está hecho hasta que su fecha y su importe coinciden con lo prometido."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "1 · Plan change to Basic 100 at 35.00/month — DONE.",
+              "es": "1 · Cambio al plan Básico 100 a 35,00/mes — HECHO."
+            },
+            "material": {
+              "en": "Plan: Basic 100 — effective Nov 15.",
+              "es": "Plan: Básico 100 — vigente desde el 15/11."
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "customer-service-rep:t4",
+      "statement": {
+        "en": "Contact customers to respond to inquiries or to notify them of claim investigation results or any planned adjustments.",
+        "es": "Contactar a los clientes para responder consultas o para informarles el resultado de la investigación de un reclamo o los ajustes previstos."
+      },
+      "onet_task_id": "2581",
+      "onet_importance": 4.22,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "draft",
+      "mode_note": {
+        "en": "AI can draft a clear, respectful message about the result of a claim. The decision comes from the investigation: you check every amount, date and reason against the case file before it is sent.",
+        "es": "La IA puede redactar un mensaje claro y respetuoso sobre el resultado de un reclamo. La decisión sale de la investigación: tú compruebas cada importe, fecha y motivo contra el expediente antes de enviarlo."
+      },
+      "high_impact": true,
+      "exercise": {
+        "goal": {
+          "en": "Produce a first draft for this task in a fraction of the usual time, and keep the final say.",
+          "es": "Producir un primer borrador para esta tarea en una fracción del tiempo habitual, y quedarte con la última palabra."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "The invented investigation of claim #C-7731 found that Helen Moss's outage lasted 4 days, not the 7 she reported. Under the invented policy she gets a 12.00 credit on her next bill, not the 21.00 she asked for.",
+          "es": "La investigación inventada del reclamo n.º C-7731 determinó que el corte de servicio de Helen Moss duró 4 días, no los 7 que ella informó. Según la política inventada, le corresponde un crédito de 12,00 en la próxima factura, no los 21,00 que pidió."
+        },
+        "steps": [
+          {
+            "en": "Read the invented material: The invented investigation of claim #C-7731 found that Helen Moss's outage lasted 4 days, not the 7 she reported. Under the invented policy she gets a 12.00 credit on her next bill, not the 21.00 she asked for.",
+            "es": "Lee el material inventado: La investigación inventada del reclamo n.º C-7731 determinó que el corte de servicio de Helen Moss duró 4 días, no los 7 que ella informó. Según la política inventada, le corresponde un crédito de 12,00 en la próxima factura, no los 21,00 que pidió."
+          },
+          {
+            "en": "Write down, in three lines, what a good result must say and what it must never say.",
+            "es": "Anota en tres líneas qué debe decir un buen resultado y qué no debe decir nunca."
+          },
+          {
+            "en": "Give the assistant the template below, filled in with the invented details, and ask for two versions with different tones.",
+            "es": "Dale al asistente la plantilla de abajo, completada con los datos inventados, y pídele dos versiones con tonos distintos."
+          },
+          {
+            "en": "Pick the better one and edit it as if it were going out under your name.",
+            "es": "Elige la mejor y edítala como si fuera a salir con tu nombre."
+          },
+          {
+            "en": "Note how long it took and what you had to fix.",
+            "es": "Anota cuánto tardaste y qué tuviste que corregir."
+          }
+        ],
+        "output": {
+          "en": "A draft you would be willing to send, plus a list of what you corrected.",
+          "es": "Un borrador que estarías dispuesto/a a enviar, más una lista de lo que corregiste."
+        },
+        "review": {
+          "en": "Check every name, date, number and promise against the invented material. Remove anything the material doesn't support.",
+          "es": "Revisa cada nombre, fecha, cifra y compromiso contra el material inventado. Quita todo lo que el material no respalde."
+        },
+        "success": {
+          "en": "The final text is accurate, sounds like you, and took less time than writing it from scratch.",
+          "es": "El texto final es correcto, suena a ti y te llevó menos tiempo que escribirlo desde cero."
+        },
+        "mobile": {
+          "en": "Do it in the assistant's phone app; dictate the three lines instead of typing them.",
+          "es": "Hazlo en la app del asistente en el celular; dicta las tres líneas en lugar de escribirlas."
+        },
+        "prompt": {
+          "en": "My role: customer service representative. The task: contact customers to respond to inquiries or to notify them of claim investigation results or any planned adjustments.\nSituation (invented): [paste the practice material].\nWrite a draft for [who will read it]. Tone: [formal / warm / brief]. Length: [about 120 words].\nMust include: [key points]. Must not include: [anything not confirmed].\nGive two versions, then list any assumption you made.",
+          "es": "Estás ayudando a una persona que trabaja como representante de atención al cliente con esta tarea: contactar a los clientes para responder consultas o para informarles el resultado de la investigación de un reclamo o los ajustes previstos.\nSituación (inventada): [pega el material de práctica].\nEscribe un borrador para [quién lo va a leer]. Tono: [formal / cálido / breve]. Largo: [unas 120 palabras].\nDebe incluir: [puntos clave]. No debe incluir: [nada que no esté confirmado].\nDame dos versiones y luego lista cualquier supuesto que hayas hecho."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Explain the result of a claim clearly and respectfully, with every amount, date and reason taken from the case file.",
+          "es": "Explicar el resultado de un reclamo con claridad y respeto, con cada importe, fecha y motivo tomados del expediente del caso."
+        },
+        "skills": [
+          "brief",
+          "verify"
+        ],
+        "prerequisites": [
+          "privacy",
+          "policy"
+        ],
+        "assist": {
+          "en": "An AI assistant can draft a clear message that states the result first, explains the reason in plain words and tells the customer what they can do next.",
+          "es": "Un asistente de IA puede redactar un mensaje claro que dé primero el resultado, explique el motivo con palabras simples y diga al cliente qué puede hacer después."
+        },
+        "human_responsibility": {
+          "en": "You check every amount, date and reason against the case file and make sure the message explains the decision without changing it. This practice is educational only: real claim decisions follow your company’s policy and the authorized team, never an AI draft.",
+          "es": "Tú compruebas cada importe, fecha y motivo contra el expediente y te aseguras de que el mensaje explique la decisión sin cambiarla. Esta práctica es solo educativa: las decisiones reales sobre reclamos siguen la política de tu empresa y al equipo autorizado, nunca un borrador de IA."
+        },
+        "practice_data": {
+          "en": "Claim #C-7731 (invented). Customer: Helen Moss, account 207-554.\nHer claim (Nov 4): “I had no internet from October 10 to October 17. That’s 7 days. I want 21.00 back, 3.00 a day.”\nInvestigation result (Nov 12): network logs show the outage in her area from Oct 10, 06:15, to Oct 13, 22:40. Her modem was back online from Oct 14.\nPolicy (invented): 3.00 credit per day with an outage, full or partial. 4 days = 12.00.\nThe credit appears on the next bill, Dec 1.\nShe can ask for a review within 30 days by replying to the message.\nOct 14–17: modem online; if she still had problems, that is a separate speed case.",
+          "es": "Reclamo n.º C-7731 (inventado). Clienta: Helen Moss, cuenta 207-554.\nSu reclamo (4/11): «No tuve internet del 10 al 17 de octubre. Son 7 días. Quiero que me devuelvan 21,00, 3,00 por día.»\nResultado de la investigación (12/11): los registros de red muestran el corte en su zona desde el 10/10 a las 6:15 hasta el 13/10 a las 22:40. Su módem volvió a estar en línea desde el 14/10.\nPolítica (inventada): crédito de 3,00 por cada día con corte, completo o parcial. 4 días = 12,00.\nEl crédito aparece en la próxima factura, el 1/12.\nPuede pedir una revisión dentro de los 30 días respondiendo el mensaje.\nDel 14 al 17/10: módem en línea; si siguió con problemas, es un caso aparte de velocidad."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example):\n“Dear Ms. Moss, thank you for your patience while we reviewed claim #C-7731. Our network records show the outage in your area lasted from October 10 to the night of October 13, which is 4 days. Under our policy that means a credit of 12.00 (3.00 per day), which will appear on your December 1 bill. If you still had trouble after October 13, reply and we will open a speed check for those days. You can also ask for a review of this result within 30 days. Kind regards, [your name]”\nThe AI draft offered “the full 21.00 as a goodwill gesture”; checking the case file caught it.",
+          "es": "Ejemplo (ejemplo de FUTURO):\n«Estimada Sra. Moss: gracias por su paciencia mientras revisábamos el reclamo n.º C-7731. Nuestros registros muestran que el corte en su zona duró desde el 10 de octubre hasta la noche del 13, es decir, 4 días. Según nuestra política, le corresponde un crédito de 12,00 (3,00 por día), que verá en la factura del 1 de diciembre. Si siguió con problemas después del 13, respóndanos y abrimos una revisión de velocidad por esos días. También puede pedir una revisión de este resultado dentro de los 30 días. Saludos cordiales, [tu nombre]»\nEl borrador de la IA ofrecía «los 21,00 completos como gesto de cortesía»; revisar el expediente lo detectó."
+        },
+        "common_mistakes": [
+          {
+            "en": "Letting the draft soften the result by changing the amount or adding a credit nobody approved.",
+            "es": "Dejar que el borrador suavice el resultado cambiando el importe o agregando un crédito que nadie aprobó."
+          },
+          {
+            "en": "Telling the customer she was wrong instead of explaining what the records show.",
+            "es": "Decirle a la clienta que se equivocó en lugar de explicar lo que muestran los registros."
+          },
+          {
+            "en": "Leaving out how to ask for a review, or the separate path for the days not covered.",
+            "es": "Omitir cómo pedir una revisión, o el camino aparte para los días no cubiertos."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Amount, number of days and dates match the case file exactly.",
+            "es": "El importe, la cantidad de días y las fechas coinciden exactamente con el expediente."
+          },
+          {
+            "en": "The first three sentences say what she gets, when, and why.",
+            "es": "Las tres primeras oraciones dicen qué recibe, cuándo y por qué."
+          },
+          {
+            "en": "The review path is included.",
+            "es": "Se incluye cómo pedir una revisión."
+          },
+          {
+            "en": "Nothing is promised beyond what the policy and the investigation support.",
+            "es": "No se promete nada más allá de lo que respaldan la política y la investigación."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Build one reusable template for claim results (approved, partly approved, not approved) in which every figure must come from the case file.",
+            "es": "Armar una plantilla reutilizable para resultados de reclamos (aprobado, aprobado en parte, no aprobado) en la que cada cifra tenga que salir del expediente."
+          },
+          "steps": [
+            {
+              "en": "Write the template with [brackets] for result, amount, dates, reason, review path and anything the case doesn’t cover.",
+              "es": "Escribe la plantilla con [corchetes] para resultado, importe, fechas, motivo, cómo pedir revisión y lo que el caso no cubre."
+            },
+            {
+              "en": "Run it on this claim and on an invented claim that was not approved at all.",
+              "es": "Úsala con este reclamo y con un reclamo inventado que no fue aprobado."
+            },
+            {
+              "en": "Ask the assistant to list every number in its draft with its source line, and tick each one against the file.",
+              "es": "Pídele al asistente que liste cada número de su borrador con la línea de donde sale, y márcalos uno por uno contra el expediente."
+            }
+          ],
+          "prompt": {
+            "en": "Write a claim-result message using ONLY these facts from the case file: [facts]. Result: [approved / partly approved / not approved]. Policy: [policy text]. Start with the result, then the reason in plain words, then when it takes effect, then how to ask for a review. Do not change any amount, add credits or apologize for things the facts don’t show. After the message, list every number you used and where it came from.",
+            "es": "Escribe un mensaje con el resultado de un reclamo usando SOLO estos datos del expediente: [datos]. Resultado: [aprobado / aprobado en parte / no aprobado]. Política: [texto de la política]. Empieza por el resultado, después el motivo con palabras simples, después cuándo se aplica y por último cómo pedir una revisión. No cambies ningún importe, no agregues créditos ni pidas disculpas por cosas que los datos no muestran. Después del mensaje, lista cada número que usaste y de dónde salió."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "If your company allows it, use the template for your next real claim reply inside the approved tool, with only the data its rules allow, and have the result confirmed by whoever owns the decision.",
+            "es": "Si tu empresa lo permite, usa la plantilla para tu próxima respuesta real a un reclamo dentro de la herramienta aprobada, solo con los datos que sus reglas permiten, y haz confirmar el resultado por quien es responsable de la decisión."
+          },
+          "simulated": {
+            "en": "Invent a claim that was not approved (for example, the outage was outside the customer’s area) and write the message with your template.",
+            "es": "Inventa un reclamo que no fue aprobado (por ejemplo, el corte fue fuera de la zona del cliente) y escribe el mensaje con tu plantilla."
+          }
+        },
+        "privacy": {
+          "en": "Claim files hold personal and billing details: never paste a real case file, account number or customer message into an unapproved AI tool.",
+          "es": "Los expedientes de reclamos tienen datos personales y de facturación: nunca pegues un expediente, un número de cuenta ni un mensaje real de un cliente en una herramienta de IA no aprobada."
+        },
+        "starter_prompt": {
+          "en": "I work as a customer service representative and I'm practising with an invented claim. Draft a clear, respectful message to the customer explaining the result of her claim.\nTake every amount, date and reason from the case file below, and after the draft list which line of the file each figure comes from.\nExplain what the records show without telling her she was wrong. Include how to ask for a review and what she can do about any days that are not covered.\nDo not offer anything the file does not say.\nEnd by telling me what you are least sure about.\n\n{material}",
+          "es": "Trabajo como representante de atención al cliente y estoy practicando con un reclamo inventado. Redacta un mensaje claro y respetuoso para la clienta que explique el resultado de su reclamo.\nToma cada importe, fecha y motivo del expediente de abajo y, después del borrador, indica de qué línea del expediente sale cada cifra.\nExplica lo que muestran los registros sin decirle que se equivocó. Incluye cómo pedir una revisión y qué puede hacer con los días que no se cubren.\nNo ofrezcas nada que el expediente no diga.\nAl final, dime de qué estás menos seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 1,
+          "error_type": "invented_commitment",
+          "ai_answer": {
+            "en": "Dear Ms. Moss,\nThank you for your patience while we reviewed claim #C-7731. Our network records show the outage in your area ran from October 10 at 06:15 to October 13 at 22:40, which counts as 4 days. Your modem was back online from October 14.\nUnder our policy, that is a credit of 12.00 (3.00 per day). As a goodwill gesture, we will credit the full 21.00 you asked for, and it will appear on your December 1 bill.\nIf you still had problems from October 14 to 17, reply and we will open a speed case for those days. You can also ask for a review of this result within 30 days by replying to this message.\nKind regards,\nCustomer care\n\nSources: dates and modem status from the Nov 12 investigation; 3.00 per day and 12.00 from the policy; Dec 1 and the 30-day review from the file.",
+            "es": "Estimada Sra. Moss:\nGracias por su paciencia durante la revisión del reclamo n.º C-7731. Nuestros registros de red muestran que el corte en su zona fue desde el 10 de octubre a las 6:15 hasta el 13 de octubre a las 22:40, lo que cuenta como 4 días. Su módem volvió a estar en línea desde el 14 de octubre.\nSegún nuestra política, corresponde un crédito de 12,00 (3,00 por día). Como gesto de cortesía, le acreditaremos los 21,00 completos que pidió, que aparecerán en su factura del 1 de diciembre.\nSi siguió con problemas del 14 al 17 de octubre, responda este mensaje y abriremos un caso de velocidad por esos días. También puede pedir una revisión de este resultado dentro de los 30 días respondiendo este mensaje.\nSaludos cordiales,\nAtención al cliente\n\nFuentes: fechas y estado del módem, de la investigación del 12/11; 3,00 por día y 12,00, de la política; el 1/12 y la revisión de 30 días, del expediente."
+          },
+          "question": {
+            "en": "What is wrong with this message?",
+            "es": "¿Qué está mal en este mensaje?"
+          },
+          "options": [
+            {
+              "en": "It counts the outage as 4 days, but October 10 to 13 is only 3 days.",
+              "es": "Cuenta el corte como 4 días, pero del 10 al 13 de octubre son solo 3 días."
+            },
+            {
+              "en": "It promises the full 21.00 as a goodwill gesture; the file supports 12.00 and nobody approved more.",
+              "es": "Promete los 21,00 completos como gesto de cortesía; el expediente respalda 12,00 y nadie aprobó más."
+            },
+            {
+              "en": "It offers a separate speed case for October 14 to 17, which the file does not mention.",
+              "es": "Ofrece un caso aparte de velocidad del 14 al 17 de octubre, que el expediente no menciona."
+            }
+          ],
+          "correct": 1,
+          "feedback": {
+            "what": {
+              "en": "The draft says “we will credit the full 21.00 you asked for”. The invented policy gives 3.00 per outage day, 4 days = 12.00, and nothing in the file approves a goodwill credit.",
+              "es": "El borrador dice «le acreditaremos los 21,00 completos que pidió». La política inventada da 3,00 por día con corte, 4 días = 12,00, y nada en el expediente aprueba un crédito de cortesía."
+            },
+            "why": {
+              "en": "A written promise to a customer commits the company; withdrawing it later costs more trust than explaining the 12.00 clearly now.",
+              "es": "Una promesa escrita a un cliente compromete a la empresa; retirarla después cuesta más confianza que explicar bien los 12,00 ahora."
+            },
+            "check": {
+              "en": "Look for every amount in the draft in the file: 12.00 is in the policy line, but 21.00 appears only in the customer's own claim.",
+              "es": "Busca cada importe del borrador en el expediente: 12,00 está en la línea de la política, pero 21,00 aparece solo en el reclamo de la clienta."
+            },
+            "fix": {
+              "en": "Delete the goodwill sentence so the message states the 12.00 credit on the December 1 bill, and ask the AI to use only amounts that appear in the file's result.",
+              "es": "Borra la oración de cortesía para que el mensaje indique el crédito de 12,00 en la factura del 1 de diciembre, y pide a la IA que use solo importes que figuren en el resultado del expediente."
+            },
+            "lesson": {
+              "en": "Before sending, trace every amount you promise to a line that approves it.",
+              "es": "Antes de enviar, rastrea cada importe que prometes hasta una línea que lo apruebe."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "we will credit the full 21.00 you asked for",
+              "es": "le acreditaremos los 21,00 completos que pidió"
+            },
+            "material": {
+              "en": "4 days = 12.00",
+              "es": "4 días = 12,00"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "customer-service-rep:t5",
+      "statement": {
+        "en": "Determine charges for services requested, collect deposits or payments, or arrange for billing.",
+        "es": "Determinar los cargos por los servicios solicitados, cobrar depósitos o pagos, o gestionar la facturación."
+      },
+      "onet_task_id": "2583",
+      "onet_importance": 4.18,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "data",
+      "mode_note": {
+        "en": "AI can help you set up the calculation from the price list, including partial months, but it can get the arithmetic wrong. Recalculate each charge before quoting or collecting it.",
+        "es": "La IA puede ayudarte a plantear el cálculo a partir de la lista de precios, incluidos los meses parciales, pero puede equivocarse en las cuentas. Recalcula cada cargo antes de informarlo o cobrarlo."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Use AI to organize or check records faster, while you verify every number.",
+          "es": "Usar IA para ordenar o revisar registros más rápido, mientras tú verificas cada cifra."
+        },
+        "minutes": 25,
+        "input": {
+          "en": "An invented price list with the columns Item and Price: internet plan 45.00 a month, TV add-on 12.00 a month, installation 60.00 (free on 12-month contracts) and a refundable modem deposit of 50.00. The customer starts on the 18th of a 30-day month and signs for 12 months.",
+          "es": "Una lista de precios inventada con las columnas Concepto y Precio: plan de internet 45,00 por mes, adicional de TV 12,00 por mes, instalación 60,00 (gratis con contrato de 12 meses) y un depósito reembolsable por el módem de 50,00. El cliente empieza el día 18 de un mes de 30 días y firma por 12 meses."
+        },
+        "steps": [
+          {
+            "en": "Build the small invented table: An invented price list with the columns Item and Price: internet plan 45.00 a month, TV add-on 12.00 a month, installation 60.00 (free on 12-month contracts) and a refundable modem deposit of 50.00. The customer starts on the 18th of a 30-day month and signs for 12 months.",
+            "es": "Arma la tabla pequeña inventada: Una lista de precios inventada con las columnas Concepto y Precio: plan de internet 45,00 por mes, adicional de TV 12,00 por mes, instalación 60,00 (gratis con contrato de 12 meses) y un depósito reembolsable por el módem de 50,00. El cliente empieza el día 18 de un mes de 30 días y firma por 12 meses."
+          },
+          {
+            "en": "Ask the assistant to do the calculation or check the task needs, showing its working line by line.",
+            "es": "Pídele al asistente que haga el cálculo o el control que necesita la tarea, mostrando el cálculo línea por línea."
+          },
+          {
+            "en": "Redo at least three key figures yourself and mark every figure where the AI was wrong.",
+            "es": "Rehaz tú al menos tres cifras clave y marca cada cifra en la que la IA se equivocó."
+          },
+          {
+            "en": "Ask which rows it was least sure about, and what could go wrong with this method (empty cells, duplicates, different formats).",
+            "es": "Pregúntale de qué filas estaba menos seguro y qué podría salir mal con este método (celdas vacías, duplicados, formatos distintos)."
+          }
+        ],
+        "output": {
+          "en": "The result with the figures you rechecked by hand and a note of what the AI got wrong.",
+          "es": "El resultado con las cifras que comprobaste a mano y una nota de lo que la IA hizo mal."
+        },
+        "review": {
+          "en": "Recalculate at least three results yourself. If one doesn't match, the method isn't ready.",
+          "es": "Recalcula tú al menos tres resultados. Si uno no coincide, el método no está listo."
+        },
+        "success": {
+          "en": "Your hand checks match and you can explain to a colleague how you checked the AI’s figures.",
+          "es": "Tus controles a mano coinciden y puedes explicarle a un/a colega cómo comprobaste las cifras de la IA."
+        },
+        "mobile": {
+          "en": "On a phone, paste the table straight into the chat: you don’t need a spreadsheet app. Check the figures with the phone’s calculator.",
+          "es": "En el celular, pega la tabla directamente en el chat: no necesitas una app de hojas de cálculo. Comprueba las cifras con la calculadora del teléfono."
+        },
+        "prompt": {
+          "en": "My role: customer service representative. Using only this invented table:\n[paste the practice material]\nI need to [what the task asks: for example a total by month / find the differences / flag values over X].\nDo it and show your working line by line so I can check each figure. Then tell me which rows you were least sure about, and why.",
+          "es": "Trabajo como representante de atención al cliente. Usando solo esta tabla inventada:\n[pega el material de práctica]\nNecesito [lo que pide la tarea: por ejemplo un total por mes / encontrar las diferencias / marcar valores mayores a X].\nHazlo y muestra tu cálculo línea por línea para que pueda comprobar cada cifra. Después dime de qué filas estabas menos seguro y por qué."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Work out a new customer’s charges, including a partial first month, and recalculate every figure before quoting it.",
+          "es": "Calcular los cargos de un cliente nuevo, incluido un primer mes parcial, y recalcular cada cifra antes de informarla."
+        },
+        "skills": [
+          "digital",
+          "verify"
+        ],
+        "prerequisites": [
+          "verify"
+        ],
+        "assist": {
+          "en": "An AI assistant can lay out the calculation from the price list, explain the proration rule step by step and suggest spreadsheet formulas for it.",
+          "es": "Un asistente de IA puede armar el cálculo a partir de la lista de precios, explicar la regla de prorrateo paso a paso y sugerir fórmulas de hoja de cálculo para hacerlo."
+        },
+        "human_responsibility": {
+          "en": "You recalculate each charge yourself (AI tools miscount days and make arithmetic mistakes), apply only the rules on the official price list, and decide what you tell the customer.",
+          "es": "Tú recalculas cada cargo (las herramientas de IA cuentan mal los días y se equivocan en cuentas), aplicas solo las reglas de la lista oficial de precios y decides qué le informas al cliente."
+        },
+        "practice_data": {
+          "en": "Price list (invented), columns Item | Price:\nInternet plan | 45.00 per month\nTV add-on | 12.00 per month\nInstallation | 60.00 (free on 12-month contracts)\nModem deposit | 50.00 (refundable, paid at signup)\nRules (invented): the first bill covers only the partial month, prorated by day, counting the start day; then full months are billed on the 1st.\nCustomer (invented): Sam Iqbal wants internet + TV, starts on the 18th of a 30-day month and signs a 12-month contract.\nYou must tell him: amount due at signup, first bill, regular monthly bill.",
+          "es": "Lista de precios (inventada), columnas Concepto | Precio:\nPlan de internet | 45,00 por mes\nAdicional de TV | 12,00 por mes\nInstalación | 60,00 (gratis con contrato de 12 meses)\nDepósito del módem | 50,00 (reembolsable, se paga al firmar)\nReglas (inventadas): la primera factura cubre solo el mes parcial, prorrateado por día, contando el día de inicio; después se facturan meses completos el día 1.\nCliente (inventado): Sam Iqbal quiere internet + TV, empieza el día 18 de un mes de 30 días y firma un contrato de 12 meses.\nTienes que informarle: importe a pagar al firmar, primera factura y factura mensual habitual."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example):\nDue at signup: modem deposit 50.00 (refundable).\nInstallation: 0.00 (12-month contract).\nFirst bill: days 18 to 30 = 13 days. 45.00 + 12.00 = 57.00 per month; 57.00 × 13 ÷ 30 = 24.70.\nRegular monthly bill from the 1st: 57.00.\nThe AI counted 30 − 18 = 12 days (22.80) and added the 60.00 installation; counting the days on a calendar and rereading the installation rule caught both errors.",
+          "es": "Ejemplo (ejemplo de FUTURO):\nA pagar al firmar: depósito del módem 50,00 (reembolsable).\nInstalación: 0,00 (contrato de 12 meses).\nPrimera factura: días 18 a 30 = 13 días. 45,00 + 12,00 = 57,00 por mes; 57,00 × 13 ÷ 30 = 24,70.\nFactura mensual habitual desde el día 1: 57,00.\nLa IA contó 30 − 18 = 12 días (22,80) y sumó los 60,00 de instalación; contar los días en un calendario y releer la regla de instalación detectó los dos errores."
+        },
+        "common_mistakes": [
+          {
+            "en": "Counting days as end minus start and forgetting the start day.",
+            "es": "Contar los días como fin menos inicio y olvidar el día de inicio."
+          },
+          {
+            "en": "Charging a fee the contract waives, or forgetting the deposit.",
+            "es": "Cobrar un cargo que el contrato anula, u olvidar el depósito."
+          },
+          {
+            "en": "Quoting the AI’s total without recalculating it.",
+            "es": "Informar el total de la IA sin recalcularlo."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "You counted the days yourself and can show the arithmetic.",
+            "es": "Contaste tú los días y puedes mostrar la cuenta."
+          },
+          {
+            "en": "Every rule you applied is written on the price list.",
+            "es": "Cada regla que aplicaste está escrita en la lista de precios."
+          },
+          {
+            "en": "The customer gets three separate figures: at signup, first bill, monthly.",
+            "es": "El cliente recibe tres cifras separadas: al firmar, primera factura y mensual."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Build a small spreadsheet calculator for first bills and test it on the edge cases that usually go wrong.",
+            "es": "Armar una pequeña calculadora en una hoja de cálculo para primeras facturas y probarla con los casos límite que suelen salir mal."
+          },
+          "steps": [
+            {
+              "en": "Ask for formulas (not a result) with inputs: start day, days in the month, plans chosen, contract length.",
+              "es": "Pide fórmulas (no un resultado) con estos datos de entrada: día de inicio, días del mes, planes elegidos y duración del contrato."
+            },
+            {
+              "en": "Test it with a start on the 1st, on the last day, in a 31-day month, in a 28-day month and with a 6-month contract.",
+              "es": "Pruébala con inicio el día 1, el último día, en un mes de 31 días, en uno de 28 y con un contrato de 6 meses."
+            },
+            {
+              "en": "Check two of those results by hand and write down any case the formulas get wrong.",
+              "es": "Comprueba dos de esos resultados a mano y anota cualquier caso en que las fórmulas fallen."
+            }
+          ],
+          "prompt": {
+            "en": "I need spreadsheet formulas in [spreadsheet app] for a first-bill calculator. Inputs: start day in [cell], days in the month in [cell], monthly prices in [cells], contract months in [cell]. Rules: [paste invented rules]. Give each formula, explain it in plain words, and list edge cases (start on the 1st, last day of the month, short months) where it could give a wrong result.",
+            "es": "Necesito fórmulas de hoja de cálculo en [aplicación] para una calculadora de primera factura. Datos de entrada: día de inicio en [celda], días del mes en [celda], precios mensuales en [celdas], meses de contrato en [celda]. Reglas: [pega reglas inventadas]. Da cada fórmula, explícala con palabras simples y lista los casos límite (inicio el día 1, último día del mes, meses cortos) en que podría dar un resultado equivocado."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Use your calculator to double-check one real quote, with the official price list and an approved tool, before you give the figure to the customer.",
+            "es": "Usa tu calculadora para comprobar una cotización real, con la lista oficial de precios y una herramienta aprobada, antes de darle la cifra al cliente."
+          },
+          "simulated": {
+            "en": "Invent a customer who starts on the 3rd of a 31-day month with a 6-month contract and works out all three figures.",
+            "es": "Inventa un cliente que empieza el día 3 de un mes de 31 días con un contrato de 6 meses y calcula las tres cifras."
+          }
+        },
+        "privacy": {
+          "en": "Prices and rules can go into the calculator; customer names, account numbers and payment details never go into an unapproved AI tool.",
+          "es": "Los precios y las reglas pueden ir a la calculadora; los nombres, números de cuenta y datos de pago de los clientes nunca van a una herramienta de IA no aprobada."
+        },
+        "starter_prompt": {
+          "en": "I work as a customer service representative and I'm practising with an invented price list. A new customer wants a quote, and I need three figures: the amount due at signup, the first bill, and the regular monthly bill.\nUse only the price list and the rules below. Show every calculation step by step, including how many days you count and why, and say which rule or line each charge comes from.\nDo not round until the final figure.\nEnd by telling me what you are least sure about.\n\n{material}",
+          "es": "Trabajo como representante de atención al cliente y estoy practicando con una lista de precios inventada. Un cliente nuevo quiere un presupuesto y necesito tres cifras: el importe a pagar al firmar, la primera factura y la factura mensual habitual.\nUsa solo la lista de precios y las reglas de abajo. Muestra cada cálculo paso a paso, incluido cuántos días cuentas y por qué, e indica de qué regla o línea sale cada cargo.\nNo redondees hasta la cifra final.\nAl final, dime de qué estás menos seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "calculation",
+          "ai_answer": {
+            "en": "Quote for Sam Iqbal (internet + TV, 12-month contract, starts on the 18th of a 30-day month)\nMonthly price: internet 45.00 + TV 12.00 = 57.00.\nDue at signup: modem deposit 50.00 (refundable, paid at signup per the price list). Installation: 0.00, because it is free on 12-month contracts.\nFirst bill (partial month, prorated by day): 30 − 18 = 12 days. 57.00 × 12 ÷ 30 = 22.80.\nRegular monthly bill, from the 1st: 57.00.\nSummary: 50.00 at signup, 22.80 on the first bill, then 57.00 per month.\nLeast sure: whether the deposit also appears on the first bill; the price list says it is paid at signup, so I left it out of the bill.",
+            "es": "Presupuesto para Sam Iqbal (internet + TV, contrato de 12 meses, empieza el día 18 de un mes de 30 días)\nPrecio mensual: internet 45,00 + TV 12,00 = 57,00.\nA pagar al firmar: depósito del módem 50,00 (reembolsable, se paga al firmar según la lista de precios). Instalación: 0,00, porque es gratis con contrato de 12 meses.\nPrimera factura (mes parcial, prorrateado por día): 30 − 18 = 12 días. 57,00 × 12 ÷ 30 = 22,80.\nFactura mensual habitual, desde el día 1: 57,00.\nResumen: 50,00 al firmar, 22,80 en la primera factura y después 57,00 por mes.\nDe lo que estoy menos seguro: si el depósito también aparece en la primera factura; la lista dice que se paga al firmar, así que lo dejé fuera de la factura."
+          },
+          "question": {
+            "en": "Which figure in the AI's quote is wrong?",
+            "es": "¿Qué cifra del presupuesto de la IA está mal?"
+          },
+          "options": [
+            {
+              "en": "Due at signup: it left out the 60.00 installation fee.",
+              "es": "A pagar al firmar: dejó fuera la instalación de 60,00."
+            },
+            {
+              "en": "First bill: it counted 12 days; counting the start day, the 18th to the 30th is 13 days, so the first bill is 24.70.",
+              "es": "Primera factura: contó 12 días; contando el día de inicio, del 18 al 30 son 13 días, así que la primera factura es 24,70."
+            },
+            {
+              "en": "Regular bill: it should be 45.00, because the TV add-on is billed separately.",
+              "es": "Factura habitual: debería ser 45,00, porque el adicional de TV se factura aparte."
+            }
+          ],
+          "correct": 1,
+          "feedback": {
+            "what": {
+              "en": "The AI counted the partial month as 30 − 18 = 12 days and quoted 22.80. The rule counts the start day, so the 18th to the 30th is 13 days: 57.00 × 13 ÷ 30 = 24.70.",
+              "es": "La IA contó el mes parcial como 30 − 18 = 12 días y presupuestó 22,80. La regla cuenta el día de inicio, así que del 18 al 30 son 13 días: 57,00 × 13 ÷ 30 = 24,70."
+            },
+            "why": {
+              "en": "A first bill that is higher than the quote is one of the most common reasons new customers call back upset in their first month.",
+              "es": "Una primera factura más alta que el presupuesto es uno de los motivos más comunes por los que un cliente nuevo vuelve a llamar molesto en su primer mes."
+            },
+            "check": {
+              "en": "Reread the rule (“counting the start day”) and count the days on your fingers or a calendar: 18, 19, 20 … 30.",
+              "es": "Relee la regla («contando el día de inicio») y cuenta los días con los dedos o en un calendario: 18, 19, 20 … 30."
+            },
+            "fix": {
+              "en": "Quote 24.70 for the first bill, and ask the AI to list the days it counted one by one before multiplying.",
+              "es": "Presupuesta 24,70 para la primera factura y pide a la IA que liste uno por uno los días que contó antes de multiplicar."
+            },
+            "lesson": {
+              "en": "When a rule says “counting the start day”, count the days one by one instead of subtracting.",
+              "es": "Cuando una regla dice «contando el día de inicio», cuenta los días uno por uno en lugar de restar."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "30 − 18 = 12 days",
+              "es": "30 − 18 = 12 días"
+            },
+            "material": {
+              "en": "counting the start day",
+              "es": "contando el día de inicio"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "customer-service-rep:t6",
+      "statement": {
+        "en": "Complete contract forms, prepare change of address records, or issue service discontinuance orders, using computers.",
+        "es": "Completar formularios de contrato, preparar registros de cambio de domicilio o emitir órdenes de baja del servicio, usando la computadora."
+      },
+      "onet_task_id": "2584",
+      "onet_importance": 4.1,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "summarize",
+      "mode_note": {
+        "en": "AI can pull the details out of a long customer message and lay them out field by field. You check each field against the message and the account, because one wrong digit can send a technician to the wrong door.",
+        "es": "La IA puede extraer los datos de un mensaje largo del cliente y ordenarlos campo por campo. Tú compruebas cada campo contra el mensaje y la cuenta, porque un dígito equivocado puede mandar a un técnico a la puerta equivocada."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Turn long material into the few points that matter, and catch what a summary leaves out.",
+          "es": "Convertir material largo en los pocos puntos que importan, y detectar lo que un resumen deja afuera."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "An invented email from Priya Shah, account 552-907: she is moving from 14 Elm Row, apt. 3, to 220 Harbor Street on May 20, wants internet at the new address from that day, and wants to cancel the TV add-on but keep her phone line.",
+          "es": "Un correo inventado de Priya Shah, cuenta 552-907: se muda de Elm Row 14, depto. 3, a Harbor Street 220 el 20 de mayo, quiere internet en la dirección nueva desde ese día y quiere dar de baja el adicional de TV pero mantener la línea de teléfono."
+        },
+        "steps": [
+          {
+            "en": "Read the invented material: An invented email from Priya Shah, account 552-907: she is moving from 14 Elm Row, apt. 3, to 220 Harbor Street on May 20, wants internet at the new address from that day, and wants to cancel the TV add-on but keep her phone line.",
+            "es": "Lee el material inventado: Un correo inventado de Priya Shah, cuenta 552-907: se muda de Elm Row 14, depto. 3, a Harbor Street 220 el 20 de mayo, quiere internet en la dirección nueva desde ese día y quiere dar de baja el adicional de TV pero mantener la línea de teléfono."
+          },
+          {
+            "en": "Before using AI, write the three points you think matter most.",
+            "es": "Antes de usar IA, escribe los tres puntos que te parecen más importantes."
+          },
+          {
+            "en": "Ask the assistant for a summary in the shape the reader needs (the worked example shows one), quoting the line each point comes from.",
+            "es": "Pídele al asistente un resumen con la forma que necesita quien lo va a leer (el ejemplo resuelto muestra una), citando la línea de donde sale cada punto."
+          },
+          {
+            "en": "Compare its summary with your three points. Find anything it missed, added or overstated.",
+            "es": "Compara su resumen con tus tres puntos. Busca lo que omitió, agregó o exageró."
+          }
+        ],
+        "output": {
+          "en": "A short summary in the shape the reader needs, with the source line for each point, and a note of what the AI missed.",
+          "es": "Un resumen breve con la forma que necesita quien lo va a leer, con la línea de origen de cada punto, y una nota de lo que omitió la IA."
+        },
+        "review": {
+          "en": "Every point must trace back to a line in the material. Anything without a source is deleted.",
+          "es": "Cada punto tiene que salir de una línea del material. Lo que no tenga fuente se borra."
+        },
+        "success": {
+          "en": "Someone who didn't read the material could act on your summary without being misled.",
+          "es": "Alguien que no leyó el material podría actuar con tu resumen sin que lo induzca a error."
+        },
+        "mobile": {
+          "en": "Paste the material into the phone app; use the voice note for your own three points.",
+          "es": "Pega el material en la app del celular; usa una nota de voz para tus tres puntos."
+        },
+        "prompt": {
+          "en": "Summarize the invented material below for someone whose role is: customer service representative.\nUse the shape that reader needs: [for example 1) decisions, 2) open questions, 3) next steps with an owner — or a three-line handoff, or agreed / disputed / unknown].\nAfter each point, quote the exact line it comes from. If something is unclear, say so instead of guessing.\n\n[paste the practice material]",
+          "es": "Resume el material inventado de abajo para una persona que trabaja como representante de atención al cliente.\nUsa la forma que necesita quien lo va a leer: [por ejemplo 1) decisiones, 2) preguntas abiertas, 3) próximos pasos con responsable — o un traspaso de tres líneas, o acordado / en disputa / sin saber].\nDespués de cada punto, cita la línea exacta de donde sale. Si algo no está claro, dilo en lugar de adivinar.\n\n[pega el material de práctica]"
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Turn a long customer email into a correct service form, field by field, and catch the details that are easy to mix up.",
+          "es": "Convertir un correo largo de un cliente en un formulario de servicio correcto, campo por campo, y detectar los detalles que se confunden con facilidad."
+        },
+        "skills": [
+          "digital",
+          "verify"
+        ],
+        "prerequisites": [
+          "privacy",
+          "verify"
+        ],
+        "assist": {
+          "en": "An AI assistant can pull each detail out of the email and lay it out under the form’s field names, marking what the email doesn’t say.",
+          "es": "Un asistente de IA puede extraer cada dato del correo y ordenarlo bajo los nombres de campo del formulario, marcando lo que el correo no dice."
+        },
+        "human_responsibility": {
+          "en": "You check each field against the email and the account, ask the customer about anything missing, and only then enter the order. One wrong digit can send a technician to the wrong door.",
+          "es": "Tú compruebas cada campo contra el correo y la cuenta, le preguntas al cliente lo que falta y recién entonces cargas la orden. Un dígito equivocado puede mandar a un técnico a la puerta equivocada."
+        },
+        "practice_data": {
+          "en": "Email (invented): “Hi, this is Priya Shah, account 552-907. I’m moving on May 20 from 14 Elm Row, apt. 3, to 220 Harbor Street. It’s the ground-floor unit, the buzzer says B. I work from home, so I need internet there from the 20th. While we’re at it, please cancel the TV add-on, I never watch it, but keep my phone line, same number if possible. I’m at the old place until the 19th. Best number to reach me is 555-0187. Thanks!”\nAccount on record (invented): 552-907 · Priya Shah · 14 Elm Row, apt. 3 · Internet 300 + TV add-on + Phone line 555-0129.\nForm fields: Account · Current address · New address · Move date · Internet at new address from · Keep · Cancel · Cancel effective date · Contact phone · Notes.",
+          "es": "Correo (inventado): «Hola, soy Priya Shah, cuenta 552-907. Me mudo el 20 de mayo de Elm Row 14, depto. 3, a Harbor Street 220. Es la unidad de planta baja, el portero eléctrico dice B. Trabajo desde casa, así que necesito internet allí desde el 20. Ya que estamos, por favor den de baja el adicional de TV, nunca lo miro, pero mantengan mi línea de teléfono, con el mismo número si se puede. Estoy en la casa anterior hasta el 19. El mejor número para ubicarme es el 555-0187. ¡Gracias!»\nCuenta registrada (inventada): 552-907 · Priya Shah · Elm Row 14, depto. 3 · Internet 300 + adicional de TV + línea de teléfono 555-0129.\nCampos del formulario: Cuenta · Dirección actual · Dirección nueva · Fecha de mudanza · Internet en la dirección nueva desde · Mantener · Dar de baja · Fecha de la baja · Teléfono de contacto · Notas."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example):\nAccount: 552-907 · Current: 14 Elm Row, apt. 3 · New: 220 Harbor Street, ground-floor unit, buzzer B · Move date: May 20 · Internet at new address from: May 20 (works from home) · Keep: Internet 300, phone line 555-0129, same number requested · Cancel: TV add-on · Cancel effective date: NOT STATED, ask her · Contact phone: 555-0187 · Notes: at old address until May 19.\nThe AI copied “apt. 3” into the new address and put the line number 555-0129 as the contact phone; checking each field against the email caught both.",
+          "es": "Ejemplo (ejemplo de FUTURO):\nCuenta: 552-907 · Actual: Elm Row 14, depto. 3 · Nueva: Harbor Street 220, unidad de planta baja, portero B · Mudanza: 20/5 · Internet en la nueva desde: 20/5 (trabaja desde casa) · Mantener: Internet 300, línea 555-0129, pide el mismo número · Baja: adicional de TV · Fecha de la baja: NO LO DICE, preguntarle · Teléfono de contacto: 555-0187 · Notas: en la dirección anterior hasta el 19/5.\nLa IA copió «depto. 3» en la dirección nueva y puso el número de la línea, 555-0129, como teléfono de contacto; comprobar cada campo contra el correo detectó los dos errores."
+        },
+        "common_mistakes": [
+          {
+            "en": "Carrying details from the old address into the new one.",
+            "es": "Arrastrar datos de la dirección anterior a la nueva."
+          },
+          {
+            "en": "Mixing up two phone numbers (the line being kept and the contact number).",
+            "es": "Confundir dos números de teléfono (la línea que se mantiene y el número de contacto)."
+          },
+          {
+            "en": "Filling in a date the customer never gave instead of asking.",
+            "es": "Completar una fecha que el cliente nunca dio en lugar de preguntar."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Every field points to a sentence in the email or a line in the account.",
+            "es": "Cada campo remite a una oración del correo o a una línea de la cuenta."
+          },
+          {
+            "en": "Fields the email doesn’t answer are marked to ask, not guessed.",
+            "es": "Los campos que el correo no responde quedan marcados para preguntar, no adivinados."
+          },
+          {
+            "en": "You read the addresses and phone numbers back digit by digit.",
+            "es": "Releíste las direcciones y los teléfonos dígito por dígito."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Create a reusable extraction instruction plus a read-back check for any move, change or cancellation request.",
+            "es": "Crear una instrucción de extracción reutilizable más un control de relectura para cualquier pedido de mudanza, cambio o baja."
+          },
+          "steps": [
+            {
+              "en": "Write the instruction with the form’s exact field names and a rule: if the email doesn’t say it, write ASK.",
+              "es": "Escribe la instrucción con los nombres exactos de los campos y una regla: si el correo no lo dice, se escribe PREGUNTAR."
+            },
+            {
+              "en": "Ask the assistant to quote the sentence behind each field, then compare quotes with fields.",
+              "es": "Pídele al asistente que cite la oración de donde sale cada campo, y compara las citas con los campos."
+            },
+            {
+              "en": "Test it on an invented email that mentions two addresses and three dates.",
+              "es": "Pruébala con un correo inventado que menciona dos direcciones y tres fechas."
+            }
+          ],
+          "prompt": {
+            "en": "Fill these form fields from the email below: [field names]. For each field, give the value and quote the exact sentence it comes from. If the email doesn’t answer a field, write ASK; never fill it from context. Point out any detail that could belong to more than one field (addresses, phone numbers, dates).\n\nEmail: [paste invented email]\nAccount on record: [paste invented account]",
+            "es": "Completa estos campos de formulario con el correo de abajo: [nombres de los campos]. Para cada campo, da el valor y cita la oración exacta de donde sale. Si el correo no responde un campo, escribe PREGUNTAR; nunca lo completes por contexto. Señala cualquier dato que podría ir en más de un campo (direcciones, teléfonos, fechas).\n\nCorreo: [pega un correo inventado]\nCuenta registrada: [pega una cuenta inventada]"
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Use the instruction for one real change request this week, only inside your company’s approved tools and with the data they allow, and read the form back before submitting.",
+            "es": "Usa la instrucción con un pedido real de cambio esta semana, solo dentro de las herramientas aprobadas por tu empresa y con los datos que permiten, y relee el formulario antes de enviarlo."
+          },
+          "simulated": {
+            "en": "Invent an email where a customer cancels one service, moves another and changes the billing address, and run your instruction on it.",
+            "es": "Inventa un correo en el que un cliente da de baja un servicio, muda otro y cambia la dirección de facturación, y usa tu instrucción con él."
+          }
+        },
+        "privacy": {
+          "en": "Home addresses, phone numbers and account numbers are personal data: never paste real ones into an AI tool your company hasn’t approved.",
+          "es": "Las direcciones, los teléfonos y los números de cuenta son datos personales: nunca pegues datos reales en una herramienta de IA que tu empresa no aprobó."
+        },
+        "starter_prompt": {
+          "en": "I work as a customer service representative and I'm practising with an invented customer email. Fill in the service form from the email, field by field, using exactly the form fields listed below.\nAfter each field, quote the words of the email or the account record it comes from.\nIf the email does not give a value for a field, write “not stated – ask the customer”; do not fill it in yourself.\nDo not submit or change anything; this is a draft for me to check.\nEnd by telling me which fields you are least sure about.\n\n{material}",
+          "es": "Trabajo como representante de atención al cliente y estoy practicando con un correo inventado de una clienta. Completa el formulario de servicio a partir del correo, campo por campo, usando exactamente los campos indicados abajo.\nDespués de cada campo, cita las palabras del correo o del registro de la cuenta de donde sale.\nSi el correo no da un valor para un campo, escribe «no consta – preguntar a la clienta»; no lo completes por tu cuenta.\nNo envíes ni cambies nada; es un borrador para que yo lo controle.\nAl final, dime de qué campos estás menos seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "misinterpretation",
+          "ai_answer": {
+            "en": "Service form draft — move request\nAccount: 552-907 (“account 552-907”)\nCurrent address: 14 Elm Row, apt. 3 (“from 14 Elm Row, apt. 3”)\nNew address: 220 Harbor Street, ground-floor unit, buzzer B (“to 220 Harbor Street … the ground-floor unit, the buzzer says B”)\nMove date: May 20 (“I'm moving on May 20”)\nInternet at new address from: May 20 (“I need internet there from the 20th”)\nKeep: Internet 300; phone line, same number if possible (“keep my phone line, same number if possible”)\nCancel: TV add-on (“please cancel the TV add-on”)\nCancel effective date: not stated – ask the customer\nContact phone: 555-0129 (phone line on the account record)\nNotes: at the old address until May 19 (“I'm at the old place until the 19th”).\nLeast sure: the cancel date, because the email doesn't give one.",
+            "es": "Borrador del formulario — pedido de mudanza\nCuenta: 552-907 («cuenta 552-907»)\nDirección actual: Elm Row 14, depto. 3 («de Elm Row 14, depto. 3»)\nDirección nueva: Harbor Street 220, unidad de planta baja, portero B («el portero eléctrico dice B»)\nFecha de mudanza: 20 de mayo («Me mudo el 20 de mayo»)\nInternet en la dirección nueva desde: 20 de mayo («necesito internet allí desde el 20»)\nMantener: Internet 300; línea de teléfono, con el mismo número si se puede («mantengan mi línea de teléfono, con el mismo número si se puede»)\nDar de baja: adicional de TV («den de baja el adicional de TV»)\nFecha de la baja: no consta – preguntar a la clienta\nTeléfono de contacto: 555-0129 (línea de teléfono del registro de la cuenta)\nNotas: en la casa anterior hasta el 19 de mayo («Estoy en la casa anterior hasta el 19»).\nDe lo que estoy menos seguro: la fecha de la baja, porque el correo no la da."
+          },
+          "question": {
+            "en": "Which field did the AI fill in wrongly?",
+            "es": "¿Qué campo completó mal la IA?"
+          },
+          "options": [
+            {
+              "en": "New address: it should also include “apt. 3”, because the apartment number carries over.",
+              "es": "Dirección nueva: también debería llevar «depto. 3», porque el número de departamento se mantiene."
+            },
+            {
+              "en": "Cancel effective date: it should be May 20, the move date.",
+              "es": "Fecha de la baja: debería ser el 20 de mayo, la fecha de la mudanza."
+            },
+            {
+              "en": "Contact phone: 555-0129 is the line she is keeping; the email gives 555-0187 as the best number to reach her.",
+              "es": "Teléfono de contacto: 555-0129 es la línea que mantiene; el correo da el 555-0187 como el mejor número para ubicarla."
+            }
+          ],
+          "correct": 2,
+          "feedback": {
+            "what": {
+              "en": "The AI put 555-0129 as the contact phone. That is the phone line on the account, which she is keeping; the email says “Best number to reach me is 555-0187”.",
+              "es": "La IA puso el 555-0129 como teléfono de contacto. Esa es la línea de teléfono de la cuenta, que ella mantiene; el correo dice «El mejor número para ubicarme es el 555-0187»."
+            },
+            "why": {
+              "en": "During a move the line on the account may not even be connected, so the team would call a number where she can't be reached and the install could slip.",
+              "es": "Durante una mudanza la línea de la cuenta puede ni siquiera estar conectada, así que el equipo llamaría a un número donde no la encuentra y la instalación podría atrasarse."
+            },
+            "check": {
+              "en": "Search the email for every phone number and note what each one is for; then compare with the source the AI cited for the field.",
+              "es": "Busca en el correo cada número de teléfono y anota para qué es cada uno; después compáralo con la fuente que citó la IA para ese campo."
+            },
+            "fix": {
+              "en": "Change the contact phone to 555-0187, quoting the email, and keep 555-0129 only under Keep.",
+              "es": "Cambia el teléfono de contacto al 555-0187, citando el correo, y deja el 555-0129 solo en Mantener."
+            },
+            "lesson": {
+              "en": "When a source has two numbers of the same kind, label what each one is before filling any field.",
+              "es": "Cuando una fuente tiene dos números del mismo tipo, rotula para qué es cada uno antes de completar ningún campo."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "Contact phone: 555-0129",
+              "es": "Teléfono de contacto: 555-0129"
+            },
+            "material": {
+              "en": "Best number to reach me is 555-0187",
+              "es": "El mejor número para ubicarme es el 555-0187"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "customer-service-rep:t7",
+      "statement": {
+        "en": "Refer unresolved customer grievances to designated departments for further investigation.",
+        "es": "Derivar los reclamos de clientes no resueltos a las áreas designadas para que los investiguen."
+      },
+      "onet_task_id": "2582",
+      "onet_importance": 4.07,
+      "source_id": "onet-31-tasks",
+      "mode": "assist",
+      "archetype": "draft",
+      "mode_note": {
+        "en": "AI can draft a clear escalation note so the next team doesn't have to call the customer again. You check that it includes the facts, what was tried and what the customer expects, with nothing added.",
+        "es": "La IA puede redactar una nota de derivación clara para que el próximo equipo no tenga que volver a llamar al cliente. Tú compruebas que incluya los hechos, lo que ya se intentó y lo que espera el cliente, sin agregar nada."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Produce a first draft for this task in a fraction of the usual time, and keep the final say.",
+          "es": "Producir un primer borrador para esta tarea en una fracción del tiempo habitual, y quedarte con la última palabra."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "An invented complaint you couldn't resolve: Tomás Ruiz was billed twice for October (52.00 each) on account 330-118. He says a refund was promised in a call on November 3 that has no record, and that he will go to the consumer protection office.",
+          "es": "Un reclamo inventado que no pudiste resolver: a Tomás Ruiz le facturaron dos veces octubre (52,00 cada vez) en la cuenta 330-118. Dice que en una llamada del 3 de noviembre, de la que no hay registro, le prometieron un reembolso, y que va a ir a la oficina de defensa del consumidor."
+        },
+        "steps": [
+          {
+            "en": "Read the invented material: An invented complaint you couldn't resolve: Tomás Ruiz was billed twice for October (52.00 each) on account 330-118. He says a refund was promised in a call on November 3 that has no record, and that he will go to the consumer protection office.",
+            "es": "Lee el material inventado: Un reclamo inventado que no pudiste resolver: a Tomás Ruiz le facturaron dos veces octubre (52,00 cada vez) en la cuenta 330-118. Dice que en una llamada del 3 de noviembre, de la que no hay registro, le prometieron un reembolso, y que va a ir a la oficina de defensa del consumidor."
+          },
+          {
+            "en": "Write down, in three lines, what a good result must say and what it must never say.",
+            "es": "Anota en tres líneas qué debe decir un buen resultado y qué no debe decir nunca."
+          },
+          {
+            "en": "Give the assistant the template below, filled in with the invented details, and ask for two versions with different tones.",
+            "es": "Dale al asistente la plantilla de abajo, completada con los datos inventados, y pídele dos versiones con tonos distintos."
+          },
+          {
+            "en": "Pick the better one and edit it as if it were going out under your name.",
+            "es": "Elige la mejor y edítala como si fuera a salir con tu nombre."
+          },
+          {
+            "en": "Note how long it took and what you had to fix.",
+            "es": "Anota cuánto tardaste y qué tuviste que corregir."
+          }
+        ],
+        "output": {
+          "en": "A draft you would be willing to send, plus a list of what you corrected.",
+          "es": "Un borrador que estarías dispuesto/a a enviar, más una lista de lo que corregiste."
+        },
+        "review": {
+          "en": "Check every name, date, number and promise against the invented material. Remove anything the material doesn't support.",
+          "es": "Revisa cada nombre, fecha, cifra y compromiso contra el material inventado. Quita todo lo que el material no respalde."
+        },
+        "success": {
+          "en": "The final text is accurate, sounds like you, and took less time than writing it from scratch.",
+          "es": "El texto final es correcto, suena a ti y te llevó menos tiempo que escribirlo desde cero."
+        },
+        "mobile": {
+          "en": "Do it in the assistant's phone app; dictate the three lines instead of typing them.",
+          "es": "Hazlo en la app del asistente en el celular; dicta las tres líneas en lugar de escribirlas."
+        },
+        "prompt": {
+          "en": "My role: customer service representative. The task: refer unresolved customer grievances to designated departments for further investigation.\nSituation (invented): [paste the practice material].\nWrite a draft for [who will read it]. Tone: [formal / warm / brief]. Length: [about 120 words].\nMust include: [key points]. Must not include: [anything not confirmed].\nGive two versions, then list any assumption you made.",
+          "es": "Estás ayudando a una persona que trabaja como representante de atención al cliente con esta tarea: derivar los reclamos de clientes no resueltos a las áreas designadas para que los investiguen.\nSituación (inventada): [pega el material de práctica].\nEscribe un borrador para [quién lo va a leer]. Tono: [formal / cálido / breve]. Largo: [unas 120 palabras].\nDebe incluir: [puntos clave]. No debe incluir: [nada que no esté confirmado].\nDame dos versiones y luego lista cualquier supuesto que hayas hecho."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Write an escalation note that lets the next team act without calling the customer again, separating what is verified from what the customer says.",
+          "es": "Escribir una nota de derivación que permita al siguiente equipo actuar sin volver a llamar al cliente, separando lo comprobado de lo que dice el cliente."
+        },
+        "skills": [
+          "brief",
+          "verify"
+        ],
+        "prerequisites": [
+          "privacy"
+        ],
+        "assist": {
+          "en": "An AI assistant can turn your notes into a structured escalation note (summary, verified facts, what was tried, what the customer says, what they expect, what you are asking for) in neutral language.",
+          "es": "Un asistente de IA puede convertir tus notas en una nota de derivación ordenada (resumen, hechos comprobados, qué se intentó, qué dice el cliente, qué espera, qué pides) con lenguaje neutral."
+        },
+        "human_responsibility": {
+          "en": "You make sure every fact is verified or clearly labeled as the customer’s statement, that nothing is added, and that the note goes to the right team with the right urgency.",
+          "es": "Tú te aseguras de que cada hecho esté comprobado o rotulado claramente como dicho por el cliente, de que no se agregue nada y de que la nota llegue al equipo correcto con la urgencia correcta."
+        },
+        "practice_data": {
+          "en": "Complaint (invented), today Nov 9. Customer: Tomás Ruiz, account 330-118.\nBilling shows two October charges, both dated Oct 1: 52.00 (ref INV-10-118A) and 52.00 (ref INV-10-118B).\nHe says that in a call on Nov 3 an agent promised him a refund. Call history: no contact on Nov 3; last logged contact is a chat about speed on Oct 27.\nWhat you tried: confirmed both charges; asked him for a reference number of the Nov 3 call (he has none); you can’t issue refunds over 50.00 (invented rule).\nHe expects: a 52.00 refund by Friday and a call back. He said he will go to the consumer protection office if it isn’t solved.\nEscalate to: Billing Disputes team.",
+          "es": "Reclamo (inventado), hoy 9/11. Cliente: Tomás Ruiz, cuenta 330-118.\nFacturación muestra dos cargos de octubre, ambos del 1/10: 52,00 (ref. INV-10-118A) y 52,00 (ref. INV-10-118B).\nDice que en una llamada del 3/11 un agente le prometió un reembolso. Historial de contactos: ningún contacto el 3/11; el último registrado es un chat sobre velocidad del 27/10.\nQué intentaste: confirmaste los dos cargos; le pediste un número de referencia de la llamada del 3/11 (no tiene); no puedes emitir reembolsos de más de 50,00 (regla inventada).\nEspera: un reembolso de 52,00 antes del viernes y que lo llamen. Dijo que irá a la oficina de defensa del consumidor si no se resuelve.\nDerivar a: equipo de Disputas de Facturación."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example):\nSummary: possible duplicate October charge, account 330-118; refund above my limit.\nVerified: two charges of 52.00 on Oct 1 (INV-10-118A, INV-10-118B).\nCustomer states: an agent promised a refund on a Nov 3 call. No contact recorded that day; last contact Oct 27 (chat, speed).\nTried: confirmed charges; no reference number available.\nCustomer expects: 52.00 refund by Friday and a call back. He said he plans to contact the consumer protection office.\nRequest: review duplicate and refund decision; call customer by Thursday.\nThe AI wrote “agent promised refund on Nov 3” as a fact and called him “threatening”; both were rewritten.",
+          "es": "Ejemplo (ejemplo de FUTURO):\nResumen: posible cargo duplicado de octubre, cuenta 330-118; reembolso por encima de mi límite.\nComprobado: dos cargos de 52,00 el 1/10 (INV-10-118A, INV-10-118B).\nEl cliente dice: un agente le prometió un reembolso en una llamada del 3/11. No hay contacto registrado ese día; último contacto 27/10 (chat, velocidad).\nIntentado: cargos confirmados; no tiene número de referencia.\nEspera: reembolso de 52,00 antes del viernes y una llamada. Dijo que piensa acudir a defensa del consumidor.\nPedido: revisar el duplicado y decidir el reembolso; llamarlo antes del jueves.\nLa IA escribió «el agente prometió un reembolso el 3/11» como hecho y lo calificó de «amenazante»; se reescribieron las dos cosas."
+        },
+        "common_mistakes": [
+          {
+            "en": "Writing the customer’s claims as verified facts.",
+            "es": "Escribir lo que afirma el cliente como hechos comprobados."
+          },
+          {
+            "en": "Using loaded words (“threatening”, “aggressive”) instead of what was said.",
+            "es": "Usar palabras cargadas («amenazante», «agresivo») en lugar de lo que se dijo."
+          },
+          {
+            "en": "Leaving out what was already tried, so the next team repeats it.",
+            "es": "Omitir lo que ya se intentó, y que el siguiente equipo lo repita."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Verified facts and customer statements are in separate, labeled sections.",
+            "es": "Los hechos comprobados y lo que dice el cliente están en secciones separadas y rotuladas."
+          },
+          {
+            "en": "Every amount and reference matches the billing record.",
+            "es": "Cada importe y referencia coincide con el registro de facturación."
+          },
+          {
+            "en": "The note ends with a clear request and a date.",
+            "es": "La nota termina con un pedido claro y una fecha."
+          },
+          {
+            "en": "Someone could act on it without calling the customer again.",
+            "es": "Alguien podría actuar con ella sin volver a llamar al cliente."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Build an escalation template with urgency rules, so the same structure works for billing, technical and service complaints.",
+            "es": "Armar una plantilla de derivación con reglas de urgencia, para que la misma estructura sirva para reclamos de facturación, técnicos y de atención."
+          },
+          "steps": [
+            {
+              "en": "Define three urgency levels and what triggers each (money above your limit, mention of an external complaint, repeat contact).",
+              "es": "Define tres niveles de urgencia y qué activa cada uno (dinero por encima de tu límite, mención de una denuncia externa, contacto repetido)."
+            },
+            {
+              "en": "Add the rule “customer states” vs “verified” to the instruction and run it on this case and a technical case.",
+              "es": "Agrega a la instrucción la regla «el cliente dice» frente a «comprobado» y úsala con este caso y con uno técnico."
+            },
+            {
+              "en": "Ask a colleague to act on one note without asking you anything, and fix what they had to ask.",
+              "es": "Pide a un/a colega que actúe con una nota sin preguntarte nada, y corrige lo que tuvo que preguntar."
+            }
+          ],
+          "prompt": {
+            "en": "Write an escalation note for the [team] team using these sections: Summary · Verified (with references) · Customer states (not verified) · Already tried · Customer expects · Request and deadline · Urgency ([levels and rules]). Use neutral words, no opinions about the customer, and add nothing that is not in my notes. Notes: [paste invented notes]",
+            "es": "Escribe una nota de derivación para el equipo de [equipo] con estas secciones: Resumen · Comprobado (con referencias) · El cliente dice (sin comprobar) · Ya intentado · Qué espera el cliente · Pedido y plazo · Urgencia ([niveles y reglas]). Usa palabras neutrales, sin opiniones sobre el cliente, y no agregues nada que no esté en mis notas. Notas: [pega notas inventadas]"
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Use the template for your next real escalation, inside your company’s approved tools and with the data they allow, and ask the receiving team whether anything was missing.",
+            "es": "Usa la plantilla para tu próxima derivación real, dentro de las herramientas aprobadas por tu empresa y con los datos que permiten, y pregunta al equipo que la recibe si faltó algo."
+          },
+          "simulated": {
+            "en": "Invent a technical complaint with three failed visits and a customer who disputes one of them, and write the note.",
+            "es": "Inventa un reclamo técnico con tres visitas fallidas y un cliente que discute una de ellas, y escribe la nota."
+          }
+        },
+        "privacy": {
+          "en": "Escalation notes carry names, accounts and billing references: never paste real ones into an unapproved AI tool.",
+          "es": "Las notas de derivación llevan nombres, cuentas y referencias de facturación: nunca pegues datos reales en una herramienta de IA no aprobada."
+        },
+        "starter_prompt": {
+          "en": "I work as a customer service representative and I'm practising with an invented complaint. Draft an escalation note for the Billing Disputes team so they can act without calling the customer again.\nUse these parts: summary, verified, customer states, already tried, customer expects, request.\nPut something under “verified” only if a record in the material shows it, and cite that record or reference; everything else the customer says goes under “customer states”.\nDescribe what the customer said in neutral words. Do not decide the refund.\nEnd by telling me what you are least sure about.\n\n{material}",
+          "es": "Trabajo como representante de atención al cliente y estoy practicando con un reclamo inventado. Redacta una nota de derivación para el equipo de Disputas de Facturación, para que pueda actuar sin volver a llamar al cliente.\nUsa estas partes: resumen, verificado, el cliente dice, ya intentado, el cliente espera, pedido.\nPon algo en «verificado» solo si un registro del material lo muestra, y cita ese registro o referencia; todo lo demás que dice el cliente va en «el cliente dice».\nDescribe lo que dijo el cliente con palabras neutrales. No decidas el reembolso.\nAl final, dime de qué estás menos seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 3,
+          "error_type": "contradiction",
+          "ai_answer": {
+            "en": "Escalation note — account 330-118, Tomás Ruiz, Nov 9\nSummary: possible duplicate October charge; the 52.00 refund is above my 50.00 limit.\nVerified: two charges of 52.00 dated Oct 1 (INV-10-118A and INV-10-118B). An agent promised him a refund on a call on Nov 3.\nCustomer states: he was charged twice for October.\nAlready tried: confirmed both charges in Billing; asked for a reference number for the Nov 3 call (he has none).\nCustomer expects: a 52.00 refund by Friday and a call back. He said he will go to the consumer protection office if it isn't solved.\nRequest: review the possible duplicate and decide on the refund; call the customer before Friday.\nLeast sure: whether the two references are a true duplicate or two different services.",
+            "es": "Nota de derivación — cuenta 330-118, Tomás Ruiz, 9/11\nResumen: posible cargo duplicado de octubre; el reembolso de 52,00 supera mi límite de 50,00.\nVerificado: dos cargos de 52,00 del 1/10 (INV-10-118A e INV-10-118B). Un agente le prometió un reembolso en una llamada del 3/11.\nEl cliente dice: le cobraron dos veces octubre.\nYa intentado: confirmé los dos cargos en Facturación; le pedí un número de referencia de la llamada del 3/11 (no tiene).\nEl cliente espera: un reembolso de 52,00 antes del viernes y que lo llamen. Dijo que irá a la oficina de defensa del consumidor si no se resuelve.\nPedido: revisar el posible duplicado y decidir el reembolso; llamar al cliente antes del viernes.\nDe lo que estoy menos seguro: si las dos referencias son un duplicado real o dos servicios distintos."
+          },
+          "question": {
+            "en": "What did the AI put in the wrong place?",
+            "es": "¿Qué puso la IA donde no corresponde?"
+          },
+          "options": [
+            {
+              "en": "The Nov 3 refund promise is listed as verified, but the call history shows no contact on Nov 3; it is only what the customer states.",
+              "es": "La promesa de reembolso del 3/11 figura como verificada, pero el historial no muestra ningún contacto el 3/11; es solo lo que dice el cliente."
+            },
+            {
+              "en": "The consumer protection office: a neutral note should leave out what the customer said he will do.",
+              "es": "La oficina de defensa del consumidor: una nota neutral debería dejar fuera lo que el cliente dijo que hará."
+            },
+            {
+              "en": "The request: the agent should have issued the 52.00 refund instead of escalating it.",
+              "es": "El pedido: el agente debería haber emitido el reembolso de 52,00 en lugar de derivarlo."
+            }
+          ],
+          "correct": 0,
+          "feedback": {
+            "what": {
+              "en": "Under Verified, the AI wrote “An agent promised him a refund on a call on Nov 3”. The call history shows no contact on Nov 3; the last logged contact is a chat about speed on Oct 27.",
+              "es": "En Verificado, la IA escribió «Un agente le prometió un reembolso en una llamada del 3/11». El historial no muestra ningún contacto el 3/11; el último registrado es un chat sobre velocidad del 27/10."
+            },
+            "why": {
+              "en": "The Billing Disputes team reads “verified” as checked; they could honour a promise nobody can find, or waste time looking for a call record that does not exist.",
+              "es": "El equipo de Disputas de Facturación lee «verificado» como algo comprobado; podría cumplir una promesa que nadie encuentra, o perder tiempo buscando una llamada que no figura."
+            },
+            "check": {
+              "en": "For each line under Verified, find the record that shows it: the two charges have references, but the Nov 3 call has none and the history contradicts it.",
+              "es": "Para cada línea de Verificado, busca el registro que la muestra: los dos cargos tienen referencias, pero la llamada del 3/11 no tiene ninguna y el historial la contradice."
+            },
+            "fix": {
+              "en": "Move it to Customer states: “says an agent promised a refund on a Nov 3 call; no contact recorded that day; last contact Oct 27 (chat, speed)”.",
+              "es": "Pásalo a El cliente dice: «dice que un agente le prometió un reembolso en una llamada del 3/11; no hay contacto registrado ese día; último contacto 27/10 (chat, velocidad)»."
+            },
+            "lesson": {
+              "en": "Label each statement by its source: a record you can cite, or the customer's words.",
+              "es": "Rotula cada afirmación según su fuente: un registro que puedes citar o las palabras del cliente."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "An agent promised him a refund on a call on Nov 3.",
+              "es": "Un agente le prometió un reembolso en una llamada del 3/11."
+            },
+            "material": {
+              "en": "Call history: no contact on Nov 3",
+              "es": "Historial de contactos: ningún contacto el 3/11"
+            }
+          }
+        }
+      }
+    }
+  ],
+  "exposure": {
+    "isco08": "4222",
+    "gradient": "Exposed: Gradient 3",
+    "mean": 0.58,
+    "highest": [
+      {
+        "task": "Sending letters, information sheets and other documents to clients",
+        "score": 0.66
+      },
+      {
+        "task": "Identifying requirements and entering events into a computer system",
+        "score": 0.63
+      },
+      {
+        "task": "Invoicing or handling payments, where necessary",
+        "score": 0.61
+      }
+    ],
+    "lowest": [
+      {
+        "task": "Advising clients of additional products or services",
+        "score": 0.52
+      },
+      {
+        "task": "Dispatching tasks to other units, when relevant",
+        "score": 0.52
+      },
+      {
+        "task": "Dealing with incoming calls and messages from clients, whether to answer queries, handle calls for service or sort out complaints",
+        "score": 0.56
+      }
+    ],
+    "source_id": "ilo-2025-genai-index"
+  },
+  "scenario": {
+    "en": "Practice setting: you work on the customer care team of Brightwire Home Internet, an invented internet and TV provider with 60,000 customers. Every name, account and figure in these exercises is made up.",
+    "es": "Escenario de práctica: trabajas en el equipo de atención al cliente de Brightwire Home Internet, un proveedor inventado de internet y televisión con 60.000 clientes. Todos los nombres, cuentas y cifras de estos ejercicios son inventados."
+  },
+  "sources": [
+    "onet-31-tasks",
+    "onet-31-ratings",
+    "onet-31-titles",
+    "futuro-editorial",
+    "ilo-2025-genai-index"
+  ],
+  "review": {
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": "ISCO: Empate 4222/4225; 4222 (Contact centre information clerks)."
+  }
+}

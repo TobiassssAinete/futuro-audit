@@ -1,0 +1,1637 @@
+{
+  "contract": "possibilities-1",
+  "version": "poss-2026-12-02.c2dccc10",
+  "checked_at": "2026-12-02",
+  "capabilities": [
+    {
+      "id": "conversation",
+      "name": {
+        "en": "Chat assistants",
+        "es": "Asistentes de chat"
+      },
+      "plain": {
+        "en": "You type a question or a task in normal language and the assistant writes back. You can keep going: ask it to explain, shorten, or try again, like a written conversation.",
+        "es": "Escribes una pregunta o una tarea con tus palabras y el asistente te responde por escrito. Puedes seguir: pedirle que explique, acorte o lo intente de nuevo, como una conversación escrita."
+      },
+      "demo": {
+        "ask": {
+          "en": "I run a small bakery (invented). A customer wrote that her cake order arrived late. Write a short, kind reply that apologises and offers 10% off her next order.",
+          "es": "Tengo una panadería pequeña (inventada). Una clienta escribió que su pedido de pastel llegó tarde. Escribe una respuesta breve y amable que pida disculpas y ofrezca 10% de descuento en su próximo pedido."
+        },
+        "get": {
+          "en": "Simulated illustration: a reply of four or five sentences that apologises, names the delay without excuses, offers the 10% discount and closes warmly. It may sound a bit generic, so you would adjust the tone and check every detail before sending.",
+          "es": "Ilustración simulada: una respuesta de cuatro o cinco frases que pide disculpas, reconoce la demora sin excusas, ofrece el 10% de descuento y cierra con calidez. Puede sonar algo genérica, así que ajustarías el tono y revisarías cada detalle antes de enviarla."
+        }
+      },
+      "case": {
+        "en": "An office administrator has to announce a new parking rule. She describes the rule with invented names, asks for three versions of the notice (formal, friendly, very short), picks one and rewrites the parts that do not sound like her.",
+        "es": "Una administrativa debe anunciar una nueva regla de estacionamiento. Describe la regla con nombres inventados, pide tres versiones del aviso (formal, cercana, muy breve), elige una y reescribe las partes que no suenan a ella."
+      },
+      "tools": [
+        {
+          "name": "ChatGPT",
+          "maker": "OpenAI",
+          "url": "https://chatgpt.com/",
+          "free": {
+            "en": "Free plan: text chats, web search, and limited file uploads, image creation and voice. Limits can change.",
+            "es": "Plan gratuito: chats de texto, búsqueda web y uso limitado de archivos, imágenes y voz. Los límites pueden cambiar."
+          },
+          "paid": {
+            "en": "ChatGPT Plus: USD 20/month as listed on 2 Dec 2026. Prices and plans change; check the official page.",
+            "es": "ChatGPT Plus: USD 20 al mes según lo publicado el 2 dic 2026. Los precios y planes cambian; revisa la página oficial."
+          },
+          "requires": {
+            "en": "A free account. Works in a web browser or the phone app.",
+            "es": "Una cuenta gratuita. Funciona en el navegador o en la app del teléfono."
+          },
+          "source_url": "https://chatgpt.com/pricing/",
+          "verified": true
+        },
+        {
+          "name": "Claude",
+          "maker": "Anthropic",
+          "url": "https://claude.ai/",
+          "free": {
+            "en": "Free plan: chat on web, desktop and mobile, web search and file creation, with limited usage every 5 hours and every week.",
+            "es": "Plan gratuito: chat en web, computadora y móvil, búsqueda web y creación de archivos, con uso limitado cada 5 horas y cada semana."
+          },
+          "paid": {
+            "en": "Claude Pro: USD 20/month, or USD 17/month billed yearly, as listed on 2 Dec 2026. Prices and plans change.",
+            "es": "Claude Pro: USD 20 al mes, o USD 17 al mes con pago anual, según lo publicado el 2 dic 2026. Los precios y planes cambian."
+          },
+          "requires": {
+            "en": "A free account. Works in a web browser or the phone app.",
+            "es": "Una cuenta gratuita. Funciona en el navegador o en la app del teléfono."
+          },
+          "source_url": "https://claude.com/pricing",
+          "verified": true
+        },
+        {
+          "name": "Gemini",
+          "maker": "Google",
+          "url": "https://gemini.google.com/",
+          "free": {
+            "en": "Free with a Google Account: everyday chat in the Gemini app, plus image creation, Deep Research and Gemini Live with usage limits.",
+            "es": "Gratis con una Cuenta de Google: chat cotidiano en la app de Gemini, además de imágenes, Deep Research y Gemini Live con límites de uso."
+          },
+          "paid": {
+            "en": "Google AI Pro: USD 19.99/month (US price) as listed on 2 Dec 2026; a cheaper Google AI Plus exists. Prices change.",
+            "es": "Google AI Pro: USD 19.99 al mes (precio de EE. UU.) según lo publicado el 2 dic 2026; existe Google AI Plus, más barato. Los precios cambian."
+          },
+          "requires": {
+            "en": "A Google Account. Works in a web browser or the Gemini phone app.",
+            "es": "Una Cuenta de Google. Funciona en el navegador o en la app de Gemini."
+          },
+          "source_url": "https://gemini.google/us/subscriptions/?hl=en",
+          "verified": true
+        },
+        {
+          "name": "Microsoft Copilot",
+          "maker": "Microsoft",
+          "url": "https://copilot.com/",
+          "free": {
+            "en": "A free tier is available with a Microsoft account: chat, sourced web answers and image creation, with usage limits on some features.",
+            "es": "Hay un nivel gratuito con una cuenta de Microsoft: chat, respuestas web con fuentes y creación de imágenes, con límites en algunas funciones."
+          },
+          "paid": {
+            "en": "Microsoft 365 Personal: USD 9.99/month list price as listed on 2 Dec 2026, with higher Copilot usage. Prices change.",
+            "es": "Microsoft 365 Personal: USD 9.99 al mes de precio de lista según lo publicado el 2 dic 2026, con más uso de Copilot. Los precios cambian."
+          },
+          "requires": {
+            "en": "A Microsoft account and sign-in. Works in a web browser or the Copilot app.",
+            "es": "Una cuenta de Microsoft e iniciar sesión. Funciona en el navegador o en la app de Copilot."
+          },
+          "source_url": "https://www.microsoft.com/en-us/microsoft-copilot/for-individuals",
+          "verified": true
+        }
+      ],
+      "limits": {
+        "en": "A chat assistant can state wrong things in a confident tone, invent names or figures, and miss context you did not give it. Free plans stop after a certain amount of use. Treat every answer as a draft that you read and correct.",
+        "es": "Un asistente de chat puede decir cosas incorrectas con tono seguro, inventar nombres o cifras y pasar por alto el contexto que no le diste. Los planes gratuitos se detienen tras cierto uso. Trata cada respuesta como un borrador que lees y corriges."
+      },
+      "privacy": {
+        "en": "Do not type real names, client or patient details, passwords, or internal work documents. What you write is sent to the company's servers and may be stored or reviewed, depending on the plan and settings. Use invented details instead.",
+        "es": "No escribas nombres reales, datos de clientes o pacientes, contraseñas ni documentos internos del trabajo. Lo que escribes se envía a los servidores de la empresa y puede guardarse o revisarse, según el plan y la configuración. Usa datos inventados."
+      },
+      "first_activity": {
+        "en": "Open one free assistant on your phone. Type: \"Write a 4-sentence message telling an invented team that Friday's meeting moves to Monday at 10.\" Read it. Then reply: \"Make it friendlier and shorter.\" Compare both versions and note one thing you would still change yourself.",
+        "es": "Abre un asistente gratuito en tu teléfono. Escribe: \"Redacta un mensaje de 4 frases que avise a un equipo inventado que la reunión del viernes pasa al lunes a las 10.\" Léelo. Luego responde: \"Hazlo más cercano y más corto.\" Compara las dos versiones y anota una cosa que aún cambiarías tú."
+      },
+      "profiles": [
+        "connector",
+        "creator",
+        "explorer",
+        "optimizer"
+      ],
+      "profile_note": {
+        "en": "It suits people who write to others a lot, like to try ideas quickly, or want routine messages done faster.",
+        "es": "Encaja con quienes escriben mucho a otras personas, prueban ideas rápido o quieren resolver mensajes de rutina en menos tiempo."
+      },
+      "checked_at": "2026-12-02"
+    },
+    {
+      "id": "voice",
+      "name": {
+        "en": "Voice and dictation",
+        "es": "Voz y dictado"
+      },
+      "plain": {
+        "en": "Instead of typing, you speak. The assistant can answer out loud in a back-and-forth conversation, or turn what you say into written text you can edit.",
+        "es": "En lugar de escribir, hablas. El asistente puede responderte en voz alta en una conversación de ida y vuelta, o convertir lo que dices en texto escrito que puedes editar."
+      },
+      "demo": {
+        "ask": {
+          "en": "Spoken: \"I have to give a two-minute welcome to five new colleagues on Monday. Ask me three questions about the team, then help me practise what to say.\"",
+          "es": "Hablado: \"El lunes tengo que dar una bienvenida de dos minutos a cinco compañeros nuevos. Hazme tres preguntas sobre el equipo y luego ayúdame a practicar lo que voy a decir.\""
+        },
+        "get": {
+          "en": "Simulated illustration: the assistant asks its three questions out loud, listens to your answers, then suggests a short welcome and invites you to say it back. It may mishear a name or talk over you, and you can interrupt and correct it.",
+          "es": "Ilustración simulada: el asistente hace sus tres preguntas en voz alta, escucha tus respuestas, propone una bienvenida breve y te invita a repetirla. Puede entender mal un nombre o hablar encima de ti, y puedes interrumpirlo y corregirlo."
+        }
+      },
+      "case": {
+        "en": "A field technician finishes a visit and dictates notes on an invented job: what was checked, what was replaced, what is pending. The assistant turns the spoken notes into a tidy summary, which the technician reads and corrects before saving.",
+        "es": "Un técnico de campo termina una visita y dicta notas de un trabajo inventado: qué revisó, qué reemplazó, qué queda pendiente. El asistente convierte lo dictado en un resumen ordenado, que el técnico lee y corrige antes de guardarlo."
+      },
+      "tools": [
+        {
+          "name": "ChatGPT (Voice and Dictate)",
+          "maker": "OpenAI",
+          "url": "https://chatgpt.com/",
+          "free": {
+            "en": "Free plan includes limited voice chats on web, iOS and Android. A separate Dictate button turns speech into editable text. Limits may change.",
+            "es": "El plan gratuito incluye chats de voz limitados en web, iOS y Android. Un botón Dictar aparte convierte la voz en texto editable. Los límites pueden cambiar."
+          },
+          "paid": {
+            "en": "ChatGPT Plus: USD 20/month as listed on 2 Dec 2026, with more voice use. Prices and plans change.",
+            "es": "ChatGPT Plus: USD 20 al mes según lo publicado el 2 dic 2026, con más uso de voz. Los precios y planes cambian."
+          },
+          "requires": {
+            "en": "A free account, a microphone, and permission for the app or browser to use it.",
+            "es": "Una cuenta gratuita, un micrófono y permiso para que la app o el navegador lo usen."
+          },
+          "source_url": "https://help.openai.com/en/articles/8400625-voice-mode-faq",
+          "verified": true
+        },
+        {
+          "name": "Claude (voice mode)",
+          "maker": "Anthropic",
+          "url": "https://claude.ai/",
+          "free": {
+            "en": "Voice mode is available on all plans, including Free, on mobile, desktop and web. Voice chats count toward your normal usage limits.",
+            "es": "El modo de voz está disponible en todos los planes, incluido el gratuito, en móvil, computadora y web. Los chats de voz cuentan para tus límites de uso normales."
+          },
+          "paid": {
+            "en": "Claude Pro: USD 20/month, or USD 17/month billed yearly, as listed on 2 Dec 2026. Prices and plans change.",
+            "es": "Claude Pro: USD 20 al mes, o USD 17 al mes con pago anual, según lo publicado el 2 dic 2026. Los precios y planes cambian."
+          },
+          "requires": {
+            "en": "A free account, a microphone, and the Claude app or a web browser.",
+            "es": "Una cuenta gratuita, un micrófono y la app de Claude o un navegador."
+          },
+          "source_url": "https://support.claude.com/en/articles/11101966-using-voice-mode",
+          "verified": true
+        },
+        {
+          "name": "Gemini Live",
+          "maker": "Google",
+          "url": "https://gemini.google.com/",
+          "free": {
+            "en": "Gemini Live, a spoken back-and-forth conversation, is listed among the features of the free plan, with usage limits.",
+            "es": "Gemini Live, una conversación hablada de ida y vuelta, figura entre las funciones del plan gratuito, con límites de uso."
+          },
+          "paid": {
+            "en": "Google AI Pro: USD 19.99/month (US price) as listed on 2 Dec 2026, with higher usage. Prices and plans change.",
+            "es": "Google AI Pro: USD 19.99 al mes (precio de EE. UU.) según lo publicado el 2 dic 2026, con más uso. Los precios y planes cambian."
+          },
+          "requires": {
+            "en": "A Google Account and the Gemini mobile app; Google's help page says Live is not in the web app.",
+            "es": "Una Cuenta de Google y la app móvil de Gemini; la ayuda de Google indica que Live no está en la versión web."
+          },
+          "source_url": "https://support.google.com/gemini/answer/15274899?hl=en",
+          "verified": true
+        }
+      ],
+      "limits": {
+        "en": "Voice tools mishear names, numbers, accents and anything said in a noisy place. Spoken answers are harder to check than written ones, and they can be wrong just like text. Free voice time is limited. Always read the written version before using it.",
+        "es": "Las herramientas de voz entienden mal nombres, números, acentos y lo que se dice en lugares ruidosos. Una respuesta hablada es más difícil de revisar que una escrita y puede estar igual de equivocada. El tiempo de voz gratuito es limitado. Lee siempre la versión escrita antes de usarla."
+      },
+      "privacy": {
+        "en": "Your voice is recorded and sent to the company to be processed. Do not speak real client, patient or personal details, and remember people nearby can hear you and may be picked up by the microphone. Practise with invented situations.",
+        "es": "Tu voz se graba y se envía a la empresa para procesarla. No digas datos reales de clientes, pacientes ni personales, y recuerda que quienes están cerca pueden oírte y quedar captados por el micrófono. Practica con situaciones inventadas."
+      },
+      "first_activity": {
+        "en": "In a quiet place, open a free assistant app on your phone and tap the microphone or voice button. Say: \"Help me plan an invented team lunch for eight people, one vegetarian, with a small budget. Ask me questions first.\" Talk for five minutes, then read the written transcript and mark anything it misheard.",
+        "es": "En un lugar tranquilo, abre una app de asistente gratuita en tu teléfono y toca el micrófono o el botón de voz. Di: \"Ayúdame a planear un almuerzo de equipo inventado para ocho personas, una vegetariana, con poco presupuesto. Primero hazme preguntas.\" Habla cinco minutos, luego lee la transcripción y marca lo que entendió mal."
+      },
+      "profiles": [
+        "connector",
+        "explorer",
+        "creator"
+      ],
+      "profile_note": {
+        "en": "It suits people who think out loud, work away from a keyboard, or want to rehearse conversations before having them.",
+        "es": "Encaja con quienes piensan en voz alta, trabajan lejos de un teclado o quieren ensayar conversaciones antes de tenerlas."
+      },
+      "checked_at": "2026-12-02"
+    },
+    {
+      "id": "research",
+      "name": {
+        "en": "Research with sources",
+        "es": "Investigación con fuentes"
+      },
+      "plain": {
+        "en": "The assistant searches the web or reads documents you give it, then writes an answer with links to where each point came from, so you can open the sources and check them yourself.",
+        "es": "El asistente busca en la web o lee documentos que le das y escribe una respuesta con enlaces al origen de cada punto, para que puedas abrir las fuentes y comprobarlas por tu cuenta."
+      },
+      "demo": {
+        "ask": {
+          "en": "What are the main differences between a standing desk and a regular desk for someone who works eight hours at a computer? Give me sources I can open, and tell me where the evidence is weak.",
+          "es": "¿Cuáles son las principales diferencias entre un escritorio de pie y uno común para alguien que trabaja ocho horas frente a una computadora? Dame fuentes que pueda abrir y dime dónde la evidencia es débil."
+        },
+        "get": {
+          "en": "Simulated illustration: a short summary in a few points, each with a numbered link to a web page, plus a note on where sources disagree. Some links may be low quality or may not say exactly what the summary claims, so you open at least two and compare.",
+          "es": "Ilustración simulada: un resumen breve en pocos puntos, cada uno con un enlace numerado a una página web, y una nota sobre dónde las fuentes no coinciden. Algunos enlaces pueden ser de baja calidad o no decir exactamente lo que afirma el resumen, así que abres al menos dos y comparas."
+        }
+      },
+      "case": {
+        "en": "A purchasing assistant must compare three types of office printer for an invented company. She asks for a comparison with sources, opens each link to confirm the claims, and brings her manager a one-page summary with the links attached.",
+        "es": "Una asistente de compras debe comparar tres tipos de impresora de oficina para una empresa inventada. Pide una comparación con fuentes, abre cada enlace para confirmar lo que dice y lleva a su jefe un resumen de una página con los enlaces adjuntos."
+      },
+      "tools": [
+        {
+          "name": "Perplexity",
+          "maker": "Perplexity AI",
+          "url": "https://www.perplexity.ai/",
+          "free": {
+            "en": "Free plan: search answers with citations in every answer and basic AI models, described as good for limited daily usage.",
+            "es": "Plan gratuito: respuestas de búsqueda con citas en cada respuesta y modelos de IA básicos, descrito como adecuado para un uso diario limitado."
+          },
+          "paid": {
+            "en": "Perplexity Pro: USD 17/month billed annually, as listed on 2 Dec 2026. Check the monthly-billing price on the official page; prices change.",
+            "es": "Perplexity Pro: USD 17 al mes con pago anual, según lo publicado el 2 dic 2026. Revisa el precio con pago mensual en la página oficial; los precios cambian."
+          },
+          "requires": {
+            "en": "A web browser or the phone app. Check on the official site whether an account is needed for what you want to do.",
+            "es": "Un navegador o la app del teléfono. Revisa en el sitio oficial si necesitas una cuenta para lo que quieres hacer."
+          },
+          "source_url": "https://www.perplexity.ai/hub/pricing",
+          "verified": true
+        },
+        {
+          "name": "Gemini Notebook (formerly NotebookLM)",
+          "maker": "Google",
+          "url": "https://notebook.google/",
+          "free": {
+            "en": "Without a paid plan: up to 100 notebooks and 50 sources per notebook. It answers from the documents you add. Limits are subject to change.",
+            "es": "Sin plan de pago: hasta 100 cuadernos y 50 fuentes por cuaderno. Responde a partir de los documentos que agregas. Los límites pueden cambiar."
+          },
+          "paid": {
+            "en": "Google AI Pro: USD 19.99/month (US price) as listed on 2 Dec 2026; raises limits to 500 notebooks and 300 sources each. Prices change.",
+            "es": "Google AI Pro: USD 19.99 al mes (precio de EE. UU.) según lo publicado el 2 dic 2026; sube los límites a 500 cuadernos y 300 fuentes. Los precios cambian."
+          },
+          "requires": {
+            "en": "A Google Account. Works in a web browser; old notebooklm.google links redirect to the new address.",
+            "es": "Una Cuenta de Google. Funciona en el navegador; los enlaces antiguos de notebooklm.google redirigen a la nueva dirección."
+          },
+          "source_url": "https://support.google.com/notebooklm/answer/16213268?hl=en",
+          "verified": true
+        },
+        {
+          "name": "ChatGPT (Search and deep research)",
+          "maker": "OpenAI",
+          "url": "https://chatgpt.com/",
+          "free": {
+            "en": "Free plan includes web search with linked sources and limited deep research, which produces a longer report. Limits can change.",
+            "es": "El plan gratuito incluye búsqueda web con fuentes enlazadas y deep research limitado, que produce un informe más largo. Los límites pueden cambiar."
+          },
+          "paid": {
+            "en": "ChatGPT Plus: USD 20/month as listed on 2 Dec 2026. Prices and plans change; check the official page.",
+            "es": "ChatGPT Plus: USD 20 al mes según lo publicado el 2 dic 2026. Los precios y planes cambian; revisa la página oficial."
+          },
+          "requires": {
+            "en": "A free account. Works in a web browser or the phone app.",
+            "es": "Una cuenta gratuita. Funciona en el navegador o en la app del teléfono."
+          },
+          "source_url": "https://chatgpt.com/pricing/",
+          "verified": true
+        }
+      ],
+      "limits": {
+        "en": "A link next to a sentence does not prove the sentence. Tools can summarise a source wrongly, cite weak or outdated pages, or miss the best ones. Open the sources, check the date and who wrote them, and confirm anything important in a second place.",
+        "es": "Un enlace junto a una frase no prueba la frase. Las herramientas pueden resumir mal una fuente, citar páginas débiles o desactualizadas, o pasar por alto las mejores. Abre las fuentes, mira la fecha y quién las escribió, y confirma lo importante en un segundo lugar."
+      },
+      "privacy": {
+        "en": "Your questions and any files you upload go to the company's servers. Do not upload contracts, client lists, medical records or internal reports, and do not search for private details about real people. Practise with public pages or invented documents.",
+        "es": "Tus preguntas y los archivos que subes van a los servidores de la empresa. No subas contratos, listas de clientes, historias clínicas ni informes internos, y no busques datos privados de personas reales. Practica con páginas públicas o documentos inventados."
+      },
+      "first_activity": {
+        "en": "On your phone, open a free tool that shows sources. Ask: \"How often should office workers take screen breaks? Show sources.\" Open two of the links. For each, write down who published it, the date, and whether it really says what the summary claims. Decide which source you trust more and why.",
+        "es": "En tu teléfono, abre una herramienta gratuita que muestre fuentes. Pregunta: \"¿Cada cuánto conviene que quienes trabajan en oficina descansen de la pantalla? Muestra fuentes.\" Abre dos enlaces. De cada uno anota quién lo publicó, la fecha y si de verdad dice lo que afirma el resumen. Decide en cuál confías más y por qué."
+      },
+      "profiles": [
+        "analyst",
+        "strategist",
+        "specialist",
+        "explorer"
+      ],
+      "profile_note": {
+        "en": "It suits people who compare options, need evidence before deciding, or go deep into one subject.",
+        "es": "Encaja con quienes comparan opciones, necesitan evidencia antes de decidir o profundizan en un tema."
+      },
+      "checked_at": "2026-12-02"
+    },
+    {
+      "id": "learning",
+      "name": {
+        "en": "Learning with an AI tutor",
+        "es": "Aprender con un tutor de IA"
+      },
+      "plain": {
+        "en": "You use an assistant as a patient study partner: it explains a topic at your level, asks you questions, checks your answers and makes practice quizzes from material you choose.",
+        "es": "Usas un asistente como compañero de estudio paciente: explica un tema a tu nivel, te hace preguntas, revisa tus respuestas y arma cuestionarios de práctica con el material que elijas."
+      },
+      "demo": {
+        "ask": {
+          "en": "I have never understood what a profit margin is. Explain it with a simple example from an invented coffee stand, then ask me two questions to check that I got it. Do not give me the answers until I try.",
+          "es": "Nunca entendí qué es un margen de ganancia. Explícalo con un ejemplo sencillo de un puesto de café inventado y luego hazme dos preguntas para comprobar que lo entendí. No me des las respuestas hasta que lo intente."
+        },
+        "get": {
+          "en": "Simulated illustration: a short explanation using the coffee stand (what a cup costs to make, what it sells for), then two questions. After you answer, it says what was right, corrects one mistake and offers a slightly harder example. Its arithmetic can be wrong, so you check the numbers.",
+          "es": "Ilustración simulada: una explicación breve con el puesto de café (cuánto cuesta preparar una taza, a cuánto se vende) y luego dos preguntas. Cuando respondes, dice qué estuvo bien, corrige un error y propone un ejemplo algo más difícil. Puede equivocarse en las cuentas, así que revisas los números."
+        }
+      },
+      "case": {
+        "en": "A warehouse supervisor is preparing for an internal course on inventory methods. He loads a public training guide into a study tool, asks for a ten-question quiz, answers it, and reviews the three topics he got wrong against the guide itself.",
+        "es": "Un supervisor de depósito se prepara para un curso interno sobre métodos de inventario. Carga una guía de capacitación pública en una herramienta de estudio, pide un cuestionario de diez preguntas, lo responde y repasa en la propia guía los tres temas en los que falló."
+      },
+      "tools": [
+        {
+          "name": "ChatGPT (study mode)",
+          "maker": "OpenAI",
+          "url": "https://chatgpt.com/",
+          "free": {
+            "en": "Study mode is listed on the Free plan. It guides you with questions, step-by-step explanations and checks instead of just giving the answer.",
+            "es": "El modo de estudio figura en el plan gratuito. Te guía con preguntas, explicaciones paso a paso y comprobaciones en lugar de darte solo la respuesta."
+          },
+          "paid": {
+            "en": "ChatGPT Plus: USD 20/month as listed on 2 Dec 2026. Prices and plans change; check the official page.",
+            "es": "ChatGPT Plus: USD 20 al mes según lo publicado el 2 dic 2026. Los precios y planes cambian; revisa la página oficial."
+          },
+          "requires": {
+            "en": "A free account. Available on the web, iOS and Android.",
+            "es": "Una cuenta gratuita. Disponible en la web, iOS y Android."
+          },
+          "source_url": "https://help.openai.com/en/articles/11780217-chatgpt-study-mode-faq",
+          "verified": true
+        },
+        {
+          "name": "Gemini Notebook (formerly NotebookLM)",
+          "maker": "Google",
+          "url": "https://notebook.google/",
+          "free": {
+            "en": "Without a paid plan: up to 100 notebooks and 50 sources each. You add study material and ask questions about it. Limits are subject to change.",
+            "es": "Sin plan de pago: hasta 100 cuadernos y 50 fuentes en cada uno. Agregas material de estudio y haces preguntas sobre él. Los límites pueden cambiar."
+          },
+          "paid": {
+            "en": "Google AI Pro: USD 19.99/month (US price) as listed on 2 Dec 2026, with higher limits. Prices and plans change.",
+            "es": "Google AI Pro: USD 19.99 al mes (precio de EE. UU.) según lo publicado el 2 dic 2026, con límites más altos. Los precios y planes cambian."
+          },
+          "requires": {
+            "en": "A Google Account and a web browser.",
+            "es": "Una Cuenta de Google y un navegador."
+          },
+          "source_url": "https://support.google.com/notebooklm/answer/16213268?hl=en",
+          "verified": true
+        },
+        {
+          "name": "Claude",
+          "maker": "Anthropic",
+          "url": "https://claude.ai/",
+          "free": {
+            "en": "Free plan: chat on web, desktop and mobile with limited usage. You can ask it to explain a topic and quiz you; check the official page for study features.",
+            "es": "Plan gratuito: chat en web, computadora y móvil con uso limitado. Puedes pedirle que explique un tema y te haga preguntas; revisa la página oficial para funciones de estudio."
+          },
+          "paid": {
+            "en": "Claude Pro: USD 20/month, or USD 17/month billed yearly, as listed on 2 Dec 2026. Prices and plans change.",
+            "es": "Claude Pro: USD 20 al mes, o USD 17 al mes con pago anual, según lo publicado el 2 dic 2026. Los precios y planes cambian."
+          },
+          "requires": {
+            "en": "A free account. Works in a web browser or the phone app.",
+            "es": "Una cuenta gratuita. Funciona en el navegador o en la app del teléfono."
+          },
+          "source_url": "https://claude.com/pricing",
+          "verified": true
+        }
+      ],
+      "limits": {
+        "en": "An AI tutor can explain something wrongly and sound sure, and it may tell you an answer is right when it is not. It does not know your course or your exam. Check key facts against your official material, and do the practice yourself: reading its answers is not the same as learning.",
+        "es": "Un tutor de IA puede explicar algo mal y sonar seguro, y puede decirte que una respuesta está bien cuando no lo está. No conoce tu curso ni tu examen. Comprueba los datos clave en tu material oficial y haz tú la práctica: leer sus respuestas no es lo mismo que aprender."
+      },
+      "privacy": {
+        "en": "Do not upload paid course material you are not allowed to share, exam papers, or documents from your employer. Avoid personal details about yourself or others in your questions. Public guides and invented examples work just as well for practice.",
+        "es": "No subas material de cursos pagos que no puedes compartir, exámenes ni documentos de tu empleador. Evita datos personales tuyos o de otras personas en tus preguntas. Las guías públicas y los ejemplos inventados sirven igual de bien para practicar."
+      },
+      "first_activity": {
+        "en": "Pick a work word you have never fully understood (for example \"cash flow\"). On your phone, ask a free assistant: \"Explain cash flow with an invented corner shop, in five sentences. Then ask me three questions, one at a time, and wait for my answers.\" Answer them, then explain the idea aloud in your own words.",
+        "es": "Elige una palabra del trabajo que nunca entendiste del todo (por ejemplo, \"flujo de caja\"). En tu teléfono, pide a un asistente gratuito: \"Explica el flujo de caja con una tienda de barrio inventada, en cinco frases. Luego hazme tres preguntas, una a la vez, y espera mis respuestas.\" Respóndelas y después explica la idea en voz alta con tus palabras."
+      },
+      "profiles": [
+        "explorer",
+        "specialist",
+        "builder"
+      ],
+      "profile_note": {
+        "en": "It suits people who enjoy picking up new subjects, want to deepen one area, or learn by practising step by step.",
+        "es": "Encaja con quienes disfrutan aprender temas nuevos, quieren profundizar en un área o aprenden practicando paso a paso."
+      },
+      "checked_at": "2026-12-02"
+    },
+    {
+      "id": "documents",
+      "name": {
+        "en": "Working with documents",
+        "es": "Trabajo con documentos"
+      },
+      "plain": {
+        "en": "The assistant helps you draft a document, shorten a long one into its main points, or review a text for unclear parts, gaps and mistakes. You stay the author and make the final call.",
+        "es": "El asistente te ayuda a redactar un documento, reducir uno largo a sus puntos principales o revisar un texto en busca de partes confusas, vacíos y errores. Tú sigues siendo el autor y decides al final."
+      },
+      "demo": {
+        "ask": {
+          "en": "Here is an invented two-page policy about working from home. Summarise it in five points for a new employee, and list anything that is unclear or seems to contradict itself.",
+          "es": "Aquí tienes una política inventada de dos páginas sobre trabajo desde casa. Resúmela en cinco puntos para un empleado nuevo y enumera lo que no quede claro o parezca contradecirse."
+        },
+        "get": {
+          "en": "Simulated illustration: five plain points (who can work from home, on which days, how to request it, equipment, who to ask), then two or three questions such as a rule that appears with different numbers in two places. It may leave out a detail that matters, so you compare with the original.",
+          "es": "Ilustración simulada: cinco puntos claros (quién puede trabajar desde casa, qué días, cómo pedirlo, equipos, a quién consultar) y dos o tres dudas, como una regla que aparece con números distintos en dos lugares. Puede omitir un detalle importante, así que comparas con el original."
+        }
+      },
+      "case": {
+        "en": "A project coordinator writes a status report for an invented project. She gives the assistant her rough bullet points, asks for a one-page draft with clear headings, then asks it to point out vague sentences. She corrects the facts and rewrites the conclusion herself.",
+        "es": "Una coordinadora de proyectos redacta un informe de avance de un proyecto inventado. Le da al asistente sus notas sueltas, pide un borrador de una página con títulos claros y luego le pide que señale las frases vagas. Ella corrige los datos y reescribe la conclusión."
+      },
+      "tools": [
+        {
+          "name": "Claude",
+          "maker": "Anthropic",
+          "url": "https://claude.ai/",
+          "free": {
+            "en": "Free plan lists file creation, Artifacts and Claude Docs, with limited usage every 5 hours and every week.",
+            "es": "El plan gratuito incluye creación de archivos, Artifacts y Claude Docs, con uso limitado cada 5 horas y cada semana."
+          },
+          "paid": {
+            "en": "Claude Pro: USD 20/month, or USD 17/month billed yearly, as listed on 2 Dec 2026. Prices and plans change.",
+            "es": "Claude Pro: USD 20 al mes, o USD 17 al mes con pago anual, según lo publicado el 2 dic 2026. Los precios y planes cambian."
+          },
+          "requires": {
+            "en": "A free account. Works in a web browser or the phone app.",
+            "es": "Una cuenta gratuita. Funciona en el navegador o en la app del teléfono."
+          },
+          "source_url": "https://claude.com/pricing",
+          "verified": true
+        },
+        {
+          "name": "ChatGPT",
+          "maker": "OpenAI",
+          "url": "https://chatgpt.com/",
+          "free": {
+            "en": "Free plan: text chats for drafting and reviewing pasted text, plus a limited number of messages with uploaded files. Limits can change.",
+            "es": "Plan gratuito: chats de texto para redactar y revisar texto pegado, más un número limitado de mensajes con archivos subidos. Los límites pueden cambiar."
+          },
+          "paid": {
+            "en": "ChatGPT Plus: USD 20/month as listed on 2 Dec 2026. Prices and plans change; check the official page.",
+            "es": "ChatGPT Plus: USD 20 al mes según lo publicado el 2 dic 2026. Los precios y planes cambian; revisa la página oficial."
+          },
+          "requires": {
+            "en": "A free account. Works in a web browser or the phone app.",
+            "es": "Una cuenta gratuita. Funciona en el navegador o en la app del teléfono."
+          },
+          "source_url": "https://chatgpt.com/pricing/",
+          "verified": true
+        },
+        {
+          "name": "Gemini Notebook (formerly NotebookLM)",
+          "maker": "Google",
+          "url": "https://notebook.google/",
+          "free": {
+            "en": "Without a paid plan: up to 100 notebooks and 50 sources each. It summarises and answers from the documents you add. Limits are subject to change.",
+            "es": "Sin plan de pago: hasta 100 cuadernos y 50 fuentes en cada uno. Resume y responde a partir de los documentos que agregas. Los límites pueden cambiar."
+          },
+          "paid": {
+            "en": "Google AI Pro: USD 19.99/month (US price) as listed on 2 Dec 2026, with higher limits. Prices and plans change.",
+            "es": "Google AI Pro: USD 19.99 al mes (precio de EE. UU.) según lo publicado el 2 dic 2026, con límites más altos. Los precios y planes cambian."
+          },
+          "requires": {
+            "en": "A Google Account and a web browser.",
+            "es": "Una Cuenta de Google y un navegador."
+          },
+          "source_url": "https://support.google.com/notebooklm/answer/16213268?hl=en",
+          "verified": true
+        }
+      ],
+      "limits": {
+        "en": "A summary can drop the one detail that matters, change a number or add something the document never said. Drafts can sound polished and still be wrong or empty. It is not legal, medical or financial review. Compare with the original and check every figure, name and date.",
+        "es": "Un resumen puede omitir justo el detalle que importa, cambiar un número o agregar algo que el documento nunca dijo. Un borrador puede sonar pulido y aun así ser incorrecto o vacío. No reemplaza una revisión legal, médica ni financiera. Compara con el original y revisa cada cifra, nombre y fecha."
+      },
+      "privacy": {
+        "en": "Do not paste or upload real contracts, client or patient records, payroll, or internal company documents: the content leaves your device and may be stored. Ask your employer what is allowed. To practise, use a public document or one you invent.",
+        "es": "No pegues ni subas contratos reales, registros de clientes o pacientes, nóminas ni documentos internos de la empresa: el contenido sale de tu dispositivo y puede guardarse. Pregunta a tu empleador qué está permitido. Para practicar, usa un documento público o uno que inventes."
+      },
+      "first_activity": {
+        "en": "On your phone, ask a free assistant: \"Write an invented one-page office policy about using the shared kitchen.\" Then ask: \"Summarise it in three points and list two things that are unclear.\" Compare the summary with the policy line by line and note anything it left out or changed.",
+        "es": "En tu teléfono, pide a un asistente gratuito: \"Escribe una política inventada de una página sobre el uso de la cocina compartida de la oficina.\" Luego pide: \"Resúmela en tres puntos y enumera dos cosas que no queden claras.\" Compara el resumen con la política línea por línea y anota lo que omitió o cambió."
+      },
+      "profiles": [
+        "analyst",
+        "optimizer",
+        "specialist",
+        "creator"
+      ],
+      "profile_note": {
+        "en": "It suits people who read and write a lot at work and want to get to the main points, or to a first draft, faster.",
+        "es": "Encaja con quienes leen y escriben mucho en el trabajo y quieren llegar más rápido a los puntos principales o a un primer borrador."
+      },
+      "checked_at": "2026-12-02"
+    },
+    {
+      "id": "data",
+      "name": {
+        "en": "Making sense of numbers and tables",
+        "es": "Entender números y tablas"
+      },
+      "plain": {
+        "en": "You give an AI assistant a table or spreadsheet and ask questions in everyday words. It can total, compare, spot patterns, draw charts and explain what it found.",
+        "es": "Le das a un asistente de IA una tabla u hoja de cálculo y le haces preguntas con palabras comunes. Puede sumar, comparar, encontrar patrones, hacer gráficos y explicar lo que encontró."
+      },
+      "demo": {
+        "ask": {
+          "en": "Here is a made-up table of 12 months of sales for a small bakery. Which three months were weakest, and what could explain it? Show a simple chart.",
+          "es": "Aquí tienes una tabla inventada con 12 meses de ventas de una panadería pequeña. ¿Cuáles fueron los tres meses más flojos y qué podría explicarlo? Muestra un gráfico simple."
+        },
+        "get": {
+          "en": "Simulated illustration: the assistant names the three lowest months with their totals, draws a bar chart, and offers two or three possible explanations, such as holidays or seasons. It marks them as guesses, because the table shows what happened, not why.",
+          "es": "Ilustración simulada: el asistente nombra los tres meses más bajos con sus totales, dibuja un gráfico de barras y propone dos o tres explicaciones posibles, como feriados o temporadas. Aclara que son suposiciones, porque la tabla muestra qué pasó, no por qué."
+        }
+      },
+      "case": {
+        "en": "An office administrator keeps a monthly expense sheet. With an invented copy of it, they ask the assistant to group spending by category, flag any category that grew three months in a row, and draft a short summary for the manager.",
+        "es": "Una persona de administración lleva una planilla mensual de gastos. Con una copia inventada, le pide al asistente que agrupe los gastos por categoría, marque las que crecieron tres meses seguidos y redacte un resumen breve para su jefe."
+      },
+      "tools": [
+        {
+          "name": "ChatGPT",
+          "maker": "OpenAI",
+          "url": "https://chatgpt.com/",
+          "free": {
+            "en": "Free plan: text chats, with limited file uploads and limited data analysis.",
+            "es": "Plan gratuito: chats de texto, con subida de archivos y análisis de datos limitados."
+          },
+          "paid": {
+            "en": "Plus: USD 20/month, as listed on 2 Dec 2026, with higher limits. Prices and plans change.",
+            "es": "Plus: USD 20 al mes, según lo publicado el 2 dic 2026, con límites más altos. Los precios y planes cambian."
+          },
+          "requires": {
+            "en": "Free account; works in a web browser or the phone app.",
+            "es": "Cuenta gratuita; funciona en el navegador o en la app del teléfono."
+          },
+          "source_url": "https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus",
+          "verified": true
+        },
+        {
+          "name": "Claude",
+          "maker": "Anthropic",
+          "url": "https://claude.ai/",
+          "free": {
+            "en": "Free plan: chat, create files and run code for analysis, with limited usage every 5 hours and every week.",
+            "es": "Plan gratuito: chat, creación de archivos y ejecución de código para análisis, con uso limitado cada 5 horas y cada semana."
+          },
+          "paid": {
+            "en": "Pro: USD 20/month billed monthly, or USD 200/year, as listed on 2 Dec 2026. Prices and plans change.",
+            "es": "Pro: USD 20 al mes con pago mensual, o USD 200 al año, según lo publicado el 2 dic 2026. Los precios y planes cambian."
+          },
+          "requires": {
+            "en": "Free account; works in a web browser, desktop app or phone app.",
+            "es": "Cuenta gratuita; funciona en el navegador, en la computadora o en la app del teléfono."
+          },
+          "source_url": "https://claude.com/pricing",
+          "verified": true
+        },
+        {
+          "name": "Gemini",
+          "maker": "Google",
+          "url": "https://gemini.google.com/",
+          "free": {
+            "en": "The Gemini app costs USD 0 with a Google Account. Gemini inside Google Sheets needs an eligible paid plan.",
+            "es": "La app de Gemini cuesta USD 0 con una Cuenta de Google. Gemini dentro de Hojas de cálculo de Google pide un plan pago elegible."
+          },
+          "paid": {
+            "en": "Google AI Pro: USD 19.99/month (US price, as listed on 2 Dec 2026); adds Gemini in Sheets. Prices and plans change.",
+            "es": "Google AI Pro: USD 19,99 al mes (precio en EE. UU., publicado el 2 dic 2026); suma Gemini en Hojas de cálculo. Los precios y planes cambian."
+          },
+          "requires": {
+            "en": "Google Account; works in a web browser or the phone app.",
+            "es": "Cuenta de Google; funciona en el navegador o en la app del teléfono."
+          },
+          "source_url": "https://gemini.google/us/subscriptions/",
+          "verified": true
+        },
+        {
+          "name": "Microsoft Copilot",
+          "maker": "Microsoft",
+          "url": "https://copilot.microsoft.com/",
+          "free": {
+            "en": "Copilot chat is free with a signed-in Microsoft account, with usage limits.",
+            "es": "El chat de Copilot es gratis al iniciar sesión con una cuenta de Microsoft, con límites de uso."
+          },
+          "paid": {
+            "en": "Microsoft 365 Personal: USD 9.99/month, as listed on 2 Dec 2026; includes Copilot in Excel with higher limits than free. Prices and plans change.",
+            "es": "Microsoft 365 Personal: USD 9,99 al mes, según lo publicado el 2 dic 2026; incluye Copilot en Excel con límites más altos que el uso gratuito. Los precios y planes cambian."
+          },
+          "requires": {
+            "en": "Microsoft account. Copilot in Excel needs the file saved in OneDrive with AutoSave turned on.",
+            "es": "Cuenta de Microsoft. Copilot en Excel necesita el archivo guardado en OneDrive con Autoguardado activado."
+          },
+          "source_url": "https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products",
+          "verified": true
+        }
+      ],
+      "limits": {
+        "en": "Assistants can misread columns, mix up units or do a sum wrong and still sound sure. They see only the table you give them, not the context around it. Check totals yourself on a few rows before you rely on an answer. Free plans limit uploads and number of uses.",
+        "es": "Los asistentes pueden leer mal una columna, confundir unidades o equivocarse en una suma y sonar seguros igual. Solo ven la tabla que les das, no el contexto. Revisa tú los totales en algunas filas antes de confiar. Los planes gratuitos limitan las subidas y la cantidad de usos."
+      },
+      "privacy": {
+        "en": "Do not upload real work files: payroll, customer lists, patient records, sales with names or anything your employer has not approved. What you upload leaves your device. Practise with invented numbers, or remove names and identifying details first.",
+        "es": "No subas archivos reales de trabajo: sueldos, listas de clientes, historias clínicas, ventas con nombres ni nada que tu empleador no haya aprobado. Lo que subes sale de tu dispositivo. Practica con números inventados o quita antes nombres y datos que identifiquen."
+      },
+      "first_activity": {
+        "en": "On your phone, open a free assistant and type an invented table: 6 months, with made-up income and expenses for an imaginary shop. Ask: \"Which month had the best result, and why do you say so?\" Then ask it to explain the sums step by step, and check one month yourself with a calculator. Notice whether its answer matches yours.",
+        "es": "En tu teléfono, abre un asistente gratuito y escribe una tabla inventada: 6 meses con ingresos y gastos ficticios de una tienda imaginaria. Pregunta: «¿Qué mes tuvo el mejor resultado y por qué lo dices?». Luego pídele que explique las cuentas paso a paso y revisa un mes con la calculadora. Fíjate si su respuesta coincide con la tuya."
+      },
+      "profiles": [
+        "analyst",
+        "optimizer",
+        "strategist"
+      ],
+      "profile_note": {
+        "en": "It suits people who like evidence, who look for what can be improved, or who need numbers to back a decision.",
+        "es": "Encaja con quienes prefieren la evidencia, buscan qué se puede mejorar o necesitan números para respaldar una decisión."
+      },
+      "checked_at": "2026-12-02"
+    },
+    {
+      "id": "communication",
+      "name": {
+        "en": "Writing, tone and translation",
+        "es": "Redacción, tono y traducción"
+      },
+      "plain": {
+        "en": "An AI assistant helps you draft, shorten or soften emails and messages, adjust the tone for the reader, and translate between languages.",
+        "es": "Un asistente de IA te ayuda a redactar, acortar o suavizar correos y mensajes, ajustar el tono según quién lee y traducir entre idiomas."
+      },
+      "demo": {
+        "ask": {
+          "en": "Rewrite this note so it is polite but firm, in under 80 words: \"The delivery from the made-up supplier Northwind Paper is two weeks late and I need a new date today.\"",
+          "es": "Reescribe esta nota para que sea amable pero firme, en menos de 80 palabras: «La entrega del proveedor inventado Papelera del Norte lleva dos semanas de atraso y necesito una fecha nueva hoy»."
+        },
+        "get": {
+          "en": "Simulated illustration: the assistant returns a short email with a greeting, the facts (two weeks late), a clear request for a confirmed date by the end of the day, and a courteous close. It may offer a warmer and a stricter version so you can choose.",
+          "es": "Ilustración simulada: el asistente devuelve un correo breve con saludo, los hechos (dos semanas de atraso), un pedido claro de fecha confirmada antes de terminar el día y un cierre cordial. Puede ofrecer una versión más cálida y otra más estricta para que elijas."
+        }
+      },
+      "case": {
+        "en": "A front-desk coordinator must tell a group that a training session has moved. Using invented names and dates, they ask for three versions of the message: one for email, one short enough for a chat app, and one translated into English.",
+        "es": "Una persona de recepción debe avisar a un grupo que una capacitación cambió de fecha. Con nombres y fechas inventados, pide tres versiones del mensaje: una para correo, una corta para una app de chat y una traducida al inglés."
+      },
+      "tools": [
+        {
+          "name": "ChatGPT",
+          "maker": "OpenAI",
+          "url": "https://chatgpt.com/",
+          "free": {
+            "en": "Free plan: text chats for drafting, rewriting and translating; some features are limited.",
+            "es": "Plan gratuito: chats de texto para redactar, reescribir y traducir; algunas funciones son limitadas."
+          },
+          "paid": {
+            "en": "Plus: USD 20/month, as listed on 2 Dec 2026, with higher limits. Prices and plans change.",
+            "es": "Plus: USD 20 al mes, según lo publicado el 2 dic 2026, con límites más altos. Los precios y planes cambian."
+          },
+          "requires": {
+            "en": "Free account; works in a web browser or the phone app.",
+            "es": "Cuenta gratuita; funciona en el navegador o en la app del teléfono."
+          },
+          "source_url": "https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus",
+          "verified": true
+        },
+        {
+          "name": "Claude",
+          "maker": "Anthropic",
+          "url": "https://claude.ai/",
+          "free": {
+            "en": "Free plan: chat for drafting, rewriting and translating, with limited usage every 5 hours and every week.",
+            "es": "Plan gratuito: chat para redactar, reescribir y traducir, con uso limitado cada 5 horas y cada semana."
+          },
+          "paid": {
+            "en": "Pro: USD 20/month billed monthly, or USD 200/year, as listed on 2 Dec 2026. Prices and plans change.",
+            "es": "Pro: USD 20 al mes con pago mensual, o USD 200 al año, según lo publicado el 2 dic 2026. Los precios y planes cambian."
+          },
+          "requires": {
+            "en": "Free account; works in a web browser, desktop app or phone app.",
+            "es": "Cuenta gratuita; funciona en el navegador, en la computadora o en la app del teléfono."
+          },
+          "source_url": "https://claude.com/pricing",
+          "verified": true
+        },
+        {
+          "name": "Gemini",
+          "maker": "Google",
+          "url": "https://gemini.google.com/",
+          "free": {
+            "en": "The Gemini app costs USD 0 with a Google Account and can draft and translate text. Gemini inside Gmail is listed on paid plans.",
+            "es": "La app de Gemini cuesta USD 0 con una Cuenta de Google y puede redactar y traducir. Gemini dentro de Gmail figura en los planes pagos."
+          },
+          "paid": {
+            "en": "Google AI Pro: USD 19.99/month (US price, as listed on 2 Dec 2026); adds Gemini in Gmail and Docs. Prices and plans change.",
+            "es": "Google AI Pro: USD 19,99 al mes (precio en EE. UU., publicado el 2 dic 2026); suma Gemini en Gmail y Documentos. Los precios y planes cambian."
+          },
+          "requires": {
+            "en": "Google Account; works in a web browser or the phone app.",
+            "es": "Cuenta de Google; funciona en el navegador o en la app del teléfono."
+          },
+          "source_url": "https://gemini.google/us/subscriptions/",
+          "verified": true
+        },
+        {
+          "name": "DeepL Translator",
+          "maker": "DeepL",
+          "url": "https://www.deepl.com/",
+          "free": {
+            "en": "Free version: up to 50,000 characters of text translation per month and 1 file (up to 5 MB) per month.",
+            "es": "Versión gratuita: hasta 50.000 caracteres de traducción de texto al mes y 1 archivo (de hasta 5 MB) al mes."
+          },
+          "paid": {
+            "en": "Individual plan: we could not confirm a USD price on 2 Dec 2026 (the page showed euros). Check the official pricing page. Prices and plans change.",
+            "es": "Plan Individual: no pudimos confirmar el precio en USD el 2 dic 2026 (la página mostraba euros). Revísalo en la página oficial de precios. Los precios y planes cambian."
+          },
+          "requires": {
+            "en": "Works in a web browser. Check the official site for apps and for what needs an account.",
+            "es": "Funciona en el navegador. Revisa en el sitio oficial las apps y qué funciones piden cuenta."
+          },
+          "source_url": "https://www.deepl.com/en/pro",
+          "verified": false
+        }
+      ],
+      "limits": {
+        "en": "The text can sound generic, too formal or not like you. Translations can miss idioms, humour, local terms and legal or medical wording. The assistant does not know your relationship with the reader. Read every message before you send it; you are still the author.",
+        "es": "El texto puede sonar genérico, demasiado formal o poco parecido a ti. Las traducciones pueden fallar con modismos, humor, términos locales y lenguaje legal o médico. El asistente no conoce tu relación con quien lee. Lee cada mensaje antes de enviarlo: sigues siendo quien lo firma."
+      },
+      "privacy": {
+        "en": "Do not paste real emails, client or patient details, salaries, complaints about named people or confidential plans. Replace names and specifics with invented ones, get the structure and tone you need, then put the real details back yourself.",
+        "es": "No pegues correos reales, datos de clientes o pacientes, sueldos, quejas sobre personas con nombre ni planes confidenciales. Cambia nombres y detalles por otros inventados, consigue la estructura y el tono, y vuelve a poner tú los datos reales."
+      },
+      "first_activity": {
+        "en": "On your phone, open a free assistant and type an invented message: \"Tell my neighbour, Mr. Example, that his dog barks at night.\" Ask for a friendly version and a formal one. Then ask: \"Make it shorter and add one sentence proposing a solution.\" Compare the versions and note which words changed the tone.",
+        "es": "En tu teléfono, abre un asistente gratuito y escribe un mensaje inventado: «Dile a mi vecino, el señor Ejemplo, que su perro ladra de noche». Pide una versión amable y otra formal. Luego pide: «Hazlo más corto y agrega una frase que proponga una solución». Compara las versiones y anota qué palabras cambiaron el tono."
+      },
+      "profiles": [
+        "connector",
+        "creator",
+        "optimizer"
+      ],
+      "profile_note": {
+        "en": "It suits people whose work runs on relationships, on shaping words, or on saving time in routine writing.",
+        "es": "Encaja con quienes trabajan con relaciones, con dar forma a las palabras o con ahorrar tiempo en la escritura de rutina."
+      },
+      "checked_at": "2026-12-02"
+    },
+    {
+      "id": "presentations",
+      "name": {
+        "en": "Slides and presentations",
+        "es": "Diapositivas y presentaciones"
+      },
+      "plain": {
+        "en": "You describe a topic or paste an outline, and an AI tool proposes a set of slides with titles, short text and a layout that you then edit.",
+        "es": "Describes un tema o pegas un esquema, y una herramienta de IA propone un conjunto de diapositivas con títulos, textos breves y un diseño que luego editas."
+      },
+      "demo": {
+        "ask": {
+          "en": "Create a 6-slide presentation for new staff at an imaginary café called Blue Door: opening routine, hygiene basics, how to greet customers, and who to ask for help.",
+          "es": "Crea una presentación de 6 diapositivas para personal nuevo de un café imaginario llamado Puerta Azul: rutina de apertura, higiene básica, cómo saludar a los clientes y a quién pedir ayuda."
+        },
+        "get": {
+          "en": "Simulated illustration: the tool produces a title slide, four content slides with three or four short points each, and a closing slide, in one visual style. The points are sensible but general; you would need to replace them with the café's real rules.",
+          "es": "Ilustración simulada: la herramienta arma una portada, cuatro diapositivas de contenido con tres o cuatro puntos breves cada una y un cierre, con un mismo estilo visual. Los puntos son razonables pero generales; habría que cambiarlos por las reglas reales del café."
+        }
+      },
+      "case": {
+        "en": "A team supervisor has to present quarterly results. They write the outline themselves, with invented figures while practising, and ask the tool to turn it into eight slides. Then they correct the content and rehearse out loud.",
+        "es": "Una persona que supervisa un equipo debe presentar resultados del trimestre. Escribe el esquema por su cuenta, con cifras inventadas mientras practica, y pide a la herramienta que lo convierta en ocho diapositivas. Luego corrige el contenido y ensaya en voz alta."
+      },
+      "tools": [
+        {
+          "name": "Gamma",
+          "maker": "Gamma",
+          "url": "https://gamma.app/",
+          "free": {
+            "en": "Free: 400 credits at signup that do not refill, up to 10 slides per prompt, export to PDF or PowerPoint.",
+            "es": "Gratis: 400 créditos al registrarte que no se renuevan, hasta 10 diapositivas por pedido, exportación a PDF o PowerPoint."
+          },
+          "paid": {
+            "en": "Plus: USD 9/month billed monthly, as listed on 2 Dec 2026 (a discount was also showing). Prices and plans change.",
+            "es": "Plus: USD 9 al mes con pago mensual, según lo publicado el 2 dic 2026 (también había un descuento). Los precios y planes cambian."
+          },
+          "requires": {
+            "en": "Free account; works in a web browser. No credit card needed to start.",
+            "es": "Cuenta gratuita; funciona en el navegador. No pide tarjeta para empezar."
+          },
+          "source_url": "https://gamma.app/pricing",
+          "verified": true
+        },
+        {
+          "name": "Canva",
+          "maker": "Canva",
+          "url": "https://www.canva.com/",
+          "free": {
+            "en": "Canva Free: presentation templates and editing, plus up to 20 AI uses per month.",
+            "es": "Canva Free: plantillas de presentaciones y edición, más hasta 20 usos de IA al mes."
+          },
+          "paid": {
+            "en": "Canva Pro: USD 18 month-to-month or USD 144/year (US prices, as listed on 2 Dec 2026). Prices and plans change and vary by region.",
+            "es": "Canva Pro: USD 18 mes a mes o USD 144 al año (precios en EE. UU., publicados el 2 dic 2026). Los precios y planes cambian y varían según el país."
+          },
+          "requires": {
+            "en": "Free account; works in a web browser or the phone app.",
+            "es": "Cuenta gratuita; funciona en el navegador o en la app del teléfono."
+          },
+          "source_url": "https://www.canva.com/learn/canva-pro-vs-canva-enterprise/",
+          "verified": true
+        },
+        {
+          "name": "Claude",
+          "maker": "Anthropic",
+          "url": "https://claude.ai/",
+          "free": {
+            "en": "The Free plan lists Claude Slides, with limited usage every 5 hours and every week.",
+            "es": "El plan gratuito incluye Claude Slides, con uso limitado cada 5 horas y cada semana."
+          },
+          "paid": {
+            "en": "Pro: USD 20/month billed monthly, or USD 200/year, as listed on 2 Dec 2026. Prices and plans change.",
+            "es": "Pro: USD 20 al mes con pago mensual, o USD 200 al año, según lo publicado el 2 dic 2026. Los precios y planes cambian."
+          },
+          "requires": {
+            "en": "Free account; works in a web browser, desktop app or phone app.",
+            "es": "Cuenta gratuita; funciona en el navegador, en la computadora o en la app del teléfono."
+          },
+          "source_url": "https://claude.com/pricing",
+          "verified": true
+        }
+      ],
+      "limits": {
+        "en": "First drafts tend to be generic and wordy. Tools can invent facts, figures or sources to fill a slide, and pictures may not fit. Free plans cap slides or credits and may add the tool's branding. Check every claim and number yourself.",
+        "es": "Los primeros borradores suelen ser genéricos y con demasiado texto. Las herramientas pueden inventar datos, cifras o fuentes para llenar una diapositiva, y las imágenes pueden no encajar. Los planes gratuitos limitan diapositivas o créditos y pueden agregar su marca. Revisa tú cada afirmación y cada número."
+      },
+      "privacy": {
+        "en": "Do not upload internal reports, client names, financial results that are not public or strategy documents. Build the structure with an invented or public topic, then add the confidential content in a tool your employer has approved.",
+        "es": "No subas informes internos, nombres de clientes, resultados financieros no publicados ni documentos de estrategia. Arma la estructura con un tema inventado o público y agrega el contenido confidencial en una herramienta aprobada por tu empleador."
+      },
+      "first_activity": {
+        "en": "On your phone, open a free presentation tool with AI and type: \"5 slides to teach a new neighbour how recycling works in an imaginary building.\" Read the result and fix three things: delete one slide you do not need, shorten the longest text, and rewrite one title in your own words. Notice how much was usable.",
+        "es": "En tu teléfono, abre una herramienta gratuita de presentaciones con IA y escribe: «5 diapositivas para enseñarle a alguien que se mudó hace poco cómo funciona el reciclaje en un edificio imaginario». Lee el resultado y corrige tres cosas: borra una diapositiva que sobre, acorta el texto más largo y reescribe un título con tus palabras. Fíjate cuánto servía."
+      },
+      "profiles": [
+        "strategist",
+        "connector",
+        "creator"
+      ],
+      "profile_note": {
+        "en": "It suits people who need to persuade, explain ideas to a group, or give visual shape to a message.",
+        "es": "Encaja con quienes necesitan convencer, explicar ideas a un grupo o darle forma visual a un mensaje."
+      },
+      "checked_at": "2026-12-02"
+    },
+    {
+      "id": "images",
+      "name": {
+        "en": "Creating and editing images",
+        "es": "Crear y editar imágenes"
+      },
+      "plain": {
+        "en": "You describe a picture in words and an AI tool draws it. It can also change an existing image: remove a background, extend the edges or swap an object.",
+        "es": "Describes una imagen con palabras y una herramienta de IA la dibuja. También puede cambiar una imagen que ya existe: quitar el fondo, ampliar los bordes o reemplazar un objeto."
+      },
+      "demo": {
+        "ask": {
+          "en": "Make a square illustration for a poster: a friendly cartoon bicycle with a basket of vegetables, flat colours, white background, no text.",
+          "es": "Haz una ilustración cuadrada para un afiche: una bicicleta simpática de dibujo animado con una canasta de verduras, colores planos, fondo blanco, sin texto."
+        },
+        "get": {
+          "en": "Simulated illustration: the tool returns one or more pictures close to the description. Details may be off, such as an odd wheel or stray letters where you asked for no text. You usually refine it by asking again with clearer words.",
+          "es": "Ilustración simulada: la herramienta devuelve una o varias imágenes parecidas a la descripción. Puede haber detalles raros, como una rueda extraña o letras sueltas aunque pediste que no hubiera texto. Lo habitual es mejorarla pidiéndola de nuevo con palabras más claras."
+        }
+      },
+      "case": {
+        "en": "A community organiser needs a picture for a flyer about an invented neighbourhood fair. They generate three illustrated options, choose one, and add the date and place themselves in a design tool so the text is exact.",
+        "es": "Una persona que organiza actividades comunitarias necesita una imagen para un volante de una feria barrial inventada. Genera tres opciones ilustradas, elige una y agrega la fecha y el lugar por su cuenta en una herramienta de diseño para que el texto quede exacto."
+      },
+      "tools": [
+        {
+          "name": "Canva",
+          "maker": "Canva",
+          "url": "https://www.canva.com/",
+          "free": {
+            "en": "Canva Free: design templates and editing, plus up to 20 AI uses per month.",
+            "es": "Canva Free: plantillas de diseño y edición, más hasta 20 usos de IA al mes."
+          },
+          "paid": {
+            "en": "Canva Pro: USD 18 month-to-month or USD 144/year (US prices, as listed on 2 Dec 2026). Prices and plans change and vary by region.",
+            "es": "Canva Pro: USD 18 mes a mes o USD 144 al año (precios en EE. UU., publicados el 2 dic 2026). Los precios y planes cambian y varían según el país."
+          },
+          "requires": {
+            "en": "Free account; works in a web browser or the phone app.",
+            "es": "Cuenta gratuita; funciona en el navegador o en la app del teléfono."
+          },
+          "source_url": "https://www.canva.com/learn/canva-pro-vs-canva-enterprise/",
+          "verified": true
+        },
+        {
+          "name": "Adobe Firefly",
+          "maker": "Adobe",
+          "url": "https://firefly.adobe.com/",
+          "free": {
+            "en": "Firefly Free: limited free daily generations for images.",
+            "es": "Firefly Free: generaciones diarias gratuitas y limitadas de imágenes."
+          },
+          "paid": {
+            "en": "Firefly Standard: USD 9.99/month, as listed on 2 Dec 2026. Prices and plans change.",
+            "es": "Firefly Standard: USD 9,99 al mes, según lo publicado el 2 dic 2026. Los precios y planes cambian."
+          },
+          "requires": {
+            "en": "Adobe account; works in a web browser.",
+            "es": "Cuenta de Adobe; funciona en el navegador."
+          },
+          "source_url": "https://www.adobe.com/products/firefly/plans.html",
+          "verified": true
+        },
+        {
+          "name": "ChatGPT",
+          "maker": "OpenAI",
+          "url": "https://chatgpt.com/",
+          "free": {
+            "en": "Free plan: limited image creation inside the chat.",
+            "es": "Plan gratuito: creación de imágenes limitada dentro del chat."
+          },
+          "paid": {
+            "en": "Plus: USD 20/month, as listed on 2 Dec 2026, with higher limits. Prices and plans change.",
+            "es": "Plus: USD 20 al mes, según lo publicado el 2 dic 2026, con límites más altos. Los precios y planes cambian."
+          },
+          "requires": {
+            "en": "Free account; works in a web browser or the phone app.",
+            "es": "Cuenta gratuita; funciona en el navegador o en la app del teléfono."
+          },
+          "source_url": "https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus",
+          "verified": true
+        },
+        {
+          "name": "Gemini",
+          "maker": "Google",
+          "url": "https://gemini.google.com/",
+          "free": {
+            "en": "USD 0 with a Google Account: the Gemini app includes image generation and editing, with usage limits.",
+            "es": "USD 0 con una Cuenta de Google: la app de Gemini incluye generación y edición de imágenes, con límites de uso."
+          },
+          "paid": {
+            "en": "Google AI Pro: USD 19.99/month (US price, as listed on 2 Dec 2026); raises usage limits. Prices and plans change.",
+            "es": "Google AI Pro: USD 19,99 al mes (precio en EE. UU., publicado el 2 dic 2026); sube los límites de uso. Los precios y planes cambian."
+          },
+          "requires": {
+            "en": "Google Account; works in a web browser or the phone app.",
+            "es": "Cuenta de Google; funciona en el navegador o en la app del teléfono."
+          },
+          "source_url": "https://gemini.google/us/subscriptions/",
+          "verified": true
+        }
+      ],
+      "limits": {
+        "en": "Results vary each time. Hands, written text, logos and exact details often come out wrong. A generated picture is not evidence that something happened. Rules on copyright and commercial use differ by tool and country, so read the terms before you use an image for work.",
+        "es": "El resultado cambia cada vez. Manos, texto escrito, logotipos y detalles exactos suelen salir mal. Una imagen generada no prueba que algo ocurrió. Las reglas de derechos de autor y uso comercial cambian según la herramienta y el país: lee las condiciones antes de usar una imagen en el trabajo."
+      },
+      "privacy": {
+        "en": "Do not upload photos of other people, including coworkers, clients and children, without their consent, and never create an image that shows a real person doing or saying something they did not. Avoid uploading ID documents or photos that reveal your address.",
+        "es": "No subas fotos de otras personas, incluidos colegas, clientes y menores, sin su consentimiento, y nunca crees una imagen que muestre a una persona real haciendo o diciendo algo que no hizo. Evita subir documentos de identidad o fotos que revelen tu dirección."
+      },
+      "first_activity": {
+        "en": "On your phone, open a free image tool and type: \"A cosy reading corner with a green armchair and a lamp, watercolour style.\" Then change one thing at a time: the style, the colour, the time of day. Make three versions and note which words changed the picture most. Use only imaginary scenes, with no real people.",
+        "es": "En tu teléfono, abre una herramienta gratuita de imágenes y escribe: «Un rincón de lectura acogedor con un sillón verde y una lámpara, estilo acuarela». Luego cambia una cosa por vez: el estilo, el color, la hora del día. Haz tres versiones y anota qué palabras cambiaron más la imagen. Usa solo escenas imaginarias, sin personas reales."
+      },
+      "profiles": [
+        "creator",
+        "builder",
+        "explorer"
+      ],
+      "profile_note": {
+        "en": "It suits people who think visually, who like making things, or who learn by trying variations.",
+        "es": "Encaja con quienes piensan en imágenes, disfrutan hacer cosas o aprenden probando variantes."
+      },
+      "checked_at": "2026-12-02"
+    },
+    {
+      "id": "video",
+      "name": {
+        "en": "Creating and editing video",
+        "es": "Crear y editar video"
+      },
+      "plain": {
+        "en": "AI tools can add captions to a video automatically, trim and arrange clips, generate short clips from a description, and create digital presenters called avatars.",
+        "es": "Las herramientas de IA pueden poner subtítulos automáticos a un video, recortar y ordenar clips, generar clips cortos a partir de una descripción y crear presentadores digitales llamados avatares."
+      },
+      "demo": {
+        "ask": {
+          "en": "Add captions to my 30-second video where I explain how to water a houseplant, and cut the pauses at the start and the end.",
+          "es": "Agrega subtítulos a mi video de 30 segundos donde explico cómo regar una planta de interior y corta las pausas del principio y del final."
+        },
+        "get": {
+          "en": "Simulated illustration: the editor listens to the audio, writes the captions in time with your voice and trims the silent parts. A few words may be misheard, especially names or unusual terms, so you read the captions and correct them before exporting.",
+          "es": "Ilustración simulada: el editor escucha el audio, escribe los subtítulos al ritmo de tu voz y recorta las partes en silencio. Puede entender mal algunas palabras, sobre todo nombres o términos poco comunes, así que lees los subtítulos y los corriges antes de exportar."
+        }
+      },
+      "case": {
+        "en": "A trainer records a two-minute explanation of an invented safety step on a phone. They use an editor to add captions, so people can follow it without sound, and a title card. Then they review each caption line for errors.",
+        "es": "Una persona que capacita graba con el teléfono una explicación de dos minutos sobre un paso de seguridad inventado. Usa un editor para agregar subtítulos, para que se pueda seguir sin sonido, y una placa de título. Luego revisa cada línea de subtítulos por si hay errores."
+      },
+      "tools": [
+        {
+          "name": "CapCut",
+          "maker": "ByteDance",
+          "url": "https://www.capcut.com/",
+          "free": {
+            "en": "Free plan: basic editing tools and free templates. CapCut presents its auto-captions tool as free; the pricing page does not detail the limits.",
+            "es": "Plan gratuito: edición básica y plantillas gratis. CapCut presenta su herramienta de subtítulos automáticos como gratuita; la página de precios no detalla los límites."
+          },
+          "paid": {
+            "en": "Pro: the page showed USD 17.99 to 19.99/month on 2 Dec 2026, \"for reference only\". Check the official pricing page. Prices and plans change.",
+            "es": "Pro: la página mostraba entre USD 17,99 y 19,99 al mes el 2 dic 2026, «solo como referencia». Revísalo en la página oficial de precios. Los precios y planes cambian."
+          },
+          "requires": {
+            "en": "Phone app, desktop app or web browser, with an account. Plans and features vary by region.",
+            "es": "App del teléfono, de computadora o navegador, con una cuenta. Los planes y funciones varían según el país."
+          },
+          "source_url": "https://www.capcut.com/pricing",
+          "verified": false
+        },
+        {
+          "name": "Canva",
+          "maker": "Canva",
+          "url": "https://www.canva.com/",
+          "free": {
+            "en": "Canva Free: video templates and editing, plus up to 20 AI uses per month.",
+            "es": "Canva Free: plantillas de video y edición, más hasta 20 usos de IA al mes."
+          },
+          "paid": {
+            "en": "Canva Pro: USD 18 month-to-month or USD 144/year (US prices, as listed on 2 Dec 2026). Prices and plans change and vary by region.",
+            "es": "Canva Pro: USD 18 mes a mes o USD 144 al año (precios en EE. UU., publicados el 2 dic 2026). Los precios y planes cambian y varían según el país."
+          },
+          "requires": {
+            "en": "Free account; works in a web browser or the phone app.",
+            "es": "Cuenta gratuita; funciona en el navegador o en la app del teléfono."
+          },
+          "source_url": "https://www.canva.com/learn/canva-pro-vs-canva-enterprise/",
+          "verified": true
+        },
+        {
+          "name": "Adobe Firefly",
+          "maker": "Adobe",
+          "url": "https://firefly.adobe.com/",
+          "free": {
+            "en": "Firefly Free: limited free daily generations for images and video.",
+            "es": "Firefly Free: generaciones diarias gratuitas y limitadas de imágenes y video."
+          },
+          "paid": {
+            "en": "Firefly Standard: USD 9.99/month, as listed on 2 Dec 2026. Prices and plans change.",
+            "es": "Firefly Standard: USD 9,99 al mes, según lo publicado el 2 dic 2026. Los precios y planes cambian."
+          },
+          "requires": {
+            "en": "Adobe account; works in a web browser.",
+            "es": "Cuenta de Adobe; funciona en el navegador."
+          },
+          "source_url": "https://www.adobe.com/products/firefly/plans.html",
+          "verified": true
+        }
+      ],
+      "limits": {
+        "en": "Generated clips are short and can show odd movement, faces or objects. Captions contain mistakes, more so with noise, accents or technical words. Video generation is often paid or tightly limited, and free exports may be restricted. Processing can be slow on older phones.",
+        "es": "Los clips generados son cortos y pueden mostrar movimientos, caras u objetos extraños. Los subtítulos traen errores, más con ruido, acentos o palabras técnicas. Generar video suele ser pago o muy limitado, y las exportaciones gratuitas pueden tener restricciones. En teléfonos antiguos puede ser lento."
+      },
+      "privacy": {
+        "en": "Record or upload only people who agreed to it. Never clone a voice or make an avatar of a real person without their clear written consent, and never show someone saying what they did not say. Keep screens, documents, badges and other people out of the frame.",
+        "es": "Graba o sube solo a personas que estuvieron de acuerdo. Nunca clones una voz ni crees un avatar de una persona real sin su consentimiento claro y por escrito, y nunca muestres a alguien diciendo lo que no dijo. Deja fuera del cuadro pantallas, documentos, credenciales y a otras personas."
+      },
+      "first_activity": {
+        "en": "On your phone, record 20 seconds of yourself explaining how to make a cup of tea, with nobody else in the frame. Open a free video editor, add automatic captions and read them line by line. Correct every wrong word and count how many you fixed. That number tells you how much checking captions need.",
+        "es": "En tu teléfono, grábate 20 segundos explicando cómo preparar una taza de té, sin nadie más en el cuadro. Abre un editor de video gratuito, agrega subtítulos automáticos y léelos línea por línea. Corrige cada palabra equivocada y cuenta cuántas arreglaste. Ese número te dice cuánta revisión necesitan los subtítulos."
+      },
+      "profiles": [
+        "creator",
+        "connector",
+        "explorer"
+      ],
+      "profile_note": {
+        "en": "It suits people who teach or tell stories, who reach others through social channels, or who enjoy trying new formats.",
+        "es": "Encaja con quienes enseñan o cuentan historias, llegan a otros por redes o disfrutan probar formatos nuevos."
+      },
+      "checked_at": "2026-12-02"
+    },
+    {
+      "id": "automation",
+      "name": {
+        "en": "Automation between apps",
+        "es": "Automatización entre aplicaciones"
+      },
+      "plain": {
+        "en": "You connect two apps so that when something happens in one, a step runs by itself in the other. For example: a new form answer becomes a row in a spreadsheet.",
+        "es": "Conectas dos aplicaciones para que, cuando pasa algo en una, un paso se ejecute solo en la otra. Por ejemplo: una respuesta en un formulario se convierte en una fila de una hoja de cálculo."
+      },
+      "demo": {
+        "ask": {
+          "en": "You set up: \"When a new answer arrives in my test form, add a row to my test spreadsheet.\"",
+          "es": "Configuras: «Cuando llegue una respuesta a mi formulario de prueba, agrega una fila a mi hoja de cálculo de prueba»."
+        },
+        "get": {
+          "en": "Simulated illustration: you choose the trigger (new form answer), then the action (add a row), and run a test. The row appears with the invented answer. If a field is matched wrongly, the row comes out empty or mixed up; you fix the match and test again.",
+          "es": "Ilustración simulada: eliges el disparador (respuesta nueva), luego la acción (agregar una fila) y haces una prueba. La fila aparece con la respuesta inventada. Si un campo quedó mal emparejado, la fila sale vacía o mezclada; lo corriges y pruebas otra vez."
+        }
+      },
+      "case": {
+        "en": "An office coordinator at a small, invented training centre has each sign-up from a web form copied to a spreadsheet automatically instead of retyping it. She still reviews the sheet once a day.",
+        "es": "La coordinadora de un pequeño centro de capacitación inventado hace que cada inscripción de un formulario web se copie sola a una hoja de cálculo, en lugar de reescribirla. Igual revisa la hoja una vez al día."
+      },
+      "tools": [
+        {
+          "name": "Zapier",
+          "maker": "Zapier",
+          "url": "https://zapier.com",
+          "free": {
+            "en": "100 tasks per month and two-step automations (one trigger, one action). Enough to learn and for small personal routines.",
+            "es": "100 tareas al mes y automatizaciones de dos pasos (un disparador y una acción). Alcanza para aprender y para rutinas personales pequeñas."
+          },
+          "paid": {
+            "en": "Pro: from US$19.99/month billed yearly, or US$29.99 billed monthly, with 750 tasks; as listed on 2 Dec 2026. Prices and plans change.",
+            "es": "Pro: desde US$19.99 al mes con pago anual, o US$29.99 con pago mensual, con 750 tareas; según lo publicado el 2 dic 2026. Precios y planes cambian."
+          },
+          "requires": {
+            "en": "Free account and a web browser. No coding. You also need an account in each app you connect.",
+            "es": "Cuenta gratuita y un navegador. Sin programar. También necesitas una cuenta en cada aplicación que conectes."
+          },
+          "source_url": "https://zapier.com/pricing",
+          "verified": true
+        },
+        {
+          "name": "Make",
+          "maker": "Make",
+          "url": "https://www.make.com",
+          "free": {
+            "en": "The Free plan includes 1,000 credits per month. Its other limits must be checked on the official pricing page.",
+            "es": "El plan Free incluye 1,000 créditos al mes. Sus demás límites se deben revisar en la página oficial de precios."
+          },
+          "paid": {
+            "en": "Core is the first paid plan. Its price could not be confirmed on 2 Dec 2026: it must be checked on the official pricing page. Prices and plans change.",
+            "es": "Core es el primer plan de pago. Su precio no se pudo confirmar el 2 dic 2026: se debe revisar en la página oficial de precios. Precios y planes cambian."
+          },
+          "requires": {
+            "en": "Free account and a web browser. No coding, but the visual editor takes some patience to learn.",
+            "es": "Cuenta gratuita y un navegador. Sin programar, aunque aprender el editor visual requiere algo de paciencia."
+          },
+          "source_url": "https://www.make.com/en/pricing",
+          "verified": false
+        },
+        {
+          "name": "n8n",
+          "maker": "n8n",
+          "url": "https://n8n.io",
+          "free": {
+            "en": "No free cloud plan, only a free trial (1,000 runs). The Community edition is free if you install it yourself on a computer or server.",
+            "es": "No hay plan gratuito en la nube, solo una prueba gratis (1,000 ejecuciones). La edición Community es gratuita si la instalas por tu cuenta en una computadora o servidor."
+          },
+          "paid": {
+            "en": "Starter (cloud): €20/month billed yearly, 2,500 runs. Listed in euros, not USD, on 2 Dec 2026. Prices and plans change.",
+            "es": "Starter (nube): €20 al mes con pago anual, 2,500 ejecuciones. Publicado en euros, no en dólares, el 2 dic 2026. Precios y planes cambian."
+          },
+          "requires": {
+            "en": "Cloud: account and browser. Free self-installed edition: technical skill to install and maintain it.",
+            "es": "Nube: cuenta y navegador. Edición gratuita instalada por ti: conocimientos técnicos para instalarla y mantenerla."
+          },
+          "source_url": "https://n8n.io/pricing/",
+          "verified": true
+        }
+      ],
+      "limits": {
+        "en": "It does exactly what you set up and nothing more: it will not notice a wrong address or an odd case. Automations can stop working quietly when an app changes. Free plans cap monthly runs. Flows with several steps and conditions take real time to learn. Prices and plans change.",
+        "es": "Hace exactamente lo que configuraste y nada más: no nota una dirección equivocada ni un caso raro. Puede dejar de funcionar sin avisar cuando una aplicación cambia. Los planes gratuitos limitan las ejecuciones. Los flujos con condiciones llevan tiempo de aprendizaje. Precios y planes cambian."
+      },
+      "privacy": {
+        "en": "An automated step can send, change or delete things with no human check. While learning, do not connect work email, client lists or company systems, and never without your employer's permission. Use a personal test account and invented data: the service sees whatever passes through it.",
+        "es": "Un paso automático puede enviar, cambiar o borrar cosas sin que una persona lo revise. Mientras aprendes, no conectes el correo del trabajo, listas de clientes ni sistemas de la empresa, y nunca sin permiso de tu empleador. Usa una cuenta personal de prueba y datos inventados: el servicio ve todo lo que pasa por él."
+      },
+      "first_activity": {
+        "en": "On a computer (a phone is not realistic for this), about 15 minutes. With a personal test account, create a form with two invented questions and an empty spreadsheet. On a free plan, build: new answer → new row. Fill in the form with a made-up name, check that the row appears, then switch the automation off.",
+        "es": "En una computadora (en el teléfono no es realista), unos 15 minutos. Con una cuenta personal de prueba, crea un formulario con dos preguntas inventadas y una hoja de cálculo vacía. En un plan gratuito, arma: respuesta nueva → fila nueva. Llena el formulario con un nombre inventado, comprueba que aparezca la fila y luego apaga la automatización."
+      },
+      "profiles": [
+        "optimizer",
+        "builder"
+      ],
+      "profile_note": {
+        "en": "It suits people who like removing repeated steps and people who enjoy putting pieces together until something works.",
+        "es": "Va bien con quienes disfrutan eliminar pasos repetidos y con quienes disfrutan unir piezas hasta que algo funciona."
+      },
+      "checked_at": "2026-12-02"
+    },
+    {
+      "id": "apps",
+      "name": {
+        "en": "Building a small app by describing it",
+        "es": "Crear una aplicación pequeña describiéndola"
+      },
+      "plain": {
+        "en": "You describe in everyday words the small app or website you want, and an AI tool builds a working first version that you can try and then ask to change.",
+        "es": "Describes con palabras comunes la aplicación o el sitio pequeño que quieres, y una herramienta de IA arma una primera versión que funciona, que puedes probar y pedir que cambie."
+      },
+      "demo": {
+        "ask": {
+          "en": "\"Build a simple page where I can add the books I've read, give each one a rating from 1 to 5, and filter the list by rating.\"",
+          "es": "«Crea una página sencilla donde pueda agregar los libros que leí, ponerle a cada uno una nota del 1 al 5 y filtrar la lista por nota»."
+        },
+        "get": {
+          "en": "Simulated illustration: in a minute or two you see a working page with a form and a list. Something is usually off (say, the filter ignores books with no rating) and you ask for the fix in plain words. It looks finished sooner than it is: saving data, logins and security need more work.",
+          "es": "Ilustración simulada: en uno o dos minutos ves una página que funciona, con un formulario y una lista. Casi siempre algo falla (por ejemplo, el filtro ignora los libros sin nota) y pides el arreglo con palabras simples. Parece terminada antes de estarlo: guardar datos, cuentas de usuario y seguridad requieren más trabajo."
+        }
+      },
+      "case": {
+        "en": "A salesperson at an invented furniture shop builds a small quote calculator with made-up prices to show an idea to a colleague, before asking anyone for a real tool.",
+        "es": "Una persona de ventas de una mueblería inventada arma una pequeña calculadora de presupuestos con precios ficticios para mostrarle una idea a un colega, antes de pedir una herramienta real."
+      },
+      "tools": [
+        {
+          "name": "Lovable",
+          "maker": "Lovable",
+          "url": "https://lovable.dev",
+          "free": {
+            "en": "5 build credits a day, up to 30 a month, with private projects. You can share the app with up to 10 invited people.",
+            "es": "5 créditos de construcción al día, hasta 30 al mes, con proyectos privados. Puedes compartir la aplicación con hasta 10 personas invitadas."
+          },
+          "paid": {
+            "en": "Pro: from US$25/month (100 credits), as listed on 2 Dec 2026. A custom domain needs a paid plan. Prices and plans change.",
+            "es": "Pro: desde US$25 al mes (100 créditos), según lo publicado el 2 dic 2026. Un dominio propio requiere plan de pago. Precios y planes cambian."
+          },
+          "requires": {
+            "en": "Free account and a browser, best on a computer. No coding to start; going past a prototype takes technical skill.",
+            "es": "Cuenta gratuita y navegador, mejor en computadora. Sin programar para empezar; pasar de un prototipo exige conocimientos técnicos."
+          },
+          "source_url": "https://docs.lovable.dev/introduction/subscription-plans",
+          "verified": true
+        },
+        {
+          "name": "Claude",
+          "maker": "Anthropic",
+          "url": "https://claude.ai",
+          "free": {
+            "en": "The Free plan includes artifacts: Claude can build a small interactive page inside the chat, within usage limits every 5 hours and every week.",
+            "es": "El plan Free incluye artefactos: Claude puede armar una página interactiva pequeña dentro del chat, con límites de uso cada 5 horas y cada semana."
+          },
+          "paid": {
+            "en": "Pro: US$20/month, or US$17/month billed yearly (US$200), as listed on 2 Dec 2026. More usage. Prices and plans change.",
+            "es": "Pro: US$20 al mes, o US$17 al mes con pago anual (US$200), según lo publicado el 2 dic 2026. Más uso. Precios y planes cambian."
+          },
+          "requires": {
+            "en": "Free account; browser, desktop app or phone app. No coding for small pages made in the chat.",
+            "es": "Cuenta gratuita; navegador, aplicación de escritorio o de teléfono. Sin programar para páginas pequeñas hechas en el chat."
+          },
+          "source_url": "https://claude.com/pricing",
+          "verified": true
+        }
+      ],
+      "limits": {
+        "en": "Steeper start than chatting. A first version appears fast, but making it reliable, secure and able to keep real data needs technical help. The AI can break one thing while fixing another. Free credits run out quickly. Prices and plans change.",
+        "es": "El comienzo es más difícil que conversar. La primera versión aparece rápido, pero hacerla confiable, segura y capaz de guardar datos reales requiere ayuda técnica. La IA puede romper una cosa al arreglar otra. Los créditos gratuitos se acaban pronto. Precios y planes cambian."
+      },
+      "privacy": {
+        "en": "Do not put real customer, patient or company data into a prototype, and do not connect a real database or payment account. An app you share or publish may be reachable by other people. Use invented names and numbers.",
+        "es": "No pongas datos reales de clientes, pacientes o de la empresa en un prototipo, ni conectes una base de datos o una cuenta de cobro reales. Una aplicación que compartes o publicas puede quedar al alcance de otras personas. Usa nombres y números inventados."
+      },
+      "first_activity": {
+        "en": "Best on a computer; a phone only works for a quick look. In 15 minutes, with a personal account, ask the tool for a one-page reading list with 3 invented books. Try it, then ask for two changes in plain words (a colour, a new field). Write down one thing it got wrong.",
+        "es": "Mejor en una computadora; el teléfono solo sirve para un vistazo rápido. En 15 minutos, con una cuenta personal, pide una lista de lectura de una página con 3 libros inventados. Pruébala y luego pide dos cambios con palabras simples (un color, un campo más). Anota una cosa que haya hecho mal."
+      },
+      "profiles": [
+        "builder",
+        "creator",
+        "explorer"
+      ],
+      "profile_note": {
+        "en": "It suits people who like making things, giving ideas a visible shape, and trying something to see what happens.",
+        "es": "Va bien con quienes disfrutan construir, darle forma visible a una idea y probar algo para ver qué pasa."
+      },
+      "checked_at": "2026-12-02"
+    },
+    {
+      "id": "agents",
+      "name": {
+        "en": "Assistants that carry out multi-step tasks",
+        "es": "Asistentes que realizan tareas de varios pasos"
+      },
+      "plain": {
+        "en": "An assistant that does more than answer: you give it a goal and it carries out several steps by itself, such as searching, opening pages and filling in a document, then returns a result.",
+        "es": "Un asistente que hace más que responder: le das un objetivo y realiza varios pasos por su cuenta, como buscar, abrir páginas y completar un documento, y luego te entrega un resultado."
+      },
+      "demo": {
+        "ask": {
+          "en": "\"Find three venue options for a 2-day offsite for a fictional team of 12, compare price, travel time and capacity, and give me a one-page table with links to the sources.\"",
+          "es": "«Busca tres lugares para un encuentro de 2 días de un equipo ficticio de 12 personas, compara precio, tiempo de viaje y capacidad, y dame una tabla de una página con enlaces a las fuentes»."
+        },
+        "get": {
+          "en": "Simulated illustration: the assistant works for several minutes, visits pages and returns a table with links. Typically part of it is solid and part is not: a price may be out of date, or a venue closed. It may pause and ask for your approval before an action. You still check every line that matters.",
+          "es": "Ilustración simulada: el asistente trabaja varios minutos, visita páginas y entrega una tabla con enlaces. Lo habitual es que una parte sea sólida y otra no: un precio puede estar desactualizado o un lugar, cerrado. Puede detenerse y pedir tu aprobación antes de una acción. Igual revisas cada línea que importa."
+        }
+      },
+      "case": {
+        "en": "A human resources generalist at an invented company asks an agent to gather public information on five training providers and draft a comparison. She confirms prices on each provider's own site before sharing it.",
+        "es": "Una generalista de recursos humanos de una empresa inventada le pide a un agente reunir información pública de cinco proveedores de capacitación y redactar una comparación. Confirma los precios en el sitio de cada proveedor antes de compartirla."
+      },
+      "tools": [
+        {
+          "name": "ChatGPT (Work)",
+          "maker": "OpenAI",
+          "url": "https://chatgpt.com",
+          "free": {
+            "en": "The Free plan lists only limited access to Work, in the desktop app. On web and phone, Work is for eligible paid plans.",
+            "es": "El plan Free indica solo acceso limitado a Work, en la aplicación de escritorio. En la web y el teléfono, Work es para planes de pago elegibles."
+          },
+          "paid": {
+            "en": "Plus: US$20/month, as listed on 2 Dec 2026. Includes Work, the agent for longer multi-step tasks, and scheduled tasks. Prices and plans change.",
+            "es": "Plus: US$20 al mes, según lo publicado el 2 dic 2026. Incluye Work, el agente para tareas largas de varios pasos, y tareas programadas. Precios y planes cambian."
+          },
+          "requires": {
+            "en": "Account; browser or app. No coding. Tasks that act inside connected apps need your permission and close review.",
+            "es": "Cuenta; navegador o aplicación. Sin programar. Las tareas que actúan en aplicaciones conectadas requieren tu permiso y revisión atenta."
+          },
+          "source_url": "https://chatgpt.com/pricing/",
+          "verified": true
+        },
+        {
+          "name": "Claude",
+          "maker": "Anthropic",
+          "url": "https://claude.ai",
+          "free": {
+            "en": "The Free plan includes web search, file creation and connections to apps and tools, within usage limits. Enough to try a short multi-step research task.",
+            "es": "El plan Free incluye búsqueda web, creación de documentos y conexiones con aplicaciones y herramientas, con límites de uso. Alcanza para probar una investigación corta de varios pasos."
+          },
+          "paid": {
+            "en": "Pro: US$20/month, or US$17/month billed yearly, as listed on 2 Dec 2026. Adds Claude in Chrome and more usage. Prices and plans change.",
+            "es": "Pro: US$20 al mes, o US$17 al mes con pago anual, según lo publicado el 2 dic 2026. Suma Claude in Chrome y más uso. Precios y planes cambian."
+          },
+          "requires": {
+            "en": "Free account; browser, desktop app or phone app. No coding. Connecting your own accounts is optional and needs care.",
+            "es": "Cuenta gratuita; navegador, aplicación de escritorio o de teléfono. Sin programar. Conectar tus cuentas es opcional y exige cuidado."
+          },
+          "source_url": "https://claude.com/pricing",
+          "verified": true
+        }
+      ],
+      "limits": {
+        "en": "Steeper start: results depend on a clear goal and on checking the work. Agents make mistakes with a confident tone, get stuck at logins and can take minutes. Free access is limited and fuller agent features sit in paid plans. Never let one do something you cannot undo. Prices and plans change.",
+        "es": "El comienzo es más difícil: el resultado depende de un objetivo claro y de revisar el trabajo. Los agentes se equivocan con tono seguro, se traban al iniciar sesión y pueden tardar minutos. El acceso gratuito es limitado. Nunca dejes que uno haga algo que no puedas deshacer. Precios y planes cambian."
+      },
+      "privacy": {
+        "en": "An agent with access to your accounts can send, buy, change or delete things with no human check. While learning, do not connect work email, calendars, files or client systems. Start with tasks that only read public pages, and approve each action yourself.",
+        "es": "Un agente con acceso a tus cuentas puede enviar, comprar, cambiar o borrar cosas sin que una persona lo revise. Mientras aprendes, no conectes correo, calendario, documentos ni sistemas de clientes del trabajo. Empieza con tareas que solo lean páginas públicas y aprueba cada acción tú mismo."
+      },
+      "first_activity": {
+        "en": "On a computer or a phone, 10–15 minutes, with no accounts connected. Ask a free assistant to research an invented need: three public parks to visit in a city you know, with opening hours and links, in a table. Then open two of the links and check whether the hours match. Note what was right and what was not.",
+        "es": "En computadora o teléfono, 10 a 15 minutos, sin conectar ninguna cuenta. Pídele a un asistente gratuito que investigue una necesidad inventada: tres parques públicos para visitar en una ciudad que conozcas, con horarios y enlaces, en una tabla. Luego abre dos enlaces y comprueba si los horarios coinciden. Anota qué estuvo bien y qué no."
+      },
+      "profiles": [
+        "optimizer",
+        "strategist",
+        "explorer"
+      ],
+      "profile_note": {
+        "en": "It suits people who like handing off routine legwork, people who plan by comparing options, and the curious.",
+        "es": "Va bien con quienes prefieren delegar el trabajo rutinario, con quienes planifican comparando opciones y con quienes sienten curiosidad."
+      },
+      "checked_at": "2026-12-02"
+    },
+    {
+      "id": "coding",
+      "name": {
+        "en": "AI-assisted programming",
+        "es": "Programación asistida por IA"
+      },
+      "plain": {
+        "en": "AI that writes, explains and fixes computer code from requests in everyday language. It helps programmers work faster and lets beginners read and try small pieces of code.",
+        "es": "IA que escribe, explica y corrige código a partir de pedidos en lenguaje común. Ayuda a quienes programan a trabajar más rápido y permite a principiantes leer y probar fragmentos pequeños."
+      },
+      "demo": {
+        "ask": {
+          "en": "\"Write a short script that reads a list of invented products and prices and shows the three most expensive. Explain each line as if I had never programmed.\"",
+          "es": "«Escribe un programa corto que lea una lista de productos y precios inventados y muestre los tres más caros. Explica cada línea como si yo nunca hubiera programado»."
+        },
+        "get": {
+          "en": "Simulated illustration: you get about ten lines of code and an explanation of each line. For a task this small it often runs the first time. With bigger tasks it can use pieces that do not exist or miss unusual cases, and you only find out if you run it and test it.",
+          "es": "Ilustración simulada: recibes unas diez líneas de código y la explicación de cada una. En una tarea tan pequeña suele funcionar a la primera. En tareas más grandes puede usar piezas que no existen o pasar por alto casos poco comunes, y solo lo descubres si lo ejecutas y lo pruebas."
+        }
+      },
+      "case": {
+        "en": "An accounting assistant at an invented firm asks for a short script to tidy a sample file of made-up invoices, then has a technical colleague review it before any real use.",
+        "es": "Un asistente contable de una firma inventada pide un programa corto para ordenar un documento de muestra con facturas ficticias, y luego un colega técnico lo revisa antes de cualquier uso real."
+      },
+      "tools": [
+        {
+          "name": "GitHub Copilot",
+          "maker": "GitHub (Microsoft)",
+          "url": "https://github.com/features/copilot",
+          "free": {
+            "en": "Copilot Free: 2,000 code completions per month, plus limited chat and agent use.",
+            "es": "Copilot Free: 2,000 sugerencias de código al mes, más uso limitado del chat y del agente."
+          },
+          "paid": {
+            "en": "Copilot Pro: US$10/month, as listed on 2 Dec 2026. Prices and plans change.",
+            "es": "Copilot Pro: US$10 al mes, según lo publicado el 2 dic 2026. Precios y planes cambian."
+          },
+          "requires": {
+            "en": "GitHub account and a code editor on a computer. Useful if you are learning to program or already know some.",
+            "es": "Cuenta de GitHub y un editor de código en una computadora. Útil si estás aprendiendo a programar o ya sabes algo."
+          },
+          "source_url": "https://github.com/features/copilot/plans",
+          "verified": true
+        },
+        {
+          "name": "Claude Code",
+          "maker": "Anthropic",
+          "url": "https://code.claude.com",
+          "free": {
+            "en": "Not included in the Free plan. In the free Claude chat you can still ask for code and explanations.",
+            "es": "No está incluido en el plan Free. En el chat gratuito de Claude igual puedes pedir código y explicaciones."
+          },
+          "paid": {
+            "en": "Included in Claude Pro: US$20/month, or US$17/month billed yearly, as listed on 2 Dec 2026. Prices and plans change.",
+            "es": "Incluido en Claude Pro: US$20 al mes, o US$17 al mes con pago anual, según lo publicado el 2 dic 2026. Precios y planes cambian."
+          },
+          "requires": {
+            "en": "Paid Claude plan; terminal, code editor, desktop app or browser. Technical skill needed to judge what it changes.",
+            "es": "Plan de pago de Claude; terminal, editor de código, aplicación de escritorio o navegador. Requiere criterio técnico para evaluar lo que cambia."
+          },
+          "source_url": "https://claude.com/pricing",
+          "verified": true
+        },
+        {
+          "name": "ChatGPT (Codex)",
+          "maker": "OpenAI",
+          "url": "https://chatgpt.com",
+          "free": {
+            "en": "The Free plan lists limited access to Codex, OpenAI's coding agent. The exact limit must be checked on the official pricing page.",
+            "es": "El plan Free indica acceso limitado a Codex, el agente de programación de OpenAI. El límite exacto se debe revisar en la página oficial de precios."
+          },
+          "paid": {
+            "en": "Plus: US$20/month, as listed on 2 Dec 2026, with fuller Codex use. Prices and plans change.",
+            "es": "Plus: US$20 al mes, según lo publicado el 2 dic 2026, con uso más amplio de Codex. Precios y planes cambian."
+          },
+          "requires": {
+            "en": "Account; browser or app. Asking for explanations needs no skill; letting it change a project does.",
+            "es": "Cuenta; navegador o aplicación. Pedir explicaciones no exige experiencia; dejar que modifique un proyecto, sí."
+          },
+          "source_url": "https://chatgpt.com/pricing/",
+          "verified": true
+        }
+      ],
+      "limits": {
+        "en": "Steeper start: without the basics you cannot tell good code from code that only looks right. AI code can hide errors and security holes, so it must be run, tested and reviewed. Setting up an editor or terminal takes time. Prices and plans change.",
+        "es": "El comienzo es más difícil: sin lo básico no puedes distinguir código bueno de código que solo parece correcto. El código de la IA puede esconder errores y fallas de seguridad, así que hay que ejecutarlo, probarlo y revisarlo. Preparar un editor o una terminal lleva tiempo. Precios y planes cambian."
+      },
+      "privacy": {
+        "en": "Do not paste company code, passwords, access keys or files with real customer data. A coding agent can change or delete files on your computer: use an empty practice folder, and follow your employer's rules before using it on work code.",
+        "es": "No pegues código de la empresa, contraseñas, claves de acceso ni documentos con datos reales de clientes. Un agente de programación puede cambiar o borrar contenido de tu computadora: usa una carpeta de práctica vacía y sigue las reglas de tu empleador antes de usarlo con código del trabajo."
+      },
+      "first_activity": {
+        "en": "On a computer; a phone is only realistic for reading. 15 minutes, in a free chat assistant: ask for a tiny script that sorts five invented names, with every line explained. Ask what would change to sort in reverse order. The goal is to read and understand code, not to publish anything.",
+        "es": "En una computadora; el teléfono solo es realista para leer. 15 minutos, en un asistente de chat gratuito: pide un programa mínimo que ordene cinco nombres inventados, con cada línea explicada. Pregunta qué cambiaría para ordenarlos al revés. La meta es leer y entender código, no publicar nada."
+      },
+      "profiles": [
+        "builder",
+        "analyst",
+        "specialist"
+      ],
+      "profile_note": {
+        "en": "It suits people who like building, reasoning step by step, and going deep into one technical field.",
+        "es": "Va bien con quienes disfrutan construir, razonar paso a paso y profundizar en un campo técnico."
+      },
+      "checked_at": "2026-12-02"
+    },
+    {
+      "id": "organization",
+      "name": {
+        "en": "Personal organisation",
+        "es": "Organización personal"
+      },
+      "plain": {
+        "en": "AI that helps keep your notes, tasks, calendar and meeting notes in order: it summarises, turns loose notes into lists and finds things you wrote down.",
+        "es": "IA que ayuda a mantener en orden tus notas, tareas, calendario y apuntes de reuniones: resume, convierte notas sueltas en listas y encuentra lo que anotaste."
+      },
+      "demo": {
+        "ask": {
+          "en": "\"Here are my messy notes from an invented planning meeting. Turn them into: decisions, tasks with an owner and a date, and open questions.\"",
+          "es": "«Estas son mis notas desordenadas de una reunión de planificación inventada. Conviértelas en: decisiones, tareas con responsable y fecha, y preguntas abiertas»."
+        },
+        "get": {
+          "en": "Simulated illustration: you get three tidy lists in seconds. Usually most tasks are right, but it may give a task to the wrong person or add a date nobody said. You correct that before sharing. It organises what you give it; it does not know what was meant but never written.",
+          "es": "Ilustración simulada: recibes tres listas ordenadas en segundos. Lo habitual es que la mayoría de las tareas esté bien, pero puede asignar una a la persona equivocada o agregar una fecha que nadie dijo. Lo corriges antes de compartir. Organiza lo que le das; no sabe lo que se quiso decir y nunca se escribió."
+        }
+      },
+      "case": {
+        "en": "A project assistant at an invented architecture studio types her own summary after each weekly meeting and gets a task list per person, which she checks against what she remembers before sending it.",
+        "es": "Una asistente de proyectos de un estudio de arquitectura inventado escribe su propio resumen tras cada reunión semanal y obtiene una lista de tareas por persona, que compara con lo que recuerda antes de enviarla."
+      },
+      "tools": [
+        {
+          "name": "Notion",
+          "maker": "Notion Labs",
+          "url": "https://www.notion.com",
+          "free": {
+            "en": "Free plan for individuals: notes, pages and task lists. Notion AI is only a limited trial on the Free and Plus plans.",
+            "es": "Plan Free para uso individual: notas, páginas y listas de tareas. Notion AI es solo una prueba limitada en los planes Free y Plus."
+          },
+          "paid": {
+            "en": "Plus: US$10 per seat/month (AI trial only). Business: US$20 per seat/month, with AI credits. As listed on 2 Dec 2026. Prices and plans change.",
+            "es": "Plus: US$10 por usuario al mes (IA solo de prueba). Business: US$20 por usuario al mes, con créditos de IA. Publicado el 2 dic 2026. Precios y planes cambian."
+          },
+          "requires": {
+            "en": "Free account; browser or app, on a computer or phone. No technical skill.",
+            "es": "Cuenta gratuita; navegador o aplicación, en computadora o teléfono. Sin conocimientos técnicos."
+          },
+          "source_url": "https://www.notion.com/pricing",
+          "verified": true
+        },
+        {
+          "name": "Gemini",
+          "maker": "Google",
+          "url": "https://gemini.google",
+          "free": {
+            "en": "US$0 with a Google Account: the Gemini app, including Gemini Live and Deep Research, with standard usage limits.",
+            "es": "US$0 con una cuenta de Google: la aplicación Gemini, con Gemini Live y Deep Research, con límites de uso estándar."
+          },
+          "paid": {
+            "en": "Google AI Pro: US$19.99/month on the US page, as listed on 2 Dec 2026. Adds Gemini in Gmail, Docs and more. Prices vary by country and change.",
+            "es": "Google AI Pro: US$19.99 al mes en la página de EE. UU., publicado el 2 dic 2026. Suma Gemini en Gmail, Docs y más. Los precios varían por país y cambian."
+          },
+          "requires": {
+            "en": "Google Account; browser or phone app. No technical skill.",
+            "es": "Cuenta de Google; navegador o aplicación de teléfono. Sin conocimientos técnicos."
+          },
+          "source_url": "https://gemini.google/us/subscriptions/?hl=en",
+          "verified": true
+        },
+        {
+          "name": "Claude",
+          "maker": "Anthropic",
+          "url": "https://claude.ai",
+          "free": {
+            "en": "The Free plan includes chat on web, desktop and phone, memory across conversations and connections to apps and tools, within usage limits.",
+            "es": "El plan Free incluye chat en web, escritorio y teléfono, memoria entre conversaciones y conexiones con aplicaciones y herramientas, con límites de uso."
+          },
+          "paid": {
+            "en": "Pro: US$20/month, or US$17/month billed yearly, as listed on 2 Dec 2026. More usage. Prices and plans change.",
+            "es": "Pro: US$20 al mes, o US$17 al mes con pago anual, según lo publicado el 2 dic 2026. Más uso. Precios y planes cambian."
+          },
+          "requires": {
+            "en": "Free account; browser, desktop app or phone app. No technical skill.",
+            "es": "Cuenta gratuita; navegador, aplicación de escritorio o de teléfono. Sin conocimientos técnicos."
+          },
+          "source_url": "https://claude.com/pricing",
+          "verified": true
+        }
+      ],
+      "limits": {
+        "en": "It tidies what you give it, but can give a task to the wrong person, add a date nobody said or miss the tone of a meeting. A system only helps if you keep using it. AI inside note apps is often a trial or paid. Recording a meeting needs everyone's consent. Prices and plans change.",
+        "es": "Ordena lo que le das, pero puede asignar una tarea a la persona equivocada, agregar una fecha que nadie dijo o no captar el tono de una reunión. Un sistema solo sirve si lo sigues usando. La IA dentro de las aplicaciones de notas suele ser de prueba o de pago. Precios y planes cambian."
+      },
+      "privacy": {
+        "en": "Do not paste real meeting notes with names of clients, patients or colleagues, and do not connect your work calendar or email while learning; check your employer's policy first. Recording a meeting needs everyone's consent. Practise with invented notes in a personal account.",
+        "es": "No pegues notas reales de reuniones con nombres de clientes, pacientes o colegas, ni conectes el calendario o el correo del trabajo mientras aprendes; revisa antes la política de tu empleador. Grabar una reunión requiere el consentimiento de todas las personas. Practica con notas inventadas en una cuenta personal."
+      },
+      "first_activity": {
+        "en": "Works on a phone or a computer, 10 minutes. Write 8–10 messy lines about an invented meeting (made-up names, a party to plan). Ask a free assistant for decisions, tasks with owner and date, and open questions. Then find one thing it assumed that your notes did not say, and ask it to mark its assumptions.",
+        "es": "Funciona en teléfono o computadora, 10 minutos. Escribe de 8 a 10 líneas desordenadas sobre una reunión inventada (nombres ficticios, una fiesta por organizar). Pídele a un asistente gratuito decisiones, tareas con responsable y fecha, y preguntas abiertas. Luego busca algo que haya supuesto sin que tus notas lo dijeran y pídele que marque sus suposiciones."
+      },
+      "profiles": [
+        "optimizer",
+        "connector",
+        "strategist"
+      ],
+      "profile_note": {
+        "en": "It suits people who like tidy routines, people whose work runs on meetings and follow-ups, and people who plan ahead.",
+        "es": "Va bien con quienes disfrutan las rutinas ordenadas, con quienes trabajan entre reuniones y seguimientos, y con quienes planifican."
+      },
+      "checked_at": "2026-12-02"
+    }
+  ]
+}

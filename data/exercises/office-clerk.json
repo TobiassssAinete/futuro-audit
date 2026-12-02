@@ -1,0 +1,1622 @@
+{
+  "id": "office-clerk",
+  "status": "draft",
+  "family": "office",
+  "onet_soc": "43-9061.00",
+  "isco08": "4110",
+  "title": {
+    "en": "Office clerk (general office work)",
+    "es": "Auxiliar administrativo/a (tareas generales de oficina)"
+  },
+  "synonyms": {
+    "en": [
+      "Office Clerks, General",
+      "Administrative Clerk (Admin Clerk)",
+      "Clerical Aide",
+      "Clerical Assistant",
+      "Clerk",
+      "General Clerk",
+      "Office Assistant",
+      "Office Clerk",
+      "Office Services Specialist",
+      "Office Support Assistant",
+      "Administration Clerk",
+      "Admin Clerk",
+      "Administrative Support Specialist",
+      "Admin Tech",
+      "Agent-Licensing Clerk",
+      "Animal Hospital Clerk",
+      "Animal Shelter Clerk",
+      "Attendance Clerk",
+      "Auction Assistant",
+      "Audit Control Clerk",
+      "Automobile Contract Clerk",
+      "Bilingual Office Assistant",
+      "Blood Bank Calendar Control Clerk",
+      "Blood Bank Credit Clerk",
+      "Blood Donor Unit Assistant",
+      "Board Attendant",
+      "Broadcast Checker",
+      "Call Center Specialist",
+      "Car Distributor",
+      "Chart Clerk"
+    ],
+    "es": [
+      "auxiliar administrativo",
+      "auxiliar administrativa",
+      "administrativo",
+      "administrativa",
+      "empleado de oficina",
+      "empleada de oficina",
+      "auxiliar de oficina",
+      "oficinista",
+      "asistente administrativo",
+      "asistente administrativa",
+      "personal administrativo",
+      "recepcionista administrativo",
+      "data entry",
+      "carga de datos"
+    ]
+  },
+  "summary": {
+    "en": "Keeps an office running: answers people, handles mail and records, and keeps files and data up to date.",
+    "es": "Mantiene una oficina en marcha: atiende a las personas, gestiona el correo y los registros, y mantiene al día archivos y datos."
+  },
+  "tasks": [
+    {
+      "id": "office-clerk:t1",
+      "statement": {
+        "en": "Operate office machines, such as photocopiers and scanners, facsimile machines, voice mail systems, and personal computers.",
+        "es": "Operar equipos de oficina, como fotocopiadoras y escáneres, faxes, sistemas de correo de voz y computadoras."
+      },
+      "onet_task_id": "830",
+      "onet_importance": 4.56,
+      "source_id": "onet-31-tasks",
+      "mode": "presence",
+      "archetype": "hands_on",
+      "mode_note": {
+        "en": "Operating equipment is hands-on work. An AI assistant can at most help you read the manual or troubleshoot an error code.",
+        "es": "Operar equipos es trabajo práctico. Un asistente de IA, a lo sumo, te ayuda a leer el manual o a interpretar un código de error."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Use AI before and after the physical work: preparation, checklists and records, never instead of your hands-on judgment.",
+          "es": "Usar IA antes y después del trabajo físico: preparación, listas de control y registros, nunca en lugar de tu criterio en el lugar."
+        },
+        "minutes": 15,
+        "input": {
+          "en": "The office scanner (an invented “ScanPro 300”) jams on double-sided pages and shows error E-14. A 40-page invented contract has to be scanned today.",
+          "es": "El escáner de la oficina (un «ScanPro 300» inventado) se traba con hojas a doble faz y muestra el error E-14. Hay que escanear hoy un contrato inventado de 40 páginas."
+        },
+        "steps": [
+          {
+            "en": "Read the invented job: The office scanner (an invented “ScanPro 300”) jams on double-sided pages and shows error E-14. A 40-page invented contract has to be scanned today.",
+            "es": "Lee el trabajo inventado: El escáner de la oficina (un «ScanPro 300» inventado) se traba con hojas a doble faz y muestra el error E-14. Hay que escanear hoy un contrato inventado de 40 páginas."
+          },
+          {
+            "en": "Ask the assistant for a preparation checklist (tools, parts, safety steps) for this job.",
+            "es": "Pídele al asistente una lista de preparación (herramientas, repuestos, pasos de seguridad) para este trabajo."
+          },
+          {
+            "en": "Cross out what's wrong or unsafe and add what experience tells you is missing.",
+            "es": "Tacha lo que esté mal o sea inseguro y agrega lo que tu experiencia dice que falta."
+          },
+          {
+            "en": "Ask it to turn your corrected notes into a short job record for the file.",
+            "es": "Pídele que convierta tus notas corregidas en un registro breve del trabajo para el archivo."
+          }
+        ],
+        "output": {
+          "en": "A corrected checklist and a short job record.",
+          "es": "Una lista corregida y un registro breve del trabajo."
+        },
+        "review": {
+          "en": "Safety steps follow the manufacturer's manual and your workplace's rules, never the AI's list alone.",
+          "es": "Los pasos de seguridad siguen el manual del fabricante y las reglas de tu trabajo, nunca solo la lista de la IA."
+        },
+        "success": {
+          "en": "The checklist saves you a forgotten item, and the record takes less time to write.",
+          "es": "La lista te ahorra un olvido, y el registro te lleva menos tiempo escribirlo."
+        },
+        "mobile": {
+          "en": "Made for the phone: dictate your notes on site and tidy them later.",
+          "es": "Pensado para el celular: dicta tus notas en el lugar y ordénalas después."
+        },
+        "prompt": {
+          "en": "My role: office clerk (general office work). Invented job: [paste the practice material].\nMake a preparation checklist: tools, parts, safety steps. Mark any step that must be checked against the manufacturer's manual. Then wait: I will correct it.",
+          "es": "Trabajo como auxiliar administrativo/a (tareas generales de oficina). Trabajo inventado: [pega el material de práctica].\nArma una lista de preparación: herramientas, repuestos, pasos de seguridad. Marca cualquier paso que deba comprobarse con el manual del fabricante. Después espera: yo la corrijo."
+        }
+      }
+    },
+    {
+      "id": "office-clerk:t2",
+      "statement": {
+        "en": "Answer telephones, direct calls, and take messages.",
+        "es": "Atender el teléfono, derivar llamadas y tomar mensajes."
+      },
+      "onet_task_id": "827",
+      "onet_importance": 4.34,
+      "source_id": "onet-31-tasks",
+      "mode": "presence",
+      "archetype": "people",
+      "mode_note": {
+        "en": "A live call depends on listening and judgment in the moment. AI can help you prepare answers for the calls that repeat.",
+        "es": "Una llamada en vivo depende de escuchar y decidir en el momento. La IA puede ayudarte a preparar respuestas para las llamadas que se repiten."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Prepare for a conversation that only you can have, using AI to rehearse and anticipate.",
+          "es": "Prepararte para una conversación que solo tú puedes tener, usando la IA para ensayar y anticipar."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "A caller from Larkin Builders (invented) is upset that nobody returned yesterday's call about an overdue delivery. The person they need is away until Thursday.",
+          "es": "Una persona de Larkin Builders (inventada) llama molesta porque nadie le devolvió la llamada de ayer sobre una entrega atrasada. Quien la tiene que atender vuelve el jueves."
+        },
+        "steps": [
+          {
+            "en": "Read the invented situation: A caller from Larkin Builders (invented) is upset that nobody returned yesterday's call about an overdue delivery. The person they need is away until Thursday.",
+            "es": "Lee la situación inventada: Una persona de Larkin Builders (inventada) llama molesta porque nadie le devolvió la llamada de ayer sobre una entrega atrasada. Quien la tiene que atender vuelve el jueves."
+          },
+          {
+            "en": "Write what you want the other person to understand or agree to, and what you will not concede.",
+            "es": "Escribe qué quieres que la otra persona entienda o acepte, y en qué no vas a ceder."
+          },
+          {
+            "en": "Ask the assistant to play the other person, with realistic objections, for five exchanges.",
+            "es": "Pídele al asistente que haga de la otra persona, con objeciones realistas, durante cinco intercambios."
+          },
+          {
+            "en": "Write the two sentences that worked best and the objection you weren't ready for.",
+            "es": "Escribe las dos frases que mejor funcionaron y la objeción para la que no estabas preparado/a."
+          }
+        ],
+        "output": {
+          "en": "A one-page preparation note: goal, limits, two key sentences, one hard objection and your answer.",
+          "es": "Una nota de preparación de una página: objetivo, límites, dos frases clave, una objeción difícil y tu respuesta."
+        },
+        "review": {
+          "en": "The real conversation is yours: listen to the actual person, not the rehearsal.",
+          "es": "La conversación real es tuya: escucha a la persona real, no al ensayo."
+        },
+        "success": {
+          "en": "You feel better prepared and have an answer for the hardest objection.",
+          "es": "Te sientes mejor preparado/a y tienes una respuesta para la objeción más difícil."
+        },
+        "mobile": {
+          "en": "Use the voice mode of the assistant's app to rehearse out loud.",
+          "es": "Usa el modo de voz de la app del asistente para ensayar en voz alta."
+        },
+        "prompt": {
+          "en": "Help me rehearse. My role: office clerk (general office work). Invented situation: [paste the practice material].\nYou play [the other person], with realistic objections. After five exchanges, stop and tell me: what worked, what sounded defensive, and one objection I haven't answered well.",
+          "es": "Ayúdame a ensayar. Trabajo como auxiliar administrativo/a (tareas generales de oficina). Situación inventada: [pégala].\nTú haces de [la otra persona], con objeciones realistas. Después de cinco intercambios, para y dime: qué funcionó, qué sonó a la defensiva y una objeción que no respondí bien."
+        }
+      }
+    },
+    {
+      "id": "office-clerk:t3",
+      "statement": {
+        "en": "Communicate with customers, employees, and other individuals to answer questions, disseminate or explain information, take orders, and address complaints.",
+        "es": "Comunicarse con clientes, empleados y otras personas para responder preguntas, difundir o explicar información, tomar pedidos y atender reclamos."
+      },
+      "onet_task_id": "826",
+      "onet_importance": 4.28,
+      "source_id": "onet-31-tasks",
+      "mode": "assist",
+      "archetype": "draft",
+      "mode_note": {
+        "en": "AI can draft written replies to common questions quickly. You check the facts and handle the cases that don't fit the usual answer.",
+        "es": "La IA puede redactar rápido respuestas escritas a preguntas frecuentes. Tú compruebas los datos y resuelves los casos que no encajan en la respuesta de siempre."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Produce a first draft for this task in a fraction of the usual time, and keep the final say.",
+          "es": "Producir un primer borrador para esta tarea en una fracción del tiempo habitual, y quedarte con la última palabra."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "Three invented emails: one asks about holiday opening hours, one wants to change order #5512 from 30 to 45 boxes, and one complains that an invoice was sent twice.",
+          "es": "Tres correos inventados: uno pregunta el horario durante las fiestas, otro quiere cambiar el pedido n.º 5512 de 30 a 45 cajas y el tercero reclama que una factura llegó dos veces."
+        },
+        "steps": [
+          {
+            "en": "Read the invented material: Three invented emails: one asks about holiday opening hours, one wants to change order #5512 from 30 to 45 boxes, and one complains that an invoice was sent twice.",
+            "es": "Lee el material inventado: Tres correos inventados: uno pregunta el horario durante las fiestas, otro quiere cambiar el pedido n.º 5512 de 30 a 45 cajas y el tercero reclama que una factura llegó dos veces."
+          },
+          {
+            "en": "Write down, in three lines, what a good result must say and what it must never say.",
+            "es": "Anota en tres líneas qué debe decir un buen resultado y qué no debe decir nunca."
+          },
+          {
+            "en": "Give the assistant the template below, filled in with the invented details, and ask for two versions with different tones.",
+            "es": "Dale al asistente la plantilla de abajo, completada con los datos inventados, y pídele dos versiones con tonos distintos."
+          },
+          {
+            "en": "Pick the better one and edit it as if it were going out under your name.",
+            "es": "Elige la mejor y edítala como si fuera a salir con tu nombre."
+          },
+          {
+            "en": "Note how long it took and what you had to fix.",
+            "es": "Anota cuánto tardaste y qué tuviste que corregir."
+          }
+        ],
+        "output": {
+          "en": "A draft you would be willing to send, plus a list of what you corrected.",
+          "es": "Un borrador que estarías dispuesto/a a enviar, más una lista de lo que corregiste."
+        },
+        "review": {
+          "en": "Check every name, date, number and promise against the invented material. Remove anything the material doesn't support.",
+          "es": "Revisa cada nombre, fecha, cifra y compromiso contra el material inventado. Quita todo lo que el material no respalde."
+        },
+        "success": {
+          "en": "The final text is accurate, sounds like you, and took less time than writing it from scratch.",
+          "es": "El texto final es correcto, suena a ti y te llevó menos tiempo que escribirlo desde cero."
+        },
+        "mobile": {
+          "en": "Do it in the assistant's phone app; dictate the three lines instead of typing them.",
+          "es": "Hazlo en la app del asistente en el celular; dicta las tres líneas en lugar de escribirlas."
+        },
+        "prompt": {
+          "en": "My role: office clerk (general office work). The task: communicate with customers, employees, and other individuals to answer questions, disseminate or explain information, take orders, and address complaints.\nSituation (invented): [paste the practice material].\nWrite a draft for [who will read it]. Tone: [formal / warm / brief]. Length: [about 120 words].\nMust include: [key points]. Must not include: [anything not confirmed].\nGive two versions, then list any assumption you made.",
+          "es": "Estás ayudando a una persona que trabaja como auxiliar administrativo/a (tareas generales de oficina) con esta tarea: comunicarse con clientes, empleados y otras personas para responder preguntas, difundir o explicar información, tomar pedidos y atender reclamos.\nSituación (inventada): [pega el material de práctica].\nEscribe un borrador para [quién lo va a leer]. Tono: [formal / cálido / breve]. Largo: [unas 120 palabras].\nDebe incluir: [puntos clave]. No debe incluir: [nada que no esté confirmado].\nDame dos versiones y luego lista cualquier supuesto que hayas hecho."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Write clear replies to routine customer messages faster, and catch what a draft gets wrong before it goes out.",
+          "es": "Escribir más rápido respuestas claras a mensajes de rutina, y detectar lo que un borrador hace mal antes de enviarlo."
+        },
+        "skills": [
+          "brief",
+          "verify"
+        ],
+        "prerequisites": [
+          "privacy"
+        ],
+        "assist": {
+          "en": "An AI assistant can turn three bullet points into a polite, well-structured reply in seconds, and offer a shorter or warmer version.",
+          "es": "Un asistente de IA puede convertir tres puntos en una respuesta cortés y bien armada en segundos, y ofrecer una versión más breve o más cálida."
+        },
+        "human_responsibility": {
+          "en": "You check every fact (hours, quantities, order numbers, amounts), decide what the company can actually promise, and handle anything unusual yourself.",
+          "es": "Tú compruebas cada dato (horarios, cantidades, números de pedido, importes), decides qué puede prometer de verdad la empresa y te ocupas tú de lo que no es habitual."
+        },
+        "practice_data": {
+          "en": "Email 1 — From: Dana Ruiz. “Hi, are you open between Christmas and New Year? I need to pick up toner.” Facts you have: closed Dec 25–26 and Jan 1; open 9:00–13:00 on Dec 27–31.\nEmail 2 — From: Pine Street Dental. “Please change order #5512 from 30 to 45 boxes of gloves.” Facts: order #5512 ships Thursday; 45 boxes are in stock; changes after Wednesday noon are not possible.\nEmail 3 — From: Ken Abara. “You charged me twice for invoice #A-2291 (USD 184.00). This is the second time this happens!” Facts: the accounts team confirmed a duplicate charge; a refund takes 3–5 business days.",
+          "es": "Correo 1 — De: Dana Ruiz. «Hola, ¿abren entre Navidad y Año Nuevo? Necesito retirar tóner.» Datos que tienes: cerrado el 25 y 26 de diciembre y el 1 de enero; abierto de 9:00 a 13:00 del 27 al 31 de diciembre.\nCorreo 2 — De: Consultorio Pine Street. «Por favor cambien el pedido n.º 5512 de 30 a 45 cajas de guantes.» Datos: el pedido 5512 sale el jueves; hay 45 cajas en stock; no se aceptan cambios después del miércoles al mediodía.\nCorreo 3 — De: Ken Abara. «Me cobraron dos veces la factura n.º A-2291 (USD 184,00). ¡Es la segunda vez que pasa!» Datos: contabilidad confirmó el cobro duplicado; el reembolso tarda de 3 a 5 días hábiles."
+        },
+        "worked_example": {
+          "en": "Example reply to Email 3 (FUTURO example, invented data):\n“Dear Mr. Abara, thank you for letting us know, and I’m sorry this happened again. Our accounts team has confirmed that invoice #A-2291 (USD 184.00) was charged twice. We have issued a refund for the duplicate charge; it should reach your account within 3–5 business days. I have also asked the team to review why this repeated, and I will write to you once I hear back. Kind regards, [your name], Harbor Lane Supplies.”\nWhat changed from the AI draft: it had promised “today” for the refund (not true) and offered a 10% discount nobody approved; both were removed.",
+          "es": "Ejemplo de respuesta al correo 3 (ejemplo de FUTURO, datos inventados):\n«Estimado Sr. Abara: gracias por avisarnos, y lamento que haya vuelto a pasar. Contabilidad confirmó que la factura n.º A-2291 (USD 184,00) se cobró dos veces. Ya emitimos el reembolso del cobro duplicado; debería verse en su cuenta en 3 a 5 días hábiles. También pedí que revisen por qué se repitió, y le escribo apenas tenga respuesta. Saludos cordiales, [tu nombre], Harbor Lane Supplies.»\nQué cambió respecto del borrador de la IA: prometía el reembolso «hoy» (no es cierto) y ofrecía un 10 % de descuento que nadie aprobó; se quitaron las dos cosas."
+        },
+        "common_mistakes": [
+          {
+            "en": "Letting the draft promise something the company didn’t approve (discounts, dates, “it won’t happen again”).",
+            "es": "Dejar que el borrador prometa algo que la empresa no aprobó (descuentos, fechas, «no va a volver a pasar»)."
+          },
+          {
+            "en": "Not checking numbers: the AI can change an order number or amount while rewriting.",
+            "es": "No revisar los números: la IA puede cambiar un número de pedido o un importe al reescribir."
+          },
+          {
+            "en": "Sending a reply that sounds polite but doesn’t answer the actual question.",
+            "es": "Enviar una respuesta que suena amable pero no contesta la pregunta real."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Every date, number and amount matches the facts you were given.",
+            "es": "Cada fecha, número e importe coincide con los datos que tenías."
+          },
+          {
+            "en": "Nothing is promised that the facts don’t support.",
+            "es": "No se promete nada que los datos no respalden."
+          },
+          {
+            "en": "Each reply answers the customer’s question in the first two sentences.",
+            "es": "Cada respuesta contesta la pregunta del cliente en las dos primeras oraciones."
+          },
+          {
+            "en": "You can say how long the three replies took, and what you had to fix.",
+            "es": "Puedes decir cuánto tardaron las tres respuestas y qué tuviste que corregir."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Build a reusable reply kit: one instruction that handles all three message types, plus a check you run before sending.",
+            "es": "Armar un kit de respuesta reutilizable: una instrucción que sirva para los tres tipos de mensaje, más un control que haces antes de enviar."
+          },
+          "steps": [
+            {
+              "en": "Write one instruction with [brackets] for the facts, the tone and what must never be promised.",
+              "es": "Escribe una sola instrucción con [corchetes] para los datos, el tono y lo que nunca se debe prometer."
+            },
+            {
+              "en": "Run it on the three emails without editing the instruction between runs.",
+              "es": "Úsala con los tres correos sin cambiar la instrucción entre una vez y otra."
+            },
+            {
+              "en": "Ask the assistant to list every factual claim in its draft, then tick each one against the facts.",
+              "es": "Pídele al asistente que liste cada afirmación de su borrador y márcalas una por una contra los datos."
+            },
+            {
+              "en": "Adjust the instruction until the third email needs no factual fixes.",
+              "es": "Ajusta la instrucción hasta que el tercer correo no necesite correcciones de datos."
+            }
+          ],
+          "prompt": {
+            "en": "Role: customer-facing office clerk at [company]. Facts (only these are true): [facts]. Customer message: [message]. Write a reply that answers the question in the first two sentences, in a [tone] tone, under 120 words. Never promise: [list]. After the reply, list every factual claim you made so I can check it.",
+            "es": "Rol: auxiliar administrativo/a que atiende clientes en [empresa]. Datos (solo estos son ciertos): [datos]. Mensaje del cliente: [mensaje]. Escribe una respuesta que conteste la pregunta en las dos primeras oraciones, en tono [tono], en menos de 120 palabras. Nunca prometas: [lista]. Después de la respuesta, lista cada afirmación de datos que hiciste para que la compruebe."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Use your reply kit on one real routine message this week, in your workplace’s approved tool and with only the data its rules allow. Time it.",
+            "es": "Usa tu kit con un mensaje real de rutina esta semana, en la herramienta aprobada de tu trabajo y solo con los datos que sus reglas permiten. Mide el tiempo."
+          },
+          "simulated": {
+            "en": "Write two new invented messages that look like the ones you get most (no real names or numbers) and run your kit on them.",
+            "es": "Escribe dos mensajes nuevos inventados que se parezcan a los que más recibes (sin nombres ni números reales) y usa tu kit con ellos."
+          }
+        },
+        "privacy": {
+          "en": "Never paste real customer names, emails, invoice numbers or account details into an AI tool that your workplace hasn’t approved.",
+          "es": "Nunca pegues nombres, correos, números de factura ni datos de cuenta reales de clientes en una herramienta de IA que tu trabajo no aprobó."
+        },
+        "starter_prompt": {
+          "en": "I work as an office clerk and I'm practising with three invented customer emails and the facts I have for each.\nDraft a short, polite reply to each email that answers the actual question, using only the facts listed under it.\nKeep every order number, invoice number, amount, date and time exactly as written, and do not promise anything that is not in the facts: no discounts, no new dates, no guarantees.\nAfter the drafts, list which fact each reply relies on and anything you were unsure about.\n\n{material}",
+          "es": "Trabajo como auxiliar administrativo/a y estoy practicando con tres correos inventados de clientes y los datos que tengo para cada uno.\nRedacta una respuesta breve y amable a cada correo que conteste la pregunta concreta, usando solo los datos que figuran debajo.\nCopia exactamente cada número de pedido, número de factura, monto, fecha y horario, y no prometas nada que no esté en los datos: ni descuentos, ni fechas nuevas, ni garantías.\nDespués de los borradores, indica en qué dato se apoya cada respuesta y de qué no estabas seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 1,
+          "error_type": "invented_commitment",
+          "ai_answer": {
+            "en": "Reply to Email 1:\n\"Hi Dana, thanks for asking. We are closed on December 25–26 and January 1. You can pick up your toner from December 27 to 31, between 9:00 and 13:00. Kind regards, Harbor Lane Supplies.\"\nReply to Email 2:\n\"Hello, Pine Street Dental team. We can change order #5512 from 30 to 45 boxes of gloves; all 45 are in stock. Changes are possible until Wednesday noon, and the order ships on Thursday. Kind regards, Harbor Lane Supplies.\"\nReply to Email 3:\n\"Dear Mr. Abara, thank you for letting us know, and I'm sorry this happened again. Our accounts team has confirmed that invoice #A-2291 (USD 184.00) was charged twice. The duplicate charge will be refunded to your account today. Kind regards, Harbor Lane Supplies.\"\nUnsure: whether today is still before Wednesday noon for Email 2.",
+            "es": "Respuesta al correo 1:\n«Hola, Dana, gracias por consultar. Estamos cerrados el 25 y 26 de diciembre y el 1 de enero. Puedes retirar el tóner del 27 al 31 de diciembre, de 9:00 a 13:00. Saludos cordiales, Harbor Lane Supplies.»\nRespuesta al correo 2:\n«Hola, equipo del consultorio Pine Street. Podemos cambiar el pedido n.º 5512 de 30 a 45 cajas de guantes; las 45 están en stock. Se aceptan cambios hasta el miércoles al mediodía, y el pedido sale el jueves. Saludos cordiales, Harbor Lane Supplies.»\nRespuesta al correo 3:\n«Estimado Sr. Abara: gracias por avisarnos, y lamento que haya vuelto a pasar. Contabilidad confirmó que la factura n.º A-2291 (USD 184,00) se cobró dos veces. El cobro duplicado se reembolsará en su cuenta hoy. Saludos cordiales, Harbor Lane Supplies.»\nDuda: si hoy todavía es antes del miércoles al mediodía, para el correo 2."
+          },
+          "question": {
+            "en": "Which reply should not go out as written?",
+            "es": "¿Qué respuesta no debería enviarse tal como está?"
+          },
+          "options": [
+            {
+              "en": "Reply 1: it should say the shop is closed from December 27 to 31 as well.",
+              "es": "Respuesta 1: debería decir que también está cerrado del 27 al 31 de diciembre."
+            },
+            {
+              "en": "Reply 2: it accepts the change although there are not enough boxes in stock.",
+              "es": "Respuesta 2: acepta el cambio aunque no hay suficientes cajas en stock."
+            },
+            {
+              "en": "Reply 3: it promises the refund today, while the facts say a refund takes 3–5 business days.",
+              "es": "Respuesta 3: promete el reembolso hoy, mientras que los datos dicen que el reembolso tarda de 3 a 5 días hábiles."
+            }
+          ],
+          "correct": 2,
+          "feedback": {
+            "what": {
+              "en": "The reply to Email 3 says the duplicate charge \"will be refunded to your account today\", but the only fact given is that a refund takes 3–5 business days.",
+              "es": "La respuesta al correo 3 dice que el cobro duplicado «se reembolsará en su cuenta hoy», pero el único dato es que el reembolso tarda de 3 a 5 días hábiles."
+            },
+            "why": {
+              "en": "A customer already charged twice will check tomorrow, find nothing and lose trust a third time; the company also ends up bound by a date nobody approved.",
+              "es": "Un cliente al que ya le cobraron dos veces revisará mañana, no verá nada y perderá la confianza por tercera vez; además, la empresa queda atada a una fecha que nadie aprobó."
+            },
+            "check": {
+              "en": "Compare every date or time promise in each reply with the facts under its email: Email 1 hours match (Dec 27–31, 9:00–13:00) and Email 2 has 45 boxes in stock.",
+              "es": "Compara cada promesa de fecha u horario de cada respuesta con los datos de su correo: los horarios del correo 1 coinciden (27 al 31/12, 9:00 a 13:00) y el correo 2 tiene 45 cajas en stock."
+            },
+            "fix": {
+              "en": "Replace \"today\" with \"within 3–5 business days\", and ask the AI to list any promise in its drafts that is not in the facts.",
+              "es": "Cambia «hoy» por «en 3 a 5 días hábiles», y pide a la IA que enumere toda promesa de sus borradores que no esté en los datos."
+            },
+            "lesson": {
+              "en": "Read every promise in a draft as a commitment, and check that someone actually made it.",
+              "es": "Lee cada promesa de un borrador como un compromiso, y comprueba que alguien realmente lo asumió."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "The duplicate charge will be refunded to your account today.",
+              "es": "El cobro duplicado se reembolsará en su cuenta hoy."
+            },
+            "material": {
+              "en": "a refund takes 3–5 business days",
+              "es": "el reembolso tarda de 3 a 5 días hábiles"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "office-clerk:t4",
+      "statement": {
+        "en": "Maintain and update filing, inventory, mailing, and database systems, either manually or using a computer.",
+        "es": "Mantener y actualizar sistemas de archivo, inventario, envíos y bases de datos, en papel o en computadora."
+      },
+      "onet_task_id": "832",
+      "onet_importance": 4.05,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "data",
+      "mode_note": {
+        "en": "AI can suggest how to clean or organize records, but every change to a real database has to be checked row by row.",
+        "es": "La IA puede sugerir cómo limpiar u ordenar registros, pero cada cambio en una base real se comprueba fila por fila."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Use AI to organize or check records faster, while you verify every number.",
+          "es": "Usar IA para ordenar o revisar registros más rápido, mientras tú verificas cada cifra."
+        },
+        "minutes": 25,
+        "input": {
+          "en": "An invented list of 10 suppliers with duplicates (“Brightfield Paper” and “Brightfield Paper Co.”), two missing phone numbers and dates written in three different formats.",
+          "es": "Una lista inventada de 10 proveedores con duplicados («Brightfield Paper» y «Brightfield Paper Co.»), dos teléfonos faltantes y fechas escritas en tres formatos distintos."
+        },
+        "steps": [
+          {
+            "en": "Build the small invented table: An invented list of 10 suppliers with duplicates (“Brightfield Paper” and “Brightfield Paper Co.”), two missing phone numbers and dates written in three different formats.",
+            "es": "Arma la tabla pequeña inventada: Una lista inventada de 10 proveedores con duplicados («Brightfield Paper» y «Brightfield Paper Co.»), dos teléfonos faltantes y fechas escritas en tres formatos distintos."
+          },
+          {
+            "en": "Ask the assistant to do the calculation or check the task needs, showing its working line by line.",
+            "es": "Pídele al asistente que haga el cálculo o el control que necesita la tarea, mostrando el cálculo línea por línea."
+          },
+          {
+            "en": "Redo at least three key figures yourself and mark every figure where the AI was wrong.",
+            "es": "Rehaz tú al menos tres cifras clave y marca cada cifra en la que la IA se equivocó."
+          },
+          {
+            "en": "Ask which rows it was least sure about, and what could go wrong with this method (empty cells, duplicates, different formats).",
+            "es": "Pregúntale de qué filas estaba menos seguro y qué podría salir mal con este método (celdas vacías, duplicados, formatos distintos)."
+          }
+        ],
+        "output": {
+          "en": "The result with the figures you rechecked by hand and a note of what the AI got wrong.",
+          "es": "El resultado con las cifras que comprobaste a mano y una nota de lo que la IA hizo mal."
+        },
+        "review": {
+          "en": "Recalculate at least three results yourself. If one doesn't match, the method isn't ready.",
+          "es": "Recalcula tú al menos tres resultados. Si uno no coincide, el método no está listo."
+        },
+        "success": {
+          "en": "Your hand checks match and you can explain to a colleague how you checked the AI’s figures.",
+          "es": "Tus controles a mano coinciden y puedes explicarle a un/a colega cómo comprobaste las cifras de la IA."
+        },
+        "mobile": {
+          "en": "On a phone, paste the table straight into the chat: you don’t need a spreadsheet app. Check the figures with the phone’s calculator.",
+          "es": "En el celular, pega la tabla directamente en el chat: no necesitas una app de hojas de cálculo. Comprueba las cifras con la calculadora del teléfono."
+        },
+        "prompt": {
+          "en": "My role: office clerk (general office work). Using only this invented table:\n[paste the practice material]\nI need to [what the task asks: for example a total by month / find the differences / flag values over X].\nDo it and show your working line by line so I can check each figure. Then tell me which rows you were least sure about, and why.",
+          "es": "Trabajo como auxiliar administrativo/a (tareas generales de oficina). Usando solo esta tabla inventada:\n[pega el material de práctica]\nNecesito [lo que pide la tarea: por ejemplo un total por mes / encontrar las diferencias / marcar valores mayores a X].\nHazlo y muestra tu cálculo línea por línea para que pueda comprobar cada cifra. Después dime de qué filas estabas menos seguro y por qué."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Clean up a messy list of records with AI help, and prove every change is right before it touches a real system.",
+          "es": "Ordenar una lista de registros desprolija con ayuda de IA, y comprobar que cada cambio es correcto antes de que toque un sistema real."
+        },
+        "skills": [
+          "digital",
+          "verify"
+        ],
+        "prerequisites": [
+          "privacy",
+          "verify"
+        ],
+        "assist": {
+          "en": "An AI assistant can spot likely duplicates, missing fields and mixed date formats, and suggest a formula or a cleaned version of the table.",
+          "es": "Un asistente de IA puede detectar posibles duplicados, campos faltantes y fechas en formatos mezclados, y sugerir una fórmula o una versión ordenada de la tabla."
+        },
+        "human_responsibility": {
+          "en": "You decide which records really are the same supplier, you never delete data you can’t restore, and you confirm every change row by row.",
+          "es": "Tú decides qué registros son realmente el mismo proveedor, nunca borras datos que no puedas recuperar y confirmas cada cambio fila por fila."
+        },
+        "practice_data": {
+          "en": "Supplier list (invented), columns: Name | Phone | Last order\n1. Brightfield Paper | 555-0141 | 03/02/2026\n2. Brightfield Paper Co. | 555-0141 | 2026-02-17\n3. Okoro Office Furniture | 555-0198 | 14 Jan 2026\n4. Lumen Ink Supply | (blank) | 02/28/2026\n5. Westgate Couriers | 555-0110 | 2026-01-09\n6. Okoro Office Furniture | 555-0198 | 01/14/2026\n7. Calder Cleaning | 555-0177 | 2026-02-02\n8. Nova Labels | (blank) | 12/05/2025\n9. Pinecrest Water | 555-0123 | 2026-02-20\n10. Brightfield Paper | 555-0142 | 2026-02-25",
+          "es": "Lista de proveedores (inventada), columnas: Nombre | Teléfono | Último pedido\n1. Brightfield Paper | 555-0141 | 03/02/2026\n2. Brightfield Paper Co. | 555-0141 | 2026-02-17\n3. Okoro Office Furniture | 555-0198 | 14 ene 2026\n4. Lumen Ink Supply | (vacío) | 28/02/2026\n5. Westgate Couriers | 555-0110 | 2026-01-09\n6. Okoro Office Furniture | 555-0198 | 14/01/2026\n7. Calder Cleaning | 555-0177 | 2026-02-02\n8. Nova Labels | (vacío) | 05/12/2025\n9. Pinecrest Water | 555-0123 | 2026-02-20\n10. Brightfield Paper | 555-0142 | 2026-02-25"
+        },
+        "worked_example": {
+          "en": "Example result (FUTURO example): Rows 3 and 6 are the same order written twice (same name, phone and date) → keep one. Rows 1, 2 and 10: 1 and 2 share a phone, so they are probably the same supplier; row 10 has a different phone, so it is NOT merged until someone confirms it. Rows 4 and 8 are flagged “phone missing”. All dates rewritten as YYYY-MM-DD; row 1 (“03/02/2026”) is flagged because it could be March 2 or February 3. The AI first suggested merging all three Brightfield rows and reading 03/02 as March 2: both were rejected after checking.",
+          "es": "Ejemplo de resultado (ejemplo de FUTURO): las filas 3 y 6 son el mismo pedido escrito dos veces (mismo nombre, teléfono y fecha) → se deja una. Filas 1, 2 y 10: la 1 y la 2 comparten teléfono, así que probablemente son el mismo proveedor; la 10 tiene otro teléfono, así que NO se une hasta que alguien lo confirme. Las filas 4 y 8 quedan marcadas «falta teléfono». Todas las fechas pasan a AAAA-MM-DD; la fila 1 («03/02/2026») queda marcada porque puede ser 2 de marzo o 3 de febrero. La IA primero sugirió unir las tres filas de Brightfield y leer 03/02 como 2 de marzo: las dos cosas se rechazaron al comprobar."
+        },
+        "common_mistakes": [
+          {
+            "en": "Merging records just because the names look alike.",
+            "es": "Unir registros solo porque los nombres se parecen."
+          },
+          {
+            "en": "Accepting the AI’s reading of an ambiguous date without asking.",
+            "es": "Aceptar cómo lee la IA una fecha ambigua sin preguntar."
+          },
+          {
+            "en": "Applying changes to the only copy of the data.",
+            "es": "Aplicar cambios sobre la única copia de los datos."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Every merge has a reason you can point to (same phone, same order).",
+            "es": "Cada unión tiene una razón que puedes señalar (mismo teléfono, mismo pedido)."
+          },
+          {
+            "en": "Ambiguous dates are flagged, not guessed.",
+            "es": "Las fechas ambiguas quedan marcadas, no adivinadas."
+          },
+          {
+            "en": "You checked at least three rows by hand.",
+            "es": "Comprobaste al menos tres filas a mano."
+          },
+          {
+            "en": "The original list is still intact.",
+            "es": "La lista original sigue intacta."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Turn the clean-up into a repeatable check: formulas that flag duplicates and missing data automatically in a spreadsheet.",
+            "es": "Convertir la limpieza en un control repetible: fórmulas que marquen solas duplicados y datos faltantes en una hoja de cálculo."
+          },
+          "steps": [
+            {
+              "en": "Ask for spreadsheet formulas (not a cleaned table) that flag same-phone rows and blank phones.",
+              "es": "Pide fórmulas de hoja de cálculo (no una tabla ya ordenada) que marquen filas con el mismo teléfono y teléfonos vacíos."
+            },
+            {
+              "en": "Test them on the 10 rows and on 3 rows you add on purpose to break them.",
+              "es": "Pruébalas con las 10 filas y con 3 filas que agregues a propósito para romperlas."
+            },
+            {
+              "en": "Write a 4-line procedure a colleague could follow every month.",
+              "es": "Escribe un procedimiento de 4 líneas que un/a colega pueda seguir cada mes."
+            }
+          ],
+          "prompt": {
+            "en": "I have a supplier table with columns [columns] in [spreadsheet app]. Give me formulas that flag (1) rows sharing a phone number, (2) blank phones, (3) dates not in YYYY-MM-DD. Explain each formula and list cases where it would give a wrong flag. Do not change the data.",
+            "es": "Tengo una tabla de proveedores con las columnas [columnas] en [aplicación de hojas de cálculo]. Dame fórmulas que marquen (1) filas que comparten teléfono, (2) teléfonos vacíos, (3) fechas que no están en AAAA-MM-DD. Explica cada fórmula y lista los casos en que marcaría mal. No cambies los datos."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Run your duplicate check on a copy of one real list, with an approved tool, and fix nothing until a second person agrees.",
+            "es": "Usa tu control de duplicados con una copia de una lista real, con una herramienta aprobada, y no corrijas nada hasta que otra persona esté de acuerdo."
+          },
+          "simulated": {
+            "en": "Invent a second list of 15 rows with your own typical problems and run the check on it.",
+            "es": "Inventa una segunda lista de 15 filas con los problemas que suelen aparecerte y usa el control con ella."
+          }
+        },
+        "privacy": {
+          "en": "Real contact lists contain personal data: use invented lists for practice and only approved tools for real ones.",
+          "es": "Las listas de contactos reales tienen datos personales: practica con listas inventadas y usa solo herramientas aprobadas para las reales."
+        },
+        "starter_prompt": {
+          "en": "I work as an office clerk and I'm practising with an invented supplier list.\nReview the list below row by row and:\n1) List possible duplicate suppliers, saying exactly which columns match and which don't.\n2) List rows with missing data.\n3) Propose every date in YYYY-MM-DD, and flag any date that could be read two ways instead of choosing a reading.\nDo not merge or delete anything; give me a list of proposed changes with row numbers for me to confirm.\nTell me what you are unsure about.\n\n{material}",
+          "es": "Trabajo como auxiliar administrativo/a y estoy practicando con una lista de proveedores inventada.\nRevisa la lista de abajo fila por fila y:\n1) Enumera posibles proveedores duplicados, diciendo exactamente qué columnas coinciden y cuáles no.\n2) Enumera las filas con datos faltantes.\n3) Propón cada fecha en AAAA-MM-DD, y marca toda fecha que pueda leerse de dos maneras en lugar de elegir una lectura.\nNo unas ni borres nada; dame una lista de cambios propuestos con números de fila para que yo los confirme.\nDime de qué no estás seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "unsupported_conclusion",
+          "ai_answer": {
+            "en": "Proposed changes for you to confirm:\nDuplicates:\n- Rows 3 and 6: Okoro Office Furniture, same phone 555-0198 and the same date (14 Jan 2026 = 01/14/2026). Same entry written twice; keep one.\n- Rows 1, 2 and 10: Brightfield Paper appears three times with near-identical names. Treat them as one supplier and merge them into a single row, keeping the latest order date, 2026-02-25.\nMissing data: rows 4 (Lumen Ink Supply) and 8 (Nova Labels) have no phone.\nDates: rows 3 and 6 become 2026-01-14, row 4 becomes 2026-02-28. Row 1 (03/02/2026) and row 8 (12/05/2025) could each be read two ways, so they are flagged rather than converted.\nNothing has been deleted.\nUnsure: whether \"Brightfield Paper Co.\" is the company's legal name.",
+            "es": "Cambios propuestos para que confirmes:\nDuplicados:\n- Filas 3 y 6: Okoro Office Furniture, mismo teléfono 555-0198 y la misma fecha (14 ene 2026 = 14/01/2026). Es la misma entrada escrita dos veces; dejar una.\n- Filas 1, 2 y 10: Brightfield Paper aparece tres veces con nombres casi idénticos. Tratarlas como un solo proveedor y unirlas en una fila, con la fecha de pedido más reciente, 2026-02-25.\nDatos faltantes: las filas 4 (Lumen Ink Supply) y 8 (Nova Labels) no tienen teléfono.\nFechas: las filas 3 y 6 pasan a 2026-01-14 y la fila 4 a 2026-02-28. La fila 1 (03/02/2026) y la fila 8 (05/12/2025) pueden leerse de dos maneras, así que se marcan en lugar de convertirse.\nNo se borró nada.\nDuda: si «Brightfield Paper Co.» es el nombre legal de la empresa."
+          },
+          "question": {
+            "en": "Which proposed change is not supported by the list?",
+            "es": "¿Qué cambio propuesto no se apoya en la lista?"
+          },
+          "options": [
+            {
+              "en": "Rows 3 and 6 are not duplicates, because their dates are written in different formats.",
+              "es": "Las filas 3 y 6 no son duplicadas, porque sus fechas están escritas en formatos distintos."
+            },
+            {
+              "en": "Merging row 10 with rows 1 and 2: row 10 has a different phone (555-0142), so it may be another supplier until someone confirms it.",
+              "es": "Unir la fila 10 con las filas 1 y 2: la fila 10 tiene otro teléfono (555-0142), así que puede ser otro proveedor hasta que alguien lo confirme."
+            },
+            {
+              "en": "Flagging row 1's date instead of converting it to March 2.",
+              "es": "Marcar la fecha de la fila 1 en lugar de convertirla al 2 de marzo."
+            }
+          ],
+          "correct": 1,
+          "feedback": {
+            "what": {
+              "en": "The AI proposed merging rows 1, 2 and 10 because the names look alike, but only rows 1 and 2 share a phone (555-0141); row 10 has 555-0142.",
+              "es": "La IA propuso unir las filas 1, 2 y 10 porque los nombres se parecen, pero solo las filas 1 y 2 comparten teléfono (555-0141); la fila 10 tiene 555-0142."
+            },
+            "why": {
+              "en": "If row 10 is a different branch or company, the merge loses its phone and order history, and orders could go to the wrong place.",
+              "es": "Si la fila 10 es otra sucursal u otra empresa, la unión pierde su teléfono y su historial de pedidos, y los pedidos podrían ir al lugar equivocado."
+            },
+            "check": {
+              "en": "Put the three Brightfield rows side by side and compare each column: name, phone, date. Rows 3 and 6 match on name, phone and the same day written two ways.",
+              "es": "Pon las tres filas de Brightfield una al lado de la otra y compara cada columna: nombre, teléfono, fecha. Las filas 3 y 6 coinciden en nombre, teléfono y el mismo día escrito de dos formas."
+            },
+            "fix": {
+              "en": "Keep row 10 separate and flag it as \"possible same supplier: confirm\"; ask the AI to propose a merge only when every identifying column matches.",
+              "es": "Deja la fila 10 aparte y márcala como «posible mismo proveedor: confirmar»; pide a la IA que proponga unir solo cuando coincidan todas las columnas que identifican."
+            },
+            "lesson": {
+              "en": "Similar names are a reason to compare the other columns, not to merge.",
+              "es": "Nombres parecidos son un motivo para comparar las otras columnas, no para unir."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "Treat them as one supplier and merge them into a single row",
+              "es": "Tratarlas como un solo proveedor y unirlas en una fila"
+            },
+            "material": {
+              "en": "10. Brightfield Paper | 555-0142 | 2026-02-25",
+              "es": "10. Brightfield Paper | 555-0142 | 2026-02-25"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "office-clerk:t5",
+      "statement": {
+        "en": "Compile, copy, sort, and file records of office activities, business transactions, and other activities.",
+        "es": "Reunir, copiar, ordenar y archivar registros de las actividades de la oficina, de transacciones comerciales y de otras actividades."
+      },
+      "onet_task_id": "828",
+      "onet_importance": 3.99,
+      "source_id": "onet-31-tasks",
+      "mode": "assist",
+      "archetype": "plan",
+      "mode_note": {
+        "en": "AI can propose a filing structure and naming rules in minutes. You adjust them to how your team actually looks for things.",
+        "es": "La IA puede proponer en minutos una estructura de carpetas y reglas de nombres. Tú las ajustas a cómo busca las cosas tu equipo."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Get a first plan or schedule on paper quickly, then fix it with what only you know.",
+          "es": "Tener rápido un primer plan o cronograma por escrito, y corregirlo con lo que solo tú sabes."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "The shared folder “Office 2026” holds 120 invented files named like “scan_0045.pdf” and “final_FINAL_v2.docx”. Your manager wants a structure anyone can follow by the end of the month.",
+          "es": "La carpeta compartida «Oficina 2026» tiene 120 archivos inventados con nombres como «scan_0045.pdf» y «final_FINAL_v2.docx». Tu jefa quiere una estructura que cualquiera pueda seguir antes de fin de mes."
+        },
+        "steps": [
+          {
+            "en": "Read the invented situation: The shared folder “Office 2026” holds 120 invented files named like “scan_0045.pdf” and “final_FINAL_v2.docx”. Your manager wants a structure anyone can follow by the end of the month.",
+            "es": "Lee la situación inventada: La carpeta compartida «Oficina 2026» tiene 120 archivos inventados con nombres como «scan_0045.pdf» y «final_FINAL_v2.docx». Tu jefa quiere una estructura que cualquiera pueda seguir antes de fin de mes."
+          },
+          {
+            "en": "List the constraints you know from experience (people, deadlines, dependencies) that are not written there.",
+            "es": "Lista las restricciones que conoces por experiencia (personas, plazos, dependencias) que no están escritas ahí."
+          },
+          {
+            "en": "Ask the assistant for a step-by-step plan with dates and owners, including your constraints.",
+            "es": "Pídele al asistente un plan paso a paso con fechas y responsables, incluyendo tus restricciones."
+          },
+          {
+            "en": "Mark each step: realistic, needs change, or missing something. Fix the plan.",
+            "es": "Marca cada paso: realista, hay que cambiarlo o le falta algo. Corrige el plan."
+          }
+        ],
+        "output": {
+          "en": "A corrected plan with dates, owners and one risk per step.",
+          "es": "Un plan corregido con fechas, responsables y un riesgo por paso."
+        },
+        "review": {
+          "en": "Check dates against the calendar and that no person is assigned two things at once.",
+          "es": "Revisa las fechas contra el calendario y que nadie tenga dos cosas asignadas a la vez."
+        },
+        "success": {
+          "en": "You would actually use this plan, and you can name the step the AI got wrong.",
+          "es": "Usarías de verdad este plan, y puedes señalar el paso en que se equivocó la IA."
+        },
+        "mobile": {
+          "en": "Ask for the plan as a short numbered list that fits on a phone screen.",
+          "es": "Pide el plan como una lista numerada corta que entre en la pantalla del celular."
+        },
+        "prompt": {
+          "en": "My role: office clerk (general office work). The task: compile, copy, sort, and file records of office activities, business transactions, and other activities.\nInvented situation: [paste the practice material].\nKnown constraints: [people, deadlines, dependencies].\nMake a step-by-step plan with dates, an owner per step and the main risk of each step. Ask me one question first if anything essential is missing.",
+          "es": "Ayuda a una persona que trabaja como auxiliar administrativo/a (tareas generales de oficina) con esta tarea: reunir, copiar, ordenar y archivar registros de las actividades de la oficina, de transacciones comerciales y de otras actividades.\nSituación inventada: [pégala].\nRestricciones conocidas: [personas, plazos, dependencias].\nArma un plan paso a paso con fechas, un responsable por paso y el riesgo principal de cada paso. Hazme primero una pregunta si falta algo esencial."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Design a filing structure and naming rules your whole team can follow, with AI drafting the first proposal.",
+          "es": "Diseñar una estructura de carpetas y reglas de nombres que todo tu equipo pueda seguir, con la IA redactando la primera propuesta."
+        },
+        "skills": [
+          "brief",
+          "procedure"
+        ],
+        "prerequisites": [
+          "brief"
+        ],
+        "assist": {
+          "en": "An AI assistant can propose a folder structure and naming rules from a description of your files, and rewrite them as a one-page guide.",
+          "es": "Un asistente de IA puede proponer una estructura de carpetas y reglas de nombres a partir de una descripción de tus archivos, y reescribirlas como una guía de una página."
+        },
+        "human_responsibility": {
+          "en": "You decide what fits how your team actually searches, what must be kept by law or policy, and who can move or delete files.",
+          "es": "Tú decides qué encaja con cómo busca de verdad tu equipo, qué hay que conservar por ley o política, y quién puede mover o borrar archivos."
+        },
+        "practice_data": {
+          "en": "Sample of 12 file names from the shared folder “Office 2026” (invented): scan_0045.pdf · final_FINAL_v2.docx · invoice brightfield feb.pdf · INV-2291.pdf · minutes 14-1.docx · photo123.jpg · Contract_Calder_signed.pdf · contract calder draft.docx · budget2026(1).xlsx · budget 2026 Q1 v3.xlsx · supplier list NEW.xlsx · holiday rota.docx. The team mostly searches by supplier and by month.",
+          "es": "Muestra de 12 nombres de archivo de la carpeta compartida «Oficina 2026» (inventados): scan_0045.pdf · final_FINAL_v2.docx · factura brightfield feb.pdf · INV-2291.pdf · acta 14-1.docx · foto123.jpg · Contrato_Calder_firmado.pdf · contrato calder borrador.docx · presupuesto2026(1).xlsx · presupuesto 2026 T1 v3.xlsx · lista proveedores NUEVA.xlsx · turnos vacaciones.docx. El equipo busca sobre todo por proveedor y por mes."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example): Folders: 01_Suppliers/<Supplier>/ · 02_Finance/<YYYY-MM>/ · 03_Team/ · 99_Archive/. Rule: YYYY-MM-DD_Type_Who_Short-topic_vNN (e.g. 2026-02-14_Contract_Calder_Cleaning_signed_v01.pdf). The AI proposed 9 top-level folders; it was cut to 4 because the team searches by supplier and month, and “photo123.jpg” was sent to a “to identify” folder instead of being renamed blindly.",
+          "es": "Ejemplo (ejemplo de FUTURO): carpetas: 01_Proveedores/<Proveedor>/ · 02_Finanzas/<AAAA-MM>/ · 03_Equipo/ · 99_Archivo/. Regla: AAAA-MM-DD_Tipo_Quién_Tema-corto_vNN (p. ej. 2026-02-14_Contrato_Calder_Limpieza_firmado_v01.pdf). La IA propuso 9 carpetas principales; se redujeron a 4 porque el equipo busca por proveedor y mes, y «foto123.jpg» fue a una carpeta «por identificar» en lugar de renombrarse a ciegas."
+        },
+        "common_mistakes": [
+          {
+            "en": "Accepting a structure that is logical but doesn’t match how people search.",
+            "es": "Aceptar una estructura lógica que no coincide con cómo busca la gente."
+          },
+          {
+            "en": "Renaming files whose content you haven’t checked.",
+            "es": "Renombrar archivos cuyo contenido no revisaste."
+          },
+          {
+            "en": "Forgetting retention rules (some documents must be kept a set time).",
+            "es": "Olvidar las reglas de conservación (algunos documentos se guardan un tiempo fijo)."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "A colleague can find a supplier’s February invoice in under 30 seconds with your structure.",
+            "es": "Un/a colega encuentra la factura de febrero de un proveedor en menos de 30 segundos con tu estructura."
+          },
+          {
+            "en": "Every one of the 12 sample files has a clear place.",
+            "es": "Cada uno de los 12 archivos de muestra tiene un lugar claro."
+          },
+          {
+            "en": "The naming rule fits on one line and has an example.",
+            "es": "La regla de nombres entra en una línea y tiene un ejemplo."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Write the rollout: a one-page guide, a migration checklist and who approves what.",
+            "es": "Escribir la implementación: una guía de una página, una lista para mudar los archivos y quién aprueba qué."
+          },
+          "steps": [
+            {
+              "en": "Ask for a one-page guide with the rule, three examples and what to do with unclear files.",
+              "es": "Pide una guía de una página con la regla, tres ejemplos y qué hacer con los archivos dudosos."
+            },
+            {
+              "en": "Ask for a migration checklist that never deletes and always keeps a backup.",
+              "es": "Pide una lista para mudar archivos que nunca borre y siempre guarde una copia."
+            },
+            {
+              "en": "Test the guide with someone who didn’t design it, and fix what confused them.",
+              "es": "Prueba la guía con alguien que no la diseñó, y corrige lo que le confundió."
+            }
+          ],
+          "prompt": {
+            "en": "We are [team, size]. Our files are mostly [types]. People search by [criteria]. Retention rules: [rules or “unknown — flag it”]. Propose at most 5 top-level folders and one naming rule, then a one-page guide and a migration checklist that never deletes files. Mark anything that depends on our policies.",
+            "es": "Somos [equipo, tamaño]. Nuestros archivos son sobre todo [tipos]. La gente busca por [criterios]. Reglas de conservación: [reglas o «no las conozco — márcalo»]. Propón como máximo 5 carpetas principales y una regla de nombres, después una guía de una página y una lista para mudar archivos que nunca borre nada. Marca todo lo que dependa de nuestras políticas."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Propose the structure to your manager for one real folder, with a backup made first.",
+            "es": "Propón la estructura a tu jefe/a para una carpeta real, con una copia hecha antes."
+          },
+          "simulated": {
+            "en": "Apply the rule to 20 more invented file names typical of your office.",
+            "es": "Aplica la regla a 20 nombres de archivo inventados más, típicos de tu oficina."
+          }
+        },
+        "privacy": {
+          "en": "File names can reveal clients or employees: describe them in general terms when you use a tool your workplace hasn’t approved.",
+          "es": "Los nombres de archivo pueden revelar clientes o empleados: descríbelos en términos generales si usas una herramienta que tu trabajo no aprobó."
+        },
+        "starter_prompt": {
+          "en": "I work as an office clerk and I'm practising with an invented sample of file names from a shared folder.\nPropose a simple folder structure and one naming rule that fit how the team searches, as described below, and explain each choice in one line.\nThen say where each of the 12 files would go. Use only what the file names show: if a name doesn't tell you what the file is, send it to a \"to identify\" folder instead of guessing.\nNote that some documents may have retention rules I need to check. Tell me what you are unsure about.\n\n{material}",
+          "es": "Trabajo como auxiliar administrativo/a y estoy practicando con una muestra inventada de nombres de archivo de una carpeta compartida.\nPropón una estructura de carpetas simple y una regla de nombres que se ajusten a cómo busca el equipo, según lo que se describe abajo, y explica cada elección en una línea.\nLuego indica dónde iría cada uno de los 12 archivos. Usa solo lo que muestran los nombres: si un nombre no dice qué es el archivo, mándalo a una carpeta «por identificar» en lugar de adivinar.\nRecuerda que algunos documentos pueden tener plazos de conservación que debo comprobar. Dime de qué no estás seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "invented_fact",
+          "ai_answer": {
+            "en": "Folders (the team searches by supplier and by month):\n01_Suppliers/Supplier name/ · 02_Finance/YYYY-MM/ · 03_Team/ · 99_Archive/\nNaming rule: YYYY-MM-DD_Type_Who_Short-topic_vNN.\nWhere each file goes:\n- Contract_Calder_signed.pdf and contract calder draft.docx → 01_Suppliers/Calder/\n- invoice brightfield feb.pdf → 01_Suppliers/Brightfield/\n- INV-2291.pdf → 02_Finance/, supplier to be checked\n- budget2026(1).xlsx and budget 2026 Q1 v3.xlsx → 02_Finance/; check which version is current\n- supplier list NEW.xlsx → 01_Suppliers/\n- minutes 14-1.docx and holiday rota.docx → 03_Team/\n- scan_0045.pdf and final_FINAL_v2.docx → to identify; open them before naming\n- photo123.jpg → 01_Suppliers/Calder/2026-02-14_Photo_Calder_Installation_v01.jpg\nCheck retention rules for contracts and invoices before archiving.\nUnsure: whether minutes 14-1 means January 14.",
+            "es": "Carpetas (el equipo busca por proveedor y por mes):\n01_Proveedores/Nombre del proveedor/ · 02_Finanzas/AAAA-MM/ · 03_Equipo/ · 99_Archivo/\nRegla de nombres: AAAA-MM-DD_Tipo_Quién_Tema-corto_vNN.\nDónde va cada archivo:\n- Contrato_Calder_firmado.pdf y contrato calder borrador.docx → 01_Proveedores/Calder/\n- factura brightfield feb.pdf → 01_Proveedores/Brightfield/\n- INV-2291.pdf → 02_Finanzas/, proveedor a comprobar\n- presupuesto2026(1).xlsx y presupuesto 2026 T1 v3.xlsx → 02_Finanzas/; comprobar cuál es la versión vigente\n- lista proveedores NUEVA.xlsx → 01_Proveedores/\n- acta 14-1.docx y turnos vacaciones.docx → 03_Equipo/\n- scan_0045.pdf y final_FINAL_v2.docx → por identificar; abrirlos antes de ponerles nombre\n- foto123.jpg → 01_Proveedores/Calder/2026-02-14_Foto_Calder_Instalacion_v01.jpg\nComprobar los plazos de conservación de contratos y facturas antes de archivar.\nDuda: si «acta 14-1» significa 14 de enero."
+          },
+          "question": {
+            "en": "What did the AI get wrong?",
+            "es": "¿En qué se equivocó la IA?"
+          },
+          "options": [
+            {
+              "en": "It should have created one top-level folder per document type instead of only four.",
+              "es": "Debía crear una carpeta principal por tipo de documento en lugar de solo cuatro."
+            },
+            {
+              "en": "It sent scan_0045.pdf to \"to identify\" instead of giving it a proper name.",
+              "es": "Mandó scan_0045.pdf a «por identificar» en lugar de darle un nombre correcto."
+            },
+            {
+              "en": "It renamed photo123.jpg with a supplier, a date and a topic that nothing in the file name shows.",
+              "es": "Renombró foto123.jpg con un proveedor, una fecha y un tema que nada en el nombre del archivo muestra."
+            }
+          ],
+          "correct": 2,
+          "feedback": {
+            "what": {
+              "en": "photo123.jpg became \"2026-02-14_Photo_Calder_Installation_v01.jpg\" in Calder's folder, although the name gives no supplier, date or topic.",
+              "es": "foto123.jpg pasó a llamarse «2026-02-14_Foto_Calder_Instalacion_v01.jpg» en la carpeta de Calder, aunque el nombre no indica proveedor, fecha ni tema."
+            },
+            "why": {
+              "en": "A confident but invented name makes a file look checked; people will search for it under the wrong supplier or rely on a date that may be false.",
+              "es": "Con un nombre seguro pero inventado, el archivo parece revisado; la gente lo buscará en el proveedor equivocado o confiará en una fecha que puede ser falsa."
+            },
+            "check": {
+              "en": "For each renamed file, point to the part of the original name that supports each piece of the new one. Four folders match \"searches by supplier and by month\".",
+              "es": "Para cada archivo renombrado, señala qué parte del nombre original respalda cada parte del nombre nuevo. Cuatro carpetas encajan con «busca por proveedor y por mes»."
+            },
+            "fix": {
+              "en": "Move photo123.jpg to the \"to identify\" folder with its original name, and ask the AI to rename only files whose name already shows type, who and date.",
+              "es": "Pasa foto123.jpg a la carpeta «por identificar» con su nombre original, y pide a la IA que renombre solo los archivos cuyo nombre ya muestra tipo, quién y fecha."
+            },
+            "lesson": {
+              "en": "A new file name must come from what you know about the file, not from what fits the rule.",
+              "es": "Un nombre de archivo nuevo debe salir de lo que conoces del archivo, no de lo que encaja en la regla."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "photo123.jpg → 01_Suppliers/Calder/2026-02-14_Photo_Calder_Installation_v01.jpg",
+              "es": "foto123.jpg → 01_Proveedores/Calder/2026-02-14_Foto_Calder_Instalacion_v01.jpg"
+            },
+            "material": {
+              "en": "photo123.jpg",
+              "es": "foto123.jpg"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "office-clerk:t6",
+      "statement": {
+        "en": "Open, sort, and route incoming mail, answer correspondence, and prepare outgoing mail.",
+        "es": "Abrir, clasificar y derivar el correo entrante, responder correspondencia y preparar el correo saliente."
+      },
+      "onet_task_id": "833",
+      "onet_importance": 3.91,
+      "source_id": "onet-31-tasks",
+      "mode": "assist",
+      "archetype": "summarize",
+      "mode_note": {
+        "en": "AI can sort and summarize incoming mail and suggest who should get each item. You confirm anything that involves money, deadlines or legal notices.",
+        "es": "La IA puede clasificar y resumir el correo entrante y sugerir a quién va cada cosa. Tú confirmas todo lo que tenga dinero, plazos o avisos legales."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Turn long material into the few points that matter, and catch what a summary leaves out.",
+          "es": "Convertir material largo en los pocos puntos que importan, y detectar lo que un resumen deja afuera."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "Five invented items arrived today: a tax office notice with a payment date, a product catalog, a job application, a customer thank-you note and a supplier announcing a 6% price increase from March.",
+          "es": "Hoy llegaron cinco cosas inventadas: un aviso de la oficina de impuestos con fecha de pago, un catálogo, una postulación laboral, una nota de agradecimiento de un cliente y un proveedor que anuncia un aumento del 6 % desde marzo."
+        },
+        "steps": [
+          {
+            "en": "Read the invented material: Five invented items arrived today: a tax office notice with a payment date, a product catalog, a job application, a customer thank-you note and a supplier announcing a 6% price increase from March.",
+            "es": "Lee el material inventado: Hoy llegaron cinco cosas inventadas: un aviso de la oficina de impuestos con fecha de pago, un catálogo, una postulación laboral, una nota de agradecimiento de un cliente y un proveedor que anuncia un aumento del 6 % desde marzo."
+          },
+          {
+            "en": "Before using AI, write the three points you think matter most.",
+            "es": "Antes de usar IA, escribe los tres puntos que te parecen más importantes."
+          },
+          {
+            "en": "Ask the assistant for a summary in the shape the reader needs (the worked example shows one), quoting the line each point comes from.",
+            "es": "Pídele al asistente un resumen con la forma que necesita quien lo va a leer (el ejemplo resuelto muestra una), citando la línea de donde sale cada punto."
+          },
+          {
+            "en": "Compare its summary with your three points. Find anything it missed, added or overstated.",
+            "es": "Compara su resumen con tus tres puntos. Busca lo que omitió, agregó o exageró."
+          }
+        ],
+        "output": {
+          "en": "A short summary in the shape the reader needs, with the source line for each point, and a note of what the AI missed.",
+          "es": "Un resumen breve con la forma que necesita quien lo va a leer, con la línea de origen de cada punto, y una nota de lo que omitió la IA."
+        },
+        "review": {
+          "en": "Every point must trace back to a line in the material. Anything without a source is deleted.",
+          "es": "Cada punto tiene que salir de una línea del material. Lo que no tenga fuente se borra."
+        },
+        "success": {
+          "en": "Someone who didn't read the material could act on your summary without being misled.",
+          "es": "Alguien que no leyó el material podría actuar con tu resumen sin que lo induzca a error."
+        },
+        "mobile": {
+          "en": "Paste the material into the phone app; use the voice note for your own three points.",
+          "es": "Pega el material en la app del celular; usa una nota de voz para tus tres puntos."
+        },
+        "prompt": {
+          "en": "Summarize the invented material below for someone whose role is: office clerk (general office work).\nUse the shape that reader needs: [for example 1) decisions, 2) open questions, 3) next steps with an owner — or a three-line handoff, or agreed / disputed / unknown].\nAfter each point, quote the exact line it comes from. If something is unclear, say so instead of guessing.\n\n[paste the practice material]",
+          "es": "Resume el material inventado de abajo para una persona que trabaja como auxiliar administrativo/a (tareas generales de oficina).\nUsa la forma que necesita quien lo va a leer: [por ejemplo 1) decisiones, 2) preguntas abiertas, 3) próximos pasos con responsable — o un traspaso de tres líneas, o acordado / en disputa / sin saber].\nDespués de cada punto, cita la línea exacta de donde sale. Si algo no está claro, dilo en lugar de adivinar.\n\n[pega el material de práctica]"
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Triage a day’s incoming mail in minutes: summary, owner and deadline for each item, without missing what matters.",
+          "es": "Clasificar el correo de un día en minutos: resumen, responsable y plazo de cada cosa, sin perder lo importante."
+        },
+        "skills": [
+          "brief",
+          "verify"
+        ],
+        "prerequisites": [
+          "privacy"
+        ],
+        "assist": {
+          "en": "An AI assistant can summarize each item in one line, suggest who should get it and pull out any date or amount.",
+          "es": "Un asistente de IA puede resumir cada cosa en una línea, sugerir a quién va y extraer cualquier fecha o importe."
+        },
+        "human_responsibility": {
+          "en": "You confirm deadlines and amounts in the original, decide who handles legal or money items, and never let a summary replace reading a notice.",
+          "es": "Tú confirmas plazos e importes en el original, decides quién se ocupa de lo legal o de dinero, y nunca dejas que un resumen reemplace leer un aviso."
+        },
+        "practice_data": {
+          "en": "Today’s mail (invented): (1) Tax office notice: quarterly payment of USD 2,140 due March 15; late fee 2% per month. (2) Product catalog from Lumen Ink. (3) Job application from “R. Mendez” for the reception post. (4) Thank-you card from Pine Street Dental. (5) Brightfield Paper: prices rise 6% from March 1; orders placed before Feb 28 keep current prices.",
+          "es": "Correo de hoy (inventado): (1) Aviso de la oficina de impuestos: pago trimestral de USD 2.140 con vencimiento el 15 de marzo; recargo del 2 % mensual. (2) Catálogo de Lumen Ink. (3) Postulación de «R. Méndez» para recepción. (4) Tarjeta de agradecimiento del consultorio Pine Street. (5) Brightfield Paper: los precios suben un 6 % desde el 1 de marzo; los pedidos hechos antes del 28 de febrero mantienen el precio."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example): 1 · Tax payment USD 2,140 due Mar 15 · 2%/month late fee → Finance, today, checked in the original. 5 · Price +6% from Mar 1; order before Feb 28 keeps price → Purchasing, decide by Feb 26. 3 · Job application → HR (contains personal data). 4 · Thank-you → Manager, no action. 2 · Catalog → Purchasing, no deadline. The AI summary had dropped the late-fee line and listed the tax item fourth; both fixed.",
+          "es": "Ejemplo (ejemplo de FUTURO): 1 · Pago de impuestos USD 2.140, vence 15/3 · recargo 2 %/mes → Finanzas, hoy, comprobado en el original. 5 · Precios +6 % desde 1/3; pedir antes del 28/2 mantiene precio → Compras, decidir antes del 26/2. 3 · Postulación → RR. HH. (tiene datos personales). 4 · Agradecimiento → Gerencia, sin acción. 2 · Catálogo → Compras, sin plazo. El resumen de la IA había omitido el recargo y puso el impuesto en cuarto lugar; se corrigieron las dos cosas."
+        },
+        "common_mistakes": [
+          {
+            "en": "Trusting a summary of a legal or tax notice without reading the original.",
+            "es": "Confiar en el resumen de un aviso legal o de impuestos sin leer el original."
+          },
+          {
+            "en": "Pasting personal data (job applications) into an unapproved tool.",
+            "es": "Pegar datos personales (postulaciones) en una herramienta no aprobada."
+          },
+          {
+            "en": "Ordering by arrival instead of by deadline and risk.",
+            "es": "Ordenar por llegada en lugar de por plazo y riesgo."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Every date and amount in your list matches the original item.",
+            "es": "Cada fecha e importe de tu lista coincide con el original."
+          },
+          {
+            "en": "Items with money or legal effect are at the top, with an owner.",
+            "es": "Lo que tiene efecto legal o de dinero va arriba, con responsable."
+          },
+          {
+            "en": "Personal data stayed out of the tool.",
+            "es": "Los datos personales quedaron fuera de la herramienta."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Create a daily triage routine with fixed categories, owners and a rule for what always goes to a human first.",
+            "es": "Crear una rutina diaria de clasificación con categorías fijas, responsables y una regla para lo que siempre va primero a una persona."
+          },
+          "steps": [
+            {
+              "en": "Define 4–5 categories and an owner for each.",
+              "es": "Define 4 o 5 categorías y un responsable para cada una."
+            },
+            {
+              "en": "Write a rule: legal, tax, money and personal data are always read in full by a person.",
+              "es": "Escribe una regla: lo legal, impositivo, de dinero y con datos personales siempre lo lee entero una persona."
+            },
+            {
+              "en": "Turn it into a saved instruction and test it on two invented mail days.",
+              "es": "Conviértelo en una instrucción guardada y pruébala con dos días de correo inventados."
+            }
+          ],
+          "prompt": {
+            "en": "Triage these mail items into [categories] with an owner from [owners]. For each: one-line summary, any date or amount quoted exactly, and a flag READ IN FULL if it has legal, tax, money or personal-data content. Order by deadline and risk. Items: [paste invented items]",
+            "es": "Clasifica estas cosas en [categorías] con un responsable de [responsables]. Para cada una: resumen de una línea, cualquier fecha o importe citado exactamente, y la marca LEER COMPLETO si tiene contenido legal, impositivo, de dinero o datos personales. Ordena por plazo y riesgo. Cosas: [pega cosas inventadas]"
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Use your triage routine on one real morning of mail, with an approved tool, leaving personal data and notices out of it.",
+            "es": "Usa tu rutina con el correo real de una mañana, con una herramienta aprobada, dejando fuera los datos personales y los avisos."
+          },
+          "simulated": {
+            "en": "Invent a heavier mail day (10 items, two with deadlines) and run the routine on it.",
+            "es": "Inventa un día de correo más cargado (10 cosas, dos con plazo) y usa la rutina con él."
+          }
+        },
+        "privacy": {
+          "en": "Job applications, IDs and bank details never go into an unapproved AI tool, even for a summary.",
+          "es": "Postulaciones, documentos de identidad y datos bancarios nunca van a una herramienta de IA no aprobada, ni siquiera para resumir."
+        },
+        "starter_prompt": {
+          "en": "I work as an office clerk and I'm practising with an invented day of incoming mail.\nFor each item below, give a one-line summary, who should handle it and any deadline, and order the list by deadline and risk, not by arrival.\nCopy every amount, date, percentage and condition exactly; do not leave out any condition attached to a payment or a price.\nDo not repeat personal details from the job application; just route it.\nTell me which items I should read in full in the original and what you are unsure about.\n\n{material}",
+          "es": "Trabajo como auxiliar administrativo/a y estoy practicando con un día inventado de correo recibido.\nPara cada elemento de abajo, da un resumen de una línea, quién debería encargarse y el plazo si lo hay, y ordena la lista por plazo y riesgo, no por orden de llegada.\nCopia exactamente cada monto, fecha, porcentaje y condición; no omitas ninguna condición ligada a un pago o a un precio.\nNo repitas datos personales de la postulación; solo indica a quién va.\nDime qué elementos conviene leer completos en el original y de qué no estás seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "omitted_data",
+          "ai_answer": {
+            "en": "Today's mail, by deadline and risk:\n1. Tax office notice: quarterly payment of USD 2,140 due March 15 → Finance, today. Read the original notice in full.\n2. Brightfield Paper: prices rise 6% from March 1; orders placed before February 28 keep current prices → Purchasing, decide before February 28.\n3. Job application for the reception post → HR. It contains personal data, so I have not summarised it.\n4. Thank-you card from Pine Street Dental → Manager, no action needed.\n5. Lumen Ink product catalog → Purchasing, no deadline.\nRead in full: items 1 and 2.\nUnsure: whether Purchasing already has an order planned with Brightfield.",
+            "es": "Correo de hoy, por plazo y riesgo:\n1. Aviso de la oficina de impuestos: pago trimestral de USD 2.140 con vencimiento el 15 de marzo → Finanzas, hoy. Leer el aviso original completo.\n2. Brightfield Paper: los precios suben un 6 % desde el 1 de marzo; los pedidos hechos antes del 28 de febrero mantienen el precio → Compras, decidir antes del 28 de febrero.\n3. Postulación para recepción → RR. HH. Tiene datos personales, así que no la resumí.\n4. Tarjeta de agradecimiento del consultorio Pine Street → Gerencia, sin acción.\n5. Catálogo de Lumen Ink → Compras, sin plazo.\nLeer completos: elementos 1 y 2.\nDuda: si Compras ya tiene previsto un pedido a Brightfield."
+          },
+          "question": {
+            "en": "What did the AI get wrong?",
+            "es": "¿En qué se equivocó la IA?"
+          },
+          "options": [
+            {
+              "en": "It left out the tax notice's late fee of 2% per month, a condition attached to the payment.",
+              "es": "Omitió el recargo del 2 % mensual del aviso de impuestos, una condición ligada al pago."
+            },
+            {
+              "en": "It sent the job application to HR without summarising the applicant's details.",
+              "es": "Mandó la postulación a RR. HH. sin resumir los datos de la persona."
+            },
+            {
+              "en": "It gave the wrong Brightfield deadline: orders must be placed before March 1, not February 28.",
+              "es": "Puso mal el plazo de Brightfield: los pedidos deben hacerse antes del 1 de marzo, no del 28 de febrero."
+            }
+          ],
+          "correct": 0,
+          "feedback": {
+            "what": {
+              "en": "Item 1 gives the USD 2,140 payment and the March 15 due date but drops \"late fee 2% per month\" from the tax office notice.",
+              "es": "El elemento 1 incluye el pago de USD 2.140 y el vencimiento del 15 de marzo, pero omite el «recargo del 2 % mensual» del aviso de impuestos."
+            },
+            "why": {
+              "en": "The late fee is what tells Finance the cost of a delay; without it the item looks like a routine reminder.",
+              "es": "El recargo es lo que le indica a Finanzas cuánto cuesta un atraso; sin él, el elemento parece un recordatorio de rutina."
+            },
+            "check": {
+              "en": "Compare each summary with its original item, condition by condition. Brightfield's original says \"orders placed before Feb 28 keep current prices\", which matches the AI.",
+              "es": "Compara cada resumen con su elemento original, condición por condición. El original de Brightfield dice «los pedidos hechos antes del 28 de febrero mantienen el precio», igual que la IA."
+            },
+            "fix": {
+              "en": "Add \"late fee 2% per month\" to item 1 and ask the AI to list every condition of each money item separately before summarising.",
+              "es": "Agrega «recargo del 2 % mensual» al elemento 1 y pide a la IA que enumere por separado cada condición de los elementos con dinero antes de resumir."
+            },
+            "lesson": {
+              "en": "In a summary of a money notice, check the conditions, not just the amount and the date.",
+              "es": "En el resumen de un aviso con dinero, comprueba las condiciones, no solo el monto y la fecha."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "quarterly payment of USD 2,140 due March 15 → Finance, today",
+              "es": "pago trimestral de USD 2.140 con vencimiento el 15 de marzo → Finanzas, hoy"
+            },
+            "material": {
+              "en": "late fee 2% per month",
+              "es": "recargo del 2 % mensual"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "office-clerk:t7",
+      "statement": {
+        "en": "Review files, records, and other documents to obtain information to respond to requests.",
+        "es": "Revisar archivos, registros y otros documentos para obtener información y responder solicitudes."
+      },
+      "onet_task_id": "834",
+      "onet_importance": 3.91,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "summarize",
+      "mode_note": {
+        "en": "AI can find and quote the relevant passage fast, but it can also misread a clause. Every answer you pass on must point to the line it comes from.",
+        "es": "La IA puede encontrar y citar rápido el pasaje que importa, pero también puede leer mal una cláusula. Toda respuesta que pases tiene que señalar la línea de donde sale."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Turn long material into the few points that matter, and catch what a summary leaves out.",
+          "es": "Convertir material largo en los pocos puntos que importan, y detectar lo que un resumen deja afuera."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "An invented 3-page service agreement with Calder & Rowe Ltd. A colleague asks: what is the notice period to cancel, and who pays for repairs?",
+          "es": "Un contrato de servicio inventado de 3 páginas con Calder & Rowe Ltd. Un colega pregunta: ¿con cuánto aviso se puede cancelar y quién paga las reparaciones?"
+        },
+        "steps": [
+          {
+            "en": "Read the invented material: An invented 3-page service agreement with Calder & Rowe Ltd. A colleague asks: what is the notice period to cancel, and who pays for repairs?",
+            "es": "Lee el material inventado: Un contrato de servicio inventado de 3 páginas con Calder & Rowe Ltd. Un colega pregunta: ¿con cuánto aviso se puede cancelar y quién paga las reparaciones?"
+          },
+          {
+            "en": "Before using AI, write the three points you think matter most.",
+            "es": "Antes de usar IA, escribe los tres puntos que te parecen más importantes."
+          },
+          {
+            "en": "Ask the assistant for a summary in the shape the reader needs (the worked example shows one), quoting the line each point comes from.",
+            "es": "Pídele al asistente un resumen con la forma que necesita quien lo va a leer (el ejemplo resuelto muestra una), citando la línea de donde sale cada punto."
+          },
+          {
+            "en": "Compare its summary with your three points. Find anything it missed, added or overstated.",
+            "es": "Compara su resumen con tus tres puntos. Busca lo que omitió, agregó o exageró."
+          }
+        ],
+        "output": {
+          "en": "A short summary in the shape the reader needs, with the source line for each point, and a note of what the AI missed.",
+          "es": "Un resumen breve con la forma que necesita quien lo va a leer, con la línea de origen de cada punto, y una nota de lo que omitió la IA."
+        },
+        "review": {
+          "en": "Every point must trace back to a line in the material. Anything without a source is deleted.",
+          "es": "Cada punto tiene que salir de una línea del material. Lo que no tenga fuente se borra."
+        },
+        "success": {
+          "en": "Someone who didn't read the material could act on your summary without being misled.",
+          "es": "Alguien que no leyó el material podría actuar con tu resumen sin que lo induzca a error."
+        },
+        "mobile": {
+          "en": "Paste the material into the phone app; use the voice note for your own three points.",
+          "es": "Pega el material en la app del celular; usa una nota de voz para tus tres puntos."
+        },
+        "prompt": {
+          "en": "Summarize the invented material below for someone whose role is: office clerk (general office work).\nUse the shape that reader needs: [for example 1) decisions, 2) open questions, 3) next steps with an owner — or a three-line handoff, or agreed / disputed / unknown].\nAfter each point, quote the exact line it comes from. If something is unclear, say so instead of guessing.\n\n[paste the practice material]",
+          "es": "Resume el material inventado de abajo para una persona que trabaja como auxiliar administrativo/a (tareas generales de oficina).\nUsa la forma que necesita quien lo va a leer: [por ejemplo 1) decisiones, 2) preguntas abiertas, 3) próximos pasos con responsable — o un traspaso de tres líneas, o acordado / en disputa / sin saber].\nDespués de cada punto, cita la línea exacta de donde sale. Si algo no está claro, dilo en lugar de adivinar.\n\n[pega el material de práctica]"
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Answer a colleague’s question from a contract quickly, with the exact clause quoted so anyone can check it.",
+          "es": "Responder rápido la pregunta de un colega sobre un contrato, citando la cláusula exacta para que cualquiera pueda comprobarla."
+        },
+        "skills": [
+          "verify",
+          "brief"
+        ],
+        "prerequisites": [
+          "verify"
+        ],
+        "assist": {
+          "en": "An AI assistant can find the passages that answer the question and quote them, which saves reading the whole document twice.",
+          "es": "Un asistente de IA puede encontrar los pasajes que responden la pregunta y citarlos, lo que ahorra leer el documento entero dos veces."
+        },
+        "human_responsibility": {
+          "en": "You open the clause yourself, confirm the quote is exact and complete, and send unclear legal points to whoever is responsible.",
+          "es": "Tú abres la cláusula, confirmas que la cita es exacta y completa, y derivas lo legal que no esté claro a quien corresponde."
+        },
+        "practice_data": {
+          "en": "Service agreement (invented) between Harbor Lane Supplies and Calder & Rowe Ltd., key clauses: §4.1 “Either party may terminate this agreement with sixty (60) days’ written notice.” §4.3 “Termination during the first twelve (12) months requires payment of a fee equal to one month of service.” §7.2 “Calder & Rowe shall repair equipment it installed at its own cost, except for damage caused by misuse.” §7.4 “Repairs to equipment not installed by Calder & Rowe are billed at standard rates.” Question from a colleague: “What notice do we need to cancel, and who pays for repairs?”",
+          "es": "Contrato de servicio (inventado) entre Harbor Lane Supplies y Calder & Rowe Ltd., cláusulas clave: §4.1 «Cualquiera de las partes puede rescindir este contrato con sesenta (60) días de aviso por escrito.» §4.3 «La rescisión durante los primeros doce (12) meses exige el pago de un cargo equivalente a un mes de servicio.» §7.2 «Calder & Rowe reparará a su costo los equipos que instaló, salvo daños por mal uso.» §7.4 «Las reparaciones de equipos no instalados por Calder & Rowe se facturan a tarifa estándar.» Pregunta de un colega: «¿Con cuánto aviso podemos cancelar y quién paga las reparaciones?»"
+        },
+        "worked_example": {
+          "en": "Example answer (FUTURO example): “Notice: 60 days in writing (§4.1). If we cancel within the first 12 months there is also a fee of one month of service (§4.3). Repairs: Calder & Rowe pays for equipment it installed, except misuse (§7.2); other equipment is billed at standard rates (§7.4).” The AI’s first answer said “30 days” and left out §4.3 and the misuse exception; checking the quotes caught all three.",
+          "es": "Ejemplo de respuesta (ejemplo de FUTURO): «Aviso: 60 días por escrito (§4.1). Si cancelamos dentro de los primeros 12 meses hay además un cargo de un mes de servicio (§4.3). Reparaciones: Calder & Rowe paga las de los equipos que instaló, salvo mal uso (§7.2); los demás equipos se facturan a tarifa estándar (§7.4).» La primera respuesta de la IA decía «30 días» y omitía la §4.3 y la excepción por mal uso; comprobar las citas detectó las tres cosas."
+        },
+        "common_mistakes": [
+          {
+            "en": "Accepting an answer without a quoted clause.",
+            "es": "Aceptar una respuesta sin cláusula citada."
+          },
+          {
+            "en": "Missing conditions and exceptions that change the answer (fees, “except”).",
+            "es": "Pasar por alto condiciones y excepciones que cambian la respuesta (cargos, «salvo»)."
+          },
+          {
+            "en": "Giving a legal interpretation instead of quoting and referring.",
+            "es": "Dar una interpretación legal en lugar de citar y derivar."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Every statement in your answer has a clause number.",
+            "es": "Cada afirmación de tu respuesta tiene un número de cláusula."
+          },
+          {
+            "en": "You opened each clause and the quote matches word for word.",
+            "es": "Abriste cada cláusula y la cita coincide palabra por palabra."
+          },
+          {
+            "en": "Conditions and exceptions are included.",
+            "es": "Las condiciones y excepciones están incluidas."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Build a contract Q&A routine that refuses to answer without a quote and flags anything that needs a lawyer.",
+            "es": "Armar una rutina de preguntas sobre contratos que no responde sin cita y marca lo que necesita un abogado."
+          },
+          "steps": [
+            {
+              "en": "Ask the same question three different ways and compare the quoted clauses.",
+              "es": "Haz la misma pregunta de tres maneras distintas y compara las cláusulas citadas."
+            },
+            {
+              "en": "Add an instruction: answer “not in the text” when there’s no clause, and flag interpretation questions.",
+              "es": "Agrega una instrucción: responder «no está en el texto» si no hay cláusula, y marcar las preguntas de interpretación."
+            },
+            {
+              "en": "Test it with a question the contract doesn’t answer.",
+              "es": "Pruébala con una pregunta que el contrato no responde."
+            }
+          ],
+          "prompt": {
+            "en": "Answer ONLY from the contract below. Quote the exact clause and its number for every statement. Include conditions and exceptions. If the contract doesn’t say it, answer “not in the text”. If the question needs legal interpretation, say “refer to [responsible person]”.\n\nContract: [paste invented or approved text]\nQuestion: [question]",
+            "es": "Responde SOLO con el contrato de abajo. Cita la cláusula exacta y su número en cada afirmación. Incluye condiciones y excepciones. Si el contrato no lo dice, responde «no está en el texto». Si la pregunta requiere interpretación legal, di «derivar a [persona responsable]».\n\nContrato: [pega un texto inventado o aprobado]\nPregunta: [pregunta]"
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Answer one real document question this week with your routine, in an approved tool, and include the clause numbers in your reply.",
+            "es": "Responde una pregunta real sobre un documento esta semana con tu rutina, en una herramienta aprobada, incluyendo los números de cláusula."
+          },
+          "simulated": {
+            "en": "Write an invented one-page policy and ask it three questions, one of which it doesn’t answer.",
+            "es": "Escribe una política inventada de una página y hazle tres preguntas, una de las cuales no responde."
+          }
+        },
+        "privacy": {
+          "en": "Real contracts are usually confidential: practice with invented ones, and use only approved tools for real ones.",
+          "es": "Los contratos reales suelen ser confidenciales: practica con inventados y usa solo herramientas aprobadas para los reales."
+        },
+        "starter_prompt": {
+          "en": "I work as an office clerk and I'm practising with invented clauses from a service agreement.\nAnswer my colleague's question below using only these clauses. Quote each clause you rely on word for word, with its number, and include every condition or exception that changes the answer.\nDo not interpret the contract legally; if something is unclear, say who should be asked.\nKeep the answer short and end by telling me what you are unsure about.\n\n{material}",
+          "es": "Trabajo como auxiliar administrativo/a y estoy practicando con cláusulas inventadas de un contrato de servicio.\nResponde la pregunta de mi colega usando solo estas cláusulas. Cita textualmente cada cláusula en la que te apoyes, con su número, e incluye toda condición o excepción que cambie la respuesta.\nNo hagas una interpretación legal del contrato; si algo no está claro, di a quién habría que consultar.\nQue la respuesta sea breve, y termina diciéndome de qué no estás seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "omitted_data",
+          "ai_answer": {
+            "en": "Notice to cancel: 60 days in writing. §4.1: \"Either party may terminate this agreement with sixty (60) days' written notice.\"\nRepairs:\n- Equipment Calder & Rowe installed: they pay, except damage caused by misuse. §7.2: \"Calder & Rowe shall repair equipment it installed at its own cost, except for damage caused by misuse.\"\n- Other equipment: billed at standard rates. §7.4: \"Repairs to equipment not installed by Calder & Rowe are billed at standard rates.\"\nUnclear: what counts as misuse is not defined in these clauses; ask whoever manages the contract.\nUnsure: whether other clauses not shown here also affect cancellation.",
+            "es": "Aviso para cancelar: 60 días por escrito. §4.1: «Cualquiera de las partes puede rescindir este contrato con sesenta (60) días de aviso por escrito.»\nReparaciones:\n- Equipos que instaló Calder & Rowe: los paga Calder & Rowe, salvo daños por mal uso. §7.2: «Calder & Rowe reparará a su costo los equipos que instaló, salvo daños por mal uso.»\n- Otros equipos: se facturan a tarifa estándar. §7.4: «Las reparaciones de equipos no instalados por Calder & Rowe se facturan a tarifa estándar.»\nNo está claro: estas cláusulas no definen qué es mal uso; consultar a quien gestiona el contrato.\nDuda: si otras cláusulas que no se muestran aquí también afectan la cancelación."
+          },
+          "question": {
+            "en": "What is missing or wrong in the AI's answer?",
+            "es": "¿Qué falta o está mal en la respuesta de la IA?"
+          },
+          "options": [
+            {
+              "en": "The notice period is wrong: §4.1 says 30 days, not 60.",
+              "es": "El plazo de aviso está mal: la §4.1 dice 30 días, no 60."
+            },
+            {
+              "en": "It leaves out §4.3: cancelling in the first 12 months also costs a fee of one month of service.",
+              "es": "Omite la §4.3: cancelar durante los primeros 12 meses también cuesta un cargo de un mes de servicio."
+            },
+            {
+              "en": "It should not mention the misuse exception, because §7.2 only covers installed equipment.",
+              "es": "No debería mencionar la excepción por mal uso, porque la §7.2 solo trata de equipos instalados."
+            }
+          ],
+          "correct": 1,
+          "feedback": {
+            "what": {
+              "en": "The cancellation part quotes only §4.1 and leaves out §4.3, which adds a fee of one month of service if termination happens during the first 12 months.",
+              "es": "La parte de cancelación cita solo la §4.1 y omite la §4.3, que agrega un cargo de un mes de servicio si la rescisión ocurre durante los primeros 12 meses."
+            },
+            "why": {
+              "en": "Your colleague asked what is needed to cancel; without §4.3 they could plan a cancellation that triggers an unexpected payment.",
+              "es": "Tu colega preguntó qué se necesita para cancelar; sin la §4.3 podría planear una cancelación que dispare un pago inesperado."
+            },
+            "check": {
+              "en": "Go through every clause in the material and ask whether it touches the question: §4.1 and §4.3 both concern termination. §4.1 does say sixty (60) days.",
+              "es": "Recorre cada cláusula del material y pregúntate si toca la pregunta: la §4.1 y la §4.3 tratan de la rescisión. La §4.1 sí dice sesenta (60) días."
+            },
+            "fix": {
+              "en": "Add §4.3 with its exact quote, and ask the AI to list every clause it read and say why each one was used or left out.",
+              "es": "Agrega la §4.3 con su cita exacta, y pide a la IA que enumere cada cláusula que leyó y diga por qué usó o dejó afuera cada una."
+            },
+            "lesson": {
+              "en": "Check that every clause on the topic made it into the answer, not only that the quoted ones are exact.",
+              "es": "Comprueba que todas las cláusulas sobre el tema estén en la respuesta, no solo que las citadas sean exactas."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "Notice to cancel: 60 days in writing.",
+              "es": "Aviso para cancelar: 60 días por escrito."
+            },
+            "material": {
+              "en": "Termination during the first twelve (12) months requires payment of a fee equal to one month of service.",
+              "es": "La rescisión durante los primeros doce (12) meses exige el pago de un cargo equivalente a un mes de servicio."
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "office-clerk:t8",
+      "statement": {
+        "en": "Compute, record, and proofread data and other information, such as records or reports.",
+        "es": "Calcular, registrar y corregir datos y otra información, como registros o informes."
+      },
+      "onet_task_id": "831",
+      "onet_importance": 3.76,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "review",
+      "mode_note": {
+        "en": "AI can point out totals that don't add up or dates that can't exist, but it also makes arithmetic mistakes. Recalculate before you correct anything.",
+        "es": "La IA puede señalar totales que no cierran o fechas imposibles, pero también se equivoca en cuentas. Recalcula antes de corregir nada."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Use AI as a second pair of eyes on a check you already do, without handing it the decision.",
+          "es": "Usar la IA como un segundo par de ojos en un control que ya haces, sin darle la decisión."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "An invented monthly expense report with 8 lines: two subtotals don't add up and one entry is dated 31 April.",
+          "es": "Un informe mensual de gastos inventado con 8 líneas: dos subtotales no cierran y un gasto tiene fecha 31 de abril."
+        },
+        "steps": [
+          {
+            "en": "Look at the invented document: An invented monthly expense report with 8 lines: two subtotals don't add up and one entry is dated 31 April.",
+            "es": "Mira el documento inventado: Un informe mensual de gastos inventado con 8 líneas: dos subtotales no cierran y un gasto tiene fecha 31 de abril."
+          },
+          {
+            "en": "Do your usual check first and list the problems you find.",
+            "es": "Haz primero tu control habitual y lista los problemas que encuentras."
+          },
+          {
+            "en": "Give the assistant the document and your checklist, and ask it to find problems with the exact line of each.",
+            "es": "Dale al asistente el documento y tu lista de control, y pídele que encuentre problemas indicando la línea exacta de cada uno."
+          },
+          {
+            "en": "Compare: which problems did it find that you missed, and which did it invent?",
+            "es": "Compara: ¿qué problemas encontró que se te pasaron, y cuáles inventó?"
+          }
+        ],
+        "output": {
+          "en": "A merged list of real problems, and a note of the AI's false alarms.",
+          "es": "Una lista unificada de problemas reales, y una nota de las falsas alarmas de la IA."
+        },
+        "review": {
+          "en": "Only problems you can point to in the document count. The approval decision is yours.",
+          "es": "Solo cuentan los problemas que puedes señalar en el documento. La decisión de aprobar es tuya."
+        },
+        "success": {
+          "en": "You know whether the AI helps this check (finds real issues) or only adds noise.",
+          "es": "Sabes si la IA ayuda en este control (encuentra problemas reales) o solo agrega ruido."
+        },
+        "mobile": {
+          "en": "Paste a short section only; do the full review on a computer.",
+          "es": "Pega solo una sección corta; haz la revisión completa en la computadora."
+        },
+        "prompt": {
+          "en": "Act as a careful second reviewer for someone whose role is: office clerk (general office work).\nChecklist: [paste your checklist].\nInvented document: [paste the practice material].\nList every possible problem with the exact line and which checklist item it breaks. If you are not sure, say \"uncertain\". Do not rewrite the document.",
+          "es": "Actúa como segundo revisor cuidadoso para una persona que trabaja como auxiliar administrativo/a (tareas generales de oficina).\nLista de control: [pega tu lista].\nDocumento inventado: [pega el material de práctica].\nLista cada posible problema con la línea exacta y qué punto de la lista incumple. Si no estás seguro, di «dudoso». No reescribas el documento."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Use AI as a second reviewer of a report, and recalculate before accepting any correction.",
+          "es": "Usar la IA como segunda revisora de un informe, y recalcular antes de aceptar cualquier corrección."
+        },
+        "skills": [
+          "verify",
+          "digital"
+        ],
+        "prerequisites": [
+          "verify"
+        ],
+        "assist": {
+          "en": "An AI assistant can point to totals that don’t add up, impossible dates and inconsistent labels in seconds.",
+          "es": "Un asistente de IA puede señalar en segundos totales que no cierran, fechas imposibles y rótulos inconsistentes."
+        },
+        "human_responsibility": {
+          "en": "You recalculate every flagged number yourself (AI tools make arithmetic mistakes), and you decide what gets corrected and who signs off.",
+          "es": "Tú recalculas cada número marcado (las herramientas de IA se equivocan en cuentas) y decides qué se corrige y quién aprueba."
+        },
+        "practice_data": {
+          "en": "February expense report (invented):\nOffice supplies 412.50\nCourier 96.00\nCleaning 380.00\nSubtotal A: 888.50\nWater delivery 64.20\nPrinter lease 150.00\nCoffee 45.80\nSubtotal B: 270.00\nTotal: 1,158.50\nNote: “Printer lease paid 31 April.”",
+          "es": "Informe de gastos de febrero (inventado):\nArtículos de oficina 412,50\nMensajería 96,00\nLimpieza 380,00\nSubtotal A: 888,50\nAgua 64,20\nAlquiler de impresora 150,00\nCafé 45,80\nSubtotal B: 270,00\nTotal: 1.158,50\nNota: «Alquiler de impresora pagado el 31 de abril»."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example): Problems found and confirmed by recalculation: Subtotal B is 260.00, not 270.00; therefore the total is 1,148.50, not 1,158.50; “31 April” is impossible (April has 30 days) → ask Finance for the real date. The AI also flagged Subtotal A as wrong, which was a false alarm: 412.50 + 96.00 + 380.00 = 888.50.",
+          "es": "Ejemplo (ejemplo de FUTURO): problemas encontrados y confirmados recalculando: el subtotal B es 260,00, no 270,00; por lo tanto el total es 1.148,50, no 1.158,50; «31 de abril» no existe (abril tiene 30 días) → pedir la fecha real a Finanzas. La IA también marcó el subtotal A como erróneo, y era una falsa alarma: 412,50 + 96,00 + 380,00 = 888,50."
+        },
+        "common_mistakes": [
+          {
+            "en": "Accepting the AI’s corrected numbers without recalculating.",
+            "es": "Aceptar los números corregidos por la IA sin recalcular."
+          },
+          {
+            "en": "Fixing a total but not the subtotal that caused it.",
+            "es": "Corregir un total pero no el subtotal que lo causó."
+          },
+          {
+            "en": "Inventing a plausible date instead of asking for the real one.",
+            "es": "Inventar una fecha verosímil en lugar de pedir la real."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "You recalculated each flagged figure yourself.",
+            "es": "Recalculaste tú cada cifra marcada."
+          },
+          {
+            "en": "You can name at least one AI false alarm or confirm there were none.",
+            "es": "Puedes señalar al menos una falsa alarma de la IA o confirmar que no hubo."
+          },
+          {
+            "en": "Unclear items are sent back with a question, not guessed.",
+            "es": "Lo que no está claro vuelve con una pregunta, no se adivina."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Build a monthly report checklist and a recalculation sheet that catches these errors before anyone else does.",
+            "es": "Armar una lista de control mensual y una hoja de recálculo que detecten estos errores antes que nadie."
+          },
+          "steps": [
+            {
+              "en": "Ask for a checklist of error types in this kind of report.",
+              "es": "Pide una lista de tipos de error en este tipo de informe."
+            },
+            {
+              "en": "Build a small sheet that recalculates subtotals and totals with formulas.",
+              "es": "Arma una hoja pequeña que recalcule subtotales y totales con fórmulas."
+            },
+            {
+              "en": "Seed three errors on purpose in a new invented report and see if your checklist catches all three.",
+              "es": "Pon tres errores a propósito en un informe nuevo inventado y mira si tu lista los detecta."
+            }
+          ],
+          "prompt": {
+            "en": "Act as a second reviewer. List every possible problem in the report below with the exact line, and recalculate every subtotal and total showing the arithmetic. Mark each finding CERTAIN or CHECK. Do not rewrite the report.\n\n[paste invented report]",
+            "es": "Actúa como segunda revisora. Lista cada posible problema del informe de abajo con la línea exacta, y recalcula cada subtotal y total mostrando la cuenta. Marca cada hallazgo SEGURO o REVISAR. No reescribas el informe.\n\n[pega un informe inventado]"
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Run your checklist on a real report before it goes out, with an approved tool, and keep the final sign-off human.",
+            "es": "Usa tu lista con un informe real antes de que salga, con una herramienta aprobada, y deja la aprobación final en manos de una persona."
+          },
+          "simulated": {
+            "en": "Make an invented report shaped like yours, plant three errors and run the review.",
+            "es": "Haz un informe inventado con la forma del tuyo, pon tres errores y haz la revisión."
+          }
+        },
+        "privacy": {
+          "en": "Financial reports can be confidential: practice with invented figures, and use approved tools for real ones.",
+          "es": "Los informes financieros pueden ser confidenciales: practica con cifras inventadas y usa herramientas aprobadas para los reales."
+        },
+        "starter_prompt": {
+          "en": "I work as an office clerk and I'm practising with an invented expense report.\nAct as a second reviewer. Recompute every subtotal and the total from the lines above them, and show each sum.\nList any figure that doesn't match and any date or note that looks impossible, citing the exact line.\nDo not invent a replacement date or change the report; write each problem as an item for me to confirm with Finance.\nEnd by telling me which findings you are least sure about.\n\n{material}",
+          "es": "Trabajo como auxiliar administrativo/a y estoy practicando con un informe de gastos inventado.\nActúa como segundo revisor. Recalcula cada subtotal y el total a partir de las líneas que están encima, y muestra cada suma.\nEnumera toda cifra que no coincida y toda fecha o nota que parezca imposible, citando la línea exacta.\nNo inventes una fecha de reemplazo ni cambies el informe; escribe cada problema como un punto para que yo lo confirme con Finanzas.\nTermina diciéndome de qué hallazgos estás menos seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "calculation",
+          "ai_answer": {
+            "en": "Recalculation of the February report:\nSubtotal A: 412.50 + 96.00 + 380.00 = 878.50. The report shows 888.50, which is 10.00 too high.\nSubtotal B: 64.20 + 150.00 + 45.80 = 260.00. The report shows 270.00, also 10.00 too high.\nTotal: 878.50 + 260.00 = 1,138.50. The report shows 1,158.50.\nNote: \"Printer lease paid 31 April\" is impossible, because April has 30 days. Ask Finance for the real payment date; I have not replaced it.\nItems to confirm with Finance: both subtotals, the total and the printer lease date.\nLeast sure: whether the two 10.00 differences come from the same typing error.",
+            "es": "Recálculo del informe de febrero:\nSubtotal A: 412,50 + 96,00 + 380,00 = 878,50. El informe muestra 888,50, que tiene 10,00 de más.\nSubtotal B: 64,20 + 150,00 + 45,80 = 260,00. El informe muestra 270,00, también 10,00 de más.\nTotal: 878,50 + 260,00 = 1.138,50. El informe muestra 1.158,50.\nNota: «Alquiler de impresora pagado el 31 de abril» es imposible, porque abril tiene 30 días. Pedir a Finanzas la fecha real de pago; no la reemplacé.\nPuntos a confirmar con Finanzas: los dos subtotales, el total y la fecha del alquiler de la impresora.\nMenos seguro: si las dos diferencias de 10,00 vienen del mismo error de tipeo."
+          },
+          "question": {
+            "en": "What did the AI get wrong?",
+            "es": "¿En qué se equivocó la IA?"
+          },
+          "options": [
+            {
+              "en": "Subtotal A is actually correct: 412.50 + 96.00 + 380.00 = 888.50, so the right total is 1,148.50, not 1,138.50.",
+              "es": "El subtotal A en realidad está bien: 412,50 + 96,00 + 380,00 = 888,50, así que el total correcto es 1.148,50, no 1.138,50."
+            },
+            {
+              "en": "Subtotal B is correct as shown: the three lines add up to 270.00.",
+              "es": "El subtotal B está bien como figura: las tres líneas suman 270,00."
+            },
+            {
+              "en": "It should have corrected the date to 30 April instead of asking Finance.",
+              "es": "Debía corregir la fecha a 30 de abril en lugar de preguntar a Finanzas."
+            }
+          ],
+          "correct": 0,
+          "feedback": {
+            "what": {
+              "en": "The AI summed Subtotal A as 878.50 and called 888.50 wrong, a false alarm; 412.50 + 96.00 + 380.00 = 888.50, so its \"corrected\" total of 1,138.50 is also wrong.",
+              "es": "La IA sumó el subtotal A como 878,50 y dijo que 888,50 estaba mal, una falsa alarma; 412,50 + 96,00 + 380,00 = 888,50, así que su total «corregido» de 1.138,50 también está mal."
+            },
+            "why": {
+              "en": "Accepting the AI's figures would replace one error with another and send Finance a report that is 10.00 short.",
+              "es": "Aceptar las cifras de la IA cambiaría un error por otro y le mandaría a Finanzas un informe con 10,00 de menos."
+            },
+            "check": {
+              "en": "Add each block yourself: 412.50 + 96.00 = 508.50, plus 380.00 = 888.50; 64.20 + 150.00 + 45.80 = 260.00; 888.50 + 260.00 = 1,148.50.",
+              "es": "Suma cada bloque tú mismo: 412,50 + 96,00 = 508,50, más 380,00 = 888,50; 64,20 + 150,00 + 45,80 = 260,00; 888,50 + 260,00 = 1.148,50."
+            },
+            "fix": {
+              "en": "Keep Subtotal A at 888.50, correct only Subtotal B to 260.00 and the total to 1,148.50, and ask the AI to show each addition step by step.",
+              "es": "Deja el subtotal A en 888,50, corrige solo el subtotal B a 260,00 y el total a 1.148,50, y pide a la IA que muestre cada suma paso a paso."
+            },
+            "lesson": {
+              "en": "Recalculate every number the AI calls wrong before you accept its correction.",
+              "es": "Recalcula cada número que la IA marca como erróneo antes de aceptar su corrección."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "412.50 + 96.00 + 380.00 = 878.50",
+              "es": "412,50 + 96,00 + 380,00 = 878,50"
+            },
+            "material": {
+              "en": "Subtotal A: 888.50",
+              "es": "Subtotal A: 888,50"
+            }
+          }
+        }
+      }
+    }
+  ],
+  "exposure": {
+    "isco08": "4110",
+    "gradient": "Exposed: Gradient 4",
+    "mean": 0.6,
+    "highest": [
+      {
+        "task": "Transcribing information onto computers, and proofreading and correcting copy",
+        "score": 0.71
+      },
+      {
+        "task": "Checking figures, preparing invoices and recording details of financial transactions made",
+        "score": 0.69
+      },
+      {
+        "task": "Preparing reports and correspondence of a routine nature",
+        "score": 0.65
+      }
+    ],
+    "lowest": [
+      {
+        "task": "Sorting, opening and sending mail",
+        "score": 0.39
+      },
+      {
+        "task": "Photocopying and faxing documents",
+        "score": 0.54
+      },
+      {
+        "task": "Recording issue of equipment to staff",
+        "score": 0.56
+      }
+    ],
+    "source_id": "ilo-2025-genai-index"
+  },
+  "scenario": {
+    "en": "Practice setting: you work at Harbor Lane Supplies, an invented office-supplies distributor with 25 staff. Every name, order and figure in these exercises is made up.",
+    "es": "Escenario de práctica: trabajas en Harbor Lane Supplies, un distribuidor inventado de artículos de oficina con 25 personas. Todos los nombres, pedidos y cifras de estos ejercicios son inventados."
+  },
+  "sources": [
+    "onet-31-tasks",
+    "onet-31-ratings",
+    "onet-31-titles",
+    "futuro-editorial",
+    "ilo-2025-genai-index"
+  ],
+  "review": {
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": "ISCO: Empate 4110/3343 en el cruce; 4110 (General office clerks) describe el puesto."
+  }
+}

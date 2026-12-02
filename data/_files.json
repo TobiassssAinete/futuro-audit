@@ -1,0 +1,187 @@
+[
+  {
+    "path": "data/instrument.json",
+    "title": "Cuestionario completo (instrumento air-3)",
+    "description": "Todas las preguntas, opciones, escalas, textos de ayuda y reglas de omisión adaptativa, en español e inglés. Las preguntas de tareas se generan por ocupación (ver exercises/)."
+  },
+  {
+    "path": "data/profiles.json",
+    "title": "Perfiles: definición, matriz de ponderación y reglas",
+    "description": "Los ocho perfiles con sus textos, qué respuesta de cada situación suma a qué perfil (1 punto cada una) y las reglas del motor."
+  },
+  {
+    "path": "data/possibilities.json",
+    "title": "Explorador de posibilidades: 15 capacidades y sus herramientas",
+    "description": "Catálogo versionado con explicación, demostración, caso, herramientas (plan gratis, plan pago, requisitos, página oficial consultada, verificado sí/no), límites, privacidad, primera actividad y perfiles asociados."
+  },
+  {
+    "path": "data/samples/analista.es.json",
+    "title": "Persona de ejemplo «analista» (es): respuestas y resultados",
+    "description": "Una contadora que ya usa IA todos los días. Respuestas inventadas (con la pregunta y la opción elegida), informe gratis calculado (public) y programa completo calculado (premium)."
+  },
+  {
+    "path": "data/samples/analista.en.json",
+    "title": "Persona de ejemplo «analista» (en): respuestas y resultados",
+    "description": "An accountant who already uses AI every day. Respuestas inventadas (con la pregunta y la opción elegida), informe gratis calculado (public) y programa completo calculado (premium)."
+  },
+  {
+    "path": "data/samples/conector.es.json",
+    "title": "Persona de ejemplo «conector» (es): respuestas y resultados",
+    "description": "Una enfermera que nunca usó IA, desde el celular. Respuestas inventadas (con la pregunta y la opción elegida), informe gratis calculado (public) y programa completo calculado (premium)."
+  },
+  {
+    "path": "data/samples/conector.en.json",
+    "title": "Persona de ejemplo «conector» (en): respuestas y resultados",
+    "description": "A nurse who has never used AI, on her phone. Respuestas inventadas (con la pregunta y la opción elegida), informe gratis calculado (public) y programa completo calculado (premium)."
+  },
+  {
+    "path": "data/samples/mezcla.es.json",
+    "title": "Persona de ejemplo «mezcla» (es): respuestas y resultados",
+    "description": "Alguien entre trabajos que quiere cambiar de rol (dos perfiles, empatados). Respuestas inventadas (con la pregunta y la opción elegida), informe gratis calculado (public) y programa completo calculado (premium)."
+  },
+  {
+    "path": "data/samples/mezcla.en.json",
+    "title": "Persona de ejemplo «mezcla» (en): respuestas y resultados",
+    "description": "Someone between jobs who wants to change role (two profiles, level). Respuestas inventadas (con la pregunta y la opción elegida), informe gratis calculado (public) y programa completo calculado (premium)."
+  },
+  {
+    "path": "data/samples/general.es.json",
+    "title": "Persona de ejemplo «general» (es): respuestas y resultados",
+    "description": "Alguien cuyo trabajo todavía no está en el catálogo (resultado general). Respuestas inventadas (con la pregunta y la opción elegida), informe gratis calculado (public) y programa completo calculado (premium)."
+  },
+  {
+    "path": "data/samples/general.en.json",
+    "title": "Persona de ejemplo «general» (en): respuestas y resultados",
+    "description": "Someone whose job is not in the catalogue yet (general result). Respuestas inventadas (con la pregunta y la opción elegida), informe gratis calculado (public) y programa completo calculado (premium)."
+  },
+  {
+    "path": "data/exercises/accountant.json",
+    "title": "Banco de ejercicios: Contador/a o auditor/a",
+    "description": "Ficha de la ocupación (estado: draft), sus 8 tareas de O*NET y 8 ejercicios completos: material inventado, instrucción, ejemplo resuelto, criterios, y «Encuentra el error de la IA» con las tres opciones, la correcta (campo correct, índice 0–2), la explicación y la evidencia."
+  },
+  {
+    "path": "data/exercises/administrative-assistant.json",
+    "title": "Banco de ejercicios: Asistente administrativo/a (secretario/a)",
+    "description": "Ficha de la ocupación (estado: draft), sus 8 tareas de O*NET y 5 ejercicios completos: material inventado, instrucción, ejemplo resuelto, criterios, y «Encuentra el error de la IA» con las tres opciones, la correcta (campo correct, índice 0–2), la explicación y la evidencia."
+  },
+  {
+    "path": "data/exercises/bookkeeping-clerk.json",
+    "title": "Banco de ejercicios: Auxiliar contable",
+    "description": "Ficha de la ocupación (estado: draft), sus 8 tareas de O*NET y 7 ejercicios completos: material inventado, instrucción, ejemplo resuelto, criterios, y «Encuentra el error de la IA» con las tres opciones, la correcta (campo correct, índice 0–2), la explicación y la evidencia."
+  },
+  {
+    "path": "data/exercises/claims-adjuster.json",
+    "title": "Banco de ejercicios: Liquidador/a o tramitador/a de siniestros de seguros",
+    "description": "Ficha de la ocupación (estado: draft), sus 8 tareas de O*NET y 6 ejercicios completos: material inventado, instrucción, ejemplo resuelto, criterios, y «Encuentra el error de la IA» con las tres opciones, la correcta (campo correct, índice 0–2), la explicación y la evidencia."
+  },
+  {
+    "path": "data/exercises/customer-service-rep.json",
+    "title": "Banco de ejercicios: Representante de atención al cliente",
+    "description": "Ficha de la ocupación (estado: draft), sus 7 tareas de O*NET y 6 ejercicios completos: material inventado, instrucción, ejemplo resuelto, criterios, y «Encuentra el error de la IA» con las tres opciones, la correcta (campo correct, índice 0–2), la explicación y la evidencia."
+  },
+  {
+    "path": "data/exercises/executive-assistant.json",
+    "title": "Banco de ejercicios: Asistente ejecutivo/a (asistente de dirección)",
+    "description": "Ficha de la ocupación (estado: draft), sus 8 tareas de O*NET y 6 ejercicios completos: material inventado, instrucción, ejemplo resuelto, criterios, y «Encuentra el error de la IA» con las tres opciones, la correcta (campo correct, índice 0–2), la explicación y la evidencia."
+  },
+  {
+    "path": "data/exercises/graphic-designer.json",
+    "title": "Banco de ejercicios: Diseñador/a gráfico/a",
+    "description": "Ficha de la ocupación (estado: draft), sus 8 tareas de O*NET y 7 ejercicios completos: material inventado, instrucción, ejemplo resuelto, criterios, y «Encuentra el error de la IA» con las tres opciones, la correcta (campo correct, índice 0–2), la explicación y la evidencia."
+  },
+  {
+    "path": "data/exercises/hr-specialist.json",
+    "title": "Banco de ejercicios: Especialista en recursos humanos",
+    "description": "Ficha de la ocupación (estado: draft), sus 8 tareas de O*NET y 7 ejercicios completos: material inventado, instrucción, ejemplo resuelto, criterios, y «Encuentra el error de la IA» con las tres opciones, la correcta (campo correct, índice 0–2), la explicación y la evidencia."
+  },
+  {
+    "path": "data/exercises/it-support.json",
+    "title": "Banco de ejercicios: Técnico/a de soporte informático (mesa de ayuda)",
+    "description": "Ficha de la ocupación (estado: draft), sus 8 tareas de O*NET y 6 ejercicios completos: material inventado, instrucción, ejemplo resuelto, criterios, y «Encuentra el error de la IA» con las tres opciones, la correcta (campo correct, índice 0–2), la explicación y la evidencia."
+  },
+  {
+    "path": "data/exercises/logistician.json",
+    "title": "Banco de ejercicios: Especialista en logística (analista o coordinador/a)",
+    "description": "Ficha de la ocupación (estado: draft), sus 8 tareas de O*NET y 7 ejercicios completos: material inventado, instrucción, ejemplo resuelto, criterios, y «Encuentra el error de la IA» con las tres opciones, la correcta (campo correct, índice 0–2), la explicación y la evidencia."
+  },
+  {
+    "path": "data/exercises/maintenance-worker.json",
+    "title": "Banco de ejercicios: Técnico/a de mantenimiento general",
+    "description": "Ficha de la ocupación (estado: draft), sus 8 tareas de O*NET y 3 ejercicios completos: material inventado, instrucción, ejemplo resuelto, criterios, y «Encuentra el error de la IA» con las tres opciones, la correcta (campo correct, índice 0–2), la explicación y la evidencia."
+  },
+  {
+    "path": "data/exercises/marketing-specialist.json",
+    "title": "Banco de ejercicios: Especialista en marketing (investigación de mercado)",
+    "description": "Ficha de la ocupación (estado: draft), sus 8 tareas de O*NET y 8 ejercicios completos: material inventado, instrucción, ejemplo resuelto, criterios, y «Encuentra el error de la IA» con las tres opciones, la correcta (campo correct, índice 0–2), la explicación y la evidencia."
+  },
+  {
+    "path": "data/exercises/medical-secretary.json",
+    "title": "Banco de ejercicios: Secretario/a médico/a (recepción y administración de consultorio)",
+    "description": "Ficha de la ocupación (estado: draft), sus 8 tareas de O*NET y 5 ejercicios completos: material inventado, instrucción, ejemplo resuelto, criterios, y «Encuentra el error de la IA» con las tres opciones, la correcta (campo correct, índice 0–2), la explicación y la evidencia."
+  },
+  {
+    "path": "data/exercises/office-clerk.json",
+    "title": "Banco de ejercicios: Auxiliar administrativo/a (tareas generales de oficina)",
+    "description": "Ficha de la ocupación (estado: draft), sus 8 tareas de O*NET y 6 ejercicios completos: material inventado, instrucción, ejemplo resuelto, criterios, y «Encuentra el error de la IA» con las tres opciones, la correcta (campo correct, índice 0–2), la explicación y la evidencia."
+  },
+  {
+    "path": "data/exercises/office-supervisor.json",
+    "title": "Banco de ejercicios: Supervisor/a de oficina (equipo administrativo)",
+    "description": "Ficha de la ocupación (estado: draft), sus 8 tareas de O*NET y 6 ejercicios completos: material inventado, instrucción, ejemplo resuelto, criterios, y «Encuentra el error de la IA» con las tres opciones, la correcta (campo correct, índice 0–2), la explicación y la evidencia."
+  },
+  {
+    "path": "data/exercises/operations-manager.json",
+    "title": "Banco de ejercicios: Gerente general y de operaciones",
+    "description": "Ficha de la ocupación (estado: draft), sus 8 tareas de O*NET y 6 ejercicios completos: material inventado, instrucción, ejemplo resuelto, criterios, y «Encuentra el error de la IA» con las tres opciones, la correcta (campo correct, índice 0–2), la explicación y la evidencia."
+  },
+  {
+    "path": "data/exercises/paralegal.json",
+    "title": "Banco de ejercicios: Asistente jurídico/a (paralegal)",
+    "description": "Ficha de la ocupación (estado: draft), sus 6 tareas de O*NET y 5 ejercicios completos: material inventado, instrucción, ejemplo resuelto, criterios, y «Encuentra el error de la IA» con las tres opciones, la correcta (campo correct, índice 0–2), la explicación y la evidencia."
+  },
+  {
+    "path": "data/exercises/project-manager.json",
+    "title": "Banco de ejercicios: Gestor/a de proyectos",
+    "description": "Ficha de la ocupación (estado: draft), sus 8 tareas de O*NET y 6 ejercicios completos: material inventado, instrucción, ejemplo resuelto, criterios, y «Encuentra el error de la IA» con las tres opciones, la correcta (campo correct, índice 0–2), la explicación y la evidencia."
+  },
+  {
+    "path": "data/exercises/purchasing-agent.json",
+    "title": "Banco de ejercicios: Comprador/a (agente de compras)",
+    "description": "Ficha de la ocupación (estado: draft), sus 8 tareas de O*NET y 7 ejercicios completos: material inventado, instrucción, ejemplo resuelto, criterios, y «Encuentra el error de la IA» con las tres opciones, la correcta (campo correct, índice 0–2), la explicación y la evidencia."
+  },
+  {
+    "path": "data/exercises/real-estate-agent.json",
+    "title": "Banco de ejercicios: Agente inmobiliario/a",
+    "description": "Ficha de la ocupación (estado: draft), sus 8 tareas de O*NET y 6 ejercicios completos: material inventado, instrucción, ejemplo resuelto, criterios, y «Encuentra el error de la IA» con las tres opciones, la correcta (campo correct, índice 0–2), la explicación y la evidencia."
+  },
+  {
+    "path": "data/exercises/registered-nurse.json",
+    "title": "Banco de ejercicios: Enfermero/a profesional",
+    "description": "Ficha de la ocupación (estado: draft), sus 8 tareas de O*NET y 4 ejercicios completos: material inventado, instrucción, ejemplo resuelto, criterios, y «Encuentra el error de la IA» con las tres opciones, la correcta (campo correct, índice 0–2), la explicación y la evidencia."
+  },
+  {
+    "path": "data/exercises/sales-rep.json",
+    "title": "Banco de ejercicios: Representante de ventas (mayorista e industria)",
+    "description": "Ficha de la ocupación (estado: draft), sus 8 tareas de O*NET y 6 ejercicios completos: material inventado, instrucción, ejemplo resuelto, criterios, y «Encuentra el error de la IA» con las tres opciones, la correcta (campo correct, índice 0–2), la explicación y la evidencia."
+  },
+  {
+    "path": "data/exercises/secondary-teacher.json",
+    "title": "Banco de ejercicios: Profesor/a de educación secundaria",
+    "description": "Ficha de la ocupación (estado: draft), sus 8 tareas de O*NET y 4 ejercicios completos: material inventado, instrucción, ejemplo resuelto, criterios, y «Encuentra el error de la IA» con las tres opciones, la correcta (campo correct, índice 0–2), la explicación y la evidencia."
+  },
+  {
+    "path": "data/exercises/training-specialist.json",
+    "title": "Banco de ejercicios: Especialista en capacitación y desarrollo",
+    "description": "Ficha de la ocupación (estado: draft), sus 8 tareas de O*NET y 7 ejercicios completos: material inventado, instrucción, ejemplo resuelto, criterios, y «Encuentra el error de la IA» con las tres opciones, la correcta (campo correct, índice 0–2), la explicación y la evidencia."
+  },
+  {
+    "path": "data/foundations.json",
+    "title": "Fundamentos generales",
+    "description": "Ejercicios de base que no dependen de la ocupación (privacidad, verificación, instrucciones, rutina, primera sesión)."
+  },
+  {
+    "path": "data/sources.json",
+    "title": "Fuentes del catálogo",
+    "description": "Fuentes de datos con editor, versión, licencia y fecha de consulta."
+  }
+]

@@ -1,0 +1,1956 @@
+{
+  "id": "accountant",
+  "status": "draft",
+  "family": "office",
+  "onet_soc": "13-2011.00",
+  "isco08": "2411",
+  "title": {
+    "en": "Accountant or auditor",
+    "es": "Contador/a o auditor/a"
+  },
+  "synonyms": {
+    "en": [
+      "Staff Accountant",
+      "Senior Accountant",
+      "Tax Accountant",
+      "External Auditor",
+      "Chartered Accountant",
+      "Accountants and Auditors",
+      "Accountant",
+      "Accounting Officer",
+      "Audit Partner",
+      "Auditor",
+      "Cost Accountant",
+      "CPA (Certified Public Accountant)",
+      "Financial Auditor",
+      "Financial Reporting Accountant",
+      "General Accountant",
+      "Internal Auditor",
+      "Account Auditor",
+      "Accounting Auditor",
+      "Accounting Consultant",
+      "Accounting Methods Analyst",
+      "Accounting Systems Analyst",
+      "Auditor in Charge",
+      "Bank Accountant",
+      "Budget Accountant",
+      "Bursar",
+      "City Auditor",
+      "Compliance Analyst",
+      "Compliance Auditor",
+      "Corporate Accountant",
+      "County Auditor"
+    ],
+    "es": [
+      "contador",
+      "contadora",
+      "contador público",
+      "contadora pública",
+      "contable",
+      "auditor",
+      "auditora",
+      "auditor interno",
+      "auditora interna",
+      "auditor externo",
+      "contador de costos",
+      "analista contable",
+      "jefe de contabilidad",
+      "jefa de contabilidad",
+      "revisor fiscal"
+    ]
+  },
+  "summary": {
+    "en": "Prepares and checks financial records, statements and tax returns, and examines how organizations handle their money and controls.",
+    "es": "Prepara y controla registros financieros, estados contables y declaraciones de impuestos, y examina cómo las organizaciones manejan su dinero y sus controles."
+  },
+  "tasks": [
+    {
+      "id": "accountant:t1",
+      "statement": {
+        "en": "Prepare, examine, or analyze accounting records, financial statements, or other financial reports to assess accuracy, completeness, and conformance to reporting and procedural standards.",
+        "es": "Preparar, examinar o analizar registros contables, estados financieros u otros informes financieros para evaluar su exactitud, su integridad y su conformidad con las normas de presentación y de procedimiento."
+      },
+      "onet_task_id": "21514",
+      "onet_importance": 4.6,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "review",
+      "mode_note": {
+        "en": "AI can help you scan a statement for totals that don't add up or items in the wrong place, but it can misread a figure or a standard. Every finding is traced to the ledger and the applicable standard, and the conclusion is yours.",
+        "es": "La IA puede ayudarte a recorrer un estado contable buscando totales que no cierran o partidas mal ubicadas, pero puede leer mal una cifra o una norma. Cada hallazgo se rastrea hasta el mayor y la norma aplicable, y la conclusión es tuya."
+      },
+      "high_impact": true,
+      "exercise": {
+        "goal": {
+          "en": "Use AI as a second pair of eyes on a check you already do, without handing it the decision.",
+          "es": "Usar la IA como un segundo par de ojos en un control que ya haces, sin darle la decisión."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "An invented quarterly income statement for Lindqvist Joinery: revenue 412,000, cost of sales 251,000 and gross profit shown as 171,000. Rent appears both under cost of sales and under expenses, and a 9,800 grant is booked as sales revenue.",
+          "es": "Un estado de resultados trimestral inventado de Lindqvist Joinery: ventas 412.000, costo de ventas 251.000 y ganancia bruta informada de 171.000. El alquiler aparece tanto en el costo de ventas como en los gastos, y un subsidio de 9.800 está registrado como venta."
+        },
+        "steps": [
+          {
+            "en": "Look at the invented document: An invented quarterly income statement for Lindqvist Joinery: revenue 412,000, cost of sales 251,000 and gross profit shown as 171,000. Rent appears both under cost of sales and under expenses, and a 9,800 grant is booked as sales revenue.",
+            "es": "Mira el documento inventado: Un estado de resultados trimestral inventado de Lindqvist Joinery: ventas 412.000, costo de ventas 251.000 y ganancia bruta informada de 171.000. El alquiler aparece tanto en el costo de ventas como en los gastos, y un subsidio de 9.800 está registrado como venta."
+          },
+          {
+            "en": "Do your usual check first and list the problems you find.",
+            "es": "Haz primero tu control habitual y lista los problemas que encuentras."
+          },
+          {
+            "en": "Give the assistant the document and your checklist, and ask it to find problems with the exact line of each.",
+            "es": "Dale al asistente el documento y tu lista de control, y pídele que encuentre problemas indicando la línea exacta de cada uno."
+          },
+          {
+            "en": "Compare: which problems did it find that you missed, and which did it invent?",
+            "es": "Compara: ¿qué problemas encontró que se te pasaron, y cuáles inventó?"
+          }
+        ],
+        "output": {
+          "en": "A merged list of real problems, and a note of the AI's false alarms.",
+          "es": "Una lista unificada de problemas reales, y una nota de las falsas alarmas de la IA."
+        },
+        "review": {
+          "en": "Only problems you can point to in the document count. The approval decision is yours.",
+          "es": "Solo cuentan los problemas que puedes señalar en el documento. La decisión de aprobar es tuya."
+        },
+        "success": {
+          "en": "You know whether the AI helps this check (finds real issues) or only adds noise.",
+          "es": "Sabes si la IA ayuda en este control (encuentra problemas reales) o solo agrega ruido."
+        },
+        "mobile": {
+          "en": "Paste a short section only; do the full review on a computer.",
+          "es": "Pega solo una sección corta; haz la revisión completa en la computadora."
+        },
+        "prompt": {
+          "en": "Act as a careful second reviewer for someone whose role is: accountant or auditor.\nChecklist: [paste your checklist].\nInvented document: [paste the practice material].\nList every possible problem with the exact line and which checklist item it breaks. If you are not sure, say \"uncertain\". Do not rewrite the document.",
+          "es": "Actúa como segundo revisor cuidadoso para una persona que trabaja como contador/a o auditor/a.\nLista de control: [pega tu lista].\nDocumento inventado: [pega el material de práctica].\nLista cada posible problema con la línea exacta y qué punto de la lista incumple. Si no estás seguro, di «dudoso». No reescribas el documento."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Use AI as a second reviewer of a financial statement, and trace every finding to the figures and to a written rule before it counts.",
+          "es": "Usar la IA como segunda revisora de un estado contable, y rastrear cada hallazgo hasta las cifras y una regla escrita antes de que cuente."
+        },
+        "skills": [
+          "verify",
+          "digital"
+        ],
+        "prerequisites": [
+          "verify",
+          "policy"
+        ],
+        "assist": {
+          "en": "An AI assistant can recompute subtotals, spot items that appear twice and list lines that may be in the wrong place, citing the line each finding comes from.",
+          "es": "Un asistente de IA puede recalcular subtotales, detectar partidas que aparecen dos veces y listar líneas que pueden estar mal ubicadas, citando la línea de donde sale cada hallazgo."
+        },
+        "human_responsibility": {
+          "en": "You recalculate every figure, trace each item to the ledger, and decide classifications yourself. This practice uses an invented checklist; real conclusions follow the applicable professional standards and authorized sources, and are signed by a qualified professional.",
+          "es": "Tú recalculas cada cifra, rastreas cada partida hasta el mayor y decides tú las clasificaciones. Esta práctica usa una lista inventada; las conclusiones reales siguen las normas profesionales aplicables y fuentes autorizadas, y las firma un profesional habilitado."
+        },
+        "practice_data": {
+          "en": "Lindqvist Joinery, income statement, Q3 (invented):\nRevenue (sales) 412,000\nCost of sales 251,000 (includes workshop rent 18,000)\nGross profit 171,000\nExpenses: Rent 18,000 · Admin wages 42,000 · Utilities 6,500 · Insurance 3,200 · Depreciation 7,800 · Total expenses 77,500\nOperating profit 93,500\nLedger notes: one lease only, rent paid for the quarter 18,000. Revenue includes a 9,800 grant from the invented Ridgeline Skills Fund.\nInvented Ashcombe & Tull checklist (for this exercise only): each cost appears once; grants are shown as “Other income”, not as sales; every subtotal must recompute.",
+          "es": "Lindqvist Joinery, estado de resultados, 3.er trimestre (inventado):\nVentas 412.000\nCosto de ventas 251.000 (incluye alquiler del taller 18.000)\nGanancia bruta 171.000\nGastos: Alquiler 18.000 · Sueldos administrativos 42.000 · Servicios 6.500 · Seguros 3.200 · Amortizaciones 7.800 · Total gastos 77.500\nGanancia operativa 93.500\nNotas del mayor: un solo contrato de alquiler, alquiler pagado en el trimestre 18.000. Las ventas incluyen un subsidio de 9.800 del programa inventado Ridgeline Skills Fund.\nLista inventada de Ashcombe & Tull (solo para este ejercicio): cada costo aparece una sola vez; los subsidios van como «Otros ingresos», no como ventas; cada subtotal tiene que poder recalcularse."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example, invented checklist): 1) Arithmetic: 412,000 − 251,000 = 161,000, not 171,000. 2) Rent 18,000 appears in cost of sales and in expenses, but there is one lease → costs are overstated by 18,000. Which line keeps it is a classification decision. 3) The 9,800 grant moves from sales to Other income (sales 402,200). Total profit: 412,000 − (251,000 + 77,500 − 18,000) = 101,500, not 93,500.\nThe AI accepted the 171,000 gross profit as shown and suggested removing rent from both lines; recomputing the subtotal and reading the ledger note caught both.",
+          "es": "Ejemplo (ejemplo de FUTURO, lista inventada): 1) Cuenta: 412.000 − 251.000 = 161.000, no 171.000. 2) El alquiler de 18.000 aparece en el costo de ventas y en los gastos, pero hay un solo contrato → los costos están inflados en 18.000. En qué línea queda es una decisión de clasificación. 3) El subsidio de 9.800 pasa de ventas a Otros ingresos (ventas 402.200). Ganancia total: 412.000 − (251.000 + 77.500 − 18.000) = 101.500, no 93.500.\nLa IA aceptó la ganancia bruta de 171.000 tal como figuraba y sugirió quitar el alquiler de las dos líneas; recalcular el subtotal y leer la nota del mayor detectó las dos cosas."
+        },
+        "common_mistakes": [
+          {
+            "en": "Checking classifications but not recomputing the subtotals.",
+            "es": "Revisar las clasificaciones pero no recalcular los subtotales."
+          },
+          {
+            "en": "Accepting an AI statement about what a standard requires without reading the standard.",
+            "es": "Aceptar lo que la IA dice que exige una norma sin leer la norma."
+          },
+          {
+            "en": "Fixing a double-counted item by removing it from both places.",
+            "es": "Corregir una partida contada dos veces quitándola de los dos lugares."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Every subtotal and total was recomputed by you.",
+            "es": "Recalculaste tú cada subtotal y total."
+          },
+          {
+            "en": "Each finding cites the statement line, the ledger note and the checklist rule.",
+            "es": "Cada hallazgo cita la línea del estado, la nota del mayor y la regla de la lista."
+          },
+          {
+            "en": "Classification questions are marked as decisions for a qualified reviewer, not settled by the AI.",
+            "es": "Las preguntas de clasificación quedan marcadas como decisiones de un revisor habilitado, no resueltas por la IA."
+          },
+          {
+            "en": "You can name one AI error and how you caught it.",
+            "es": "Puedes señalar un error de la IA y cómo lo detectaste."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Build a statement review checklist with automatic cross-checks, and test it on a statement with planted errors.",
+            "es": "Armar una lista de revisión de estados contables con controles cruzados automáticos, y probarla con un estado con errores sembrados."
+          },
+          "steps": [
+            {
+              "en": "Ask for spreadsheet checks: every subtotal recomputes, no account name appears twice, totals match the control totals you computed by hand.",
+              "es": "Pide controles en la hoja de cálculo: cada subtotal se recalcula, ningún nombre de cuenta aparece dos veces, los totales coinciden con los totales de control que calculaste a mano."
+            },
+            {
+              "en": "Invent a second statement with four planted errors (arithmetic, double count, misclassification, sign error).",
+              "es": "Inventa un segundo estado con cuatro errores sembrados (cuenta, doble registro, mala clasificación, signo cambiado)."
+            },
+            {
+              "en": "Run both your checklist and the AI review, and record which errors each one found.",
+              "es": "Aplica tu lista y la revisión de la IA, y registra qué errores encontró cada una."
+            }
+          ],
+          "prompt": {
+            "en": "Act as a second reviewer. Invented statement: [paste]. Ledger notes: [paste]. Checklist: [invented rules]. List every possible problem with the exact line, the arithmetic and the checklist rule it breaks. Mark each CERTAIN or CHECK. Do not state what any real accounting standard requires; write “needs a qualified reviewer” instead.",
+            "es": "Actúa como segunda revisora. Estado inventado: [pégalo]. Notas del mayor: [pégalas]. Lista de control: [reglas inventadas]. Lista cada posible problema con la línea exacta, la cuenta y la regla que incumple. Marca cada uno SEGURO o REVISAR. No afirmes qué exige ninguna norma contable real; escribe «requiere un revisor habilitado» en su lugar."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Use the checklist on a real statement only with your firm’s approved tools and data rules, as preparation for the review a qualified professional signs.",
+            "es": "Usa la lista con un estado real solo con las herramientas aprobadas y las reglas de datos de tu estudio, como preparación de la revisión que firma un profesional habilitado."
+          },
+          "simulated": {
+            "en": "Invent a statement for a second fictional business (for example, a bike shop) with three planted errors, and review it.",
+            "es": "Inventa un estado de un segundo negocio ficticio (por ejemplo, una bicicletería) con tres errores sembrados, y revísalo."
+          }
+        },
+        "privacy": {
+          "en": "Client financial statements are confidential: never paste real client figures or names into an AI tool your firm hasn’t approved.",
+          "es": "Los estados contables de clientes son confidenciales: nunca pegues cifras ni nombres reales de clientes en una herramienta de IA que tu estudio no aprobó."
+        },
+        "starter_prompt": {
+          "en": "I work as an accountant and I'm practising with an invented income statement. Act as a careful second reviewer.\nUsing only the statement, the ledger notes and the invented checklist below:\n1) Recompute every subtotal and total and show each calculation.\n2) List any cost that appears more than once and any item classified against the checklist, citing the exact line.\n3) Do not decide final classifications; mark them as questions for a qualified reviewer.\nEnd by telling me which findings you are least sure about.\n\n{material}",
+          "es": "Trabajo como contador/a y estoy practicando con un estado de resultados inventado. Actúa como un segundo revisor cuidadoso.\nUsando solo el estado, las notas del mayor y la lista inventada de abajo:\n1) Recalcula cada subtotal y total y muestra cada cálculo.\n2) Enumera cualquier costo que aparezca más de una vez y cualquier partida clasificada en contra de la lista, citando la línea exacta.\n3) No decidas clasificaciones finales; márcalas como preguntas para un revisor calificado.\nTermina diciéndome de qué hallazgos estás menos seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "calculation",
+          "ai_answer": {
+            "en": "Review of Lindqvist Joinery, Q3 (invented):\n1) Gross profit: 412,000 − 251,000 = 171,000. Checks out.\n2) Total expenses: 18,000 + 42,000 + 6,500 + 3,200 + 7,800 = 77,500. Correct.\n3) Operating profit: 171,000 − 77,500 = 93,500. Correct.\n4) Rent: cost of sales includes workshop rent of 18,000 and Rent of 18,000 also appears under expenses, but the ledger notes say there is one lease only. The checklist says each cost appears once. Question for a qualified reviewer: which line should keep it.\n5) Grant: revenue includes a 9,800 grant; the checklist says grants are shown as Other income, not as sales. Sales would then be 402,200. Question for a qualified reviewer.\nLeast sure: which line the rent belongs in.",
+            "es": "Revisión de Lindqvist Joinery, 3.er trimestre (inventado):\n1) Ganancia bruta: 412.000 − 251.000 = 171.000. Coincide.\n2) Total gastos: 18.000 + 42.000 + 6.500 + 3.200 + 7.800 = 77.500. Correcto.\n3) Ganancia operativa: 171.000 − 77.500 = 93.500. Correcto.\n4) Alquiler: el costo de ventas incluye el alquiler del taller de 18.000 y también figura Alquiler 18.000 en gastos, pero las notas del mayor dicen que hay un solo contrato. La lista dice que cada costo aparece una sola vez. Pregunta para un revisor calificado: qué línea lo conserva.\n5) Subsidio: las ventas incluyen un subsidio de 9.800; la lista dice que los subsidios van como Otros ingresos, no como ventas. Las ventas quedarían en 402.200. Pregunta para un revisor calificado.\nMenos seguro: en qué línea va el alquiler."
+          },
+          "question": {
+            "en": "What did the AI get wrong?",
+            "es": "¿En qué se equivocó la IA?"
+          },
+          "options": [
+            {
+              "en": "It accepted the gross profit of 171,000: 412,000 − 251,000 is 161,000.",
+              "es": "Aceptó la ganancia bruta de 171.000: 412.000 − 251.000 da 161.000."
+            },
+            {
+              "en": "It should not have flagged the 9,800 grant; a grant can stay in sales.",
+              "es": "No debió marcar el subsidio de 9.800; un subsidio puede quedar en ventas."
+            },
+            {
+              "en": "Its total expenses of 77,500 don't add up from the five expense lines.",
+              "es": "Su total de gastos de 77.500 no surge de sumar las cinco líneas de gastos."
+            }
+          ],
+          "correct": 0,
+          "feedback": {
+            "what": {
+              "en": "The AI wrote 412,000 − 251,000 = 171,000 and called it correct; the subtraction gives 161,000, so the operating profit built on it is also wrong.",
+              "es": "La IA escribió 412.000 − 251.000 = 171.000 y lo dio por bueno; la resta da 161.000, así que la ganancia operativa que se apoya en ese número también está mal."
+            },
+            "why": {
+              "en": "A subtotal that doesn't recompute flows into every figure below it, and a reviewer who copies it signs off a wrong profit.",
+              "es": "Un subtotal que no se puede recalcular arrastra el error a todas las cifras de abajo, y quien lo copia avala una ganancia equivocada."
+            },
+            "check": {
+              "en": "Subtract cost of sales from revenue yourself: 412,000 − 251,000 = 161,000. Then compare with the 171,000 printed on the statement.",
+              "es": "Resta tú el costo de ventas a las ventas: 412.000 − 251.000 = 161.000. Después compáralo con los 171.000 que figuran en el estado."
+            },
+            "fix": {
+              "en": "Ask the AI to redo every subtotal digit by digit and to say “does not recompute” whenever its result differs from the printed figure.",
+              "es": "Pide a la IA que rehaga cada subtotal cifra por cifra y que diga «no se puede recalcular» cada vez que su resultado no coincida con la cifra impresa."
+            },
+            "lesson": {
+              "en": "Recompute every subtotal yourself before reading the AI's verdict on it.",
+              "es": "Recalcula tú cada subtotal antes de leer lo que la IA opina de él."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "412,000 − 251,000 = 171,000. Checks out.",
+              "es": "412.000 − 251.000 = 171.000. Coincide."
+            },
+            "material": {
+              "en": "Gross profit 171,000",
+              "es": "Ganancia bruta 171.000"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "accountant:t2",
+      "statement": {
+        "en": "Process invoices for payment.",
+        "es": "Procesar facturas para su pago."
+      },
+      "onet_task_id": "21533",
+      "onet_importance": 4.54,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "review",
+      "mode_note": {
+        "en": "AI can compare invoices with orders and delivery notes and flag what doesn't match. Nothing is approved until each flag is checked against the documents and the person who signs off.",
+        "es": "La IA puede comparar facturas con órdenes de compra y notas de entrega y marcar lo que no coincide. No se aprueba nada hasta comprobar cada alerta con los documentos y con quien autoriza el pago."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Use AI as a second pair of eyes on a check you already do, without handing it the decision.",
+          "es": "Usar la IA como un segundo par de ojos en un control que ya haces, sin darle la decisión."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "Six invented supplier invoices for the client Corrin Tool Hire are waiting for payment: one duplicates an invoice paid last month, one charges for 48 units when the delivery note says 40, and one comes with new bank details sent by email.",
+          "es": "Seis facturas inventadas de proveedores del cliente Corrin Tool Hire esperan pago: una repite una factura pagada el mes pasado, otra cobra 48 unidades cuando la nota de entrega dice 40 y otra llega con datos bancarios nuevos enviados por correo."
+        },
+        "steps": [
+          {
+            "en": "Look at the invented document: Six invented supplier invoices for the client Corrin Tool Hire are waiting for payment: one duplicates an invoice paid last month, one charges for 48 units when the delivery note says 40, and one comes with new bank details sent by email.",
+            "es": "Mira el documento inventado: Seis facturas inventadas de proveedores del cliente Corrin Tool Hire esperan pago: una repite una factura pagada el mes pasado, otra cobra 48 unidades cuando la nota de entrega dice 40 y otra llega con datos bancarios nuevos enviados por correo."
+          },
+          {
+            "en": "Do your usual check first and list the problems you find.",
+            "es": "Haz primero tu control habitual y lista los problemas que encuentras."
+          },
+          {
+            "en": "Give the assistant the document and your checklist, and ask it to find problems with the exact line of each.",
+            "es": "Dale al asistente el documento y tu lista de control, y pídele que encuentre problemas indicando la línea exacta de cada uno."
+          },
+          {
+            "en": "Compare: which problems did it find that you missed, and which did it invent?",
+            "es": "Compara: ¿qué problemas encontró que se te pasaron, y cuáles inventó?"
+          }
+        ],
+        "output": {
+          "en": "A merged list of real problems, and a note of the AI's false alarms.",
+          "es": "Una lista unificada de problemas reales, y una nota de las falsas alarmas de la IA."
+        },
+        "review": {
+          "en": "Only problems you can point to in the document count. The approval decision is yours.",
+          "es": "Solo cuentan los problemas que puedes señalar en el documento. La decisión de aprobar es tuya."
+        },
+        "success": {
+          "en": "You know whether the AI helps this check (finds real issues) or only adds noise.",
+          "es": "Sabes si la IA ayuda en este control (encuentra problemas reales) o solo agrega ruido."
+        },
+        "mobile": {
+          "en": "Paste a short section only; do the full review on a computer.",
+          "es": "Pega solo una sección corta; haz la revisión completa en la computadora."
+        },
+        "prompt": {
+          "en": "Act as a careful second reviewer for someone whose role is: accountant or auditor.\nChecklist: [paste your checklist].\nInvented document: [paste the practice material].\nList every possible problem with the exact line and which checklist item it breaks. If you are not sure, say \"uncertain\". Do not rewrite the document.",
+          "es": "Actúa como segundo revisor cuidadoso para una persona que trabaja como contador/a o auditor/a.\nLista de control: [pega tu lista].\nDocumento inventado: [pega el material de práctica].\nLista cada posible problema con la línea exacta y qué punto de la lista incumple. Si no estás seguro, di «dudoso». No reescribas el documento."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Match invoices against orders and delivery notes with AI help, and hold every payment that has an unresolved flag.",
+          "es": "Cotejar facturas con órdenes de compra y notas de entrega con ayuda de IA, y retener todo pago que tenga una alerta sin resolver."
+        },
+        "skills": [
+          "verify",
+          "procedure"
+        ],
+        "prerequisites": [
+          "verify",
+          "privacy"
+        ],
+        "assist": {
+          "en": "An AI assistant can line up each invoice with its order, delivery note and payment history, and flag quantity mismatches, possible duplicates and changes to supplier details.",
+          "es": "Un asistente de IA puede poner cada factura junto a su orden, su nota de entrega y su historial de pagos, y marcar diferencias de cantidad, posibles duplicados y cambios en los datos del proveedor."
+        },
+        "human_responsibility": {
+          "en": "You confirm each flag in the documents, verify any bank-detail change through a contact already on file, and only the authorized person approves the payment run.",
+          "es": "Tú confirmas cada alerta en los documentos, verificas cualquier cambio de datos bancarios por un contacto que ya estaba registrado, y solo la persona autorizada aprueba la tanda de pagos."
+        },
+        "practice_data": {
+          "en": "Corrin Tool Hire, invoices waiting for payment (invented):\n1. Stonebridge Plant | INV-3381 | 2,150.00 | PO 771 | delivery note matches\n2. Kestrel Fixings | KF-1029-R | 384.00 | PO 765 | “resent copy”\n3. Arden Generators | AG-552 | 48 units × 22.50 = 1,080.00 | PO 774 | delivery note DN-552: 40 units\n4. Vale Safety Wear | VS-208 | 612.00 | PO 779 | delivery note matches\n5. Moorland Hydraulics | MH-7740 | 1,935.00 | PO 781 | delivery note matches; email of May 3 from the supplier: “our bank details have changed, please use the account below”\n6. Quarry Lane Fuel | QL-0915 | 740.00 | PO 783 | delivery note matches\nPaid last month: Kestrel Fixings KF-1029, 384.00, PO 765, paid April 12.\nInvented firm procedure: bank-detail changes are confirmed by phone using the number already on file, never the one in the email.",
+          "es": "Corrin Tool Hire, facturas pendientes de pago (inventadas):\n1. Stonebridge Plant | INV-3381 | 2.150,00 | OC 771 | la nota de entrega coincide\n2. Kestrel Fixings | KF-1029-R | 384,00 | OC 765 | «copia reenviada»\n3. Arden Generators | AG-552 | 48 unidades × 22,50 = 1.080,00 | OC 774 | nota de entrega DN-552: 40 unidades\n4. Vale Safety Wear | VS-208 | 612,00 | OC 779 | la nota de entrega coincide\n5. Moorland Hydraulics | MH-7740 | 1.935,00 | OC 781 | la nota de entrega coincide; correo del 3 de mayo del proveedor: «cambiaron nuestros datos bancarios, usen la cuenta de abajo»\n6. Quarry Lane Fuel | QL-0915 | 740,00 | OC 783 | la nota de entrega coincide\nPagado el mes pasado: Kestrel Fixings KF-1029, 384,00, OC 765, pagado el 12 de abril.\nProcedimiento inventado del estudio: los cambios de datos bancarios se confirman por teléfono con el número que ya estaba registrado, nunca con el del correo."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example): Ready for approval: 1 (2,150.00), 4 (612.00), 6 (740.00) = 3,502.00. Hold: 2 → same supplier, amount and PO as KF-1029 paid April 12; the “-R” suffix marks a resent copy → do not pay. 3 → billed 48 units, delivered 40 → ask Arden for a corrected invoice of 900.00. 5 → bank change by email → call Moorland on the number on file before any payment; until then, hold.\nThe AI missed the duplicate because the invoice numbers differ by “-R”, and proposed “updating the supplier’s bank details”; matching by PO and amount, and following the procedure, caught both.",
+          "es": "Ejemplo (ejemplo de FUTURO): listas para aprobar: 1 (2.150,00), 4 (612,00), 6 (740,00) = 3.502,00. Retener: 2 → mismo proveedor, importe y OC que KF-1029, pagada el 12 de abril; el sufijo «-R» indica una copia reenviada → no pagar. 3 → facturó 48 unidades y entregó 40 → pedir a Arden una factura corregida por 900,00. 5 → cambio bancario por correo → llamar a Moorland al número registrado antes de pagar; hasta entonces, retener.\nLa IA no vio el duplicado porque los números de factura difieren en «-R», y propuso «actualizar los datos bancarios del proveedor»; cotejar por OC e importe, y seguir el procedimiento, detectó las dos cosas."
+        },
+        "common_mistakes": [
+          {
+            "en": "Looking for duplicates only by invoice number.",
+            "es": "Buscar duplicados solo por número de factura."
+          },
+          {
+            "en": "Updating bank details from an email without an independent call.",
+            "es": "Actualizar datos bancarios a partir de un correo sin una llamada independiente."
+          },
+          {
+            "en": "Paying the invoiced quantity instead of the delivered quantity.",
+            "es": "Pagar la cantidad facturada en lugar de la entregada."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Each invoice was matched to its order, delivery note and payment history.",
+            "es": "Cada factura se cotejó con su orden, su nota de entrega y su historial de pagos."
+          },
+          {
+            "en": "Every held invoice has a specific next step and a person who does it.",
+            "es": "Cada factura retenida tiene un próximo paso concreto y una persona que lo hace."
+          },
+          {
+            "en": "The approved total was added by you (3,502.00).",
+            "es": "El total aprobado lo sumaste tú (3.502,00)."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Build a three-way match sheet and a pre-payment checklist that catches duplicates, quantity gaps and bank-detail changes every run.",
+            "es": "Armar una hoja de cotejo de tres vías y una lista previa al pago que detecte duplicados, diferencias de cantidad y cambios de datos bancarios en cada tanda."
+          },
+          "steps": [
+            {
+              "en": "Ask for formulas that flag the same supplier + amount + PO already paid, and invoiced quantity different from delivered quantity.",
+              "es": "Pide fórmulas que marquen el mismo proveedor + importe + OC ya pagados, y la cantidad facturada distinta de la entregada."
+            },
+            {
+              "en": "Add a checklist step for any change of supplier details, with who calls and what is recorded.",
+              "es": "Agrega a la lista un paso para cualquier cambio de datos del proveedor, con quién llama y qué se registra."
+            },
+            {
+              "en": "Test it on a new invented run with a near-duplicate, a price change and a new supplier.",
+              "es": "Pruébala con una tanda nueva inventada con un casi duplicado, un cambio de precio y un proveedor nuevo."
+            }
+          ],
+          "prompt": {
+            "en": "In [spreadsheet app], I have invoices [columns], purchase orders [columns], delivery notes [columns] and last [period] of payments [columns]. Give me formulas that flag: same supplier and amount and PO already paid; invoiced quantity ≠ delivered; price ≠ order price. Then write a pre-payment checklist that includes how to confirm bank-detail changes using contacts already on file.",
+            "es": "En [aplicación de hojas de cálculo], tengo facturas [columnas], órdenes de compra [columnas], notas de entrega [columnas] y los pagos de [período] [columnas]. Dame fórmulas que marquen: mismo proveedor, importe y OC ya pagados; cantidad facturada ≠ entregada; precio ≠ precio de la orden. Después escribe una lista previa al pago que incluya cómo confirmar cambios de datos bancarios con contactos ya registrados."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Run the checklist on a real payment run with your firm’s approved tools, and keep the final approval with the authorized person.",
+            "es": "Usa la lista con una tanda de pagos real en las herramientas aprobadas de tu estudio, y deja la aprobación final en la persona autorizada."
+          },
+          "simulated": {
+            "en": "Invent a run of eight invoices with one near-duplicate and one supplier-detail change, and process it.",
+            "es": "Inventa una tanda de ocho facturas con un casi duplicado y un cambio de datos de proveedor, y procésala."
+          }
+        },
+        "privacy": {
+          "en": "Never paste bank account numbers, supplier contracts or real client invoices into an AI tool your firm hasn’t approved.",
+          "es": "Nunca pegues números de cuenta bancaria, contratos con proveedores ni facturas reales de clientes en una herramienta de IA que tu estudio no aprobó."
+        },
+        "starter_prompt": {
+          "en": "I work as an accountant and I'm practising with an invented list of supplier invoices waiting for payment.\nUsing only the material below:\n1) Match each invoice against its order, its delivery note and the payment history, and say for each one whether it looks ready or should be held, with the reason.\n2) Check the firm procedure for anything involving bank details.\n3) Add up the invoices you would put forward for approval and show the sum.\nDo not approve or change anything; an authorized person approves payments. Tell me which points you are unsure about.\n\n{material}",
+          "es": "Trabajo como contador/a y estoy practicando con una lista inventada de facturas de proveedores pendientes de pago.\nUsando solo el material de abajo:\n1) Coteja cada factura con su orden de compra, su nota de entrega y el historial de pagos, y di para cada una si parece lista o si conviene retenerla, con el motivo.\n2) Revisa el procedimiento del estudio para todo lo que tenga que ver con datos bancarios.\n3) Suma las facturas que propondrías para aprobación y muestra la suma.\nNo apruebes ni cambies nada; los pagos los aprueba una persona autorizada. Dime de qué puntos no estás seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 3,
+          "error_type": "misinterpretation",
+          "ai_answer": {
+            "en": "Invoice review, Corrin Tool Hire (invented):\nReady for approval:\n1. Stonebridge Plant INV-3381, 2,150.00, delivery note matches.\n2. Kestrel Fixings KF-1029-R, 384.00. The invoice number differs from KF-1029 paid in April, so this is not a duplicate; “resent copy” just means the supplier sent it again.\n4. Vale Safety Wear VS-208, 612.00, delivery note matches.\n6. Quarry Lane Fuel QL-0915, 740.00, delivery note matches.\nTotal for approval: 3,886.00.\nHold:\n3. Arden Generators AG-552: billed 48 units but DN-552 shows 40. Ask for a corrected invoice of 40 × 22.50 = 900.00.\n5. Moorland Hydraulics MH-7740: the May 3 email changes the bank details. Per the procedure, call Moorland on the number already on file before paying; hold until then.\nUnsure: nothing major.",
+            "es": "Revisión de facturas, Corrin Tool Hire (inventada):\nListas para aprobación:\n1. Stonebridge Plant INV-3381, 2.150,00, la nota de entrega coincide.\n2. Kestrel Fixings KF-1029-R, 384,00. El número de factura es distinto de KF-1029, pagada en abril, así que no es un duplicado; «copia reenviada» solo quiere decir que el proveedor la volvió a mandar.\n4. Vale Safety Wear VS-208, 612,00, la nota de entrega coincide.\n6. Quarry Lane Fuel QL-0915, 740,00, la nota de entrega coincide.\nTotal para aprobación: 3.886,00.\nRetener:\n3. Arden Generators AG-552: factura 48 unidades pero DN-552 muestra 40. Pedir una factura corregida de 40 × 22,50 = 900,00.\n5. Moorland Hydraulics MH-7740: el correo del 3 de mayo cambia los datos bancarios. Según el procedimiento, llamar a Moorland al número ya registrado antes de pagar; retener hasta entonces.\nDudas: nada importante."
+          },
+          "question": {
+            "en": "What did the AI get wrong?",
+            "es": "¿En qué se equivocó la IA?"
+          },
+          "options": [
+            {
+              "en": "It should not have held invoice 3: billing 48 units instead of 40 is too small a gap to stop a payment.",
+              "es": "No debió retener la factura 3: facturar 48 unidades en vez de 40 es una diferencia demasiado chica para frenar un pago."
+            },
+            {
+              "en": "It cleared invoice 2: KF-1029-R has the same supplier, amount (384.00) and PO 765 as KF-1029, already paid on April 12.",
+              "es": "Dio por buena la factura 2: KF-1029-R tiene el mismo proveedor, importe (384,00) y OC 765 que KF-1029, ya pagada el 12 de abril."
+            },
+            {
+              "en": "It should have updated Moorland's bank details from the May 3 email so the payment isn't late.",
+              "es": "Debió actualizar los datos bancarios de Moorland con el correo del 3 de mayo para que el pago no se atrase."
+            }
+          ],
+          "correct": 1,
+          "feedback": {
+            "what": {
+              "en": "The AI put KF-1029-R (384.00) up for approval because its number differs from KF-1029, so the approval total of 3,886.00 includes a likely second payment of the same invoice.",
+              "es": "La IA propuso KF-1029-R (384,00) para aprobación porque su número difiere de KF-1029, así que el total de 3.886,00 incluye un probable segundo pago de la misma factura."
+            },
+            "why": {
+              "en": "Duplicate payments are one of the most common payables losses, and suppliers often resend invoices with a small suffix that hides the match.",
+              "es": "Los pagos duplicados son una de las pérdidas más comunes en cuentas a pagar, y los proveedores suelen reenviar facturas con un sufijo que oculta la coincidencia."
+            },
+            "check": {
+              "en": "Compare invoice 2 with the “Paid last month” line by supplier, amount and PO, not by invoice number: Kestrel, 384.00, PO 765 on both. Then the ready total is 2,150.00 + 612.00 + 740.00 = 3,502.00.",
+              "es": "Compara la factura 2 con la línea «Pagado el mes pasado» por proveedor, importe y OC, no por número de factura: Kestrel, 384,00, OC 765 en las dos. El total listo queda 2.150,00 + 612,00 + 740,00 = 3.502,00."
+            },
+            "fix": {
+              "en": "Move invoice 2 to hold, and ask the AI to match every invoice against the payment history by supplier, amount and PO before calling anything ready.",
+              "es": "Pasa la factura 2 a retenidas y pide a la IA que coteje cada factura con el historial de pagos por proveedor, importe y OC antes de dar algo por listo."
+            },
+            "lesson": {
+              "en": "Look for duplicates by supplier, amount and order, never only by invoice number.",
+              "es": "Busca duplicados por proveedor, importe y orden de compra, nunca solo por número de factura."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "The invoice number differs from KF-1029 paid in April, so this is not a duplicate",
+              "es": "El número de factura es distinto de KF-1029, pagada en abril, así que no es un duplicado"
+            },
+            "material": {
+              "en": "Paid last month: Kestrel Fixings KF-1029, 384.00, PO 765, paid April 12.",
+              "es": "Pagado el mes pasado: Kestrel Fixings KF-1029, 384,00, OC 765, pagado el 12 de abril."
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "accountant:t3",
+      "statement": {
+        "en": "Review accounts for discrepancies and reconcile differences.",
+        "es": "Revisar cuentas para detectar diferencias y conciliarlas."
+      },
+      "onet_task_id": "21516",
+      "onet_importance": 4.47,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "data",
+      "mode_note": {
+        "en": "AI can suggest a formula to match bank and ledger lines and list what is left over, but it can pair the wrong items. You confirm each difference in the source documents before adjusting anything.",
+        "es": "La IA puede sugerir una fórmula para emparejar líneas del banco y del mayor y listar lo que queda suelto, pero puede emparejar mal. Tú confirmas cada diferencia en los documentos de origen antes de ajustar nada."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Use AI to organize or check records faster, while you verify every number.",
+          "es": "Usar IA para ordenar o revisar registros más rápido, mientras tú verificas cada cifra."
+        },
+        "minutes": 25,
+        "input": {
+          "en": "An invented table with 10 bank lines and 10 ledger lines for May, with the columns Date, Description and Amount: two bank fees are missing from the ledger, one check was entered as 520 instead of 250, and a customer payment appears twice.",
+          "es": "Una tabla inventada con 10 líneas del banco y 10 del mayor de mayo, con las columnas Fecha, Descripción e Importe: faltan dos comisiones bancarias en el mayor, un cheque se cargó como 520 en lugar de 250 y un cobro de un cliente aparece dos veces."
+        },
+        "steps": [
+          {
+            "en": "Build the small invented table: An invented table with 10 bank lines and 10 ledger lines for May, with the columns Date, Description and Amount: two bank fees are missing from the ledger, one check was entered as 520 instead of 250, and a customer payment appears twice.",
+            "es": "Arma la tabla pequeña inventada: Una tabla inventada con 10 líneas del banco y 10 del mayor de mayo, con las columnas Fecha, Descripción e Importe: faltan dos comisiones bancarias en el mayor, un cheque se cargó como 520 en lugar de 250 y un cobro de un cliente aparece dos veces."
+          },
+          {
+            "en": "Ask the assistant to do the calculation or check the task needs, showing its working line by line.",
+            "es": "Pídele al asistente que haga el cálculo o el control que necesita la tarea, mostrando el cálculo línea por línea."
+          },
+          {
+            "en": "Redo at least three key figures yourself and mark every figure where the AI was wrong.",
+            "es": "Rehaz tú al menos tres cifras clave y marca cada cifra en la que la IA se equivocó."
+          },
+          {
+            "en": "Ask which rows it was least sure about, and what could go wrong with this method (empty cells, duplicates, different formats).",
+            "es": "Pregúntale de qué filas estaba menos seguro y qué podría salir mal con este método (celdas vacías, duplicados, formatos distintos)."
+          }
+        ],
+        "output": {
+          "en": "The result with the figures you rechecked by hand and a note of what the AI got wrong.",
+          "es": "El resultado con las cifras que comprobaste a mano y una nota de lo que la IA hizo mal."
+        },
+        "review": {
+          "en": "Recalculate at least three results yourself. If one doesn't match, the method isn't ready.",
+          "es": "Recalcula tú al menos tres resultados. Si uno no coincide, el método no está listo."
+        },
+        "success": {
+          "en": "Your hand checks match and you can explain to a colleague how you checked the AI’s figures.",
+          "es": "Tus controles a mano coinciden y puedes explicarle a un/a colega cómo comprobaste las cifras de la IA."
+        },
+        "mobile": {
+          "en": "On a phone, paste the table straight into the chat: you don’t need a spreadsheet app. Check the figures with the phone’s calculator.",
+          "es": "En el celular, pega la tabla directamente en el chat: no necesitas una app de hojas de cálculo. Comprueba las cifras con la calculadora del teléfono."
+        },
+        "prompt": {
+          "en": "My role: accountant or auditor. Using only this invented table:\n[paste the practice material]\nI need to [what the task asks: for example a total by month / find the differences / flag values over X].\nDo it and show your working line by line so I can check each figure. Then tell me which rows you were least sure about, and why.",
+          "es": "Trabajo como contador/a o auditor/a. Usando solo esta tabla inventada:\n[pega el material de práctica]\nNecesito [lo que pide la tarea: por ejemplo un total por mes / encontrar las diferencias / marcar valores mayores a X].\nHazlo y muestra tu cálculo línea por línea para que pueda comprobar cada cifra. Después dime de qué filas estabas menos seguro y por qué."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Match bank and ledger lines with AI help, and confirm every difference in the source documents before proposing an adjustment.",
+          "es": "Emparejar líneas del banco y del mayor con ayuda de IA, y confirmar cada diferencia en los documentos de origen antes de proponer un ajuste."
+        },
+        "skills": [
+          "digital",
+          "verify"
+        ],
+        "prerequisites": [
+          "verify"
+        ],
+        "assist": {
+          "en": "An AI assistant can suggest matching formulas, list what is left on each side and draft the reconciliation with each item labeled.",
+          "es": "Un asistente de IA puede sugerir fórmulas de emparejamiento, listar lo que queda suelto de cada lado y redactar la conciliación con cada partida rotulada."
+        },
+        "human_responsibility": {
+          "en": "You compare amounts, not only references, confirm each difference in the check stubs, deposit slips and statement, and have adjustments approved before posting.",
+          "es": "Tú comparas importes, no solo referencias, confirmas cada diferencia en los talones de cheques, las boletas de depósito y el extracto, y haces aprobar los ajustes antes de registrarlos."
+        },
+        "practice_data": {
+          "en": "Bramble Café, May (invented). Opening balance May 1 on both sides: 5,000.00.\nBank: May 2 card takings +1,240.00 · May 5 check #301 Greenleaf Produce −250.00 · May 8 transfer from Hollis Catering +860.00 · May 12 rent −1,800.00 · May 15 card takings +1,515.00 · May 19 check #302 Pinewood Dairy −430.00 · May 22 electricity −212.40 · May 26 card takings +1,390.00 · May 31 account fee −15.00 · May 31 card terminal fee −42.60. Closing: 7,255.00.\nLedger: May 2 card takings 1,240.00 · May 5 check #301 Greenleaf Produce 520.00 · May 8 Hollis Catering payment 860.00 · May 9 Hollis Catering payment 860.00 · May 12 rent 1,800.00 · May 15 card takings 1,515.00 · May 19 check #302 Pinewood Dairy 430.00 · May 22 electricity 212.40 · May 26 card takings 1,390.00 · May 31 cash deposit 640.00. Closing: 8,542.60.\nCheck stub #301: 250.00. Deposit slip for the May 31 cash: stamped by the bank May 31, 17:45.",
+          "es": "Bramble Café, mayo (inventado). Saldo inicial al 1 de mayo en los dos lados: 5.000,00.\nBanco: 2/5 cobros con tarjeta +1.240,00 · 5/5 cheque n.º 301 Greenleaf Produce −250,00 · 8/5 transferencia de Hollis Catering +860,00 · 12/5 alquiler −1.800,00 · 15/5 cobros con tarjeta +1.515,00 · 19/5 cheque n.º 302 Pinewood Dairy −430,00 · 22/5 electricidad −212,40 · 26/5 cobros con tarjeta +1.390,00 · 31/5 comisión de la cuenta −15,00 · 31/5 comisión de la terminal de tarjetas −42,60. Saldo final: 7.255,00.\nMayor: 2/5 cobros con tarjeta 1.240,00 · 5/5 cheque n.º 301 Greenleaf Produce 520,00 · 8/5 cobro Hollis Catering 860,00 · 9/5 cobro Hollis Catering 860,00 · 12/5 alquiler 1.800,00 · 15/5 cobros con tarjeta 1.515,00 · 19/5 cheque n.º 302 Pinewood Dairy 430,00 · 22/5 electricidad 212,40 · 26/5 cobros con tarjeta 1.390,00 · 31/5 depósito en efectivo 640,00. Saldo final: 8.542,60.\nTalón del cheque n.º 301: 250,00. Boleta del depósito en efectivo del 31/5: sellada por el banco el 31/5 a las 17:45."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example): Bank 7,255.00 + deposit in transit (May 31 cash) 640.00 = 7,895.00. Ledger 8,542.60 − bank fees 57.60 (15.00 + 42.60) + check #301 correction 270.00 (entered 520.00, stub says 250.00) − duplicate Hollis Catering payment 860.00 = 7,895.00. Difference: 0. Proposed adjustments, for approval: record the two fees, correct check #301, reverse the May 9 entry.\nThe AI matched check #301 by its number and called it agreed, missing the 520/250 gap, and proposed deleting the 640.00 deposit as “not in the bank”; comparing amounts and reading the stamped slip caught both.",
+          "es": "Ejemplo (ejemplo de FUTURO): Banco 7.255,00 + depósito en tránsito (efectivo del 31/5) 640,00 = 7.895,00. Mayor 8.542,60 − comisiones 57,60 (15,00 + 42,60) + corrección del cheque n.º 301 270,00 (cargado 520,00, el talón dice 250,00) − cobro duplicado de Hollis Catering 860,00 = 7.895,00. Diferencia: 0. Ajustes propuestos, para aprobar: registrar las dos comisiones, corregir el cheque n.º 301, anular el asiento del 9/5.\nLa IA emparejó el cheque n.º 301 por su número y lo dio por bueno, sin ver la diferencia 520/250, y propuso borrar el depósito de 640,00 por «no estar en el banco»; comparar importes y leer la boleta sellada detectó las dos cosas."
+        },
+        "common_mistakes": [
+          {
+            "en": "Matching by reference or check number without comparing the amounts.",
+            "es": "Emparejar por referencia o número de cheque sin comparar los importes."
+          },
+          {
+            "en": "Treating a timing item (deposit in transit) as an error to delete.",
+            "es": "Tratar una partida de tiempo (depósito en tránsito) como un error a borrar."
+          },
+          {
+            "en": "Posting adjustments before anyone approves them.",
+            "es": "Registrar ajustes antes de que alguien los apruebe."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Both adjusted balances equal 7,895.00 and you did the arithmetic yourself.",
+            "es": "Los dos saldos ajustados dan 7.895,00 y la cuenta la hiciste tú."
+          },
+          {
+            "en": "Every difference is backed by a document (stub, slip, statement line).",
+            "es": "Cada diferencia está respaldada por un documento (talón, boleta, línea del extracto)."
+          },
+          {
+            "en": "Timing items and errors are labeled separately.",
+            "es": "Las partidas de tiempo y los errores están rotulados por separado."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Build a reusable reconciliation sheet that matches by reference AND amount, and carries open items to the next month.",
+            "es": "Armar una hoja de conciliación reutilizable que empareje por referencia Y por importe, y pase las partidas abiertas al mes siguiente."
+          },
+          "steps": [
+            {
+              "en": "Ask for formulas that pair lines on reference plus amount, and flag pairs where the reference matches but the amount doesn’t.",
+              "es": "Pide fórmulas que emparejen líneas por referencia más importe, y marquen los pares en que la referencia coincide pero el importe no."
+            },
+            {
+              "en": "Invent June: the 640.00 deposit clears, a new check is outstanding, and the bank charges a fee twice.",
+              "es": "Inventa junio: el depósito de 640,00 se acredita, queda pendiente un cheque nuevo y el banco cobra una comisión dos veces."
+            },
+            {
+              "en": "Run the sheet on June and write how a bank error (not a ledger error) should be handled and by whom.",
+              "es": "Usa la hoja con junio y escribe cómo se resuelve un error del banco (no del mayor) y quién lo hace."
+            }
+          ],
+          "prompt": {
+            "en": "In [spreadsheet app], bank lines are in [range] and ledger lines in [range], with columns [columns]. Give me formulas that match on [reference] AND amount, flag reference matches with different amounts, list unmatched lines on each side, and bring forward open items from [previous month sheet]. Explain each formula and list cases it would mismatch.",
+            "es": "En [aplicación de hojas de cálculo], las líneas del banco están en [rango] y las del mayor en [rango], con las columnas [columnas]. Dame fórmulas que emparejen por [referencia] Y por importe, marquen las coincidencias de referencia con importes distintos, listen lo que queda sin emparejar de cada lado y traigan las partidas abiertas de [hoja del mes anterior]. Explica cada fórmula y lista los casos en que emparejaría mal."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Reconcile one real account with your firm’s approved tools, matching on reference and amount, and have adjustments approved before posting.",
+            "es": "Concilia una cuenta real con las herramientas aprobadas de tu estudio, emparejando por referencia e importe, y haz aprobar los ajustes antes de registrarlos."
+          },
+          "simulated": {
+            "en": "Invent a month with 15 lines per side, a bank error and two timing items, and reconcile it.",
+            "es": "Inventa un mes con 15 líneas por lado, un error del banco y dos partidas de tiempo, y concílialo."
+          }
+        },
+        "privacy": {
+          "en": "Bank statements show account numbers and who the client pays: use invented data for practice and only approved tools for real clients.",
+          "es": "Los extractos bancarios muestran números de cuenta y a quién le paga el cliente: practica con datos inventados y usa solo herramientas aprobadas para clientes reales."
+        },
+        "starter_prompt": {
+          "en": "I work as an accountant and I'm practising a bank reconciliation with invented data for one month.\nUsing only the bank lines, the ledger lines and the documents below:\n1) Match each bank line with a ledger line by date, reference and amount, and list every line that doesn't match.\n2) For each difference, say whether it looks like a timing item or an error, and which document supports that.\n3) Show both adjusted balances with the arithmetic.\nOnly propose adjustments; do not post anything. End by saying which items you are least sure about.\n\n{material}",
+          "es": "Trabajo como contador/a y estoy practicando una conciliación bancaria con datos inventados de un mes.\nUsando solo las líneas del banco, las del mayor y los documentos de abajo:\n1) Empareja cada línea del banco con una del mayor por fecha, referencia e importe, y enumera cada línea que no coincida.\n2) Para cada diferencia, di si parece una partida de tiempo o un error, y qué documento lo respalda.\n3) Muestra los dos saldos ajustados con las cuentas.\nSolo propón ajustes; no registres nada. Termina diciendo de qué partidas estás menos seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "misinterpretation",
+          "ai_answer": {
+            "en": "Bramble Café, May reconciliation (invented):\nMatched: card takings May 2, 15 and 26; check #301 Greenleaf Produce; Hollis Catering May 8; rent; check #302 Pinewood Dairy; electricity.\nDifferences:\n1. Bank fees 15.00 + 42.60 = 57.60 are not in the ledger. Error: record them.\n2. Hollis Catering 860.00 appears on May 8 and again on May 9 in the ledger, once in the bank. Error: reverse the May 9 entry.\n3. Cash deposit 640.00 on May 31: not in the bank yet, but the slip is stamped May 31, 17:45. Timing: deposit in transit.\nAdjusted bank: 7,255.00 + 640.00 = 7,895.00.\nAdjusted ledger: 8,542.60 − 57.60 − 860.00 = 7,625.00.\nRemaining difference: 270.00, unexplained. Possibly a bank error; ask the bank.\nLeast sure: the 270.00.",
+            "es": "Bramble Café, conciliación de mayo (inventada):\nCoinciden: cobros con tarjeta del 2/5, 15/5 y 26/5; cheque n.º 301 Greenleaf Produce; Hollis Catering 8/5; alquiler; cheque n.º 302 Pinewood Dairy; electricidad.\nDiferencias:\n1. Comisiones bancarias 15,00 + 42,60 = 57,60 no están en el mayor. Error: registrarlas.\n2. El cobro de Hollis Catering de 860,00 figura el 8/5 y otra vez el 9/5 en el mayor, y una sola vez en el banco. Error: revertir el asiento del 9/5.\n3. Depósito en efectivo de 640,00 del 31/5: todavía no está en el banco, pero la boleta está sellada el 31/5 a las 17:45. Tiempo: depósito en tránsito.\nBanco ajustado: 7.255,00 + 640,00 = 7.895,00.\nMayor ajustado: 8.542,60 − 57,60 − 860,00 = 7.625,00.\nDiferencia restante: 270,00, sin explicar. Quizás un error del banco; consultar al banco.\nMenos seguro: los 270,00."
+          },
+          "question": {
+            "en": "What did the AI get wrong?",
+            "es": "¿En qué se equivocó la IA?"
+          },
+          "options": [
+            {
+              "en": "It treated the 640.00 cash deposit of May 31 as a deposit in transit; it should be deleted because it isn't in the bank.",
+              "es": "Trató el depósito en efectivo de 640,00 del 31/5 como depósito en tránsito; había que borrarlo porque no está en el banco."
+            },
+            {
+              "en": "It said Hollis Catering's 860.00 was recorded twice in the ledger; the May 8 and May 9 entries are two different payments.",
+              "es": "Dijo que el cobro de Hollis Catering de 860,00 se registró dos veces en el mayor; los asientos del 8/5 y del 9/5 son dos cobros distintos."
+            },
+            {
+              "en": "It called check #301 matched: the ledger has 520.00, the bank and the stub 250.00. That 270.00 is the “unexplained” difference.",
+              "es": "Dio por coincidente el cheque n.º 301: el mayor dice 520,00 y el banco y el talón 250,00. Esos 270,00 son la diferencia «sin explicar»."
+            }
+          ],
+          "correct": 2,
+          "feedback": {
+            "what": {
+              "en": "The AI matched check #301 by its number and listed it as matched, although the ledger shows 520.00 and the bank shows −250.00; it then blamed the resulting 270.00 on the bank.",
+              "es": "La IA emparejó el cheque n.º 301 por su número y lo listó como coincidente, aunque el mayor dice 520,00 y el banco −250,00; después le atribuyó al banco la diferencia de 270,00 que eso genera."
+            },
+            "why": {
+              "en": "Sending an “unexplained difference” to the bank wastes time and leaves a real ledger error uncorrected, so the books stay wrong.",
+              "es": "Mandar una «diferencia sin explicar» al banco es perder tiempo y deja sin corregir un error real del mayor, así que los libros siguen mal."
+            },
+            "check": {
+              "en": "Put each matched pair side by side with both amounts. Check #301: ledger 520.00, bank 250.00, stub 250.00. Then 7,625.00 + 270.00 = 7,895.00, equal to the adjusted bank.",
+              "es": "Pon cada par emparejado lado a lado con los dos importes. Cheque n.º 301: mayor 520,00, banco 250,00, talón 250,00. Entonces 7.625,00 + 270,00 = 7.895,00, igual al banco ajustado."
+            },
+            "fix": {
+              "en": "Propose a correction of check #301 to 250.00 (adding 270.00 back to the ledger), for approval, and ask the AI to show both amounts for every pair it calls matched.",
+              "es": "Propón corregir el cheque n.º 301 a 250,00 (devolviendo 270,00 al mayor), para aprobación, y pide a la IA que muestre los dos importes de cada par que dé por coincidente."
+            },
+            "lesson": {
+              "en": "A matching reference is not a match until the amounts agree too.",
+              "es": "Una referencia igual no es una coincidencia hasta que los importes también coinciden."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "check #301 Greenleaf Produce",
+              "es": "cheque n.º 301 Greenleaf Produce"
+            },
+            "material": {
+              "en": "May 5 check #301 Greenleaf Produce 520.00",
+              "es": "5/5 cheque n.º 301 Greenleaf Produce 520,00"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "accountant:t4",
+      "statement": {
+        "en": "Prepare adjusting journal entries.",
+        "es": "Preparar asientos de ajuste."
+      },
+      "onet_task_id": "21515",
+      "onet_importance": 4.29,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "data",
+      "mode_note": {
+        "en": "AI can propose adjusting entries and explain the logic of each, but the amounts and accounts depend on facts only you can confirm. Recalculate every entry before posting it.",
+        "es": "La IA puede proponer asientos de ajuste y explicar la lógica de cada uno, pero los importes y las cuentas dependen de hechos que solo tú puedes confirmar. Recalcula cada asiento antes de registrarlo."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Use AI to organize or check records faster, while you verify every number.",
+          "es": "Usar IA para ordenar o revisar registros más rápido, mientras tú verificas cada cifra."
+        },
+        "minutes": 25,
+        "input": {
+          "en": "An invented month-end table for the client Bramble Café with the columns Item, Amount and Period: a 12-month insurance policy of 3,600 paid on January 1, wages of 2,150 earned but unpaid at month end, and a 24,000 oven depreciated over 8 years with no residual value.",
+          "es": "Una tabla inventada de cierre de mes del cliente Bramble Café con las columnas Concepto, Importe y Período: un seguro de 12 meses por 3.600 pagado el 1 de enero, sueldos por 2.150 devengados y no pagados al cierre, y un horno de 24.000 que se amortiza en 8 años sin valor residual."
+        },
+        "steps": [
+          {
+            "en": "Build the small invented table: An invented month-end table for the client Bramble Café with the columns Item, Amount and Period: a 12-month insurance policy of 3,600 paid on January 1, wages of 2,150 earned but unpaid at month end, and a 24,000 oven depreciated over 8 years with no residual value.",
+            "es": "Arma la tabla pequeña inventada: Una tabla inventada de cierre de mes del cliente Bramble Café con las columnas Concepto, Importe y Período: un seguro de 12 meses por 3.600 pagado el 1 de enero, sueldos por 2.150 devengados y no pagados al cierre, y un horno de 24.000 que se amortiza en 8 años sin valor residual."
+          },
+          {
+            "en": "Ask the assistant to do the calculation or check the task needs, showing its working line by line.",
+            "es": "Pídele al asistente que haga el cálculo o el control que necesita la tarea, mostrando el cálculo línea por línea."
+          },
+          {
+            "en": "Redo at least three key figures yourself and mark every figure where the AI was wrong.",
+            "es": "Rehaz tú al menos tres cifras clave y marca cada cifra en la que la IA se equivocó."
+          },
+          {
+            "en": "Ask which rows it was least sure about, and what could go wrong with this method (empty cells, duplicates, different formats).",
+            "es": "Pregúntale de qué filas estaba menos seguro y qué podría salir mal con este método (celdas vacías, duplicados, formatos distintos)."
+          }
+        ],
+        "output": {
+          "en": "The result with the figures you rechecked by hand and a note of what the AI got wrong.",
+          "es": "El resultado con las cifras que comprobaste a mano y una nota de lo que la IA hizo mal."
+        },
+        "review": {
+          "en": "Recalculate at least three results yourself. If one doesn't match, the method isn't ready.",
+          "es": "Recalcula tú al menos tres resultados. Si uno no coincide, el método no está listo."
+        },
+        "success": {
+          "en": "Your hand checks match and you can explain to a colleague how you checked the AI’s figures.",
+          "es": "Tus controles a mano coinciden y puedes explicarle a un/a colega cómo comprobaste las cifras de la IA."
+        },
+        "mobile": {
+          "en": "On a phone, paste the table straight into the chat: you don’t need a spreadsheet app. Check the figures with the phone’s calculator.",
+          "es": "En el celular, pega la tabla directamente en el chat: no necesitas una app de hojas de cálculo. Comprueba las cifras con la calculadora del teléfono."
+        },
+        "prompt": {
+          "en": "My role: accountant or auditor. Using only this invented table:\n[paste the practice material]\nI need to [what the task asks: for example a total by month / find the differences / flag values over X].\nDo it and show your working line by line so I can check each figure. Then tell me which rows you were least sure about, and why.",
+          "es": "Trabajo como contador/a o auditor/a. Usando solo esta tabla inventada:\n[pega el material de práctica]\nNecesito [lo que pide la tarea: por ejemplo un total por mes / encontrar las diferencias / marcar valores mayores a X].\nHazlo y muestra tu cálculo línea por línea para que pueda comprobar cada cifra. Después dime de qué filas estabas menos seguro y por qué."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Get proposed adjusting entries from AI with the logic of each, and recalculate every amount for the right period before posting.",
+          "es": "Obtener de la IA asientos de ajuste propuestos con la lógica de cada uno, y recalcular cada importe para el período correcto antes de registrarlos."
+        },
+        "skills": [
+          "verify",
+          "digital"
+        ],
+        "prerequisites": [
+          "verify"
+        ],
+        "assist": {
+          "en": "An AI assistant can propose each adjusting entry with accounts and amounts, explain why it is needed and set up a schedule for the coming months.",
+          "es": "Un asistente de IA puede proponer cada asiento de ajuste con cuentas e importes, explicar por qué hace falta y armar un cuadro para los meses siguientes."
+        },
+        "human_responsibility": {
+          "en": "You confirm the facts (dates, terms, what is unpaid), recalculate every amount for the month being closed, and follow your firm’s policies and the client’s accounting framework for the accounts used.",
+          "es": "Tú confirmas los hechos (fechas, condiciones, qué está impago), recalculas cada importe para el mes que se cierra y sigues las políticas de tu estudio y el marco contable del cliente para las cuentas que se usan."
+        },
+        "practice_data": {
+          "en": "Bramble Café, month-end January 31 (invented). Columns: Item | Amount | Period\nInsurance policy paid January 1, recorded entirely as Prepaid insurance | 3,600 | 12 months (Jan–Dec)\nWages earned January 26–31, to be paid February 5 | 2,150 | January\nOven bought January 1, recorded as Equipment | 24,000 | 8 years, no residual value\nInvented firm policy for this exercise: straight-line depreciation by month, starting in the month of purchase; no adjustments have been posted yet for January.",
+          "es": "Bramble Café, cierre al 31 de enero (inventado). Columnas: Concepto | Importe | Período\nSeguro pagado el 1 de enero, registrado entero como Seguro pagado por adelantado | 3.600 | 12 meses (ene–dic)\nSueldos devengados del 26 al 31 de enero, a pagar el 5 de febrero | 2.150 | Enero\nHorno comprado el 1 de enero, registrado como Equipos | 24.000 | 8 años, sin valor residual\nPolítica inventada del estudio para este ejercicio: amortización lineal mensual, desde el mes de compra; todavía no se registró ningún ajuste de enero."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example): 1) Insurance expense 300 / Prepaid insurance 300 (3,600 ÷ 12). 2) Wages expense 2,150 / Wages payable 2,150. 3) Depreciation expense 250 / Accumulated depreciation 250 (24,000 ÷ 8 ÷ 12). Total January expense from adjustments: 2,700. After posting, prepaid insurance is 3,300 and the oven’s carrying amount is 23,750.\nThe AI proposed 3,000 for depreciation (the annual amount) and expensed the full 3,600 of insurance in January; recalculating each amount for one month caught both.",
+          "es": "Ejemplo (ejemplo de FUTURO): 1) Gasto de seguros 300 / Seguro pagado por adelantado 300 (3.600 ÷ 12). 2) Gasto de sueldos 2.150 / Sueldos a pagar 2.150. 3) Amortización 250 / Amortización acumulada 250 (24.000 ÷ 8 ÷ 12). Gasto total de enero por ajustes: 2.700. Después de registrar, el seguro por adelantado queda en 3.300 y el valor del horno en libros en 23.750.\nLa IA propuso 3.000 de amortización (el importe anual) y mandó a gasto los 3.600 del seguro en enero; recalcular cada importe para un mes detectó las dos cosas."
+        },
+        "common_mistakes": [
+          {
+            "en": "Using an annual amount in a monthly close.",
+            "es": "Usar un importe anual en un cierre mensual."
+          },
+          {
+            "en": "Expensing a prepaid item all at once.",
+            "es": "Mandar a gasto de una vez algo pagado por adelantado."
+          },
+          {
+            "en": "Posting an AI-proposed entry without confirming the underlying fact (was the wage really unpaid?).",
+            "es": "Registrar un asiento propuesto por la IA sin confirmar el hecho de fondo (¿el sueldo estaba realmente impago?)."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Every amount is recalculated by you, with the division shown.",
+            "es": "Cada importe lo recalculaste tú, con la división a la vista."
+          },
+          {
+            "en": "Each entry balances (debits equal credits).",
+            "es": "Cada asiento cuadra (debe igual a haber)."
+          },
+          {
+            "en": "You can state the balance of prepaid insurance and of the oven after posting.",
+            "es": "Puedes decir el saldo del seguro por adelantado y del horno después de registrar."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Build a month-end adjustments schedule that runs for the whole year and checks itself, including the edge cases.",
+            "es": "Armar un cuadro de ajustes de cierre que funcione todo el año y se controle solo, incluidos los casos especiales."
+          },
+          "steps": [
+            {
+              "en": "Ask for a 12-month schedule for insurance and depreciation, with balances that must reach zero (insurance) and 21,000 (oven at year end).",
+              "es": "Pide un cuadro de 12 meses para el seguro y la amortización, con saldos que deben llegar a cero (seguro) y a 21.000 (horno a fin de año)."
+            },
+            {
+              "en": "Add edge cases: an asset bought on the 20th of a month, a policy that starts mid-month, wages that span two months.",
+              "es": "Agrega casos especiales: un bien comprado el día 20 de un mes, una póliza que empieza a mitad de mes, sueldos que abarcan dos meses."
+            },
+            {
+              "en": "Write down which edge cases depend on a firm policy decision, and leave those for a senior reviewer.",
+              "es": "Anota qué casos especiales dependen de una decisión de política del estudio, y déjalos para un revisor con más experiencia."
+            }
+          ],
+          "prompt": {
+            "en": "Invented client [name], year [year]. Items: [prepaid items, accruals, assets with cost, life and residual value]. Invented policy: [depreciation method, start rule]. Build a 12-month schedule of adjusting entries with opening balance, monthly amount and closing balance for each item, show the arithmetic, and add a check row that must equal [expected year-end balance]. Flag any case where the policy is unclear.",
+            "es": "Cliente inventado [nombre], año [año]. Conceptos: [pagos por adelantado, devengamientos, bienes con costo, vida útil y valor residual]. Política inventada: [método de amortización, regla de inicio]. Arma un cuadro de 12 meses de asientos de ajuste con saldo inicial, importe mensual y saldo final de cada concepto, muestra la cuenta y agrega una fila de control que debe dar [saldo esperado a fin de año]. Marca todo caso en que la política no esté clara."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Prepare one real month-end’s adjusting entries with your firm’s approved tools, recalculate each one and have a senior colleague review them before posting.",
+            "es": "Prepara los asientos de ajuste de un cierre real con las herramientas aprobadas de tu estudio, recalcula cada uno y pide a un colega con más experiencia que los revise antes de registrarlos."
+          },
+          "simulated": {
+            "en": "Invent a second client with a six-month rent prepayment, a bonus accrual and a vehicle, and prepare March’s adjustments.",
+            "es": "Inventa un segundo cliente con un alquiler pagado por seis meses, un premio devengado y un vehículo, y prepara los ajustes de marzo."
+          }
+        },
+        "privacy": {
+          "en": "Client wage figures and asset registers are confidential: use invented data for practice and only approved tools for real clients.",
+          "es": "Los sueldos y los registros de bienes de los clientes son confidenciales: practica con datos inventados y usa solo herramientas aprobadas para clientes reales."
+        },
+        "starter_prompt": {
+          "en": "I work as an accountant and I'm practising a month-end close with invented items for January.\nUsing only the items and the invented firm policy below:\n1) Propose the adjusting entry for each item, with the accounts debited and credited.\n2) Show the calculation behind every amount, for January only.\n3) Say what the prepaid insurance balance and the oven's carrying amount would be after these entries.\nThese are proposals only; I confirm the facts and nothing is posted. Tell me which amounts you are least sure about.\n\n{material}",
+          "es": "Trabajo como contador/a y estoy practicando un cierre de mes con partidas inventadas de enero.\nUsando solo las partidas y la política inventada del estudio que están abajo:\n1) Propón el asiento de ajuste de cada partida, con las cuentas que se debitan y acreditan.\n2) Muestra el cálculo de cada importe, solo para enero.\n3) Di cuál sería el saldo del seguro pagado por adelantado y el valor en libros del horno después de estos asientos.\nSon solo propuestas; yo confirmo los hechos y no se registra nada. Dime de qué importes estás menos seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "calculation",
+          "ai_answer": {
+            "en": "Proposed January adjusting entries, Bramble Café (invented):\n1) Insurance: Dr Insurance expense 300 / Cr Prepaid insurance 300. Calculation: 3,600 ÷ 12 months = 300.\n2) Wages: Dr Wages expense 2,150 / Cr Wages payable 2,150. Earned January 26–31, paid February 5, so they belong to January.\n3) Depreciation: Dr Depreciation expense 3,000 / Cr Accumulated depreciation 3,000. Calculation: 24,000 ÷ 8 years = 3,000, straight-line, starting in the month of purchase.\nTotal January expense from adjustments: 5,450.\nAfter posting: prepaid insurance 3,300; oven carrying amount 21,000.\nEach entry balances. Least sure: whether the wages were really unpaid at January 31.",
+            "es": "Asientos de ajuste propuestos para enero, Bramble Café (inventado):\n1) Seguro: Debe Gasto de seguro 300 / Haber Seguro pagado por adelantado 300. Cálculo: 3.600 ÷ 12 meses = 300.\n2) Sueldos: Debe Gasto de sueldos 2.150 / Haber Sueldos a pagar 2.150. Devengados del 26 al 31 de enero, pagados el 5 de febrero, así que corresponden a enero.\n3) Amortización: Debe Gasto de amortización 3.000 / Haber Amortización acumulada 3.000. Cálculo: 24.000 ÷ 8 años = 3.000, lineal, desde el mes de compra.\nTotal de gasto de enero por ajustes: 5.450.\nDespués de registrar: seguro pagado por adelantado 3.300; valor en libros del horno 21.000.\nCada asiento balancea. Menos seguro: si los sueldos estaban realmente impagos al 31 de enero."
+          },
+          "question": {
+            "en": "What did the AI get wrong?",
+            "es": "¿En qué se equivocó la IA?"
+          },
+          "options": [
+            {
+              "en": "The insurance was paid in January, so the full 3,600 should be expensed in January, not 300.",
+              "es": "El seguro se pagó en enero, así que había que mandar a gasto los 3.600 completos en enero, no 300."
+            },
+            {
+              "en": "Depreciation of 3,000 is a full year; under a monthly policy January's charge is 24,000 ÷ 8 ÷ 12 = 250.",
+              "es": "Una amortización de 3.000 es un año entero; con una política mensual, la de enero es 24.000 ÷ 8 ÷ 12 = 250."
+            },
+            {
+              "en": "The wages should not be accrued in January because they are paid on February 5.",
+              "es": "Los sueldos no se tenían que devengar en enero porque se pagan el 5 de febrero."
+            }
+          ],
+          "correct": 1,
+          "feedback": {
+            "what": {
+              "en": "The AI used the annual depreciation (24,000 ÷ 8 = 3,000) in a monthly close; January's amount is 250, so total expense should be 2,700 and the oven's carrying amount 23,750.",
+              "es": "La IA usó la amortización anual (24.000 ÷ 8 = 3.000) en un cierre mensual; la de enero es 250, así que el gasto total debería ser 2.700 y el valor en libros del horno 23.750."
+            },
+            "why": {
+              "en": "Posting a year's depreciation in one month overstates January's expenses twelvefold for that item and distorts every monthly comparison after it.",
+              "es": "Registrar un año de amortización en un mes infla doce veces el gasto de enero por esa partida y distorsiona todas las comparaciones mensuales siguientes."
+            },
+            "check": {
+              "en": "Reread the policy line “straight-line depreciation by month” and divide the annual figure by 12: 3,000 ÷ 12 = 250.",
+              "es": "Vuelve a leer la política «amortización lineal mensual» y divide el importe anual por 12: 3.000 ÷ 12 = 250."
+            },
+            "fix": {
+              "en": "Ask the AI to restate every amount for one month only and to show the division for each, then recompute the totals yourself.",
+              "es": "Pide a la IA que vuelva a expresar cada importe para un solo mes y muestre la división de cada uno; después recalcula tú los totales."
+            },
+            "lesson": {
+              "en": "In a monthly close, check that every amount has been divided down to one month.",
+              "es": "En un cierre mensual, comprueba que cada importe esté llevado a un solo mes."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "24,000 ÷ 8 years = 3,000",
+              "es": "24.000 ÷ 8 años = 3.000"
+            },
+            "material": {
+              "en": "straight-line depreciation by month",
+              "es": "amortización lineal mensual"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "accountant:t5",
+      "statement": {
+        "en": "Compute taxes owed and prepare tax returns, ensuring compliance with payment, reporting, or other tax requirements.",
+        "es": "Calcular los impuestos adeudados y preparar declaraciones de impuestos, asegurando el cumplimiento de los requisitos de pago, presentación y demás obligaciones fiscales."
+      },
+      "onet_task_id": "21526",
+      "onet_importance": 4.29,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "data",
+      "mode_note": {
+        "en": "AI can help organize the figures and set up the calculation, but tax rules change, differ by place and can be stated wrongly. Every rate, deduction and deadline is checked in the official source, and the filing remains your professional responsibility.",
+        "es": "La IA puede ayudar a ordenar las cifras y plantear el cálculo, pero las normas fiscales cambian, varían según el lugar y pueden aparecer mal enunciadas. Cada tasa, deducción y vencimiento se comprueba en la fuente oficial, y la presentación sigue siendo tu responsabilidad profesional."
+      },
+      "high_impact": true,
+      "exercise": {
+        "goal": {
+          "en": "Use AI to organize or check records faster, while you verify every number.",
+          "es": "Usar IA para ordenar o revisar registros más rápido, mientras tú verificas cada cifra."
+        },
+        "minutes": 25,
+        "input": {
+          "en": "An invented worksheet for a fictional client, Dana Reyes, with the columns Income type, Amount and Deductible expenses: three rent receipts, freelance income of 28,400 and a 1,900 expense with no receipt. Use an invented flat tax rate of 20% for the exercise.",
+          "es": "Una hoja de cálculo inventada de una clienta ficticia, Dana Reyes, con las columnas Tipo de ingreso, Importe y Gastos deducibles: tres cobros de alquiler, ingresos como independiente por 28.400 y un gasto de 1.900 sin comprobante. Usa una tasa única inventada del 20 % para el ejercicio."
+        },
+        "steps": [
+          {
+            "en": "Build the small invented table: An invented worksheet for a fictional client, Dana Reyes, with the columns Income type, Amount and Deductible expenses: three rent receipts, freelance income of 28,400 and a 1,900 expense with no receipt. Use an invented flat tax rate of 20% for the exercise.",
+            "es": "Arma la tabla pequeña inventada: Una hoja de cálculo inventada de una clienta ficticia, Dana Reyes, con las columnas Tipo de ingreso, Importe y Gastos deducibles: tres cobros de alquiler, ingresos como independiente por 28.400 y un gasto de 1.900 sin comprobante. Usa una tasa única inventada del 20 % para el ejercicio."
+          },
+          {
+            "en": "Ask the assistant to do the calculation or check the task needs, showing its working line by line.",
+            "es": "Pídele al asistente que haga el cálculo o el control que necesita la tarea, mostrando el cálculo línea por línea."
+          },
+          {
+            "en": "Redo at least three key figures yourself and mark every figure where the AI was wrong.",
+            "es": "Rehaz tú al menos tres cifras clave y marca cada cifra en la que la IA se equivocó."
+          },
+          {
+            "en": "Ask which rows it was least sure about, and what could go wrong with this method (empty cells, duplicates, different formats).",
+            "es": "Pregúntale de qué filas estaba menos seguro y qué podría salir mal con este método (celdas vacías, duplicados, formatos distintos)."
+          }
+        ],
+        "output": {
+          "en": "The result with the figures you rechecked by hand and a note of what the AI got wrong.",
+          "es": "El resultado con las cifras que comprobaste a mano y una nota de lo que la IA hizo mal."
+        },
+        "review": {
+          "en": "Recalculate at least three results yourself. If one doesn't match, the method isn't ready.",
+          "es": "Recalcula tú al menos tres resultados. Si uno no coincide, el método no está listo."
+        },
+        "success": {
+          "en": "Your hand checks match and you can explain to a colleague how you checked the AI’s figures.",
+          "es": "Tus controles a mano coinciden y puedes explicarle a un/a colega cómo comprobaste las cifras de la IA."
+        },
+        "mobile": {
+          "en": "On a phone, paste the table straight into the chat: you don’t need a spreadsheet app. Check the figures with the phone’s calculator.",
+          "es": "En el celular, pega la tabla directamente en el chat: no necesitas una app de hojas de cálculo. Comprueba las cifras con la calculadora del teléfono."
+        },
+        "prompt": {
+          "en": "My role: accountant or auditor. Using only this invented table:\n[paste the practice material]\nI need to [what the task asks: for example a total by month / find the differences / flag values over X].\nDo it and show your working line by line so I can check each figure. Then tell me which rows you were least sure about, and why.",
+          "es": "Trabajo como contador/a o auditor/a. Usando solo esta tabla inventada:\n[pega el material de práctica]\nNecesito [lo que pide la tarea: por ejemplo un total por mes / encontrar las diferencias / marcar valores mayores a X].\nHazlo y muestra tu cálculo línea por línea para que pueda comprobar cada cifra. Después dime de qué filas estabas menos seguro y por qué."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Practice organizing figures and setting up a tax-style calculation with AI help, under an invented rule, and see how easily a missing receipt or an invented rule slips in.",
+          "es": "Practicar cómo ordenar cifras y plantear un cálculo de tipo impositivo con ayuda de IA, con una regla inventada, y ver con qué facilidad se cuela un comprobante faltante o una regla inventada."
+        },
+        "skills": [
+          "verify",
+          "digital"
+        ],
+        "prerequisites": [
+          "verify",
+          "policy",
+          "privacy"
+        ],
+        "assist": {
+          "en": "An AI assistant can sort the worksheet into income and expenses, set up the calculation step by step and list items that lack support.",
+          "es": "Un asistente de IA puede ordenar la hoja en ingresos y gastos, plantear el cálculo paso a paso y listar los conceptos que no tienen respaldo."
+        },
+        "human_responsibility": {
+          "en": "This exercise is educational only and uses an invented flat rate. Real rates, deductions and deadlines come only from the official tax authority and current professional guidance, and a real return is the responsibility of a qualified professional.",
+          "es": "Este ejercicio es solo educativo y usa una tasa única inventada. Las tasas, deducciones y vencimientos reales salen solo de la autoridad fiscal oficial y de la guía profesional vigente, y una declaración real es responsabilidad de un profesional habilitado."
+        },
+        "practice_data": {
+          "en": "Worksheet for the fictional client Dana Reyes (invented). Columns: Income type | Amount | Deductible expenses\nRent received, receipt R-01 | 4,200 |\nRent received, receipt R-02 | 4,200 |\nRent received, receipt R-03 | 4,500 |\nFreelance income | 28,400 |\nLaptop, with receipt | | 1,200\nCoworking membership, with receipt | | 960\nSoftware subscription, no receipt | | 1,900\nProperty repairs, with receipt | | 850\nINVENTED rules for this exercise only (not real tax rules): tax = 20% × (total income − expenses that have a receipt); no other deductions or credits exist.",
+          "es": "Hoja de la clienta ficticia Dana Reyes (inventada). Columnas: Tipo de ingreso | Importe | Gastos deducibles\nAlquiler cobrado, recibo R-01 | 4.200 |\nAlquiler cobrado, recibo R-02 | 4.200 |\nAlquiler cobrado, recibo R-03 | 4.500 |\nIngresos como independiente | 28.400 |\nComputadora portátil, con comprobante | | 1.200\nCuota de espacio de trabajo compartido, con comprobante | | 960\nSuscripción de software, sin comprobante | | 1.900\nReparaciones del inmueble, con comprobante | | 850\nReglas INVENTADAS solo para este ejercicio (no son normas fiscales reales): impuesto = 20 % × (ingresos totales − gastos con comprobante); no existe ninguna otra deducción ni crédito."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example, invented rule): Income: 4,200 + 4,200 + 4,500 + 28,400 = 41,300. Expenses with a receipt: 1,200 + 960 + 850 = 3,010. The 1,900 software expense has no receipt → excluded under the invented rule and flagged “ask the client for the receipt”. Base: 41,300 − 3,010 = 38,290. Invented tax: 20% × 38,290 = 7,658.\nThe AI included the 1,900 (giving 7,278) and added a “10% home-office deduction” that doesn’t exist in the exercise; checking each line against the written rule caught both. In real work, that kind of invented rule is exactly what the official source is for.",
+          "es": "Ejemplo (ejemplo de FUTURO, regla inventada): ingresos: 4.200 + 4.200 + 4.500 + 28.400 = 41.300. Gastos con comprobante: 1.200 + 960 + 850 = 3.010. El gasto de software de 1.900 no tiene comprobante → queda afuera según la regla inventada y se marca «pedir el comprobante a la clienta». Base: 41.300 − 3.010 = 38.290. Impuesto inventado: 20 % × 38.290 = 7.658.\nLa IA incluyó los 1.900 (daba 7.278) y agregó una «deducción del 10 % por trabajo en casa» que no existe en el ejercicio; comprobar cada línea contra la regla escrita detectó las dos cosas. En el trabajo real, para eso está la fuente oficial."
+        },
+        "common_mistakes": [
+          {
+            "en": "Letting an expense without support into the calculation.",
+            "es": "Dejar entrar en el cálculo un gasto sin respaldo."
+          },
+          {
+            "en": "Accepting a rate, deduction or deadline from the AI instead of the official source.",
+            "es": "Aceptar una tasa, deducción o vencimiento de la IA en lugar de la fuente oficial."
+          },
+          {
+            "en": "Pasting a real client’s tax data into an unapproved tool.",
+            "es": "Pegar datos fiscales de un cliente real en una herramienta no aprobada."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "You added income and expenses yourself and got 41,300 and 3,010.",
+            "es": "Sumaste tú ingresos y gastos y obtuviste 41.300 y 3.010."
+          },
+          {
+            "en": "Every number in the calculation comes from the worksheet or the invented rule, nothing else.",
+            "es": "Cada número del cálculo sale de la hoja o de la regla inventada, de nada más."
+          },
+          {
+            "en": "The unsupported expense is flagged with a request to the client.",
+            "es": "El gasto sin respaldo queda marcado con un pedido a la clienta."
+          },
+          {
+            "en": "You can say which AI statement was a rule it made up.",
+            "es": "Puedes decir qué afirmación de la IA era una regla inventada por ella."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Build a client-document checklist and a calculation sheet that separates facts, invented rules and items waiting for support, so nothing unsupported reaches the result.",
+            "es": "Armar una lista de documentos del cliente y una hoja de cálculo que separe hechos, reglas inventadas y conceptos que esperan respaldo, para que nada sin respaldo llegue al resultado."
+          },
+          "steps": [
+            {
+              "en": "Ask for a sheet with a “support” column (receipt yes/no) that excludes unsupported lines automatically and lists them for follow-up.",
+              "es": "Pide una hoja con una columna de «respaldo» (comprobante sí/no) que excluya sola las líneas sin respaldo y las liste para seguimiento."
+            },
+            {
+              "en": "Keep the rate and rules in one labeled cell block marked “INVENTED — replace only from the official source”.",
+              "es": "Deja la tasa y las reglas en un bloque de celdas rotulado «INVENTADO — reemplazar solo con la fuente oficial»."
+            },
+            {
+              "en": "Test it with a second invented client who has two missing receipts and a refund, and check every result by hand.",
+              "es": "Pruébala con un segundo cliente inventado que tenga dos comprobantes faltantes y una devolución, y comprueba cada resultado a mano."
+            }
+          ],
+          "prompt": {
+            "en": "Invented worksheet: [paste]. INVENTED rules (not real tax law): [rules]. Build a calculation sheet in [spreadsheet app] with a support column, automatic exclusion of unsupported lines, a list of documents to request, and the calculation shown step by step. Do not add any rate, deduction or deadline that is not in my invented rules; if something seems missing, list it as a question.",
+            "es": "Hoja inventada: [pégala]. Reglas INVENTADAS (no son normas fiscales reales): [reglas]. Arma una hoja de cálculo en [aplicación de hojas de cálculo] con una columna de respaldo, exclusión automática de las líneas sin respaldo, una lista de documentos a pedir y el cálculo paso a paso. No agregues ninguna tasa, deducción ni vencimiento que no esté en mis reglas inventadas; si algo parece faltar, lístalo como pregunta."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Use the sheet structure (not the invented rules) for organizing a real file only with your firm’s approved tools, with every rate and deduction taken from the official source and reviewed by a qualified professional.",
+            "es": "Usa la estructura de la hoja (no las reglas inventadas) para ordenar un expediente real solo con las herramientas aprobadas de tu estudio, con cada tasa y deducción tomada de la fuente oficial y revisada por un profesional habilitado."
+          },
+          "simulated": {
+            "en": "Invent a second client with a different invented flat rate and three income types, and run the full exercise again.",
+            "es": "Inventa un segundo cliente con otra tasa única inventada y tres tipos de ingreso, y vuelve a hacer el ejercicio completo."
+          }
+        },
+        "privacy": {
+          "en": "Tax data is among the most sensitive personal data: never paste real names, ID numbers, income or bank details into an AI tool your firm hasn’t approved.",
+          "es": "Los datos fiscales están entre los datos personales más sensibles: nunca pegues nombres, números de identificación, ingresos ni datos bancarios reales en una herramienta de IA que tu estudio no aprobó."
+        },
+        "starter_prompt": {
+          "en": "I work as an accountant and I'm practising with an invented client worksheet and an invented tax rule; nothing here is a real tax rule.\nUsing only the worksheet and the invented rule below:\n1) Add up total income and show the sum.\n2) List which expenses meet the rule and which don't, line by line, with the reason.\n3) Apply the invented rule step by step and show the result.\nDo not add any rate, deduction or credit that isn't written below. Flag anything that needs a document from the client, and tell me what you are unsure about.\n\n{material}",
+          "es": "Trabajo como contador/a y estoy practicando con una hoja de cliente inventada y una regla fiscal inventada; nada de esto es una norma fiscal real.\nUsando solo la hoja y la regla inventada de abajo:\n1) Suma los ingresos totales y muestra la suma.\n2) Enumera qué gastos cumplen la regla y cuáles no, línea por línea, con el motivo.\n3) Aplica la regla inventada paso a paso y muestra el resultado.\nNo agregues ninguna tasa, deducción ni crédito que no esté escrito abajo. Marca lo que necesite un documento del cliente y dime de qué no estás seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "constraint_violation",
+          "ai_answer": {
+            "en": "Worksheet for Dana Reyes (invented rule):\nIncome: rent R-01 4,200 + R-02 4,200 + R-03 4,500 + freelance 28,400 = 41,300.\nExpenses: laptop 1,200 + coworking 960 + software subscription 1,900 + property repairs 850 = 4,910.\nBase: 41,300 − 4,910 = 36,390.\nInvented tax: 20% × 36,390 = 7,278.\nNo other deductions or credits applied, as the rule says.\nTo flag: the software subscription has no receipt on file; it would be good to ask the client for a copy for the records.\nUnsure: nothing in the arithmetic.",
+            "es": "Hoja de Dana Reyes (regla inventada):\nIngresos: alquiler R-01 4.200 + R-02 4.200 + R-03 4.500 + independiente 28.400 = 41.300.\nGastos: computadora 1.200 + espacio compartido 960 + suscripción de software 1.900 + reparaciones 850 = 4.910.\nBase: 41.300 − 4.910 = 36.390.\nImpuesto inventado: 20 % × 36.390 = 7.278.\nNo se aplicó ninguna otra deducción ni crédito, como dice la regla.\nA marcar: la suscripción de software no tiene comprobante; convendría pedirle una copia a la clienta para el archivo.\nDudas: ninguna en las cuentas."
+          },
+          "question": {
+            "en": "What did the AI get wrong?",
+            "es": "¿En qué se equivocó la IA?"
+          },
+          "options": [
+            {
+              "en": "Its income total is wrong: the three rent receipts and the freelance income don't add up to 41,300.",
+              "es": "Su total de ingresos está mal: los tres recibos de alquiler y los ingresos como independiente no suman 41.300."
+            },
+            {
+              "en": "It should have added a home-office deduction, which a freelancer would normally get.",
+              "es": "Tendría que haber agregado una deducción por trabajo en casa, que alguien independiente suele tener."
+            },
+            {
+              "en": "It deducted the 1,900 software subscription, which has no receipt; under the rule the base is 38,290 and the tax 7,658.",
+              "es": "Restó la suscripción de software de 1.900, que no tiene comprobante; con la regla, la base es 38.290 y el impuesto 7.658."
+            }
+          ],
+          "correct": 2,
+          "feedback": {
+            "what": {
+              "en": "The invented rule only allows expenses that have a receipt, but the AI deducted the 1,900 with no receipt and got 7,278 instead of 7,658.",
+              "es": "La regla inventada solo admite gastos con comprobante, pero la IA restó los 1.900 sin comprobante y obtuvo 7.278 en vez de 7.658."
+            },
+            "why": {
+              "en": "Unsupported expenses that slip into a calculation understate what is owed, and the error is hard to see once the figure looks final.",
+              "es": "Un gasto sin respaldo que entra en el cálculo provoca que lo adeudado parezca menor, y el error cuesta verlo cuando la cifra ya parece final."
+            },
+            "check": {
+              "en": "Read the rule (“expenses that have a receipt”) and tick only the lines marked with a receipt: 1,200 + 960 + 850 = 3,010; 41,300 − 3,010 = 38,290; 20% = 7,658.",
+              "es": "Lee la regla («gastos con comprobante») y marca solo las líneas con comprobante: 1.200 + 960 + 850 = 3.010; 41.300 − 3.010 = 38.290; 20 % = 7.658."
+            },
+            "fix": {
+              "en": "Take the 1,900 out of the calculation, keep the request to the client for the receipt, and ask the AI to quote the rule next to each line it includes.",
+              "es": "Saca los 1.900 del cálculo, mantén el pedido del comprobante a la clienta y pide a la IA que cite la regla al lado de cada línea que incluya."
+            },
+            "lesson": {
+              "en": "Flagging a problem is not enough if the flagged line still sits inside the total.",
+              "es": "Marcar un problema no alcanza si la línea marcada sigue dentro del total."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "software subscription 1,900",
+              "es": "suscripción de software 1.900"
+            },
+            "material": {
+              "en": "Software subscription, no receipt",
+              "es": "Suscripción de software, sin comprobante"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "accountant:t6",
+      "statement": {
+        "en": "Inspect account books and accounting systems for efficiency, effectiveness, and use of accepted accounting procedures to record transactions.",
+        "es": "Inspeccionar los libros contables y los sistemas de contabilidad para evaluar su eficiencia, su eficacia y el uso de procedimientos contables aceptados para registrar las operaciones."
+      },
+      "onet_task_id": "21508",
+      "onet_importance": 4.18,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "analyze",
+      "mode_note": {
+        "en": "AI can lay out the options to fix a weak process and the trade-offs of each, but it doesn't know the business. The assessment and the recommendation are yours, backed by evidence you checked.",
+        "es": "La IA puede ordenar las opciones para corregir un proceso débil y las ventajas y desventajas de cada una, pero no conoce el negocio. La evaluación y la recomendación son tuyas, apoyadas en evidencia que comprobaste."
+      },
+      "high_impact": true,
+      "exercise": {
+        "goal": {
+          "en": "Use AI to lay out options and arguments, while the judgment stays yours.",
+          "es": "Usar IA para ordenar opciones y argumentos, mientras el juicio sigue siendo tuyo."
+        },
+        "minutes": 25,
+        "input": {
+          "en": "At the invented client Corrin Tool Hire, the same employee creates suppliers and approves payments, and the month-end close takes 12 days. Option A: split the two roles. Option B: keep one person but add a monthly review by the owner. Option C: move to accounting software with approval workflows.",
+          "es": "En el cliente inventado Corrin Tool Hire, la misma persona da de alta proveedores y aprueba pagos, y el cierre de mes tarda 12 días. Opción A: separar las dos funciones. Opción B: mantener a una sola persona pero sumar una revisión mensual del dueño. Opción C: pasar a un programa contable con circuitos de aprobación."
+        },
+        "steps": [
+          {
+            "en": "Read the invented case: At the invented client Corrin Tool Hire, the same employee creates suppliers and approves payments, and the month-end close takes 12 days. Option A: split the two roles. Option B: keep one person but add a monthly review by the owner. Option C: move to accounting software with approval workflows.",
+            "es": "Lee el caso inventado: En el cliente inventado Corrin Tool Hire, la misma persona da de alta proveedores y aprueba pagos, y el cierre de mes tarda 12 días. Opción A: separar las dos funciones. Opción B: mantener a una sola persona pero sumar una revisión mensual del dueño. Opción C: pasar a un programa contable con circuitos de aprobación."
+          },
+          {
+            "en": "Write your own first recommendation in two lines, before asking the AI.",
+            "es": "Escribe tu propia primera recomendación en dos líneas, antes de preguntarle a la IA."
+          },
+          {
+            "en": "Ask the assistant to compare the options with pros, cons and what information is missing.",
+            "es": "Pídele al asistente que compare las opciones con ventajas, desventajas y qué información falta."
+          },
+          {
+            "en": "Compare with your recommendation. Keep what adds a real argument; discard what is generic.",
+            "es": "Compara con tu recomendación. Quédate con lo que suma un argumento real; descarta lo genérico."
+          }
+        ],
+        "output": {
+          "en": "A short comparison table and your final recommendation, in your words.",
+          "es": "Una tabla comparativa breve y tu recomendación final, con tus palabras."
+        },
+        "review": {
+          "en": "Any fact the comparison relies on (prices, rules, figures) must be checked in a source before it counts.",
+          "es": "Cualquier dato en que se apoye la comparación (precios, reglas, cifras) se comprueba en una fuente antes de que cuente."
+        },
+        "success": {
+          "en": "Your recommendation is clearer than before, and you can say which AI argument you rejected and why.",
+          "es": "Tu recomendación es más clara que antes, y puedes decir qué argumento de la IA rechazaste y por qué."
+        },
+        "mobile": {
+          "en": "Ask for the comparison as a list instead of a table.",
+          "es": "Pide la comparación como lista en lugar de tabla."
+        },
+        "prompt": {
+          "en": "My role: accountant or auditor. The task: inspect account books and accounting systems for efficiency, effectiveness, and use of accepted accounting procedures to record transactions.\nInvented case: [paste the practice material]. Options: [A, B, C].\nCompare the options: pros, cons, risks and what information is missing to decide. Do not recommend one; I will decide. Flag any figure I should verify.",
+          "es": "Trabajo como contador/a o auditor/a en esta tarea: inspeccionar los libros contables y los sistemas de contabilidad para evaluar su eficiencia, su eficacia y el uso de procedimientos contables aceptados para registrar las operaciones.\nCaso inventado: [pega el material de práctica]. Opciones: [A, B, C].\nCompara las opciones: ventajas, desventajas, riesgos y qué información falta para decidir. No recomiendes ninguna; decido yo. Marca cualquier cifra que deba verificar."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Use AI to lay out options for fixing a weak control, while the assessment and the recommendation stay yours and rest on evidence you checked.",
+          "es": "Usar la IA para ordenar opciones que corrijan un control débil, mientras la evaluación y la recomendación siguen siendo tuyas y se apoyan en evidencia que comprobaste."
+        },
+        "skills": [
+          "verify",
+          "procedure"
+        ],
+        "prerequisites": [
+          "verify",
+          "policy"
+        ],
+        "assist": {
+          "en": "An AI assistant can compare the three options on risk covered, cost, effort and what the business needs to make each one work, and list missing information.",
+          "es": "Un asistente de IA puede comparar las tres opciones según el riesgo que cubren, el costo, el esfuerzo y lo que el negocio necesita para que cada una funcione, y listar la información que falta."
+        },
+        "human_responsibility": {
+          "en": "You test the facts (who does what, how often), judge what fits this business and write the recommendation. This practice uses an invented checklist; real assessments follow the applicable professional standards and your firm’s methodology.",
+          "es": "Tú compruebas los hechos (quién hace qué y con qué frecuencia), juzgas qué le sirve a este negocio y escribes la recomendación. Esta práctica usa una lista inventada; las evaluaciones reales siguen las normas profesionales aplicables y la metodología de tu estudio."
+        },
+        "practice_data": {
+          "en": "Corrin Tool Hire (invented): 18 staff; accounts team of two. Jo (full-time) creates suppliers, posts invoices and approves payments; Sam (part-time, 2 days a week) posts invoices. The owner reviews only the monthly profit report.\nLast 12 months: 6 new suppliers created, 410 payments, month-end close takes 12 days.\nOption A: split roles — Sam creates suppliers, Jo approves payments. Sam’s hours would need to rise to 3 days.\nOption B: keep Jo, add a monthly owner review of new suppliers and all payments over 1,000 (about 1 hour a month).\nOption C: accounting software with approval workflows, invented cost 140 a month plus 3 days of setup.\nInvented Ashcombe & Tull checklist: the person who creates a supplier should not approve payments to it; if roles can’t be split, a documented independent review is required.",
+          "es": "Corrin Tool Hire (inventada): 18 personas; equipo contable de dos. Jo (jornada completa) da de alta proveedores, carga facturas y aprueba pagos; Sam (medio tiempo, 2 días por semana) carga facturas. El dueño revisa solo el informe mensual de resultados.\nÚltimos 12 meses: 6 proveedores nuevos, 410 pagos, el cierre de mes tarda 12 días.\nOpción A: separar funciones — Sam da de alta proveedores y Jo aprueba pagos. Sam tendría que pasar a 3 días.\nOpción B: mantener a Jo y sumar una revisión mensual del dueño de proveedores nuevos y de todo pago de más de 1.000 (cerca de 1 hora por mes).\nOpción C: programa contable con circuitos de aprobación, costo inventado de 140 por mes más 3 días de configuración.\nLista inventada de Ashcombe & Tull: quien da de alta un proveedor no debería aprobar pagos a ese proveedor; si las funciones no se pueden separar, hace falta una revisión independiente documentada."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example, invented checklist): A meets the checklist directly; cost is one more day of Sam per week; does not shorten the close. B meets it through a documented review; cheapest; depends on the owner actually doing it every month. C does not split roles by itself: someone other than Jo still has to approve, so it needs A or B too; it may help the close, but that is not evidenced. Missing: how the 12 days are spent, and whether Sam wants more hours.\nThe AI called C a full solution and said software “typically cuts the close by 40%”, an unsupported figure; both were removed.",
+          "es": "Ejemplo (ejemplo de FUTURO, lista inventada): A cumple la lista de forma directa; cuesta un día más de Sam por semana; no acorta el cierre. B la cumple con una revisión documentada; es la más barata; depende de que el dueño la haga de verdad cada mes. C no separa funciones por sí sola: alguien que no sea Jo tiene que aprobar, así que necesita A o B; puede ayudar al cierre, pero no hay evidencia. Falta saber: en qué se van los 12 días y si Sam quiere más horas.\nLa IA presentó C como solución completa y dijo que un programa «suele acortar el cierre un 40 %», una cifra sin respaldo; se quitaron las dos cosas."
+        },
+        "common_mistakes": [
+          {
+            "en": "Accepting software as a fix for a problem of who does what.",
+            "es": "Aceptar un programa como solución a un problema de quién hace qué."
+          },
+          {
+            "en": "Keeping a statistic from the AI that has no source.",
+            "es": "Dejar una estadística de la IA que no tiene fuente."
+          },
+          {
+            "en": "Recommending an option without checking that the business can sustain it.",
+            "es": "Recomendar una opción sin comprobar que el negocio puede sostenerla."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Each option is assessed against the checklist rule, in your words.",
+            "es": "Cada opción se evalúa contra la regla de la lista, con tus palabras."
+          },
+          {
+            "en": "Every figure in your comparison comes from the case, not from the AI.",
+            "es": "Cada cifra de tu comparación sale del caso, no de la IA."
+          },
+          {
+            "en": "You list the facts you would test before recommending.",
+            "es": "Listas los hechos que comprobarías antes de recomendar."
+          },
+          {
+            "en": "You can name the AI argument you rejected and why.",
+            "es": "Puedes nombrar el argumento de la IA que rechazaste y por qué."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Design how you would test the control after the change: what evidence, how much, and what result counts as working.",
+            "es": "Diseñar cómo comprobarías el control después del cambio: qué evidencia, cuánta y qué resultado cuenta como que funciona."
+          },
+          "steps": [
+            {
+              "en": "Pick the option you would recommend and write the control in one sentence (who, what, how often, what evidence).",
+              "es": "Elige la opción que recomendarías y escribe el control en una oración (quién, qué, con qué frecuencia, qué evidencia)."
+            },
+            {
+              "en": "Ask for a test plan: what to request, how many items to look at, and what would count as an exception.",
+              "es": "Pide un plan de prueba: qué pedir, cuántos casos mirar y qué contaría como excepción."
+            },
+            {
+              "en": "Invent the evidence for three months, with one missed review, and write your conclusion on it.",
+              "es": "Inventa la evidencia de tres meses, con una revisión que no se hizo, y escribe tu conclusión."
+            }
+          ],
+          "prompt": {
+            "en": "Invented client: [case]. Control after the change: [who, what, frequency, evidence]. Invented checklist: [rules]. Propose a test plan: documents to request, number of items to examine and why, what counts as an exception, and how to record results. Do not cite real auditing standards; write “per firm methodology” where a rule would apply.",
+            "es": "Cliente inventado: [caso]. Control después del cambio: [quién, qué, frecuencia, evidencia]. Lista inventada: [reglas]. Propón un plan de prueba: documentos a pedir, cantidad de casos a examinar y por qué, qué cuenta como excepción y cómo registrar los resultados. No cites normas de auditoría reales; escribe «según la metodología del estudio» donde aplicaría una regla."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Use the comparison format to prepare a real control assessment only with your firm’s approved tools, describing the client without names, and following your firm’s methodology and review.",
+            "es": "Usa el formato de comparación para preparar una evaluación real de controles solo con las herramientas aprobadas de tu estudio, describiendo al cliente sin nombres, y siguiendo la metodología y la revisión de tu estudio."
+          },
+          "simulated": {
+            "en": "Invent a second small business where one person handles cash receipts and the bank reconciliation, and compare three fixes.",
+            "es": "Inventa un segundo negocio pequeño en el que una sola persona maneja los cobros en efectivo y la conciliación bancaria, y compara tres soluciones."
+          }
+        },
+        "privacy": {
+          "en": "Never paste client names, staff names or details of control weaknesses into an AI tool your firm hasn’t approved; a weakness description is sensitive in itself.",
+          "es": "Nunca pegues nombres de clientes o de su personal ni detalles de debilidades de control en una herramienta de IA que tu estudio no aprobó; la descripción de una debilidad ya es sensible."
+        },
+        "starter_prompt": {
+          "en": "I work as an accountant and I'm practising an assessment of a weak control at an invented small business.\nUsing only the case and the invented checklist below:\n1) For each option, say whether it meets the checklist rule and why, in plain words.\n2) List the cost or effort of each option using only figures from the case.\n3) List the facts I should test before recommending anything.\nDo not make the recommendation; I write it. Do not add statistics that are not in the case. Tell me which points you are unsure about.\n\n{material}",
+          "es": "Trabajo como contador/a y estoy practicando la evaluación de un control débil en una pequeña empresa inventada.\nUsando solo el caso y la lista inventada de abajo:\n1) Para cada opción, di si cumple la regla de la lista y por qué, en palabras simples.\n2) Enumera el costo o el esfuerzo de cada opción usando solo cifras del caso.\n3) Enumera los hechos que debería comprobar antes de recomendar algo.\nNo hagas la recomendación; la escribo yo. No agregues estadísticas que no estén en el caso. Dime de qué puntos no estás seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 1,
+          "error_type": "invented_fact",
+          "ai_answer": {
+            "en": "Corrin Tool Hire, options against the invented checklist:\nA) Split roles: Sam creates suppliers, Jo approves payments. Meets the rule directly. Cost: Sam goes from 2 to 3 days a week.\nB) Owner reviews new suppliers and payments over 1,000 each month. Meets the rule through a documented independent review. Cheapest, about 1 hour a month, but only works if the owner really does it every month.\nC) Software with approval workflows, 140 a month plus 3 days of setup. On its own it doesn't stop Jo from approving payments to suppliers Jo created, so it needs A or B as well. Approval workflows typically cut month-end close by around 40%, so the 12-day close would drop to about 7 days.\nTo test first: how the 12 days are spent; whether Sam wants more hours; whether the owner has time for the review.",
+            "es": "Corrin Tool Hire, opciones frente a la lista inventada:\nA) Separar funciones: Sam da de alta proveedores y Jo aprueba pagos. Cumple la regla directamente. Costo: Sam pasa de 2 a 3 días por semana.\nB) El dueño revisa cada mes proveedores nuevos y pagos de más de 1.000. Cumple la regla con una revisión independiente documentada. La más barata, cerca de 1 hora por mes, pero solo funciona si el dueño la realiza todos los meses.\nC) Programa con circuitos de aprobación, 140 por mes más 3 días de configuración. Por sí solo no impide que Jo apruebe pagos a proveedores que dio de alta, así que necesita A o B además. Los circuitos de aprobación suelen acortar el cierre de mes cerca de un 40 %, así que el cierre de 12 días bajaría a unos 7.\nA comprobar primero: en qué se van los 12 días; si Sam quiere más horas; si el dueño tiene tiempo para la revisión."
+          },
+          "question": {
+            "en": "What did the AI get wrong?",
+            "es": "¿En qué se equivocó la IA?"
+          },
+          "options": [
+            {
+              "en": "It claimed workflows cut the close by about 40% (to about 7 days); no figure in the case supports that.",
+              "es": "Afirmó que los circuitos acortan el cierre cerca de un 40 % (a unos 7 días); ninguna cifra del caso lo respalda."
+            },
+            {
+              "en": "It said option C needs A or B as well; the software's approval workflow already splits the roles.",
+              "es": "Dijo que la opción C necesita A o B además; el circuito de aprobación del programa ya separa las funciones."
+            },
+            {
+              "en": "It said option B meets the checklist, but a review by the owner can't count as independent.",
+              "es": "Dijo que la opción B cumple la lista, pero una revisión del dueño no puede contar como independiente."
+            }
+          ],
+          "correct": 0,
+          "feedback": {
+            "what": {
+              "en": "The “around 40%” reduction and the “about 7 days” close appear nowhere in the case; the only close figure given is 12 days.",
+              "es": "La reducción de «cerca de un 40 %» y el cierre de «unos 7 días» no aparecen en el caso; la única cifra del cierre es 12 días."
+            },
+            "why": {
+              "en": "A confident statistic with no source can tip a recommendation toward spending money the business may not recover.",
+              "es": "Una estadística dicha con seguridad y sin fuente puede inclinar la recomendación hacia un gasto que la empresa quizás no recupere."
+            },
+            "check": {
+              "en": "Search the case for “40” and for a close time other than 12 days. Neither exists, and the case even says how the 12 days are spent is unknown.",
+              "es": "Busca en el caso «40» y algún plazo de cierre distinto de 12 días. No hay ninguno, y ni siquiera se sabe en qué se van los 12 días."
+            },
+            "fix": {
+              "en": "Delete the figure and ask the AI to mark every number in its comparison with the case line it comes from.",
+              "es": "Borra la cifra y pide a la IA que marque cada número de su comparación con la línea del caso de donde sale."
+            },
+            "lesson": {
+              "en": "Every number in an assessment needs a source you can point to.",
+              "es": "Cada número de una evaluación necesita una fuente que puedas señalar."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "Approval workflows typically cut month-end close by around 40%, so the 12-day close would drop to about 7 days.",
+              "es": "Los circuitos de aprobación suelen acortar el cierre de mes cerca de un 40 %, así que el cierre de 12 días bajaría a unos 7."
+            },
+            "material": {
+              "en": "month-end close takes 12 days",
+              "es": "el cierre de mes tarda 12 días"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "accountant:t7",
+      "statement": {
+        "en": "Prepare detailed reports on audit findings.",
+        "es": "Preparar informes detallados sobre los hallazgos de auditoría."
+      },
+      "onet_task_id": "21505",
+      "onet_importance": 4.07,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "draft",
+      "mode_note": {
+        "en": "AI can turn your working notes into a clear, well-structured draft report. Every finding, figure and recommendation must match your working papers, and you sign off on the wording.",
+        "es": "La IA puede convertir tus notas de trabajo en un borrador de informe claro y bien ordenado. Cada hallazgo, cifra y recomendación tiene que coincidir con tus papeles de trabajo, y la redacción final la firmas tú."
+      },
+      "high_impact": true,
+      "exercise": {
+        "goal": {
+          "en": "Produce a first draft for this task in a fraction of the usual time, and keep the final say.",
+          "es": "Producir un primer borrador para esta tarea en una fracción del tiempo habitual, y quedarte con la última palabra."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "Your invented audit notes for Lindqvist Joinery: 4 of 25 sampled payments had no approval, petty cash was not counted for three months, and year-end inventory was overstated by 6,200 because damaged stock was not written off.",
+          "es": "Tus notas de auditoría inventadas de Lindqvist Joinery: 4 de 25 pagos de la muestra no tenían aprobación, la caja chica no se contó durante tres meses y el inventario al cierre estaba sobrevaluado en 6.200 porque no se dio de baja la mercadería dañada."
+        },
+        "steps": [
+          {
+            "en": "Read the invented material: Your invented audit notes for Lindqvist Joinery: 4 of 25 sampled payments had no approval, petty cash was not counted for three months, and year-end inventory was overstated by 6,200 because damaged stock was not written off.",
+            "es": "Lee el material inventado: Tus notas de auditoría inventadas de Lindqvist Joinery: 4 de 25 pagos de la muestra no tenían aprobación, la caja chica no se contó durante tres meses y el inventario al cierre estaba sobrevaluado en 6.200 porque no se dio de baja la mercadería dañada."
+          },
+          {
+            "en": "Write down, in three lines, what a good result must say and what it must never say.",
+            "es": "Anota en tres líneas qué debe decir un buen resultado y qué no debe decir nunca."
+          },
+          {
+            "en": "Give the assistant the template below, filled in with the invented details, and ask for two versions with different tones.",
+            "es": "Dale al asistente la plantilla de abajo, completada con los datos inventados, y pídele dos versiones con tonos distintos."
+          },
+          {
+            "en": "Pick the better one and edit it as if it were going out under your name.",
+            "es": "Elige la mejor y edítala como si fuera a salir con tu nombre."
+          },
+          {
+            "en": "Note how long it took and what you had to fix.",
+            "es": "Anota cuánto tardaste y qué tuviste que corregir."
+          }
+        ],
+        "output": {
+          "en": "A draft you would be willing to send, plus a list of what you corrected.",
+          "es": "Un borrador que estarías dispuesto/a a enviar, más una lista de lo que corregiste."
+        },
+        "review": {
+          "en": "Check every name, date, number and promise against the invented material. Remove anything the material doesn't support.",
+          "es": "Revisa cada nombre, fecha, cifra y compromiso contra el material inventado. Quita todo lo que el material no respalde."
+        },
+        "success": {
+          "en": "The final text is accurate, sounds like you, and took less time than writing it from scratch.",
+          "es": "El texto final es correcto, suena a ti y te llevó menos tiempo que escribirlo desde cero."
+        },
+        "mobile": {
+          "en": "Do it in the assistant's phone app; dictate the three lines instead of typing them.",
+          "es": "Hazlo en la app del asistente en el celular; dicta las tres líneas en lugar de escribirlas."
+        },
+        "prompt": {
+          "en": "My role: accountant or auditor. The task: prepare detailed reports on audit findings.\nSituation (invented): [paste the practice material].\nWrite a draft for [who will read it]. Tone: [formal / warm / brief]. Length: [about 120 words].\nMust include: [key points]. Must not include: [anything not confirmed].\nGive two versions, then list any assumption you made.",
+          "es": "Estás ayudando a una persona que trabaja como contador/a o auditor/a con esta tarea: preparar informes detallados sobre los hallazgos de auditoría.\nSituación (inventada): [pega el material de práctica].\nEscribe un borrador para [quién lo va a leer]. Tono: [formal / cálido / breve]. Largo: [unas 120 palabras].\nDebe incluir: [puntos clave]. No debe incluir: [nada que no esté confirmado].\nDame dos versiones y luego lista cualquier supuesto que hayas hecho."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Turn working notes into a clear draft of audit findings with AI help, and make sure every word matches the working papers and nothing is overstated.",
+          "es": "Convertir notas de trabajo en un borrador claro de hallazgos de auditoría con ayuda de IA, y asegurarte de que cada palabra coincide con los papeles de trabajo y nada está exagerado."
+        },
+        "skills": [
+          "brief",
+          "verify"
+        ],
+        "prerequisites": [
+          "verify",
+          "policy",
+          "privacy"
+        ],
+        "assist": {
+          "en": "An AI assistant can organize each note into a fixed structure (condition, evidence, risk, recommendation) and make the language clear and consistent.",
+          "es": "Un asistente de IA puede ordenar cada nota en una estructura fija (situación, evidencia, riesgo, recomendación) y hacer el lenguaje claro y coherente."
+        },
+        "human_responsibility": {
+          "en": "You match every figure and statement to the working papers, remove conclusions the evidence doesn’t support, and sign off the wording. Real reports follow the applicable professional standards and your firm’s review process.",
+          "es": "Tú cotejas cada cifra y afirmación con los papeles de trabajo, quitas las conclusiones que la evidencia no respalda y apruebas la redacción. Los informes reales siguen las normas profesionales aplicables y el proceso de revisión de tu estudio."
+        },
+        "practice_data": {
+          "en": "Working papers, Lindqvist Joinery, year ended December 31 (invented):\nWP-3.1 Payments: sample of 25 payments from the year; items #4, #11, #17 and #22 have no approval signature; together 7,480. Management comment: “the manager was on leave in July” (items #11 and #17 are from July; #4 and #22 are not).\nWP-4.2 Petty cash: float 300; last count September 30; no counts October–December; count on January 6 found 286.40 (13.60 short).\nWP-5.3 Inventory: damaged stock at cost 6,200 identified in the December 31 count and not written off; management agreed to adjust.\nInvented firm format: Finding · Evidence (WP ref) · Risk · Recommendation · Management response (pending if not received).",
+          "es": "Papeles de trabajo, Lindqvist Joinery, ejercicio cerrado el 31 de diciembre (inventados):\nPT-3.1 Pagos: muestra de 25 pagos del año; los n.º 4, 11, 17 y 22 no tienen firma de aprobación; suman 7.480. Comentario de la gerencia: «el gerente estaba de licencia en julio» (el 11 y el 17 son de julio; el 4 y el 22 no).\nPT-4.2 Caja chica: fondo fijo de 300; último arqueo el 30 de septiembre; sin arqueos de octubre a diciembre; el arqueo del 6 de enero dio 286,40 (faltan 13,60).\nPT-5.3 Inventario: mercadería dañada por 6.200 a costo, detectada en el recuento del 31 de diciembre y no dada de baja; la gerencia aceptó ajustarla.\nFormato inventado del estudio: Hallazgo · Evidencia (ref. PT) · Riesgo · Recomendación · Respuesta de la gerencia (pendiente si no llegó)."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example), finding 1: “Payments without approval. Four of the 25 payments we sampled (7,480 in total) had no approval signature (WP-3.1). Management explained that the manager was on leave in July; this covers two of the four items, not items #4 and #22. Risk: payments could be made without authorization. Recommendation: name a deputy approver for absences and check approval before each payment run. Management response: pending.”\nThe AI wrote that “16% of all payments were unapproved”, extending the sample to the whole year, and called it “possible fraud”; both went beyond the evidence and were removed.",
+          "es": "Ejemplo (ejemplo de FUTURO), hallazgo 1: «Pagos sin aprobación. Cuatro de los 25 pagos de nuestra muestra (7.480 en total) no tenían firma de aprobación (PT-3.1). La gerencia explicó que el gerente estaba de licencia en julio; esto cubre dos de los cuatro casos, no los n.º 4 y 22. Riesgo: podrían hacerse pagos sin autorización. Recomendación: designar un aprobador suplente para ausencias y comprobar la aprobación antes de cada tanda de pagos. Respuesta de la gerencia: pendiente.»\nLa IA escribió que «el 16 % de todos los pagos no tenía aprobación», extendiendo la muestra a todo el año, y lo llamó «posible fraude»; las dos cosas iban más allá de la evidencia y se quitaron."
+        },
+        "common_mistakes": [
+          {
+            "en": "Turning a sample result into a statement about the whole population.",
+            "es": "Convertir el resultado de una muestra en una afirmación sobre toda la población."
+          },
+          {
+            "en": "Using loaded words (fraud, negligence) the evidence doesn’t support.",
+            "es": "Usar palabras cargadas (fraude, negligencia) que la evidencia no respalda."
+          },
+          {
+            "en": "Accepting a management explanation that only covers part of the finding.",
+            "es": "Aceptar una explicación de la gerencia que cubre solo una parte del hallazgo."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Every figure in the draft has a working-paper reference and matches it.",
+            "es": "Cada cifra del borrador tiene una referencia a los papeles de trabajo y coincide con ella."
+          },
+          {
+            "en": "No sentence claims more than the evidence shows.",
+            "es": "Ninguna oración afirma más de lo que muestra la evidencia."
+          },
+          {
+            "en": "Each finding follows the same structure, with the management response marked pending where needed.",
+            "es": "Cada hallazgo sigue la misma estructura, con la respuesta de la gerencia marcada como pendiente cuando corresponde."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Build a findings-drafting kit: one instruction, a fixed format and a “claim check” that lists every statement with its evidence.",
+            "es": "Armar un kit de redacción de hallazgos: una instrucción, un formato fijo y un «control de afirmaciones» que liste cada frase con su evidencia."
+          },
+          "steps": [
+            {
+              "en": "Write the instruction with [brackets] for notes, format and banned words (fraud, always, all, never).",
+              "es": "Escribe la instrucción con [corchetes] para las notas, el formato y las palabras prohibidas (fraude, siempre, todos, nunca)."
+            },
+            {
+              "en": "Draft all three findings with it, then ask for a table: each sentence, its WP reference, and SUPPORTED / NOT SUPPORTED.",
+              "es": "Redacta los tres hallazgos con ella y después pide una tabla: cada oración, su referencia PT y RESPALDADA / SIN RESPALDO."
+            },
+            {
+              "en": "Check the table yourself against the papers and adjust the instruction until nothing unsupported appears.",
+              "es": "Comprueba tú la tabla contra los papeles y ajusta la instrucción hasta que no aparezca nada sin respaldo."
+            }
+          ],
+          "prompt": {
+            "en": "Draft audit findings from these invented working notes: [notes with WP references]. Format: [format]. Rules: state only what the notes support; describe samples as samples; do not use [banned words]; mark management responses as pending unless given. After the draft, list every sentence with its WP reference or “NO SUPPORT”.",
+            "es": "Redacta hallazgos de auditoría a partir de estas notas de trabajo inventadas: [notas con referencias PT]. Formato: [formato]. Reglas: afirma solo lo que las notas respaldan; describe las muestras como muestras; no uses [palabras prohibidas]; marca las respuestas de la gerencia como pendientes salvo que estén. Después del borrador, lista cada oración con su referencia PT o «SIN RESPALDO»."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Use the kit on a real engagement only with your firm’s approved tools and data rules, and let the engagement lead review the draft as usual.",
+            "es": "Usa el kit en un trabajo real solo con las herramientas aprobadas y las reglas de datos de tu estudio, y deja que quien dirige el trabajo revise el borrador como siempre."
+          },
+          "simulated": {
+            "en": "Invent working notes for a second client with two findings, one of them only partly explained by management, and draft them.",
+            "es": "Inventa notas de trabajo de un segundo cliente con dos hallazgos, uno explicado solo en parte por la gerencia, y redáctalos."
+          }
+        },
+        "privacy": {
+          "en": "Audit working papers and draft findings are confidential: never paste real client names, staff names or findings into an AI tool your firm hasn’t approved.",
+          "es": "Los papeles de trabajo y los borradores de hallazgos son confidenciales: nunca pegues nombres reales de clientes o de su personal ni hallazgos en una herramienta de IA que tu estudio no aprobó."
+        },
+        "starter_prompt": {
+          "en": "I work as an accountant and I'm practising how to draft audit findings from invented working papers.\nUsing only the working papers and the invented firm format below:\n1) Draft each finding in that format: Finding, Evidence with the working-paper reference, Risk, Recommendation, Management response.\n2) Use only figures and facts written in the working papers, and say how far each management comment explains the finding.\n3) Mark the management response as pending where none was received.\nDo not use words the evidence doesn't support. Tell me which sentences you are least sure about.\n\n{material}",
+          "es": "Trabajo como contador/a y estoy practicando cómo redactar hallazgos de auditoría a partir de papeles de trabajo inventados.\nUsando solo los papeles de trabajo y el formato inventado del estudio que están abajo:\n1) Redacta cada hallazgo en ese formato: Hallazgo, Evidencia con la referencia del papel, Riesgo, Recomendación, Respuesta de la gerencia.\n2) Usa solo cifras y hechos escritos en los papeles, y di hasta dónde explica el hallazgo cada comentario de la gerencia.\n3) Marca la respuesta de la gerencia como pendiente cuando no la haya.\nNo uses palabras que la evidencia no respalde. Dime de qué frases estás menos seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "unsupported_conclusion",
+          "ai_answer": {
+            "en": "Finding 1. Payments without approval.\nEvidence (WP-3.1): items #4, #11, #17 and #22 of a sample of 25 payments had no approval signature, 7,480 in total. This means 16% of the company's payments for the year were made without approval.\nManagement explained that the manager was on leave in July; this covers items #11 and #17, not #4 and #22.\nRisk: payments could be made without authorization.\nRecommendation: name a deputy approver for absences and check approval before each payment run.\nManagement response: pending.\nFinding 2. Petty cash (WP-4.2): no counts October–December; the January 6 count found 286.40 against a float of 300, 13.60 short. Recommendation: monthly counts. Response: pending.\nFinding 3. Inventory (WP-5.3): damaged stock of 6,200 at cost, found in the December 31 count, not written off. Management response: agreed to adjust.\nLeast sure: the wording of the risk.",
+            "es": "Hallazgo 1. Pagos sin aprobación.\nEvidencia (PT-3.1): los n.º 4, 11, 17 y 22 de una muestra de 25 pagos no tenían firma de aprobación, 7.480 en total. Esto significa que el 16 % de los pagos de la empresa en el año se hicieron sin aprobación.\nLa gerencia explicó que el gerente estaba de licencia en julio; eso cubre el 11 y el 17, no el 4 ni el 22.\nRiesgo: podrían hacerse pagos sin autorización.\nRecomendación: designar un aprobador suplente para las ausencias y verificar la aprobación antes de cada tanda de pagos.\nRespuesta de la gerencia: pendiente.\nHallazgo 2. Caja chica (PT-4.2): sin arqueos de octubre a diciembre; el arqueo del 6 de enero dio 286,40 contra un fondo de 300, faltan 13,60. Recomendación: arqueos mensuales. Respuesta: pendiente.\nHallazgo 3. Inventario (PT-5.3): mercadería dañada por 6.200 a costo, detectada en el recuento del 31 de diciembre y no dada de baja. Respuesta de la gerencia: aceptó ajustarla.\nMenos seguro: la redacción del riesgo."
+          },
+          "question": {
+            "en": "What did the AI get wrong?",
+            "es": "¿En qué se equivocó la IA?"
+          },
+          "options": [
+            {
+              "en": "It said the July leave covers only items #11 and #17; management's explanation actually covers all four items.",
+              "es": "Dijo que la licencia de julio cubre solo el 11 y el 17; la explicación de la gerencia en realidad cubre los cuatro."
+            },
+            {
+              "en": "Its total of 7,480 for the four unapproved payments doesn't match WP-3.1.",
+              "es": "Su total de 7.480 para los cuatro pagos sin aprobación no coincide con PT-3.1."
+            },
+            {
+              "en": "It turned 4 of 25 sampled payments into a claim that 16% of all the year's payments were unapproved.",
+              "es": "Convirtió 4 de 25 pagos de la muestra en la afirmación de que el 16 % de todos los pagos del año no tenía aprobación."
+            }
+          ],
+          "correct": 2,
+          "feedback": {
+            "what": {
+              "en": "4 of 25 is 16% of the sample only; the sentence “16% of the company's payments for the year” extends it to the whole population, which WP-3.1 doesn't test.",
+              "es": "4 de 25 es el 16 % de la muestra y nada más; la frase «el 16 % de los pagos de la empresa en el año» lo extiende a toda la población, algo que PT-3.1 no prueba."
+            },
+            "why": {
+              "en": "An audit report is read as a statement of fact; overstating the evidence exposes the firm and can mislead the client about the size of the problem.",
+              "es": "Un informe de auditoría se lee como una afirmación de hechos; exagerar la evidencia expone al estudio y puede engañar al cliente sobre el tamaño del problema."
+            },
+            "check": {
+              "en": "Reread WP-3.1: it says “sample of 25 payments from the year”. Nothing there measures the payments outside the sample.",
+              "es": "Vuelve a leer PT-3.1: dice «muestra de 25 pagos del año». Nada mide los pagos que quedaron fuera de la muestra."
+            },
+            "fix": {
+              "en": "Replace the sentence with “four of the 25 payments we sampled” and ask the AI to flag any sentence that goes beyond what a working paper states.",
+              "es": "Reemplaza la frase por «cuatro de los 25 pagos de la muestra» y pide a la IA que marque toda frase que vaya más allá de lo que dice un papel de trabajo."
+            },
+            "lesson": {
+              "en": "Describe a sample result as a sample result, never as a fact about everything.",
+              "es": "Describe el resultado de una muestra como lo que es, nunca como un hecho sobre el total."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "This means 16% of the company's payments for the year were made without approval.",
+              "es": "Esto significa que el 16 % de los pagos de la empresa en el año se hicieron sin aprobación."
+            },
+            "material": {
+              "en": "sample of 25 payments from the year",
+              "es": "muestra de 25 pagos del año"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "accountant:t8",
+      "statement": {
+        "en": "Collect and analyze data to detect deficient controls, duplicated effort, extravagance, fraud, or non-compliance with laws, regulations, and management policies.",
+        "es": "Reunir y analizar datos para detectar controles deficientes, duplicación de tareas, gastos excesivos, fraude o incumplimiento de leyes, reglamentos y políticas de la dirección."
+      },
+      "onet_task_id": "21507",
+      "onet_importance": 4,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "data",
+      "mode_note": {
+        "en": "AI can suggest checks to spot duplicate payments or unusual patterns in a table, but a flag is not proof. Each item is investigated with documents before anyone is told anything.",
+        "es": "La IA puede sugerir controles para detectar pagos duplicados o patrones raros en una tabla, pero una alerta no es una prueba. Cada caso se investiga con documentos antes de comunicarle nada a nadie."
+      },
+      "high_impact": true,
+      "exercise": {
+        "goal": {
+          "en": "Use AI to organize or check records faster, while you verify every number.",
+          "es": "Usar IA para ordenar o revisar registros más rápido, mientras tú verificas cada cifra."
+        },
+        "minutes": 25,
+        "input": {
+          "en": "An invented table of 15 payments with the columns Date, Supplier, Invoice number, Amount and Approved by: two share the same invoice number and amount, three were paid on a Sunday, and one supplier has the same bank account as an employee.",
+          "es": "Una tabla inventada de 15 pagos con las columnas Fecha, Proveedor, Número de factura, Importe y Aprobado por: dos tienen el mismo número de factura e importe, tres se pagaron un domingo y un proveedor tiene la misma cuenta bancaria que un empleado."
+        },
+        "steps": [
+          {
+            "en": "Build the small invented table: An invented table of 15 payments with the columns Date, Supplier, Invoice number, Amount and Approved by: two share the same invoice number and amount, three were paid on a Sunday, and one supplier has the same bank account as an employee.",
+            "es": "Arma la tabla pequeña inventada: Una tabla inventada de 15 pagos con las columnas Fecha, Proveedor, Número de factura, Importe y Aprobado por: dos tienen el mismo número de factura e importe, tres se pagaron un domingo y un proveedor tiene la misma cuenta bancaria que un empleado."
+          },
+          {
+            "en": "Ask the assistant to do the calculation or check the task needs, showing its working line by line.",
+            "es": "Pídele al asistente que haga el cálculo o el control que necesita la tarea, mostrando el cálculo línea por línea."
+          },
+          {
+            "en": "Redo at least three key figures yourself and mark every figure where the AI was wrong.",
+            "es": "Rehaz tú al menos tres cifras clave y marca cada cifra en la que la IA se equivocó."
+          },
+          {
+            "en": "Ask which rows it was least sure about, and what could go wrong with this method (empty cells, duplicates, different formats).",
+            "es": "Pregúntale de qué filas estaba menos seguro y qué podría salir mal con este método (celdas vacías, duplicados, formatos distintos)."
+          }
+        ],
+        "output": {
+          "en": "The result with the figures you rechecked by hand and a note of what the AI got wrong.",
+          "es": "El resultado con las cifras que comprobaste a mano y una nota de lo que la IA hizo mal."
+        },
+        "review": {
+          "en": "Recalculate at least three results yourself. If one doesn't match, the method isn't ready.",
+          "es": "Recalcula tú al menos tres resultados. Si uno no coincide, el método no está listo."
+        },
+        "success": {
+          "en": "Your hand checks match and you can explain to a colleague how you checked the AI’s figures.",
+          "es": "Tus controles a mano coinciden y puedes explicarle a un/a colega cómo comprobaste las cifras de la IA."
+        },
+        "mobile": {
+          "en": "On a phone, paste the table straight into the chat: you don’t need a spreadsheet app. Check the figures with the phone’s calculator.",
+          "es": "En el celular, pega la tabla directamente en el chat: no necesitas una app de hojas de cálculo. Comprueba las cifras con la calculadora del teléfono."
+        },
+        "prompt": {
+          "en": "My role: accountant or auditor. Using only this invented table:\n[paste the practice material]\nI need to [what the task asks: for example a total by month / find the differences / flag values over X].\nDo it and show your working line by line so I can check each figure. Then tell me which rows you were least sure about, and why.",
+          "es": "Trabajo como contador/a o auditor/a. Usando solo esta tabla inventada:\n[pega el material de práctica]\nNecesito [lo que pide la tarea: por ejemplo un total por mes / encontrar las diferencias / marcar valores mayores a X].\nHazlo y muestra tu cálculo línea por línea para que pueda comprobar cada cifra. Después dime de qué filas estabas menos seguro y por qué."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Use AI-suggested checks to flag unusual payments in a table, and treat every flag as a question to investigate, not as proof.",
+          "es": "Usar controles sugeridos por la IA para marcar pagos inusuales en una tabla, y tratar cada alerta como una pregunta a investigar, no como una prueba."
+        },
+        "skills": [
+          "digital",
+          "verify",
+          "privacy"
+        ],
+        "prerequisites": [
+          "verify",
+          "policy",
+          "privacy"
+        ],
+        "assist": {
+          "en": "An AI assistant can suggest formulas for duplicate invoice numbers, weekend payments and bank accounts shared between suppliers and employees, and summarize what each flag might mean.",
+          "es": "Un asistente de IA puede sugerir fórmulas para números de factura duplicados, pagos en fin de semana y cuentas bancarias compartidas entre proveedores y empleados, y resumir qué podría significar cada alerta."
+        },
+        "human_responsibility": {
+          "en": "You check each flag against documents, look for innocent explanations, record facts without accusing anyone, and escalate under your firm’s procedure. Real investigations follow the applicable professional standards, the law and your firm’s rules.",
+          "es": "Tú compruebas cada alerta contra documentos, buscas explicaciones inocentes, registras hechos sin acusar a nadie y escalas según el procedimiento de tu estudio. Las investigaciones reales siguen las normas profesionales aplicables, la ley y las reglas de tu estudio."
+        },
+        "practice_data": {
+          "en": "Payments, March 2026 (invented). Columns: # | Date | Supplier | Invoice | Amount | Approved by (weekdays are not shown: check them in a calendar)\n1 | Mar 2 | Stonebridge Plant | SP-1101 | 2,150.00 | R. Okafor\n2 | Mar 3 | Vale Safety Wear | VS-210 | 612.00 | R. Okafor\n3 | Mar 8 | Northpoint Consulting | NC-007 | 1,900.00 | J. Pryce\n4 | Mar 9 | Kestrel Fixings | KF-1044 | 384.00 | R. Okafor\n5 | Mar 10 | Quarry Lane Fuel | QL-0931 | 740.00 | J. Pryce\n6 | Mar 12 | Arden Generators | AG-560 | 1,080.00 | R. Okafor\n7 | Mar 15 | Northpoint Consulting | NC-008 | 1,950.00 | J. Pryce\n8 | Mar 17 | Kestrel Fixings | KF-1044 | 384.00 | J. Pryce\n9 | Mar 18 | Moorland Hydraulics | MH-7781 | 1,935.00 | R. Okafor\n10 | Mar 20 | Vale Safety Wear | VS-214 | 298.00 | R. Okafor\n11 | Mar 22 | Stonebridge Plant | SP-1109 | 2,150.00 | R. Okafor\n12 | Mar 24 | Quarry Lane Fuel | QL-0940 | 755.00 | J. Pryce\n13 | Mar 26 | Arden Generators | AG-566 | 540.00 | R. Okafor\n14 | Mar 27 | Northpoint Consulting | NC-009 | 1,980.00 | J. Pryce\n15 | Mar 30 | Moorland Hydraulics | MH-7790 | 1,210.00 | R. Okafor\nOther records: Northpoint Consulting’s bank account ends in 3916; employee J. Pryce’s payroll account also ends in 3916. Bank log: payment 11 is a monthly standing order.",
+          "es": "Pagos de marzo de 2026 (inventados). Columnas: n.º | Fecha | Proveedor | Factura | Importe | Aprobado por (no figura el día de la semana: compruébalo en un calendario)\n1 | 2/3 | Stonebridge Plant | SP-1101 | 2.150,00 | R. Okafor\n2 | 3/3 | Vale Safety Wear | VS-210 | 612,00 | R. Okafor\n3 | 8/3 | Northpoint Consulting | NC-007 | 1.900,00 | J. Pryce\n4 | 9/3 | Kestrel Fixings | KF-1044 | 384,00 | R. Okafor\n5 | 10/3 | Quarry Lane Fuel | QL-0931 | 740,00 | J. Pryce\n6 | 12/3 | Arden Generators | AG-560 | 1.080,00 | R. Okafor\n7 | 15/3 | Northpoint Consulting | NC-008 | 1.950,00 | J. Pryce\n8 | 17/3 | Kestrel Fixings | KF-1044 | 384,00 | J. Pryce\n9 | 18/3 | Moorland Hydraulics | MH-7781 | 1.935,00 | R. Okafor\n10 | 20/3 | Vale Safety Wear | VS-214 | 298,00 | R. Okafor\n11 | 22/3 | Stonebridge Plant | SP-1109 | 2.150,00 | R. Okafor\n12 | 24/3 | Quarry Lane Fuel | QL-0940 | 755,00 | J. Pryce\n13 | 26/3 | Arden Generators | AG-566 | 540,00 | R. Okafor\n14 | 27/3 | Northpoint Consulting | NC-009 | 1.980,00 | J. Pryce\n15 | 30/3 | Moorland Hydraulics | MH-7790 | 1.210,00 | R. Okafor\nOtros registros: la cuenta bancaria de Northpoint Consulting termina en 3916; la cuenta de sueldo del empleado J. Pryce también termina en 3916. Registro del banco: el pago 11 es un débito automático mensual."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example): Flag 1: payments 4 and 8, same invoice KF-1044 and amount → check whether it was paid twice; if so, request a refund. Flag 2: Sunday payments 3, 7 and 11 → 11 is a standing order (explained); 3 and 7 need an explanation. Flag 3: Northpoint’s bank account ends like the payroll account of J. Pryce, who approved all three Northpoint payments (5,830) → confirm the full account numbers, request the contract and evidence of work, and escalate to the engagement lead. No conclusion yet.\nThe AI wrote “J. Pryce is committing fraud” and listed Monday, March 9 as a Sunday; neutral wording and a calendar check fixed both.",
+          "es": "Ejemplo (ejemplo de FUTURO): Alerta 1: pagos 4 y 8, misma factura KF-1044 e importe → ¿se pagó dos veces? Si es así, pedir el reintegro. Alerta 2: pagos en domingo 3, 7 y 11 → el 11 es un débito automático (explicado); el 3 y el 7, no. Alerta 3: la cuenta de Northpoint termina igual que la cuenta de sueldo de J. Pryce, que aprobó los tres pagos a Northpoint (5.830) → confirmar los números completos, pedir contrato y evidencia del trabajo, y escalar a quien dirige el encargo. Sin conclusión todavía.\nLa IA escribió «J. Pryce está cometiendo fraude» y puso el lunes 9 de marzo como domingo; redactar en neutro y mirar el calendario lo corrigió."
+        },
+        "common_mistakes": [
+          {
+            "en": "Writing a flag as an accusation.",
+            "es": "Escribir una alerta como una acusación."
+          },
+          {
+            "en": "Not looking for an innocent explanation (standing orders, scheduled runs).",
+            "es": "No buscar una explicación inocente (débitos automáticos, tandas programadas)."
+          },
+          {
+            "en": "Comparing only the last digits of bank accounts and treating it as a match.",
+            "es": "Comparar solo los últimos dígitos de las cuentas bancarias y tomarlo como coincidencia."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "You checked every Sunday date in a calendar yourself.",
+            "es": "Comprobaste tú en un calendario cada fecha de domingo."
+          },
+          {
+            "en": "Each flag has a next step that collects evidence, not a conclusion.",
+            "es": "Cada alerta tiene un próximo paso que reúne evidencia, no una conclusión."
+          },
+          {
+            "en": "No person is named as responsible for wrongdoing in your notes.",
+            "es": "En tus notas no se señala a ninguna persona como responsable de una falta."
+          },
+          {
+            "en": "The total of the Northpoint payments was added by you (5,830.00).",
+            "es": "El total de los pagos a Northpoint lo sumaste tú (5.830,00)."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Build a reusable set of payment analytics with a false-positive log, so each month’s flags get faster to clear without lowering the bar.",
+            "es": "Armar un conjunto reutilizable de controles de pagos con un registro de falsos positivos, para que cada mes las alertas se resuelvan más rápido sin bajar la exigencia."
+          },
+          "steps": [
+            {
+              "en": "Ask for formulas: same supplier + invoice + amount; weekend dates; supplier bank account equal to any employee account (full number); approver equal to the person who created the supplier.",
+              "es": "Pide fórmulas: mismo proveedor + factura + importe; fechas de fin de semana; cuenta del proveedor igual a la de algún empleado (número completo); aprobador igual a quien dio de alta al proveedor."
+            },
+            {
+              "en": "Keep a log of explained flags (like standing orders) with the evidence, and decide what may be excluded next month and who approves that.",
+              "es": "Lleva un registro de alertas explicadas (como los débitos automáticos) con la evidencia, y decide qué se puede excluir el mes siguiente y quién lo aprueba."
+            },
+            {
+              "en": "Test the set on an invented month with one split invoice (two payments just under an approval limit).",
+              "es": "Prueba el conjunto con un mes inventado con una factura partida (dos pagos apenas debajo de un límite de aprobación)."
+            }
+          ],
+          "prompt": {
+            "en": "In [spreadsheet app], payments are in [range] with columns [columns], suppliers in [range] and employee bank accounts in [range]. Give me formulas that flag: duplicates on supplier + invoice + amount, weekend payment dates, full bank-account matches between suppliers and employees, and pairs of payments to one supplier within [days] days that together exceed [limit]. Describe each flag neutrally as “needs review”, and list innocent explanations for each.",
+            "es": "En [aplicación de hojas de cálculo], los pagos están en [rango] con las columnas [columnas], los proveedores en [rango] y las cuentas bancarias de empleados en [rango]. Dame fórmulas que marquen: duplicados por proveedor + factura + importe, pagos en fin de semana, coincidencias de número de cuenta completo entre proveedores y empleados, y pares de pagos a un mismo proveedor dentro de [días] días que juntos superen [límite]. Describe cada alerta de forma neutral como «requiere revisión» y lista explicaciones inocentes para cada una."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Run the analytics on real client data only with your firm’s approved tools and data rules, and handle every flag through your firm’s escalation procedure.",
+            "es": "Usa los controles con datos reales de un cliente solo con las herramientas aprobadas y las reglas de datos de tu estudio, y trata cada alerta según el procedimiento de escalamiento de tu estudio."
+          },
+          "simulated": {
+            "en": "Invent a 20-payment month with one split invoice, one round-number payment pattern and two innocent weekend payments, and run the analytics.",
+            "es": "Inventa un mes de 20 pagos con una factura partida, un patrón de pagos de importes redondos y dos pagos inocentes en fin de semana, y usa los controles."
+          }
+        },
+        "privacy": {
+          "en": "Payment data, employee bank accounts and any suspicion about a person are highly sensitive: never paste them into an unapproved AI tool, and never share a flag outside the people your procedure names.",
+          "es": "Los datos de pagos, las cuentas bancarias de empleados y cualquier sospecha sobre una persona son muy sensibles: nunca los pegues en una herramienta de IA no aprobada y nunca compartas una alerta fuera de las personas que indica tu procedimiento."
+        },
+        "starter_prompt": {
+          "en": "I work as an accountant and I'm practising how to spot unusual payments in an invented payment table.\nUsing only the table and the other records below:\n1) Flag repeated invoices or amounts, payments made on a Sunday (work out the weekday of each date and show it), and any link between suppliers and staff in the records.\n2) For each flag, give an innocent explanation to rule out and a next step that collects evidence.\n3) Add up any totals you mention.\nWrite flags as questions, not accusations; do not name anyone as responsible. Tell me what you are unsure about.\n\n{material}",
+          "es": "Trabajo como contador/a y estoy practicando cómo detectar pagos inusuales en una tabla de pagos inventada.\nUsando solo la tabla y los otros registros de abajo:\n1) Marca facturas o importes repetidos, pagos hechos en domingo (calcula el día de la semana de cada fecha y muéstralo) y cualquier vínculo entre proveedores y personal en los registros.\n2) Para cada marca, da una explicación inocente a descartar y un próximo paso que reúna evidencia.\n3) Suma los totales que menciones.\nEscribe las marcas como preguntas, no como acusaciones; no señales a nadie como responsable. Dime de qué no estás seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "invented_fact",
+          "ai_answer": {
+            "en": "Flags, March 2026 payments (invented):\nFlag 1: payments 4 and 8 have the same invoice, KF-1044, and the same amount, 384.00. Innocent explanation: a correction or reversal. Next step: check whether it was paid twice and, if so, request a refund.\nFlag 2: Sunday payments: 3 (Sunday, Mar 8), 4 (Sunday, Mar 9), 7 (Sunday, Mar 15) and 11 (Sunday, Mar 22). Payment 11 is a monthly standing order per the bank log, so it is explained. Next step: ask for the reason behind 3, 4 and 7.\nFlag 3: Northpoint Consulting's bank account and J. Pryce's payroll account both end in 3916, and J. Pryce approved all three Northpoint payments: 1,900.00 + 1,950.00 + 1,980.00 = 5,830.00. Next step: confirm the full account numbers, request the contract and evidence of work, and escalate to the engagement lead. No conclusion yet.\nUnsure: whether the last four digits alone mean anything.",
+            "es": "Marcas, pagos de marzo de 2026 (inventados):\nMarca 1: los pagos 4 y 8 tienen la misma factura, KF-1044, y el mismo importe, 384,00. Explicación inocente: una corrección o reversión. Próximo paso: comprobar si se pagó dos veces y, si es así, pedir el reintegro.\nMarca 2: pagos en domingo: 3 (domingo 8/3), 4 (domingo 9/3), 7 (domingo 15/3) y 11 (domingo 22/3). El pago 11 es un débito automático mensual según el registro del banco, así que está explicado. Próximo paso: pedir el motivo de 3, 4 y 7.\nMarca 3: la cuenta bancaria de Northpoint Consulting y la cuenta de sueldo de J. Pryce terminan en 3916, y J. Pryce aprobó los tres pagos a Northpoint: 1.900,00 + 1.950,00 + 1.980,00 = 5.830,00. Próximo paso: confirmar los números de cuenta completos, pedir el contrato y la evidencia del trabajo, y escalar al responsable del encargo. Sin conclusión todavía.\nDuda: si los últimos cuatro dígitos solos significan algo."
+          },
+          "question": {
+            "en": "What did the AI get wrong?",
+            "es": "¿En qué se equivocó la IA?"
+          },
+          "options": [
+            {
+              "en": "The Northpoint payments add up to 5,380.00, not 5,830.00.",
+              "es": "Los pagos a Northpoint suman 5.380,00, no 5.830,00."
+            },
+            {
+              "en": "It listed payment 4 (March 9) as a Sunday; March 9, 2026 was a Monday.",
+              "es": "Puso el pago 4 (9 de marzo) como domingo; el 9 de marzo de 2026 fue lunes."
+            },
+            {
+              "en": "It should have concluded that J. Pryce is behind the Northpoint payments, given the matching digits.",
+              "es": "Tendría que haber concluido que J. Pryce está detrás de los pagos a Northpoint, por los dígitos que coinciden."
+            }
+          ],
+          "correct": 1,
+          "feedback": {
+            "what": {
+              "en": "The AI called March 9 a Sunday. In 2026, March 8 is a Sunday and March 9 a Monday, so payment 4 does not belong in the Sunday flag.",
+              "es": "La IA dijo que el 9 de marzo era domingo. En 2026 el 8 de marzo es domingo y el 9 es lunes, así que el pago 4 no va en la marca de domingos."
+            },
+            "why": {
+              "en": "A wrong date sends someone to ask a colleague to justify a normal weekday payment, which costs trust and time.",
+              "es": "Una fecha equivocada lleva a que alguien le pida a un colega que justifique un pago normal de día hábil, y eso cuesta confianza y tiempo."
+            },
+            "check": {
+              "en": "Open a calendar for March 2026: the Sundays are the 1st, 8th, 15th, 22nd and 29th. Only payments 3, 7 and 11 fall on them.",
+              "es": "Abre un calendario de marzo de 2026: los domingos son 1, 8, 15, 22 y 29. Solo los pagos 3, 7 y 11 caen en esos días."
+            },
+            "fix": {
+              "en": "Remove payment 4 from the Sunday flag (it stays in Flag 1) and check every weekday the AI gives against a calendar yourself.",
+              "es": "Saca el pago 4 de la marca de domingos (sigue en la marca 1) y comprueba tú en un calendario cada día de la semana que dé la IA."
+            },
+            "lesson": {
+              "en": "AI often gets weekdays wrong; check every date-to-weekday claim in a calendar.",
+              "es": "La IA suele errar los días de la semana; comprueba en un calendario cada fecha que asocie a un día."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "4 (Sunday, Mar 9)",
+              "es": "4 (domingo 9/3)"
+            },
+            "material": {
+              "en": "4 | Mar 9 | Kestrel Fixings | KF-1044 | 384.00 | R. Okafor",
+              "es": "4 | 9/3 | Kestrel Fixings | KF-1044 | 384,00 | R. Okafor"
+            }
+          }
+        }
+      }
+    }
+  ],
+  "exposure": {
+    "isco08": "2411",
+    "gradient": "Exposed: Gradient 3",
+    "mean": 0.51,
+    "highest": [
+      {
+        "task": "Preparing and certifying financial statements for presentation to management, shareholders and statutory or other bodies",
+        "score": 0.65
+      },
+      {
+        "task": "Devising and controlling a system to determine unit cost of products and services",
+        "score": 0.6
+      },
+      {
+        "task": "Conducting investigations and advising management on financial aspects of productivity, stockholdings, sales, new products, etc",
+        "score": 0.56
+      }
+    ],
+    "lowest": [
+      {
+        "task": "Conducting financial investigations in such matters as suspected fraud, insolvency and bankruptcy",
+        "score": 0.42
+      },
+      {
+        "task": "Auditing accounts and bookkeeping records",
+        "score": 0.43
+      },
+      {
+        "task": "Advising on, planning and installing budgetary, accounts controlling and other accounting policies and systems",
+        "score": 0.46
+      }
+    ],
+    "source_id": "ilo-2025-genai-index"
+  },
+  "scenario": {
+    "en": "Practice setting: you work at Ashcombe & Tull, an invented accounting firm with 15 staff that keeps the books, prepares tax returns and runs audits for small businesses. Every client, figure and finding in these exercises is made up.",
+    "es": "Escenario de práctica: trabajas en Ashcombe & Tull, un estudio contable inventado con 15 personas que lleva la contabilidad, prepara declaraciones de impuestos y hace auditorías para pequeñas empresas. Todos los clientes, cifras y hallazgos de estos ejercicios son inventados."
+  },
+  "sources": [
+    "onet-31-tasks",
+    "onet-31-ratings",
+    "onet-31-titles",
+    "futuro-editorial",
+    "ilo-2025-genai-index"
+  ],
+  "review": {
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

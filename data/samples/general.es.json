@@ -1,0 +1,1117 @@
+{
+  "fictitious": true,
+  "id": "general",
+  "label": "Alguien cuyo trabajo todavía no está en el catálogo (resultado general)",
+  "occupation": null,
+  "answers": [
+    {
+      "item": "years",
+      "question": "¿Hace cuánto haces este tipo de trabajo?",
+      "value": "y3_10",
+      "answer": "De 3 a 10 años"
+    },
+    {
+      "item": "situation",
+      "question": "¿Qué describe mejor tu situación actual?",
+      "value": "self",
+      "answer": "Independiente o negocio propio"
+    },
+    {
+      "item": "work_country",
+      "question": "¿Dónde trabajas principalmente?",
+      "value": "latam",
+      "answer": "América Latina"
+    },
+    {
+      "item": "ws_problem",
+      "question": "Llega un problema que nadie sabe bien cómo resolver. ¿Qué haces primero?",
+      "value": "strategist",
+      "answer": "Me pregunto qué importa de verdad acá y qué podemos dejar de lado."
+    },
+    {
+      "item": "ws_afternoon",
+      "question": "Tienes una tarde libre para mejorar algo de tu trabajo. ¿En qué la usas?",
+      "value": "creator",
+      "answer": "En hacer algo que no existía: un material, una idea, una forma nueva de presentar algo."
+    },
+    {
+      "item": "ws_explain",
+      "question": "Te piden explicar algo complicado a alguien que no sabe del tema. ¿Cómo lo encaras?",
+      "value": "creator",
+      "answer": "Busco una imagen, una comparación o una historia que lo haga fácil de recordar."
+    },
+    {
+      "item": "ws_tool",
+      "question": "Te dan una herramienta nueva en el trabajo. ¿Qué es lo primero que haces?",
+      "value": "strategist",
+      "answer": "Pienso para qué conviene usarla y para qué no, antes de adoptarla."
+    },
+    {
+      "item": "ws_enjoy",
+      "question": "Piensa en un proyecto que salió bien. ¿Qué parte disfrutaste más?",
+      "value": "creator",
+      "answer": "Haber hecho algo con mi sello, distinto de lo habitual."
+    },
+    {
+      "item": "ws_team",
+      "question": "En un equipo, ¿por qué te suelen buscar?",
+      "value": "connector",
+      "answer": "Porque consigo que la gente se entienda y avance junta."
+    },
+    {
+      "item": "ws_setback",
+      "question": "Algo no salió como esperabas. ¿Qué te sale hacer?",
+      "value": "creator",
+      "answer": "Replantearlo desde un ángulo completamente distinto."
+    },
+    {
+      "item": "ws_add",
+      "question": "Si pudieras sumar una sola cosa a tu trabajo el año que viene, ¿cuál sería?",
+      "value": "strategist",
+      "answer": "Más participación en las decisiones de hacia dónde vamos."
+    },
+    {
+      "item": "dg_docs",
+      "question": "Escribir y editar documentos o correos en una computadora",
+      "value": "2",
+      "answer": "Por mi cuenta"
+    },
+    {
+      "item": "dg_sheets",
+      "question": "Trabajar con hojas de cálculo (ordenar, fórmulas simples)",
+      "value": "1",
+      "answer": "Con algo de ayuda"
+    },
+    {
+      "item": "dg_check",
+      "question": "Buscar información en internet y comprobar si una fuente es confiable",
+      "value": "2",
+      "answer": "Por mi cuenta"
+    },
+    {
+      "item": "dg_learn",
+      "question": "Aprender a usar una aplicación o herramienta nueva por tu cuenta",
+      "value": "3",
+      "answer": "Podría enseñarlo"
+    },
+    {
+      "item": "ai_use",
+      "question": "¿Con qué frecuencia usas un asistente de IA (como ChatGPT, Copilot, Gemini o Claude) para algo relacionado con el trabajo?",
+      "value": "weekly",
+      "answer": "Todas las semanas"
+    },
+    {
+      "item": "ai_brief",
+      "question": "Darle a una herramienta de IA instrucciones claras: el objetivo, el contexto y el formato que quieres recibir",
+      "value": "2",
+      "answer": "Por mi cuenta"
+    },
+    {
+      "item": "ai_verify",
+      "question": "Comprobar una respuesta de IA contra una fuente confiable antes de usarla",
+      "value": "0",
+      "answer": "Todavía no"
+    },
+    {
+      "item": "ai_privacy",
+      "question": "Reconocer qué información no debes pegar en una herramienta de IA (datos personales, de clientes o confidenciales)",
+      "value": "1",
+      "answer": "Con algo de ayuda"
+    },
+    {
+      "item": "ai_routine",
+      "question": "Convertir algo que funcionó en una rutina reutilizable (una instrucción guardada, una lista de control o una plantilla)",
+      "value": "0",
+      "answer": "Todavía no"
+    },
+    {
+      "item": "st_context",
+      "question": "Entender la situación real detrás de un problema: la historia, las personas involucradas, lo que no está escrito",
+      "value": "2",
+      "answer": "Seguido"
+    },
+    {
+      "item": "st_people",
+      "question": "Explicar con claridad, calmar una conversación tensa o convencer a alguien",
+      "value": "3",
+      "answer": "Es una parte central de mi rol"
+    },
+    {
+      "item": "st_quality",
+      "question": "Detectar errores y decidir si un trabajo está listo para enviarse",
+      "value": "1",
+      "answer": "A veces"
+    },
+    {
+      "item": "st_process",
+      "question": "Organizar cómo se hace el trabajo: pasos, traspasos, plazos",
+      "value": "1",
+      "answer": "A veces"
+    },
+    {
+      "item": "st_practical",
+      "question": "Resolver problemas prácticos en el momento, con lo que hay a mano",
+      "value": "3",
+      "answer": "Es una parte central de mi rol"
+    },
+    {
+      "item": "minutes",
+      "question": "¿Cuánto tiempo puedes dedicarle de verdad cada semana?",
+      "value": "m30",
+      "answer": "Unos 30 minutos por semana"
+    },
+    {
+      "item": "permission",
+      "question": "¿Están permitidas las herramientas de IA en tu trabajo?",
+      "value": "own",
+      "answer": "Lo decido yo (trabajo por mi cuenta)"
+    },
+    {
+      "item": "device",
+      "question": "¿Dónde vas a practicar?",
+      "value": "both",
+      "answer": "Ambos"
+    },
+    {
+      "item": "style",
+      "question": "¿Cómo prefieres aprender algo nuevo?",
+      "value": "watching",
+      "answer": "Viendo antes cómo lo hace alguien"
+    },
+    {
+      "item": "budget",
+      "question": "¿Cuánto puedes gastar en herramientas mientras practicas?",
+      "value": "free",
+      "answer": "Solo herramientas gratuitas"
+    },
+    {
+      "item": "goal",
+      "question": "¿Qué quieres de los próximos tres meses?",
+      "value": "current",
+      "answer": "Hacer mejor mi trabajo actual"
+    },
+    {
+      "item": "win",
+      "question": "¿Qué haría que el próximo mes valga la pena?",
+      "value": "time",
+      "answer": "Ahorrar tiempo en tareas de rutina"
+    }
+  ],
+  "taskAnswers": [],
+  "freeReport": {
+    "assessment": "ai_readiness",
+    "resultId": "00000000-0000-4000-8000-000000000004",
+    "createdAt": "2026-12-02T12:00:00.000Z",
+    "locale": "es",
+    "market": "us",
+    "versions": {
+      "instrument": "air-3",
+      "engine": "air-engine-2",
+      "catalog": "air-cat-2026-12-02.de708ad6+preview"
+    },
+    "status": "limited",
+    "limits": [
+      "Tu trabajo todavía no está en nuestro catálogo de tareas, así que tu plan se arma con prácticas generales en lugar de tus propias tareas."
+    ],
+    "context": {
+      "occupation": null,
+      "occupationId": null,
+      "catalogStatus": null,
+      "usData": false,
+      "situation": "self",
+      "years": "y3_10"
+    },
+    "headline": "Con 3 a 10 años de experiencia, en tu trabajo cuentan contigo para comunicarte con las personas y para resolver problemas prácticos en el momento. Desde ahí empieza este plan.",
+    "strengths": [
+      {
+        "id": "st_people",
+        "label": "comunicarte con las personas"
+      },
+      {
+        "id": "st_practical",
+        "label": "resolver problemas prácticos en el momento"
+      },
+      {
+        "id": "st_context",
+        "label": "entender el contexto real de un problema"
+      }
+    ],
+    "skills": [
+      {
+        "skill": "digital",
+        "level": "practitioner",
+        "from": [
+          "dg_docs",
+          "dg_sheets",
+          "dg_check",
+          "dg_learn"
+        ],
+        "meaning": "Los ejercicios suponen que manejas documentos y hojas de cálculo por tu cuenta."
+      },
+      {
+        "skill": "ai_use",
+        "level": "practitioner",
+        "from": [
+          "ai_use"
+        ],
+        "meaning": "Tu plan va directo a tus propias tareas."
+      },
+      {
+        "skill": "brief",
+        "level": "practitioner",
+        "from": [
+          "ai_brief"
+        ],
+        "meaning": "Tú adaptas las instrucciones."
+      },
+      {
+        "skill": "verify",
+        "level": "starter",
+        "from": [
+          "ai_verify"
+        ],
+        "meaning": "Comprobar va antes de cualquier práctica con tareas."
+      },
+      {
+        "skill": "privacy",
+        "level": "starter",
+        "from": [
+          "ai_privacy"
+        ],
+        "meaning": "Tu primer paso es tu lista de «nunca pegar»."
+      },
+      {
+        "skill": "procedure",
+        "level": "starter",
+        "from": [
+          "ai_routine"
+        ],
+        "meaning": "En la semana 4 guardas como plantilla una cosa que funcionó."
+      }
+    ],
+    "opportunity": null,
+    "focusNote": null,
+    "transfer": null,
+    "reading": {
+      "profile": {
+        "key": "fast_user",
+        "name": "Uso rápido",
+        "line": "Ya la usas con soltura. Lo que falta es el hábito de comprobar."
+      },
+      "open": [
+        {
+          "id": "overtrust",
+          "topic": "Tu relación con la IA",
+          "title": "Usas la IA más de lo que la compruebas",
+          "body": "Usas un asistente con frecuencia y, según tu propia respuesta, comprobar lo que dice contra una fuente todavía no es un hábito tuyo. El riesgo de esa combinación no es quedarte atrás. Es que un error salga con tu nombre porque la respuesta sonaba segura. No necesitas usarla más; necesitas una forma corta y fija de revisarla.",
+          "from": [
+            {
+              "q": "Con qué frecuencia usas un asistente de IA",
+              "a": "Todas las semanas"
+            },
+            {
+              "q": "Comprobar una respuesta de IA contra una fuente",
+              "a": "Todavía no"
+            }
+          ]
+        },
+        {
+          "id": "privacy_first",
+          "topic": "Tu regla número uno",
+          "title": "Antes de la velocidad, una regla",
+          "body": "Dijiste que reconocer qué información no pegar en una herramienta de IA todavía no es algo que hagas por tu cuenta. Es lo único de este informe que conviene resolver antes de practicar con nada real. Todo lo demás se corrige sobre la marcha; un dato de un cliente pegado donde no debía, no.",
+          "from": [
+            {
+              "q": "Con qué frecuencia usas un asistente de IA",
+              "a": "Todas las semanas"
+            },
+            {
+              "q": "Reconocer qué no pegar en una herramienta de IA",
+              "a": "Con algo de ayuda"
+            }
+          ]
+        },
+        {
+          "id": "no_routine",
+          "topic": "Lo que ya te sale, y se pierde",
+          "title": "Sabes pedir, pero empiezas de cero cada vez",
+          "body": "Dijiste que das instrucciones claras por tu cuenta, y que convertir lo que funcionó en algo reutilizable todavía no. Esa es la diferencia entre usar IA y ahorrar tiempo con ella: lo que hoy te sale bien, mañana lo vuelves a escribir.",
+          "from": [
+            {
+              "q": "Darle instrucciones claras a una IA",
+              "a": "Por mi cuenta"
+            },
+            {
+              "q": "Convertir lo que funcionó en una rutina",
+              "a": "Todavía no"
+            }
+          ]
+        }
+      ],
+      "locked": [
+        {
+          "topic": "Lo que pide tu forma de aprender",
+          "from": [
+            "Cómo prefieres aprender",
+            "Tiempo que tienes por semana"
+          ]
+        },
+        {
+          "topic": "Lo que buscas en realidad",
+          "from": [
+            "Qué quieres de los próximos tres meses",
+            "Qué haría que el próximo mes valga la pena"
+          ]
+        },
+        {
+          "topic": "Lo que no se delega",
+          "from": [
+            "Explicar, calmar o convencer"
+          ]
+        }
+      ]
+    },
+    "profile": {
+      "status": "clear",
+      "primary": "creator",
+      "secondary": "strategist",
+      "answered": 8,
+      "counts": {
+        "analyst": 0,
+        "builder": 0,
+        "creator": 4,
+        "optimizer": 0,
+        "connector": 1,
+        "strategist": 3,
+        "specialist": 0,
+        "explorer": 0
+      },
+      "because": [
+        {
+          "profile": "strategist",
+          "q": "Llega un problema que nadie sabe bien cómo resolver. ¿Qué haces primero?",
+          "a": "Me pregunto qué importa de verdad acá y qué podemos dejar de lado."
+        },
+        {
+          "profile": "creator",
+          "q": "Tienes una tarde libre para mejorar algo de tu trabajo. ¿En qué la usas?",
+          "a": "En hacer algo que no existía: un material, una idea, una forma nueva de presentar algo."
+        },
+        {
+          "profile": "creator",
+          "q": "Te piden explicar algo complicado a alguien que no sabe del tema. ¿Cómo lo encaras?",
+          "a": "Busco una imagen, una comparación o una historia que lo haga fácil de recordar."
+        },
+        {
+          "profile": "strategist",
+          "q": "Te dan una herramienta nueva en el trabajo. ¿Qué es lo primero que haces?",
+          "a": "Pienso para qué conviene usarla y para qué no, antes de adoptarla."
+        },
+        {
+          "profile": "creator",
+          "q": "Piensa en un proyecto que salió bien. ¿Qué parte disfrutaste más?",
+          "a": "Haber hecho algo con mi sello, distinto de lo habitual."
+        },
+        {
+          "profile": "creator",
+          "q": "Algo no salió como esperabas. ¿Qué te sale hacer?",
+          "a": "Replantearlo desde un ángulo completamente distinto."
+        },
+        {
+          "profile": "strategist",
+          "q": "Si pudieras sumar una sola cosa a tu trabajo el año que viene, ¿cuál sería?",
+          "a": "Más participación en las decisiones de hacia dónde vamos."
+        }
+      ],
+      "tieBreak": null
+    },
+    "field": [],
+    "foundation": {
+      "key": "privacy",
+      "title": "Tu lista de «nunca pegar»",
+      "minutes": 15,
+      "goal": "Anotar, para tu propio trabajo, qué información nunca debe ir a una herramienta de IA.",
+      "practiceData": "Tipos de información que maneja una oficina (ejemplo): nombres y correos de clientes; números de factura y de cuenta; horarios del personal; precios de proveedores; contratos; planes internos.",
+      "steps": [
+        "Haz una lista de los tipos de información que manejas: nombres, datos de contacto, números de cuenta, datos de salud o de dinero, contratos, planes internos.",
+        "Marca cada uno: nunca pegar, solo en una herramienta aprobada, o se puede si es inventado.",
+        "Escribe cómo reemplazarías cada dato real por uno inventado (por ejemplo «Cliente A», «$1.000»).",
+        "Si tu lugar de trabajo tiene una política sobre herramientas de IA, anota dónde está. Si no lo sabes, eso se vuelve una pregunta para hacer."
+      ],
+      "prompt": "Trabajo como [mi puesto]. Ayúdame a listar los tipos de información que suele manejar alguien en este rol y cuáles suelen considerarse confidenciales. No me pidas ningún dato real.",
+      "workedExample": "Ejemplo (ejemplo de FUTURO): Nunca pegar — correos de clientes, números de cuenta, datos de empleados, contratos. Solo en herramienta aprobada — listas de precios de proveedores, planes internos. Se puede si es inventado — cualquiera de estos con nombres como «Cliente A» y números redondos. Regla de reemplazo: nombres → Cliente A/B, importes → números inventados redondos, fechas → solo el día de la semana.",
+      "checkCriteria": [
+        "Cada tipo de información que manejas está en una de las tres columnas.",
+        "Escribiste cómo reemplazar cada dato real por uno inventado.",
+        "Sabes dónde están las reglas de IA de tu trabajo, o que tienes que preguntar."
+      ],
+      "mobile": "Escribe la lista en la app de notas del celular."
+    },
+    "firstSession": null,
+    "nextStep": "Próximo paso: haz este ejercicio de base hoy. Lleva unos 15 minutos.",
+    "toolsNote": "Todo esto funciona con la versión gratuita de cualquier asistente de IA. Nunca necesitas pagar una herramienta.",
+    "preview": {
+      "cards": 0,
+      "exercises": 0,
+      "foundations": 3,
+      "advanced": 0,
+      "minutesPerWeek": 30,
+      "drills": 0,
+      "next": []
+    },
+    "eligibleForSale": false,
+    "disclaimer": "Autoinforme descriptivo y educativo. No es un test validado, no mide capacidad y no predice si vas a conservar o perder un empleo."
+  },
+  "fullProgramme": {
+    "assessment": "ai_readiness",
+    "resultId": "00000000-0000-4000-8000-000000000004",
+    "createdAt": "2026-12-02T12:00:00.000Z",
+    "locale": "es",
+    "market": "us",
+    "versions": {
+      "instrument": "air-3",
+      "engine": "air-engine-2",
+      "catalog": "air-cat-2026-12-02.de708ad6+preview"
+    },
+    "public": {
+      "assessment": "ai_readiness",
+      "resultId": "00000000-0000-4000-8000-000000000004",
+      "createdAt": "2026-12-02T12:00:00.000Z",
+      "locale": "es",
+      "market": "us",
+      "versions": {
+        "instrument": "air-3",
+        "engine": "air-engine-2",
+        "catalog": "air-cat-2026-12-02.de708ad6+preview"
+      },
+      "status": "limited",
+      "limits": [
+        "Tu trabajo todavía no está en nuestro catálogo de tareas, así que tu plan se arma con prácticas generales en lugar de tus propias tareas."
+      ],
+      "context": {
+        "occupation": null,
+        "occupationId": null,
+        "catalogStatus": null,
+        "usData": false,
+        "situation": "self",
+        "years": "y3_10"
+      },
+      "headline": "Con 3 a 10 años de experiencia, en tu trabajo cuentan contigo para comunicarte con las personas y para resolver problemas prácticos en el momento. Desde ahí empieza este plan.",
+      "strengths": [
+        {
+          "id": "st_people",
+          "label": "comunicarte con las personas"
+        },
+        {
+          "id": "st_practical",
+          "label": "resolver problemas prácticos en el momento"
+        },
+        {
+          "id": "st_context",
+          "label": "entender el contexto real de un problema"
+        }
+      ],
+      "skills": [
+        {
+          "skill": "digital",
+          "level": "practitioner",
+          "from": [
+            "dg_docs",
+            "dg_sheets",
+            "dg_check",
+            "dg_learn"
+          ],
+          "meaning": "Los ejercicios suponen que manejas documentos y hojas de cálculo por tu cuenta."
+        },
+        {
+          "skill": "ai_use",
+          "level": "practitioner",
+          "from": [
+            "ai_use"
+          ],
+          "meaning": "Tu plan va directo a tus propias tareas."
+        },
+        {
+          "skill": "brief",
+          "level": "practitioner",
+          "from": [
+            "ai_brief"
+          ],
+          "meaning": "Tú adaptas las instrucciones."
+        },
+        {
+          "skill": "verify",
+          "level": "starter",
+          "from": [
+            "ai_verify"
+          ],
+          "meaning": "Comprobar va antes de cualquier práctica con tareas."
+        },
+        {
+          "skill": "privacy",
+          "level": "starter",
+          "from": [
+            "ai_privacy"
+          ],
+          "meaning": "Tu primer paso es tu lista de «nunca pegar»."
+        },
+        {
+          "skill": "procedure",
+          "level": "starter",
+          "from": [
+            "ai_routine"
+          ],
+          "meaning": "En la semana 4 guardas como plantilla una cosa que funcionó."
+        }
+      ],
+      "opportunity": null,
+      "focusNote": null,
+      "transfer": null,
+      "reading": {
+        "profile": {
+          "key": "fast_user",
+          "name": "Uso rápido",
+          "line": "Ya la usas con soltura. Lo que falta es el hábito de comprobar."
+        },
+        "open": [
+          {
+            "id": "overtrust",
+            "topic": "Tu relación con la IA",
+            "title": "Usas la IA más de lo que la compruebas",
+            "body": "Usas un asistente con frecuencia y, según tu propia respuesta, comprobar lo que dice contra una fuente todavía no es un hábito tuyo. El riesgo de esa combinación no es quedarte atrás. Es que un error salga con tu nombre porque la respuesta sonaba segura. No necesitas usarla más; necesitas una forma corta y fija de revisarla.",
+            "from": [
+              {
+                "q": "Con qué frecuencia usas un asistente de IA",
+                "a": "Todas las semanas"
+              },
+              {
+                "q": "Comprobar una respuesta de IA contra una fuente",
+                "a": "Todavía no"
+              }
+            ]
+          },
+          {
+            "id": "privacy_first",
+            "topic": "Tu regla número uno",
+            "title": "Antes de la velocidad, una regla",
+            "body": "Dijiste que reconocer qué información no pegar en una herramienta de IA todavía no es algo que hagas por tu cuenta. Es lo único de este informe que conviene resolver antes de practicar con nada real. Todo lo demás se corrige sobre la marcha; un dato de un cliente pegado donde no debía, no.",
+            "from": [
+              {
+                "q": "Con qué frecuencia usas un asistente de IA",
+                "a": "Todas las semanas"
+              },
+              {
+                "q": "Reconocer qué no pegar en una herramienta de IA",
+                "a": "Con algo de ayuda"
+              }
+            ]
+          },
+          {
+            "id": "no_routine",
+            "topic": "Lo que ya te sale, y se pierde",
+            "title": "Sabes pedir, pero empiezas de cero cada vez",
+            "body": "Dijiste que das instrucciones claras por tu cuenta, y que convertir lo que funcionó en algo reutilizable todavía no. Esa es la diferencia entre usar IA y ahorrar tiempo con ella: lo que hoy te sale bien, mañana lo vuelves a escribir.",
+            "from": [
+              {
+                "q": "Darle instrucciones claras a una IA",
+                "a": "Por mi cuenta"
+              },
+              {
+                "q": "Convertir lo que funcionó en una rutina",
+                "a": "Todavía no"
+              }
+            ]
+          }
+        ],
+        "locked": [
+          {
+            "topic": "Lo que pide tu forma de aprender",
+            "from": [
+              "Cómo prefieres aprender",
+              "Tiempo que tienes por semana"
+            ]
+          },
+          {
+            "topic": "Lo que buscas en realidad",
+            "from": [
+              "Qué quieres de los próximos tres meses",
+              "Qué haría que el próximo mes valga la pena"
+            ]
+          },
+          {
+            "topic": "Lo que no se delega",
+            "from": [
+              "Explicar, calmar o convencer"
+            ]
+          }
+        ]
+      },
+      "profile": {
+        "status": "clear",
+        "primary": "creator",
+        "secondary": "strategist",
+        "answered": 8,
+        "counts": {
+          "analyst": 0,
+          "builder": 0,
+          "creator": 4,
+          "optimizer": 0,
+          "connector": 1,
+          "strategist": 3,
+          "specialist": 0,
+          "explorer": 0
+        },
+        "because": [
+          {
+            "profile": "strategist",
+            "q": "Llega un problema que nadie sabe bien cómo resolver. ¿Qué haces primero?",
+            "a": "Me pregunto qué importa de verdad acá y qué podemos dejar de lado."
+          },
+          {
+            "profile": "creator",
+            "q": "Tienes una tarde libre para mejorar algo de tu trabajo. ¿En qué la usas?",
+            "a": "En hacer algo que no existía: un material, una idea, una forma nueva de presentar algo."
+          },
+          {
+            "profile": "creator",
+            "q": "Te piden explicar algo complicado a alguien que no sabe del tema. ¿Cómo lo encaras?",
+            "a": "Busco una imagen, una comparación o una historia que lo haga fácil de recordar."
+          },
+          {
+            "profile": "strategist",
+            "q": "Te dan una herramienta nueva en el trabajo. ¿Qué es lo primero que haces?",
+            "a": "Pienso para qué conviene usarla y para qué no, antes de adoptarla."
+          },
+          {
+            "profile": "creator",
+            "q": "Piensa en un proyecto que salió bien. ¿Qué parte disfrutaste más?",
+            "a": "Haber hecho algo con mi sello, distinto de lo habitual."
+          },
+          {
+            "profile": "creator",
+            "q": "Algo no salió como esperabas. ¿Qué te sale hacer?",
+            "a": "Replantearlo desde un ángulo completamente distinto."
+          },
+          {
+            "profile": "strategist",
+            "q": "Si pudieras sumar una sola cosa a tu trabajo el año que viene, ¿cuál sería?",
+            "a": "Más participación en las decisiones de hacia dónde vamos."
+          }
+        ],
+        "tieBreak": null
+      },
+      "field": [],
+      "foundation": {
+        "key": "privacy",
+        "title": "Tu lista de «nunca pegar»",
+        "minutes": 15,
+        "goal": "Anotar, para tu propio trabajo, qué información nunca debe ir a una herramienta de IA.",
+        "practiceData": "Tipos de información que maneja una oficina (ejemplo): nombres y correos de clientes; números de factura y de cuenta; horarios del personal; precios de proveedores; contratos; planes internos.",
+        "steps": [
+          "Haz una lista de los tipos de información que manejas: nombres, datos de contacto, números de cuenta, datos de salud o de dinero, contratos, planes internos.",
+          "Marca cada uno: nunca pegar, solo en una herramienta aprobada, o se puede si es inventado.",
+          "Escribe cómo reemplazarías cada dato real por uno inventado (por ejemplo «Cliente A», «$1.000»).",
+          "Si tu lugar de trabajo tiene una política sobre herramientas de IA, anota dónde está. Si no lo sabes, eso se vuelve una pregunta para hacer."
+        ],
+        "prompt": "Trabajo como [mi puesto]. Ayúdame a listar los tipos de información que suele manejar alguien en este rol y cuáles suelen considerarse confidenciales. No me pidas ningún dato real.",
+        "workedExample": "Ejemplo (ejemplo de FUTURO): Nunca pegar — correos de clientes, números de cuenta, datos de empleados, contratos. Solo en herramienta aprobada — listas de precios de proveedores, planes internos. Se puede si es inventado — cualquiera de estos con nombres como «Cliente A» y números redondos. Regla de reemplazo: nombres → Cliente A/B, importes → números inventados redondos, fechas → solo el día de la semana.",
+        "checkCriteria": [
+          "Cada tipo de información que manejas está en una de las tres columnas.",
+          "Escribiste cómo reemplazar cada dato real por uno inventado.",
+          "Sabes dónde están las reglas de IA de tu trabajo, o que tienes que preguntar."
+        ],
+        "mobile": "Escribe la lista en la app de notas del celular."
+      },
+      "firstSession": null,
+      "nextStep": "Próximo paso: haz este ejercicio de base hoy. Lleva unos 15 minutos.",
+      "toolsNote": "Todo esto funciona con la versión gratuita de cualquier asistente de IA. Nunca necesitas pagar una herramienta.",
+      "preview": {
+        "cards": 0,
+        "exercises": 0,
+        "foundations": 3,
+        "advanced": 0,
+        "minutesPerWeek": 30,
+        "drills": 0,
+        "next": []
+      },
+      "eligibleForSale": false,
+      "disclaimer": "Autoinforme descriptivo y educativo. No es un test validado, no mide capacidad y no predice si vas a conservar o perder un empleo."
+    },
+    "reading": {
+      "profile": {
+        "key": "fast_user",
+        "name": "Uso rápido",
+        "line": "Ya la usas con soltura. Lo que falta es el hábito de comprobar."
+      },
+      "insights": [
+        {
+          "id": "overtrust",
+          "topic": "Tu relación con la IA",
+          "title": "Usas la IA más de lo que la compruebas",
+          "body": "Usas un asistente con frecuencia y, según tu propia respuesta, comprobar lo que dice contra una fuente todavía no es un hábito tuyo. El riesgo de esa combinación no es quedarte atrás. Es que un error salga con tu nombre porque la respuesta sonaba segura. No necesitas usarla más; necesitas una forma corta y fija de revisarla.",
+          "from": [
+            {
+              "q": "Con qué frecuencia usas un asistente de IA",
+              "a": "Todas las semanas"
+            },
+            {
+              "q": "Comprobar una respuesta de IA contra una fuente",
+              "a": "Todavía no"
+            }
+          ],
+          "action": "Empieza por los desafíos «Encuentra el error de la IA»: entrenan justo ese paso, con casos de tu oficio."
+        },
+        {
+          "id": "privacy_first",
+          "topic": "Tu regla número uno",
+          "title": "Antes de la velocidad, una regla",
+          "body": "Dijiste que reconocer qué información no pegar en una herramienta de IA todavía no es algo que hagas por tu cuenta. Es lo único de este informe que conviene resolver antes de practicar con nada real. Todo lo demás se corrige sobre la marcha; un dato de un cliente pegado donde no debía, no.",
+          "from": [
+            {
+              "q": "Con qué frecuencia usas un asistente de IA",
+              "a": "Todas las semanas"
+            },
+            {
+              "q": "Reconocer qué no pegar en una herramienta de IA",
+              "a": "Con algo de ayuda"
+            }
+          ],
+          "action": "El plan empieza por tu propia lista de «nunca pegar». Lleva 15 minutos."
+        },
+        {
+          "id": "no_routine",
+          "topic": "Lo que ya te sale, y se pierde",
+          "title": "Sabes pedir, pero empiezas de cero cada vez",
+          "body": "Dijiste que das instrucciones claras por tu cuenta, y que convertir lo que funcionó en algo reutilizable todavía no. Esa es la diferencia entre usar IA y ahorrar tiempo con ella: lo que hoy te sale bien, mañana lo vuelves a escribir.",
+          "from": [
+            {
+              "q": "Darle instrucciones claras a una IA",
+              "a": "Por mi cuenta"
+            },
+            {
+              "q": "Convertir lo que funcionó en una rutina",
+              "a": "Todavía no"
+            }
+          ],
+          "action": "Los kits de tu programa son exactamente eso: tus mejores instrucciones, guardadas para volver a usarlas."
+        },
+        {
+          "id": "learning_fit",
+          "topic": "Lo que pide tu forma de aprender",
+          "title": "Te sirve ver primero un caso resuelto",
+          "body": "Prefieres ver cómo se hace antes de intentarlo, y tienes este tiempo: «Unos 30 minutos por semana». Por eso en tus ejercicios el ejemplo resuelto va primero y la práctica después.",
+          "from": [
+            {
+              "q": "Cómo prefieres aprender",
+              "a": "Viendo antes cómo lo hace alguien"
+            },
+            {
+              "q": "Tiempo que tienes por semana",
+              "a": "Unos 30 minutos por semana"
+            }
+          ],
+          "action": "Tu plan de 4 semanas está cortado a ese tamaño, y puedes cambiarlo cuando quieras."
+        },
+        {
+          "id": "motive",
+          "topic": "Lo que buscas en realidad",
+          "title": "Lo que buscas es tiempo",
+          "body": "Para los próximos tres meses elegiste «Hacer mejor mi trabajo actual», y para el próximo mes, «Ahorrar tiempo en tareas de rutina». El tiempo se ahorra en las tareas que repites, no en las raras. Por eso el plan empieza por lo que haces más seguido.",
+          "from": [
+            {
+              "q": "Qué quieres de los próximos tres meses",
+              "a": "Hacer mejor mi trabajo actual"
+            },
+            {
+              "q": "Qué haría que el próximo mes valga la pena",
+              "a": "Ahorrar tiempo en tareas de rutina"
+            }
+          ],
+          "action": "Tu ruta de 90 días termina en una revisión contra ese objetivo."
+        },
+        {
+          "id": "not_delegated",
+          "topic": "Lo que no se delega",
+          "title": "Aquello en lo que cuentan contigo sigue siendo tuyo",
+          "body": "De todo lo que preguntamos, aquello en lo que más cuentan contigo es esto: explicar, calmar o convencer. Ese trabajo pasa entre personas: un asistente puede ayudarte a preparar qué decir, pero la conversación la tienes tú.",
+          "from": [
+            {
+              "q": "Explicar, calmar o convencer",
+              "a": "Es una parte central de mi rol"
+            }
+          ],
+          "action": "Cada tarjeta de tarea de tu programa marca qué parte sigue siendo tuya."
+        }
+      ]
+    },
+    "summary": {
+      "topTasks": [],
+      "skillsToBuild": [
+        "Comprobar respuestas de IA · Empezando",
+        "Proteger información confidencial · Empezando",
+        "Convertir lo que funciona en rutinas · Empezando"
+      ],
+      "thisWeek": [
+        {
+          "title": "Tu lista de «nunca pegar»",
+          "minutes": 15
+        },
+        {
+          "title": "Explora: Asistentes de chat",
+          "minutes": 15
+        }
+      ],
+      "ninetyDays": "En 90 días: Registrar y compartir"
+    },
+    "cards": [],
+    "otherTasks": [],
+    "library": [],
+    "foundations": [
+      {
+        "key": "privacy",
+        "title": "Tu lista de «nunca pegar»",
+        "minutes": 15,
+        "goal": "Anotar, para tu propio trabajo, qué información nunca debe ir a una herramienta de IA.",
+        "practiceData": "Tipos de información que maneja una oficina (ejemplo): nombres y correos de clientes; números de factura y de cuenta; horarios del personal; precios de proveedores; contratos; planes internos.",
+        "steps": [
+          "Haz una lista de los tipos de información que manejas: nombres, datos de contacto, números de cuenta, datos de salud o de dinero, contratos, planes internos.",
+          "Marca cada uno: nunca pegar, solo en una herramienta aprobada, o se puede si es inventado.",
+          "Escribe cómo reemplazarías cada dato real por uno inventado (por ejemplo «Cliente A», «$1.000»).",
+          "Si tu lugar de trabajo tiene una política sobre herramientas de IA, anota dónde está. Si no lo sabes, eso se vuelve una pregunta para hacer."
+        ],
+        "prompt": "Trabajo como [mi puesto]. Ayúdame a listar los tipos de información que suele manejar alguien en este rol y cuáles suelen considerarse confidenciales. No me pidas ningún dato real.",
+        "workedExample": "Ejemplo (ejemplo de FUTURO): Nunca pegar — correos de clientes, números de cuenta, datos de empleados, contratos. Solo en herramienta aprobada — listas de precios de proveedores, planes internos. Se puede si es inventado — cualquiera de estos con nombres como «Cliente A» y números redondos. Regla de reemplazo: nombres → Cliente A/B, importes → números inventados redondos, fechas → solo el día de la semana.",
+        "checkCriteria": [
+          "Cada tipo de información que manejas está en una de las tres columnas.",
+          "Escribiste cómo reemplazar cada dato real por uno inventado.",
+          "Sabes dónde están las reglas de IA de tu trabajo, o que tienes que preguntar."
+        ],
+        "mobile": "Escribe la lista en la app de notas del celular."
+      },
+      {
+        "key": "verify",
+        "title": "Comprobar una respuesta contra una fuente",
+        "minutes": 20,
+        "goal": "Detectar afirmaciones sin respaldo en una respuesta de IA antes de que lleguen a alguien.",
+        "practiceData": "Una página pública en la que confíes, por ejemplo la ayuda de tu banco o una página oficial sobre un trámite que conoces. Tres preguntas cuyas respuestas estén en esa página.",
+        "steps": [
+          "Hazle al asistente de IA tres preguntas cuya respuesta está en el documento, sin darle el documento.",
+          "Compara cada respuesta con el documento, línea por línea.",
+          "Marca cada afirmación: respaldada, contradicha o ausente en el documento.",
+          "Vuelve a preguntar, esta vez pegando el documento y pidiéndole que cite la frase exacta en la que se basó."
+        ],
+        "prompt": "Responde usando SOLO el texto de abajo. Para cada afirmación, cita la frase que usaste. Si el texto no lo dice, escribe «no está en el texto».\n\n[pega un documento público]\n\nPregunta: [tu pregunta]",
+        "workedExample": "Ejemplo (ejemplo de FUTURO): pregunta «¿Cuántos días tengo para reclamar un cobro?» — respuesta de la IA sin la página: «90 días». La página dice 60. Veredicto: contradicha. Con la página pegada y «cita la frase», respondió 60 y la citó. Lección: pídele que cite, y después comprueba tú la cita.",
+        "checkCriteria": [
+          "Cada afirmación tiene veredicto: respaldada, contradicha o ausente en la fuente.",
+          "Encontraste tú la frase citada en la fuente.",
+          "Nada sin cita entró en tu respuesta final."
+        ],
+        "mobile": "Usa pantalla dividida o dos pestañas; una nota en papel para los veredictos también sirve."
+      },
+      {
+        "key": "routine",
+        "title": "Convertir lo que funcionó en una rutina",
+        "minutes": 20,
+        "goal": "Guardar una instrucción y una lista de control que puedas reutilizar cada semana.",
+        "practiceData": "Tu mejor instrucción de los ejercicios anteriores, y dos casos inventados nuevos del mismo tipo.",
+        "steps": [
+          "Reescribe la instrucción con [corchetes] para las partes que cambian cada vez.",
+          "Escribe una lista de revisión de cinco líneas para el resultado: datos, cifras, nombres, tono, lo que nunca debe enviarse.",
+          "Prueba la plantilla dos veces con dos casos inventados distintos.",
+          "Anota cuánto tardó la tarea con y sin la plantilla."
+        ],
+        "prompt": "Esta es una instrucción que me funcionó: [pégala]. Conviértela en una plantilla reutilizable con [corchetes] para lo que cambia cada vez, y agrega una lista de 5 puntos para revisar el resultado antes de usarlo.",
+        "workedExample": "Ejemplo (ejemplo de FUTURO): plantilla «Datos (solo estos son ciertos): [datos]. Mensaje: [mensaje]. Responde en menos de 120 palabras, contesta en las dos primeras oraciones, nunca prometas [lista].» Lista de control: fechas, números, nombres, promesas, tono. Tiempos: 11 min a mano, 5 min con la plantilla incluida la revisión.",
+        "checkCriteria": [
+          "La plantilla tiene [corchetes] para todo lo que cambia.",
+          "Funcionó con dos casos inventados distintos.",
+          "Anotaste los dos tiempos."
+        ],
+        "mobile": "Guarda la plantilla en una nota del celular y cópiala en el asistente."
+      }
+    ],
+    "kits": [
+      {
+        "title": "Objetivo, contexto, formato: una instrucción clara",
+        "prompt": "Objetivo: [lo que necesitas].\nContexto: [quién lo va a leer, qué sabe ya, qué pasó — solo datos inventados].\nFormato: [largo, tono, estructura].\nAntes de escribir, hazme hasta dos preguntas si falta algo importante.",
+        "from": "brief"
+      },
+      {
+        "title": "Comprobar una respuesta contra una fuente",
+        "prompt": "Responde usando SOLO el texto de abajo. Para cada afirmación, cita la frase que usaste. Si el texto no lo dice, escribe «no está en el texto».\n\n[pega un documento público]\n\nPregunta: [tu pregunta]",
+        "from": "verify"
+      },
+      {
+        "title": "Convertir lo que funcionó en una rutina",
+        "prompt": "Esta es una instrucción que me funcionó: [pégala]. Conviértela en una plantilla reutilizable con [corchetes] para lo que cambia cada vez, y agrega una lista de 5 puntos para revisar el resultado antes de usarlo.",
+        "from": "routine"
+      }
+    ],
+    "exposure": null,
+    "plan": {
+      "settings": {
+        "minutes": 30,
+        "device": "both",
+        "style": "watching",
+        "focus": null
+      },
+      "steps": [
+        {
+          "kind": "foundation",
+          "title": "Tu lista de «nunca pegar»",
+          "minutes": 15,
+          "deliverable": "Una lista de una página que tienes a mano mientras practicas.",
+          "reason": "Tu primer paso es tu lista de «nunca pegar».",
+          "ref": "privacy",
+          "id": "w1-a",
+          "week": 1
+        },
+        {
+          "kind": "explore",
+          "title": "Explora: Asistentes de chat",
+          "minutes": 15,
+          "deliverable": "Abre un asistente gratuito en tu teléfono. Escribe: \"Redacta un mensaje de 4 frases que avise a un equipo inventado que la reunión del viernes pasa al lunes a las 10.\" Léelo. Luego responde: \"Hazlo más cercano y más corto.\" Compara las dos versiones y anota una cosa que aún cambiarías tú.",
+          "reason": "Elegida para el Perfil Creador. Encaja con quienes escriben mucho a otras personas, prueban ideas rápido o quieren resolver mensajes de rutina en menos tiempo.",
+          "ref": "explore:conversation",
+          "id": "w1-b",
+          "week": 1
+        },
+        {
+          "kind": "foundation",
+          "title": "Comprobar una respuesta contra una fuente",
+          "minutes": 20,
+          "deliverable": "Una tabla de tres columnas: afirmación, qué dice la fuente, veredicto.",
+          "reason": "Comprobar va antes de cualquier práctica con tareas.",
+          "ref": "verify",
+          "id": "w2-a",
+          "week": 2
+        },
+        {
+          "kind": "explore",
+          "title": "Explora: Investigación con fuentes",
+          "minutes": 15,
+          "deliverable": "En tu teléfono, abre una herramienta gratuita que muestre fuentes. Pregunta: \"¿Cada cuánto conviene que quienes trabajan en oficina descansen de la pantalla? Muestra fuentes.\" Abre dos enlaces. De cada uno anota quién lo publicó, la fecha y si de verdad dice lo que afirma el resumen. Decide en cuál confías más y por qué.",
+          "reason": "Elegida para el Perfil Estratega. Encaja con quienes comparan opciones, necesitan evidencia antes de decidir o profundizan en un tema.",
+          "ref": "explore:research",
+          "id": "w3-a",
+          "week": 3
+        },
+        {
+          "kind": "foundation",
+          "title": "Objetivo, contexto, formato: una instrucción clara",
+          "minutes": 15,
+          "deliverable": "Dos versiones lado a lado y una instrucción guardada.",
+          "reason": "Cada ejercicio te da una instrucción lista y muestra para qué sirve cada parte.",
+          "ref": "brief",
+          "id": "w3-b",
+          "week": 3
+        },
+        {
+          "kind": "routine",
+          "title": "Convertir lo que funcionó en una rutina",
+          "minutes": 20,
+          "deliverable": "Una plantilla guardada, una lista de control y dos notas de tiempo.",
+          "reason": "En la semana 4 guardas como plantilla una cosa que funcionó.",
+          "ref": "routine",
+          "id": "w4-a",
+          "week": 4
+        },
+        {
+          "kind": "review",
+          "title": "Repaso de la semana 4: conservar, cambiar o dejar",
+          "minutes": 10,
+          "deliverable": "Una nota breve: qué practicaste, tiempos antes y después, qué controles detectaron problemas y la rutina que conservas.",
+          "reason": "Dijiste que un mes que valga la pena es: ahorrar tiempo en tareas de rutina. Aquí lo compruebas.",
+          "ref": "review",
+          "id": "w4-b",
+          "week": 4
+        }
+      ]
+    },
+    "route": [
+      {
+        "days": "1-30",
+        "title": "Práctica",
+        "actions": [
+          "Completa tu plan de 4 semanas con datos inventados.",
+          "Mide el tiempo de tu primera tarea antes y después."
+        ],
+        "ifWorks": "Si una tarea salió más rápida o mejor, conserva su instrucción y su lista de control.",
+        "ifNot": "Si nada mejoró, cambia la instrucción una vez antes de cambiar de tarea."
+      },
+      {
+        "days": "31-60",
+        "title": "Una rutina en el trabajo real",
+        "actions": [
+          "Usa tu mejor rutina en una tarea real por semana — solo con herramientas aprobadas y los datos que tu trabajo permite.",
+          "Ten a mano los criterios de comprobación cada vez."
+        ],
+        "ifWorks": "Si se sostiene tres semanas, suma una segunda tarea.",
+        "ifNot": "Si agrega trabajo de revisión en lugar de ahorrar tiempo, vuelve a practicar con otra tarea."
+      },
+      {
+        "days": "61-90",
+        "title": "Registrar y compartir",
+        "actions": [
+          "Escribe un registro de una página: tareas, tiempos, controles que detectaron problemas.",
+          "Muéstrale tu rutina y tus controles a un/a colega."
+        ],
+        "ifWorks": "Si le sirve a otra persona, tienes una práctica documentada sobre la cual crecer.",
+        "ifNot": "Si solo te sirve a ti, anota por qué: también es conocimiento útil."
+      }
+    ],
+    "explore": null,
+    "safety": [
+      "Tú decides qué herramientas usar. Tus clientes siguen siendo dueños de sus datos: revisa las condiciones de cualquier herramienta antes de pegar algo sobre ellos."
+    ],
+    "sources": [
+      {
+        "id": "futuro-editorial",
+        "title": "FUTURO editorial proposal (task mode, archetype, exercises, scenarios)",
+        "publisher": "FUTURO",
+        "url": "https://futuro.asistente-demo.workers.dev/en/methodology",
+        "version": "air-editorial-1",
+        "license": "© FUTURO",
+        "checked_at": "2026-11-30",
+        "attribution": "FUTURO editorial content.",
+        "coverage": "Practice exercises with invented data. Not professional advice."
+      }
+    ],
+    "methodNote": "Cómo se armó: tus respuestas (autoinforme) + tareas de O*NET 31.0 + el índice de exposición a IA generativa de la OIT 2025 + ejercicios editoriales de FUTURO. Las respuestas «No sé» quedan fuera, nunca cuentan como cero. No hay puntaje global ni probabilidad de perder el empleo.",
+    "inputs": {
+      "occupation": "other",
+      "ws_problem": "strategist",
+      "ws_afternoon": "creator",
+      "ws_explain": "creator",
+      "ws_tool": "strategist",
+      "ws_enjoy": "creator",
+      "ws_team": "connector",
+      "ws_setback": "creator",
+      "ws_add": "strategist",
+      "situation": "self",
+      "work_country": "latam",
+      "dg_docs": "2",
+      "dg_sheets": "1",
+      "dg_check": "2",
+      "dg_learn": "3",
+      "ai_use": "weekly",
+      "ai_brief": "2",
+      "ai_verify": "0",
+      "ai_privacy": "1",
+      "ai_routine": "0",
+      "st_context": "2",
+      "st_people": "3",
+      "st_quality": "1",
+      "st_process": "1",
+      "st_practical": "3",
+      "minutes": "m30",
+      "permission": "own",
+      "device": "both",
+      "style": "watching",
+      "budget": "free",
+      "goal": "current",
+      "win": "time"
+    }
+  }
+}

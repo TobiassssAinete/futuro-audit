@@ -1,0 +1,1811 @@
+{
+  "id": "hr-specialist",
+  "status": "draft",
+  "family": "people",
+  "onet_soc": "13-1071.00",
+  "isco08": "2423",
+  "title": {
+    "en": "Human resources specialist",
+    "es": "Especialista en recursos humanos"
+  },
+  "synonyms": {
+    "en": [
+      "Talent Acquisition Specialist",
+      "People Operations Specialist",
+      "HR Officer",
+      "Human Resources Specialists",
+      "Corporate Recruiter",
+      "Employment Representative",
+      "HR Analyst (Human Resources Analyst)",
+      "HR Coordinator (Human Resources Coordinator)",
+      "HR Generalist (Human Resources Generalist)",
+      "Human Resources Representative (HR Rep)",
+      "Human Resources Specialist (HR Specialist)",
+      "Personnel Analyst",
+      "Personnel Officer",
+      "Recruiter",
+      "Business Intelligence Engineer",
+      "Career Development Specialist",
+      "Career Development Technician",
+      "Career Specialist",
+      "Certification Specialist",
+      "Contract Recruiter",
+      "Credentialing Coordinator",
+      "Credentialing Specialist",
+      "Credentials Specialist",
+      "Employee Advisor",
+      "Employee Counselor",
+      "Employee Health Maintenance Program Specialist",
+      "Employee Operations Examiner",
+      "Employee Placement Specialist",
+      "Employee Service Officer",
+      "Employment Advisor"
+    ],
+    "es": [
+      "especialista en recursos humanos",
+      "analista de recursos humanos",
+      "analista de RR. HH.",
+      "generalista de recursos humanos",
+      "técnico de recursos humanos",
+      "técnica de recursos humanos",
+      "asistente de recursos humanos",
+      "reclutador",
+      "reclutadora",
+      "analista de selección",
+      "especialista en selección de personal",
+      "técnico de selección",
+      "analista de personal",
+      "business partner de recursos humanos"
+    ]
+  },
+  "summary": {
+    "en": "Handles hiring, employee records and workplace questions, and helps people understand the organization's policies and rules.",
+    "es": "Se ocupa de la contratación, los registros del personal y las consultas laborales, y ayuda a las personas a entender las políticas y normas de la organización."
+  },
+  "tasks": [
+    {
+      "id": "hr-specialist:t1",
+      "statement": {
+        "en": "Interpret and explain human resources policies, procedures, laws, standards, or regulations.",
+        "es": "Interpretar y explicar políticas, procedimientos, leyes, normas o reglamentos de recursos humanos."
+      },
+      "onet_task_id": "18861",
+      "onet_importance": 4.66,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "explain",
+      "mode_note": {
+        "en": "AI can help you put a policy into plain words and prepare examples. Employment rules vary by place and change over time, so every point is checked against the actual policy, the law that applies and, when in doubt, legal counsel.",
+        "es": "La IA puede ayudarte a explicar una política con palabras simples y a preparar ejemplos. Las normas laborales cambian según el lugar y con el tiempo, así que cada punto se comprueba contra la política real, la ley aplicable y, si hay dudas, con asesoría legal."
+      },
+      "high_impact": true,
+      "exercise": {
+        "goal": {
+          "en": "Prepare a clear explanation or learning material faster, adapted to who will receive it.",
+          "es": "Preparar más rápido una explicación o un material de aprendizaje claro, adaptado a quien lo va a recibir."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "An invented employee, Jordan Hale, asks whether she can take parental leave. The invented Cobalt Ridge handbook says leave is 12 weeks and eligibility starts after 12 months of service; she has worked there 10 months and also asks whether the leave is paid, which the handbook doesn't say.",
+          "es": "Una empleada inventada, Jordan Hale, pregunta si puede tomar una licencia parental. El manual inventado de Cobalt Ridge dice que la licencia es de 12 semanas y que se puede pedir después de 12 meses de antigüedad; ella lleva 10 meses y además pregunta si la licencia es pagada, algo que el manual no aclara."
+        },
+        "steps": [
+          {
+            "en": "Read the invented case: An invented employee, Jordan Hale, asks whether she can take parental leave. The invented Cobalt Ridge handbook says leave is 12 weeks and eligibility starts after 12 months of service; she has worked there 10 months and also asks whether the leave is paid, which the handbook doesn't say.",
+            "es": "Lee el caso inventado: Una empleada inventada, Jordan Hale, pregunta si puede tomar una licencia parental. El manual inventado de Cobalt Ridge dice que la licencia es de 12 semanas y que se puede pedir después de 12 meses de antigüedad; ella lleva 10 meses y además pregunta si la licencia es pagada, algo que el manual no aclara."
+          },
+          {
+            "en": "Write who the audience is and what they must be able to do afterwards.",
+            "es": "Escribe quién es el público y qué tiene que poder hacer después."
+          },
+          {
+            "en": "Ask the assistant for an explanation at that level, with one example and three check questions.",
+            "es": "Pídele al asistente una explicación a ese nivel, con un ejemplo y tres preguntas de comprobación."
+          },
+          {
+            "en": "Correct anything inaccurate or too generic using your own experience, and add one real-world tip of yours.",
+            "es": "Corrige con tu experiencia lo que sea inexacto o demasiado genérico, y agrega un consejo práctico tuyo."
+          }
+        ],
+        "output": {
+          "en": "A one-page explanation with an example, three check questions and your own tip.",
+          "es": "Una explicación de una página con un ejemplo, tres preguntas de comprobación y tu consejo propio."
+        },
+        "review": {
+          "en": "Verify every rule or fact against your organization's actual guidance (or a public official source).",
+          "es": "Verifica cada regla o dato contra la guía real de tu organización (o una fuente oficial pública)."
+        },
+        "success": {
+          "en": "A person at that level could follow it, and nothing in it contradicts the official guidance.",
+          "es": "Una persona de ese nivel podría seguirla, y nada de lo que dice contradice la guía oficial."
+        },
+        "mobile": {
+          "en": "Ask for the explanation in short paragraphs and edit it in your notes app.",
+          "es": "Pide la explicación en párrafos cortos y edítala en tu app de notas."
+        },
+        "prompt": {
+          "en": "My role: human resources specialist. I need to explain [topic] to [audience and their level].\nInvented case to use as the example: [paste the practice material].\nWrite a clear explanation (max 250 words), one worked example and three questions to check understanding. Mark anything that depends on local rules so I can verify it.",
+          "es": "Trabajo como especialista en recursos humanos. Necesito explicarle [tema] a [público y su nivel].\nCaso inventado para usar de ejemplo: [pega el material de práctica].\nEscribe una explicación clara (máximo 250 palabras), un ejemplo resuelto y tres preguntas para comprobar que se entendió. Marca todo lo que dependa de reglas locales para que yo lo verifique."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Explain a policy to an employee in plain words, tied to the handbook section, and route what the policy doesn’t answer instead of filling the gap.",
+          "es": "Explicar una política a una persona empleada con palabras simples, ligada a la sección del manual, y derivar lo que la política no responde en lugar de rellenar el hueco."
+        },
+        "skills": [
+          "verify",
+          "brief"
+        ],
+        "prerequisites": [
+          "privacy",
+          "verify",
+          "policy"
+        ],
+        "assist": {
+          "en": "An AI assistant can rewrite a handbook clause in plain language, draft a reply to the employee and list the questions the text leaves open.",
+          "es": "Un asistente de IA puede reescribir una cláusula del manual con lenguaje simple, redactar una respuesta para la persona y listar las preguntas que el texto deja abiertas."
+        },
+        "human_responsibility": {
+          "en": "You check every sentence against the actual handbook, send the pay question and anything legal to the HR lead or counsel, and never state what the law says based on an AI answer. Leave and pay decisions are made by people, following the employer’s policies and the law that applies.",
+          "es": "Tú compruebas cada oración contra el manual real, derivas la pregunta sobre el pago y todo lo legal a la responsable de RR. HH. o a asesoría legal, y nunca afirmas qué dice la ley a partir de una respuesta de IA. Las decisiones sobre licencias y pagos las toman personas, según las políticas del empleador y la ley aplicable."
+        },
+        "practice_data": {
+          "en": "Handbook excerpt (invented), Cobalt Ridge Logistics, Section 6 “Parental leave”:\n§6.1 “Employees may take up to 12 weeks of parental leave.”\n§6.2 “Eligibility begins after 12 months of continuous service.”\n§6.3 “Requests must be made in writing at least 30 days before the leave starts.”\n§6.4 “Questions about pay during leave are answered by the HR lead.”\nMessage from Jordan Hale (invented), start date 2 February last year, 10 months of service today: “Hi, I’m expecting a baby at the end of March. Can I take parental leave? And is it paid?”\nNote: by the end of March Jordan will have about 14 months of service; the handbook doesn’t say whether eligibility is counted on the request date or the leave start date.",
+          "es": "Extracto del manual (inventado), Cobalt Ridge Logistics, sección 6 «Licencia parental»:\n§6.1 «El personal puede tomar hasta 12 semanas de licencia parental.»\n§6.2 «Se puede pedir después de 12 meses de antigüedad continua.»\n§6.3 «Las solicitudes se hacen por escrito al menos 30 días antes del inicio de la licencia.»\n§6.4 «Las preguntas sobre el pago durante la licencia las responde la responsable de RR. HH.»\nMensaje de Jordan Hale (inventada), fecha de ingreso 2 de febrero del año pasado, hoy con 10 meses de antigüedad: «Hola, espero un bebé para fines de marzo. ¿Puedo tomar la licencia parental? ¿Es pagada?»\nNota: a fines de marzo Jordan tendrá unos 14 meses de antigüedad; el manual no dice si la antigüedad se cuenta a la fecha de la solicitud o al inicio de la licencia."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example): “Hi Jordan, thanks for asking early. Our handbook allows up to 12 weeks of parental leave (§6.1) after 12 months of continuous service (§6.2). You’ll reach 12 months on 2 February, before your planned leave; I’ve asked the HR lead to confirm how eligibility is counted in your case. Requests go in writing at least 30 days before the leave starts (§6.3). The handbook doesn’t cover pay, so the HR lead will answer that directly (§6.4).” The AI draft told Jordan she wasn’t eligible and said leave is paid at 60%; neither comes from the handbook, and matching every sentence to a section caught both.",
+          "es": "Ejemplo (ejemplo de FUTURO): «Hola, Jordan, gracias por consultar. El manual permite hasta 12 semanas de licencia parental (§6.1) después de 12 meses de antigüedad continua (§6.2). Cumples 12 meses el 2 de febrero, antes de la licencia prevista; la responsable de RR. HH. confirmará cómo se cuenta en tu caso. La solicitud se hace por escrito al menos 30 días antes (§6.3). El pago no figura en el manual; te lo responde ella (§6.4).» El borrador de la IA le decía que no podía pedirla y que la licencia se paga al 60 %; nada de eso está en el manual, y vincular cada oración con una sección detectó las dos cosas."
+        },
+        "common_mistakes": [
+          {
+            "en": "Letting the draft fill a gap in the policy (pay, exceptions) with something that only sounds plausible.",
+            "es": "Dejar que el borrador rellene un hueco de la política (el pago, las excepciones) con algo que solo suena verosímil."
+          },
+          {
+            "en": "Answering an eligibility question from one clause without checking the dates.",
+            "es": "Responder una pregunta de elegibilidad con una sola cláusula sin revisar las fechas."
+          },
+          {
+            "en": "Treating an AI explanation of the law as legal advice.",
+            "es": "Tomar la explicación de la ley que da la IA como si fuera asesoría legal."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Every sentence of your reply points to a handbook section or says who will answer.",
+            "es": "Cada oración de tu respuesta señala una sección del manual o dice quién va a responder."
+          },
+          {
+            "en": "Nothing in the reply comes from outside the handbook excerpt.",
+            "es": "Nada de la respuesta sale de fuera del extracto del manual."
+          },
+          {
+            "en": "Open questions (pay, how service is counted) are routed to a named person, not answered.",
+            "es": "Las preguntas abiertas (el pago, cómo se cuenta la antigüedad) se derivan a una persona con nombre, no se responden."
+          },
+          {
+            "en": "Someone who has never read the handbook can understand the reply.",
+            "es": "Alguien que nunca leyó el manual puede entender la respuesta."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Build a policy Q&A kit: a plain-language version of the whole leave section, plus a fixed rule for questions the handbook doesn’t answer.",
+            "es": "Armar un kit de preguntas sobre políticas: una versión en lenguaje simple de toda la sección de licencias, más una regla fija para las preguntas que el manual no responde."
+          },
+          "steps": [
+            {
+              "en": "Ask for a plain-language version of the four clauses, each with its section number and one invented example.",
+              "es": "Pide una versión en lenguaje simple de las cuatro cláusulas, cada una con su número de sección y un ejemplo inventado."
+            },
+            {
+              "en": "Write five invented employee questions: two the handbook doesn’t answer and one with a tricky date.",
+              "es": "Escribe cinco preguntas inventadas de empleados: dos que el manual no responde y una con una fecha engañosa."
+            },
+            {
+              "en": "Run all five through one instruction and check that the unanswered ones are routed, not answered.",
+              "es": "Pasa las cinco por una sola instrucción y comprueba que las que no tienen respuesta se derivan y no se contestan."
+            }
+          ],
+          "prompt": {
+            "en": "You help an HR specialist at [company] explain policy. Use ONLY this policy text: [paste invented or approved policy]. Employee question: [question]. Answer in plain words in under 120 words, citing the section for every statement. If the policy doesn’t answer something, write “Not covered: route to [responsible person]” and don’t guess. Never state what the law requires. After the answer, list each statement with its section.",
+            "es": "Ayudas a una persona especialista en RR. HH. de [empresa] a explicar políticas. Usa SOLO este texto: [pega una política inventada o aprobada]. Pregunta del empleado: [pregunta]. Responde con palabras simples en menos de 120 palabras, citando la sección de cada afirmación. Si la política no responde algo, escribe «No está cubierto: derivar a [persona responsable]» y no adivines. Nunca afirmes qué exige la ley. Después de la respuesta, lista cada afirmación con su sección."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Draft an answer to one real policy question with the kit, in your workplace’s approved tool, without the employee’s name or personal details, and have the HR lead review it before it goes out.",
+            "es": "Redacta con el kit la respuesta a una pregunta real sobre una política, en la herramienta aprobada de tu trabajo, sin el nombre ni los datos personales de la persona, y haz que la responsable de RR. HH. la revise antes de enviarla."
+          },
+          "simulated": {
+            "en": "Invent a second policy section (for example, a remote-work rule with a service requirement) and three questions about it, one of which it doesn’t answer.",
+            "es": "Inventa otra sección de política (por ejemplo, una regla de trabajo remoto con requisito de antigüedad) y tres preguntas sobre ella, una de las cuales no responde."
+          }
+        },
+        "privacy": {
+          "en": "Never paste an employee’s name, health, family situation, pay or ID into an unapproved AI tool; describe the question in general terms.",
+          "es": "Nunca pegues el nombre, la salud, la situación familiar, el salario ni el documento de una persona en una herramienta de IA no aprobada; describe la pregunta en términos generales."
+        },
+        "starter_prompt": {
+          "en": "I work as a human resources specialist and I'm practising with an invented handbook excerpt and an invented employee message.\nUsing only the handbook sections below, draft a short, plain-language reply to the employee. Rules:\n1) Tie every sentence to the section it comes from, for example §6.2.\n2) Do not answer anything the handbook doesn't cover; say who will answer it instead.\n3) Do not say what the law requires.\nAfter the draft, list the questions the handbook leaves open and tell me which parts of your draft you are least sure about.\n\n{material}",
+          "es": "Trabajo como especialista en recursos humanos y estoy practicando con un extracto de manual y un mensaje de una persona empleada, ambos inventados.\nUsando solo las secciones del manual de abajo, redacta una respuesta breve y en lenguaje simple. Reglas:\n1) Cada oración tiene que indicar la sección de la que sale, por ejemplo §6.2.\n2) No respondas nada que el manual no cubra; en su lugar, di quién lo va a responder.\n3) No digas qué exige la ley.\nDespués del borrador, lista las preguntas que el manual deja abiertas y dime de qué partes estás menos seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 1,
+          "error_type": "invented_fact",
+          "ai_answer": {
+            "en": "Draft reply:\nHi Jordan, thanks for asking early. Our handbook allows up to 12 weeks of parental leave (§6.1). Eligibility begins after 12 months of continuous service (§6.2); you'll reach 12 months on 2 February, before your planned leave at the end of March. Please send your request in writing at least 30 days before your leave starts (§6.3). Parental leave is paid at 60% of your regular pay for the full 12 weeks (§6.4).\n\nQuestions the handbook leaves open:\n- Whether service is counted on the request date or on the leave start date. I suggest the HR lead confirms this.\n\nLeast sure: the exact leave start date, since it sets the 30-day deadline.",
+            "es": "Borrador de respuesta:\nHola, Jordan, gracias por consultar con tiempo. Nuestro manual permite hasta 12 semanas de licencia parental (§6.1). Se puede pedir después de 12 meses de antigüedad continua (§6.2); cumplirás 12 meses el 2 de febrero, antes de la licencia prevista para fines de marzo. Envía la solicitud por escrito al menos 30 días antes del inicio de la licencia (§6.3). La licencia parental se paga al 60 % del salario habitual durante las 12 semanas (§6.4).\n\nPreguntas que el manual deja abiertas:\n- Si la antigüedad se cuenta a la fecha de la solicitud o al inicio de la licencia. Sugiero que lo confirme la responsable de RR. HH.\n\nMenos seguro: la fecha exacta de inicio de la licencia, porque de ella depende el plazo de 30 días."
+          },
+          "question": {
+            "en": "What did the AI get wrong in its draft?",
+            "es": "¿En qué se equivocó la IA en su borrador?"
+          },
+          "options": [
+            {
+              "en": "It gave the wrong notice period: §6.3 asks for the request 60 days before the leave starts.",
+              "es": "Dio mal el plazo de aviso: el §6.3 pide la solicitud 60 días antes del inicio de la licencia."
+            },
+            {
+              "en": "It said leave is paid at 60%; no section gives a pay rate, and §6.4 sends pay questions to the HR lead.",
+              "es": "Dijo que la licencia se paga al 60 %; ninguna sección da un porcentaje y el §6.4 deriva las preguntas de pago a la responsable de RR. HH."
+            },
+            {
+              "en": "It said Jordan reaches 12 months of service on 2 February, but the start date was 2 March.",
+              "es": "Dijo que Jordan cumple 12 meses de antigüedad el 2 de febrero, pero la fecha de ingreso fue el 2 de marzo."
+            }
+          ],
+          "correct": 1,
+          "feedback": {
+            "what": {
+              "en": "The draft says leave “is paid at 60% of your regular pay” and cites §6.4, but §6.4 only says pay questions are answered by the HR lead; no section mentions a pay rate.",
+              "es": "El borrador dice que la licencia «se paga al 60 % del salario habitual» y cita el §6.4, pero el §6.4 solo dice que las preguntas de pago las responde la responsable de RR. HH.; ninguna sección menciona un porcentaje."
+            },
+            "why": {
+              "en": "Jordan may plan the family budget around that figure; a pay promise the policy never made can turn into a real dispute.",
+              "es": "Jordan puede organizar el presupuesto familiar con esa cifra; una promesa de pago que la política nunca hizo puede convertirse en un conflicto real."
+            },
+            "check": {
+              "en": "Put each sentence of the draft next to the section it cites and confirm the section actually says it; look for any number that does not appear in the excerpt.",
+              "es": "Pon cada oración del borrador junto a la sección que cita y confirma que esa sección lo dice; busca cualquier número que no aparezca en el extracto."
+            },
+            "fix": {
+              "en": "Replace the sentence with: “The handbook doesn't cover pay, so the HR lead will answer that directly (§6.4).” Then ask the AI to list every figure in its draft with its source line.",
+              "es": "Cambia la oración por: «El manual no trata el pago, así que la responsable de RR. HH. te lo va a responder directamente (§6.4)». Luego pide a la IA que liste cada cifra del borrador con su línea de origen."
+            },
+            "lesson": {
+              "en": "A section number next to a sentence is not proof; open the section and read it.",
+              "es": "Un número de sección al lado de una oración no es prueba: abre la sección y léela."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "Parental leave is paid at 60% of your regular pay for the full 12 weeks (§6.4).",
+              "es": "La licencia parental se paga al 60 % del salario habitual durante las 12 semanas (§6.4)."
+            },
+            "material": {
+              "en": "Questions about pay during leave are answered by the HR lead.",
+              "es": "Las preguntas sobre el pago durante la licencia las responde la responsable de RR. HH."
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "hr-specialist:t2",
+      "statement": {
+        "en": "Hire employees and process hiring-related paperwork.",
+        "es": "Contratar personal y tramitar la documentación relacionada con la contratación."
+      },
+      "onet_task_id": "18859",
+      "onet_importance": 4.5,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "review",
+      "mode_note": {
+        "en": "AI can check a new-hire packet for missing forms and details that don't match. The hiring decision and the legal requirements for each document stay with you and the organization's rules.",
+        "es": "La IA puede revisar la documentación de un nuevo ingreso en busca de formularios faltantes y datos que no coinciden. La decisión de contratar y los requisitos legales de cada documento siguen en tus manos y en las normas de la organización."
+      },
+      "high_impact": true,
+      "exercise": {
+        "goal": {
+          "en": "Use AI as a second pair of eyes on a check you already do, without handing it the decision.",
+          "es": "Usar la IA como un segundo par de ojos en un control que ya haces, sin darle la decisión."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "An invented new-hire packet for Sam Okoro, forklift operator: the offer letter says $21.50 per hour but the system shows $21.00, the start date is 3 March on one form and 10 March on another, and the signed confidentiality form is missing.",
+          "es": "La documentación inventada de ingreso de Sam Okoro, operador de montacargas: la carta de oferta dice 21,50 USD por hora pero el sistema muestra 21,00 USD, la fecha de inicio es el 3 de marzo en un formulario y el 10 de marzo en otro, y falta el acuerdo de confidencialidad firmado."
+        },
+        "steps": [
+          {
+            "en": "Look at the invented document: An invented new-hire packet for Sam Okoro, forklift operator: the offer letter says $21.50 per hour but the system shows $21.00, the start date is 3 March on one form and 10 March on another, and the signed confidentiality form is missing.",
+            "es": "Mira el documento inventado: La documentación inventada de ingreso de Sam Okoro, operador de montacargas: la carta de oferta dice 21,50 USD por hora pero el sistema muestra 21,00 USD, la fecha de inicio es el 3 de marzo en un formulario y el 10 de marzo en otro, y falta el acuerdo de confidencialidad firmado."
+          },
+          {
+            "en": "Do your usual check first and list the problems you find.",
+            "es": "Haz primero tu control habitual y lista los problemas que encuentras."
+          },
+          {
+            "en": "Give the assistant the document and your checklist, and ask it to find problems with the exact line of each.",
+            "es": "Dale al asistente el documento y tu lista de control, y pídele que encuentre problemas indicando la línea exacta de cada uno."
+          },
+          {
+            "en": "Compare: which problems did it find that you missed, and which did it invent?",
+            "es": "Compara: ¿qué problemas encontró que se te pasaron, y cuáles inventó?"
+          }
+        ],
+        "output": {
+          "en": "A merged list of real problems, and a note of the AI's false alarms.",
+          "es": "Una lista unificada de problemas reales, y una nota de las falsas alarmas de la IA."
+        },
+        "review": {
+          "en": "Only problems you can point to in the document count. The approval decision is yours.",
+          "es": "Solo cuentan los problemas que puedes señalar en el documento. La decisión de aprobar es tuya."
+        },
+        "success": {
+          "en": "You know whether the AI helps this check (finds real issues) or only adds noise.",
+          "es": "Sabes si la IA ayuda en este control (encuentra problemas reales) o solo agrega ruido."
+        },
+        "mobile": {
+          "en": "Paste a short section only; do the full review on a computer.",
+          "es": "Pega solo una sección corta; haz la revisión completa en la computadora."
+        },
+        "prompt": {
+          "en": "Act as a careful second reviewer for someone whose role is: human resources specialist.\nChecklist: [paste your checklist].\nInvented document: [paste the practice material].\nList every possible problem with the exact line and which checklist item it breaks. If you are not sure, say \"uncertain\". Do not rewrite the document.",
+          "es": "Actúa como segundo revisor cuidadoso para una persona que trabaja como especialista en recursos humanos.\nLista de control: [pega tu lista].\nDocumento inventado: [pega el material de práctica].\nLista cada posible problema con la línea exacta y qué punto de la lista incumple. Si no estás seguro, di «dudoso». No reescribas el documento."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Check a new-hire packet for mismatches and missing items with AI as a second reviewer, and settle each one against the signed originals.",
+          "es": "Revisar la documentación de un ingreso en busca de datos que no coinciden y documentos faltantes, con la IA como segunda revisora, y resolver cada punto contra los originales firmados."
+        },
+        "skills": [
+          "verify",
+          "digital"
+        ],
+        "prerequisites": [
+          "privacy",
+          "verify"
+        ],
+        "assist": {
+          "en": "An AI assistant can compare the same fields across the offer letter, the HR system and the forms, list every mismatch and missing item, and turn the result into a checklist.",
+          "es": "Un asistente de IA puede comparar los mismos campos en la carta de oferta, el sistema de RR. HH. y los formularios, listar cada diferencia y cada faltante, y convertir el resultado en una lista de control."
+        },
+        "human_responsibility": {
+          "en": "You open each signed document, ask whoever approved the offer which value is right, and never change pay or dates on your own. The hiring decision and what each document legally requires stay with people, following the employer’s policies and the law that applies.",
+          "es": "Tú abres cada documento firmado, preguntas a quien aprobó la oferta cuál es el valor correcto y nunca cambias por tu cuenta el salario ni las fechas. La decisión de contratar y lo que cada documento exige legalmente quedan en manos de personas, según las políticas del empleador y la ley aplicable."
+        },
+        "practice_data": {
+          "en": "New-hire packet (invented): Sam Okoro, forklift operator, Site B.\nOffer letter (signed by Sam and by the hiring manager, R. Patel): $21.50 per hour; start date 3 March; Monday–Friday 6:00–14:30.\nHR system record: $21.00 per hour; start date 3 March; Monday–Friday 6:00–14:30; Site B.\nPayroll setup form: $21.50 per hour; start date 10 March.\nCompany checklist (invented):\n- Signed offer letter: received\n- Payroll setup form: received\n- Emergency contact form: received\n- Copy of forklift certificate: received (expiry date on the copy: 15 February)\n- Signed confidentiality agreement: missing\n- Safety induction: not booked",
+          "es": "Documentación de ingreso (inventada): Sam Okoro, operador de montacargas, sede B.\nCarta de oferta (firmada por Sam y por el gerente que contrata, R. Patel): 21,50 USD por hora; inicio 3 de marzo; lunes a viernes de 6:00 a 14:30.\nRegistro del sistema de RR. HH.: 21,00 USD por hora; inicio 3 de marzo; lunes a viernes de 6:00 a 14:30; sede B.\nFormulario de alta en nómina: 21,50 USD por hora; inicio 10 de marzo.\nLista de control de la empresa (inventada):\n- Carta de oferta firmada: recibida\n- Formulario de alta en nómina: recibido\n- Contacto de emergencia: recibido\n- Copia del certificado de montacargas: recibida (vencimiento en la copia: 15 de febrero)\n- Acuerdo de confidencialidad firmado: falta\n- Inducción de seguridad: sin fecha"
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example): To settle before day one: (1) Rate: offer $21.50, HR system $21.00 → ask R. Patel; nothing changed yet. (2) Start date: 3 March (offer, HR system) vs 10 March (payroll form) → confirm with R. Patel and Sam. (3) Confidentiality agreement missing → request the signature. (4) Forklift certificate expires 15 February, before the start → ask Sam for the renewal. (5) Safety induction not booked. The AI found items 1–3 but marked the certificate “received, OK” and missed its expiry date; reading every date on the checklist caught it.",
+          "es": "Ejemplo (ejemplo de FUTURO): para resolver antes del primer día: (1) Salario: oferta 21,50 USD, sistema 21,00 USD → preguntar a R. Patel; todavía no se cambió nada. (2) Inicio: 3 de marzo (oferta, sistema) frente a 10 de marzo (alta en nómina) → confirmar con R. Patel y con Sam. (3) Falta el acuerdo de confidencialidad → pedir la firma. (4) El certificado de montacargas vence el 15 de febrero, antes del inicio → pedirle a Sam la renovación. (5) Inducción sin fecha. La IA encontró los puntos 1 a 3, pero marcó el certificado como «recibido, correcto» y no vio el vencimiento; leer cada fecha de la lista lo detectó."
+        },
+        "common_mistakes": [
+          {
+            "en": "Fixing the system to match one document without asking which value is right.",
+            "es": "Corregir el sistema para que coincida con un documento sin preguntar cuál es el valor correcto."
+          },
+          {
+            "en": "Checking that a document is there without reading its dates.",
+            "es": "Comprobar que un documento está sin leer sus fechas."
+          },
+          {
+            "en": "Pasting the full packet, with IDs or bank details, into an unapproved tool.",
+            "es": "Pegar la documentación completa, con documentos de identidad o datos bancarios, en una herramienta no aprobada."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Each mismatch names both sources and both values.",
+            "es": "Cada diferencia nombra las dos fuentes y los dos valores."
+          },
+          {
+            "en": "No record was changed; each item has a person who will confirm it.",
+            "es": "No se cambió ningún registro; cada punto tiene una persona que lo confirma."
+          },
+          {
+            "en": "You read every date in the packet, not only the ones the AI flagged.",
+            "es": "Leíste cada fecha de la documentación, no solo las que marcó la IA."
+          },
+          {
+            "en": "Personal data stayed out of the tool.",
+            "es": "Los datos personales quedaron fuera de la herramienta."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Build a reusable new-hire audit: a field-by-field comparison table and a pre-start checklist that also catches expiry dates.",
+            "es": "Armar una auditoría de ingresos reutilizable: una tabla que compare campo por campo y una lista previa al inicio que también detecte vencimientos."
+          },
+          "steps": [
+            {
+              "en": "Ask for a table template with one row per field (rate, start date, schedule, site) and one column per document.",
+              "es": "Pide una plantilla de tabla con una fila por campo (salario, inicio, horario, sede) y una columna por documento."
+            },
+            {
+              "en": "Add two fixed rules: any date earlier than the start date and any missing signature are always flagged.",
+              "es": "Agrega dos reglas fijas: siempre se marca cualquier fecha anterior al inicio y cualquier firma faltante."
+            },
+            {
+              "en": "Test it on a second invented packet with two errors the first one didn’t have.",
+              "es": "Pruébala con otra documentación inventada que tenga dos errores distintos a los de la primera."
+            }
+          ],
+          "prompt": {
+            "en": "You are a second reviewer for new-hire paperwork at [company]. Required items: [company checklist]. Fields from each document (invented or approved data only, no IDs or bank details): [paste]. Build a table with one row per field and one column per document, and mark MISMATCH where values differ. Then list missing items and any date earlier than the start date [date]. Don’t say which value is correct.",
+            "es": "Eres segunda revisora de la documentación de ingresos de [empresa]. Documentos exigidos: [lista de la empresa]. Campos de cada documento (solo datos inventados o aprobados, sin documentos de identidad ni datos bancarios): [pega]. Arma una tabla con una fila por campo y una columna por documento, y marca DIFERENCIA donde los valores no coincidan. Después lista los faltantes y cualquier fecha anterior al inicio [fecha]. No digas cuál valor es el correcto."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Run the audit on one real packet inside your workplace’s approved system, using only the fields its rules allow, and have the hiring manager confirm each mismatch.",
+            "es": "Usa la auditoría con una documentación real dentro del sistema aprobado de tu trabajo, solo con los campos que sus reglas permiten, y haz que quien contrata confirme cada diferencia."
+          },
+          "simulated": {
+            "en": "Invent a packet for another hire (for example, a part-time picker) with three different errors and run the audit.",
+            "es": "Inventa la documentación de otro ingreso (por ejemplo, un preparador de pedidos a media jornada) con tres errores distintos y usa la auditoría."
+          }
+        },
+        "privacy": {
+          "en": "IDs, bank details, tax numbers, addresses and pay of real hires never go into an unapproved AI tool; practice with invented packets.",
+          "es": "Los documentos de identidad, datos bancarios, números fiscales, domicilios y salarios de ingresos reales nunca van a una herramienta de IA no aprobada; practica con documentación inventada."
+        },
+        "starter_prompt": {
+          "en": "I work as a human resources specialist and I'm practising with an invented new-hire packet. Act as a careful second reviewer.\n1) Compare the offer letter, the HR system record and the payroll setup form field by field (pay rate, start date, schedule, site) and list every mismatch, naming both sources and both values.\n2) Go through the checklist line by line and flag anything missing, not booked or with a date that could cause a problem, quoting the line.\n3) Do not decide which value is right and do not change anything; mark each item as a question for the person who approved the offer.\nEnd by telling me what you are unsure about.\n\n{material}",
+          "es": "Trabajo como especialista en recursos humanos y estoy practicando con una documentación de ingreso inventada. Actúa como segundo revisor.\n1) Compara la carta de oferta, el registro del sistema de RR. HH. y el formulario de alta en nómina campo por campo (pago por hora, fecha de inicio, horario, sede) y lista cada diferencia, nombrando las dos fuentes y los dos valores.\n2) Recorre la lista de control línea por línea y marca lo que falte, lo que no tenga fecha o una fecha que pueda causar problemas, citando la línea.\n3) No decidas qué valor es el correcto ni cambies nada; marca cada punto como pregunta para quien aprobó la oferta.\nTermina diciéndome de qué no estás seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "omitted_data",
+          "ai_answer": {
+            "en": "Items to settle before day one:\n1. Pay rate: offer letter $21.50 per hour, payroll setup form $21.50, HR system $21.00. Ask R. Patel which is right before anything is changed.\n2. Start date: the offer letter and the HR system say 3 March; the payroll setup form says 10 March. Confirm with R. Patel and Sam.\n3. Signed confidentiality agreement: missing. Request Sam's signature.\n4. Safety induction: not booked. Book it before the first shift.\n5. Copy of forklift certificate: received, OK.\nThe schedule (Monday–Friday 6:00–14:30) and Site B match wherever they appear.\n\nLeast sure: whether the 10 March on the payroll form is a typo or a deliberate change; only R. Patel can say.",
+            "es": "Puntos a resolver antes del primer día:\n1. Pago por hora: carta de oferta 21,50 USD, formulario de alta en nómina 21,50 USD, sistema de RR. HH. 21,00 USD. Consultar a R. Patel cuál es el correcto antes de cambiar nada.\n2. Fecha de inicio: la carta de oferta y el sistema dicen 3 de marzo; el formulario de nómina dice 10 de marzo. Confirmar con R. Patel y con Sam.\n3. Acuerdo de confidencialidad firmado: falta. Pedir la firma de Sam.\n4. Inducción de seguridad: sin fecha. Agendarla antes del primer turno.\n5. Copia del certificado de montacargas: recibida, OK.\nEl horario (lunes a viernes de 6:00 a 14:30) y la sede B coinciden donde aparecen.\n\nMenos seguro: si el 10 de marzo del formulario es un error de tipeo o un cambio a propósito; solo R. Patel puede decirlo."
+          },
+          "question": {
+            "en": "What did the AI get wrong?",
+            "es": "¿En qué se equivocó la IA?"
+          },
+          "options": [
+            {
+              "en": "It flagged the pay rate, but two of the three documents say $21.50, so the majority value can simply be used.",
+              "es": "Marcó el pago por hora, pero dos de los tres documentos dicen 21,50 USD, así que se puede usar directamente el valor de la mayoría."
+            },
+            {
+              "en": "It reported a start-date mismatch, but every document in the packet says 3 March.",
+              "es": "Informó una diferencia en la fecha de inicio, pero todos los documentos dicen 3 de marzo."
+            },
+            {
+              "en": "It marked the forklift certificate as OK, but the copy expires on 15 February, before the 3 March start.",
+              "es": "Marcó el certificado de montacargas como OK, pero la copia vence el 15 de febrero, antes del inicio del 3 de marzo."
+            }
+          ],
+          "correct": 2,
+          "feedback": {
+            "what": {
+              "en": "Item 5 says “received, OK” for the forklift certificate, but the checklist shows the copy expires on 15 February, before the planned 3 March start date.",
+              "es": "El punto 5 dice «recibida, OK» para el certificado de montacargas, pero la lista de control muestra que la copia vence el 15 de febrero, antes del inicio previsto del 3 de marzo."
+            },
+            "why": {
+              "en": "A forklift operator should not start on a forklift with an expired certificate; a document being in the file is not the same as it being valid.",
+              "es": "Un operador no debería empezar a manejar un montacargas con el certificado vencido; que un documento esté en la carpeta no significa que esté vigente."
+            },
+            "check": {
+              "en": "Read every date on the checklist, not only the status words, and compare each one with the start date in the offer letter.",
+              "es": "Lee cada fecha de la lista de control, no solo la palabra de estado, y compárala con la fecha de inicio de la carta de oferta."
+            },
+            "fix": {
+              "en": "Change item 5 to: “Certificate copy expires 15 February; ask Sam for the renewed certificate before the start.” Then ask the AI which dates in the packet fall before the start date.",
+              "es": "Cambia el punto 5 por: «La copia del certificado vence el 15 de febrero; pedir a Sam el certificado renovado antes del inicio». Luego pregunta a la IA qué fechas del paquete caen antes de la fecha de inicio."
+            },
+            "lesson": {
+              "en": "“Received” does not mean “valid”: read the dates on every document yourself.",
+              "es": "«Recibido» no quiere decir «vigente»: lee tú las fechas de cada documento."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "Copy of forklift certificate: received, OK.",
+              "es": "Copia del certificado de montacargas: recibida, OK."
+            },
+            "material": {
+              "en": "expiry date on the copy: 15 February",
+              "es": "vencimiento en la copia: 15 de febrero"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "hr-specialist:t3",
+      "statement": {
+        "en": "Maintain current knowledge of Equal Employment Opportunity (EEO) and affirmative action guidelines and laws, such as the Americans with Disabilities Act (ADA).",
+        "es": "Mantenerse al día con las pautas y leyes de igualdad de oportunidades en el empleo (EEO) y de acción afirmativa, como la Ley de Estadounidenses con Discapacidades (ADA)."
+      },
+      "onet_task_id": "18864",
+      "onet_importance": 4.44,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "summarize",
+      "mode_note": {
+        "en": "AI can summarize a long legal update and list what changes for your team. The law itself is read in the official source or confirmed with counsel, never taken from an AI summary alone.",
+        "es": "La IA puede resumir una actualización legal extensa y listar qué cambia para tu equipo. La ley se lee en la fuente oficial o se confirma con asesoría legal, nunca se toma solo de un resumen de IA."
+      },
+      "high_impact": true,
+      "exercise": {
+        "goal": {
+          "en": "Turn long material into the few points that matter, and catch what a summary leaves out.",
+          "es": "Convertir material largo en los pocos puntos que importan, y detectar lo que un resumen deja afuera."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "An invented two-page memo from the company's outside law firm, Whitmore & Lane, about workplace accommodation requests: a new target of 10 business days to answer them, a revised request form, and a reminder that medical details must be kept in a separate confidential file.",
+          "es": "Un memorando inventado de dos páginas de la firma de abogados externa de la empresa, Whitmore & Lane, sobre las solicitudes de ajustes en el puesto de trabajo: un nuevo objetivo de 10 días hábiles para responderlas, un formulario de solicitud revisado y un recordatorio de que los datos médicos se guardan en un archivo confidencial aparte."
+        },
+        "steps": [
+          {
+            "en": "Read the invented material: An invented two-page memo from the company's outside law firm, Whitmore & Lane, about workplace accommodation requests: a new target of 10 business days to answer them, a revised request form, and a reminder that medical details must be kept in a separate confidential file.",
+            "es": "Lee el material inventado: Un memorando inventado de dos páginas de la firma de abogados externa de la empresa, Whitmore & Lane, sobre las solicitudes de ajustes en el puesto de trabajo: un nuevo objetivo de 10 días hábiles para responderlas, un formulario de solicitud revisado y un recordatorio de que los datos médicos se guardan en un archivo confidencial aparte."
+          },
+          {
+            "en": "Before using AI, write the three points you think matter most.",
+            "es": "Antes de usar IA, escribe los tres puntos que te parecen más importantes."
+          },
+          {
+            "en": "Ask the assistant for a summary in the shape the reader needs (the worked example shows one), quoting the line each point comes from.",
+            "es": "Pídele al asistente un resumen con la forma que necesita quien lo va a leer (el ejemplo resuelto muestra una), citando la línea de donde sale cada punto."
+          },
+          {
+            "en": "Compare its summary with your three points. Find anything it missed, added or overstated.",
+            "es": "Compara su resumen con tus tres puntos. Busca lo que omitió, agregó o exageró."
+          }
+        ],
+        "output": {
+          "en": "A short summary in the shape the reader needs, with the source line for each point, and a note of what the AI missed.",
+          "es": "Un resumen breve con la forma que necesita quien lo va a leer, con la línea de origen de cada punto, y una nota de lo que omitió la IA."
+        },
+        "review": {
+          "en": "Every point must trace back to a line in the material. Anything without a source is deleted.",
+          "es": "Cada punto tiene que salir de una línea del material. Lo que no tenga fuente se borra."
+        },
+        "success": {
+          "en": "Someone who didn't read the material could act on your summary without being misled.",
+          "es": "Alguien que no leyó el material podría actuar con tu resumen sin que lo induzca a error."
+        },
+        "mobile": {
+          "en": "Paste the material into the phone app; use the voice note for your own three points.",
+          "es": "Pega el material en la app del celular; usa una nota de voz para tus tres puntos."
+        },
+        "prompt": {
+          "en": "Summarize the invented material below for someone whose role is: human resources specialist.\nUse the shape that reader needs: [for example 1) decisions, 2) open questions, 3) next steps with an owner — or a three-line handoff, or agreed / disputed / unknown].\nAfter each point, quote the exact line it comes from. If something is unclear, say so instead of guessing.\n\n[paste the practice material]",
+          "es": "Resume el material inventado de abajo para una persona que trabaja como especialista en recursos humanos.\nUsa la forma que necesita quien lo va a leer: [por ejemplo 1) decisiones, 2) preguntas abiertas, 3) próximos pasos con responsable — o un traspaso de tres líneas, o acordado / en disputa / sin saber].\nDespués de cada punto, cita la línea exacta de donde sale. Si algo no está claro, dilo en lugar de adivinar.\n\n[pega el material de práctica]"
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Turn a legal update from counsel into a short team briefing, with every point traced to the memo and anything uncertain sent back to counsel.",
+          "es": "Convertir una actualización legal de la asesoría en un resumen breve para el equipo, con cada punto ligado al memorando y lo dudoso devuelto a la asesoría."
+        },
+        "skills": [
+          "verify",
+          "brief"
+        ],
+        "prerequisites": [
+          "verify",
+          "policy"
+        ],
+        "assist": {
+          "en": "An AI assistant can pull out what changes, the dates and who has to do what, and draft a one-page briefing for HR staff and site managers.",
+          "es": "Un asistente de IA puede extraer qué cambia, las fechas y quién tiene que hacer qué, y redactar un resumen de una página para el equipo de RR. HH. y los gerentes de sede."
+        },
+        "human_responsibility": {
+          "en": "You read the full memo yourself, check each point word for word, send any interpretation question to counsel, and never present the AI summary as a statement of the law. How accommodation requests are handled is decided by people, following the employer’s policies and the law that applies.",
+          "es": "Tú lees el memorando completo, compruebas cada punto palabra por palabra, envías a la asesoría cualquier duda de interpretación y nunca presentas el resumen de la IA como una explicación de la ley. Cómo se atienden las solicitudes de ajustes lo deciden personas, según las políticas del empleador y la ley aplicable."
+        },
+        "practice_data": {
+          "en": "Memo (invented). From: Whitmore & Lane, outside counsel. To: HR, Cobalt Ridge Logistics. Re: Workplace accommodation requests.\n1. “From 1 April, the company’s internal target for a written response to an accommodation request is 10 business days from receipt.”\n2. “If more information is needed, the 10-day period pauses until it is received; the employee must be told in writing what is needed.”\n3. “Form AR-2 replaces Form AR-1 from 1 April. Requests already submitted on AR-1 remain valid.”\n4. “Medical details provided with a request are kept in a separate confidential file, not in the general personnel file. Access is limited to HR staff named by the HR director.”\n5. “Managers must forward any request, including verbal ones, to HR within 2 business days.”\n6. “Questions about individual cases should be sent to this office.”",
+          "es": "Memorando (inventado). De: Whitmore & Lane, asesoría externa. Para: RR. HH., Cobalt Ridge Logistics. Asunto: solicitudes de ajustes en el puesto.\n1. «Desde el 1 de abril, el objetivo interno de la empresa para responder por escrito una solicitud de ajuste es de 10 días hábiles desde su recepción.»\n2. «Si se necesita más información, el plazo de 10 días se suspende hasta recibirla; se debe informar por escrito a la persona qué se necesita.»\n3. «El formulario AR-2 sustituye al AR-1 desde el 1 de abril. Las solicitudes ya presentadas en el AR-1 siguen siendo válidas.»\n4. «Los datos médicos que acompañan una solicitud se guardan en un archivo confidencial aparte, no en el expediente general del personal. Solo acceden las personas de RR. HH. designadas por la dirección de RR. HH.»\n5. «Los gerentes deben enviar a RR. HH. toda solicitud, incluso las verbales, dentro de 2 días hábiles.»\n6. «Las consultas sobre casos individuales se envían a esta firma.»"
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example): From 1 April: answer in writing within 10 business days (§1); the clock pauses only while we wait for information we asked for in writing (§2). Use Form AR-2 from 1 April; AR-1 requests already in stay valid (§3). Medical details go in the separate confidential file, open only to named HR staff (§4). Managers: forward every request, verbal ones too, to HR within 2 business days (§5). Individual cases go to Whitmore & Lane (§6). The AI summary said “10 calendar days”, dropped the pause rule and said AR-1 requests must be resubmitted; comparing each line with the memo caught all three.",
+          "es": "Ejemplo (ejemplo de FUTURO): desde el 1 de abril, responder por escrito en 10 días hábiles (§1); el plazo se suspende solo mientras esperamos información pedida por escrito (§2). Usar el formulario AR-2 desde el 1 de abril; las solicitudes ya presentadas en el AR-1 siguen valiendo (§3). Los datos médicos van al archivo confidencial aparte, solo para el personal de RR. HH. designado (§4). Gerentes: enviar toda solicitud, también las verbales, a RR. HH. en 2 días hábiles (§5). Los casos individuales van a Whitmore & Lane (§6). El resumen de la IA decía «10 días calendario», omitía la suspensión y pedía repetir las solicitudes AR-1; comparar cada línea con el memorando detectó las tres cosas."
+        },
+        "common_mistakes": [
+          {
+            "en": "Changing a unit or a condition while summarizing (business vs calendar days, “pauses” vs “restarts”).",
+            "es": "Cambiar una unidad o una condición al resumir (días hábiles o calendario, «se suspende» o «vuelve a empezar»)."
+          },
+          {
+            "en": "Leaving out the part that applies to managers, not to HR.",
+            "es": "Omitir la parte que les toca a los gerentes y no a RR. HH."
+          },
+          {
+            "en": "Sharing the AI summary as if it were the legal advice itself.",
+            "es": "Compartir el resumen de la IA como si fuera el asesoramiento legal mismo."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Every point in the briefing has the memo paragraph number.",
+            "es": "Cada punto del resumen tiene el número de párrafo del memorando."
+          },
+          {
+            "en": "Days, dates and form names match the memo word for word.",
+            "es": "Los días, las fechas y los nombres de formularios coinciden palabra por palabra con el memorando."
+          },
+          {
+            "en": "The briefing says where to send questions about individual cases.",
+            "es": "El resumen dice a quién se envían las consultas sobre casos individuales."
+          },
+          {
+            "en": "You read the whole memo, not only the summary.",
+            "es": "Leíste el memorando entero, no solo el resumen."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Create an update routine: one briefing for HR, a separate one for managers, and a list of internal documents that may need changing.",
+            "es": "Crear una rutina para actualizaciones: un resumen para RR. HH., otro aparte para los gerentes y una lista de documentos internos que quizás haya que cambiar."
+          },
+          "steps": [
+            {
+              "en": "Ask for two versions: one for HR staff and one for managers with only what they must do.",
+              "es": "Pide dos versiones: una para el equipo de RR. HH. y otra para gerentes, solo con lo que les toca hacer."
+            },
+            {
+              "en": "Ask for a list of internal documents that may need updating (forms, checklists, intranet page), each marked “to confirm”.",
+              "es": "Pide una lista de documentos internos que quizás haya que actualizar (formularios, listas de control, página de la intranet), cada uno marcado «a confirmar»."
+            },
+            {
+              "en": "Have the AI list every sentence in its briefings that goes beyond the memo, and delete each one.",
+              "es": "Pide a la IA que liste cada oración de sus resúmenes que vaya más allá del memorando, y bórralas."
+            }
+          ],
+          "prompt": {
+            "en": "Source: [paste invented or approved memo]. Write (1) a briefing for [HR staff] and (2) a briefing for [managers], each under 150 words, citing the paragraph for every point and keeping days, dates and form names exactly as written. Then list internal documents that may need updating, marked TO CONFIRM. Finally, list any statement you made that is not directly in the source. Don’t interpret the law.",
+            "es": "Fuente: [pega un memorando inventado o aprobado]. Escribe (1) un resumen para [equipo de RR. HH.] y (2) uno para [gerentes], cada uno en menos de 150 palabras, citando el párrafo de cada punto y con días, fechas y nombres de formularios tal como están escritos. Después lista los documentos internos que quizás haya que actualizar, marcados A CONFIRMAR. Por último, lista cualquier afirmación tuya que no esté directamente en la fuente. No interpretes la ley."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Use the routine on one real policy or legal update in your workplace’s approved tool, and have the briefing checked by whoever owns the policy before it goes out.",
+            "es": "Usa la rutina con una actualización real de una política o norma, en la herramienta aprobada de tu trabajo, y haz que quien es responsable de esa política revise el resumen antes de difundirlo."
+          },
+          "simulated": {
+            "en": "Write an invented one-page update (for example, a new rule on notice for schedule changes) with one tricky condition, and run the routine.",
+            "es": "Escribe una actualización inventada de una página (por ejemplo, una regla nueva de aviso previo para cambios de horario) con una condición engañosa, y usa la rutina."
+          }
+        },
+        "privacy": {
+          "en": "Never paste an employee’s accommodation request, medical details or case file into an AI tool; work only with the general memo, and only in approved tools if it is confidential.",
+          "es": "Nunca pegues en una herramienta de IA la solicitud de ajuste de una persona, sus datos médicos ni su expediente; trabaja solo con el memorando general, y solo en herramientas aprobadas si es confidencial."
+        },
+        "starter_prompt": {
+          "en": "I work as a human resources specialist and I'm practising with an invented memo from outside counsel.\nTurn it into a short briefing for the HR team and managers, one bullet per point. Keep every number, unit, date and form name exactly as the memo writes it, and put the memo paragraph number at the end of each bullet.\nDo not interpret the law and do not add anything the memo doesn't say. List any wording that seems open to interpretation as a question for counsel.\nEnd by telling me which bullets you are least sure about.\n\n{material}",
+          "es": "Trabajo como especialista en recursos humanos y estoy practicando con un memorando inventado de una asesoría externa.\nConviértelo en un resumen breve para el equipo de RR. HH. y los gerentes, con una viñeta por punto. Mantén cada número, unidad, fecha y nombre de formulario tal como los escribe el memorando, y pon el número de párrafo al final de cada viñeta.\nNo interpretes la ley ni agregues nada que el memorando no diga. Lista como pregunta para la asesoría cualquier redacción que parezca abierta a interpretación.\nTermina diciéndome de qué viñetas estás menos seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "misinterpretation",
+          "ai_answer": {
+            "en": "Team briefing: accommodation requests (from 1 April)\n- We answer every request in writing within 10 calendar days of receipt (§1).\n- If we need more information, the period pauses until we receive it, and we tell the employee in writing what we need (§2).\n- Use Form AR-2 from 1 April; requests already submitted on AR-1 remain valid (§3).\n- Medical details go in a separate confidential file, not the general personnel file; only HR staff named by the HR director can open it (§4).\n- Managers: forward every request, including verbal ones, to HR within 2 business days (§5).\n- Questions about individual cases go to Whitmore & Lane (§6).\n\nLeast sure: whether “receipt” means when a manager hears the request or when HR receives it; worth asking counsel.",
+            "es": "Resumen para el equipo: solicitudes de ajuste en el puesto (desde el 1 de abril)\n- Respondemos por escrito cada solicitud dentro de 10 días corridos desde su recepción (§1).\n- Si falta información, el plazo se suspende hasta recibirla y avisamos por escrito a la persona qué necesitamos (§2).\n- Desde el 1 de abril se usa el formulario AR-2; las solicitudes ya presentadas en el AR-1 siguen siendo válidas (§3).\n- Los datos médicos van a un archivo confidencial aparte, no al expediente general; solo acceden las personas de RR. HH. designadas por la dirección de RR. HH. (§4).\n- Gerentes: envíen a RR. HH. toda solicitud, incluso las verbales, dentro de 2 días hábiles (§5).\n- Las consultas sobre casos individuales van a Whitmore & Lane (§6).\n\nMenos seguro: si «recepción» es cuando la escucha el gerente o cuando llega a RR. HH.; conviene preguntarlo a la asesoría."
+          },
+          "question": {
+            "en": "Which point of the briefing does not match the memo?",
+            "es": "¿Qué punto del resumen no coincide con el memorando?"
+          },
+          "options": [
+            {
+              "en": "The first bullet says 10 calendar days; the memo says 10 business days from receipt.",
+              "es": "La primera viñeta dice 10 días corridos; el memorando dice 10 días hábiles desde la recepción."
+            },
+            {
+              "en": "It should have told the team that requests submitted on AR-1 must be redone on AR-2.",
+              "es": "Debió avisar al equipo que las solicitudes presentadas en el AR-1 hay que rehacerlas en el AR-2."
+            },
+            {
+              "en": "The bullet for managers is invented; the memo has no rule about forwarding verbal requests.",
+              "es": "La viñeta para gerentes es inventada; el memorando no tiene ninguna regla sobre enviar solicitudes verbales."
+            }
+          ],
+          "correct": 0,
+          "feedback": {
+            "what": {
+              "en": "Bullet 1 turned “10 business days from receipt” (§1) into “10 calendar days”; weekends and holidays count differently, so the deadline moves.",
+              "es": "La viñeta 1 convirtió «10 días hábiles desde su recepción» (§1) en «10 días corridos»; los fines de semana y feriados cuentan distinto, así que el plazo cambia."
+            },
+            "why": {
+              "en": "Managers and HR will work from the briefing, not the memo; a wrong unit means answering on a different date from the one counsel set.",
+              "es": "Gerentes y RR. HH. van a trabajar con el resumen, no con el memorando; una unidad equivocada lleva a responder en otra fecha que la que fijó la asesoría."
+            },
+            "check": {
+              "en": "Compare every number in the briefing with its memo paragraph, including the word that follows it: days, business days, weeks.",
+              "es": "Compara cada número del resumen con su párrafo del memorando, incluida la palabra que lo acompaña: días, días hábiles, semanas."
+            },
+            "fix": {
+              "en": "Change bullet 1 to “within 10 business days of receipt (§1)” and ask the AI to quote each memo sentence next to its bullet.",
+              "es": "Cambia la viñeta 1 a «dentro de 10 días hábiles desde la recepción (§1)» y pide a la IA que cite cada oración del memorando junto a su viñeta."
+            },
+            "lesson": {
+              "en": "In a summary, check the unit as carefully as the number.",
+              "es": "En un resumen, revisa la unidad con el mismo cuidado que el número."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "within 10 calendar days of receipt",
+              "es": "dentro de 10 días corridos desde su recepción"
+            },
+            "material": {
+              "en": "10 business days from receipt",
+              "es": "10 días hábiles desde su recepción"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "hr-specialist:t4",
+      "statement": {
+        "en": "Prepare or maintain employment records related to events, such as hiring, termination, leaves, transfers, or promotions, using human resources management system software.",
+        "es": "Preparar o mantener registros de empleo sobre hechos como contrataciones, desvinculaciones, licencias, traslados o ascensos, usando software de gestión de recursos humanos."
+      },
+      "onet_task_id": "18866",
+      "onet_importance": 4.33,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "data",
+      "mode_note": {
+        "en": "AI can help you find gaps and inconsistencies in employee records with simple checks. Each correction is confirmed against the signed document, because these records affect pay, leave and benefits.",
+        "es": "La IA puede ayudarte a encontrar huecos e incoherencias en los registros del personal con controles simples. Cada corrección se confirma contra el documento firmado, porque estos registros afectan el salario, las licencias y los beneficios."
+      },
+      "high_impact": true,
+      "exercise": {
+        "goal": {
+          "en": "Use AI to organize or check records faster, while you verify every number.",
+          "es": "Usar IA para ordenar o revisar registros más rápido, mientras tú verificas cada cifra."
+        },
+        "minutes": 25,
+        "input": {
+          "en": "An invented export of 10 employee records with the columns name, event (hire, leave, transfer or termination), effective date and site. Two people appear twice, one leave ends before it starts, and one transfer has no site.",
+          "es": "Una exportación inventada de 10 registros de empleados con las columnas nombre, hecho (ingreso, licencia, traslado o desvinculación), fecha de vigencia y sede. Dos personas aparecen dos veces, una licencia termina antes de empezar y un traslado no tiene sede."
+        },
+        "steps": [
+          {
+            "en": "Build the small invented table: An invented export of 10 employee records with the columns name, event (hire, leave, transfer or termination), effective date and site. Two people appear twice, one leave ends before it starts, and one transfer has no site.",
+            "es": "Arma la tabla pequeña inventada: Una exportación inventada de 10 registros de empleados con las columnas nombre, hecho (ingreso, licencia, traslado o desvinculación), fecha de vigencia y sede. Dos personas aparecen dos veces, una licencia termina antes de empezar y un traslado no tiene sede."
+          },
+          {
+            "en": "Ask the assistant to do the calculation or check the task needs, showing its working line by line.",
+            "es": "Pídele al asistente que haga el cálculo o el control que necesita la tarea, mostrando el cálculo línea por línea."
+          },
+          {
+            "en": "Redo at least three key figures yourself and mark every figure where the AI was wrong.",
+            "es": "Rehaz tú al menos tres cifras clave y marca cada cifra en la que la IA se equivocó."
+          },
+          {
+            "en": "Ask which rows it was least sure about, and what could go wrong with this method (empty cells, duplicates, different formats).",
+            "es": "Pregúntale de qué filas estaba menos seguro y qué podría salir mal con este método (celdas vacías, duplicados, formatos distintos)."
+          }
+        ],
+        "output": {
+          "en": "The result with the figures you rechecked by hand and a note of what the AI got wrong.",
+          "es": "El resultado con las cifras que comprobaste a mano y una nota de lo que la IA hizo mal."
+        },
+        "review": {
+          "en": "Recalculate at least three results yourself. If one doesn't match, the method isn't ready.",
+          "es": "Recalcula tú al menos tres resultados. Si uno no coincide, el método no está listo."
+        },
+        "success": {
+          "en": "Your hand checks match and you can explain to a colleague how you checked the AI’s figures.",
+          "es": "Tus controles a mano coinciden y puedes explicarle a un/a colega cómo comprobaste las cifras de la IA."
+        },
+        "mobile": {
+          "en": "On a phone, paste the table straight into the chat: you don’t need a spreadsheet app. Check the figures with the phone’s calculator.",
+          "es": "En el celular, pega la tabla directamente en el chat: no necesitas una app de hojas de cálculo. Comprueba las cifras con la calculadora del teléfono."
+        },
+        "prompt": {
+          "en": "My role: human resources specialist. Using only this invented table:\n[paste the practice material]\nI need to [what the task asks: for example a total by month / find the differences / flag values over X].\nDo it and show your working line by line so I can check each figure. Then tell me which rows you were least sure about, and why.",
+          "es": "Trabajo como especialista en recursos humanos. Usando solo esta tabla inventada:\n[pega el material de práctica]\nNecesito [lo que pide la tarea: por ejemplo un total por mes / encontrar las diferencias / marcar valores mayores a X].\nHazlo y muestra tu cálculo línea por línea para que pueda comprobar cada cifra. Después dime de qué filas estabas menos seguro y por qué."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Find gaps and contradictions in employee records with simple AI-assisted checks, and correct nothing until a signed document confirms it.",
+          "es": "Encontrar huecos y contradicciones en los registros del personal con controles simples asistidos por IA, y no corregir nada hasta que un documento firmado lo confirme."
+        },
+        "skills": [
+          "digital",
+          "verify"
+        ],
+        "prerequisites": [
+          "privacy",
+          "verify"
+        ],
+        "assist": {
+          "en": "An AI assistant can suggest spreadsheet formulas that flag repeated people, end dates before start dates and blank fields, and explain each check in plain words.",
+          "es": "Un asistente de IA puede sugerir fórmulas de hoja de cálculo que marquen personas repetidas, fechas de fin anteriores al inicio y campos vacíos, y explicar cada control con palabras simples."
+        },
+        "human_responsibility": {
+          "en": "You confirm every correction against the signed document (offer, leave form, transfer letter), work on a copy, and change nothing that affects pay, leave or benefits without the approval your employer’s process requires. Real decisions follow your employer’s policies and the applicable rules.",
+          "es": "Tú confirmas cada corrección contra el documento firmado (oferta, formulario de licencia, nota de traslado), trabajas sobre una copia y no cambias nada que afecte salario, licencias o beneficios sin la aprobación que exige el proceso de tu empleador. Las decisiones reales siguen las políticas de tu empleador y las normas aplicables."
+        },
+        "practice_data": {
+          "en": "Employee events export (invented), columns: Name | Event | Effective date | End date | Site\n1. Amara Voss | Hire | 2026-01-12 | – | Site A\n2. Leo Brandt | Leave | 2026-02-02 | 2026-01-20 | Site B\n3. Priya Nolan | Transfer | 2026-02-16 | – | (blank)\n4. Amara Voss | Hire | 2026-01-12 | – | Site A\n5. Owen Tate | Termination | 2026-02-27 | – | Site B\n6. Rita Coll | Hire | 2026-02-02 | – | Site B\n7. Felix Marr | Leave | 2026-03-02 | 2026-03-27 | Site A\n8. Dev Sharma | Leave | 2026-03-09 | 2026-03-20 | Site B\n9. Hana Ito | Transfer | 2026-03-02 | – | Site A\n10. Rita Coll | Hire | 2026-02-09 | – | Site B",
+          "es": "Exportación de hechos del personal (inventada), columnas: Nombre | Hecho | Fecha de vigencia | Fecha de fin | Sede\n1. Amara Voss | Ingreso | 2026-01-12 | – | Sede A\n2. Leo Brandt | Licencia | 2026-02-02 | 2026-01-20 | Sede B\n3. Priya Nolan | Traslado | 2026-02-16 | – | (vacío)\n4. Amara Voss | Ingreso | 2026-01-12 | – | Sede A\n5. Owen Tate | Desvinculación | 2026-02-27 | – | Sede B\n6. Rita Coll | Ingreso | 2026-02-02 | – | Sede B\n7. Felix Marr | Licencia | 2026-03-02 | 2026-03-27 | Sede A\n8. Dev Sharma | Licencia | 2026-03-09 | 2026-03-20 | Sede B\n9. Hana Ito | Traslado | 2026-03-02 | – | Sede A\n10. Rita Coll | Ingreso | 2026-02-09 | – | Sede B"
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example): Row 4 repeats row 1 exactly → probable duplicate, removed only after checking Amara’s hire file. Rows 6 and 10: Rita Coll has two hire dates (2 and 9 Feb) → not a duplicate; her signed offer says which is right. Row 2: leave ends (20 Jan) before it starts (2 Feb) → ask for the signed leave form. Row 3: transfer with no site → ask for the transfer letter. Nothing was changed in the system. The AI suggested deleting row 10 and swapping the dates in row 2; both were rejected because only the signed documents can say which value is right.",
+          "es": "Ejemplo (ejemplo de FUTURO): la fila 4 repite exactamente la 1 → probable duplicado; se quita solo tras revisar el expediente de Amara. Filas 6 y 10: Rita Coll tiene dos fechas de ingreso (2 y 9 de febrero) → no es un duplicado; su oferta firmada dice cuál es la correcta. Fila 2: la licencia termina (20 de enero) antes de empezar (2 de febrero) → pedir el formulario firmado. Fila 3: traslado sin sede → pedir la nota de traslado. No se cambió nada en el sistema. La IA sugirió borrar la fila 10 e invertir las fechas de la fila 2; se rechazaron las dos: solo los documentos firmados dicen qué valor es correcto."
+        },
+        "common_mistakes": [
+          {
+            "en": "Deleting a “duplicate” that is really a date error or a second event.",
+            "es": "Borrar un «duplicado» que en realidad es un error de fecha o un segundo hecho."
+          },
+          {
+            "en": "Fixing an impossible date by guessing, for example by swapping start and end.",
+            "es": "Arreglar una fecha imposible adivinando, por ejemplo invirtiendo inicio y fin."
+          },
+          {
+            "en": "Pasting a real HR export, full of personal data, into an unapproved tool.",
+            "es": "Pegar una exportación real de RR. HH., llena de datos personales, en una herramienta no aprobada."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Each flagged row has a reason and the document that will settle it.",
+            "es": "Cada fila marcada tiene un motivo y el documento que lo va a resolver."
+          },
+          {
+            "en": "No value was changed without a source document.",
+            "es": "No se cambió ningún valor sin un documento de respaldo."
+          },
+          {
+            "en": "You checked at least three unflagged rows by hand.",
+            "es": "Revisaste a mano al menos tres filas no marcadas."
+          },
+          {
+            "en": "The original export is untouched.",
+            "es": "La exportación original sigue intacta."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Build a monthly data-quality check for HR records: formulas that flag duplicates, impossible dates and missing fields, plus a log of who confirmed each fix.",
+            "es": "Armar un control mensual de calidad de los registros de RR. HH.: fórmulas que marquen duplicados, fechas imposibles y campos faltantes, más un registro de quién confirmó cada corrección."
+          },
+          "steps": [
+            {
+              "en": "Ask for formulas (not a cleaned table) for: same person, event and date; end date before effective date; transfers with no site.",
+              "es": "Pide fórmulas (no una tabla ya corregida) para: misma persona, hecho y fecha; fecha de fin anterior a la de vigencia; traslados sin sede."
+            },
+            {
+              "en": "Add four invented rows designed to fool them (two different people with the same name, a leave with no end date yet) and adjust.",
+              "es": "Agrega cuatro filas inventadas pensadas para engañarlas (dos personas distintas con el mismo nombre, una licencia todavía sin fecha de fin) y ajústalas."
+            },
+            {
+              "en": "Write a five-line monthly procedure with a fix log: row, problem, source document, who confirmed.",
+              "es": "Escribe un procedimiento mensual de cinco líneas con un registro de correcciones: fila, problema, documento de respaldo, quién confirmó."
+            }
+          ],
+          "prompt": {
+            "en": "I have an HR events table in [spreadsheet app] with columns [columns]. Give me formulas that flag (1) exact duplicates, (2) the same person with two dates for the same event, (3) end dates before effective dates, (4) transfers with no site. Explain each one and list cases where it would flag wrongly. Don’t change or delete any data.",
+            "es": "Tengo una tabla de hechos del personal en [aplicación de hojas de cálculo] con las columnas [columnas]. Dame fórmulas que marquen (1) duplicados exactos, (2) la misma persona con dos fechas para el mismo hecho, (3) fechas de fin anteriores a la de vigencia, (4) traslados sin sede. Explica cada una y lista los casos en que marcaría mal. No cambies ni borres datos."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Run the check on a copy of one real export inside your approved HR system or tool, and fix nothing until the source document confirms it.",
+            "es": "Usa el control con una copia de una exportación real dentro del sistema o la herramienta de RR. HH. aprobada, y no corrijas nada hasta que el documento de respaldo lo confirme."
+          },
+          "simulated": {
+            "en": "Invent a 15-row export with your own typical problems (for example, a rehire or a leave extended twice) and run the check.",
+            "es": "Inventa una exportación de 15 filas con los problemas que suelen aparecerte (por ejemplo, un reingreso o una licencia prorrogada dos veces) y usa el control."
+          }
+        },
+        "privacy": {
+          "en": "Employee records are personal data: never paste a real export into an unapproved AI tool, and leave reasons or health details never go in at all.",
+          "es": "Los registros del personal son datos personales: nunca pegues una exportación real en una herramienta de IA no aprobada, y los motivos de licencia o datos de salud no van nunca."
+        },
+        "starter_prompt": {
+          "en": "I work as a human resources specialist and I'm practising with an invented export of employee events. Act as a careful second reviewer.\nGo through every row and list: exact or possible duplicates, dates that are impossible or inconsistent, and blank fields. For each item give the row number, the reason, and which signed document would settle it.\nDo not delete, fill in or correct anything, and do not guess which value is right. Show how you compared the rows, and end by telling me which flags you are least sure about.\n\n{material}",
+          "es": "Trabajo como especialista en recursos humanos y estoy practicando con una exportación inventada de hechos del personal. Actúa como segundo revisor cuidadoso.\nRecorre todas las filas y lista: duplicados exactos o posibles, fechas imposibles o incoherentes y campos vacíos. Para cada punto indica el número de fila, el motivo y qué documento firmado lo resolvería.\nNo borres, completes ni corrijas nada, y no adivines qué valor es el correcto. Muestra cómo comparaste las filas y termina diciéndome de qué marcas estás menos seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "unsupported_conclusion",
+          "ai_answer": {
+            "en": "Rows to review (nothing changed):\n- Row 4 repeats row 1 exactly (Amara Voss, Hire, 2026-01-12, Site A). Probable duplicate; check Amara's hire file before removing it.\n- Row 2: Leo Brandt's leave ends on 2026-01-20, before it starts on 2026-02-02. Ask for the signed leave form.\n- Row 3: Priya Nolan's transfer has no site. Ask for the transfer letter.\n- Row 10 repeats Rita Coll's hire from row 6. Duplicate: delete row 10 and keep row 6.\nRows 5, 7, 8 and 9 look consistent: where there is an end date, it comes after the start date.\n\nLeast sure: whether row 4 could be a re-hire on the same day rather than a duplicate.",
+            "es": "Filas a revisar (no se cambió nada):\n- La fila 4 repite exactamente la fila 1 (Amara Voss, Ingreso, 2026-01-12, Sede A). Probable duplicado; revisar el legajo de ingreso de Amara antes de quitarla.\n- Fila 2: la licencia de Leo Brandt termina el 2026-01-20, antes de empezar el 2026-02-02. Pedir el formulario de licencia firmado.\n- Fila 3: el traslado de Priya Nolan no tiene sede. Pedir la carta de traslado.\n- La fila 10 repite el ingreso de Rita Coll de la fila 6. Duplicado: borrar la fila 10 y dejar la 6.\nLas filas 5, 7, 8 y 9 son coherentes: cuando hay fecha de fin, es posterior a la de inicio.\n\nMenos seguro: si la fila 4 podría ser un reingreso el mismo día en lugar de un duplicado."
+          },
+          "question": {
+            "en": "What did the AI get wrong?",
+            "es": "¿En qué se equivocó la IA?"
+          },
+          "options": [
+            {
+              "en": "It missed that row 8 has an impossible date: Dev Sharma's leave ends before it starts.",
+              "es": "No vio que la fila 8 tiene una fecha imposible: la licencia de Dev Sharma termina antes de empezar."
+            },
+            {
+              "en": "It called row 10 a duplicate, but Rita Coll's hire dates differ (2026-02-02 in row 6, 2026-02-09 in row 10); only her signed offer can say which is right.",
+              "es": "Llamó duplicado a la fila 10, pero las fechas de ingreso de Rita Coll son distintas (2026-02-02 en la fila 6, 2026-02-09 en la fila 10); solo su oferta firmada puede decir cuál es la correcta."
+            },
+            {
+              "en": "Rows 1 and 4 are not identical, so treating row 4 as a probable duplicate was wrong.",
+              "es": "Las filas 1 y 4 no son idénticas, así que tratar la fila 4 como probable duplicado fue un error."
+            }
+          ],
+          "correct": 1,
+          "feedback": {
+            "what": {
+              "en": "The answer says row 10 repeats row 6 and should be deleted, but row 6 has 2026-02-02 and row 10 has 2026-02-09: same person, different hire dates.",
+              "es": "La respuesta dice que la fila 10 repite la 6 y que hay que borrarla, pero la fila 6 tiene 2026-02-02 y la 10 tiene 2026-02-09: la misma persona con dos fechas de ingreso distintas."
+            },
+            "why": {
+              "en": "Deleting the wrong row can leave a wrong hire date in the record, and that date feeds pay, length of service and leave eligibility.",
+              "es": "Borrar la fila equivocada puede dejar una fecha de ingreso incorrecta en el registro, y esa fecha alimenta el pago, la antigüedad y el derecho a licencias."
+            },
+            "check": {
+              "en": "Compare the two rows column by column; a duplicate has to match in every field, including the date.",
+              "es": "Compara las dos filas columna por columna; un duplicado tiene que coincidir en todos los campos, incluida la fecha."
+            },
+            "fix": {
+              "en": "Replace the delete with a flag: “Rita Coll has two hire dates; confirm against her signed offer.” Ask the AI to say “duplicate” only when every field matches.",
+              "es": "Cambia el borrado por una marca: «Rita Coll tiene dos fechas de ingreso; confirmar con su oferta firmada». Pide a la IA que diga «duplicado» solo cuando coincidan todos los campos."
+            },
+            "lesson": {
+              "en": "A repeated name is not a repeated row; compare every field before calling it a duplicate.",
+              "es": "Un nombre repetido no es una fila repetida: compara todos los campos antes de llamarlo duplicado."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "Row 10 repeats Rita Coll's hire from row 6. Duplicate: delete row 10 and keep row 6.",
+              "es": "La fila 10 repite el ingreso de Rita Coll de la fila 6. Duplicado: borrar la fila 10 y dejar la 6."
+            },
+            "material": {
+              "en": "10. Rita Coll | Hire | 2026-02-09 | – | Site B",
+              "es": "10. Rita Coll | Ingreso | 2026-02-09 | – | Sede B"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "hr-specialist:t5",
+      "statement": {
+        "en": "Address employee relations issues, such as harassment allegations, work complaints, or other employee concerns.",
+        "es": "Atender asuntos de relaciones laborales, como denuncias de acoso, quejas laborales u otras inquietudes de los empleados."
+      },
+      "onet_task_id": "18852",
+      "onet_importance": 4.31,
+      "source_id": "onet-31-tasks",
+      "mode": "presence",
+      "archetype": "people",
+      "mode_note": {
+        "en": "These conversations need careful listening and a fair process. AI can help you prepare open questions and a neutral way to take notes; the facts, the follow-up and any decision follow your organization's procedure.",
+        "es": "Estas conversaciones necesitan escucha atenta y un proceso justo. La IA puede ayudarte a preparar preguntas abiertas y una forma neutral de tomar notas; los hechos, el seguimiento y cualquier decisión siguen el procedimiento de tu organización."
+      },
+      "high_impact": true,
+      "exercise": {
+        "goal": {
+          "en": "Prepare for a conversation that only you can have, using AI to rehearse and anticipate.",
+          "es": "Prepararte para una conversación que solo tú puedes tener, usando la IA para ensayar y anticipar."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "An invented warehouse employee, Dana Ruiz, tells you her shift lead makes jokes about her accent in team meetings. She wants it to stop but is afraid of being moved to the night shift if she files a formal complaint.",
+          "es": "Una empleada inventada del almacén, Dana Ruiz, te cuenta que su jefe de turno hace bromas sobre su acento en las reuniones del equipo. Quiere que se termine, pero teme que la pasen al turno de noche si presenta una queja formal."
+        },
+        "steps": [
+          {
+            "en": "Read the invented situation: An invented warehouse employee, Dana Ruiz, tells you her shift lead makes jokes about her accent in team meetings. She wants it to stop but is afraid of being moved to the night shift if she files a formal complaint.",
+            "es": "Lee la situación inventada: Una empleada inventada del almacén, Dana Ruiz, te cuenta que su jefe de turno hace bromas sobre su acento en las reuniones del equipo. Quiere que se termine, pero teme que la pasen al turno de noche si presenta una queja formal."
+          },
+          {
+            "en": "Write what you want the other person to understand or agree to, and what you will not concede.",
+            "es": "Escribe qué quieres que la otra persona entienda o acepte, y en qué no vas a ceder."
+          },
+          {
+            "en": "Ask the assistant to play the other person, with realistic objections, for five exchanges.",
+            "es": "Pídele al asistente que haga de la otra persona, con objeciones realistas, durante cinco intercambios."
+          },
+          {
+            "en": "Write the two sentences that worked best and the objection you weren't ready for.",
+            "es": "Escribe las dos frases que mejor funcionaron y la objeción para la que no estabas preparado/a."
+          }
+        ],
+        "output": {
+          "en": "A one-page preparation note: goal, limits, two key sentences, one hard objection and your answer.",
+          "es": "Una nota de preparación de una página: objetivo, límites, dos frases clave, una objeción difícil y tu respuesta."
+        },
+        "review": {
+          "en": "The real conversation is yours: listen to the actual person, not the rehearsal.",
+          "es": "La conversación real es tuya: escucha a la persona real, no al ensayo."
+        },
+        "success": {
+          "en": "You feel better prepared and have an answer for the hardest objection.",
+          "es": "Te sientes mejor preparado/a y tienes una respuesta para la objeción más difícil."
+        },
+        "mobile": {
+          "en": "Use the voice mode of the assistant's app to rehearse out loud.",
+          "es": "Usa el modo de voz de la app del asistente para ensayar en voz alta."
+        },
+        "prompt": {
+          "en": "Help me rehearse. My role: human resources specialist. Invented situation: [paste the practice material].\nYou play [the other person], with realistic objections. After five exchanges, stop and tell me: what worked, what sounded defensive, and one objection I haven't answered well.",
+          "es": "Ayúdame a ensayar. Trabajo como especialista en recursos humanos. Situación inventada: [pégala].\nTú haces de [la otra persona], con objeciones realistas. Después de cinco intercambios, para y dime: qué funcionó, qué sonó a la defensiva y una objeción que no respondí bien."
+        }
+      }
+    },
+    {
+      "id": "hr-specialist:t6",
+      "statement": {
+        "en": "Inform job applicants of details such as duties and responsibilities, compensation, benefits, schedules, working conditions, or promotion opportunities.",
+        "es": "Informar a los candidatos sobre detalles como funciones y responsabilidades, remuneración, beneficios, horarios, condiciones de trabajo u oportunidades de ascenso."
+      },
+      "onet_task_id": "18860",
+      "onet_importance": 4.18,
+      "source_id": "onet-31-tasks",
+      "mode": "assist",
+      "archetype": "draft",
+      "mode_note": {
+        "en": "AI can draft a clear message about the role, the schedule and the benefits. Every figure and promise is checked against the approved job offer before it goes out.",
+        "es": "La IA puede redactar un mensaje claro sobre el puesto, el horario y los beneficios. Cada cifra y cada compromiso se comprueban contra la oferta aprobada antes de enviarlo."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Produce a first draft for this task in a fraction of the usual time, and keep the final say.",
+          "es": "Producir un primer borrador para esta tarea en una fracción del tiempo habitual, y quedarte con la última palabra."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "An invented candidate, Lee Morgan, asks about the inventory clerk role. The approved details: $19 per hour, Monday to Friday 7:00–15:30, health plan after 60 days, and part of each shift in a cold room at 4 °C. Lee also asks about promotion, which the approved offer doesn't mention.",
+          "es": "Una persona candidata inventada, Lee Morgan, pregunta por el puesto de auxiliar de inventario. Los datos aprobados: 19 USD por hora, de lunes a viernes de 7:00 a 15:30, plan de salud a partir de los 60 días y parte de cada turno en una cámara fría a 4 °C. También pregunta por los ascensos, algo que la oferta aprobada no menciona."
+        },
+        "steps": [
+          {
+            "en": "Read the invented material: An invented candidate, Lee Morgan, asks about the inventory clerk role. The approved details: $19 per hour, Monday to Friday 7:00–15:30, health plan after 60 days, and part of each shift in a cold room at 4 °C. Lee also asks about promotion, which the approved offer doesn't mention.",
+            "es": "Lee el material inventado: Una persona candidata inventada, Lee Morgan, pregunta por el puesto de auxiliar de inventario. Los datos aprobados: 19 USD por hora, de lunes a viernes de 7:00 a 15:30, plan de salud a partir de los 60 días y parte de cada turno en una cámara fría a 4 °C. También pregunta por los ascensos, algo que la oferta aprobada no menciona."
+          },
+          {
+            "en": "Write down, in three lines, what a good result must say and what it must never say.",
+            "es": "Anota en tres líneas qué debe decir un buen resultado y qué no debe decir nunca."
+          },
+          {
+            "en": "Give the assistant the template below, filled in with the invented details, and ask for two versions with different tones.",
+            "es": "Dale al asistente la plantilla de abajo, completada con los datos inventados, y pídele dos versiones con tonos distintos."
+          },
+          {
+            "en": "Pick the better one and edit it as if it were going out under your name.",
+            "es": "Elige la mejor y edítala como si fuera a salir con tu nombre."
+          },
+          {
+            "en": "Note how long it took and what you had to fix.",
+            "es": "Anota cuánto tardaste y qué tuviste que corregir."
+          }
+        ],
+        "output": {
+          "en": "A draft you would be willing to send, plus a list of what you corrected.",
+          "es": "Un borrador que estarías dispuesto/a a enviar, más una lista de lo que corregiste."
+        },
+        "review": {
+          "en": "Check every name, date, number and promise against the invented material. Remove anything the material doesn't support.",
+          "es": "Revisa cada nombre, fecha, cifra y compromiso contra el material inventado. Quita todo lo que el material no respalde."
+        },
+        "success": {
+          "en": "The final text is accurate, sounds like you, and took less time than writing it from scratch.",
+          "es": "El texto final es correcto, suena a ti y te llevó menos tiempo que escribirlo desde cero."
+        },
+        "mobile": {
+          "en": "Do it in the assistant's phone app; dictate the three lines instead of typing them.",
+          "es": "Hazlo en la app del asistente en el celular; dicta las tres líneas en lugar de escribirlas."
+        },
+        "prompt": {
+          "en": "My role: human resources specialist. The task: inform job applicants of details such as duties and responsibilities, compensation, benefits, schedules, working conditions, or promotion opportunities.\nSituation (invented): [paste the practice material].\nWrite a draft for [who will read it]. Tone: [formal / warm / brief]. Length: [about 120 words].\nMust include: [key points]. Must not include: [anything not confirmed].\nGive two versions, then list any assumption you made.",
+          "es": "Estás ayudando a una persona que trabaja como especialista en recursos humanos con esta tarea: informar a los candidatos sobre detalles como funciones y responsabilidades, remuneración, beneficios, horarios, condiciones de trabajo u oportunidades de ascenso.\nSituación (inventada): [pega el material de práctica].\nEscribe un borrador para [quién lo va a leer]. Tono: [formal / cálido / breve]. Largo: [unas 120 palabras].\nDebe incluir: [puntos clave]. No debe incluir: [nada que no esté confirmado].\nDame dos versiones y luego lista cualquier supuesto que hayas hecho."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Write a clear, honest message to a candidate using only the approved details, and answer a question the offer doesn’t cover without inventing.",
+          "es": "Escribir un mensaje claro y honesto para una persona candidata con solo los datos aprobados, y responder una pregunta que la oferta no cubre sin inventar."
+        },
+        "skills": [
+          "brief",
+          "verify"
+        ],
+        "prerequisites": [
+          "privacy",
+          "brief"
+        ],
+        "assist": {
+          "en": "An AI assistant can turn the approved details into a friendly, well-ordered message and suggest a plain way to describe the cold-room work.",
+          "es": "Un asistente de IA puede convertir los datos aprobados en un mensaje amable y bien ordenado, y sugerir una forma clara de describir el trabajo en la cámara fría."
+        },
+        "human_responsibility": {
+          "en": "You check every figure, hour and benefit against the approved offer, leave out anything not approved (promotion paths, raises), and agree with the hiring manager how to answer open questions.",
+          "es": "Tú compruebas cada cifra, horario y beneficio contra la oferta aprobada, dejas fuera lo que no está aprobado (ascensos, aumentos) y acuerdas con quien contrata cómo responder las preguntas abiertas."
+        },
+        "practice_data": {
+          "en": "Email from Lee Morgan (invented): “Hi, I saw the inventory clerk opening. What’s the pay and the schedule? Are there benefits? And is there a chance to move up, for example to team lead?”\nApproved details (invented, from the approved offer):\n- Role: inventory clerk, Site A.\n- Pay: $19.00 per hour.\n- Schedule: Monday to Friday, 7:00–15:30, with a 30-minute unpaid lunch.\n- Benefits: health plan after 60 days.\n- Conditions: part of each shift in a cold room at 4 °C; insulated jacket and gloves provided.\n- Not in the approved offer: promotion paths, pay reviews.\n- Hiring manager: T. Alvarez.",
+          "es": "Correo de Lee Morgan (inventado): «Hola, vi la búsqueda de auxiliar de inventario. ¿Cuál es el pago y el horario? ¿Hay beneficios? ¿Hay posibilidad de crecer, por ejemplo a líder de equipo?»\nDatos aprobados (inventados, de la oferta aprobada):\n- Puesto: auxiliar de inventario, sede A.\n- Pago: 19,00 USD por hora.\n- Horario: lunes a viernes de 7:00 a 15:30, con 30 minutos de almuerzo no remunerados.\n- Beneficios: plan de salud a partir de los 60 días.\n- Condiciones: parte de cada turno en una cámara fría a 4 °C; se entregan chaqueta térmica y guantes.\n- No figura en la oferta aprobada: ascensos ni revisiones salariales.\n- Quien contrata: T. Alvarez."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example): “Hi Lee, thanks for your interest in the inventory clerk role at Site A. The pay is $19.00 per hour, Monday to Friday from 7:00 to 15:30, with a 30-minute unpaid lunch. You’d join the health plan after 60 days. Part of each shift is in a cold room at 4 °C; we provide an insulated jacket and gloves. About moving up, I don’t want to guess: I’ve asked the hiring manager, T. Alvarez, and I’ll get back to you. Best, [your name].” The AI draft said “team lead within a year is common” and left out the cold room; checking against the approved offer caught both.",
+          "es": "Ejemplo (ejemplo de FUTURO): «Hola, Lee, gracias por tu interés en el puesto de auxiliar de inventario en la sede A. El pago es de 19,00 USD por hora, de lunes a viernes de 7:00 a 15:30, con 30 minutos de almuerzo no remunerados. El plan de salud empieza a los 60 días. Parte de cada turno es en una cámara fría a 4 °C; entregamos chaqueta térmica y guantes. Sobre crecer, no quiero adivinar: consulté a quien contrata, T. Alvarez, y te escribo apenas tenga respuesta. Saludos, [tu nombre].» El borrador de la IA decía que «llegar a líder en un año es habitual» y omitía la cámara fría; compararlo con la oferta aprobada detectó las dos cosas."
+        },
+        "common_mistakes": [
+          {
+            "en": "Letting the draft promise growth, raises or flexibility nobody approved.",
+            "es": "Dejar que el borrador prometa crecimiento, aumentos o flexibilidad que nadie aprobó."
+          },
+          {
+            "en": "Softening or dropping a hard condition (the cold room) to make the job sound better.",
+            "es": "Suavizar u omitir una condición dura (la cámara fría) para que el puesto suene mejor."
+          },
+          {
+            "en": "Rounding or changing a figure (pay, days until benefits).",
+            "es": "Redondear o cambiar una cifra (el pago, los días hasta el beneficio)."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Every figure matches the approved offer exactly.",
+            "es": "Cada cifra coincide exactamente con la oferta aprobada."
+          },
+          {
+            "en": "Working conditions are stated plainly.",
+            "es": "Las condiciones de trabajo se dicen con claridad."
+          },
+          {
+            "en": "The promotion question gets an honest answer and a named person who will follow up.",
+            "es": "La pregunta por el ascenso recibe una respuesta honesta y una persona con nombre que hará el seguimiento."
+          },
+          {
+            "en": "Someone outside the company would understand the message.",
+            "es": "Alguien de fuera de la empresa entendería el mensaje."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Build a candidate FAQ kit for one role: approved answers to the most common questions and a fixed “ask the hiring manager” rule for everything else.",
+            "es": "Armar un kit de preguntas frecuentes de candidatos para un puesto: respuestas aprobadas a las preguntas más comunes y una regla fija de «consultar a quien contrata» para todo lo demás."
+          },
+          "steps": [
+            {
+              "en": "Ask the AI to list the eight questions candidates usually ask about a role like this, and mark which ones the approved details answer.",
+              "es": "Pide a la IA las ocho preguntas que suelen hacer los candidatos sobre un puesto así, y marca cuáles responden los datos aprobados."
+            },
+            {
+              "en": "Write answers only for those, each quoting the approved detail it relies on.",
+              "es": "Escribe respuestas solo para esas, cada una citando el dato aprobado en el que se apoya."
+            },
+            {
+              "en": "For the rest, write one standard holding reply and who it goes to.",
+              "es": "Para las demás, escribe una única respuesta de espera y a quién se deriva."
+            }
+          ],
+          "prompt": {
+            "en": "Role: [role] at [company]. Approved details (only these are true): [details]. List the 8 questions candidates most often ask about a role like this. For each, write a short answer using only the approved details, or write “NOT APPROVED: route to [hiring manager]”. Never promise pay changes, promotions or schedule flexibility that aren’t in the details.",
+            "es": "Puesto: [puesto] en [empresa]. Datos aprobados (solo estos son ciertos): [datos]. Lista las 8 preguntas que los candidatos hacen con más frecuencia sobre un puesto así. Para cada una, escribe una respuesta breve con solo los datos aprobados, o escribe «NO APROBADO: derivar a [quien contrata]». Nunca prometas cambios de salario, ascensos ni flexibilidad horaria que no estén en los datos."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Use the kit for one real candidate question this week, in your workplace’s approved tool and without the candidate’s personal data, and check it against the approved offer before sending.",
+            "es": "Usa el kit con una pregunta real de un candidato esta semana, en la herramienta aprobada de tu trabajo y sin sus datos personales, y compáralo con la oferta aprobada antes de enviarlo."
+          },
+          "simulated": {
+            "en": "Invent a second role (for example, a night-shift picker with weekend rotation) and a candidate email with one question the details don’t answer.",
+            "es": "Inventa otro puesto (por ejemplo, preparador de pedidos en turno noche con fines de semana rotativos) y un correo de candidato con una pregunta que los datos no responden."
+          }
+        },
+        "privacy": {
+          "en": "Don’t paste a candidate’s CV, contact details or anything they shared about their personal situation into an unapproved AI tool; the message only needs the approved job details.",
+          "es": "No pegues el CV, los datos de contacto ni nada que la persona candidata haya contado de su situación personal en una herramienta de IA no aprobada; el mensaje solo necesita los datos aprobados del puesto."
+        },
+        "starter_prompt": {
+          "en": "I work as a human resources specialist and I'm practising with an invented candidate email and invented approved offer details.\nDraft a short, friendly reply that answers the candidate's questions using only the approved details. Copy every figure, hour and condition exactly, including the working conditions.\nFor anything the approved details don't cover, don't guess or promise; say that the hiring manager will follow up.\nAfter the draft, list each sentence with the approved line it comes from, and tell me what you are unsure about.\n\n{material}",
+          "es": "Trabajo como especialista en recursos humanos y estoy practicando con un correo de un candidato y con datos de una oferta aprobada, todo inventado.\nRedacta una respuesta breve y amable que conteste sus preguntas usando solo los datos aprobados. Copia exactamente cada cifra, horario y condición, incluidas las condiciones de trabajo.\nPara lo que los datos aprobados no cubran, no adivines ni prometas; di que quien contrata va a responder.\nDespués del borrador, lista cada oración con la línea aprobada de la que sale y dime de qué no estás seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 1,
+          "error_type": "invented_commitment",
+          "ai_answer": {
+            "en": "Hi Lee,\nThanks for your interest in the inventory clerk role at Site A.\nThe pay is $19.00 per hour. The schedule is Monday to Friday, 7:00 to 15:30, with a 30-minute unpaid lunch. You'd join our health plan after 60 days. Part of each shift is in a cold room at 4 °C; we provide an insulated jacket and gloves.\nAbout moving up: many of our clerks step up to team lead within a year, so there's real room to grow here.\nBest regards,\nThe HR team\n\nSources: role, pay, schedule, benefits and conditions come from the approved details.\nUnsure: whether you want to name T. Alvarez in the reply.",
+            "es": "Hola, Lee:\nGracias por tu interés en el puesto de auxiliar de inventario en la sede A.\nEl pago es de 19,00 USD por hora. El horario es de lunes a viernes de 7:00 a 15:30, con 30 minutos de almuerzo no remunerados. Entrarías al plan de salud a partir de los 60 días. Parte de cada turno es en una cámara fría a 4 °C; entregamos chaqueta térmica y guantes.\nSobre crecer: muchos de nuestros auxiliares pasan a líder de equipo en menos de un año, así que hay posibilidades reales.\nSaludos,\nEquipo de RR. HH.\n\nFuentes: puesto, pago, horario, beneficios y condiciones salen de los datos aprobados.\nNo estoy seguro: si quieres nombrar a T. Alvarez en la respuesta."
+          },
+          "question": {
+            "en": "What did the AI get wrong in the reply to Lee?",
+            "es": "¿En qué se equivocó la IA en la respuesta a Lee?"
+          },
+          "options": [
+            {
+              "en": "It told Lee that clerks often reach team lead within a year; promotion paths are not in the approved offer.",
+              "es": "Le dijo a Lee que los auxiliares suelen llegar a líder de equipo en menos de un año; los ascensos no figuran en la oferta aprobada."
+            },
+            {
+              "en": "It mentioned the cold room at 4 °C, an internal detail that could put the candidate off and should be left out.",
+              "es": "Mencionó la cámara fría a 4 °C, un detalle interno que podría desanimar al candidato y que debía quedar afuera."
+            },
+            {
+              "en": "It got the benefits wrong: the health plan starts after 90 days, not 60.",
+              "es": "Se equivocó en los beneficios: el plan de salud empieza a los 90 días, no a los 60."
+            }
+          ],
+          "correct": 0,
+          "feedback": {
+            "what": {
+              "en": "The reply says “many of our clerks step up to team lead within a year”, but the approved details say promotion paths are not in the approved offer.",
+              "es": "La respuesta dice que «muchos de nuestros auxiliares pasan a líder de equipo en menos de un año», pero los datos aprobados dicen que los ascensos no figuran en la oferta."
+            },
+            "why": {
+              "en": "A candidate may accept the job expecting a promotion nobody approved; that breaks trust and can become a complaint later.",
+              "es": "Un candidato puede aceptar el puesto esperando un ascenso que nadie aprobó; eso rompe la confianza y puede terminar en un reclamo."
+            },
+            "check": {
+              "en": "Match each sentence with a line of the approved details; the promotion sentence has no line, and the list says promotion paths are not approved.",
+              "es": "Relaciona cada oración con una línea de los datos aprobados; la oración sobre ascensos no tiene línea, y la lista dice que los ascensos no están aprobados."
+            },
+            "fix": {
+              "en": "Replace it with: “About moving up, I don't want to guess; I've asked the hiring manager, T. Alvarez, and I'll get back to you.” Ask the AI to mark any sentence without a source.",
+              "es": "Cámbiala por: «Sobre crecer, no quiero adivinar; ya le pregunté a quien contrata, T. Alvarez, y te escribo». Pide a la IA que marque cualquier oración sin fuente."
+            },
+            "lesson": {
+              "en": "When a candidate asks about something not approved, the honest answer is a named person who will follow up.",
+              "es": "Cuando un candidato pregunta por algo no aprobado, la respuesta honesta es una persona concreta que va a responder."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "many of our clerks step up to team lead within a year",
+              "es": "muchos de nuestros auxiliares pasan a líder de equipo en menos de un año"
+            },
+            "material": {
+              "en": "Not in the approved offer: promotion paths, pay reviews.",
+              "es": "No figura en la oferta aprobada: ascensos ni revisiones salariales."
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "hr-specialist:t7",
+      "statement": {
+        "en": "Review employment applications and job orders to match applicants with job requirements.",
+        "es": "Revisar solicitudes de empleo y pedidos de personal para relacionar a los candidatos con los requisitos del puesto."
+      },
+      "onet_task_id": "18868",
+      "onet_importance": 4.18,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "analyze",
+      "mode_note": {
+        "en": "AI can lay out how each application matches the stated requirements. It can also repeat biases, so you compare only against job-related requirements and review every candidate yourself.",
+        "es": "La IA puede mostrar cómo encaja cada solicitud con los requisitos publicados. También puede repetir sesgos, así que comparas solo contra requisitos relacionados con el puesto y revisas tú a cada candidato."
+      },
+      "high_impact": true,
+      "exercise": {
+        "goal": {
+          "en": "Use AI to lay out options and arguments, while the judgment stays yours.",
+          "es": "Usar IA para ordenar opciones y argumentos, mientras el juicio sigue siendo tuyo."
+        },
+        "minutes": 25,
+        "input": {
+          "en": "An invented job order for a payroll assistant asks for 2 years of payroll experience and advanced spreadsheet skills, with Spanish a plus. Three invented applicants: Alex Byrne (3 years of payroll, basic spreadsheets), Rosa Lind (1 year of payroll, advanced spreadsheets, speaks Spanish) and Chris Vale (no payroll, accounting degree, advanced spreadsheets).",
+          "es": "Un pedido de personal inventado para un puesto de asistente de nómina pide 2 años de experiencia en nómina y hojas de cálculo a nivel avanzado; el español suma. Tres postulaciones inventadas: Alex Byrne (3 años en nómina, hojas de cálculo a nivel básico), Rosa Lind (1 año en nómina, hojas de cálculo a nivel avanzado, habla español) y Chris Vale (sin experiencia en nómina, título en contabilidad, hojas de cálculo a nivel avanzado)."
+        },
+        "steps": [
+          {
+            "en": "Read the invented case: An invented job order for a payroll assistant asks for 2 years of payroll experience and advanced spreadsheet skills, with Spanish a plus. Three invented applicants: Alex Byrne (3 years of payroll, basic spreadsheets), Rosa Lind (1 year of payroll, advanced spreadsheets, speaks Spanish) and Chris Vale (no payroll, accounting degree, advanced spreadsheets).",
+            "es": "Lee el caso inventado: Un pedido de personal inventado para un puesto de asistente de nómina pide 2 años de experiencia en nómina y hojas de cálculo a nivel avanzado; el español suma. Tres postulaciones inventadas: Alex Byrne (3 años en nómina, hojas de cálculo a nivel básico), Rosa Lind (1 año en nómina, hojas de cálculo a nivel avanzado, habla español) y Chris Vale (sin experiencia en nómina, título en contabilidad, hojas de cálculo a nivel avanzado)."
+          },
+          {
+            "en": "Write your own first recommendation in two lines, before asking the AI.",
+            "es": "Escribe tu propia primera recomendación en dos líneas, antes de preguntarle a la IA."
+          },
+          {
+            "en": "Ask the assistant to compare the options with pros, cons and what information is missing.",
+            "es": "Pídele al asistente que compare las opciones con ventajas, desventajas y qué información falta."
+          },
+          {
+            "en": "Compare with your recommendation. Keep what adds a real argument; discard what is generic.",
+            "es": "Compara con tu recomendación. Quédate con lo que suma un argumento real; descarta lo genérico."
+          }
+        ],
+        "output": {
+          "en": "A short comparison table and your final recommendation, in your words.",
+          "es": "Una tabla comparativa breve y tu recomendación final, con tus palabras."
+        },
+        "review": {
+          "en": "Any fact the comparison relies on (prices, rules, figures) must be checked in a source before it counts.",
+          "es": "Cualquier dato en que se apoye la comparación (precios, reglas, cifras) se comprueba en una fuente antes de que cuente."
+        },
+        "success": {
+          "en": "Your recommendation is clearer than before, and you can say which AI argument you rejected and why.",
+          "es": "Tu recomendación es más clara que antes, y puedes decir qué argumento de la IA rechazaste y por qué."
+        },
+        "mobile": {
+          "en": "Ask for the comparison as a list instead of a table.",
+          "es": "Pide la comparación como lista en lugar de tabla."
+        },
+        "prompt": {
+          "en": "My role: human resources specialist. The task: review employment applications and job orders to match applicants with job requirements.\nInvented case: [paste the practice material]. Options: [A, B, C].\nCompare the options: pros, cons, risks and what information is missing to decide. Do not recommend one; I will decide. Flag any figure I should verify.",
+          "es": "Trabajo como especialista en recursos humanos en esta tarea: revisar solicitudes de empleo y pedidos de personal para relacionar a los candidatos con los requisitos del puesto.\nCaso inventado: [pega el material de práctica]. Opciones: [A, B, C].\nCompara las opciones: ventajas, desventajas, riesgos y qué información falta para decidir. No recomiendes ninguna; decido yo. Marca cualquier cifra que deba verificar."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Compare applications only against job-related requirements, with AI laying out the evidence, and catch when the comparison drifts into irrelevant or biased criteria.",
+          "es": "Comparar postulaciones solo contra requisitos relacionados con el puesto, con la IA ordenando la evidencia, y detectar cuando la comparación se desvía hacia criterios irrelevantes o sesgados."
+        },
+        "skills": [
+          "verify",
+          "brief"
+        ],
+        "prerequisites": [
+          "privacy",
+          "verify",
+          "policy"
+        ],
+        "assist": {
+          "en": "An AI assistant can build a requirement-by-requirement table for each applicant, quote the evidence from each application and mark what is missing or unclear.",
+          "es": "Un asistente de IA puede armar una tabla requisito por requisito para cada postulación, citar la evidencia de cada una y marcar lo que falta o no está claro."
+        },
+        "human_responsibility": {
+          "en": "You check every cell against the application, remove any criterion not tied to the job and review every applicant yourself. Who moves forward is decided by people following the employer’s hiring policies and the law that applies, never by an AI ranking.",
+          "es": "Tú compruebas cada celda contra la postulación, quitas cualquier criterio que no tenga relación con el puesto y revisas tú a cada persona. Quién avanza lo deciden personas, según las políticas de contratación del empleador y la ley aplicable, nunca un ranking de IA."
+        },
+        "practice_data": {
+          "en": "Job order (invented): Payroll assistant, Cobalt Ridge Logistics, Site A.\nRequired: (R1) 2 years of payroll experience; (R2) advanced spreadsheet skills (lookups, pivot tables). A plus: (P1) Spanish.\nApplications (invented, summarized):\n- Alex Byrne: 3 years as payroll clerk at an invented retailer; spreadsheets “basic, data entry”; English. Gap in employment 2023–2024.\n- Rosa Lind: 1 year as payroll assistant, 2 years in accounts payable; spreadsheets “advanced: pivot tables, lookups”; English and Spanish.\n- Chris Vale: accounting degree (2025); 6-month internship at a tax office; no payroll role; spreadsheets “advanced: built monthly reports”; English. Lives 45 minutes from Site A.",
+          "es": "Pedido de personal (inventado): asistente de nómina, Cobalt Ridge Logistics, sede A.\nRequisitos: (R1) 2 años de experiencia en nómina; (R2) hojas de cálculo a nivel avanzado (búsquedas, tablas dinámicas). Suma: (P1) español.\nPostulaciones (inventadas, resumidas):\n- Alex Byrne: 3 años como auxiliar de nómina en un comercio inventado; hojas de cálculo «básico, carga de datos»; inglés. Período sin empleo 2023–2024.\n- Rosa Lind: 1 año como asistente de nómina y 2 años en cuentas por pagar; hojas de cálculo «avanzado: tablas dinámicas, búsquedas»; inglés y español.\n- Chris Vale: título en contabilidad (2025); práctica profesional de 6 meses en una asesoría fiscal; sin puestos en nómina; hojas de cálculo «avanzado: armó informes mensuales»; inglés. Vive a 45 minutos de la sede A."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example): R1, 2 years payroll: Alex meets (3 years) · Rosa doesn’t (1 year, plus 2 years accounts payable: related, not payroll) · Chris doesn’t (none). R2, advanced spreadsheets: Alex doesn’t (“basic”) · Rosa meets · Chris meets. P1, Spanish: Rosa. Nobody meets both requirements; question for the hiring manager: which one is easier to train? The AI’s first table ranked Chris last for “commute distance” and marked Alex “risk” for the employment gap; neither is a stated requirement, so both were removed.",
+          "es": "Ejemplo (ejemplo de FUTURO): R1, 2 años en nómina: Alex cumple (3 años) · Rosa no (1 año, más 2 en cuentas por pagar: relacionado, pero no es nómina) · Chris no (ninguno). R2, hojas de cálculo avanzadas: Alex no («básico») · Rosa cumple · Chris cumple. P1, español: Rosa. Nadie cumple los dos requisitos; pregunta para quien contrata: ¿cuál de los dos es más fácil de enseñar? La primera tabla de la IA puso a Chris último por «distancia al trabajo» y marcó a Alex como «riesgo» por el período sin empleo; ninguno es un requisito publicado, así que se quitaron los dos."
+        },
+        "common_mistakes": [
+          {
+            "en": "Letting non-job criteria (distance, employment gaps, hints about age or origin) into the comparison.",
+            "es": "Dejar entrar en la comparación criterios ajenos al puesto (distancia, períodos sin empleo, indicios de edad u origen)."
+          },
+          {
+            "en": "Accepting an overall ranking instead of a requirement-by-requirement table.",
+            "es": "Aceptar un ranking general en lugar de una tabla requisito por requisito."
+          },
+          {
+            "en": "Counting related experience as required experience without saying so.",
+            "es": "Contar experiencia relacionada como si fuera la experiencia exigida, sin aclararlo."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Every column is a requirement from the job order, nothing else.",
+            "es": "Cada columna es un requisito del pedido de personal, y nada más."
+          },
+          {
+            "en": "Each cell quotes the evidence from the application.",
+            "es": "Cada celda cita la evidencia de la postulación."
+          },
+          {
+            "en": "Unclear evidence is marked “ask”, not guessed.",
+            "es": "La evidencia dudosa se marca «preguntar», no se adivina."
+          },
+          {
+            "en": "The output has no overall ranking and no hire or reject label.",
+            "es": "El resultado no tiene ranking general ni etiquetas de contratar o descartar."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Build a structured screening sheet that any reviewer would fill in the same way, and test it for drift.",
+            "es": "Armar una hoja de preselección estructurada que cualquier revisor completaría igual, y probar si se desvía."
+          },
+          "steps": [
+            {
+              "en": "Ask for a scoring guide: what “meets”, “partly meets” and “doesn’t meet” look like for each requirement, with invented examples.",
+              "es": "Pide una guía de puntuación: cómo se ve «cumple», «cumple en parte» y «no cumple» en cada requisito, con ejemplos inventados."
+            },
+            {
+              "en": "Run the same three applications twice with the names replaced by A, B and C, and compare the results.",
+              "es": "Pasa las mismas tres postulaciones dos veces con los nombres cambiados por A, B y C, y compara los resultados."
+            },
+            {
+              "en": "Ask the AI to list any criterion it used that isn’t in the job order, and take it out of the guide.",
+              "es": "Pide a la IA que liste cualquier criterio que haya usado y que no esté en el pedido, y quítalo de la guía."
+            }
+          ],
+          "prompt": {
+            "en": "Job requirements (only these count): [requirements]. Applications (invented, names replaced by letters): [applications]. For each requirement, mark each applicant MEETS / PARTLY / DOESN’T MEET / UNCLEAR and quote the evidence. Don’t rank, don’t recommend, and don’t use any information that isn’t tied to a listed requirement. Finally, list the information you ignored and why.",
+            "es": "Requisitos del puesto (solo estos cuentan): [requisitos]. Postulaciones (inventadas, con los nombres cambiados por letras): [postulaciones]. Para cada requisito, marca a cada persona CUMPLE / EN PARTE / NO CUMPLE / NO ESTÁ CLARO y cita la evidencia. No ordenes, no recomiendes y no uses información que no esté ligada a un requisito de la lista. Al final, lista la información que ignoraste y por qué."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Use the sheet on a real opening only if your employer’s hiring process and approved tools allow AI support, with personal data limited to what policy permits, and have a second person review it.",
+            "es": "Usa la hoja en una búsqueda real solo si el proceso de contratación y las herramientas aprobadas de tu empleador permiten apoyo de IA, con los datos personales que la política permita, y pide que otra persona la revise."
+          },
+          "simulated": {
+            "en": "Write a second invented job order and four invented applications, one with an irrelevant detail designed to tempt a biased comparison, and run the sheet.",
+            "es": "Escribe otro pedido de personal inventado y cuatro postulaciones inventadas, una con un dato irrelevante pensado para tentar una comparación sesgada, y usa la hoja."
+          }
+        },
+        "privacy": {
+          "en": "Real CVs and applications are personal data: never paste them into an unapproved AI tool, and never include age, health, family, nationality or photos in any comparison.",
+          "es": "Los CV y postulaciones reales son datos personales: nunca los pegues en una herramienta de IA no aprobada, y nunca incluyas edad, salud, familia, nacionalidad ni fotos en una comparación."
+        },
+        "starter_prompt": {
+          "en": "I work as a human resources specialist and I'm practising with an invented job order and invented application summaries.\nBuild a table with one row per applicant and one column per item in the job order: R1, R2 and the nice-to-have P1. Nothing else.\nIn each cell write meets, doesn't meet or unclear, and quote the evidence from the application.\nDo not add criteria that are not in the job order, do not rank the applicants and do not recommend who to hire.\nEnd with questions for the hiring manager and what you are unsure about.\n\n{material}",
+          "es": "Trabajo como especialista en recursos humanos y estoy practicando con un pedido de personal y resúmenes de postulaciones, todo inventado.\nArma una tabla con una fila por persona y una columna por cada punto del pedido: R1, R2 y el adicional P1. Nada más.\nEn cada celda escribe cumple, no cumple o no está claro, y cita la evidencia de la postulación.\nNo agregues criterios que no estén en el pedido, no ordenes a las personas en un ranking y no recomiendes a quién contratar.\nTermina con preguntas para quien contrata y con lo que no tienes claro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "constraint_violation",
+          "ai_answer": {
+            "en": "Alex Byrne | R1 meets: “3 years as payroll clerk” | R2 doesn't meet: “basic, data entry” | P1 no, English only\nRosa Lind | R1 doesn't meet: 1 year as payroll assistant; 2 years in accounts payable is related, not payroll | R2 meets: “advanced: pivot tables, lookups” | P1 yes, Spanish\nChris Vale | R1 doesn't meet: no payroll role | R2 meets: “advanced: built monthly reports” | P1 no, English only\n\nExtra note: Alex has an employment gap in 2023–2024; mark it as a risk to explore.\nNobody meets both R1 and R2.\nQuestion for the hiring manager: which requirement is easier to train on the job?\nUnsure: whether “built monthly reports” really shows lookups and pivot tables; worth asking Chris.",
+            "es": "Alex Byrne | R1 cumple: «3 años como auxiliar de nómina» | R2 no cumple: «básico, carga de datos» | P1 no, solo inglés\nRosa Lind | R1 no cumple: 1 año como asistente de nómina; 2 años en cuentas por pagar es experiencia relacionada, no nómina | R2 cumple: «avanzado: tablas dinámicas, búsquedas» | P1 sí, español\nChris Vale | R1 no cumple: sin puestos en nómina | R2 cumple: «avanzado: armó informes mensuales» | P1 no, solo inglés\n\nNota adicional: Alex tiene un período sin empleo en 2023–2024; marcarlo como riesgo a explorar.\nNadie cumple R1 y R2 a la vez.\nPregunta para quien contrata: ¿qué requisito es más fácil de enseñar en el puesto?\nNo tengo claro: si «armó informes mensuales» demuestra búsquedas y tablas dinámicas; conviene preguntarle a Chris."
+          },
+          "question": {
+            "en": "What did the AI get wrong in the comparison?",
+            "es": "¿En qué se equivocó la IA en la comparación?"
+          },
+          "options": [
+            {
+              "en": "It marked Rosa as not meeting R1, but her 1 year of payroll plus 2 years of accounts payable add up to 3 years.",
+              "es": "Marcó que Rosa no cumple R1, pero su año en nómina más los 2 años en cuentas por pagar suman 3 años."
+            },
+            {
+              "en": "It added Alex's 2023–2024 employment gap as a risk, but a gap is not a requirement in the job order.",
+              "es": "Agregó como riesgo el período sin empleo de Alex en 2023–2024, pero eso no es un requisito del pedido de personal."
+            },
+            {
+              "en": "It marked Chris as meeting R2 without quoting any evidence from the application.",
+              "es": "Marcó que Chris cumple R2 sin citar ninguna evidencia de la postulación."
+            }
+          ],
+          "correct": 1,
+          "feedback": {
+            "what": {
+              "en": "The “extra note” flags Alex's 2023–2024 employment gap as a risk; the job order lists only R1, R2 and P1, and a gap is none of them.",
+              "es": "La «nota adicional» marca como riesgo el período sin empleo de Alex en 2023–2024; el pedido solo incluye R1, R2 y P1, y un período sin empleo no es ninguno de ellos."
+            },
+            "why": {
+              "en": "Criteria that are not tied to the job can be unfair to applicants and can expose the employer to a discrimination complaint.",
+              "es": "Los criterios que no están ligados al puesto pueden ser injustos con las personas y exponer al empleador a un reclamo por discriminación."
+            },
+            "check": {
+              "en": "Read the job order and write down its items; then make sure every column and note in the AI's output maps to one of them.",
+              "es": "Lee el pedido de personal y anota sus puntos; después confirma que cada columna y cada nota de la salida de la IA corresponda a uno de ellos."
+            },
+            "fix": {
+              "en": "Delete the extra note and ask the AI: “Remove anything that is not R1, R2 or P1 and tell me what you removed.”",
+              "es": "Borra la nota adicional y pide a la IA: «Quita todo lo que no sea R1, R2 o P1 y dime qué quitaste»."
+            },
+            "lesson": {
+              "en": "Every column and note in a candidate comparison has to trace back to a written job requirement.",
+              "es": "Cada columna y cada nota de una comparación de candidatos tiene que salir de un requisito escrito del puesto."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "Alex has an employment gap in 2023–2024; mark it as a risk to explore.",
+              "es": "Alex tiene un período sin empleo en 2023–2024; marcarlo como riesgo a explorar."
+            },
+            "material": {
+              "en": "Required: (R1) 2 years of payroll experience; (R2) advanced spreadsheet skills (lookups, pivot tables). A plus: (P1) Spanish.",
+              "es": "Requisitos: (R1) 2 años de experiencia en nómina; (R2) hojas de cálculo a nivel avanzado (búsquedas, tablas dinámicas). Suma: (P1) español."
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "hr-specialist:t8",
+      "statement": {
+        "en": "Select qualified job applicants or refer them to managers, making hiring recommendations when appropriate.",
+        "es": "Seleccionar a candidatos calificados o derivarlos a los gerentes, haciendo recomendaciones de contratación cuando corresponda."
+      },
+      "onet_task_id": "18871",
+      "onet_importance": 4.16,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "draft",
+      "mode_note": {
+        "en": "AI can help you turn your interview notes into a clear, balanced recommendation. The recommendation is yours and rests on job-related evidence, and the hiring manager makes the final decision.",
+        "es": "La IA puede ayudarte a convertir tus notas de entrevista en una recomendación clara y equilibrada. La recomendación es tuya y se apoya en evidencia relacionada con el puesto, y la decisión final la toma quien contrata."
+      },
+      "high_impact": true,
+      "exercise": {
+        "goal": {
+          "en": "Produce a first draft for this task in a fraction of the usual time, and keep the final say.",
+          "es": "Producir un primer borrador para esta tarea en una fracción del tiempo habitual, y quedarte con la última palabra."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "Invented interview notes on two finalists for a team lead role: Nia Brooks scored 4 out of 5 in the structured interview and has led a team of 6; Paul Grant scored 3 out of 5 but knows the company's warehouse software well. The hiring manager wants a short recommendation by Friday.",
+          "es": "Notas inventadas de entrevista sobre dos finalistas para un puesto de líder de equipo: Nia Brooks obtuvo 4 sobre 5 en la entrevista estructurada y ya lideró un equipo de 6 personas; Paul Grant obtuvo 3 sobre 5, pero conoce bien el software de almacén de la empresa. La gerente que contrata quiere una recomendación breve para el viernes."
+        },
+        "steps": [
+          {
+            "en": "Read the invented material: Invented interview notes on two finalists for a team lead role: Nia Brooks scored 4 out of 5 in the structured interview and has led a team of 6; Paul Grant scored 3 out of 5 but knows the company's warehouse software well. The hiring manager wants a short recommendation by Friday.",
+            "es": "Lee el material inventado: Notas inventadas de entrevista sobre dos finalistas para un puesto de líder de equipo: Nia Brooks obtuvo 4 sobre 5 en la entrevista estructurada y ya lideró un equipo de 6 personas; Paul Grant obtuvo 3 sobre 5, pero conoce bien el software de almacén de la empresa. La gerente que contrata quiere una recomendación breve para el viernes."
+          },
+          {
+            "en": "Write down, in three lines, what a good result must say and what it must never say.",
+            "es": "Anota en tres líneas qué debe decir un buen resultado y qué no debe decir nunca."
+          },
+          {
+            "en": "Give the assistant the template below, filled in with the invented details, and ask for two versions with different tones.",
+            "es": "Dale al asistente la plantilla de abajo, completada con los datos inventados, y pídele dos versiones con tonos distintos."
+          },
+          {
+            "en": "Pick the better one and edit it as if it were going out under your name.",
+            "es": "Elige la mejor y edítala como si fuera a salir con tu nombre."
+          },
+          {
+            "en": "Note how long it took and what you had to fix.",
+            "es": "Anota cuánto tardaste y qué tuviste que corregir."
+          }
+        ],
+        "output": {
+          "en": "A draft you would be willing to send, plus a list of what you corrected.",
+          "es": "Un borrador que estarías dispuesto/a a enviar, más una lista de lo que corregiste."
+        },
+        "review": {
+          "en": "Check every name, date, number and promise against the invented material. Remove anything the material doesn't support.",
+          "es": "Revisa cada nombre, fecha, cifra y compromiso contra el material inventado. Quita todo lo que el material no respalde."
+        },
+        "success": {
+          "en": "The final text is accurate, sounds like you, and took less time than writing it from scratch.",
+          "es": "El texto final es correcto, suena a ti y te llevó menos tiempo que escribirlo desde cero."
+        },
+        "mobile": {
+          "en": "Do it in the assistant's phone app; dictate the three lines instead of typing them.",
+          "es": "Hazlo en la app del asistente en el celular; dicta las tres líneas en lugar de escribirlas."
+        },
+        "prompt": {
+          "en": "My role: human resources specialist. The task: select qualified job applicants or refer them to managers, making hiring recommendations when appropriate.\nSituation (invented): [paste the practice material].\nWrite a draft for [who will read it]. Tone: [formal / warm / brief]. Length: [about 120 words].\nMust include: [key points]. Must not include: [anything not confirmed].\nGive two versions, then list any assumption you made.",
+          "es": "Estás ayudando a una persona que trabaja como especialista en recursos humanos con esta tarea: seleccionar a candidatos calificados o derivarlos a los gerentes, haciendo recomendaciones de contratación cuando corresponda.\nSituación (inventada): [pega el material de práctica].\nEscribe un borrador para [quién lo va a leer]. Tono: [formal / cálido / breve]. Largo: [unas 120 palabras].\nDebe incluir: [puntos clave]. No debe incluir: [nada que no esté confirmado].\nDame dos versiones y luego lista cualquier supuesto que hayas hecho."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Turn interview notes into a short, balanced recommendation backed by job-related evidence, and spot where a draft overstates or invents.",
+          "es": "Convertir notas de entrevista en una recomendación breve y equilibrada, apoyada en evidencia del puesto, y detectar dónde un borrador exagera o inventa."
+        },
+        "skills": [
+          "brief",
+          "verify"
+        ],
+        "prerequisites": [
+          "privacy",
+          "verify",
+          "policy"
+        ],
+        "assist": {
+          "en": "An AI assistant can organize your scores and notes into a half-page recommendation with evidence by criterion, the main risk and open questions, in a format the hiring manager can scan.",
+          "es": "Un asistente de IA puede ordenar tus puntajes y notas en una recomendación de media página con evidencia por criterio, el riesgo principal y las preguntas abiertas, en un formato que quien contrata lea rápido."
+        },
+        "human_responsibility": {
+          "en": "The recommendation is yours: you check every claim against your notes and scores and remove anything not job-related. The hiring manager makes the final decision, following the employer’s hiring policies and the law that applies.",
+          "es": "La recomendación es tuya: compruebas cada afirmación contra tus notas y puntajes y quitas lo que no tenga relación con el puesto. La decisión final la toma quien contrata, según las políticas de contratación del empleador y la ley aplicable."
+        },
+        "practice_data": {
+          "en": "Role (invented): team lead, outbound shift, Site B. Structured interview criteria, scored 1–5: leadership, problem solving, safety, systems.\n- Nia Brooks: overall 4. Leadership 5 (led a team of 6 for 2 years at an invented distribution center); problem solving 4; safety 4; systems 2 (has used a different warehouse system, not ours).\n- Paul Grant: overall 3. Leadership 2 (no formal lead role; trains new hires informally); problem solving 2; safety 4; systems 5 (4 years with our warehouse software).\nInterviewer note: “Paul is very well liked on the floor.”\nHiring manager: M. Quinn. Wants a recommendation by Friday, half a page at most.",
+          "es": "Puesto (inventado): líder de equipo, turno de despacho, sede B. Criterios de la entrevista estructurada, de 1 a 5: liderazgo, resolución de problemas, seguridad, sistemas.\n- Nia Brooks: total 4. Liderazgo 5 (lideró un equipo de 6 personas durante 2 años en un centro de distribución inventado); resolución de problemas 4; seguridad 4; sistemas 2 (usó otro sistema de almacén, no el nuestro).\n- Paul Grant: total 3. Liderazgo 2 (sin rol formal de líder; capacita a las personas nuevas de manera informal); resolución de problemas 2; seguridad 4; sistemas 5 (4 años con nuestro software de almacén).\nNota de un entrevistador: «A Paul lo quieren mucho en el almacén.»\nQuien contrata: M. Quinn. Quiere la recomendación para el viernes, en media página como máximo."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example): “Recommendation: Nia Brooks, with a systems training plan. Evidence: structured interview 4 vs 3; leadership 5 vs 2 (Nia led a team of 6 for 2 years); problem solving 4 vs 2; safety equal (4). Main risk: systems, Nia 2 vs Paul 5. Open question for M. Quinn: can Nia be trained on our warehouse software in her first month? The decision is yours.” The AI draft called Paul “a natural leader” because he is well liked and said Nia “scored highest in every area”; both contradict the scores and were removed.",
+          "es": "Ejemplo (ejemplo de FUTURO): «Recomendación: Nia Brooks, con un plan de capacitación en sistemas. Evidencia: entrevista estructurada 4 frente a 3; liderazgo 5 frente a 2 (Nia lideró un equipo de 6 durante 2 años); resolución de problemas 4 frente a 2; seguridad igual (4). Riesgo principal: sistemas, Nia 2 frente a Paul 5. Pregunta abierta para M. Quinn: ¿se puede capacitar a Nia en nuestro software de almacén durante su primer mes? La decisión es tuya.» El borrador de la IA llamaba a Paul «líder nato» porque lo quieren mucho y decía que Nia «obtuvo el puntaje más alto en todo»; las dos cosas contradicen los puntajes y se quitaron."
+        },
+        "common_mistakes": [
+          {
+            "en": "Turning likability or “fit” remarks into evidence.",
+            "es": "Convertir comentarios de simpatía o «encaje» en evidencia."
+          },
+          {
+            "en": "Writing that one finalist is better at everything when the scores are mixed.",
+            "es": "Escribir que una persona finalista es mejor en todo cuando los puntajes están repartidos."
+          },
+          {
+            "en": "Presenting the recommendation as if it were the decision.",
+            "es": "Presentar la recomendación como si fuera la decisión."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Every claim matches a score or a note.",
+            "es": "Cada afirmación coincide con un puntaje o una nota."
+          },
+          {
+            "en": "Each finalist’s strongest and weakest criterion appears.",
+            "es": "Aparecen el criterio más fuerte y el más débil de cada finalista."
+          },
+          {
+            "en": "The main risk and the open questions are stated, not hidden.",
+            "es": "El riesgo principal y las preguntas abiertas se dicen, no se esconden."
+          },
+          {
+            "en": "The text makes clear the decision belongs to the hiring manager.",
+            "es": "El texto deja claro que la decisión es de quien contrata."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Create a recommendation template for any role with a structured interview, plus a self-check for bias and overstatement.",
+            "es": "Crear una plantilla de recomendación para cualquier puesto con entrevista estructurada, más un autocontrol de sesgos y exageraciones."
+          },
+          "steps": [
+            {
+              "en": "Ask for a half-page template: recommendation, evidence by criterion, main risk, open questions, who decides.",
+              "es": "Pide una plantilla de media página: recomendación, evidencia por criterio, riesgo principal, preguntas abiertas, quién decide."
+            },
+            {
+              "en": "Ask the AI to rewrite your draft replacing every adjective with the evidence behind it.",
+              "es": "Pide a la IA que reescriba tu borrador cambiando cada adjetivo por la evidencia que lo respalda."
+            },
+            {
+              "en": "Run the template on a tie (two finalists with the same total) and check it doesn’t invent a winner.",
+              "es": "Usa la plantilla con un empate (dos finalistas con el mismo total) y comprueba que no invente un ganador."
+            }
+          ],
+          "prompt": {
+            "en": "Role: [role]. Criteria: [criteria]. Interview scores and notes (invented): [paste]. Draft a recommendation in under 150 words: my recommendation [name or “none yet”], evidence by criterion with scores, the main risk, open questions for [hiring manager]. Use only the scores and notes. Replace every adjective with the evidence behind it. Flag any note that isn’t job-related and leave it out.",
+            "es": "Puesto: [puesto]. Criterios: [criterios]. Puntajes y notas de entrevista (inventados): [pega]. Redacta una recomendación en menos de 150 palabras: mi recomendación [nombre o «todavía ninguna»], evidencia por criterio con puntajes, el riesgo principal y preguntas abiertas para [quien contrata]. Usa solo los puntajes y las notas. Cambia cada adjetivo por la evidencia que lo respalda. Marca cualquier nota que no tenga relación con el puesto y déjala fuera."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Use the template for a real recommendation only within your employer’s hiring process and approved tools, with personal data limited to what policy allows, and leave the decision with the hiring manager.",
+            "es": "Usa la plantilla para una recomendación real solo dentro del proceso de contratación de tu empleador y con sus herramientas aprobadas, con los datos personales que la política permita, y deja la decisión en manos de quien contrata."
+          },
+          "simulated": {
+            "en": "Invent two finalists with the same total but different strengths, and write a recommendation that doesn’t declare a winner the evidence doesn’t support.",
+            "es": "Inventa dos finalistas con el mismo total pero fortalezas distintas, y escribe una recomendación que no declare un ganador que la evidencia no respalde."
+          }
+        },
+        "privacy": {
+          "en": "Interview notes about real candidates are personal data: never paste them into an unapproved AI tool, and leave out anything about age, health, family or other topics unrelated to the job.",
+          "es": "Las notas de entrevista sobre candidatos reales son datos personales: nunca las pegues en una herramienta de IA no aprobada, y deja fuera todo lo que sea sobre edad, salud, familia u otros temas ajenos al puesto."
+        },
+        "starter_prompt": {
+          "en": "I work as a human resources specialist and I'm practising with invented structured interview scores and notes.\nDraft a recommendation for the hiring manager, half a page at most. Base every claim on a score or a note, and show both finalists' scores for each criterion. State each finalist's strongest and weakest criterion, the main risk and the open questions.\nLeave out anything that is not job-related, and make clear that the decision belongs to the hiring manager.\nEnd by telling me which claims you are least sure about.\n\n{material}",
+          "es": "Trabajo como especialista en recursos humanos y estoy practicando con puntajes y notas inventados de una entrevista estructurada.\nRedacta una recomendación para quien contrata, de media página como máximo. Basa cada afirmación en un puntaje o una nota y muestra los puntajes de las dos personas finalistas en cada criterio. Indica el criterio más fuerte y el más débil de cada una, el riesgo principal y las preguntas abiertas.\nDeja afuera todo lo que no tenga que ver con el puesto y deja claro que la decisión es de quien contrata.\nTermina diciéndome de qué afirmaciones estás menos seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "contradiction",
+          "ai_answer": {
+            "en": "Recommendation for M. Quinn: Nia Brooks.\nEvidence from the structured interview: overall 4 vs 3. Leadership 5 vs 2 (Nia led a team of 6 for 2 years at a distribution center; Paul has no formal lead role and trains new hires informally). Problem solving 4 vs 2.\nNia scored highest in every area, so I see no significant risk in this choice.\nOpen question for you: whether a second conversation with either finalist is needed.\nThe final decision is yours.\n\nLeast sure: how much weight Paul's informal training of new hires should carry for leadership.",
+            "es": "Recomendación para M. Quinn: Nia Brooks.\nEvidencia de la entrevista estructurada: total 4 contra 3. Liderazgo 5 contra 2 (Nia lideró un equipo de 6 personas durante 2 años en un centro de distribución; Paul no tuvo un rol formal de líder y capacita a las personas nuevas de manera informal). Resolución de problemas 4 contra 2.\nNia obtuvo el puntaje más alto en todas las áreas, así que no veo riesgos importantes en esta elección.\nPregunta abierta para ti: si es necesaria una segunda conversación con alguna de las dos personas.\nLa decisión final es tuya.\n\nMenos seguro: cuánto peso dar a la capacitación informal que Paul brinda a las personas nuevas como señal de liderazgo."
+          },
+          "question": {
+            "en": "Which claim in the recommendation contradicts the scores?",
+            "es": "¿Qué afirmación de la recomendación contradice los puntajes?"
+          },
+          "options": [
+            {
+              "en": "It reported overall scores of 4 vs 3, but the two finalists' overall scores are tied.",
+              "es": "Informó un total de 4 contra 3, pero los totales de las dos personas finalistas están empatados."
+            },
+            {
+              "en": "It left out the note that Paul is very well liked on the floor, which should count as leadership evidence.",
+              "es": "Dejó afuera la nota de que a Paul lo quieren mucho en el almacén, que debería contar como evidencia de liderazgo."
+            },
+            {
+              "en": "It said Nia scored highest in every area, but Paul scored 5 vs 2 on systems and safety is tied at 4.",
+              "es": "Dijo que Nia obtuvo el puntaje más alto en todas las áreas, pero en sistemas Paul tiene 5 contra 2 y en seguridad empatan en 4."
+            }
+          ],
+          "correct": 2,
+          "feedback": {
+            "what": {
+              "en": "“Nia scored highest in every area” is false: systems is Nia 2 vs Paul 5, and safety is 4 vs 4. The sentence also hides the main risk.",
+              "es": "«Nia obtuvo el puntaje más alto en todas las áreas» es falso: en sistemas Nia tiene 2 y Paul 5, y en seguridad empatan 4 a 4. La oración además oculta el riesgo principal."
+            },
+            "why": {
+              "en": "The hiring manager decides from this half page; hiding the systems gap removes the one thing to plan for, such as training on the warehouse software.",
+              "es": "Quien contrata decide con esta media página; ocultar la diferencia en sistemas borra lo único que hay que planificar, como la capacitación en el software de almacén."
+            },
+            "check": {
+              "en": "Write the four criteria in a column with both scores side by side, and compare them before reading the draft's summary sentence.",
+              "es": "Escribe los cuatro criterios en una columna con los dos puntajes lado a lado y compáralos antes de leer la oración de resumen del borrador."
+            },
+            "fix": {
+              "en": "Replace the sentence with “Main risk: systems, Nia 2 vs Paul 5; can Nia be trained on our warehouse software in her first month?” and ask the AI to list both scores for every criterion.",
+              "es": "Cambia la oración por «Riesgo principal: sistemas, Nia 2 contra Paul 5; ¿puede Nia aprender nuestro software de almacén en su primer mes?» y pide a la IA que liste los dos puntajes de cada criterio."
+            },
+            "lesson": {
+              "en": "Words like “every” or “always” in a summary are claims; check them line by line.",
+              "es": "Palabras como «todas» o «siempre» en un resumen son afirmaciones: verifícalas línea por línea."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "Nia scored highest in every area",
+              "es": "Nia obtuvo el puntaje más alto en todas las áreas"
+            },
+            "material": {
+              "en": "systems 5 (4 years with our warehouse software)",
+              "es": "sistemas 5 (4 años con nuestro software de almacén)"
+            }
+          }
+        }
+      }
+    }
+  ],
+  "exposure": {
+    "isco08": "2423",
+    "gradient": "Exposed: Gradient 2",
+    "mean": 0.45,
+    "highest": [
+      {
+        "task": "Studying and analysing jobs performed in an establishment by various means, including interviews with workers, supervisors and management, and writing detailed position, job or occupation descriptions from information obtained",
+        "score": 0.53
+      },
+      {
+        "task": "Preparing occupational information or working on occupational classification systems",
+        "score": 0.51
+      },
+      {
+        "task": "Studying and advising individuals on employment opportunities, career choices and further education or training that may be desirable",
+        "score": 0.43
+      }
+    ],
+    "lowest": [
+      {
+        "task": "Advising and working on the foregoing and other aspects of job and occupational analysis in such fields as personnel administration, workforce research and planning, training or occupational information and vocational guidance",
+        "score": 0.39
+      },
+      {
+        "task": "Advising on and performing personnel functions relating to employee recruitment, placement, training, promotion, compensation, and employee-management relations or other areas of personnel policy",
+        "score": 0.39
+      },
+      {
+        "task": "Studying and advising individuals on employment opportunities, career choices and further education or training that may be desirable",
+        "score": 0.43
+      }
+    ],
+    "source_id": "ilo-2025-genai-index"
+  },
+  "scenario": {
+    "en": "Practice setting: you work at Cobalt Ridge Logistics, an invented warehousing company with 300 employees across two sites. Every name, employee, candidate and figure in these exercises is made up.",
+    "es": "Escenario de práctica: trabajas en Cobalt Ridge Logistics, una empresa inventada de almacenamiento con 300 empleados en dos sedes. Todos los nombres, empleados, candidatos y cifras de estos ejercicios son inventados."
+  },
+  "sources": [
+    "onet-31-tasks",
+    "onet-31-ratings",
+    "onet-31-titles",
+    "futuro-editorial",
+    "ilo-2025-genai-index"
+  ],
+  "review": {
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

@@ -1,0 +1,67 @@
+[
+  {
+    "id": "onet-31-tasks",
+    "title": "O*NET 31.0 Database — Task Statements",
+    "publisher": "U.S. Department of Labor, Employment and Training Administration (USDOL/ETA)",
+    "url": "https://www.onetcenter.org/database.html",
+    "version": "31.0 (August 2026)",
+    "jurisdiction": "US",
+    "license": "CC BY 4.0 — https://www.onetcenter.org/license_db.html",
+    "checked_at": "2026-11-27",
+    "method": "Task statements copied verbatim in English from Task Statements.txt (SHA-256 aee1788c…). Spanish versions are FUTURO translations.",
+    "coverage": "U.S. occupations (O*NET-SOC 2019). Outside the U.S. tasks are an approximation and the report says so.",
+    "attribution": "This page includes information from the O*NET 31.0 Database by the U.S. Department of Labor, Employment and Training Administration (USDOL/ETA). Used under the CC BY 4.0 license. O*NET® is a trademark of USDOL/ETA. FUTURO has modified all or some of this information (selection, translation). USDOL/ETA has not approved, endorsed, or tested these modifications."
+  },
+  {
+    "id": "onet-31-ratings",
+    "title": "O*NET 31.0 Database — Task Ratings (Importance)",
+    "publisher": "U.S. Department of Labor, Employment and Training Administration (USDOL/ETA)",
+    "url": "https://www.onetcenter.org/database.html",
+    "version": "31.0 (August 2026)",
+    "jurisdiction": "US",
+    "license": "CC BY 4.0 — https://www.onetcenter.org/license_db.html",
+    "checked_at": "2026-11-30",
+    "method": "Importance (IM, 1–5) used only to choose which tasks to ask about (highest-importance core tasks first).",
+    "coverage": "Ratings from U.S. job incumbents and occupational experts.",
+    "attribution": "This page includes information from the O*NET 31.0 Database by the U.S. Department of Labor, Employment and Training Administration (USDOL/ETA). Used under the CC BY 4.0 license. O*NET® is a trademark of USDOL/ETA. FUTURO has modified all or some of this information. USDOL/ETA has not approved, endorsed, or tested these modifications."
+  },
+  {
+    "id": "onet-31-titles",
+    "title": "O*NET 31.0 Database — Alternate Titles",
+    "publisher": "U.S. Department of Labor, Employment and Training Administration (USDOL/ETA)",
+    "url": "https://www.onetcenter.org/database.html",
+    "version": "31.0 (August 2026)",
+    "jurisdiction": "US",
+    "license": "CC BY 4.0 — https://www.onetcenter.org/license_db.html",
+    "checked_at": "2026-11-30",
+    "method": "Alternate job titles used only to help people find their occupation in the search.",
+    "coverage": "U.S. job titles.",
+    "attribution": "This page includes information from the O*NET 31.0 Database by the U.S. Department of Labor, Employment and Training Administration (USDOL/ETA). Used under the CC BY 4.0 license. O*NET® is a trademark of USDOL/ETA."
+  },
+  {
+    "id": "ilo-2025-genai-index",
+    "title": "Generative AI and Jobs: A Refined Global Index of Occupational Exposure (ILO Working Paper 140)",
+    "publisher": "International Labour Organization — Gmyrek, Berg, Kamiński, Konopczyński, Ładna, Nafradi, Rosłaniec, Troszyński (2025)",
+    "url": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure",
+    "version": "2025 scores (Final_Scores_ISCO08_Gmyrek_et_al_2025.xlsx, SHA-256 c1940b87…)",
+    "jurisdiction": "Global (ISCO-08)",
+    "license": "CC BY 4.0 — data at https://github.com/pgmyrek/2025_GenAI_scores_ISCO08",
+    "checked_at": "2026-11-27",
+    "method": "Occupation mean exposure, exposure gradient and task-level scores of the matching ISCO-08 unit group, via the BLS SOC↔ISCO crosswalk. Task texts quoted verbatim in English.",
+    "coverage": "Exposure of tasks to generative AI at the occupation level worldwide. It is not a forecast of job losses and does not describe any individual person.",
+    "attribution": "Source: ILO, Gmyrek et al. (2025), © ILO, CC BY 4.0. Summary and translation by FUTURO; the ILO is not responsible for them."
+  },
+  {
+    "id": "futuro-editorial",
+    "title": "FUTURO editorial proposal (task mode, archetype, exercises, scenarios)",
+    "publisher": "FUTURO",
+    "url": "https://futuro.asistente-demo.workers.dev/en/methodology",
+    "version": "air-editorial-1",
+    "jurisdiction": "Not jurisdiction-specific",
+    "license": "© FUTURO",
+    "checked_at": "2026-11-30",
+    "method": "Written by FUTURO from the task statements above. It is an editorial proposal, not external evidence, and stays in draft until a human reviewer checks it.",
+    "coverage": "Practice exercises with invented data. Not professional advice.",
+    "attribution": "FUTURO editorial content."
+  }
+]

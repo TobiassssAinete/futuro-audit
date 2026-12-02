@@ -1,0 +1,1617 @@
+{
+  "id": "real-estate-agent",
+  "status": "draft",
+  "family": "customers",
+  "onet_soc": "41-9022.00",
+  "isco08": "3334",
+  "title": {
+    "en": "Real estate agent",
+    "es": "Agente inmobiliario/a"
+  },
+  "synonyms": {
+    "en": [
+      "Listing Agent",
+      "Home Sales Agent",
+      "Property Sales Agent",
+      "Real Estate Sales Agents",
+      "Real Estate Agent",
+      "Real Estate Salesperson",
+      "Realtor",
+      "Realtor Associate",
+      "Agricultural Real Estate Agent",
+      "Apartment Leasing Agent",
+      "Apartment Leasing Consultant",
+      "Apartment Rental Agent",
+      "Buyers Agent",
+      "Closing Agent",
+      "Home Sales Consultant",
+      "Industrial Real Estate Agent",
+      "Land Agent",
+      "Land Sales Agent",
+      "Leasing Agent",
+      "Leasing Associate",
+      "Leasing Consultant",
+      "Leasing Professional",
+      "Leasing Specialist",
+      "Licensed Real Estate Agent",
+      "Licensed Real Estate Sales Agent",
+      "Real Estate Associate",
+      "Real Estate Buyers Agent",
+      "Real Estate Closer",
+      "Real Estate Consultant",
+      "Real Estate Listing Agent"
+    ],
+    "es": [
+      "agente inmobiliario",
+      "agente inmobiliaria",
+      "asesor inmobiliario",
+      "asesora inmobiliaria",
+      "corredor inmobiliario",
+      "corredora inmobiliaria",
+      "corredor de propiedades",
+      "corredora de propiedades",
+      "vendedor inmobiliario",
+      "vendedora inmobiliaria",
+      "agente de bienes raíces",
+      "asesor de bienes raíces",
+      "comercial inmobiliario",
+      "agente de la propiedad inmobiliaria"
+    ]
+  },
+  "summary": {
+    "en": "Helps people buy and sell homes: prices properties, shows them, negotiates offers and guides clients to closing.",
+    "es": "Ayuda a las personas a comprar y vender viviendas: estima el precio de las propiedades, las muestra, negocia ofertas y acompaña a los clientes hasta el cierre."
+  },
+  "tasks": [
+    {
+      "id": "real-estate-agent:t1",
+      "statement": {
+        "en": "Present purchase offers to sellers for consideration.",
+        "es": "Presentar ofertas de compra a los vendedores para que las consideren."
+      },
+      "onet_task_id": "2440",
+      "onet_importance": 4.74,
+      "source_id": "onet-31-tasks",
+      "mode": "presence",
+      "archetype": "people",
+      "mode_note": {
+        "en": "Presenting an offer is a live conversation about your clients' money and their options. AI can help you rehearse and lay the offers side by side; every term is checked against the signed documents.",
+        "es": "Presentar una oferta es una conversación en vivo sobre el dinero y las opciones de tus clientes. La IA puede ayudarte a ensayar y a poner las ofertas lado a lado; cada condición se comprueba contra los documentos firmados."
+      },
+      "high_impact": true,
+      "exercise": {
+        "goal": {
+          "en": "Prepare for a conversation that only you can have, using AI to rehearse and anticipate.",
+          "es": "Prepararte para una conversación que solo tú puedes tener, usando la IA para ensayar y anticipar."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "Two invented offers on 14 Cedar Hollow Lane, listed at $420,000: $412,000 with a mortgage, an inspection and a 45-day closing, or $398,000 in cash, no inspection, closing in 21 days. The sellers, the Okafors, want the highest price but must move within a month.",
+          "es": "Dos ofertas inventadas por la casa de Cedar Hollow Lane 14, publicada a 420.000 USD: 412.000 USD con hipoteca, inspección y cierre en 45 días, o 398.000 USD en efectivo, sin inspección y con cierre en 21 días. Los vendedores, los Okafor, quieren el precio más alto pero tienen que mudarse en menos de un mes."
+        },
+        "steps": [
+          {
+            "en": "Read the invented situation: Two invented offers on 14 Cedar Hollow Lane, listed at $420,000: $412,000 with a mortgage, an inspection and a 45-day closing, or $398,000 in cash, no inspection, closing in 21 days. The sellers, the Okafors, want the highest price but must move within a month.",
+            "es": "Lee la situación inventada: Dos ofertas inventadas por la casa de Cedar Hollow Lane 14, publicada a 420.000 USD: 412.000 USD con hipoteca, inspección y cierre en 45 días, o 398.000 USD en efectivo, sin inspección y con cierre en 21 días. Los vendedores, los Okafor, quieren el precio más alto pero tienen que mudarse en menos de un mes."
+          },
+          {
+            "en": "Write what you want the other person to understand or agree to, and what you will not concede.",
+            "es": "Escribe qué quieres que la otra persona entienda o acepte, y en qué no vas a ceder."
+          },
+          {
+            "en": "Ask the assistant to play the other person, with realistic objections, for five exchanges.",
+            "es": "Pídele al asistente que haga de la otra persona, con objeciones realistas, durante cinco intercambios."
+          },
+          {
+            "en": "Write the two sentences that worked best and the objection you weren't ready for.",
+            "es": "Escribe las dos frases que mejor funcionaron y la objeción para la que no estabas preparado/a."
+          }
+        ],
+        "output": {
+          "en": "A one-page preparation note: goal, limits, two key sentences, one hard objection and your answer.",
+          "es": "Una nota de preparación de una página: objetivo, límites, dos frases clave, una objeción difícil y tu respuesta."
+        },
+        "review": {
+          "en": "The real conversation is yours: listen to the actual person, not the rehearsal.",
+          "es": "La conversación real es tuya: escucha a la persona real, no al ensayo."
+        },
+        "success": {
+          "en": "You feel better prepared and have an answer for the hardest objection.",
+          "es": "Te sientes mejor preparado/a y tienes una respuesta para la objeción más difícil."
+        },
+        "mobile": {
+          "en": "Use the voice mode of the assistant's app to rehearse out loud.",
+          "es": "Usa el modo de voz de la app del asistente para ensayar en voz alta."
+        },
+        "prompt": {
+          "en": "Help me rehearse. My role: real estate agent. Invented situation: [paste the practice material].\nYou play [the other person], with realistic objections. After five exchanges, stop and tell me: what worked, what sounded defensive, and one objection I haven't answered well.",
+          "es": "Ayúdame a ensayar. Trabajo como agente inmobiliario/a. Situación inventada: [pégala].\nTú haces de [la otra persona], con objeciones realistas. Después de cinco intercambios, para y dime: qué funcionó, qué sonó a la defensiva y una objeción que no respondí bien."
+        }
+      }
+    },
+    {
+      "id": "real-estate-agent:t2",
+      "statement": {
+        "en": "Confer with escrow companies, lenders, home inspectors, and pest control operators to ensure that terms and conditions of purchase agreements are met before closing dates.",
+        "es": "Coordinar con empresas de depósito en garantía (escrow), entidades de crédito, inspectores de viviendas y empresas de control de plagas para asegurar que se cumplan los términos y condiciones del contrato de compraventa antes de la fecha de cierre."
+      },
+      "onet_task_id": "2441",
+      "onet_importance": 4.73,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "plan",
+      "mode_note": {
+        "en": "AI can turn the contract's deadlines into a checklist with dates and owners. Each date and condition is checked against the signed agreement, and the calls with each party are yours.",
+        "es": "La IA puede convertir los plazos del contrato en una lista de control con fechas y responsables. Cada fecha y cada condición se comprueban contra el contrato firmado, y las llamadas con cada parte son tuyas."
+      },
+      "high_impact": true,
+      "exercise": {
+        "goal": {
+          "en": "Get a first plan or schedule on paper quickly, then fix it with what only you know.",
+          "es": "Tener rápido un primer plan o cronograma por escrito, y corregirlo con lo que solo tú sabes."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "Closing for 7 Birch Run is set for 20 March. The appraisal is still pending, the pest report found minor termite damage that the seller agreed to treat, and the invented lender Northbank Lending still needs the buyer's last two pay stubs. The deadline to object to the inspection is 6 March.",
+          "es": "El cierre de Birch Run 7 está fijado para el 20 de marzo. La tasación sigue pendiente, el informe de plagas encontró daños leves de termitas que el vendedor aceptó tratar y la entidad de crédito inventada Northbank Lending todavía necesita los dos últimos recibos de nómina del comprador. El plazo para objetar la inspección vence el 6 de marzo."
+        },
+        "steps": [
+          {
+            "en": "Read the invented situation: Closing for 7 Birch Run is set for 20 March. The appraisal is still pending, the pest report found minor termite damage that the seller agreed to treat, and the invented lender Northbank Lending still needs the buyer's last two pay stubs. The deadline to object to the inspection is 6 March.",
+            "es": "Lee la situación inventada: El cierre de Birch Run 7 está fijado para el 20 de marzo. La tasación sigue pendiente, el informe de plagas encontró daños leves de termitas que el vendedor aceptó tratar y la entidad de crédito inventada Northbank Lending todavía necesita los dos últimos recibos de nómina del comprador. El plazo para objetar la inspección vence el 6 de marzo."
+          },
+          {
+            "en": "List the constraints you know from experience (people, deadlines, dependencies) that are not written there.",
+            "es": "Lista las restricciones que conoces por experiencia (personas, plazos, dependencias) que no están escritas ahí."
+          },
+          {
+            "en": "Ask the assistant for a step-by-step plan with dates and owners, including your constraints.",
+            "es": "Pídele al asistente un plan paso a paso con fechas y responsables, incluyendo tus restricciones."
+          },
+          {
+            "en": "Mark each step: realistic, needs change, or missing something. Fix the plan.",
+            "es": "Marca cada paso: realista, hay que cambiarlo o le falta algo. Corrige el plan."
+          }
+        ],
+        "output": {
+          "en": "A corrected plan with dates, owners and one risk per step.",
+          "es": "Un plan corregido con fechas, responsables y un riesgo por paso."
+        },
+        "review": {
+          "en": "Check dates against the calendar and that no person is assigned two things at once.",
+          "es": "Revisa las fechas contra el calendario y que nadie tenga dos cosas asignadas a la vez."
+        },
+        "success": {
+          "en": "You would actually use this plan, and you can name the step the AI got wrong.",
+          "es": "Usarías de verdad este plan, y puedes señalar el paso en que se equivocó la IA."
+        },
+        "mobile": {
+          "en": "Ask for the plan as a short numbered list that fits on a phone screen.",
+          "es": "Pide el plan como una lista numerada corta que entre en la pantalla del celular."
+        },
+        "prompt": {
+          "en": "My role: real estate agent. The task: confer with escrow companies, lenders, home inspectors, and pest control operators to ensure that terms and conditions of purchase agreements are met before closing dates.\nInvented situation: [paste the practice material].\nKnown constraints: [people, deadlines, dependencies].\nMake a step-by-step plan with dates, an owner per step and the main risk of each step. Ask me one question first if anything essential is missing.",
+          "es": "Ayuda a una persona que trabaja como agente inmobiliario/a con esta tarea: coordinar con empresas de depósito en garantía (escrow), entidades de crédito, inspectores de viviendas y empresas de control de plagas para asegurar que se cumplan los términos y condiciones del contrato de compraventa antes de la fecha de cierre.\nSituación inventada: [pégala].\nRestricciones conocidas: [personas, plazos, dependencias].\nArma un plan paso a paso con fechas, un responsable por paso y el riesgo principal de cada paso. Hazme primero una pregunta si falta algo esencial."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Turn a contract’s deadlines and open conditions into a dated checklist with an owner for each item, and catch any date that doesn’t match the agreement.",
+          "es": "Convertir los plazos y las condiciones abiertas de un contrato en una lista con fechas y un responsable por punto, y detectar cualquier fecha que no coincida con el contrato."
+        },
+        "skills": [
+          "procedure",
+          "verify"
+        ],
+        "prerequisites": [
+          "verify",
+          "policy"
+        ],
+        "assist": {
+          "en": "An AI assistant can turn the list of dates and conditions into a checklist sorted by deadline, with an owner and a status per item, and draft the follow-up messages.",
+          "es": "Un asistente de IA puede convertir la lista de fechas y condiciones en una lista ordenada por plazo, con responsable y estado por punto, y redactar los mensajes de seguimiento."
+        },
+        "human_responsibility": {
+          "en": "You check each date and condition against the signed agreement and make the calls with the lender, escrow, inspectors and the other agent yourself. This practice is educational only: real deadlines, documents and advice follow the signed agreement, your broker’s rules, local law and authorized sources.",
+          "es": "Tú compruebas cada fecha y condición contra el contrato firmado y haces tú las llamadas con la entidad de crédito, el depósito en garantía, los inspectores y el otro agente. Esta práctica es solo educativa: los plazos, documentos y consejos reales siguen el contrato firmado, las reglas de tu corredor/a responsable, la ley local y las fuentes autorizadas."
+        },
+        "practice_data": {
+          "en": "Purchase of 7 Birch Run (invented). Today: March 2.\nContract signed: Feb 10. Closing: March 20.\nInspection objection deadline: March 6.\nAppraisal: ordered Feb 20, still pending; due by March 9.\nLoan approval deadline: March 13. Northbank Lending (invented) still needs the buyer’s last two pay stubs (requested Feb 27). Loan officer: Ben Carter.\nPest report (Feb 25): minor termite damage. The seller agreed to treat it before March 13 and send the receipt.\nClearwater Escrow (invented) needs final figures by March 17. Escrow officer: Ines Hale.\nFinal walk-through: March 19. Seller’s agent: Rosa Lindell.",
+          "es": "Compra de Birch Run 7 (inventada). Hoy: 2 de marzo.\nContrato firmado: 10/2. Cierre: 20/3.\nPlazo para objetar la inspección: 6/3.\nTasación: pedida el 20/2, todavía pendiente; vence el 9/3.\nPlazo de aprobación del préstamo: 13/3. Northbank Lending (inventada) todavía necesita los dos últimos recibos de nómina del comprador (pedidos el 27/2). Oficial de crédito: Ben Carter.\nInforme de plagas (25/2): daños leves de termitas. El vendedor aceptó tratarlos antes del 13/3 y enviar el comprobante.\nClearwater Escrow (inventada) necesita las cifras finales antes del 17/3. Responsable del depósito en garantía: Ines Hale.\nRecorrido final: 19/3. Agente del vendedor: Rosa Lindell."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example):\nMar 3 · Pay stubs to Northbank (buyer; you follow up with B. Carter) — overdue since Feb 27.\nMar 6 · Inspection objection deadline (buyer + you) — decide today or tomorrow.\nMar 9 · Appraisal due (Northbank) — check status Mar 5.\nMar 13 · Loan approval (Northbank) · Termite treatment + receipt (seller, via R. Lindell).\nMar 17 · Final figures to Clearwater (I. Hale).\nMar 19 · Walk-through: confirm treatment was done.\nMar 20 · Closing.\nThe AI listed the objection deadline as Mar 16 and the termite treatment as “done”; checking the agreement and the pest report caught both.",
+          "es": "Ejemplo (ejemplo de FUTURO):\n3/3 · Recibos de nómina a Northbank (comprador; tú haces el seguimiento con B. Carter) — atrasado desde el 27/2.\n6/3 · Plazo para objetar la inspección (comprador + tú) — decidir hoy o mañana.\n9/3 · Vence la tasación (Northbank) — revisar el estado el 5/3.\n13/3 · Aprobación del préstamo (Northbank) · Tratamiento de termitas + comprobante (vendedor, vía R. Lindell).\n17/3 · Cifras finales a Clearwater (I. Hale).\n19/3 · Recorrido final: confirmar el tratamiento.\n20/3 · Cierre.\nLa IA puso el plazo de objeción el 16/3 y el tratamiento de termitas como «hecho»; revisar el contrato y el informe de plagas detectó las dos cosas."
+        },
+        "common_mistakes": [
+          {
+            "en": "Copying a deadline from the AI’s list instead of from the signed agreement.",
+            "es": "Copiar un plazo de la lista de la IA en lugar del contrato firmado."
+          },
+          {
+            "en": "Marking a promise (“seller agreed to treat”) as done before seeing proof.",
+            "es": "Marcar una promesa («el vendedor aceptó tratarlo») como hecha antes de ver la prueba."
+          },
+          {
+            "en": "Sorting by party instead of by date, so the nearest deadline gets missed.",
+            "es": "Ordenar por parte en lugar de por fecha, y que se pase el plazo más cercano."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Every date in the checklist matches the agreement or a written document.",
+            "es": "Cada fecha de la lista coincide con el contrato o con un documento escrito."
+          },
+          {
+            "en": "Each item has one owner and a status (done with proof, pending, overdue).",
+            "es": "Cada punto tiene un responsable y un estado (hecho con prueba, pendiente, atrasado)."
+          },
+          {
+            "en": "The nearest deadline is at the top with a next action.",
+            "es": "El plazo más cercano está arriba con una próxima acción."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Build a closing tracker template that works for any deal, with reminders before each deadline and a rule for what counts as “done”.",
+            "es": "Armar una plantilla de seguimiento de cierres que sirva para cualquier operación, con avisos antes de cada plazo y una regla de qué cuenta como «hecho»."
+          },
+          "steps": [
+            {
+              "en": "Define the standard deadline types and the proof each needs (report, receipt, written approval).",
+              "es": "Define los tipos de plazo habituales y la prueba que necesita cada uno (informe, comprobante, aprobación escrita)."
+            },
+            {
+              "en": "Ask for reminder dates (for example, 3 working days before each deadline) and check them on a calendar.",
+              "es": "Pide fechas de aviso (por ejemplo, 3 días hábiles antes de cada plazo) y compruébalas en un calendario."
+            },
+            {
+              "en": "Test the template on an invented deal where the appraisal comes in low and the closing has to move.",
+              "es": "Prueba la plantilla con una operación inventada en la que la tasación da baja y el cierre tiene que moverse."
+            }
+          ],
+          "prompt": {
+            "en": "From the deal terms below, build a closing checklist sorted by date. For each item: date, what is due, owner, proof required, status (DONE only with proof / PENDING / OVERDUE as of [today]), and a reminder date [N] working days before. Quote the clause or document for every date. If a date is not in the text, write NOT IN DOCUMENTS.\n\n[paste invented deal terms]",
+            "es": "Con las condiciones de la operación de abajo, arma una lista de cierre ordenada por fecha. Para cada punto: fecha, qué vence, responsable, prueba necesaria, estado (HECHO solo con prueba / PENDIENTE / ATRASADO al [hoy]) y una fecha de aviso [N] días hábiles antes. Cita la cláusula o el documento de cada fecha. Si una fecha no está en el texto, escribe NO ESTÁ EN LOS DOCUMENTOS.\n\n[pega condiciones inventadas]"
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "If your brokerage allows it, use the tracker for one real closing inside its approved tools, and confirm every date against the signed agreement before relying on it.",
+            "es": "Si tu inmobiliaria lo permite, usa el seguimiento para un cierre real dentro de sus herramientas aprobadas, y confirma cada fecha contra el contrato firmado antes de confiar en ella."
+          },
+          "simulated": {
+            "en": "Invent a deal with a financing deadline that falls on a weekend and a repair the seller hasn’t confirmed, and run your tracker.",
+            "es": "Inventa una operación con un plazo de financiación que cae en fin de semana y una reparación que el vendedor no confirmó, y usa tu seguimiento."
+          }
+        },
+        "privacy": {
+          "en": "Contracts, pay stubs and loan details are highly sensitive: never paste real ones, or clients’ names and addresses, into an AI tool your brokerage hasn’t approved.",
+          "es": "Los contratos, los recibos de nómina y los datos del préstamo son muy sensibles: nunca pegues documentos reales, ni nombres ni direcciones de clientes, en una herramienta de IA que tu inmobiliaria no aprobó."
+        },
+        "starter_prompt": {
+          "en": "I work as a real estate agent and I'm practising with an invented home purchase. Act as a careful assistant.\nUsing only the deal notes below:\n1) Build a checklist of every deadline and open condition, sorted by date, with one owner per item and its current status.\n2) For each item, quote the line of the notes it comes from.\n3) Give each status only as the notes support it (done, pending or overdue).\n4) Don't contact anyone and don't decide anything; just list.\nEnd by telling me which dates or statuses you are least sure about.\n\n{material}",
+          "es": "Trabajo como agente inmobiliario/a y estoy practicando con una compraventa inventada. Actúa como un asistente cuidadoso.\nUsando solo las notas de la operación que siguen:\n1) Arma una lista de todos los plazos y condiciones pendientes, ordenada por fecha, con un responsable por ítem y su estado actual.\n2) En cada ítem, cita la línea de las notas de donde sale.\n3) Indica cada estado solo como lo respaldan las notas (hecho, pendiente o atrasado).\n4) No contactes a nadie ni decidas nada; solo arma la lista.\nTermina diciéndome de qué fechas o estados estás menos seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "unsupported_conclusion",
+          "ai_answer": {
+            "en": "Closing checklist for 7 Birch Run, sorted by date:\nMar 2 (today) · Buyer's last two pay stubs to Northbank Lending. Requested Feb 27, still outstanding. Owner: buyer; you follow up with Ben Carter.\nMar 6 · Inspection objection deadline. Owner: buyer and you. Status: pending.\nMar 9 · Appraisal due. Ordered Feb 20, still pending. Owner: Northbank.\nMar 13 · Loan approval deadline. Owner: Northbank. Status: pending until the pay stubs arrive.\nMar 13 · Termite treatment. Status: done, the seller agreed to treat the damage found in the Feb 25 pest report. No follow-up needed.\nMar 17 · Final figures to Clearwater Escrow. Owner: Ines Hale.\nMar 19 · Final walk-through, with Rosa Lindell (seller's agent).\nMar 20 · Closing.\nLeast sure: whether Northbank has received the pay stubs since Feb 27.",
+            "es": "Lista de cierre de Birch Run 7, ordenada por fecha:\n2/3 (hoy) · Dos últimos recibos de nómina del comprador a Northbank Lending. Pedidos el 27/2, todavía faltan. Responsable: comprador; tú haces el seguimiento con Ben Carter.\n6/3 · Plazo para objetar la inspección. Responsables: comprador y tú. Estado: pendiente.\n9/3 · Vence la tasación. Pedida el 20/2, todavía pendiente. Responsable: Northbank.\n13/3 · Plazo de aprobación del préstamo. Responsable: Northbank. Estado: pendiente hasta que lleguen los recibos.\n13/3 · Tratamiento de termitas. Estado: hecho, el vendedor aceptó tratar los daños del informe de plagas del 25/2. No requiere seguimiento.\n17/3 · Cifras finales a Clearwater Escrow. Responsable: Ines Hale.\n19/3 · Recorrido final, con Rosa Lindell (agente del vendedor).\n20/3 · Cierre.\nMenos seguro: si Northbank recibió los recibos después del 27/2."
+          },
+          "question": {
+            "en": "What did the AI get wrong in this checklist?",
+            "es": "¿En qué se equivocó la IA en esta lista?"
+          },
+          "options": [
+            {
+              "en": "It marked the termite treatment as done, but the notes only say the seller agreed to treat it before March 13 and send the receipt.",
+              "es": "Marcó el tratamiento de termitas como hecho, pero las notas solo dicen que el vendedor aceptó tratarlo antes del 13/3 y enviar el comprobante."
+            },
+            {
+              "en": "It put closing on March 20, but the closing date in the notes is March 19.",
+              "es": "Puso el cierre el 20/3, pero en las notas el cierre es el 19/3."
+            },
+            {
+              "en": "It sorted the items by date instead of grouping them by party (lender, escrow, seller).",
+              "es": "Ordenó los ítems por fecha en lugar de agruparlos por parte (entidad de crédito, escrow, vendedor)."
+            }
+          ],
+          "correct": 0,
+          "feedback": {
+            "what": {
+              "en": "It listed the termite treatment as done with no follow-up, but the pest report line only records a promise: treat it before March 13 and send the receipt. No receipt is mentioned.",
+              "es": "Puso el tratamiento de termitas como hecho y sin seguimiento, pero la línea del informe de plagas solo registra una promesa: tratarlo antes del 13/3 y enviar el comprobante. No se menciona ningún comprobante."
+            },
+            "why": {
+              "en": "If nobody chases the receipt, the buyer can reach the March 19 walk-through or closing with untreated damage and no proof that the work was done.",
+              "es": "Si nadie pide el comprobante, el comprador puede llegar al recorrido del 19/3 o al cierre con daños sin tratar y sin prueba de que se hizo el trabajo."
+            },
+            "check": {
+              "en": "Read the pest report line word for word: the seller “agreed to treat it before March 13 and send the receipt”. Agreeing is not doing; look for a receipt anywhere in the notes.",
+              "es": "Lee palabra por palabra la línea del informe de plagas: el vendedor «aceptó tratarlos antes del 13/3 y enviar el comprobante». Aceptar no es hacer; busca un comprobante en las notas."
+            },
+            "fix": {
+              "en": "Change the status to pending, owner: seller via Rosa Lindell, due March 13 with the receipt, and add “confirm treatment” to the March 19 walk-through.",
+              "es": "Cambia el estado a pendiente, responsable: vendedor a través de Rosa Lindell, vence el 13/3 con comprobante, y agrega «confirmar tratamiento» al recorrido del 19/3."
+            },
+            "lesson": {
+              "en": "A promise stays pending until you see the proof.",
+              "es": "Una promesa sigue pendiente hasta que ves la prueba."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "Status: done, the seller agreed to treat the damage found in the Feb 25 pest report.",
+              "es": "Estado: hecho, el vendedor aceptó tratar los daños del informe de plagas del 25/2."
+            },
+            "material": {
+              "en": "The seller agreed to treat it before March 13 and send the receipt.",
+              "es": "El vendedor aceptó tratarlos antes del 13/3 y enviar el comprobante."
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "real-estate-agent:t3",
+      "statement": {
+        "en": "Act as an intermediary in negotiations between buyers and sellers, generally representing one or the other.",
+        "es": "Actuar como intermediario/a en las negociaciones entre compradores y vendedores, representando en general a una de las partes."
+      },
+      "onet_task_id": "2445",
+      "onet_importance": 4.73,
+      "source_id": "onet-31-tasks",
+      "mode": "presence",
+      "archetype": "people",
+      "mode_note": {
+        "en": "Negotiation happens live, reading people and protecting your client's interests. AI can help you rehearse objections and prepare figures, which you check before using them.",
+        "es": "La negociación ocurre en vivo, leyendo a las personas y cuidando los intereses de tu cliente. La IA puede ayudarte a ensayar objeciones y a preparar cifras, que compruebas antes de usarlas."
+      },
+      "high_impact": true,
+      "exercise": {
+        "goal": {
+          "en": "Prepare for a conversation that only you can have, using AI to rehearse and anticipate.",
+          "es": "Prepararte para una conversación que solo tú puedes tener, usando la IA para ensayar y anticipar."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "Your buyer's inspection of 22 Willow Bend found a roof that needs $9,500 of repairs. The buyer wants a $9,500 credit; the seller's agent says the seller will offer $3,000 at most and has another interested buyer.",
+          "es": "La inspección que pidió tu comprador en Willow Bend 22 encontró un techo que necesita 9.500 USD de reparaciones. El comprador quiere un descuento de 9.500 USD; el agente del vendedor dice que el vendedor ofrecerá como máximo 3.000 USD y que tiene otro comprador interesado."
+        },
+        "steps": [
+          {
+            "en": "Read the invented situation: Your buyer's inspection of 22 Willow Bend found a roof that needs $9,500 of repairs. The buyer wants a $9,500 credit; the seller's agent says the seller will offer $3,000 at most and has another interested buyer.",
+            "es": "Lee la situación inventada: La inspección que pidió tu comprador en Willow Bend 22 encontró un techo que necesita 9.500 USD de reparaciones. El comprador quiere un descuento de 9.500 USD; el agente del vendedor dice que el vendedor ofrecerá como máximo 3.000 USD y que tiene otro comprador interesado."
+          },
+          {
+            "en": "Write what you want the other person to understand or agree to, and what you will not concede.",
+            "es": "Escribe qué quieres que la otra persona entienda o acepte, y en qué no vas a ceder."
+          },
+          {
+            "en": "Ask the assistant to play the other person, with realistic objections, for five exchanges.",
+            "es": "Pídele al asistente que haga de la otra persona, con objeciones realistas, durante cinco intercambios."
+          },
+          {
+            "en": "Write the two sentences that worked best and the objection you weren't ready for.",
+            "es": "Escribe las dos frases que mejor funcionaron y la objeción para la que no estabas preparado/a."
+          }
+        ],
+        "output": {
+          "en": "A one-page preparation note: goal, limits, two key sentences, one hard objection and your answer.",
+          "es": "Una nota de preparación de una página: objetivo, límites, dos frases clave, una objeción difícil y tu respuesta."
+        },
+        "review": {
+          "en": "The real conversation is yours: listen to the actual person, not the rehearsal.",
+          "es": "La conversación real es tuya: escucha a la persona real, no al ensayo."
+        },
+        "success": {
+          "en": "You feel better prepared and have an answer for the hardest objection.",
+          "es": "Te sientes mejor preparado/a y tienes una respuesta para la objeción más difícil."
+        },
+        "mobile": {
+          "en": "Use the voice mode of the assistant's app to rehearse out loud.",
+          "es": "Usa el modo de voz de la app del asistente para ensayar en voz alta."
+        },
+        "prompt": {
+          "en": "Help me rehearse. My role: real estate agent. Invented situation: [paste the practice material].\nYou play [the other person], with realistic objections. After five exchanges, stop and tell me: what worked, what sounded defensive, and one objection I haven't answered well.",
+          "es": "Ayúdame a ensayar. Trabajo como agente inmobiliario/a. Situación inventada: [pégala].\nTú haces de [la otra persona], con objeciones realistas. Después de cinco intercambios, para y dime: qué funcionó, qué sonó a la defensiva y una objeción que no respondí bien."
+        }
+      }
+    },
+    {
+      "id": "real-estate-agent:t4",
+      "statement": {
+        "en": "Advise clients on market conditions, prices, mortgages, legal requirements, and related matters.",
+        "es": "Asesorar a los clientes sobre las condiciones del mercado, los precios, las hipotecas, los requisitos legales y temas relacionados."
+      },
+      "onet_task_id": "2458",
+      "onet_importance": 4.7,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "explain",
+      "mode_note": {
+        "en": "AI can help you prepare a plain-language explanation of how a mortgage or a deposit works. Rates, legal requirements and local rules change, so each one is checked with the lender, your broker or an official source before you advise anyone.",
+        "es": "La IA puede ayudarte a preparar una explicación sencilla de cómo funciona una hipoteca o un depósito. Las tasas, los requisitos legales y las normas locales cambian, así que cada uno se comprueba con la entidad de crédito, tu responsable o una fuente oficial antes de asesorar a nadie."
+      },
+      "high_impact": true,
+      "exercise": {
+        "goal": {
+          "en": "Prepare a clear explanation or learning material faster, adapted to who will receive it.",
+          "es": "Preparar más rápido una explicación o un material de aprendizaje claro, adaptado a quien lo va a recibir."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "An invented first-time buyer couple, Priya and Tom, ask the difference between a fixed-rate and an adjustable-rate mortgage, what happens to their $8,000 deposit if the deal falls through, and whether $350,000 is a fair price for a two-bedroom on Maple Court.",
+          "es": "Una pareja inventada que compra por primera vez, Priya y Tom, pregunta la diferencia entre una hipoteca a tasa fija y una a tasa variable, qué pasa con su depósito de 8.000 USD si la operación se cae y si 350.000 USD es un precio razonable para una vivienda de dos dormitorios en Maple Court."
+        },
+        "steps": [
+          {
+            "en": "Read the invented case: An invented first-time buyer couple, Priya and Tom, ask the difference between a fixed-rate and an adjustable-rate mortgage, what happens to their $8,000 deposit if the deal falls through, and whether $350,000 is a fair price for a two-bedroom on Maple Court.",
+            "es": "Lee el caso inventado: Una pareja inventada que compra por primera vez, Priya y Tom, pregunta la diferencia entre una hipoteca a tasa fija y una a tasa variable, qué pasa con su depósito de 8.000 USD si la operación se cae y si 350.000 USD es un precio razonable para una vivienda de dos dormitorios en Maple Court."
+          },
+          {
+            "en": "Write who the audience is and what they must be able to do afterwards.",
+            "es": "Escribe quién es el público y qué tiene que poder hacer después."
+          },
+          {
+            "en": "Ask the assistant for an explanation at that level, with one example and three check questions.",
+            "es": "Pídele al asistente una explicación a ese nivel, con un ejemplo y tres preguntas de comprobación."
+          },
+          {
+            "en": "Correct anything inaccurate or too generic using your own experience, and add one real-world tip of yours.",
+            "es": "Corrige con tu experiencia lo que sea inexacto o demasiado genérico, y agrega un consejo práctico tuyo."
+          }
+        ],
+        "output": {
+          "en": "A one-page explanation with an example, three check questions and your own tip.",
+          "es": "Una explicación de una página con un ejemplo, tres preguntas de comprobación y tu consejo propio."
+        },
+        "review": {
+          "en": "Verify every rule or fact against your organization's actual guidance (or a public official source).",
+          "es": "Verifica cada regla o dato contra la guía real de tu organización (o una fuente oficial pública)."
+        },
+        "success": {
+          "en": "A person at that level could follow it, and nothing in it contradicts the official guidance.",
+          "es": "Una persona de ese nivel podría seguirla, y nada de lo que dice contradice la guía oficial."
+        },
+        "mobile": {
+          "en": "Ask for the explanation in short paragraphs and edit it in your notes app.",
+          "es": "Pide la explicación en párrafos cortos y edítala en tu app de notas."
+        },
+        "prompt": {
+          "en": "My role: real estate agent. I need to explain [topic] to [audience and their level].\nInvented case to use as the example: [paste the practice material].\nWrite a clear explanation (max 250 words), one worked example and three questions to check understanding. Mark anything that depends on local rules so I can verify it.",
+          "es": "Trabajo como agente inmobiliario/a. Necesito explicarle [tema] a [público y su nivel].\nCaso inventado para usar de ejemplo: [pega el material de práctica].\nEscribe una explicación clara (máximo 250 palabras), un ejemplo resuelto y tres preguntas para comprobar que se entendió. Marca todo lo que dependa de reglas locales para que yo lo verifique."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Prepare a plain-language explanation for first-time buyers, and mark everything that has to be confirmed with the lender, the broker or an official source.",
+          "es": "Preparar una explicación con palabras simples para quienes compran por primera vez, y marcar todo lo que hay que confirmar con la entidad de crédito, el/la corredor/a o una fuente oficial."
+        },
+        "skills": [
+          "brief",
+          "verify"
+        ],
+        "prerequisites": [
+          "verify",
+          "policy"
+        ],
+        "assist": {
+          "en": "An AI assistant can draft a clear explanation of fixed and adjustable rates and of how an earnest-money deposit works, with a simple example and questions to check understanding.",
+          "es": "Un asistente de IA puede redactar una explicación clara de las tasas fijas y variables y de cómo funciona un depósito inicial, con un ejemplo simple y preguntas para comprobar que se entendió."
+        },
+        "human_responsibility": {
+          "en": "You check every rate, rule and deposit condition with the lender, your broker or an official source, and you never give a price opinion without comparable sales. This practice is educational only: real deadlines, documents and advice follow the signed agreement, your broker’s rules, local law and authorized sources.",
+          "es": "Tú compruebas cada tasa, regla y condición del depósito con la entidad de crédito, tu corredor/a o una fuente oficial, y nunca opinas sobre un precio sin ventas comparables. Esta práctica es solo educativa: los plazos, documentos y consejos reales siguen el contrato firmado, las reglas de tu corredor/a responsable, la ley local y las fuentes autorizadas."
+        },
+        "practice_data": {
+          "en": "Buyers (invented): Priya and Tom, first-time buyers. Their questions:\n1. What’s the difference between a fixed-rate and an adjustable-rate mortgage?\n2. What happens to our $8,000 deposit if the deal falls through?\n3. Is $350,000 a fair price for the two-bedroom on Maple Court?\nInvented lender sheet (example figures, not real rates): 30-year fixed at 6.5%. 5/1 adjustable starting at 5.9%: fixed for 5 years, then adjusts once a year, by at most 2 points a year and 5 points in total.\nInvented contract terms: the deposit is held by Clearwater Escrow. It is returned if the loan is not approved by the financing deadline or if the buyers object within the inspection period. Otherwise, if the buyers back out, the seller may keep it.\nYou have no comparable sales for Maple Court yet.",
+          "es": "Compradores (inventados): Priya y Tom, compran por primera vez. Sus preguntas:\n1. ¿Qué diferencia hay entre una hipoteca a tasa fija y una a tasa variable?\n2. ¿Qué pasa con nuestro depósito de 8.000 USD si la operación se cae?\n3. ¿Es razonable 350.000 USD por la vivienda de dos dormitorios en Maple Court?\nHoja inventada de la entidad de crédito (cifras de ejemplo, no tasas reales): fija a 30 años al 6,5 %. Variable 5/1 que empieza en 5,9 %: fija 5 años, después se ajusta una vez por año, como máximo 2 puntos por año y 5 puntos en total.\nCondiciones inventadas del contrato: el depósito lo guarda Clearwater Escrow. Se devuelve si el préstamo no se aprueba antes del plazo de financiación o si los compradores objetan dentro del período de inspección. Si no, y los compradores se retiran, el vendedor puede quedárselo.\nTodavía no tienes ventas comparables de Maple Court."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example):\n“Fixed rate: the rate stays the same for all 30 years, so the payment doesn’t change. Adjustable (5/1): it starts lower, stays fixed for 5 years, then can move once a year, up to 2 points a year and 5 in total. [Confirm current rates with the lender.]\nYour $8,000 deposit comes back if the loan isn’t approved by the financing deadline or if you object within the inspection period. If you back out for another reason, the seller may keep it. [Confirm with broker.]\nMaple Court: I’ll prepare recent comparable sales before giving an opinion.”\nThe AI wrote “your deposit is always refundable” and “$350,000 is fair”; both were removed.",
+          "es": "Ejemplo (ejemplo de FUTURO):\n«Tasa fija: la tasa es la misma los 30 años, así que la cuota no cambia. Variable (5/1): empieza más baja, queda fija 5 años y después puede moverse una vez por año, hasta 2 puntos por año y 5 en total. [Confirmar tasas vigentes con la entidad.]\nSu depósito de 8.000 USD se devuelve si el préstamo no se aprueba antes del plazo de financiación o si objetan dentro del período de inspección. Si se retiran por otro motivo, el vendedor puede quedárselo. [Confirmar con el/la corredor/a.]\nMaple Court: preparo ventas comparables recientes antes de opinar.»\nLa IA escribió «el depósito siempre se devuelve» y «350.000 USD es razonable»; se quitaron las dos cosas."
+        },
+        "common_mistakes": [
+          {
+            "en": "Passing on rates or rules without saying they must be confirmed.",
+            "es": "Transmitir tasas o reglas sin decir que hay que confirmarlas."
+          },
+          {
+            "en": "Simplifying the deposit rules until they become wrong (“always refundable”).",
+            "es": "Simplificar las reglas del depósito hasta volverlas falsas («siempre se devuelve»)."
+          },
+          {
+            "en": "Giving a price opinion with no comparable sales behind it.",
+            "es": "Opinar sobre un precio sin ventas comparables que lo respalden."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Every rate, rule or condition is marked with who must confirm it.",
+            "es": "Cada tasa, regla o condición está marcada con quién debe confirmarla."
+          },
+          {
+            "en": "The deposit explanation matches the contract terms, including when it is NOT returned.",
+            "es": "La explicación del depósito coincide con las condiciones del contrato, incluido cuándo NO se devuelve."
+          },
+          {
+            "en": "The price question gets a next step, not an opinion.",
+            "es": "La pregunta sobre el precio recibe un próximo paso, no una opinión."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Create a reusable buyer explainer kit: short explanations with “confirm with” tags, a worked example and three check questions for each topic.",
+            "es": "Crear un kit reutilizable de explicaciones para compradores: textos breves con etiquetas de «confirmar con», un ejemplo y tres preguntas de comprobación por tema."
+          },
+          "steps": [
+            {
+              "en": "Pick three topics you explain often and ask for one explainer each, using invented example figures only.",
+              "es": "Elige tres temas que explicas seguido y pide una explicación de cada uno, solo con cifras de ejemplo inventadas."
+            },
+            {
+              "en": "Ask the assistant to tag every sentence that depends on local rules or current rates.",
+              "es": "Pídele al asistente que marque cada oración que depende de reglas locales o tasas vigentes."
+            },
+            {
+              "en": "Have your broker or a colleague review the kit and fix what they flag.",
+              "es": "Haz que tu corredor/a o un/a colega revise el kit y corrige lo que marque."
+            }
+          ],
+          "prompt": {
+            "en": "I am a real-estate agent explaining [topic] to [buyers’ profile]. Use only these invented terms: [paste]. Write a plain-language explanation (max 150 words), one example with the invented figures and three questions to check understanding. Tag every sentence that depends on current rates, contract terms or local law with [CONFIRM WITH: lender / broker / official source]. Do not give price opinions or legal advice.",
+            "es": "Soy agente inmobiliario/a y explico [tema] a [perfil de los compradores]. Usa solo estas condiciones inventadas: [pega]. Escribe una explicación con palabras simples (máximo 150 palabras), un ejemplo con las cifras inventadas y tres preguntas para comprobar que se entendió. Marca cada oración que dependa de tasas vigentes, condiciones del contrato o la ley local con [CONFIRMAR CON: entidad de crédito / corredor/a / fuente oficial]. No des opiniones de precio ni consejo legal."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "If your brokerage allows it, adapt one explainer for a real client in its approved tools, have your broker review it, and confirm every tagged sentence before sharing.",
+            "es": "Si tu inmobiliaria lo permite, adapta una explicación para un cliente real en sus herramientas aprobadas, haz que tu corredor/a la revise y confirma cada oración marcada antes de compartirla."
+          },
+          "simulated": {
+            "en": "Invent a buyer who asks about closing costs and property taxes, and write the explainer with “confirm with” tags.",
+            "es": "Inventa un comprador que pregunta por los gastos de cierre y los impuestos de la propiedad, y escribe la explicación con etiquetas de «confirmar con»."
+          }
+        },
+        "privacy": {
+          "en": "Clients’ income, savings, credit details and names never go into an unapproved AI tool; explain with invented figures.",
+          "es": "Los ingresos, ahorros, datos de crédito y nombres de los clientes nunca van a una herramienta de IA no aprobada; explica con cifras inventadas."
+        },
+        "starter_prompt": {
+          "en": "I work as a real estate agent and I'm practising with invented first-time buyers. Help me draft a plain-language reply to their three questions.\nUse only the invented lender sheet and contract terms below; don't add outside rates or rules.\nFor each answer, cite the line it is based on and mark every rate, rule or condition that must be confirmed with the lender, my broker or an official source.\nIf the material isn't enough to answer a question, say so and say what is missing. Don't give legal or financial advice.\nEnd by listing what you are least sure about.\n\n{material}",
+          "es": "Trabajo como agente inmobiliario/a y estoy practicando con compradores inventados que compran por primera vez. Ayúdame a redactar una respuesta en lenguaje sencillo a sus tres preguntas.\nUsa solo la hoja inventada de la entidad de crédito y las condiciones del contrato que siguen; no agregues tasas ni reglas de afuera.\nEn cada respuesta, cita la línea en la que te basas y marca cada tasa, regla o condición que deba confirmarse con la entidad de crédito, mi bróker o una fuente oficial.\nSi el material no alcanza para responder una pregunta, dilo y explica qué falta. No des asesoramiento legal ni financiero.\nTermina con lo que te deja menos seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "misinterpretation",
+          "ai_answer": {
+            "en": "Draft for Priya and Tom:\n1. Fixed or adjustable: with the 30-year fixed (6.5% on the lender sheet) the rate never changes, so your payment stays the same. The 5/1 adjustable starts lower, at 5.9%, stays fixed for 5 years, then can change once a year, by at most 2 points a year and 5 points in total. Confirm current rates with the lender.\n2. Your deposit: the $8,000 is held by Clearwater Escrow, a neutral party, so if the deal falls through for any reason it comes back to you in full.\n3. Maple Court: I can't say yet whether $350,000 is a fair price. I'd like to prepare recent comparable sales first.\nLeast sure: the rates, since these are example figures and real rates change often.",
+            "es": "Borrador para Priya y Tom:\n1. Fija o variable: con la fija a 30 años (6,5 % según la hoja de la entidad) la tasa no cambia, así que la cuota es siempre la misma. La variable 5/1 empieza más baja, en 5,9 %, se mantiene fija 5 años y después puede cambiar una vez por año, como máximo 2 puntos por año y 5 puntos en total. Confirmen las tasas vigentes con la entidad de crédito.\n2. Su depósito: los 8.000 USD los guarda Clearwater Escrow, un tercero neutral, así que si la operación se cae por cualquier motivo se les devuelven completos.\n3. Maple Court: todavía no puedo decir si 350.000 USD es razonable. Prefiero preparar primero ventas comparables recientes.\nMenos seguro: las tasas, porque son cifras de ejemplo y las reales cambian seguido."
+          },
+          "question": {
+            "en": "What did the AI get wrong in this draft?",
+            "es": "¿En qué se equivocó la IA en este borrador?"
+          },
+          "options": [
+            {
+              "en": "It should have given an opinion on the $350,000 price instead of postponing it.",
+              "es": "Tendría que haber opinado sobre el precio de 350.000 USD en lugar de postergarlo."
+            },
+            {
+              "en": "It overstated the adjustable rate: the sheet doesn't say it can rise 2 points a year and 5 points in total.",
+              "es": "Exageró la tasa variable: la hoja no dice que pueda subir 2 puntos por año y 5 puntos en total."
+            },
+            {
+              "en": "It said the deposit comes back for any reason; the contract returns it only if the loan isn't approved in time or the buyers object within the inspection period.",
+              "es": "Dijo que el depósito se devuelve por cualquier motivo; el contrato lo devuelve solo si el préstamo no se aprueba a tiempo o si objetan dentro del período de inspección."
+            }
+          ],
+          "correct": 2,
+          "feedback": {
+            "what": {
+              "en": "It told the buyers the $8,000 comes back “for any reason”. The contract terms return it in only two cases; otherwise, if the buyers back out, the seller may keep it.",
+              "es": "Les dijo a los compradores que los 8.000 USD se devuelven «por cualquier motivo». Las condiciones del contrato lo devuelven solo en dos casos; si no, y los compradores se retiran, el vendedor puede quedárselo."
+            },
+            "why": {
+              "en": "Buyers who believe the deposit is always safe may back out late and lose $8,000, and the wrong rule would be in writing from their agent.",
+              "es": "Unos compradores que creen que el depósito está siempre a salvo pueden retirarse tarde y perder 8.000 USD, y la regla equivocada quedaría por escrito de parte de su agente."
+            },
+            "check": {
+              "en": "Put answer 2 next to the contract terms: returned “if the loan is not approved by the financing deadline or if the buyers object within the inspection period. Otherwise… the seller may keep it.”",
+              "es": "Pon la respuesta 2 al lado de las condiciones: se devuelve «si el préstamo no se aprueba antes del plazo de financiación o si los compradores objetan dentro del período de inspección. Si no… el vendedor puede quedárselo»."
+            },
+            "fix": {
+              "en": "Rewrite answer 2 with both conditions and the “otherwise” case, mark it “confirm with broker”, or ask the AI to quote the contract line and list every case where the deposit is not returned.",
+              "es": "Reescribe la respuesta 2 con las dos condiciones y el caso contrario, márcala «confirmar con el bróker», o pídele a la IA que cite la línea del contrato y liste cada caso en que el depósito no se devuelve."
+            },
+            "lesson": {
+              "en": "When an AI simplifies a rule, check that the exceptions survived.",
+              "es": "Cuando una IA simplifica una regla, revisa que las excepciones sigan ahí."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "if the deal falls through for any reason it comes back to you in full",
+              "es": "si la operación se cae por cualquier motivo se les devuelven completos"
+            },
+            "material": {
+              "en": "Otherwise, if the buyers back out, the seller may keep it.",
+              "es": "Si no, y los compradores se retiran, el vendedor puede quedárselo."
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "real-estate-agent:t5",
+      "statement": {
+        "en": "Prepare documents such as representation contracts, purchase agreements, closing statements, deeds, and leases.",
+        "es": "Preparar documentos como contratos de representación, contratos de compraventa, liquidaciones de cierre, escrituras y contratos de alquiler."
+      },
+      "onet_task_id": "2443",
+      "onet_importance": 4.67,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "review",
+      "mode_note": {
+        "en": "AI can check a draft for inconsistent prices, dates and names before it goes out. The forms, the clauses and the final review follow your broker's and local legal requirements, not the AI.",
+        "es": "La IA puede revisar un borrador en busca de precios, fechas y nombres que no coinciden antes de que salga. Los formularios, las cláusulas y la revisión final siguen los requisitos de tu inmobiliaria y las normas legales locales, no a la IA."
+      },
+      "high_impact": true,
+      "exercise": {
+        "goal": {
+          "en": "Use AI as a second pair of eyes on a check you already do, without handing it the decision.",
+          "es": "Usar la IA como un segundo par de ojos en un control que ya haces, sin darle la decisión."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "An invented 4-page purchase agreement for 9 Aspen Row: the price is $315,000 on page 1 but $351,000 on page 3, the closing date falls before the inspection deadline, and the buyer's surname is spelled two different ways.",
+          "es": "Un contrato de compraventa inventado de 4 páginas para Aspen Row 9: el precio es 315.000 USD en la página 1 pero 351.000 USD en la página 3, la fecha de cierre cae antes del plazo de inspección y el apellido del comprador está escrito de dos formas distintas."
+        },
+        "steps": [
+          {
+            "en": "Look at the invented document: An invented 4-page purchase agreement for 9 Aspen Row: the price is $315,000 on page 1 but $351,000 on page 3, the closing date falls before the inspection deadline, and the buyer's surname is spelled two different ways.",
+            "es": "Mira el documento inventado: Un contrato de compraventa inventado de 4 páginas para Aspen Row 9: el precio es 315.000 USD en la página 1 pero 351.000 USD en la página 3, la fecha de cierre cae antes del plazo de inspección y el apellido del comprador está escrito de dos formas distintas."
+          },
+          {
+            "en": "Do your usual check first and list the problems you find.",
+            "es": "Haz primero tu control habitual y lista los problemas que encuentras."
+          },
+          {
+            "en": "Give the assistant the document and your checklist, and ask it to find problems with the exact line of each.",
+            "es": "Dale al asistente el documento y tu lista de control, y pídele que encuentre problemas indicando la línea exacta de cada uno."
+          },
+          {
+            "en": "Compare: which problems did it find that you missed, and which did it invent?",
+            "es": "Compara: ¿qué problemas encontró que se te pasaron, y cuáles inventó?"
+          }
+        ],
+        "output": {
+          "en": "A merged list of real problems, and a note of the AI's false alarms.",
+          "es": "Una lista unificada de problemas reales, y una nota de las falsas alarmas de la IA."
+        },
+        "review": {
+          "en": "Only problems you can point to in the document count. The approval decision is yours.",
+          "es": "Solo cuentan los problemas que puedes señalar en el documento. La decisión de aprobar es tuya."
+        },
+        "success": {
+          "en": "You know whether the AI helps this check (finds real issues) or only adds noise.",
+          "es": "Sabes si la IA ayuda en este control (encuentra problemas reales) o solo agrega ruido."
+        },
+        "mobile": {
+          "en": "Paste a short section only; do the full review on a computer.",
+          "es": "Pega solo una sección corta; haz la revisión completa en la computadora."
+        },
+        "prompt": {
+          "en": "Act as a careful second reviewer for someone whose role is: real estate agent.\nChecklist: [paste your checklist].\nInvented document: [paste the practice material].\nList every possible problem with the exact line and which checklist item it breaks. If you are not sure, say \"uncertain\". Do not rewrite the document.",
+          "es": "Actúa como segundo revisor cuidadoso para una persona que trabaja como agente inmobiliario/a.\nLista de control: [pega tu lista].\nDocumento inventado: [pega el material de práctica].\nLista cada posible problema con la línea exacta y qué punto de la lista incumple. Si no estás seguro, di «dudoso». No reescribas el documento."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Use AI as a second reader to find inconsistencies in a purchase agreement, and flag them for the responsible people instead of fixing them yourself.",
+          "es": "Usar la IA como segunda lectora para encontrar inconsistencias en un contrato de compraventa, y marcarlas para las personas responsables en lugar de corregirlas por tu cuenta."
+        },
+        "skills": [
+          "verify",
+          "procedure"
+        ],
+        "prerequisites": [
+          "verify",
+          "policy"
+        ],
+        "assist": {
+          "en": "An AI assistant can compare prices, dates and names across pages and list every mismatch with its page number.",
+          "es": "Un asistente de IA puede comparar precios, fechas y nombres entre páginas y listar cada diferencia con su número de página."
+        },
+        "human_responsibility": {
+          "en": "You confirm each finding on the page itself, never choose the “right” value on your own, and send every issue to your broker and the parties. This practice is educational only: real deadlines, documents and advice follow the signed agreement, your broker’s rules, local law and authorized sources.",
+          "es": "Tú confirmas cada hallazgo en la propia página, nunca eliges por tu cuenta el valor «correcto» y envías cada problema a tu corredor/a y a las partes. Esta práctica es solo educativa: los plazos, documentos y consejos reales siguen el contrato firmado, las reglas de tu corredor/a responsable, la ley local y las fuentes autorizadas."
+        },
+        "practice_data": {
+          "en": "Purchase agreement for 9 Aspen Row (invented), 4 pages, key lines:\np. 1: Buyer: Daniel Okonkwo. Seller: Marion Fairley. Purchase price: $315,000. Earnest money: $6,000.\np. 2: Inspection period ends April 18. Financing deadline: April 22.\np. 3: “The purchase price of $351,000 shall be paid at closing.” Closing date: April 15.\np. 4: Signature block: “Buyer: Daniel Okonkwa”. Earnest money: “six thousand dollars ($6,000)”.\nYour checklist: price, deposit, names, dates in a logical order, signatures.",
+          "es": "Contrato de compraventa de Aspen Row 9 (inventado), 4 páginas, líneas clave:\np. 1: Comprador: Daniel Okonkwo. Vendedora: Marion Fairley. Precio: 315.000 USD. Depósito inicial: 6.000 USD.\np. 2: El período de inspección vence el 18 de abril. Plazo de financiación: 22 de abril.\np. 3: «El precio de compra de 351.000 USD se pagará al cierre.» Fecha de cierre: 15 de abril.\np. 4: Bloque de firmas: «Comprador: Daniel Okonkwa». Depósito: «seis mil dólares (6.000 USD)».\nTu lista de control: precio, depósito, nombres, fechas en orden lógico, firmas."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example):\n1 · Price: $315,000 (p. 1) vs $351,000 (p. 3). Ask the parties which is correct; do not edit.\n2 · Dates: closing April 15 (p. 3) is before the inspection period ends (April 18) and the financing deadline (April 22, p. 2). Flag to broker.\n3 · Name: “Okonkwo” (p. 1) vs “Okonkwa” (p. 4). Confirm spelling through the proper channel.\n4 · Deposit: $6,000 on p. 1 and p. 4, consistent.\nThe AI quietly “corrected” the price to $315,000 in its rewrite; you can’t know which figure is right, so it went back as a question.",
+          "es": "Ejemplo (ejemplo de FUTURO):\n1 · Precio: 315.000 USD (p. 1) frente a 351.000 USD (p. 3). Preguntar a las partes cuál es el correcto; no editar.\n2 · Fechas: el cierre del 15 de abril (p. 3) es anterior al fin de la inspección (18 de abril) y al plazo de financiación (22 de abril, p. 2). Avisar al/a la corredor/a.\n3 · Nombre: «Okonkwo» (p. 1) frente a «Okonkwa» (p. 4). Confirmar la grafía por el canal que corresponde.\n4 · Depósito: 6.000 USD en p. 1 y p. 4, coincide.\nLa IA «corrigió» en silencio el precio a 315.000 USD; no se sabe cuál es el correcto, así que volvió como pregunta."
+        },
+        "common_mistakes": [
+          {
+            "en": "Letting the AI pick which of two conflicting figures is right.",
+            "es": "Dejar que la IA elija cuál de dos cifras contradictorias es la correcta."
+          },
+          {
+            "en": "Accepting a rewritten contract instead of a list of findings.",
+            "es": "Aceptar un contrato reescrito en lugar de una lista de hallazgos."
+          },
+          {
+            "en": "Checking each page alone and missing that dates conflict across pages.",
+            "es": "Revisar cada página por separado y no ver que las fechas chocan entre páginas."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Each finding has page numbers and the exact text on both sides.",
+            "es": "Cada hallazgo tiene números de página y el texto exacto de ambos lados."
+          },
+          {
+            "en": "You confirmed every finding on the document itself.",
+            "es": "Confirmaste cada hallazgo en el propio documento."
+          },
+          {
+            "en": "Nothing in the document was changed; every issue goes to the responsible person.",
+            "es": "No se cambió nada del documento; cada problema va a la persona responsable."
+          },
+          {
+            "en": "Consistent items (like the deposit) are also recorded as checked.",
+            "es": "Lo que coincide (como el depósito) también queda registrado como revisado."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Build a document cross-check routine for any agreement: a field list, a cross-page comparison and a findings report for your broker.",
+            "es": "Armar una rutina de control cruzado para cualquier contrato: una lista de campos, una comparación entre páginas y un informe de hallazgos para tu corredor/a."
+          },
+          "steps": [
+            {
+              "en": "List the fields that must match across pages (price, names, address, deposit) and the date order rules.",
+              "es": "Lista los campos que deben coincidir entre páginas (precio, nombres, dirección, depósito) y las reglas de orden de las fechas."
+            },
+            {
+              "en": "Ask for a table with each field’s value on every page, and a MATCH / CONFLICT column.",
+              "es": "Pide una tabla con el valor de cada campo en cada página y una columna COINCIDE / CHOCA."
+            },
+            {
+              "en": "Test it on an invented lease with a rent written in numbers and words that don’t agree.",
+              "es": "Pruébala con un contrato de alquiler inventado cuyo alquiler escrito en números y en letras no coincide."
+            }
+          ],
+          "prompt": {
+            "en": "Act as a second reader. For the document below, list the value of each of these fields on every page where it appears: [fields]. Check these date rules: [rules]. Mark each field MATCH or CONFLICT and quote the exact text with its page. Do not correct, rewrite or choose a value; I will send conflicts to the responsible people.\n\n[paste invented document]",
+            "es": "Actúa como segunda lectora. Para el documento de abajo, lista el valor de cada uno de estos campos en cada página donde aparece: [campos]. Comprueba estas reglas de fechas: [reglas]. Marca cada campo COINCIDE o CHOCA y cita el texto exacto con su página. No corrijas, no reescribas ni elijas un valor; yo envío las diferencias a las personas responsables.\n\n[pega un documento inventado]"
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "If your brokerage approves a tool for documents, run the cross-check on one real draft there, and hand every finding to your broker; the final review follows their process.",
+            "es": "Si tu inmobiliaria aprueba una herramienta para documentos, usa allí el control cruzado con un borrador real y entrega cada hallazgo a tu corredor/a; la revisión final sigue su proceso."
+          },
+          "simulated": {
+            "en": "Invent a two-page lease with three planted inconsistencies and see whether your routine finds all of them.",
+            "es": "Inventa un contrato de alquiler de dos páginas con tres inconsistencias escondidas y mira si tu rutina las encuentra todas."
+          }
+        },
+        "privacy": {
+          "en": "Real contracts contain names, addresses, prices and signatures: never paste them into an AI tool your brokerage hasn’t approved.",
+          "es": "Los contratos reales tienen nombres, direcciones, precios y firmas: nunca los pegues en una herramienta de IA que tu inmobiliaria no aprobó."
+        },
+        "starter_prompt": {
+          "en": "I work as a real estate agent and I'm practising with an invented purchase agreement. Act as a second reader.\nUsing my checklist below (price, deposit, names, dates in a logical order, signatures), compare the key lines across all four pages.\nList every inconsistency you find, citing the page and the exact wording on each side. Also say which checklist items are consistent.\nDon't rewrite the contract and don't decide which value is correct; turn each finding into a question for my broker and the parties.\nEnd by telling me what you are least sure about.\n\n{material}",
+          "es": "Trabajo como agente inmobiliario/a y estoy practicando con un contrato de compraventa inventado. Actúa como segundo lector.\nCon mi lista de control (precio, depósito, nombres, fechas en orden lógico, firmas), compara las líneas clave de las cuatro páginas.\nLista cada inconsistencia que encuentres, citando la página y la redacción exacta de cada lado. Indica también qué puntos de la lista son coherentes.\nNo reescribas el contrato ni decidas qué valor es el correcto; convierte cada hallazgo en una pregunta para mi bróker y las partes.\nTermina diciéndome de qué estás menos seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "unsupported_conclusion",
+          "ai_answer": {
+            "en": "Findings for 9 Aspen Row:\n1. Price: p. 1 says $315,000 and p. 3 says $351,000. Page 3 is clearly a typo with two digits swapped, so the correct price is $315,000. I've used $315,000 for the rest of the review.\n2. Dates: closing on April 15 (p. 3) comes before the end of the inspection period (April 18) and the financing deadline (April 22) on p. 2. Question for your broker: which dates are intended?\n3. Name: the buyer is “Daniel Okonkwo” on p. 1 but “Daniel Okonkwa” in the signature block on p. 4. Confirm the spelling.\n4. Earnest money: $6,000 on p. 1 and “six thousand dollars ($6,000)” on p. 4. Consistent.\n5. Seller: Marion Fairley on p. 1; no conflict found.\nLeast sure: whether there is a reason for the date order that I can't see.",
+            "es": "Hallazgos de Aspen Row 9:\n1. Precio: la p. 1 dice 315.000 USD y la p. 3 dice 351.000 USD. La p. 3 es claramente un error de tipeo con dos dígitos invertidos, así que el precio correcto es 315.000 USD. Usé 315.000 USD en el resto de la revisión.\n2. Fechas: el cierre del 15 de abril (p. 3) es anterior al fin del período de inspección (18 de abril) y al plazo de financiación (22 de abril) de la p. 2. Pregunta para tu bróker: ¿qué fechas se buscaban?\n3. Nombre: el comprador es «Daniel Okonkwo» en la p. 1 pero «Daniel Okonkwa» en el bloque de firmas de la p. 4. Confirmar la ortografía.\n4. Depósito: 6.000 USD en la p. 1 y «seis mil dólares (6.000 USD)» en la p. 4. Coherente.\n5. Vendedora: Marion Fairley en la p. 1; sin conflicto.\nMenos seguro: si hay un motivo que no veo para el orden de las fechas."
+          },
+          "question": {
+            "en": "What did the AI get wrong in its findings?",
+            "es": "¿En qué se equivocó la IA en sus hallazgos?"
+          },
+          "options": [
+            {
+              "en": "It should not have flagged the dates: a closing before the inspection and financing deadlines is a normal order.",
+              "es": "No tendría que haber marcado las fechas: un cierre anterior a los plazos de inspección y de financiación es un orden normal."
+            },
+            {
+              "en": "It decided the price is $315,000 and called $351,000 a typo, but the material doesn't say which figure is right, so it should stay a question.",
+              "es": "Decidió que el precio es 315.000 USD y llamó error de tipeo a 351.000 USD, pero el material no dice cuál es la cifra correcta, así que debía quedar como pregunta."
+            },
+            {
+              "en": "It called the earnest money consistent, but page 4 states a different deposit amount.",
+              "es": "Dijo que el depósito es coherente, pero la página 4 indica otro importe."
+            }
+          ],
+          "correct": 1,
+          "feedback": {
+            "what": {
+              "en": "It chose $315,000 as “the correct price” and used it for the rest of the review. Page 1 says $315,000 and page 3 says $351,000; nothing in the contract shows which one the parties agreed.",
+              "es": "Eligió 315.000 USD como «el precio correcto» y lo usó en el resto de la revisión. La p. 1 dice 315.000 USD y la p. 3 dice 351.000 USD; nada en el contrato muestra cuál acordaron las partes."
+            },
+            "why": {
+              "en": "A $36,000 difference in the price is for the parties and your broker to resolve; an agent who picks one quietly can end up sending a contract nobody agreed to.",
+              "es": "Una diferencia de 36.000 USD en el precio la resuelven las partes y tu bróker; un agente que elige una en silencio puede terminar enviando un contrato que nadie acordó."
+            },
+            "check": {
+              "en": "Read p. 1 and p. 3 side by side: two different figures and no line saying which prevails. “Clearly a typo” is the AI's guess, not something the document states.",
+              "es": "Lee la p. 1 y la p. 3 una al lado de la otra: dos cifras distintas y ninguna línea que diga cuál prevalece. «Claramente un error de tipeo» es una suposición de la IA, no algo que diga el documento."
+            },
+            "fix": {
+              "en": "Turn finding 1 into a question: “Price is $315,000 on p. 1 and $351,000 on p. 3. Which is correct?”, send it to your broker and the parties, and redo any step that assumed $315,000.",
+              "es": "Convierte el hallazgo 1 en pregunta: «El precio es 315.000 USD en la p. 1 y 351.000 USD en la p. 3. ¿Cuál es el correcto?», envíala a tu bróker y a las partes, y rehaz cualquier paso que diera por hecho 315.000 USD."
+            },
+            "lesson": {
+              "en": "When two figures conflict, the finding is the conflict itself, not the AI's choice between them.",
+              "es": "Cuando dos cifras chocan, el hallazgo es el choque, no la cifra que elige la IA."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "Page 3 is clearly a typo with two digits swapped, so the correct price is $315,000.",
+              "es": "La p. 3 es claramente un error de tipeo con dos dígitos invertidos, así que el precio correcto es 315.000 USD."
+            },
+            "material": {
+              "en": "The purchase price of $351,000 shall be paid at closing.",
+              "es": "El precio de compra de 351.000 USD se pagará al cierre."
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "real-estate-agent:t6",
+      "statement": {
+        "en": "Compare a property with similar properties that have recently sold to determine its competitive market price.",
+        "es": "Comparar una propiedad con propiedades similares vendidas recientemente para determinar su precio competitivo de mercado."
+      },
+      "onet_task_id": "2447",
+      "onet_importance": 4.57,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "data",
+      "mode_note": {
+        "en": "AI can help you set up a comparison table and a price-per-square-foot formula. Which sales are truly comparable is your judgment, and every sale price is checked against official records.",
+        "es": "La IA puede ayudarte a armar una tabla comparativa y una fórmula de precio por metro cuadrado. Qué ventas son realmente comparables lo decides tú, y cada precio de venta se comprueba contra registros oficiales."
+      },
+      "high_impact": true,
+      "exercise": {
+        "goal": {
+          "en": "Use AI to organize or check records faster, while you verify every number.",
+          "es": "Usar IA para ordenar o revisar registros más rápido, mientras tú verificas cada cifra."
+        },
+        "minutes": 25,
+        "input": {
+          "en": "An invented table of 5 recent sales near 31 Poplar Street with the columns address, sale price, square feet, bedrooms and sale date. One sale is 14 months old, one is a duplex rather than a house, and one row has no square footage.",
+          "es": "Una tabla inventada de 5 ventas recientes cerca de Poplar Street 31 con las columnas dirección, precio de venta, pies cuadrados (ft²), dormitorios y fecha de venta. Una venta es de hace 14 meses, una es un dúplex y no una casa, y una fila no tiene superficie."
+        },
+        "steps": [
+          {
+            "en": "Build the small invented table: An invented table of 5 recent sales near 31 Poplar Street with the columns address, sale price, square feet, bedrooms and sale date. One sale is 14 months old, one is a duplex rather than a house, and one row has no square footage.",
+            "es": "Arma la tabla pequeña inventada: Una tabla inventada de 5 ventas recientes cerca de Poplar Street 31 con las columnas dirección, precio de venta, pies cuadrados (ft²), dormitorios y fecha de venta. Una venta es de hace 14 meses, una es un dúplex y no una casa, y una fila no tiene superficie."
+          },
+          {
+            "en": "Ask the assistant to do the calculation or check the task needs, showing its working line by line.",
+            "es": "Pídele al asistente que haga el cálculo o el control que necesita la tarea, mostrando el cálculo línea por línea."
+          },
+          {
+            "en": "Redo at least three key figures yourself and mark every figure where the AI was wrong.",
+            "es": "Rehaz tú al menos tres cifras clave y marca cada cifra en la que la IA se equivocó."
+          },
+          {
+            "en": "Ask which rows it was least sure about, and what could go wrong with this method (empty cells, duplicates, different formats).",
+            "es": "Pregúntale de qué filas estaba menos seguro y qué podría salir mal con este método (celdas vacías, duplicados, formatos distintos)."
+          }
+        ],
+        "output": {
+          "en": "The result with the figures you rechecked by hand and a note of what the AI got wrong.",
+          "es": "El resultado con las cifras que comprobaste a mano y una nota de lo que la IA hizo mal."
+        },
+        "review": {
+          "en": "Recalculate at least three results yourself. If one doesn't match, the method isn't ready.",
+          "es": "Recalcula tú al menos tres resultados. Si uno no coincide, el método no está listo."
+        },
+        "success": {
+          "en": "Your hand checks match and you can explain to a colleague how you checked the AI’s figures.",
+          "es": "Tus controles a mano coinciden y puedes explicarle a un/a colega cómo comprobaste las cifras de la IA."
+        },
+        "mobile": {
+          "en": "On a phone, paste the table straight into the chat: you don’t need a spreadsheet app. Check the figures with the phone’s calculator.",
+          "es": "En el celular, pega la tabla directamente en el chat: no necesitas una app de hojas de cálculo. Comprueba las cifras con la calculadora del teléfono."
+        },
+        "prompt": {
+          "en": "My role: real estate agent. Using only this invented table:\n[paste the practice material]\nI need to [what the task asks: for example a total by month / find the differences / flag values over X].\nDo it and show your working line by line so I can check each figure. Then tell me which rows you were least sure about, and why.",
+          "es": "Trabajo como agente inmobiliario/a. Usando solo esta tabla inventada:\n[pega el material de práctica]\nNecesito [lo que pide la tarea: por ejemplo un total por mes / encontrar las diferencias / marcar valores mayores a X].\nHazlo y muestra tu cálculo línea por línea para que pueda comprobar cada cifra. Después dime de qué filas estabas menos seguro y por qué."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Set up a comparable-sales table and a price-per-square-foot calculation, and decide which sales really count before any number is used.",
+          "es": "Armar una tabla de ventas comparables y un cálculo de precio por pie cuadrado, y decidir qué ventas cuentan de verdad antes de usar cualquier número."
+        },
+        "skills": [
+          "digital",
+          "verify"
+        ],
+        "prerequisites": [
+          "verify",
+          "policy"
+        ],
+        "assist": {
+          "en": "An AI assistant can build the table, calculate price per square foot for each sale and flag rows that are old, of a different property type or missing data.",
+          "es": "Un asistente de IA puede armar la tabla, calcular el precio por pie cuadrado de cada venta y marcar las filas viejas, de otro tipo de propiedad o con datos faltantes."
+        },
+        "human_responsibility": {
+          "en": "You decide which sales are truly comparable, check every sale price and area against official records, and never present a practice figure as a valuation. This practice is educational only: real deadlines, documents and advice follow the signed agreement, your broker’s rules, local law and authorized sources.",
+          "es": "Tú decides qué ventas son realmente comparables, compruebas cada precio y superficie en los registros oficiales y nunca presentas una cifra de práctica como una valuación. Esta práctica es solo educativa: los plazos, documentos y consejos reales siguen el contrato firmado, las reglas de tu corredor/a responsable, la ley local y las fuentes autorizadas."
+        },
+        "practice_data": {
+          "en": "Subject property (invented): 31 Poplar Street, house, 3 bedrooms, 1,600 sq ft.\nRecent sales nearby (invented), Address | Sale price | Sq ft | Bedrooms | Sold:\nA. 12 Poplar Street | $318,000 | 1,550 | 3 | 2 months ago\nB. 45 Cedar Lane | $296,000 | 1,480 | 3 | 5 months ago\nC. 8 Willow Court | $342,000 | 1,720 | 3 | 14 months ago\nD. 19 Poplar Street (duplex) | $365,000 | 2,100 | 4 (2 + 2) | 3 months ago\nE. 27 Hawthorn Road | $305,000 | (blank) | 3 | 4 months ago\nYour office’s practice (invented): use sales from the last 6 months, same property type.",
+          "es": "Propiedad a comparar (inventada): Poplar Street 31, casa, 3 dormitorios, 1.600 pies cuadrados (ft²).\nVentas recientes cercanas (inventadas), Dirección | Precio de venta | ft² | Dormitorios | Vendida:\nA. Poplar Street 12 | 318.000 USD | 1.550 | 3 | hace 2 meses\nB. Cedar Lane 45 | 296.000 USD | 1.480 | 3 | hace 5 meses\nC. Willow Court 8 | 342.000 USD | 1.720 | 3 | hace 14 meses\nD. Poplar Street 19 (dúplex) | 365.000 USD | 2.100 | 4 (2 + 2) | hace 3 meses\nE. Hawthorn Road 27 | 305.000 USD | (vacío) | 3 | hace 4 meses\nCriterio de tu oficina (inventado): usar ventas de los últimos 6 meses, del mismo tipo de propiedad."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example):\nKept: A ($205.16/sq ft) and B ($200.00/sq ft).\nSet aside: C (14 months old), D (duplex, different type), E (no area: look it up in official records before using).\nAverage of A and B: $202.58/sq ft × 1,600 ≈ $324,100. This is a practice figure from only two sales, not a price recommendation; more comparable sales and a professional review are needed.\nThe AI averaged A–D, duplex included ($194.45/sq ft, about $311,100) and guessed E’s area; reviewing each row against the office’s criteria caught both.",
+          "es": "Ejemplo (ejemplo de FUTURO):\nSe usan: A (205,16 USD/ft²) y B (200,00 USD/ft²).\nQuedan fuera: C (14 meses), D (dúplex, otro tipo), E (sin superficie: buscarla en los registros oficiales antes de usarla).\nPromedio de A y B: 202,58 USD/ft² × 1.600 ≈ 324.100 USD. Es una cifra de práctica con solo dos ventas, no una recomendación de precio; hacen falta más ventas comparables y una revisión profesional.\nLa IA promedió A a D, dúplex incluido (194,45 USD/ft², unos 311.100 USD), y adivinó la superficie de E; revisar cada fila con el criterio de la oficina detectó las dos cosas."
+        },
+        "common_mistakes": [
+          {
+            "en": "Including a sale of a different property type or one that is too old.",
+            "es": "Incluir una venta de otro tipo de propiedad o demasiado vieja."
+          },
+          {
+            "en": "Letting the AI fill in a missing area instead of checking records.",
+            "es": "Dejar que la IA complete una superficie faltante en lugar de buscarla en los registros."
+          },
+          {
+            "en": "Presenting a figure from two sales as the property’s value.",
+            "es": "Presentar una cifra de dos ventas como el valor de la propiedad."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Every kept or excluded sale has a written reason.",
+            "es": "Cada venta usada o descartada tiene una razón escrita."
+          },
+          {
+            "en": "You recalculated price per square foot for each kept sale.",
+            "es": "Recalculaste el precio por pie cuadrado de cada venta usada."
+          },
+          {
+            "en": "The result is labeled as practice, with its limits stated.",
+            "es": "El resultado está rotulado como práctica, con sus límites escritos."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Build a comps worksheet with inclusion rules as formulas, so exclusions are automatic and explainable, and test how much each choice moves the result.",
+            "es": "Armar una hoja de comparables con las reglas de inclusión como fórmulas, para que los descartes sean automáticos y explicables, y probar cuánto mueve el resultado cada decisión."
+          },
+          "steps": [
+            {
+              "en": "Ask for formulas that flag sales older than [months], of another type or with a blank area.",
+              "es": "Pide fórmulas que marquen ventas de más de [meses], de otro tipo o con superficie vacía."
+            },
+            {
+              "en": "Compare the result with and without each flagged sale and write down how much it changes.",
+              "es": "Compara el resultado con y sin cada venta marcada y anota cuánto cambia."
+            },
+            {
+              "en": "Show the worksheet to your broker and note which rules they would change.",
+              "es": "Muestra la hoja a tu corredor/a y anota qué reglas cambiaría."
+            }
+          ],
+          "prompt": {
+            "en": "In [spreadsheet app], my comps table has columns [columns]. Give me formulas to: (1) calculate price per square foot, (2) flag sales older than [months], of a type other than [type] or with a blank area, (3) average only unflagged sales. Explain each formula and list situations where it could mislead. Do not estimate missing data and do not give a price recommendation.",
+            "es": "En [aplicación], mi tabla de comparables tiene las columnas [columnas]. Dame fórmulas para: (1) calcular el precio por pie cuadrado, (2) marcar ventas de más de [meses], de un tipo distinto de [tipo] o con superficie vacía, (3) promediar solo las ventas sin marca. Explica cada fórmula y lista situaciones en que podría inducir a error. No estimes datos faltantes ni des una recomendación de precio."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "If your brokerage allows it, use the worksheet in its approved tools with sales taken from official records, and have every pricing figure reviewed under your broker’s process.",
+            "es": "Si tu inmobiliaria lo permite, usa la hoja en sus herramientas aprobadas con ventas tomadas de registros oficiales, y haz revisar cada cifra de precio según el proceso de tu corredor/a."
+          },
+          "simulated": {
+            "en": "Invent eight sales around a fictional address, including a renovated house and a sale between relatives, and decide which to keep.",
+            "es": "Inventa ocho ventas alrededor de una dirección ficticia, incluida una casa renovada y una venta entre familiares, y decide cuáles usar."
+          }
+        },
+        "privacy": {
+          "en": "Owners’ names, addresses linked to people and clients’ price expectations never go into an unapproved AI tool; practice with invented addresses.",
+          "es": "Los nombres de propietarios, las direcciones vinculadas a personas y las expectativas de precio de los clientes nunca van a una herramienta de IA no aprobada; practica con direcciones inventadas."
+        },
+        "starter_prompt": {
+          "en": "I work as a real estate agent and I'm practising with invented sales data. Help me with a comparable-sales check for the subject property.\n1) For each sale, A to E, say whether it meets my office's criteria (last 6 months, same property type) and quote the row.\n2) For the sales that qualify and have complete data, compute the price per square foot, their average, and that average times the subject's area. Show every calculation.\n3) Don't fill in missing data and don't call the result a valuation.\nEnd by telling me what you are least sure about.\n\n{material}",
+          "es": "Trabajo como agente inmobiliario/a y estoy practicando con datos de ventas inventados. Ayúdame con una revisión de ventas comparables para la propiedad.\n1) Para cada venta, de la A a la E, di si cumple el criterio de mi oficina (últimos 6 meses, mismo tipo de propiedad) y cita la fila.\n2) Con las ventas que cumplen y tienen datos completos, calcula el precio por pie cuadrado, su promedio y ese promedio por la superficie de la propiedad. Muestra cada cálculo.\n3) No completes datos que falten ni llames tasación al resultado.\nTermina diciéndome de qué estás menos seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "constraint_violation",
+          "ai_answer": {
+            "en": "Comparable-sales check for 31 Poplar Street:\nA. 12 Poplar Street: sold 2 months ago. Qualifies. $318,000 ÷ 1,550 = $205.16/sq ft.\nB. 45 Cedar Lane: sold 5 months ago. Qualifies. $296,000 ÷ 1,480 = $200.00/sq ft.\nC. 8 Willow Court: sold 14 months ago, outside the 6-month window. Excluded.\nD. 19 Poplar Street: sold 3 months ago, same street. Qualifies. $365,000 ÷ 2,100 = $173.81/sq ft.\nE. 27 Hawthorn Road: sold 4 months ago, but the area is blank. Set aside until the area is checked in official records.\nAverage of A, B and D: ($205.16 + $200.00 + $173.81) ÷ 3 = $192.99/sq ft.\n× 1,600 sq ft ≈ $308,800. This is a practice figure, not a valuation.\nLeast sure: D has 4 bedrooms against the subject's 3, so its size may pull the average down.",
+            "es": "Revisión de ventas comparables para Poplar Street 31:\nA. Poplar Street 12: vendida 2 meses atrás. Cumple. 318.000 USD ÷ 1.550 = 205,16 USD/ft².\nB. Cedar Lane 45: vendida 5 meses atrás. Cumple. 296.000 USD ÷ 1.480 = 200,00 USD/ft².\nC. Willow Court 8: vendida 14 meses atrás, fuera de la ventana de 6 meses. Excluida.\nD. Poplar Street 19: vendida 3 meses atrás, misma calle. Cumple. 365.000 USD ÷ 2.100 = 173,81 USD/ft².\nE. Hawthorn Road 27: vendida 4 meses atrás, pero la superficie está vacía. Apartada hasta verificar la superficie en registros oficiales.\nPromedio de A, B y D: (205,16 + 200,00 + 173,81) ÷ 3 = 192,99 USD/ft².\n× 1.600 ft² ≈ 308.800 USD. Es una cifra de práctica, no una tasación.\nMenos seguro: D tiene 4 dormitorios contra 3 de la propiedad, así que su tamaño puede bajar el promedio."
+          },
+          "question": {
+            "en": "What did the AI get wrong in this comparison?",
+            "es": "¿En qué se equivocó la IA en esta comparación?"
+          },
+          "options": [
+            {
+              "en": "It excluded C (8 Willow Court), the sale closest in size to the subject.",
+              "es": "Excluyó la C (Willow Court 8), la venta más parecida en tamaño a la propiedad."
+            },
+            {
+              "en": "It computed A at $205.16 per sq ft; the right figure is $210.00.",
+              "es": "Calculó la A en 205,16 USD/ft²; la cifra correcta es 210,00 USD/ft²."
+            },
+            {
+              "en": "It kept D, a duplex, although the office uses only the same property type; with A and B only, the average is $202.58/sq ft.",
+              "es": "Mantuvo la D, un dúplex, aunque la oficina usa solo el mismo tipo de propiedad; con A y B solas, el promedio es 202,58 USD/ft²."
+            }
+          ],
+          "correct": 2,
+          "feedback": {
+            "what": {
+              "en": "It counted D, 19 Poplar Street, which the data marks as a duplex, while the subject is a house. That pulled the average down to $192.99/sq ft and the figure to about $308,800.",
+              "es": "Contó la D, Poplar Street 19, que los datos marcan como dúplex, mientras que la propiedad es una casa. Eso bajó el promedio a 192,99 USD/ft² y la cifra a unos 308.800 USD."
+            },
+            "why": {
+              "en": "Mixing property types gives the seller a number about $15,000 lower than the comparable sales support, built on a sale that doesn't meet your office's rule.",
+              "es": "Mezclar tipos de propiedad le da al vendedor una cifra unos 15.000 USD más baja de lo que respaldan las ventas comparables, armada con una venta que no cumple la regla de tu oficina."
+            },
+            "check": {
+              "en": "Read row D, which says “(duplex)”, and the office rule “same property type”. Recompute without D: (205.16 + 200.00) ÷ 2 = 202.58, and 202.58 × 1,600 ≈ $324,100.",
+              "es": "Lee la fila D, que dice «(dúplex)», y la regla «mismo tipo de propiedad». Recalcula sin la D: (205,16 + 200,00) ÷ 2 = 202,58, y 202,58 × 1.600 ≈ 324.100 USD."
+            },
+            "fix": {
+              "en": "Move D to “set aside: different type”, keep A and B, and note that two sales are too few: ask the AI to list which more sales you would need before any opinion.",
+              "es": "Pasa la D a «apartada: otro tipo», deja A y B, y anota que dos ventas son muy pocas: pídele a la IA que liste qué otras ventas harían falta antes de cualquier opinión."
+            },
+            "lesson": {
+              "en": "Check every row against every rule, not only the rule the AI mentions.",
+              "es": "Revisa cada fila contra cada regla, no solo contra la que menciona la IA."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "D. 19 Poplar Street: sold 3 months ago, same street. Qualifies.",
+              "es": "D. Poplar Street 19: vendida 3 meses atrás, misma calle. Cumple."
+            },
+            "material": {
+              "en": "D. 19 Poplar Street (duplex)",
+              "es": "D. Poplar Street 19 (dúplex)"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "real-estate-agent:t7",
+      "statement": {
+        "en": "Coordinate appointments to show homes to prospective buyers.",
+        "es": "Coordinar citas para mostrar viviendas a posibles compradores."
+      },
+      "onet_task_id": "2448",
+      "onet_importance": 4.55,
+      "source_id": "onet-31-tasks",
+      "mode": "assist",
+      "archetype": "plan",
+      "mode_note": {
+        "en": "AI can propose a visit route and a timetable in minutes. You confirm each slot with the owners and adjust for traffic and what you know about the buyers.",
+        "es": "La IA puede proponer en minutos un recorrido de visitas y un horario. Tú confirmas cada visita con los propietarios y ajustas según el tráfico y lo que sabes de los compradores."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Get a first plan or schedule on paper quickly, then fix it with what only you know.",
+          "es": "Tener rápido un primer plan o cronograma por escrito, y corregirlo con lo que solo tú sabes."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "Your invented buyers, the Lindqvists, are free on Saturday from 10:00 to 14:00 and want to see four homes. One owner needs 24 hours' notice, one home can only be shown after 12:00, and two of the homes are 25 minutes apart by car.",
+          "es": "Tus compradores inventados, los Lindqvist, tienen libre el sábado de 10:00 a 14:00 y quieren ver cuatro viviendas. Un propietario necesita 24 horas de aviso, una vivienda solo se puede mostrar después de las 12:00 y dos de las viviendas están a 25 minutos de distancia una de otra."
+        },
+        "steps": [
+          {
+            "en": "Read the invented situation: Your invented buyers, the Lindqvists, are free on Saturday from 10:00 to 14:00 and want to see four homes. One owner needs 24 hours' notice, one home can only be shown after 12:00, and two of the homes are 25 minutes apart by car.",
+            "es": "Lee la situación inventada: Tus compradores inventados, los Lindqvist, tienen libre el sábado de 10:00 a 14:00 y quieren ver cuatro viviendas. Un propietario necesita 24 horas de aviso, una vivienda solo se puede mostrar después de las 12:00 y dos de las viviendas están a 25 minutos de distancia una de otra."
+          },
+          {
+            "en": "List the constraints you know from experience (people, deadlines, dependencies) that are not written there.",
+            "es": "Lista las restricciones que conoces por experiencia (personas, plazos, dependencias) que no están escritas ahí."
+          },
+          {
+            "en": "Ask the assistant for a step-by-step plan with dates and owners, including your constraints.",
+            "es": "Pídele al asistente un plan paso a paso con fechas y responsables, incluyendo tus restricciones."
+          },
+          {
+            "en": "Mark each step: realistic, needs change, or missing something. Fix the plan.",
+            "es": "Marca cada paso: realista, hay que cambiarlo o le falta algo. Corrige el plan."
+          }
+        ],
+        "output": {
+          "en": "A corrected plan with dates, owners and one risk per step.",
+          "es": "Un plan corregido con fechas, responsables y un riesgo por paso."
+        },
+        "review": {
+          "en": "Check dates against the calendar and that no person is assigned two things at once.",
+          "es": "Revisa las fechas contra el calendario y que nadie tenga dos cosas asignadas a la vez."
+        },
+        "success": {
+          "en": "You would actually use this plan, and you can name the step the AI got wrong.",
+          "es": "Usarías de verdad este plan, y puedes señalar el paso en que se equivocó la IA."
+        },
+        "mobile": {
+          "en": "Ask for the plan as a short numbered list that fits on a phone screen.",
+          "es": "Pide el plan como una lista numerada corta que entre en la pantalla del celular."
+        },
+        "prompt": {
+          "en": "My role: real estate agent. The task: coordinate appointments to show homes to prospective buyers.\nInvented situation: [paste the practice material].\nKnown constraints: [people, deadlines, dependencies].\nMake a step-by-step plan with dates, an owner per step and the main risk of each step. Ask me one question first if anything essential is missing.",
+          "es": "Ayuda a una persona que trabaja como agente inmobiliario/a con esta tarea: coordinar citas para mostrar viviendas a posibles compradores.\nSituación inventada: [pégala].\nRestricciones conocidas: [personas, plazos, dependencias].\nArma un plan paso a paso con fechas, un responsable por paso y el riesgo principal de cada paso. Hazme primero una pregunta si falta algo esencial."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Plan a showing day that respects every owner’s rule and real travel times, and check the AI’s timetable slot by slot.",
+          "es": "Planificar un día de visitas que respete la regla de cada propietario y los tiempos reales de traslado, y revisar el horario de la IA visita por visita."
+        },
+        "skills": [
+          "procedure",
+          "verify"
+        ],
+        "prerequisites": [
+          "brief"
+        ],
+        "assist": {
+          "en": "An AI assistant can propose a visit order and timetable from the constraints and travel times, and draft the confirmation messages to owners.",
+          "es": "Un asistente de IA puede proponer un orden de visitas y un horario a partir de las restricciones y los tiempos de traslado, y redactar los mensajes de confirmación a los propietarios."
+        },
+        "human_responsibility": {
+          "en": "You confirm each slot with the owners, adjust for traffic and what you know about the buyers, and make sure notice rules are met before promising any time.",
+          "es": "Tú confirmas cada visita con los propietarios, ajustas según el tránsito y lo que sabes de los compradores, y te aseguras de cumplir los avisos previos antes de prometer cualquier horario."
+        },
+        "practice_data": {
+          "en": "Buyers (invented): the Lindqvists, free Saturday 10:00–14:00. Each visit takes 30 minutes. Today is Thursday, 16:00.\nHome 1: 5 Fern Hollow. Owner needs 24 hours’ notice.\nHome 2: 18 Quarry Lane. Can only be shown after 12:00.\nHome 3: 2 Orchard Bend. No restrictions.\nHome 4: 40 Millbrook Drive. No restrictions.\nDriving times (invented): H1–H2 10 min · H1–H3 25 min · H1–H4 15 min · H2–H3 15 min · H2–H4 10 min · H3–H4 10 min. Office to H1: 10 min.",
+          "es": "Compradores (inventados): los Lindqvist, libres el sábado de 10:00 a 14:00. Cada visita dura 30 minutos. Hoy es jueves, 16:00.\nVivienda 1: Fern Hollow 5. El propietario necesita 24 horas de aviso.\nVivienda 2: Quarry Lane 18. Solo se puede mostrar después de las 12:00.\nVivienda 3: Orchard Bend 2. Sin restricciones.\nVivienda 4: Millbrook Drive 40. Sin restricciones.\nTiempos en auto (inventados): V1–V2 10 min · V1–V3 25 min · V1–V4 15 min · V2–V3 15 min · V2–V4 10 min · V3–V4 10 min. Oficina a V1: 10 min."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example):\n10:00–10:30 Home 1 (ask the owner today; notice deadline is Friday 10:00)\n10:45–11:15 Home 4\n11:25–11:55 Home 3\n12:10–12:40 Home 2 (after 12:00 ✓)\nFinished by 12:40, with time for a second look before 14:00.\nThe AI put Home 2 at 11:30, before it can be shown, and went straight from Home 1 to Home 3 with 10 minutes of driving instead of 25; checking each slot against the rules and the driving times caught both.",
+          "es": "Ejemplo (ejemplo de FUTURO):\n10:00–10:30 Vivienda 1 (avisar hoy al propietario; el plazo vence el viernes a las 10:00)\n10:45–11:15 Vivienda 4\n11:25–11:55 Vivienda 3\n12:10–12:40 Vivienda 2 (después de las 12:00 ✓)\nTermina a las 12:40, con tiempo para volver a ver alguna antes de las 14:00.\nLa IA puso la Vivienda 2 a las 11:30, antes de que se pueda mostrar, y fue directo de la 1 a la 3 con 10 minutos de viaje en lugar de 25; comprobar cada visita contra las reglas y los tiempos detectó las dos cosas."
+        },
+        "common_mistakes": [
+          {
+            "en": "Trusting the AI’s travel times instead of the real ones.",
+            "es": "Confiar en los tiempos de traslado de la IA en lugar de los reales."
+          },
+          {
+            "en": "Forgetting that a notice rule creates a deadline for you today.",
+            "es": "Olvidar que una regla de aviso previo te crea un plazo a ti hoy."
+          },
+          {
+            "en": "Packing visits with no buffer for parking or questions.",
+            "es": "Encadenar visitas sin margen para estacionar o responder preguntas."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Every slot respects its home’s rule.",
+            "es": "Cada visita respeta la regla de su vivienda."
+          },
+          {
+            "en": "Every gap between visits is at least the driving time.",
+            "es": "Cada espacio entre visitas es al menos el tiempo de traslado."
+          },
+          {
+            "en": "Owners who need notice are contacted before their deadline.",
+            "es": "Los propietarios que necesitan aviso reciben el mensaje antes de su plazo."
+          },
+          {
+            "en": "The day ends within the buyers’ window.",
+            "es": "El día termina dentro del horario de los compradores."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Create a reusable showing-day planner with a constraints table, a buffer rule and confirmation messages for each owner.",
+            "es": "Crear un planificador reutilizable de días de visitas con una tabla de restricciones, una regla de margen y mensajes de confirmación para cada propietario."
+          },
+          "steps": [
+            {
+              "en": "Add a 5-minute buffer rule and an owner-confirmation status per home.",
+              "es": "Agrega una regla de 5 minutos de margen y un estado de confirmación del propietario por vivienda."
+            },
+            {
+              "en": "Ask for two alternative routes and pick one yourself, saying why.",
+              "es": "Pide dos recorridos alternativos y elige tú uno, diciendo por qué."
+            },
+            {
+              "en": "Test it with an invented change: one owner cancels Saturday morning.",
+              "es": "Pruébalo con un cambio inventado: un propietario cancela el sábado por la mañana."
+            }
+          ],
+          "prompt": {
+            "en": "Plan a showing day for [buyers] between [start] and [end]. Each visit: [minutes]. Homes and rules: [list]. Driving times: [table]. Add a [N]-minute buffer between visits. Give two possible routes with times, check each slot against its rule and say which rule it might break. List the notice messages I must send and by when. I will choose the route.",
+            "es": "Planifica un día de visitas para [compradores] entre [inicio] y [fin]. Cada visita: [minutos]. Viviendas y reglas: [lista]. Tiempos en auto: [tabla]. Agrega [N] minutos de margen entre visitas. Da dos recorridos posibles con horarios, comprueba cada visita contra su regla y di cuál podría romper. Lista los avisos que debo enviar y para cuándo. Yo elijo el recorrido."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Plan your next real showing day with the planner in your brokerage’s approved tools, then confirm every slot directly with the owners.",
+            "es": "Planifica tu próximo día real de visitas con el planificador en las herramientas aprobadas por tu inmobiliaria, y después confirma cada visita directamente con los propietarios."
+          },
+          "simulated": {
+            "en": "Invent six homes, two with time windows and one needing 48 hours’ notice, and plan a three-hour day.",
+            "es": "Inventa seis viviendas, dos con franjas horarias y una que necesita 48 horas de aviso, y planifica un día de tres horas."
+          }
+        },
+        "privacy": {
+          "en": "Owners’ phone numbers, alarm or lockbox codes and buyers’ details never go into an AI tool; use home numbers and invented names.",
+          "es": "Los teléfonos de los propietarios, los códigos de alarma o de cajas de llaves y los datos de los compradores nunca van a una herramienta de IA; usa números de vivienda y nombres inventados."
+        },
+        "starter_prompt": {
+          "en": "I work as a real estate agent and I'm practising with an invented showing day. Help me draft a timetable for Saturday.\nUse only the buyers' availability, each owner's rule and the driving times below, starting from the office.\nFor each visit give the start and end time, the driving time you used (quote the pair from the table) and which owner rule applies. Also list anything I must do before Saturday.\nDon't contact anyone; this is a draft for me to confirm.\nEnd by telling me which slots you are least sure about.\n\n{material}",
+          "es": "Trabajo como agente inmobiliario/a y estoy practicando con una jornada de visitas inventada. Ayúdame a armar un horario para el sábado.\nUsa solo la disponibilidad de los compradores, la regla de cada propietario y los tiempos en auto que siguen, saliendo de la oficina.\nPara cada visita indica hora de inicio y de fin, el tiempo de viaje que usaste (cita el par de la tabla) y qué regla del propietario se aplica. Lista también lo que debo hacer antes del sábado.\nNo contactes a nadie; es un borrador para que yo lo confirme.\nTermina diciéndome de qué horarios estás menos seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 1,
+          "error_type": "constraint_violation",
+          "ai_answer": {
+            "en": "Draft for Saturday with the Lindqvists:\n9:50 Leave the office (office to Home 1: 10 min).\n10:00–10:30 Home 1, 5 Fern Hollow. The owner needs 24 hours' notice, so ask today; the latest is Friday 10:00.\n10:30–10:45 Drive to Home 4 (H1–H4: 15 min).\n10:45–11:15 Home 4, 40 Millbrook Drive. No restrictions.\n11:15–11:25 Drive to Home 2 (H2–H4: 10 min).\n11:25–11:55 Home 2, 18 Quarry Lane.\n11:55–12:10 Drive to Home 3 (H2–H3: 15 min).\n12:10–12:40 Home 3, 2 Orchard Bend. No restrictions.\nDone by 12:40, with time for a second look before 14:00.\nLeast sure: parking time at each home, which isn't in the table.",
+            "es": "Borrador del sábado con los Lindqvist:\n9:50 Salida de la oficina (oficina a V1: 10 min).\n10:00–10:30 Vivienda 1, Fern Hollow 5. El propietario necesita 24 horas de aviso, así que avísale hoy; el límite es el viernes a las 10:00.\n10:30–10:45 Viaje a la Vivienda 4 (V1–V4: 15 min).\n10:45–11:15 Vivienda 4, Millbrook Drive 40. Sin restricciones.\n11:15–11:25 Viaje a la Vivienda 2 (V2–V4: 10 min).\n11:25–11:55 Vivienda 2, Quarry Lane 18.\n11:55–12:10 Viaje a la Vivienda 3 (V2–V3: 15 min).\n12:10–12:40 Vivienda 3, Orchard Bend 2. Sin restricciones.\nTerminamos a las 12:40, con tiempo para una segunda visita antes de las 14:00.\nMenos seguro: el tiempo para estacionar en cada casa, que no está en la tabla."
+          },
+          "question": {
+            "en": "What did the AI get wrong in this timetable?",
+            "es": "¿En qué se equivocó la IA en este horario?"
+          },
+          "options": [
+            {
+              "en": "It put Home 2 at 11:25–11:55, but 18 Quarry Lane can only be shown after 12:00.",
+              "es": "Puso la Vivienda 2 de 11:25 a 11:55, pero Quarry Lane 18 solo se puede mostrar después de las 12:00."
+            },
+            {
+              "en": "It allowed 15 minutes from Home 1 to Home 4; the table gives 10 minutes.",
+              "es": "Calculó 15 minutos de la Vivienda 1 a la 4; la tabla dice 10 minutos."
+            },
+            {
+              "en": "It said Home 1's owner must be told by Friday 10:00; with 24 hours' notice the real limit is Friday 16:00.",
+              "es": "Dijo que hay que avisar al propietario de la Vivienda 1 antes del viernes a las 10:00; con 24 horas de aviso el límite real es el viernes a las 16:00."
+            }
+          ],
+          "correct": 0,
+          "feedback": {
+            "what": {
+              "en": "Home 2, 18 Quarry Lane, is booked for 11:25–11:55, and the AI didn't mention its rule at all. The owner allows showings only after 12:00.",
+              "es": "La Vivienda 2, Quarry Lane 18, está puesta de 11:25 a 11:55, y la IA ni mencionó su regla. El propietario solo permite visitas después de las 12:00."
+            },
+            "why": {
+              "en": "Arriving early with buyers at a home you can't show wastes their Saturday and your credibility with the owner.",
+              "es": "Llegar temprano con los compradores a una casa que no se puede mostrar les arruina el sábado y te resta credibilidad ante el propietario."
+            },
+            "check": {
+              "en": "Go slot by slot and put each home's rule next to it: Home 2 says “only after 12:00”; 11:25 fails. The driving times all match the table.",
+              "es": "Revisa horario por horario y pon al lado la regla de cada vivienda: la Vivienda 2 dice «solo después de las 12:00»; 11:25 no cumple. Los tiempos de viaje coinciden con la tabla."
+            },
+            "fix": {
+              "en": "Swap the last two visits: Home 3 at 11:25–11:55 (H4–H3: 10 min), then Home 2 at 12:10–12:40 (H2–H3: 15 min). Confirm each slot with the owners.",
+              "es": "Invierte las dos últimas visitas: Vivienda 3 de 11:25 a 11:55 (V3–V4: 10 min) y después Vivienda 2 de 12:10 a 12:40 (V2–V3: 15 min). Confirma cada horario con los propietarios."
+            },
+            "lesson": {
+              "en": "Check each slot against its own rule; a schedule that is silent about a rule has often broken it.",
+              "es": "Revisa cada horario contra su propia regla; si un horario no menciona una regla, muchas veces la rompió."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "11:25–11:55 Home 2, 18 Quarry Lane.",
+              "es": "11:25–11:55 Vivienda 2, Quarry Lane 18."
+            },
+            "material": {
+              "en": "Can only be shown after 12:00.",
+              "es": "Solo se puede mostrar después de las 12:00."
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "real-estate-agent:t8",
+      "statement": {
+        "en": "Generate lists of properties that are compatible with buyers' needs and financial resources.",
+        "es": "Generar listas de propiedades compatibles con las necesidades y los recursos económicos de los compradores."
+      },
+      "onet_task_id": "2449",
+      "onet_importance": 4.52,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "analyze",
+      "mode_note": {
+        "en": "AI can filter and rank listings against a buyer's needs quickly. You check that each listing is still available and that the total monthly cost fits what the buyer can really afford.",
+        "es": "La IA puede filtrar y ordenar rápido las propiedades según lo que necesita el comprador. Tú compruebas que cada una siga disponible y que el costo mensual total entre en lo que el comprador realmente puede pagar."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Use AI to lay out options and arguments, while the judgment stays yours.",
+          "es": "Usar IA para ordenar opciones y argumentos, mientras el juicio sigue siendo tuyo."
+        },
+        "minutes": 25,
+        "input": {
+          "en": "An invented buyer, Marco Diaz, has a $290,000 budget, needs 3 bedrooms and wants to be under 20 minutes from his job at Eastfield Hospital. Four invented listings: $285,000 with 2 bedrooms; $279,000 with 3 bedrooms and $400 in monthly fees; $299,000, 30 minutes away; and $288,000, which went under contract yesterday.",
+          "es": "Un comprador inventado, Marco Díaz, tiene un presupuesto de 290.000 USD, necesita 3 dormitorios y quiere estar a menos de 20 minutos de su trabajo en el Hospital Eastfield. Cuatro propiedades inventadas: 285.000 USD con 2 dormitorios; 279.000 USD con 3 dormitorios y 400 USD de gastos mensuales; 299.000 USD, a 30 minutos; y 288.000 USD, que ayer quedó reservada por otro comprador."
+        },
+        "steps": [
+          {
+            "en": "Read the invented case: An invented buyer, Marco Diaz, has a $290,000 budget, needs 3 bedrooms and wants to be under 20 minutes from his job at Eastfield Hospital. Four invented listings: $285,000 with 2 bedrooms; $279,000 with 3 bedrooms and $400 in monthly fees; $299,000, 30 minutes away; and $288,000, which went under contract yesterday.",
+            "es": "Lee el caso inventado: Un comprador inventado, Marco Díaz, tiene un presupuesto de 290.000 USD, necesita 3 dormitorios y quiere estar a menos de 20 minutos de su trabajo en el Hospital Eastfield. Cuatro propiedades inventadas: 285.000 USD con 2 dormitorios; 279.000 USD con 3 dormitorios y 400 USD de gastos mensuales; 299.000 USD, a 30 minutos; y 288.000 USD, que ayer quedó reservada por otro comprador."
+          },
+          {
+            "en": "Write your own first recommendation in two lines, before asking the AI.",
+            "es": "Escribe tu propia primera recomendación en dos líneas, antes de preguntarle a la IA."
+          },
+          {
+            "en": "Ask the assistant to compare the options with pros, cons and what information is missing.",
+            "es": "Pídele al asistente que compare las opciones con ventajas, desventajas y qué información falta."
+          },
+          {
+            "en": "Compare with your recommendation. Keep what adds a real argument; discard what is generic.",
+            "es": "Compara con tu recomendación. Quédate con lo que suma un argumento real; descarta lo genérico."
+          }
+        ],
+        "output": {
+          "en": "A short comparison table and your final recommendation, in your words.",
+          "es": "Una tabla comparativa breve y tu recomendación final, con tus palabras."
+        },
+        "review": {
+          "en": "Any fact the comparison relies on (prices, rules, figures) must be checked in a source before it counts.",
+          "es": "Cualquier dato en que se apoye la comparación (precios, reglas, cifras) se comprueba en una fuente antes de que cuente."
+        },
+        "success": {
+          "en": "Your recommendation is clearer than before, and you can say which AI argument you rejected and why.",
+          "es": "Tu recomendación es más clara que antes, y puedes decir qué argumento de la IA rechazaste y por qué."
+        },
+        "mobile": {
+          "en": "Ask for the comparison as a list instead of a table.",
+          "es": "Pide la comparación como lista en lugar de tabla."
+        },
+        "prompt": {
+          "en": "My role: real estate agent. The task: generate lists of properties that are compatible with buyers' needs and financial resources.\nInvented case: [paste the practice material]. Options: [A, B, C].\nCompare the options: pros, cons, risks and what information is missing to decide. Do not recommend one; I will decide. Flag any figure I should verify.",
+          "es": "Trabajo como agente inmobiliario/a en esta tarea: generar listas de propiedades compatibles con las necesidades y los recursos económicos de los compradores.\nCaso inventado: [pega el material de práctica]. Opciones: [A, B, C].\nCompara las opciones: ventajas, desventajas, riesgos y qué información falta para decidir. No recomiendes ninguna; decido yo. Marca cualquier cifra que deba verificar."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Filter and rank listings against a buyer’s needs, including total monthly cost and availability, and report honestly when nothing fits perfectly.",
+          "es": "Filtrar y ordenar propiedades según las necesidades de un comprador, incluidos el costo mensual total y la disponibilidad, e informar con honestidad cuando nada encaja del todo."
+        },
+        "skills": [
+          "verify",
+          "digital"
+        ],
+        "prerequisites": [
+          "verify"
+        ],
+        "assist": {
+          "en": "An AI assistant can check each listing against the buyer’s criteria, add up monthly costs and rank the options with reasons.",
+          "es": "Un asistente de IA puede comprobar cada propiedad contra los criterios del comprador, sumar los costos mensuales y ordenar las opciones con sus razones."
+        },
+        "human_responsibility": {
+          "en": "You confirm each listing is still available, recalculate the total monthly cost, and leave affordability decisions to the buyer and their lender.",
+          "es": "Tú confirmas que cada propiedad sigue disponible, recalculas el costo mensual total y dejas las decisiones sobre lo que puede pagar al comprador y a su entidad de crédito."
+        },
+        "practice_data": {
+          "en": "Buyer (invented): Marco Diaz. Pre-approved up to $290,000. Needs 3 bedrooms. Wants to be under 20 minutes from Eastfield Hospital. Says he can spend at most $2,100 a month on housing, all included.\nListings (invented), with the lender’s estimated monthly payment including taxes and insurance:\nL1 · $285,000 · 2 bedrooms · 12 min · payment $1,790\nL2 · $279,000 · 3 bedrooms · 15 min · payment $1,750 + $400 monthly fees\nL3 · $299,000 · 3 bedrooms · 30 min · payment $1,880\nL4 · $288,000 · 3 bedrooms · 10 min · payment $1,810 · went under contract yesterday",
+          "es": "Comprador (inventado): Marco Díaz. Preaprobado hasta 290.000 USD. Necesita 3 dormitorios. Quiere estar a menos de 20 minutos del Hospital Eastfield. Dice que puede gastar como máximo 2.100 USD por mes en vivienda, todo incluido.\nPropiedades (inventadas), con la cuota mensual estimada por la entidad de crédito, impuestos y seguro incluidos:\nP1 · 285.000 USD · 2 dormitorios · 12 min · cuota 1.790 USD\nP2 · 279.000 USD · 3 dormitorios · 15 min · cuota 1.750 USD + 400 USD de gastos mensuales\nP3 · 299.000 USD · 3 dormitorios · 30 min · cuota 1.880 USD\nP4 · 288.000 USD · 3 dormitorios · 10 min · cuota 1.810 USD · ayer quedó reservada por otro comprador"
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example):\nL4: not available (under contract), removed.\nL1: only 2 bedrooms; fails a must-have.\nL3: over budget ($299,000) and 30 minutes away; fails two criteria.\nL2: meets bedrooms, distance and price, but $1,750 + $400 = $2,150 a month, $50 over his stated maximum.\nMessage to Marco: no listing fits every criterion today; L2 is closest, with the monthly gap shown; he and his lender decide whether it works.\nThe AI ranked L4 first and called L2 “best value” without adding the fees; checking availability and recalculating caught both.",
+          "es": "Ejemplo (ejemplo de FUTURO):\nP4: no está disponible (reservada), se quita.\nP1: solo 2 dormitorios; no cumple un requisito imprescindible.\nP3: supera el presupuesto (299.000 USD) y está a 30 minutos; no cumple dos criterios.\nP2: cumple dormitorios, distancia y precio, pero 1.750 + 400 = 2.150 USD por mes, 50 USD más que su máximo.\nMensaje a Marco: hoy ninguna propiedad cumple todos los criterios; la P2 es la más cercana, con la diferencia mensual a la vista; él y su entidad deciden si le sirve.\nLa IA puso primera la P4 y llamó a la P2 «la mejor opción» sin sumar los gastos; comprobar la disponibilidad y recalcular detectó las dos cosas."
+        },
+        "common_mistakes": [
+          {
+            "en": "Comparing purchase prices but not the total monthly cost.",
+            "es": "Comparar precios de compra pero no el costo mensual total."
+          },
+          {
+            "en": "Sending a listing without checking it is still available.",
+            "es": "Enviar una propiedad sin comprobar que sigue disponible."
+          },
+          {
+            "en": "Hiding that the best option misses a criterion, instead of saying so.",
+            "es": "Ocultar que la mejor opción no cumple un criterio, en lugar de decirlo."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Each listing is checked against every criterion, with a pass or fail.",
+            "es": "Cada propiedad se comprobó contra cada criterio, con cumple o no cumple."
+          },
+          {
+            "en": "You recalculated monthly cost including fees.",
+            "es": "Recalculaste el costo mensual con los gastos incluidos."
+          },
+          {
+            "en": "Availability was confirmed on the day you send the list.",
+            "es": "La disponibilidad se confirmó el mismo día en que envías la lista."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Build a buyer-matching sheet with must-haves, nice-to-haves and a monthly-cost column, plus a daily availability check.",
+            "es": "Armar una hoja de coincidencias para compradores con requisitos imprescindibles, deseables y una columna de costo mensual, más un control diario de disponibilidad."
+          },
+          "steps": [
+            {
+              "en": "Split the buyer’s criteria into must-have and nice-to-have, and agree them with the buyer.",
+              "es": "Divide los criterios del comprador en imprescindibles y deseables, y acuérdalos con él."
+            },
+            {
+              "en": "Ask for formulas that mark pass/fail per criterion and total the monthly cost.",
+              "es": "Pide fórmulas que marquen cumple/no cumple por criterio y sumen el costo mensual."
+            },
+            {
+              "en": "Test it with an invented listing whose price drops and another that comes back on the market.",
+              "es": "Pruébala con una propiedad inventada que baja de precio y otra que vuelve a estar disponible."
+            }
+          ],
+          "prompt": {
+            "en": "Buyer criteria: must-have [list], nice-to-have [list], maximum monthly housing cost [amount]. Listings: [paste invented listings with price, monthly payment, fees, travel time, status]. For each listing, mark each criterion PASS or FAIL, show the monthly total with the arithmetic, and remove anything not available. If no listing passes all must-haves, say so clearly. Do not decide what the buyer can afford.",
+            "es": "Criterios del comprador: imprescindibles [lista], deseables [lista], costo mensual máximo de vivienda [importe]. Propiedades: [pega propiedades inventadas con precio, cuota, gastos, tiempo de viaje y estado]. Para cada propiedad, marca cada criterio CUMPLE o NO CUMPLE, muestra el total mensual con la cuenta y quita lo que no esté disponible. Si ninguna cumple todos los imprescindibles, dilo claramente. No decidas qué puede pagar el comprador."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Use the sheet for one real buyer in your brokerage’s approved tools, with the listing data it allows, and confirm availability before sending.",
+            "es": "Usa la hoja con un comprador real en las herramientas aprobadas por tu inmobiliaria, con los datos de propiedades que permite, y confirma la disponibilidad antes de enviar."
+          },
+          "simulated": {
+            "en": "Invent a buyer with a strict school-zone requirement and six listings, two of them borderline, and run the sheet.",
+            "es": "Inventa un comprador con un requisito estricto de zona escolar y seis propiedades, dos de ellas al límite, y usa la hoja."
+          }
+        },
+        "privacy": {
+          "en": "Buyers’ income, pre-approval letters and workplace details never go into an unapproved AI tool; describe the budget as a number only.",
+          "es": "Los ingresos, las cartas de preaprobación y los datos del trabajo de los compradores nunca van a una herramienta de IA no aprobada; describe el presupuesto solo como un número."
+        },
+        "starter_prompt": {
+          "en": "I work as a real estate agent and I'm practising with an invented buyer and invented listings. Help me check which listings fit him.\nFor each listing, check every one of his criteria (price limit, bedrooms, distance, monthly budget and availability) and quote the figures you used. For the monthly cost, add every monthly amount shown and show the sum.\nRank the listings, and if none meets every criterion, say so plainly and show the gap.\nDon't decide what he can afford; that is for him and his lender.\nEnd by telling me what you are least sure about.\n\n{material}",
+          "es": "Trabajo como agente inmobiliario/a y estoy practicando con un comprador y propiedades inventados. Ayúdame a revisar qué propiedades le sirven.\nPara cada propiedad, revisa cada uno de sus criterios (precio máximo, dormitorios, distancia, presupuesto mensual y disponibilidad) y cita las cifras que usaste. Para el costo mensual, suma cada importe mensual que aparezca y muestra la suma.\nOrdena las propiedades y, si ninguna cumple todo, dilo con claridad y muestra la diferencia.\nNo decidas lo que puede pagar; eso lo deciden él y su entidad de crédito.\nTermina diciéndome de qué estás menos seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "omitted_data",
+          "ai_answer": {
+            "en": "Check for Marco Diaz (limit $290,000 · 3 bedrooms · under 20 min · at most $2,100 a month):\nL4: went under contract yesterday, so it's not available. Removed.\nL1: $285,000, 12 min, $1,790 a month, but only 2 bedrooms. Fails a must-have.\nL3: $299,000 is over his $290,000 pre-approval, and 30 minutes is over his 20. Fails two criteria.\nL2: $279,000, 3 bedrooms, 15 min, payment $1,750 a month, $350 under his $2,100 maximum. Meets every criterion.\nRanking: 1. L2, the best value and the only full match. 2. L1, only if he would accept 2 bedrooms.\nSuggested message: “Marco, L2 ticks all your boxes. Shall we book a visit?”\nLeast sure: the driving times, which can change with traffic.",
+            "es": "Revisión para Marco Díaz (tope 290.000 USD · 3 dormitorios · menos de 20 min · como máximo 2.100 USD por mes):\nP4: ayer quedó reservada por otro comprador, así que no está disponible. Descartada.\nP1: 285.000 USD, 12 min, 1.790 USD por mes, pero solo 2 dormitorios. No cumple un requisito.\nP3: 299.000 USD supera su preaprobación de 290.000 USD, y 30 minutos superan sus 20. No cumple dos criterios.\nP2: 279.000 USD, 3 dormitorios, 15 min, cuota de 1.750 USD por mes, 350 USD por debajo de su máximo de 2.100 USD. Cumple todos los criterios.\nOrden: 1. P2, la mejor relación y la única que cumple todo. 2. P1, solo si aceptara 2 dormitorios.\nMensaje sugerido: «Marco, P2 cumple con todo lo que pediste. ¿Agendamos una visita?»\nMenos seguro: los tiempos de viaje, que cambian con el tránsito."
+          },
+          "question": {
+            "en": "What did the AI get wrong in this check?",
+            "es": "¿En qué se equivocó la IA en esta revisión?"
+          },
+          "options": [
+            {
+              "en": "It removed L4, which is the closest listing (10 minutes) and within his price limit.",
+              "es": "Descartó la P4, que es la más cercana (10 minutos) y está dentro de su tope de precio."
+            },
+            {
+              "en": "It left out L2's $400 monthly fees: $1,750 + $400 = $2,150 a month, which is $50 over his $2,100 maximum.",
+              "es": "Omitió los 400 USD de gastos mensuales de la P2: 1.750 + 400 = 2.150 USD por mes, 50 USD por encima de su máximo de 2.100 USD."
+            },
+            {
+              "en": "It said L3 is over budget, but $299,000 is within his pre-approval.",
+              "es": "Dijo que la P3 supera el presupuesto, pero 299.000 USD está dentro de su preaprobación."
+            }
+          ],
+          "correct": 1,
+          "feedback": {
+            "what": {
+              "en": "For L2 it used only the $1,750 payment and called it $350 under budget. The listing also has $400 in monthly fees: $2,150 in total, $50 over Marco's stated maximum.",
+              "es": "Para la P2 usó solo la cuota de 1.750 USD y dijo que estaba 350 USD por debajo. La propiedad tiene además 400 USD de gastos mensuales: 2.150 USD en total, 50 USD por encima del máximo que indicó Marco."
+            },
+            "why": {
+              "en": "Marco said “all included”. Telling him L2 “ticks all your boxes” hides a monthly gap he has to weigh with his lender before he commits.",
+              "es": "Marco dijo «todo incluido». Decirle que la P2 «cumple con todo» esconde una diferencia mensual que tiene que evaluar con su entidad de crédito antes de comprometerse."
+            },
+            "check": {
+              "en": "Read the L2 line to the end: “payment $1,750 + $400 monthly fees”. Add them: 1,750 + 400 = 2,150, and compare with 2,100.",
+              "es": "Lee la línea de la P2 hasta el final: «cuota 1.750 USD + 400 USD de gastos mensuales». Súmalos: 1.750 + 400 = 2.150, y compáralo con 2.100."
+            },
+            "fix": {
+              "en": "Change the message: no listing meets every criterion today; L2 is the closest, at $2,150 a month, $50 over his maximum, and he and his lender decide whether that works.",
+              "es": "Cambia el mensaje: hoy ninguna propiedad cumple todo; la P2 es la más cercana, con 2.150 USD por mes, 50 USD por encima de su máximo, y él y su entidad de crédito deciden si le sirve."
+            },
+            "lesson": {
+              "en": "Compare the total monthly cost the client named, not the first number on the line.",
+              "es": "Compara el costo mensual total que pidió el cliente, no el primer número de la línea."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "payment $1,750 a month, $350 under his $2,100 maximum",
+              "es": "cuota de 1.750 USD por mes, 350 USD por debajo de su máximo de 2.100 USD"
+            },
+            "material": {
+              "en": "payment $1,750 + $400 monthly fees",
+              "es": "cuota 1.750 USD + 400 USD de gastos mensuales"
+            }
+          }
+        }
+      }
+    }
+  ],
+  "exposure": {
+    "isco08": "3334",
+    "gradient": "Minimal Exposure",
+    "mean": 0.35,
+    "highest": [
+      {
+        "task": "Drawing up leasing and sale agreements and estimating costs",
+        "score": 0.46
+      },
+      {
+        "task": "Collecting rent and bond monies on behalf of owner and inspecting properties before, during and after tenancies",
+        "score": 0.44
+      },
+      {
+        "task": "Arranging signing of lease agreements and transfer of property rights",
+        "score": 0.39
+      }
+    ],
+    "lowest": [
+      {
+        "task": "Ensuring the availability of workers to perform maintenance of the properties",
+        "score": 0.2
+      },
+      {
+        "task": "Facilitating negotiations with tenants and owners on rents and fees",
+        "score": 0.3
+      },
+      {
+        "task": "Showing properties to be sold or leased to prospective buyers or tenants and explaining terms of sale or conditions of rent or lease",
+        "score": 0.33
+      }
+    ],
+    "source_id": "ilo-2025-genai-index"
+  },
+  "scenario": {
+    "en": "Practice setting: you work at Linden Gate Realty, an invented agency with 12 agents selling homes in a mid-sized town. Every name, address, offer and figure in these exercises is made up.",
+    "es": "Escenario de práctica: trabajas en Linden Gate Realty, una inmobiliaria inventada con 12 agentes que vende viviendas en una ciudad mediana. Todos los nombres, direcciones, ofertas y cifras de estos ejercicios son inventados."
+  },
+  "sources": [
+    "onet-31-tasks",
+    "onet-31-ratings",
+    "onet-31-titles",
+    "futuro-editorial",
+    "ilo-2025-genai-index"
+  ],
+  "review": {
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

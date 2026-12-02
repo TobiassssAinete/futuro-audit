@@ -1,0 +1,1620 @@
+{
+  "id": "it-support",
+  "status": "draft",
+  "family": "tech",
+  "onet_soc": "15-1232.00",
+  "isco08": "3512",
+  "title": {
+    "en": "Computer support specialist (help desk)",
+    "es": "Técnico/a de soporte informático (mesa de ayuda)"
+  },
+  "synonyms": {
+    "en": [
+      "Service Desk Analyst",
+      "IT Support Technician",
+      "Desktop Support Analyst",
+      "Computer User Support Specialists",
+      "Computer Support Specialist",
+      "Computer Tech (Computer Technician)",
+      "Desktop Support Technician (Desktop Support Tech)",
+      "Help Desk Analyst",
+      "Help Desk Tech (Help Desk Technician)",
+      "IS Tech (Information Systems Technician)",
+      "IT Specialist (Information Technology Specialist)",
+      "IT Support Specialist (Information Technology Support Specialist)",
+      "IT Tech (Information Technology Technician)",
+      "Technical Support Specialist",
+      "Application CSR",
+      "Application Support Engineer",
+      "Applications Analyst",
+      "ADP Customer Liaison",
+      "Call Center Support Rep",
+      "Cloud Operations Specialist",
+      "Computer Customer Support Specialist",
+      "Computer Hardware Tech",
+      "Computer Help Desk Rep",
+      "Computer Help Desk Specialist",
+      "Computer Lab Assistant",
+      "Computer Operations Tech",
+      "Computer Operator",
+      "Computer Specialist",
+      "Computer Support Tech",
+      "Computer System Tech"
+    ],
+    "es": [
+      "técnico de soporte",
+      "técnica de soporte",
+      "soporte técnico",
+      "técnico informático",
+      "técnica informática",
+      "técnico de mesa de ayuda",
+      "analista de mesa de ayuda",
+      "técnico de help desk",
+      "analista de soporte",
+      "soporte IT",
+      "técnico de soporte de sistemas",
+      "técnico de sistemas",
+      "asistente de soporte técnico",
+      "analista de service desk",
+      "técnico de microinformática"
+    ]
+  },
+  "summary": {
+    "en": "Helps people at work with their computers and software: sets up equipment, answers questions and fixes problems.",
+    "es": "Ayuda a las personas en el trabajo con sus computadoras y programas: prepara equipos, responde consultas y resuelve problemas."
+  },
+  "tasks": [
+    {
+      "id": "it-support:t1",
+      "statement": {
+        "en": "Oversee the daily performance of computer systems.",
+        "es": "Supervisar el funcionamiento diario de los sistemas informáticos."
+      },
+      "onet_task_id": "1285",
+      "onet_importance": 3.99,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "data",
+      "mode_note": {
+        "en": "AI can help spot trends and suggest alert rules from monitoring data, but it can mistake noise for a problem or the other way around. Check any alarm on the system itself before acting.",
+        "es": "La IA puede ayudar a detectar tendencias y sugerir reglas de alerta a partir de los datos de monitoreo, pero puede confundir ruido con un problema o al revés. Comprueba cualquier alarma en el propio sistema antes de actuar."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Use AI to organize or check records faster, while you verify every number.",
+          "es": "Usar IA para ordenar o revisar registros más rápido, mientras tú verificas cada cifra."
+        },
+        "minutes": 25,
+        "input": {
+          "en": "7 days of invented readings from the office file server with columns Date, CPU peak (%), Free disk (GB), Failed logins and Backup status; free disk drops from 120 GB to 18 GB, failed logins jump to 340 on Saturday, and Thursday's backup cell is empty.",
+          "es": "7 días de lecturas inventadas del servidor de archivos de la oficina con las columnas Fecha, Pico de CPU (%), Disco libre (GB), Inicios de sesión fallidos y Estado del respaldo; el disco libre baja de 120 GB a 18 GB, los inicios fallidos saltan a 340 el sábado y la celda del respaldo del jueves está vacía."
+        },
+        "steps": [
+          {
+            "en": "Build the small invented table: 7 days of invented readings from the office file server with columns Date, CPU peak (%), Free disk (GB), Failed logins and Backup status; free disk drops from 120 GB to 18 GB, failed logins jump to 340 on Saturday, and Thursday's backup cell is empty.",
+            "es": "Arma la tabla pequeña inventada: 7 días de lecturas inventadas del servidor de archivos de la oficina con las columnas Fecha, Pico de CPU (%), Disco libre (GB), Inicios de sesión fallidos y Estado del respaldo; el disco libre baja de 120 GB a 18 GB, los inicios fallidos saltan a 340 el sábado y la celda del respaldo del jueves está vacía."
+          },
+          {
+            "en": "Ask the assistant to do the calculation or check the task needs, showing its working line by line.",
+            "es": "Pídele al asistente que haga el cálculo o el control que necesita la tarea, mostrando el cálculo línea por línea."
+          },
+          {
+            "en": "Redo at least three key figures yourself and mark every figure where the AI was wrong.",
+            "es": "Rehaz tú al menos tres cifras clave y marca cada cifra en la que la IA se equivocó."
+          },
+          {
+            "en": "Ask which rows it was least sure about, and what could go wrong with this method (empty cells, duplicates, different formats).",
+            "es": "Pregúntale de qué filas estaba menos seguro y qué podría salir mal con este método (celdas vacías, duplicados, formatos distintos)."
+          }
+        ],
+        "output": {
+          "en": "The result with the figures you rechecked by hand and a note of what the AI got wrong.",
+          "es": "El resultado con las cifras que comprobaste a mano y una nota de lo que la IA hizo mal."
+        },
+        "review": {
+          "en": "Recalculate at least three results yourself. If one doesn't match, the method isn't ready.",
+          "es": "Recalcula tú al menos tres resultados. Si uno no coincide, el método no está listo."
+        },
+        "success": {
+          "en": "Your hand checks match and you can explain to a colleague how you checked the AI’s figures.",
+          "es": "Tus controles a mano coinciden y puedes explicarle a un/a colega cómo comprobaste las cifras de la IA."
+        },
+        "mobile": {
+          "en": "On a phone, paste the table straight into the chat: you don’t need a spreadsheet app. Check the figures with the phone’s calculator.",
+          "es": "En el celular, pega la tabla directamente en el chat: no necesitas una app de hojas de cálculo. Comprueba las cifras con la calculadora del teléfono."
+        },
+        "prompt": {
+          "en": "My role: computer support specialist (help desk). Using only this invented table:\n[paste the practice material]\nI need to [what the task asks: for example a total by month / find the differences / flag values over X].\nDo it and show your working line by line so I can check each figure. Then tell me which rows you were least sure about, and why.",
+          "es": "Trabajo como técnico/a de soporte informático (mesa de ayuda). Usando solo esta tabla inventada:\n[pega el material de práctica]\nNecesito [lo que pide la tarea: por ejemplo un total por mes / encontrar las diferencias / marcar valores mayores a X].\nHazlo y muestra tu cálculo línea por línea para que pueda comprobar cada cifra. Después dime de qué filas estabas menos seguro y por qué."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Read a week of monitoring data with AI help, find what needs action today, and confirm every alarm on the system before anyone acts.",
+          "es": "Leer una semana de datos de monitoreo con ayuda de IA, encontrar lo que necesita acción hoy y confirmar cada alarma en el propio sistema antes de que alguien actúe."
+        },
+        "skills": [
+          "digital",
+          "verify"
+        ],
+        "prerequisites": [
+          "privacy",
+          "verify"
+        ],
+        "assist": {
+          "en": "An AI assistant can turn a week of readings into trends, estimate when a resource runs out and suggest alert thresholds.",
+          "es": "Un asistente de IA puede convertir una semana de lecturas en tendencias, estimar cuándo se agota un recurso y sugerir umbrales de alerta."
+        },
+        "human_responsibility": {
+          "en": "You confirm every alarm on the system itself, decide what is urgent, report possible security events through your team’s process, and never change a server based only on the AI’s reading.",
+          "es": "Tú confirmas cada alarma en el propio sistema, decides qué es urgente, informas los posibles incidentes de seguridad por el circuito de tu equipo y nunca cambias nada en un servidor solo por lo que leyó la IA."
+        },
+        "practice_data": {
+          "en": "File server FS-01, last 7 days (invented): Date | CPU peak (%) | Free disk (GB) | Failed logins | Backup\nMon 3 | 41 | 120 | 6 | OK\nTue 4 | 44 | 104 | 9 | OK\nWed 5 | 39 | 86 | 4 | OK\nThu 6 | 47 | 63 | 7 | (blank)\nFri 7 | 52 | 41 | 11 | OK\nSat 8 | 8 | 30 | 340 | OK\nSun 9 | 6 | 18 | 5 | OK\nContext: month-end closing runs Tuesday to Friday; nobody works on weekends.",
+          "es": "Servidor de archivos FS-01, últimos 7 días (inventado): Fecha | Pico de CPU (%) | Disco libre (GB) | Inicios fallidos | Respaldo\nLun 3 | 41 | 120 | 6 | OK\nMar 4 | 44 | 104 | 9 | OK\nMié 5 | 39 | 86 | 4 | OK\nJue 6 | 47 | 63 | 7 | (vacío)\nVie 7 | 52 | 41 | 11 | OK\nSáb 8 | 8 | 30 | 340 | OK\nDom 9 | 6 | 18 | 5 | OK\nContexto: el cierre de mes va de martes a viernes; nadie trabaja los fines de semana."
+        },
+        "worked_example": {
+          "en": "Example findings (FUTURO example): (1) Free disk fell 102 GB in 6 days (about 17 GB a day), weekend included; at that rate it could be full within about a day → confirm on the server and tell the owner today. (2) 340 failed logins on Saturday, when nobody works → possible security event: report it through the security process, don’t investigate alone. (3) Thursday’s backup is blank, not “OK” → check the backup system itself.\nWhat checking caught: the AI called Saturday “a normal weekend spike” and counted the blank backup as successful; rereading the table rejected both.",
+          "es": "Ejemplo de hallazgos (ejemplo de FUTURO): (1) El disco libre bajó 102 GB en 6 días (unos 17 GB por día), fin de semana incluido; a ese ritmo podría llenarse en un día → confirmar en el servidor y avisar hoy al responsable. (2) 340 inicios fallidos el sábado, cuando nadie trabaja → posible incidente de seguridad: informarlo por el circuito de seguridad, no investigarlo en solitario. (3) El respaldo del jueves está vacío, no «OK» → revisar el propio sistema de respaldo.\nQué detectó la revisión: la IA llamó al sábado «un pico normal de fin de semana» y contó el respaldo vacío como correcto; releer la tabla descartó las dos cosas."
+        },
+        "common_mistakes": [
+          {
+            "en": "Treating a blank cell as “OK”.",
+            "es": "Tomar una celda vacía como «OK»."
+          },
+          {
+            "en": "Explaining away an unusual spike (failed logins on a day nobody works) instead of reporting it.",
+            "es": "Restarle importancia a un pico raro (inicios fallidos un día que nadie trabaja) en lugar de informarlo."
+          },
+          {
+            "en": "Pasting real server names, IP addresses or usernames into an unapproved tool.",
+            "es": "Pegar nombres de servidores, direcciones IP o usuarios de verdad en una herramienta no aprobada."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Each finding points to the exact rows it comes from.",
+            "es": "Cada hallazgo señala las filas exactas de donde sale."
+          },
+          {
+            "en": "Your disk-trend arithmetic is shown and correct.",
+            "es": "La cuenta de la tendencia del disco está a la vista y es correcta."
+          },
+          {
+            "en": "The failed-login spike goes to the person or process responsible for security.",
+            "es": "El pico de inicios fallidos va a la persona o al circuito responsable de la seguridad."
+          },
+          {
+            "en": "Nothing you pasted identifies a real system or user.",
+            "es": "Nada de lo que pegaste identifica un sistema o un usuario de verdad."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Design alert rules for these readings and test them for false alarms and misses.",
+            "es": "Diseñar reglas de alerta para estas lecturas y probarlas contra falsas alarmas y problemas que se escapan."
+          },
+          "steps": [
+            {
+              "en": "Ask for three alert rules (disk, failed logins, backup), each with a threshold and the reason for it.",
+              "es": "Pide tres reglas de alerta (disco, inicios fallidos, respaldo), cada una con un umbral y su razón."
+            },
+            {
+              "en": "Apply them by hand to the 7 days and count false alarms and misses.",
+              "es": "Aplícalas a mano a los 7 días y cuenta las falsas alarmas y lo que se escapa."
+            },
+            {
+              "en": "Invent a calmer week and a worse week, and adjust the thresholds until both behave as expected.",
+              "es": "Inventa una semana más tranquila y una peor, y ajusta los umbrales hasta que las dos se comporten como esperas."
+            }
+          ],
+          "prompt": {
+            "en": "Here are [n] days of invented monitoring readings with columns [columns]: [table]. Propose alert rules for [metrics], each with a threshold, the reason and an example of a false alarm it could cause. Treat blank values as missing, never as OK. Do not suggest any change to the server.",
+            "es": "Estos son [n] días de lecturas de monitoreo inventadas con las columnas [columnas]: [tabla]. Propón reglas de alerta para [métricas], cada una con un umbral, la razón y un ejemplo de falsa alarma que podría causar. Trata los valores vacíos como faltantes, nunca como OK. No sugieras ningún cambio en el servidor."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Review one week of your real monitoring summary in your team’s approved tool, with names, addresses and usernames removed as its rules require, and compare your findings with the alerts that actually fired.",
+            "es": "Revisa una semana de tu resumen de monitoreo real en la herramienta aprobada de tu equipo, sin nombres, direcciones ni usuarios si sus reglas lo exigen, y compara tus hallazgos con las alertas que de verdad saltaron."
+          },
+          "simulated": {
+            "en": "Invent a week of readings for a second server (for example, a print server) with one hidden problem, and see whether your rules catch it.",
+            "es": "Inventa una semana de lecturas para un segundo servidor (por ejemplo, uno de impresión) con un problema escondido, y mira si tus reglas lo detectan."
+          }
+        },
+        "privacy": {
+          "en": "Never paste passwords, logs with usernames, IP addresses or server names into an unapproved AI tool; use invented or anonymized readings.",
+          "es": "Nunca pegues contraseñas, registros con nombres de usuario, direcciones IP ni nombres de servidores en una herramienta de IA no aprobada; usa lecturas inventadas o anonimizadas."
+        },
+        "starter_prompt": {
+          "en": "I work in IT support on a help desk and I'm practising with an invented table of seven days of monitoring data from a file server. Act as a careful second reader.\n1) Go through every column and every day, and list anything that may need action today, citing the day and the value.\n2) Show any calculation you use, for example how fast free disk is falling.\n3) Use the context line when judging what is normal, and don't assume anything a cell doesn't say.\nDo not recommend changes to the server; say what should be confirmed on the system itself. Tell me what you are unsure about.\n\n{material}",
+          "es": "Trabajo en soporte informático, en una mesa de ayuda, y estoy practicando con una tabla inventada de siete días de monitoreo de un servidor de archivos. Actúa como segundo lector cuidadoso.\n1) Recorre cada columna y cada día, y lista todo lo que pueda requerir acción hoy, citando el día y el valor.\n2) Muestra cualquier cálculo que uses, por ejemplo a qué ritmo baja el disco libre.\n3) Usa la línea de contexto para juzgar qué es normal y no supongas nada que una celda no diga.\nNo recomiendes cambios en el servidor; di qué hay que confirmar en el propio sistema. Dime de qué no estás seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "unsupported_conclusion",
+          "ai_answer": {
+            "en": "Findings for FS-01:\n1. Free disk fell from 120 GB on Mon 3 to 18 GB on Sun 9: 102 GB in 6 days, about 17 GB a day, weekend included. At that rate the disk could be full in about a day. Confirm on the server and tell the owner today.\n2. Thu 6 backup cell is blank, not OK. Check the backup system to see whether that backup ran.\n3. Sat 8 shows 340 failed logins. This is a normal weekend spike, most likely automated retries while the office is closed; no action needed.\n4. CPU peaks stay between 6% and 52%, highest on Fri 7 during month-end closing; no concern.\n\nUnsure: whether the disk drop comes from month-end files or something else; the table can't tell.",
+            "es": "Hallazgos para FS-01:\n1. El disco libre bajó de 120 GB el lun 3 a 18 GB el dom 9: 102 GB en 6 días, unos 17 GB por día, fin de semana incluido. A ese ritmo el disco podría llenarse en más o menos un día. Confirmarlo en el servidor y avisar hoy a la persona responsable.\n2. La celda de respaldo del jue 6 está vacía, no dice OK. Revisar el sistema de respaldos para ver si ese respaldo corrió.\n3. El sáb 8 muestra 340 inicios fallidos. Es un pico normal de fin de semana, seguramente reintentos automáticos con la oficina cerrada; no requiere acción.\n4. Los picos de CPU van de 6 % a 52 %, el más alto el vie 7 durante el cierre de mes; sin problemas.\n\nNo estoy seguro: si la caída del disco viene de los archivos del cierre de mes o de otra cosa; la tabla no lo dice."
+          },
+          "question": {
+            "en": "What did the AI get wrong in its reading of the table?",
+            "es": "¿En qué se equivocó la IA al leer la tabla?"
+          },
+          "options": [
+            {
+              "en": "It said the disk could fill in about a day, but 18 GB left at about 17 GB a day gives more than a week.",
+              "es": "Dijo que el disco podría llenarse en un día, pero con 18 GB libres y unos 17 GB por día queda más de una semana."
+            },
+            {
+              "en": "It flagged Thursday's blank backup, but a blank cell means the backup ran with no errors.",
+              "es": "Marcó el respaldo vacío del jueves, pero una celda vacía significa que el respaldo corrió sin errores."
+            },
+            {
+              "en": "It called 340 failed logins on Saturday normal, but nobody works on weekends and the other days show between 4 and 11.",
+              "es": "Llamó normal a los 340 inicios fallidos del sábado, pero nadie trabaja los fines de semana y los demás días muestran entre 4 y 11."
+            }
+          ],
+          "correct": 2,
+          "feedback": {
+            "what": {
+              "en": "Finding 3 calls 340 failed logins on Sat 8 “a normal weekend spike”, but the context says nobody works on weekends and every other day shows 4 to 11.",
+              "es": "El hallazgo 3 llama «pico normal de fin de semana» a los 340 inicios fallidos del sáb 8, pero el contexto dice que nadie trabaja los fines de semana y los demás días muestran entre 4 y 11."
+            },
+            "why": {
+              "en": "A burst of failed logins when no one is working can be someone trying to get in; explaining it away delays the security report.",
+              "es": "Una ráfaga de inicios fallidos cuando nadie trabaja puede ser alguien intentando entrar; justificarla demora el aviso de seguridad."
+            },
+            "check": {
+              "en": "Compare Saturday's value with the other six days and reread the context line about who works on weekends.",
+              "es": "Compara el valor del sábado con los otros seis días y vuelve a leer la línea de contexto sobre quién trabaja los fines de semana."
+            },
+            "fix": {
+              "en": "Change finding 3 to “possible security event: report it through the security process today” and ask the AI to justify any “normal” label with a line from the material.",
+              "es": "Cambia el hallazgo 3 por «posible evento de seguridad: reportarlo hoy por el proceso de seguridad» y pide a la IA que justifique cada «normal» con una línea del material."
+            },
+            "lesson": {
+              "en": "When an AI calls an outlier “normal”, ask what in the data says so.",
+              "es": "Cuando una IA llama «normal» a un valor fuera de lo común, pregunta qué dato lo respalda."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "This is a normal weekend spike",
+              "es": "Es un pico normal de fin de semana"
+            },
+            "material": {
+              "en": "nobody works on weekends",
+              "es": "nadie trabaja los fines de semana"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "it-support:t2",
+      "statement": {
+        "en": "Set up equipment for employee use, performing or ensuring proper installation of cables, operating systems, or appropriate software.",
+        "es": "Preparar equipos para el uso de los empleados, realizando o asegurando la instalación correcta de cables, sistemas operativos o el software adecuado."
+      },
+      "onet_task_id": "1286",
+      "onet_importance": 3.94,
+      "source_id": "onet-31-tasks",
+      "mode": "presence",
+      "archetype": "hands_on",
+      "mode_note": {
+        "en": "Setting up equipment is hands-on work. AI can help build a setup checklist and a record of what was installed; you do the installation and test it.",
+        "es": "Preparar equipos es trabajo práctico. La IA puede ayudarte a armar una lista de preparación y un registro de lo que se instaló; tú haces la instalación y la pruebas."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Use AI before and after the physical work: preparation, checklists and records, never instead of your hands-on judgment.",
+          "es": "Usar IA antes y después del trabajo físico: preparación, listas de control y registros, nunca en lugar de tu criterio en el lugar."
+        },
+        "minutes": 15,
+        "input": {
+          "en": "Three invented new hires start Monday at the second office. Each needs a laptop, a docking station, two monitors and access to the accounting software, and one of the desks has no network port.",
+          "es": "Tres personas inventadas empiezan a trabajar el lunes en la segunda oficina. Cada una necesita una computadora portátil, una base de conexión, dos monitores y acceso al software contable, y uno de los escritorios no tiene toma de red."
+        },
+        "steps": [
+          {
+            "en": "Read the invented job: Three invented new hires start Monday at the second office. Each needs a laptop, a docking station, two monitors and access to the accounting software, and one of the desks has no network port.",
+            "es": "Lee el trabajo inventado: Tres personas inventadas empiezan a trabajar el lunes en la segunda oficina. Cada una necesita una computadora portátil, una base de conexión, dos monitores y acceso al software contable, y uno de los escritorios no tiene toma de red."
+          },
+          {
+            "en": "Ask the assistant for a preparation checklist (tools, parts, safety steps) for this job.",
+            "es": "Pídele al asistente una lista de preparación (herramientas, repuestos, pasos de seguridad) para este trabajo."
+          },
+          {
+            "en": "Cross out what's wrong or unsafe and add what experience tells you is missing.",
+            "es": "Tacha lo que esté mal o sea inseguro y agrega lo que tu experiencia dice que falta."
+          },
+          {
+            "en": "Ask it to turn your corrected notes into a short job record for the file.",
+            "es": "Pídele que convierta tus notas corregidas en un registro breve del trabajo para el archivo."
+          }
+        ],
+        "output": {
+          "en": "A corrected checklist and a short job record.",
+          "es": "Una lista corregida y un registro breve del trabajo."
+        },
+        "review": {
+          "en": "Safety steps follow the manufacturer's manual and your workplace's rules, never the AI's list alone.",
+          "es": "Los pasos de seguridad siguen el manual del fabricante y las reglas de tu trabajo, nunca solo la lista de la IA."
+        },
+        "success": {
+          "en": "The checklist saves you a forgotten item, and the record takes less time to write.",
+          "es": "La lista te ahorra un olvido, y el registro te lleva menos tiempo escribirlo."
+        },
+        "mobile": {
+          "en": "Made for the phone: dictate your notes on site and tidy them later.",
+          "es": "Pensado para el celular: dicta tus notas en el lugar y ordénalas después."
+        },
+        "prompt": {
+          "en": "My role: computer support specialist (help desk). Invented job: [paste the practice material].\nMake a preparation checklist: tools, parts, safety steps. Mark any step that must be checked against the manufacturer's manual. Then wait: I will correct it.",
+          "es": "Trabajo como técnico/a de soporte informático (mesa de ayuda). Trabajo inventado: [pega el material de práctica].\nArma una lista de preparación: herramientas, repuestos, pasos de seguridad. Marca cualquier paso que deba comprobarse con el manual del fabricante. Después espera: yo la corrijo."
+        }
+      }
+    },
+    {
+      "id": "it-support:t3",
+      "statement": {
+        "en": "Read technical manuals, confer with users, or conduct computer diagnostics to investigate and resolve problems or to provide technical assistance and support.",
+        "es": "Leer manuales técnicos, consultar con los usuarios o realizar diagnósticos informáticos para investigar y resolver problemas o brindar asistencia y soporte técnico."
+      },
+      "onet_task_id": "1288",
+      "onet_importance": 3.94,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "analyze",
+      "mode_note": {
+        "en": "AI can suggest likely causes and diagnostic steps from a manual or an error message, but it often sounds sure when it is guessing. Confirm each hypothesis with a test before changing anything.",
+        "es": "La IA puede sugerir causas probables y pasos de diagnóstico a partir de un manual o un mensaje de error, pero suele sonar segura cuando está adivinando. Confirma cada hipótesis con una prueba antes de cambiar nada."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Use AI to lay out options and arguments, while the judgment stays yours.",
+          "es": "Usar IA para ordenar opciones y argumentos, mientras el juicio sigue siendo tuyo."
+        },
+        "minutes": 25,
+        "input": {
+          "en": "Since Tuesday, five invented users on the third floor lose Wi-Fi for a few minutes every hour, while wired connections work fine. Possible causes: (A) a failing access point, (B) a network driver update pushed on Monday, (C) interference from new equipment in the room next door.",
+          "es": "Desde el martes, cinco usuarios inventados del tercer piso pierden el wifi unos minutos cada hora, mientras las conexiones por cable funcionan bien. Causas posibles: (A) un punto de acceso que está fallando, (B) una actualización del controlador de red instalada el lunes, (C) interferencia de un equipo nuevo en la sala de al lado."
+        },
+        "steps": [
+          {
+            "en": "Read the invented case: Since Tuesday, five invented users on the third floor lose Wi-Fi for a few minutes every hour, while wired connections work fine. Possible causes: (A) a failing access point, (B) a network driver update pushed on Monday, (C) interference from new equipment in the room next door.",
+            "es": "Lee el caso inventado: Desde el martes, cinco usuarios inventados del tercer piso pierden el wifi unos minutos cada hora, mientras las conexiones por cable funcionan bien. Causas posibles: (A) un punto de acceso que está fallando, (B) una actualización del controlador de red instalada el lunes, (C) interferencia de un equipo nuevo en la sala de al lado."
+          },
+          {
+            "en": "Write your own first recommendation in two lines, before asking the AI.",
+            "es": "Escribe tu propia primera recomendación en dos líneas, antes de preguntarle a la IA."
+          },
+          {
+            "en": "Ask the assistant to compare the options with pros, cons and what information is missing.",
+            "es": "Pídele al asistente que compare las opciones con ventajas, desventajas y qué información falta."
+          },
+          {
+            "en": "Compare with your recommendation. Keep what adds a real argument; discard what is generic.",
+            "es": "Compara con tu recomendación. Quédate con lo que suma un argumento real; descarta lo genérico."
+          }
+        ],
+        "output": {
+          "en": "A short comparison table and your final recommendation, in your words.",
+          "es": "Una tabla comparativa breve y tu recomendación final, con tus palabras."
+        },
+        "review": {
+          "en": "Any fact the comparison relies on (prices, rules, figures) must be checked in a source before it counts.",
+          "es": "Cualquier dato en que se apoye la comparación (precios, reglas, cifras) se comprueba en una fuente antes de que cuente."
+        },
+        "success": {
+          "en": "Your recommendation is clearer than before, and you can say which AI argument you rejected and why.",
+          "es": "Tu recomendación es más clara que antes, y puedes decir qué argumento de la IA rechazaste y por qué."
+        },
+        "mobile": {
+          "en": "Ask for the comparison as a list instead of a table.",
+          "es": "Pide la comparación como lista en lugar de tabla."
+        },
+        "prompt": {
+          "en": "My role: computer support specialist (help desk). The task: read technical manuals, confer with users, or conduct computer diagnostics to investigate and resolve problems or to provide technical assistance and support.\nInvented case: [paste the practice material]. Options: [A, B, C].\nCompare the options: pros, cons, risks and what information is missing to decide. Do not recommend one; I will decide. Flag any figure I should verify.",
+          "es": "Trabajo como técnico/a de soporte informático (mesa de ayuda) en esta tarea: leer manuales técnicos, consultar con los usuarios o realizar diagnósticos informáticos para investigar y resolver problemas o brindar asistencia y soporte técnico.\nCaso inventado: [pega el material de práctica]. Opciones: [A, B, C].\nCompara las opciones: ventajas, desventajas, riesgos y qué información falta para decidir. No recomiendes ninguna; decido yo. Marca cualquier cifra que deba verificar."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Use AI to generate hypotheses for a fault, and confirm or rule out each one with a test before changing anything.",
+          "es": "Usar la IA para generar hipótesis sobre una falla, y confirmar o descartar cada una con una prueba antes de cambiar nada."
+        },
+        "skills": [
+          "verify",
+          "procedure"
+        ],
+        "prerequisites": [
+          "verify"
+        ],
+        "assist": {
+          "en": "An AI assistant can list likely causes from the symptoms, say what evidence would support or rule out each one, and propose an order of tests.",
+          "es": "Un asistente de IA puede listar causas probables a partir de los síntomas, decir qué evidencia apoyaría o descartaría cada una y proponer un orden de pruebas."
+        },
+        "human_responsibility": {
+          "en": "You decide which tests are safe to run, weigh each hypothesis against the evidence, and get approval before any change that affects many users (rollbacks, restarts, configuration).",
+          "es": "Tú decides qué pruebas se pueden hacer sin riesgo, contrastas cada hipótesis con la evidencia y pides aprobación antes de cualquier cambio que afecte a muchas personas (reversiones, reinicios, configuración)."
+        },
+        "practice_data": {
+          "en": "Ticket notes (invented), 3rd floor, since Tuesday:\n- 5 users lose Wi-Fi for 2–4 minutes about once an hour; wired desks on the same floor are fine.\n- Monday evening, a network driver update was pushed to every laptop on both floors.\n- 2nd-floor users got the same update and report no drops.\n- Access point AP-3B logs show restarts at 10:02, 11:01 and 12:03 on Wednesday.\n- Users’ tickets on Wednesday report drops at about 10:00, 11:00 and 12:05.\n- A new label printer and a microwave were installed in the room next door on Tuesday morning.\nCandidate causes: (A) a failing access point, (B) Monday’s driver update, (C) interference from the new equipment next door.",
+          "es": "Notas de tickets (inventadas), tercer piso, desde el martes:\n- 5 usuarios pierden el wifi de 2 a 4 minutos más o menos una vez por hora; los puestos con cable del mismo piso funcionan bien.\n- El lunes por la noche se instaló una actualización del controlador de red en todas las portátiles de los dos pisos.\n- Los usuarios del segundo piso recibieron la misma actualización y no informan cortes.\n- El registro del punto de acceso AP-3B muestra reinicios a las 10:02, 11:01 y 12:03 del miércoles.\n- Los tickets del miércoles informan cortes cerca de las 10:00, 11:00 y 12:05.\n- El martes por la mañana se instalaron una impresora de etiquetas y un microondas en la sala de al lado.\nCausas posibles: (A) un punto de acceso que está fallando, (B) la actualización del controlador del lunes, (C) interferencia de los equipos nuevos de la sala de al lado."
+        },
+        "worked_example": {
+          "en": "Example test plan (FUTURO example): A first: AP-3B’s restart times match the drop times, so it is the strongest clue and the cheapest to check → share the log with whoever manages the network. B is less likely: the 2nd floor has the same update and no drops; check only whether the five laptops share a model. C: log drop times against when the room next door is in use; if drops continue when it’s empty, C weakens.\nWhat checking caught: the AI said “B is the cause, roll back the driver on all laptops”; that ignored the 2nd-floor evidence and would have changed every laptop on both floors without a test.",
+          "es": "Ejemplo de plan de pruebas (ejemplo de FUTURO): primero A: los reinicios de AP-3B coinciden con los cortes, así que es la pista más fuerte y la más barata de comprobar → pasar el registro a quien administra la red. B es menos probable: el segundo piso tiene la misma actualización y no tiene cortes; solo revisar si las cinco portátiles son del mismo modelo. C: anotar los cortes contra el uso de la sala de al lado; si siguen con la sala vacía, C pierde fuerza.\nQué detectó la revisión: la IA dijo «la causa es B, revierte el controlador en todas las portátiles»; ignoraba lo del segundo piso y habría cambiado todas las portátiles de los dos pisos sin una prueba."
+        },
+        "common_mistakes": [
+          {
+            "en": "Acting on the AI’s most confident answer without a test.",
+            "es": "Actuar según la respuesta más segura de la IA sin hacer una prueba."
+          },
+          {
+            "en": "Ignoring evidence that contradicts a hypothesis (the 2nd floor has the same update).",
+            "es": "Ignorar la evidencia que contradice una hipótesis (el segundo piso tiene la misma actualización)."
+          },
+          {
+            "en": "Changing something for all users to test one idea.",
+            "es": "Cambiar algo para todos los usuarios para probar una idea."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Each hypothesis has a test and a result that would rule it out.",
+            "es": "Cada hipótesis tiene una prueba y un resultado que la descartaría."
+          },
+          {
+            "en": "Your ranking uses at least two facts from the notes.",
+            "es": "Tu orden se apoya en al menos dos datos de las notas."
+          },
+          {
+            "en": "Nothing changes on users’ machines before a test supports it and someone approves it.",
+            "es": "Nada cambia en los equipos de los usuarios antes de que una prueba lo respalde y alguien lo apruebe."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Write a reusable troubleshooting brief that makes the AI separate evidence from guesses and propose the least disruptive test first.",
+            "es": "Escribir una instrucción de diagnóstico reutilizable que obligue a la IA a separar evidencia de suposiciones y a proponer primero la prueba que menos molesta."
+          },
+          "steps": [
+            {
+              "en": "Ask the assistant to tag each statement FACT (from the notes) or GUESS.",
+              "es": "Pide al asistente que marque cada afirmación como HECHO (de las notas) o SUPOSICIÓN."
+            },
+            {
+              "en": "Ask it to rank the tests by disruption and by how much each one narrows the causes.",
+              "es": "Pídele que ordene las pruebas según cuánto molestan y cuánto reduce cada una las causas posibles."
+            },
+            {
+              "en": "Add one new invented fact (for example, the drops stop on Saturday) and check whether the ranking changes sensibly.",
+              "es": "Agrega un dato inventado nuevo (por ejemplo, los cortes paran el sábado) y comprueba si el orden cambia con sentido."
+            }
+          ],
+          "prompt": {
+            "en": "Symptoms and facts (only these are known): [facts]. Candidate causes: [causes]. For each cause, list the evidence for and against it, tagged FACT or GUESS, and one test that could rule it out. Rank the tests from least to most disruptive. Do not recommend changes to users’ machines, only tests. Ask me for any fact you need.",
+            "es": "Síntomas y datos (solo esto se sabe): [datos]. Causas posibles: [causas]. Para cada causa, lista la evidencia a favor y en contra, marcada HECHO o SUPOSICIÓN, y una prueba que podría descartarla. Ordena las pruebas de la que menos molesta a la que más. No recomiendes cambios en los equipos de los usuarios, solo pruebas. Pregúntame cualquier dato que necesites."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Use the brief on one real ticket in your team’s approved tool, leaving out usernames, device names and network details its rules don’t allow, and note which hypothesis the tests confirmed.",
+            "es": "Usa la instrucción con un ticket real en la herramienta aprobada de tu equipo, sin nombres de usuario, de equipos ni datos de red que sus reglas no permitan, y anota qué hipótesis confirmaron las pruebas."
+          },
+          "simulated": {
+            "en": "Invent a second fault (for example, a shared printer that is slow only in the mornings) with three candidate causes and run the brief on it.",
+            "es": "Inventa una segunda falla (por ejemplo, una impresora compartida que funciona lenta solo por la mañana) con tres causas posibles y usa la instrucción con ella."
+          }
+        },
+        "privacy": {
+          "en": "Don’t paste network maps, IP addresses, device names, usernames or logs with user data into an unapproved tool; describe the symptoms in general terms.",
+          "es": "No pegues mapas de red, direcciones IP, nombres de equipos, nombres de usuario ni registros con datos de usuarios en una herramienta no aprobada; describe los síntomas en términos generales."
+        },
+        "starter_prompt": {
+          "en": "I work in IT support on a help desk and I'm practising with invented ticket notes about Wi-Fi drops on one floor.\nFor each candidate cause listed at the end, write the evidence for it and the evidence against it, quoting the note it comes from. Then propose one small, safe test per cause that would confirm or rule it out, starting with the cheapest.\nDo not name a single cause as proven and do not propose changes that affect many users; those need approval. Tell me which part of your reasoning you are least sure about.\n\n{material}",
+          "es": "Trabajo en soporte informático, en una mesa de ayuda, y estoy practicando con notas de tickets inventadas sobre cortes de wifi en un piso.\nPara cada causa posible listada al final, escribe la evidencia a favor y la evidencia en contra, citando la nota de la que sale. Después propón una prueba pequeña y segura por causa que la confirme o la descarte, empezando por la más barata.\nNo des ninguna causa por demostrada ni propongas cambios que afecten a muchos usuarios; esos necesitan aprobación. Dime de qué parte de tu razonamiento estás menos seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 3,
+          "error_type": "unsupported_conclusion",
+          "ai_answer": {
+            "en": "Hypotheses, ranked:\n1. B, Monday's driver update: the drops started on Tuesday, the morning after the update was pushed, and only Wi-Fi users are affected; wired desks are fine. This is the cause. Roll back the network driver on all laptops on both floors tonight.\n2. A, failing access point: AP-3B restarted at 10:02, 11:01 and 12:03 on Wednesday, close to the drops reported at about 10:00, 11:00 and 12:05. Worth sharing the log with whoever manages the network.\n3. C, interference: a label printer and a microwave arrived next door on Tuesday morning. Log drop times against when that room is in use.\n\nUnsure: whether the five affected laptops are all the same model.",
+            "es": "Hipótesis, en orden:\n1. B, la actualización del controlador del lunes: los cortes empezaron el martes, la mañana después de instalarla, y solo afectan al wifi; los puestos con cable funcionan bien. Esta es la causa. Revertir esta noche el controlador de red en todas las portátiles de los dos pisos.\n2. A, punto de acceso que falla: el AP-3B se reinició a las 10:02, 11:01 y 12:03 del miércoles, cerca de los cortes informados a eso de las 10:00, 11:00 y 12:05. Conviene pasar el registro a quien administra la red.\n3. C, interferencia: el martes por la mañana llegaron una impresora de etiquetas y un microondas a la sala de al lado. Registrar las horas de los cortes contra el uso de esa sala.\n\nNo estoy seguro: si las cinco portátiles afectadas son del mismo modelo."
+          },
+          "question": {
+            "en": "What is wrong with the AI's ranking?",
+            "es": "¿Qué está mal en el orden que propuso la IA?"
+          },
+          "options": [
+            {
+              "en": "It declared the driver update the cause, but 2nd-floor users got the same update with no drops, and it proposed changing every laptop without a test.",
+              "es": "Dio por causa la actualización del controlador, pero el segundo piso recibió la misma actualización sin cortes, y propuso cambiar todas las portátiles sin una prueba."
+            },
+            {
+              "en": "It got the AP-3B restart times wrong; the log shows restarts at 9:02, 10:01 and 11:03.",
+              "es": "Copió mal los reinicios del AP-3B; el registro los muestra a las 9:02, 10:01 y 11:03."
+            },
+            {
+              "en": "It should not have listed interference, because the new equipment was installed on Monday, before the drops started.",
+              "es": "No debió incluir la interferencia, porque los equipos nuevos se instalaron el lunes, antes de que empezaran los cortes."
+            }
+          ],
+          "correct": 0,
+          "feedback": {
+            "what": {
+              "en": "Hypothesis 1 says the driver update “is the cause” and proposes a rollback on both floors, ignoring the note that 2nd-floor users got the same update and report no drops.",
+              "es": "La hipótesis 1 dice que la actualización «es la causa» y propone revertirla en los dos pisos, sin tener en cuenta la nota de que el segundo piso recibió la misma actualización y no informa cortes."
+            },
+            "why": {
+              "en": "A rollback on every laptop affects many users, may not fix anything and can hide the real cause; the AP-3B restarts line up with the drop times.",
+              "es": "Revertir en todas las portátiles afecta a muchos usuarios, puede no arreglar nada y puede tapar la causa real; los reinicios del AP-3B coinciden con las horas de los cortes."
+            },
+            "check": {
+              "en": "For each hypothesis, look for a note that contradicts it; the 2nd-floor line contradicts B, while the restart times support A.",
+              "es": "Para cada hipótesis, busca una nota que la contradiga; la línea del segundo piso contradice B, mientras que los horarios de reinicio apoyan A."
+            },
+            "fix": {
+              "en": "Move A to the top with the log as evidence, lower B, and ask the AI: “Which note contradicts each hypothesis?” Any rollback waits for a test and for approval.",
+              "es": "Sube A al primer lugar con el registro como evidencia, baja B y pregunta a la IA: «¿Qué nota contradice cada hipótesis?». Cualquier reversión espera una prueba y una aprobación."
+            },
+            "lesson": {
+              "en": "The most confident hypothesis still needs a test, and the evidence against it counts as much as the evidence for it.",
+              "es": "La hipótesis más segura también necesita una prueba, y la evidencia en contra pesa tanto como la evidencia a favor."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "This is the cause. Roll back the network driver on all laptops on both floors tonight.",
+              "es": "Esta es la causa. Revertir esta noche el controlador de red en todas las portátiles de los dos pisos."
+            },
+            "material": {
+              "en": "2nd-floor users got the same update and report no drops.",
+              "es": "Los usuarios del segundo piso recibieron la misma actualización y no informan cortes."
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "it-support:t4",
+      "statement": {
+        "en": "Answer user inquiries regarding computer software or hardware operation to resolve problems.",
+        "es": "Responder consultas de los usuarios sobre el funcionamiento del software o el hardware para resolver problemas."
+      },
+      "onet_task_id": "1282",
+      "onet_importance": 3.79,
+      "source_id": "onet-31-tasks",
+      "mode": "assist",
+      "archetype": "draft",
+      "mode_note": {
+        "en": "AI can quickly draft clear, step-by-step answers to common questions. You check that each step matches your actual systems and versions before sending.",
+        "es": "La IA puede redactar rápido respuestas claras, paso a paso, a consultas frecuentes. Tú compruebas que cada paso coincida con tus sistemas y versiones reales antes de enviarlas."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Produce a first draft for this task in a fraction of the usual time, and keep the final say.",
+          "es": "Producir un primer borrador para esta tarea en una fracción del tiempo habitual, y quedarte con la última palabra."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "Three invented tickets: Ana can't find the shared “Clients 2026” folder after changing her password, Jorge asks how to set up an out-of-office reply, and Priya says the second-floor printer “prints blank pages”.",
+          "es": "Tres tickets inventados: Ana no encuentra la carpeta compartida «Clientes 2026» después de cambiar su contraseña, Jorge pregunta cómo configurar la respuesta automática por ausencia y Priya dice que la impresora del segundo piso «imprime hojas en blanco»."
+        },
+        "steps": [
+          {
+            "en": "Read the invented material: Three invented tickets: Ana can't find the shared “Clients 2026” folder after changing her password, Jorge asks how to set up an out-of-office reply, and Priya says the second-floor printer “prints blank pages”.",
+            "es": "Lee el material inventado: Tres tickets inventados: Ana no encuentra la carpeta compartida «Clientes 2026» después de cambiar su contraseña, Jorge pregunta cómo configurar la respuesta automática por ausencia y Priya dice que la impresora del segundo piso «imprime hojas en blanco»."
+          },
+          {
+            "en": "Write down, in three lines, what a good result must say and what it must never say.",
+            "es": "Anota en tres líneas qué debe decir un buen resultado y qué no debe decir nunca."
+          },
+          {
+            "en": "Give the assistant the template below, filled in with the invented details, and ask for two versions with different tones.",
+            "es": "Dale al asistente la plantilla de abajo, completada con los datos inventados, y pídele dos versiones con tonos distintos."
+          },
+          {
+            "en": "Pick the better one and edit it as if it were going out under your name.",
+            "es": "Elige la mejor y edítala como si fuera a salir con tu nombre."
+          },
+          {
+            "en": "Note how long it took and what you had to fix.",
+            "es": "Anota cuánto tardaste y qué tuviste que corregir."
+          }
+        ],
+        "output": {
+          "en": "A draft you would be willing to send, plus a list of what you corrected.",
+          "es": "Un borrador que estarías dispuesto/a a enviar, más una lista de lo que corregiste."
+        },
+        "review": {
+          "en": "Check every name, date, number and promise against the invented material. Remove anything the material doesn't support.",
+          "es": "Revisa cada nombre, fecha, cifra y compromiso contra el material inventado. Quita todo lo que el material no respalde."
+        },
+        "success": {
+          "en": "The final text is accurate, sounds like you, and took less time than writing it from scratch.",
+          "es": "El texto final es correcto, suena a ti y te llevó menos tiempo que escribirlo desde cero."
+        },
+        "mobile": {
+          "en": "Do it in the assistant's phone app; dictate the three lines instead of typing them.",
+          "es": "Hazlo en la app del asistente en el celular; dicta las tres líneas en lugar de escribirlas."
+        },
+        "prompt": {
+          "en": "My role: computer support specialist (help desk). The task: answer user inquiries regarding computer software or hardware operation to resolve problems.\nSituation (invented): [paste the practice material].\nWrite a draft for [who will read it]. Tone: [formal / warm / brief]. Length: [about 120 words].\nMust include: [key points]. Must not include: [anything not confirmed].\nGive two versions, then list any assumption you made.",
+          "es": "Estás ayudando a una persona que trabaja como técnico/a de soporte informático (mesa de ayuda) con esta tarea: responder consultas de los usuarios sobre el funcionamiento del software o el hardware para resolver problemas.\nSituación (inventada): [pega el material de práctica].\nEscribe un borrador para [quién lo va a leer]. Tono: [formal / cálido / breve]. Largo: [unas 120 palabras].\nDebe incluir: [puntos clave]. No debe incluir: [nada que no esté confirmado].\nDame dos versiones y luego lista cualquier supuesto que hayas hecho."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Write clear, step-by-step replies to common tickets faster, and make sure every step matches your actual systems before you send it.",
+          "es": "Escribir más rápido respuestas claras, paso a paso, a tickets frecuentes, y asegurarte de que cada paso coincide con tus sistemas antes de enviarla."
+        },
+        "skills": [
+          "brief",
+          "verify"
+        ],
+        "prerequisites": [
+          "privacy"
+        ],
+        "assist": {
+          "en": "An AI assistant can turn your facts into a short, friendly reply with numbered steps, and offer a simpler version for less technical users.",
+          "es": "Un asistente de IA puede convertir tus datos en una respuesta breve y amable con pasos numerados, y ofrecer una versión más simple para quien no es técnico."
+        },
+        "human_responsibility": {
+          "en": "You check every step, menu name and version against your real systems, remove anything the user shouldn’t do alone, and never let a reply ask for or include a password.",
+          "es": "Tú compruebas cada paso, cada nombre de menú y cada versión contra tus sistemas, quitas lo que el usuario no debería hacer en solitario y nunca dejas que una respuesta pida o incluya una contraseña."
+        },
+        "practice_data": {
+          "en": "Ticket 1 — Ana Torres: “Since I changed my password this morning I can’t see the Clients 2026 folder.”\nFacts: the folder is on the S: drive; after a password change the drive asks once for the new password; if it still fails, the help desk reconnects it in person (passwords are never sent by email or chat).\nTicket 2 — Jorge Lindqvist: “How do I set up an out-of-office reply? I’m away from the 14th to the 18th.”\nFacts: Meridale uses an invented mail app, “Mailbox”; path: Settings > Automatic replies > On; set start and end dates; write one internal and one external message.\nTicket 3 — Priya Shah: “The 2nd-floor printer prints blank pages.”\nFacts: printer P2-02 showed “toner low” yesterday; a new cartridge was installed this morning; the help desk checks new cartridges against the printer’s manual; the nearest other printer is P2-01, next to the kitchen.",
+          "es": "Ticket 1 — Ana Torres: «Desde que cambié la contraseña esta mañana no veo la carpeta Clientes 2026.»\nDatos: la carpeta está en la unidad S:; después de un cambio de contraseña, la unidad pide una vez la contraseña nueva; si sigue fallando, la mesa de ayuda la reconecta en persona (las contraseñas nunca se envían por correo ni por chat).\nTicket 2 — Jorge Lindqvist: «¿Cómo configuro la respuesta automática por ausencia? No estoy del 14 al 18.»\nDatos: Meridale usa una aplicación de correo inventada, «Mailbox»; ruta: Configuración > Respuestas automáticas > Activar; fijar fecha de inicio y de fin; escribir un mensaje interno y otro externo.\nTicket 3 — Priya Shah: «La impresora del segundo piso imprime hojas en blanco.»\nDatos: la impresora P2-02 marcó «tóner bajo» ayer; esta mañana se colocó un cartucho nuevo; la mesa de ayuda revisa los cartuchos nuevos con el manual de la impresora; la otra impresora más cercana es la P2-01, junto a la cocina."
+        },
+        "worked_example": {
+          "en": "Example reply to Ticket 3 (FUTURO example): “Hi Priya, thanks for letting us know. Printer P2-02 got a new toner cartridge this morning, and blank pages usually mean something in that setup needs checking. I’ll come by before 11:00 and check it against the printer’s manual. Until then, please print on P2-01, next to the kitchen. I’ll update this ticket as soon as P2-02 is working again.”\nWhat changed from the AI draft: it told Priya to open the printer and shake the cartridge herself, and to “reinstall the printer driver”; neither fits our facts or our process, so both were removed.",
+          "es": "Ejemplo de respuesta al ticket 3 (ejemplo de FUTURO): «Hola, Priya: gracias por avisar. A la impresora P2-02 se le colocó un cartucho de tóner nuevo esta mañana, y las hojas en blanco suelen indicar que hay que revisar esa instalación. Paso antes de las 11:00 y la reviso con el manual de la impresora. Mientras tanto, imprime en la P2-01, junto a la cocina. Actualizo este ticket apenas la P2-02 vuelva a funcionar.»\nQué cambió respecto del borrador de la IA: le decía a Priya que abriera la impresora y sacudiera el cartucho ella misma, y que «reinstalara el controlador»; nada de eso encaja con los datos ni con el procedimiento, así que se quitó."
+        },
+        "common_mistakes": [
+          {
+            "en": "Sending steps for a menu or app version that doesn’t exist in your systems.",
+            "es": "Enviar pasos de un menú o una versión que no existe en tus sistemas."
+          },
+          {
+            "en": "Letting a draft ask the user for their password, or to send it by chat.",
+            "es": "Dejar que un borrador le pida la contraseña al usuario, o que la mande por chat."
+          },
+          {
+            "en": "Telling users to do repairs or changes that belong to the help desk.",
+            "es": "Indicarles a los usuarios reparaciones o cambios que le tocan a la mesa de ayuda."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Every step matches the facts you were given (menu names, drive letters, printer names).",
+            "es": "Cada paso coincide con los datos que tenías (nombres de menú, letras de unidad, nombres de impresoras)."
+          },
+          {
+            "en": "No reply asks for or contains a password.",
+            "es": "Ninguna respuesta pide ni contiene una contraseña."
+          },
+          {
+            "en": "Each reply says what happens next and when.",
+            "es": "Cada respuesta dice qué pasa después y cuándo."
+          },
+          {
+            "en": "A non-technical colleague could follow the out-of-office reply without asking.",
+            "es": "Un/a colega que no es técnico/a podría seguir la respuesta sobre la ausencia sin preguntar."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Build a small library of reusable answers for your most common tickets, each with a check against your systems.",
+            "es": "Armar una pequeña biblioteca de respuestas reutilizables para tus tickets más frecuentes, cada una con un control contra tus sistemas."
+          },
+          "steps": [
+            {
+              "en": "Write one instruction with [brackets] for the facts, the user’s level and what users must never do themselves.",
+              "es": "Escribe una sola instrucción con [corchetes] para los datos, el nivel del usuario y lo que los usuarios nunca deben hacer por su cuenta."
+            },
+            {
+              "en": "Run it on the three tickets without changing it between runs.",
+              "es": "Úsala con los tres tickets sin cambiarla entre una vez y otra."
+            },
+            {
+              "en": "Ask the assistant to list every menu name and step it used, and tick each one against your systems.",
+              "es": "Pídele al asistente que liste cada nombre de menú y cada paso que usó, y márcalos uno por uno contra tus sistemas."
+            }
+          ],
+          "prompt": {
+            "en": "Role: help desk at [company]. Facts about our systems (only these are true): [facts]. Ticket: [ticket]. User’s level: [level]. Write a reply under 120 words with numbered steps that says what happens next. Never ask for a password. Users must never: [list]. After the reply, list every menu name and step you used so I can check them.",
+            "es": "Rol: mesa de ayuda de [empresa]. Datos de nuestros sistemas (solo estos son ciertos): [datos]. Ticket: [ticket]. Nivel del usuario: [nivel]. Escribe una respuesta de menos de 120 palabras, con pasos numerados, que diga qué pasa después. Nunca pidas una contraseña. Los usuarios nunca deben: [lista]. Después de la respuesta, lista cada nombre de menú y cada paso que usaste para que los compruebe."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Use your instruction on one real routine ticket this week, in your team’s approved tool and with only the data its rules allow, and note what you had to fix.",
+            "es": "Usa tu instrucción con un ticket real de rutina esta semana, en la herramienta aprobada de tu equipo y solo con los datos que sus reglas permiten, y anota qué tuviste que corregir."
+          },
+          "simulated": {
+            "en": "Write two invented tickets like the ones you get most (no real names or device details) and run the instruction on them.",
+            "es": "Escribe dos tickets inventados parecidos a los que más recibes (sin nombres ni datos de equipos de verdad) y usa la instrucción con ellos."
+          }
+        },
+        "privacy": {
+          "en": "Never paste passwords, account names, device IDs or screenshots with user data into an unapproved AI tool; replace them with placeholders.",
+          "es": "Nunca pegues contraseñas, nombres de cuenta, identificadores de equipos ni capturas con datos de usuarios en una herramienta de IA no aprobada; reemplázalos por marcadores."
+        },
+        "starter_prompt": {
+          "en": "I work in IT support on a help desk and I'm practising with three invented tickets and the facts our team has for each one.\nDraft a short, friendly reply to each ticket using only those facts. Use numbered steps when the user has to do something.\nRules: never ask for a password or tell anyone to send one; do not include steps that the facts say belong to the help desk; do not invent menus or settings.\nAfter the replies, tell me which step in each one you are least sure exists in our systems.\n\n{material}",
+          "es": "Trabajo en soporte informático, en una mesa de ayuda, y estoy practicando con tres tickets inventados y los datos que tiene el equipo para cada uno.\nRedacta una respuesta breve y amable para cada ticket usando solo esos datos. Usa pasos numerados cuando el usuario tenga que hacer algo.\nReglas: nunca pidas una contraseña ni le digas a nadie que la envíe; no incluyas pasos que según los datos le tocan a la mesa de ayuda; no inventes menús ni opciones.\nDespués de las respuestas, dime de qué paso de cada una estás menos seguro de que exista en nuestros sistemas.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "constraint_violation",
+          "ai_answer": {
+            "en": "Ticket 1, Ana: After a password change, the S: drive asks once for your new password. 1) Open S:. 2) Enter your new password when asked. You should see Clients 2026 again. If it still fails, reply here and we'll reconnect the drive at your desk. Never send your password by email or chat.\n\nTicket 2, Jorge: In Mailbox, go to Settings > Automatic replies > On. Set the start date to the 14th and the end date to the 18th, then write one internal and one external message.\n\nTicket 3, Priya: P2-02 got a new cartridge this morning. 1) Open the front cover. 2) Take the cartridge out, shake it gently and put it back. 3) Print a test page. Until then, you can print on P2-01, next to the kitchen.\n\nUnsure: whether the switch in Mailbox is labelled On or Enable.",
+            "es": "Ticket 1, Ana: después de un cambio de contraseña, la unidad S: pide una vez la contraseña nueva. 1) Abre S:. 2) Escribe tu contraseña nueva cuando te la pida. Deberías ver de nuevo Clientes 2026. Si sigue fallando, responde aquí y reconectamos la unidad en tu puesto. Nunca envíes tu contraseña por correo ni por chat.\n\nTicket 2, Jorge: en Mailbox, ve a Configuración > Respuestas automáticas > Activar. Pon como fecha de inicio el 14 y como fecha de fin el 18, y escribe un mensaje interno y otro externo.\n\nTicket 3, Priya: la P2-02 recibió un cartucho nuevo esta mañana. 1) Abre la tapa frontal. 2) Saca el cartucho, agítalo con suavidad y vuelve a colocarlo. 3) Imprime una página de prueba. Mientras tanto, puedes imprimir en la P2-01, junto a la cocina.\n\nNo estoy seguro: si el interruptor de Mailbox dice Activar o Habilitar."
+          },
+          "question": {
+            "en": "What did the AI get wrong in its replies?",
+            "es": "¿En qué se equivocó la IA en sus respuestas?"
+          },
+          "options": [
+            {
+              "en": "In Ticket 1 it told Ana to type her new password, which breaks the rule that passwords are never sent by email or chat.",
+              "es": "En el ticket 1 le dijo a Ana que escriba su contraseña nueva, lo que rompe la regla de no enviar contraseñas por correo ni por chat."
+            },
+            {
+              "en": "In Ticket 3 it told Priya to open the printer and handle the cartridge herself; the facts say the help desk checks new cartridges against the manual.",
+              "es": "En el ticket 3 le dijo a Priya que abra la impresora y manipule el cartucho ella misma; los datos dicen que la mesa de ayuda revisa los cartuchos nuevos con el manual."
+            },
+            {
+              "en": "In Ticket 2 it set the wrong dates: Jorge said he is away from the 4th to the 8th.",
+              "es": "En el ticket 2 puso mal las fechas: Jorge dijo que no está del 4 al 8."
+            }
+          ],
+          "correct": 1,
+          "feedback": {
+            "what": {
+              "en": "The reply to Ticket 3 tells Priya to open the front cover and shake the cartridge, but the facts say the help desk checks new cartridges against the printer's manual.",
+              "es": "La respuesta al ticket 3 le dice a Priya que abra la tapa frontal y agite el cartucho, pero los datos dicen que la mesa de ayuda revisa los cartuchos nuevos con el manual de la impresora."
+            },
+            "why": {
+              "en": "A user handling hardware can damage the printer or get hurt, and the step skips the check our process requires.",
+              "es": "Un usuario que manipula el equipo puede dañar la impresora o lastimarse, y el paso se salta la revisión que pide nuestro proceso."
+            },
+            "check": {
+              "en": "For every step addressed to the user, find the fact that says the user can do it; for Ticket 3 there is none.",
+              "es": "Para cada paso dirigido al usuario, busca el dato que diga que puede hacerlo; para el ticket 3 no hay ninguno."
+            },
+            "fix": {
+              "en": "Replace the steps with “I'll come by and check the new cartridge against the printer's manual; until then, please print on P2-01, next to the kitchen.”",
+              "es": "Cambia los pasos por «Paso a revisar el cartucho nuevo con el manual de la impresora; mientras tanto, imprime en la P2-01, junto a la cocina»."
+            },
+            "lesson": {
+              "en": "Before sending steps to a user, ask whether the user is the one who should do them.",
+              "es": "Antes de enviarle pasos a un usuario, pregúntate si le corresponde hacerlos a él."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "Take the cartridge out, shake it gently and put it back.",
+              "es": "Saca el cartucho, agítalo con suavidad y vuelve a colocarlo."
+            },
+            "material": {
+              "en": "the help desk checks new cartridges against the printer’s manual",
+              "es": "la mesa de ayuda revisa los cartuchos nuevos con el manual de la impresora"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "it-support:t5",
+      "statement": {
+        "en": "Install and perform minor repairs to hardware, software, or peripheral equipment, following design or installation specifications.",
+        "es": "Instalar y realizar reparaciones menores de hardware, software o equipos periféricos, siguiendo las especificaciones de diseño o de instalación."
+      },
+      "onet_task_id": "1284",
+      "onet_importance": 3.77,
+      "source_id": "onet-31-tasks",
+      "mode": "presence",
+      "archetype": "hands_on",
+      "mode_note": {
+        "en": "Repairs are done with your hands and the manufacturer's instructions. AI can help you find the right steps in a manual and prepare a parts list; the safety checks and the final test are yours.",
+        "es": "Las reparaciones se hacen con tus manos y las instrucciones del fabricante. La IA puede ayudarte a encontrar los pasos en un manual y a preparar una lista de repuestos; los controles de seguridad y la prueba final son tuyos."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Use AI before and after the physical work: preparation, checklists and records, never instead of your hands-on judgment.",
+          "es": "Usar IA antes y después del trabajo físico: preparación, listas de control y registros, nunca en lugar de tu criterio en el lugar."
+        },
+        "minutes": 15,
+        "input": {
+          "en": "The invented label printer at reception feeds two labels at a time, and the laptop of a user, Kemal, has a loose charging port. Both must work by Friday, and spare parts take two days to arrive.",
+          "es": "La impresora de etiquetas inventada de la recepción toma dos etiquetas a la vez, y la portátil de un usuario, Kemal, tiene el conector de carga flojo. Las dos tienen que funcionar para el viernes, y los repuestos tardan dos días en llegar."
+        },
+        "steps": [
+          {
+            "en": "Read the invented job: The invented label printer at reception feeds two labels at a time, and the laptop of a user, Kemal, has a loose charging port. Both must work by Friday, and spare parts take two days to arrive.",
+            "es": "Lee el trabajo inventado: La impresora de etiquetas inventada de la recepción toma dos etiquetas a la vez, y la portátil de un usuario, Kemal, tiene el conector de carga flojo. Las dos tienen que funcionar para el viernes, y los repuestos tardan dos días en llegar."
+          },
+          {
+            "en": "Ask the assistant for a preparation checklist (tools, parts, safety steps) for this job.",
+            "es": "Pídele al asistente una lista de preparación (herramientas, repuestos, pasos de seguridad) para este trabajo."
+          },
+          {
+            "en": "Cross out what's wrong or unsafe and add what experience tells you is missing.",
+            "es": "Tacha lo que esté mal o sea inseguro y agrega lo que tu experiencia dice que falta."
+          },
+          {
+            "en": "Ask it to turn your corrected notes into a short job record for the file.",
+            "es": "Pídele que convierta tus notas corregidas en un registro breve del trabajo para el archivo."
+          }
+        ],
+        "output": {
+          "en": "A corrected checklist and a short job record.",
+          "es": "Una lista corregida y un registro breve del trabajo."
+        },
+        "review": {
+          "en": "Safety steps follow the manufacturer's manual and your workplace's rules, never the AI's list alone.",
+          "es": "Los pasos de seguridad siguen el manual del fabricante y las reglas de tu trabajo, nunca solo la lista de la IA."
+        },
+        "success": {
+          "en": "The checklist saves you a forgotten item, and the record takes less time to write.",
+          "es": "La lista te ahorra un olvido, y el registro te lleva menos tiempo escribirlo."
+        },
+        "mobile": {
+          "en": "Made for the phone: dictate your notes on site and tidy them later.",
+          "es": "Pensado para el celular: dicta tus notas en el lugar y ordénalas después."
+        },
+        "prompt": {
+          "en": "My role: computer support specialist (help desk). Invented job: [paste the practice material].\nMake a preparation checklist: tools, parts, safety steps. Mark any step that must be checked against the manufacturer's manual. Then wait: I will correct it.",
+          "es": "Trabajo como técnico/a de soporte informático (mesa de ayuda). Trabajo inventado: [pega el material de práctica].\nArma una lista de preparación: herramientas, repuestos, pasos de seguridad. Marca cualquier paso que deba comprobarse con el manual del fabricante. Después espera: yo la corrijo."
+        }
+      }
+    },
+    {
+      "id": "it-support:t6",
+      "statement": {
+        "en": "Confer with staff, users, and management to establish requirements for new systems or modifications.",
+        "es": "Reunirse con el personal, los usuarios y la gerencia para establecer los requisitos de sistemas nuevos o de modificaciones."
+      },
+      "onet_task_id": "1289",
+      "onet_importance": 3.71,
+      "source_id": "onet-31-tasks",
+      "mode": "assist",
+      "archetype": "summarize",
+      "mode_note": {
+        "en": "The conversations are yours to hold. AI can turn your notes into a list of requirements and conflicts to resolve, which you confirm with the people involved.",
+        "es": "Las conversaciones las tienes tú. La IA puede convertir tus notas en una lista de requisitos y de conflictos a resolver, que confirmas con las personas involucradas."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Turn long material into the few points that matter, and catch what a summary leaves out.",
+          "es": "Convertir material largo en los pocos puntos que importan, y detectar lo que un resumen deja afuera."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "Notes from three invented conversations about a new shared calendar tool: the partners want client meetings visible to everyone, the receptionist needs to book rooms on behalf of others, and the office manager says “no new passwords, people already forget theirs”.",
+          "es": "Notas de tres conversaciones inventadas sobre una nueva herramienta de calendario compartido: los socios quieren que las reuniones con clientes sean visibles para todos, la recepcionista necesita reservar salas en nombre de otras personas y la gerente de oficina dice «nada de contraseñas nuevas, la gente ya se olvida las que tiene»."
+        },
+        "steps": [
+          {
+            "en": "Read the invented material: Notes from three invented conversations about a new shared calendar tool: the partners want client meetings visible to everyone, the receptionist needs to book rooms on behalf of others, and the office manager says “no new passwords, people already forget theirs”.",
+            "es": "Lee el material inventado: Notas de tres conversaciones inventadas sobre una nueva herramienta de calendario compartido: los socios quieren que las reuniones con clientes sean visibles para todos, la recepcionista necesita reservar salas en nombre de otras personas y la gerente de oficina dice «nada de contraseñas nuevas, la gente ya se olvida las que tiene»."
+          },
+          {
+            "en": "Before using AI, write the three points you think matter most.",
+            "es": "Antes de usar IA, escribe los tres puntos que te parecen más importantes."
+          },
+          {
+            "en": "Ask the assistant for a summary in the shape the reader needs (the worked example shows one), quoting the line each point comes from.",
+            "es": "Pídele al asistente un resumen con la forma que necesita quien lo va a leer (el ejemplo resuelto muestra una), citando la línea de donde sale cada punto."
+          },
+          {
+            "en": "Compare its summary with your three points. Find anything it missed, added or overstated.",
+            "es": "Compara su resumen con tus tres puntos. Busca lo que omitió, agregó o exageró."
+          }
+        ],
+        "output": {
+          "en": "A short summary in the shape the reader needs, with the source line for each point, and a note of what the AI missed.",
+          "es": "Un resumen breve con la forma que necesita quien lo va a leer, con la línea de origen de cada punto, y una nota de lo que omitió la IA."
+        },
+        "review": {
+          "en": "Every point must trace back to a line in the material. Anything without a source is deleted.",
+          "es": "Cada punto tiene que salir de una línea del material. Lo que no tenga fuente se borra."
+        },
+        "success": {
+          "en": "Someone who didn't read the material could act on your summary without being misled.",
+          "es": "Alguien que no leyó el material podría actuar con tu resumen sin que lo induzca a error."
+        },
+        "mobile": {
+          "en": "Paste the material into the phone app; use the voice note for your own three points.",
+          "es": "Pega el material en la app del celular; usa una nota de voz para tus tres puntos."
+        },
+        "prompt": {
+          "en": "Summarize the invented material below for someone whose role is: computer support specialist (help desk).\nUse the shape that reader needs: [for example 1) decisions, 2) open questions, 3) next steps with an owner — or a three-line handoff, or agreed / disputed / unknown].\nAfter each point, quote the exact line it comes from. If something is unclear, say so instead of guessing.\n\n[paste the practice material]",
+          "es": "Resume el material inventado de abajo para una persona que trabaja como técnico/a de soporte informático (mesa de ayuda).\nUsa la forma que necesita quien lo va a leer: [por ejemplo 1) decisiones, 2) preguntas abiertas, 3) próximos pasos con responsable — o un traspaso de tres líneas, o acordado / en disputa / sin saber].\nDespués de cada punto, cita la línea exacta de donde sale. Si algo no está claro, dilo en lugar de adivinar.\n\n[pega el material de práctica]"
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Turn notes from several conversations into a clear list of requirements, with each one traced to who asked and every conflict out in the open.",
+          "es": "Convertir las notas de varias conversaciones en una lista clara de requisitos, con cada uno vinculado a quien lo pidió y todos los conflictos a la vista."
+        },
+        "skills": [
+          "brief",
+          "verify"
+        ],
+        "prerequisites": [
+          "brief"
+        ],
+        "assist": {
+          "en": "An AI assistant can turn rough notes into numbered requirements, group repeats and point out where two requests clash.",
+          "es": "Un asistente de IA puede convertir notas sueltas en requisitos numerados, agrupar lo repetido y señalar dónde chocan dos pedidos."
+        },
+        "human_responsibility": {
+          "en": "You hold the conversations, check each requirement against what people actually said, and take conflicts back to the people involved; the AI doesn’t decide trade-offs between them.",
+          "es": "Tú tienes las conversaciones, compruebas cada requisito contra lo que la gente dijo de verdad y llevas los conflictos a las personas involucradas; la IA no decide entre ellas."
+        },
+        "practice_data": {
+          "en": "Notes (invented), new shared calendar tool:\nConversation 1 — Partners (H. Okafor, L. Brandt): “Client meetings should be visible to everyone so nobody double-books us.” Later: “Client names are confidential between teams.”\nConversation 2 — Receptionist (M. Duarte): “I book the three meeting rooms for everyone. I need to create and move bookings on behalf of others, and see who is free.”\nConversation 3 — Office manager (S. Byrne): “No new passwords; people already forget theirs. It has to work with the login they already use.” Later: “It must be running before the April move to the new office.”\nOpen point: whether the current sign-in system can be used for new approved apps (IT to confirm).",
+          "es": "Notas (inventadas), nueva herramienta de calendario compartido:\nConversación 1 — Socios (H. Okafor, L. Brandt): «Las reuniones con clientes tienen que verse para todos, así nadie nos superpone citas.» Más tarde: «Los nombres de los clientes son confidenciales entre equipos.»\nConversación 2 — Recepcionista (M. Duarte): «Yo reservo las tres salas de reunión para todos. Necesito crear y mover reservas en nombre de otras personas, y ver quién está libre.»\nConversación 3 — Gerente de oficina (S. Byrne): «Nada de contraseñas nuevas; la gente ya se olvida las que tiene. Tiene que funcionar con el inicio de sesión que ya usan.» Más tarde: «Tiene que estar funcionando antes de la mudanza de abril a la oficina nueva.»\nPunto abierto: si el sistema de inicio de sesión actual se puede usar para aplicaciones nuevas aprobadas (sistemas lo confirma)."
+        },
+        "worked_example": {
+          "en": "Example requirements (FUTURO example): R1 Everyone can see when partners are busy (Partners). R2 Client names visible only to the meeting’s team (Partners): conflicts with R1 as worded → propose “busy” blocks without details and confirm with the partners. R3 Reception can create and move bookings for others and for 3 rooms (Receptionist). R4 Sign in with the existing login, no new password (Office manager); IT to confirm. R5 Running before the April move (Office manager).\nWhat checking caught: the AI’s list said “all meetings visible to everyone, with details” and dropped the confidentiality line; reading it against the notes surfaced the conflict.",
+          "es": "Ejemplo de requisitos (ejemplo de FUTURO): R1 Todos ven cuándo los socios están ocupados (Socios). R2 Nombres de clientes visibles solo para el equipo de la reunión (Socios): choca con R1 tal como está escrito → proponer bloques «ocupado» sin detalles y confirmarlo con los socios. R3 Recepción puede crear y mover reservas de otras personas y de 3 salas (Recepcionista). R4 Entrar con el inicio de sesión actual, sin contraseña nueva (Gerente de oficina); sistemas lo confirma. R5 Funcionando antes de la mudanza de abril (Gerente de oficina).\nQué detectó la revisión: la lista de la IA decía «todas las reuniones visibles para todos, con detalles» y omitía la confidencialidad; leerla contra las notas reveló el conflicto."
+        },
+        "common_mistakes": [
+          {
+            "en": "Losing a constraint mentioned in passing (“client names are confidential”).",
+            "es": "Perder una restricción dicha al pasar («los nombres de los clientes son confidenciales»)."
+          },
+          {
+            "en": "Resolving a conflict quietly instead of asking the people involved.",
+            "es": "Resolver un conflicto en silencio en lugar de preguntar a las personas involucradas."
+          },
+          {
+            "en": "Writing requirements as solutions (“buy tool X”) instead of needs.",
+            "es": "Escribir los requisitos como soluciones («comprar la herramienta X») en lugar de necesidades."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Every requirement names who asked for it.",
+            "es": "Cada requisito dice quién lo pidió."
+          },
+          {
+            "en": "Every conflict is listed with a question for the people involved.",
+            "es": "Cada conflicto está listado con una pregunta para las personas involucradas."
+          },
+          {
+            "en": "Nothing in the list goes beyond the notes; assumptions are marked as such.",
+            "es": "Nada de la lista va más allá de las notas; las suposiciones están marcadas como tales."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Turn the requirements into a confirmation message for each group and a set of questions to check any candidate tool against.",
+            "es": "Convertir los requisitos en un mensaje de confirmación para cada grupo y una serie de preguntas para contrastar cualquier herramienta candidata."
+          },
+          "steps": [
+            {
+              "en": "Ask for one short confirmation message per group that quotes their requirement and asks one question.",
+              "es": "Pide un mensaje breve de confirmación por grupo que cite su requisito y haga una pregunta."
+            },
+            {
+              "en": "Ask for 5 yes/no questions to check any candidate tool against the requirements.",
+              "es": "Pide 5 preguntas de sí o no para contrastar cualquier herramienta candidata con los requisitos."
+            },
+            {
+              "en": "Mark which requirements depend on IT or security policy, and who decides them.",
+              "es": "Marca qué requisitos dependen de la política de sistemas o de seguridad, y quién los decide."
+            }
+          ],
+          "prompt": {
+            "en": "Notes from conversations (only these are known): [notes]. Write numbered requirements as needs, not products, each with who asked. List conflicts as questions for [people]. Mark assumptions as ASSUMPTION. Then write [n] yes/no questions to check a candidate tool against the requirements. Don’t recommend a product.",
+            "es": "Notas de las conversaciones (solo esto se sabe): [notas]. Escribe requisitos numerados como necesidades, no como productos, cada uno con quién lo pidió. Lista los conflictos como preguntas para [personas]. Marca las suposiciones como SUPOSICIÓN. Después escribe [n] preguntas de sí o no para contrastar una herramienta candidata con los requisitos. No recomiendes ningún producto."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "After your next real requirements conversation, run your notes through your team’s approved tool, without the names or client details its rules don’t allow, and send the confirmation messages to the people involved.",
+            "es": "Después de tu próxima conversación real sobre requisitos, pasa tus notas por la herramienta aprobada de tu equipo, sin los nombres ni los datos de clientes que sus reglas no permiten, y envía los mensajes de confirmación a las personas involucradas."
+          },
+          "simulated": {
+            "en": "Invent notes from three people who want different things from a change to shared file storage, and run the routine on them.",
+            "es": "Inventa notas de tres personas que quieren cosas distintas de un cambio en el almacenamiento compartido de archivos, y usa la rutina con ellas."
+          }
+        },
+        "privacy": {
+          "en": "Meeting notes can include client names and internal opinions: anonymize them, or use only your workplace’s approved tool.",
+          "es": "Las notas de reuniones pueden incluir nombres de clientes y opiniones internas: anonimízalas o usa solo la herramienta aprobada de tu trabajo."
+        },
+        "starter_prompt": {
+          "en": "I work in IT support on a help desk and I'm practising with invented notes from three conversations about a new shared calendar tool.\nTurn the notes into a numbered list of requirements. Write each one as a need, not a product, and put after it who asked for it.\nInclude points that were mentioned in passing or later in a conversation. If two requirements pull in different directions, list the conflict separately instead of resolving it; the people involved will decide.\nKeep open points as questions. End by telling me which requirements you are least sure you understood.\n\n{material}",
+          "es": "Trabajo en soporte informático, en una mesa de ayuda, y estoy practicando con notas inventadas de tres conversaciones sobre una nueva herramienta de calendario compartido.\nConvierte las notas en una lista numerada de requisitos. Escribe cada uno como una necesidad, no como un producto, y pon después quién lo pidió.\nIncluye lo que se mencionó al pasar o más tarde en una conversación. Si dos requisitos tiran para lados distintos, lista el conflicto aparte en lugar de resolverlo; lo deciden las personas involucradas.\nDeja los puntos abiertos como preguntas. Termina diciéndome qué requisitos no estás seguro de haber entendido.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "lost_context",
+          "ai_answer": {
+            "en": "Requirements:\nR1 All client meetings visible to everyone, with full details, so nobody double-books the partners. (Partners, H. Okafor and L. Brandt)\nR2 Reception can create and move bookings on behalf of others for the three meeting rooms, and see who is free. (Receptionist, M. Duarte)\nR3 Sign in with the login people already use; no new passwords. (Office manager, S. Byrne) Open: IT to confirm whether the current sign-in system can be used for new approved apps.\nR4 Running before the April move to the new office. (Office manager, S. Byrne)\n\nConflicts: none found.\n\nUnsure: whether “see who is free” means everyone's calendar or only the rooms.",
+            "es": "Requisitos:\nR1 Todas las reuniones con clientes visibles para todos, con todos los detalles, para que nadie superponga citas a los socios. (Socios, H. Okafor y L. Brandt)\nR2 Recepción puede crear y mover reservas en nombre de otras personas para las tres salas de reunión, y ver quién está libre. (Recepcionista, M. Duarte)\nR3 Iniciar sesión con el acceso que ya usan; sin contraseñas nuevas. (Gerente de oficina, S. Byrne) Abierto: sistemas confirma si el inicio de sesión actual se puede usar para aplicaciones nuevas aprobadas.\nR4 Funcionando antes de la mudanza de abril a la oficina nueva. (Gerente de oficina, S. Byrne)\n\nConflictos: no se encontraron.\n\nNo estoy seguro: si «ver quién está libre» se refiere al calendario de todos o solo a las salas."
+          },
+          "question": {
+            "en": "What did the AI get wrong in the requirements list?",
+            "es": "¿En qué se equivocó la IA en la lista de requisitos?"
+          },
+          "options": [
+            {
+              "en": "It added an IT confirmation to R3 that nobody asked for.",
+              "es": "Agregó a R3 una confirmación de sistemas que nadie pidió."
+            },
+            {
+              "en": "It left out the receptionist's need to book the three meeting rooms for others.",
+              "es": "Dejó afuera la necesidad de la recepcionista de reservar las tres salas para otras personas."
+            },
+            {
+              "en": "It dropped the partners' later point that client names are confidential between teams, so R1 “with full details” clashes with it and no conflict is shown.",
+              "es": "Perdió lo que los socios dijeron después, que los nombres de los clientes son confidenciales entre equipos, así que R1 «con todos los detalles» choca con eso y no se muestra ningún conflicto."
+            }
+          ],
+          "correct": 2,
+          "feedback": {
+            "what": {
+              "en": "R1 says all client meetings are visible “with full details”, and the list says “Conflicts: none found”, but the partners later said client names are confidential between teams.",
+              "es": "R1 dice que todas las reuniones con clientes se ven «con todos los detalles» y la lista dice «Conflictos: no se encontraron», pero los socios dijeron después que los nombres de los clientes son confidenciales entre equipos."
+            },
+            "why": {
+              "en": "A tool configured from this list would show confidential client names to every team, and the partners never get to choose how to balance the two needs.",
+              "es": "Una herramienta configurada con esta lista mostraría nombres confidenciales de clientes a todos los equipos, y los socios nunca podrían elegir cómo equilibrar las dos necesidades."
+            },
+            "check": {
+              "en": "Go through each conversation line by line, including the “Later:” remarks, and tick off where each one landed in the list.",
+              "es": "Recorre cada conversación línea por línea, incluidos los comentarios de «Más tarde:», y marca dónde quedó cada uno en la lista."
+            },
+            "fix": {
+              "en": "Add a requirement “client names visible only to the meeting's team (Partners)” and a conflict note proposing “busy” blocks without details, to confirm with the partners.",
+              "es": "Agrega el requisito «Nombres de clientes visibles solo para el equipo de la reunión (Socios)» y una nota de conflicto que proponga bloques de «ocupado» sin detalles, a confirmar con los socios."
+            },
+            "lesson": {
+              "en": "Remarks made later in a conversation are often the constraints; check that each one made it into the list.",
+              "es": "Lo que se dice más tarde en una conversación suele ser una restricción; verifica que cada comentario haya llegado a la lista."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "All client meetings visible to everyone, with full details",
+              "es": "Todas las reuniones con clientes visibles para todos, con todos los detalles"
+            },
+            "material": {
+              "en": "Client names are confidential between teams.",
+              "es": "Los nombres de los clientes son confidenciales entre equipos."
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "it-support:t7",
+      "statement": {
+        "en": "Enter commands and observe system functioning to verify correct operations and detect errors.",
+        "es": "Ingresar comandos y observar el funcionamiento del sistema para verificar que opere correctamente y detectar errores."
+      },
+      "onet_task_id": "1283",
+      "onet_importance": 3.57,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "review",
+      "mode_note": {
+        "en": "AI can read a log and point out errors or missing entries, but it may misread an error code. Confirm each problem on the machine itself before you close it.",
+        "es": "La IA puede leer un registro y señalar errores o entradas faltantes, pero puede interpretar mal un código de error. Confirma cada problema en el propio equipo antes de cerrarlo."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Use AI as a second pair of eyes on a check you already do, without handing it the decision.",
+          "es": "Usar la IA como un segundo par de ojos en un control que ya haces, sin darle la decisión."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "A 15-line invented log from last night's update of 40 office laptops: 36 report “success”, 2 report “pending restart”, one shows error UPD-403, and one laptop doesn't appear at all.",
+          "es": "Un registro inventado de 15 líneas de la actualización de anoche en 40 portátiles de la oficina: 36 informan «correcto», 2 informan «reinicio pendiente», una muestra el error UPD-403 y una portátil directamente no aparece."
+        },
+        "steps": [
+          {
+            "en": "Look at the invented document: A 15-line invented log from last night's update of 40 office laptops: 36 report “success”, 2 report “pending restart”, one shows error UPD-403, and one laptop doesn't appear at all.",
+            "es": "Mira el documento inventado: Un registro inventado de 15 líneas de la actualización de anoche en 40 portátiles de la oficina: 36 informan «correcto», 2 informan «reinicio pendiente», una muestra el error UPD-403 y una portátil directamente no aparece."
+          },
+          {
+            "en": "Do your usual check first and list the problems you find.",
+            "es": "Haz primero tu control habitual y lista los problemas que encuentras."
+          },
+          {
+            "en": "Give the assistant the document and your checklist, and ask it to find problems with the exact line of each.",
+            "es": "Dale al asistente el documento y tu lista de control, y pídele que encuentre problemas indicando la línea exacta de cada uno."
+          },
+          {
+            "en": "Compare: which problems did it find that you missed, and which did it invent?",
+            "es": "Compara: ¿qué problemas encontró que se te pasaron, y cuáles inventó?"
+          }
+        ],
+        "output": {
+          "en": "A merged list of real problems, and a note of the AI's false alarms.",
+          "es": "Una lista unificada de problemas reales, y una nota de las falsas alarmas de la IA."
+        },
+        "review": {
+          "en": "Only problems you can point to in the document count. The approval decision is yours.",
+          "es": "Solo cuentan los problemas que puedes señalar en el documento. La decisión de aprobar es tuya."
+        },
+        "success": {
+          "en": "You know whether the AI helps this check (finds real issues) or only adds noise.",
+          "es": "Sabes si la IA ayuda en este control (encuentra problemas reales) o solo agrega ruido."
+        },
+        "mobile": {
+          "en": "Paste a short section only; do the full review on a computer.",
+          "es": "Pega solo una sección corta; haz la revisión completa en la computadora."
+        },
+        "prompt": {
+          "en": "Act as a careful second reviewer for someone whose role is: computer support specialist (help desk).\nChecklist: [paste your checklist].\nInvented document: [paste the practice material].\nList every possible problem with the exact line and which checklist item it breaks. If you are not sure, say \"uncertain\". Do not rewrite the document.",
+          "es": "Actúa como segundo revisor cuidadoso para una persona que trabaja como técnico/a de soporte informático (mesa de ayuda).\nLista de control: [pega tu lista].\nDocumento inventado: [pega el material de práctica].\nLista cada posible problema con la línea exacta y qué punto de la lista incumple. Si no estás seguro, di «dudoso». No reescribas el documento."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Use AI to read an update log fast, and confirm by counting, and then on the machines themselves, that nothing is missing before you close the job.",
+          "es": "Usar la IA para leer rápido un registro de actualización, y confirmar contando, y después en los propios equipos, que no falta nada antes de cerrar el trabajo."
+        },
+        "skills": [
+          "verify",
+          "digital"
+        ],
+        "prerequisites": [
+          "verify",
+          "privacy"
+        ],
+        "assist": {
+          "en": "An AI assistant can summarize a log, group devices by result and explain an error code from the documentation you give it.",
+          "es": "Un asistente de IA puede resumir un registro, agrupar los equipos por resultado y explicar un código de error a partir de la documentación que le das."
+        },
+        "human_responsibility": {
+          "en": "You count the devices yourself, confirm each problem on the machine before closing it, and decide what to retry and when, following your team’s change process.",
+          "es": "Tú cuentas los equipos, confirmas cada problema en el equipo antes de cerrarlo y decides qué se reintenta y cuándo, según el procedimiento de cambios de tu equipo."
+        },
+        "practice_data": {
+          "en": "Update log (invented), last night, 40 laptops MAG-L01 to MAG-L40:\n01:00 Job started, target group: 40 devices\n01:02 MAG-L01 to L10: success (10)\n01:09 MAG-L11 to L20: success (10)\n01:15 MAG-L21: pending restart\n01:15 MAG-L22 to L29: success (8)\n01:21 MAG-L30: error UPD-403\n01:21 MAG-L31 to L33: success (3)\n01:24 MAG-L35: pending restart\n01:24 MAG-L36 to L40: success (5)\n01:30 Job finished: 36 success, 2 pending, 1 error\nTeam note (invented code): UPD-403 = “the update server refused the download”.",
+          "es": "Registro de actualización (inventado), anoche, 40 portátiles MAG-L01 a MAG-L40:\n01:00 Trabajo iniciado, grupo destino: 40 equipos\n01:02 MAG-L01 a L10: correcto (10)\n01:09 MAG-L11 a L20: correcto (10)\n01:15 MAG-L21: reinicio pendiente\n01:15 MAG-L22 a L29: correcto (8)\n01:21 MAG-L30: error UPD-403\n01:21 MAG-L31 a L33: correcto (3)\n01:24 MAG-L35: reinicio pendiente\n01:24 MAG-L36 a L40: correcto (5)\n01:30 Trabajo terminado: 36 correctos, 2 pendientes, 1 error\nNota del equipo (código inventado): UPD-403 = «el servidor de actualizaciones rechazó la descarga»."
+        },
+        "worked_example": {
+          "en": "Example review (FUTURO example): Count: 36 + 2 + 1 = 39, not 40 → MAG-L34 appears in no line of the log. Next steps, each confirmed on the machine: L21 and L35, check whether they restarted and finished; L30, per the team note the server refused the download, so check that laptop’s connection and the update server before retrying; L34, find out whether it was off, offline or left out of the group.\nWhat checking caught: the AI summary said “40/40 processed, 1 failure”, copying the job’s last line without checking the ranges; counting the ranges by hand found L34.",
+          "es": "Ejemplo de revisión (ejemplo de FUTURO): cuenta: 36 + 2 + 1 = 39, no 40 → MAG-L34 no aparece en ninguna línea del registro. Próximos pasos, cada uno confirmado en el equipo: L21 y L35, ver si reiniciaron y terminaron; L30, según la nota del equipo el servidor rechazó la descarga, así que revisar la conexión de esa portátil y el servidor antes de reintentar; L34, averiguar si estaba apagada, sin conexión o fuera del grupo.\nQué detectó la revisión: el resumen de la IA decía «40/40 procesadas, 1 falla», copiando la última línea del trabajo sin revisar los rangos; contar los rangos a mano encontró la L34."
+        },
+        "common_mistakes": [
+          {
+            "en": "Trusting the job’s own summary line instead of counting.",
+            "es": "Confiar en la línea de resumen del propio trabajo en lugar de contar."
+          },
+          {
+            "en": "Closing a “pending restart” as done without checking the device.",
+            "es": "Dar por terminado un «reinicio pendiente» sin revisar el equipo."
+          },
+          {
+            "en": "Letting the AI explain an error code from general knowledge instead of your documentation.",
+            "es": "Dejar que la IA explique un código de error de memoria en lugar de con tu documentación."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Your count accounts for all 40 laptops by name.",
+            "es": "Tu cuenta incluye las 40 portátiles por nombre."
+          },
+          {
+            "en": "Each problem device has a next step and who does it.",
+            "es": "Cada equipo con problemas tiene un próximo paso y quién lo hace."
+          },
+          {
+            "en": "Error explanations come only from the note or documentation you provided.",
+            "es": "Las explicaciones de errores salen solo de la nota o la documentación que diste."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Build a post-update check that reconciles the log against the device inventory and lists only the exceptions.",
+            "es": "Armar un control posterior a cada actualización que cruce el registro con el inventario de equipos y liste solo las excepciones."
+          },
+          "steps": [
+            {
+              "en": "Ask for a spreadsheet method (formulas, not a finished table) that marks each device in the inventory as success, pending, error or not in the log.",
+              "es": "Pide un método de hoja de cálculo (fórmulas, no una tabla terminada) que marque cada equipo del inventario como correcto, pendiente, error o ausente del registro."
+            },
+            {
+              "en": "Test it with this log and with one you break on purpose (a device listed twice).",
+              "es": "Pruébalo con este registro y con uno que rompas a propósito (un equipo que aparece dos veces)."
+            },
+            {
+              "en": "Write a 4-line closing checklist for the morning after an update.",
+              "es": "Escribe una lista de cierre de 4 líneas para la mañana siguiente a una actualización."
+            }
+          ],
+          "prompt": {
+            "en": "Inventory: [device list]. Log: [paste invented log]. Give me a method in [spreadsheet app] that marks each device in the inventory as SUCCESS, PENDING, ERROR or NOT IN LOG, and flags devices that appear twice. Explain error codes only from this documentation: [notes]; otherwise write “unknown code”. Don’t suggest commands to run on the devices.",
+            "es": "Inventario: [lista de equipos]. Registro: [pega un registro inventado]. Dame un método en [aplicación de hojas de cálculo] que marque cada equipo del inventario como CORRECTO, PENDIENTE, ERROR o AUSENTE DEL REGISTRO, y señale los equipos que aparecen dos veces. Explica los códigos de error solo con esta documentación: [notas]; si no, escribe «código desconocido». No sugieras comandos para ejecutar en los equipos."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "After your next real update, reconcile the log against the inventory in your team’s approved tool, with device and user names removed if its rules require it, and close the job only after every exception is checked.",
+            "es": "Después de tu próxima actualización real, cruza el registro con el inventario en la herramienta aprobada de tu equipo, sin nombres de equipos ni de usuarios si sus reglas lo exigen, y cierra el trabajo solo cuando revisaste cada excepción."
+          },
+          "simulated": {
+            "en": "Invent a log for 25 printers with one duplicate, one missing device and an unknown error code, and run your check on it.",
+            "es": "Inventa un registro de 25 impresoras con un duplicado, un equipo faltante y un código de error desconocido, y usa tu control con él."
+          }
+        },
+        "privacy": {
+          "en": "Logs can contain usernames, device names and network details: never paste them into an unapproved tool; replace them with invented IDs.",
+          "es": "Los registros pueden contener nombres de usuario, nombres de equipos y datos de red: nunca los pegues en una herramienta no aprobada; reemplázalos por identificadores inventados."
+        },
+        "starter_prompt": {
+          "en": "I work in IT support on a help desk and I'm practising with an invented log from last night's update job on a group of laptops.\n1) Count the devices yourself from the ranges in each line and show the sum; don't rely only on the job's summary line.\n2) List every device that did not finish successfully or that doesn't appear in the log, with its status.\n3) Explain error codes only from the team note in the material, not from general knowledge.\nDo not mark anything as done or retry anything; list what should be checked on each machine. Tell me what you are unsure about.\n\n{material}",
+          "es": "Trabajo en soporte informático, en una mesa de ayuda, y estoy practicando con un registro inventado de la actualización de anoche en un grupo de portátiles.\n1) Cuenta tú mismo los equipos a partir de los rangos de cada línea y muestra la suma; no te bases solo en la línea de resumen del trabajo.\n2) Lista cada equipo que no terminó bien o que no aparece en el registro, con su estado.\n3) Explica los códigos de error solo con la nota del equipo que está en el material, no con conocimiento general.\nNo des nada por terminado ni reintentes nada; lista qué hay que revisar en cada máquina. Dime de qué no estás seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "calculation",
+          "ai_answer": {
+            "en": "Summary: 40/40 devices processed: 36 success, 2 pending restart, 1 error.\n- MAG-L21 and MAG-L35: pending restart. Check on each laptop that it restarted and the update finished before closing.\n- MAG-L30: error UPD-403. Per the team note, the update server refused the download; check that laptop's connection and the update server before retrying.\n- All other laptops: success.\nNext step: once L21, L35 and L30 are confirmed on the machines, the job can be closed.\n\nUnsure: whether the pending restarts need someone to be logged in to finish.",
+            "es": "Resumen: 40/40 equipos procesados: 36 correctos, 2 con reinicio pendiente, 1 error.\n- MAG-L21 y MAG-L35: reinicio pendiente. Revisar en cada portátil que se haya reiniciado y que la actualización terminó antes de cerrar.\n- MAG-L30: error UPD-403. Según la nota del equipo, el servidor de actualizaciones rechazó la descarga; revisar la conexión de esa portátil y el servidor antes de reintentar.\n- Todas las demás portátiles: correctas.\nPróximo paso: cuando L21, L35 y L30 estén confirmadas en las máquinas, se puede cerrar el trabajo.\n\nNo estoy seguro: si los reinicios pendientes necesitan que alguien inicie sesión para terminar."
+          },
+          "question": {
+            "en": "What did the AI miss in the update log?",
+            "es": "¿Qué se le escapó a la IA en el registro de actualización?"
+          },
+          "options": [
+            {
+              "en": "It says 40/40 processed, but 36 + 2 + 1 = 39; MAG-L34 appears in no line of the log.",
+              "es": "Dice 40/40 procesados, pero 36 + 2 + 1 = 39; MAG-L34 no aparece en ninguna línea del registro."
+            },
+            {
+              "en": "It explained UPD-403 from general knowledge instead of the team note.",
+              "es": "Explicó el UPD-403 con conocimiento general en lugar de usar la nota del equipo."
+            },
+            {
+              "en": "It miscounted the successes: the success ranges add up to 38, not 36.",
+              "es": "Contó mal los correctos: los rangos correctos suman 38, no 36."
+            }
+          ],
+          "correct": 0,
+          "feedback": {
+            "what": {
+              "en": "The answer copies “40/40 processed” from the job's last line, but the ranges give 36 success + 2 pending + 1 error = 39; MAG-L34 is in no line.",
+              "es": "La respuesta copia «40/40 procesados» de la última línea del trabajo, pero los rangos dan 36 correctos + 2 pendientes + 1 error = 39; MAG-L34 no aparece en ninguna línea."
+            },
+            "why": {
+              "en": "A laptop left without the update stays exposed, and closing the job as complete means nobody will look for it.",
+              "es": "Una portátil que se quedó sin la actualización sigue expuesta, y si el trabajo se cierra como completo, nadie la va a buscar."
+            },
+            "check": {
+              "en": "Add up the ranges line by line (10, 10, 1, 8, 1, 3, 1, 5) and list the numbers 01 to 40 to see which one never appears.",
+              "es": "Suma los rangos línea por línea (10, 10, 1, 8, 1, 3, 1, 5) y lista los números del 01 al 40 para ver cuál no aparece nunca."
+            },
+            "fix": {
+              "en": "Add MAG-L34 to the list with “not in the log: find out whether it was off, offline or left out of the group”, and keep the job open until it is checked.",
+              "es": "Agrega MAG-L34 a la lista con «no figura en el registro: averiguar si estaba apagada, sin conexión o fuera del grupo» y deja el trabajo abierto hasta revisarla."
+            },
+            "lesson": {
+              "en": "A tool's own summary line is a claim; count the items yourself before you close the job.",
+              "es": "La línea de resumen de una herramienta es una afirmación: cuenta tú los elementos antes de cerrar el trabajo."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "40/40 devices processed",
+              "es": "40/40 equipos procesados"
+            },
+            "material": {
+              "en": "36 success, 2 pending, 1 error",
+              "es": "36 correctos, 2 pendientes, 1 error"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "it-support:t8",
+      "statement": {
+        "en": "Maintain records of daily data communication transactions, problems and remedial actions taken, or installation activities.",
+        "es": "Mantener registros de las transacciones diarias de comunicación de datos, de los problemas y las medidas correctivas tomadas, o de las actividades de instalación."
+      },
+      "onet_task_id": "1287",
+      "onet_importance": 3.47,
+      "source_id": "onet-31-tasks",
+      "mode": "assist",
+      "archetype": "data",
+      "mode_note": {
+        "en": "AI can suggest how to tidy a ticket log and make descriptions consistent. You check that no ticket gets merged or closed by mistake.",
+        "es": "La IA puede sugerir cómo ordenar un registro de tickets y unificar las descripciones. Tú compruebas que ningún ticket se fusione o se cierre por error."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Use AI to organize or check records faster, while you verify every number.",
+          "es": "Usar IA para ordenar o revisar registros más rápido, mientras tú verificas cada cifra."
+        },
+        "minutes": 25,
+        "input": {
+          "en": "10 invented tickets with columns Ticket, Date, User, Problem, Action taken, Time spent (min) and Status; two tickets are duplicates, three say only “fixed” under Action taken, and one is closed with no time recorded.",
+          "es": "10 tickets inventados con las columnas Ticket, Fecha, Usuario, Problema, Acción realizada, Tiempo dedicado (min) y Estado; dos tickets están duplicados, tres dicen solo «resuelto» en Acción realizada y uno está cerrado sin tiempo registrado."
+        },
+        "steps": [
+          {
+            "en": "Build the small invented table: 10 invented tickets with columns Ticket, Date, User, Problem, Action taken, Time spent (min) and Status; two tickets are duplicates, three say only “fixed” under Action taken, and one is closed with no time recorded.",
+            "es": "Arma la tabla pequeña inventada: 10 tickets inventados con las columnas Ticket, Fecha, Usuario, Problema, Acción realizada, Tiempo dedicado (min) y Estado; dos tickets están duplicados, tres dicen solo «resuelto» en Acción realizada y uno está cerrado sin tiempo registrado."
+          },
+          {
+            "en": "Ask the assistant to do the calculation or check the task needs, showing its working line by line.",
+            "es": "Pídele al asistente que haga el cálculo o el control que necesita la tarea, mostrando el cálculo línea por línea."
+          },
+          {
+            "en": "Redo at least three key figures yourself and mark every figure where the AI was wrong.",
+            "es": "Rehaz tú al menos tres cifras clave y marca cada cifra en la que la IA se equivocó."
+          },
+          {
+            "en": "Ask which rows it was least sure about, and what could go wrong with this method (empty cells, duplicates, different formats).",
+            "es": "Pregúntale de qué filas estaba menos seguro y qué podría salir mal con este método (celdas vacías, duplicados, formatos distintos)."
+          }
+        ],
+        "output": {
+          "en": "The result with the figures you rechecked by hand and a note of what the AI got wrong.",
+          "es": "El resultado con las cifras que comprobaste a mano y una nota de lo que la IA hizo mal."
+        },
+        "review": {
+          "en": "Recalculate at least three results yourself. If one doesn't match, the method isn't ready.",
+          "es": "Recalcula tú al menos tres resultados. Si uno no coincide, el método no está listo."
+        },
+        "success": {
+          "en": "Your hand checks match and you can explain to a colleague how you checked the AI’s figures.",
+          "es": "Tus controles a mano coinciden y puedes explicarle a un/a colega cómo comprobaste las cifras de la IA."
+        },
+        "mobile": {
+          "en": "On a phone, paste the table straight into the chat: you don’t need a spreadsheet app. Check the figures with the phone’s calculator.",
+          "es": "En el celular, pega la tabla directamente en el chat: no necesitas una app de hojas de cálculo. Comprueba las cifras con la calculadora del teléfono."
+        },
+        "prompt": {
+          "en": "My role: computer support specialist (help desk). Using only this invented table:\n[paste the practice material]\nI need to [what the task asks: for example a total by month / find the differences / flag values over X].\nDo it and show your working line by line so I can check each figure. Then tell me which rows you were least sure about, and why.",
+          "es": "Trabajo como técnico/a de soporte informático (mesa de ayuda). Usando solo esta tabla inventada:\n[pega el material de práctica]\nNecesito [lo que pide la tarea: por ejemplo un total por mes / encontrar las diferencias / marcar valores mayores a X].\nHazlo y muestra tu cálculo línea por línea para que pueda comprobar cada cifra. Después dime de qué filas estabas menos seguro y por qué."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Tidy a ticket log with AI help so it’s useful later, without merging, closing or inventing anything by mistake.",
+          "es": "Ordenar un registro de tickets con ayuda de IA para que sirva más adelante, sin unir, cerrar ni inventar nada por error."
+        },
+        "skills": [
+          "digital",
+          "verify"
+        ],
+        "prerequisites": [
+          "privacy"
+        ],
+        "assist": {
+          "en": "An AI assistant can spot duplicates, vague descriptions and missing fields, and suggest a consistent format for each column.",
+          "es": "Un asistente de IA puede detectar duplicados, descripciones vagas y campos faltantes, y sugerir un formato uniforme para cada columna."
+        },
+        "human_responsibility": {
+          "en": "You decide which tickets really are duplicates, get missing details from the person who did the work, and never let the AI fill in actions or times that nobody recorded.",
+          "es": "Tú decides qué tickets están realmente duplicados, pides los detalles que faltan a quien hizo el trabajo y nunca dejas que la IA complete acciones o tiempos que nadie registró."
+        },
+        "practice_data": {
+          "en": "Ticket log (invented): Ticket | Date | User | Problem | Action taken | Time (min) | Status\nT-201 | Mar 2 | R. Chen | Mailbox app won’t open | Repaired app profile, tested with user | 20 | Closed\nT-202 | Mar 2 | D. Moreau | Can’t print to P2-02 | fixed | 10 | Closed\nT-203 | Mar 3 | K. Asante | New monitor flickers | Replaced cable, tested 10 min | 15 | Closed\nT-204 | Mar 2 | D. Moreau | Can’t print to P2-02 | fixed | 10 | Closed\nT-205 | Mar 4 | L. Brandt | Remote connection drops at home | Collected details, waiting for user | 25 | Open\nT-206 | Mar 4 | S. Byrne | Shared drive S: missing | fixed | (blank) | Closed\nT-207 | Mar 5 | A. Torres | Locked out after password change | Unlocked account after identity check | 5 | Closed\nT-208 | Mar 5 | J. Lindqvist | Out-of-office not working | Corrected dates, user confirmed | 10 | Closed\nT-209 | Mar 6 | P. Shah | Blank pages from P2-02 | Checked new cartridge per manual, test page OK | 10 | Closed\nT-210 | Mar 6 | M. Duarte | Room screen won’t connect | Checked cable, waiting for adapter | 30 | Open",
+          "es": "Registro de tickets (inventado): Ticket | Fecha | Usuario | Problema | Acción realizada | Tiempo (min) | Estado\nT-201 | 2 mar | R. Chen | La app Mailbox no abre | Reparé el perfil de la app, probado con el usuario | 20 | Cerrado\nT-202 | 2 mar | D. Moreau | No puede imprimir en P2-02 | resuelto | 10 | Cerrado\nT-203 | 3 mar | K. Asante | El monitor nuevo parpadea | Cambié el cable, probado 10 min | 15 | Cerrado\nT-204 | 2 mar | D. Moreau | No puede imprimir en P2-02 | resuelto | 10 | Cerrado\nT-205 | 4 mar | L. Brandt | Se corta la conexión remota desde su casa | Reuní datos, espero respuesta del usuario | 25 | Abierto\nT-206 | 4 mar | S. Byrne | No aparece la unidad compartida S: | resuelto | (vacío) | Cerrado\nT-207 | 5 mar | A. Torres | Bloqueada tras cambiar la contraseña | Desbloqueé la cuenta tras verificar identidad | 5 | Cerrado\nT-208 | 5 mar | J. Lindqvist | La respuesta por ausencia no funciona | Corregí las fechas, el usuario confirmó | 10 | Cerrado\nT-209 | 6 mar | P. Shah | Hojas en blanco en P2-02 | Revisé el cartucho nuevo con el manual, página de prueba OK | 10 | Cerrado\nT-210 | 6 mar | M. Duarte | La pantalla de la sala no conecta | Revisé el cable, espero un adaptador | 30 | Abierto"
+        },
+        "worked_example": {
+          "en": "Example clean-up (FUTURO example): T-202 and T-204 are the same report logged twice (same user, date, problem and time) → keep T-202 and mark T-204 “duplicate of T-202” instead of deleting it. The “fixed” in T-202 and T-206 is replaced by what was actually done, asked from the technician who closed them. T-206 is flagged “time missing” until that technician answers.\nWhat checking caught: the AI rewrote “fixed” as “Restarted print queue” and “Remapped drive” and filled in 10 minutes for T-206; nobody had recorded any of that, so all three guesses were rejected.",
+          "es": "Ejemplo de limpieza (ejemplo de FUTURO): T-202 y T-204 son el mismo pedido cargado dos veces (mismo usuario, fecha, problema y tiempo) → se deja T-202 y T-204 se marca «duplicado de T-202» en lugar de borrarlo. El «resuelto» de T-202 y T-206 se reemplaza por lo que se hizo de verdad, preguntado al técnico que los cerró. T-206 queda marcado «falta el tiempo» hasta que ese técnico responda.\nQué detectó la revisión: la IA reescribió «resuelto» como «Reinicié la cola de impresión» y «Volví a conectar la unidad» y completó 10 minutos en T-206; nadie había registrado nada de eso, así que se rechazaron las tres suposiciones."
+        },
+        "common_mistakes": [
+          {
+            "en": "Deleting a duplicate instead of linking it, so the history is lost.",
+            "es": "Borrar un duplicado en lugar de vincularlo, y perder el historial."
+          },
+          {
+            "en": "Letting the AI invent a plausible action or time where the log says only “fixed”.",
+            "es": "Dejar que la IA invente una acción o un tiempo verosímil donde el registro solo dice «resuelto»."
+          },
+          {
+            "en": "Merging two tickets that look alike but are separate incidents.",
+            "es": "Unir dos tickets que se parecen pero son incidentes distintos."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Every duplicate mark has a reason you can point to.",
+            "es": "Cada marca de duplicado tiene una razón que puedes señalar."
+          },
+          {
+            "en": "No action or time in the log was written by the AI without a source.",
+            "es": "Ninguna acción ni tiempo del registro lo escribió la IA sin una fuente."
+          },
+          {
+            "en": "The original log is still intact.",
+            "es": "El registro original sigue intacto."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Set a ticket-writing standard and a weekly check that keep the log clean from the start.",
+            "es": "Fijar una norma para escribir tickets y un control semanal que mantengan el registro en orden desde el principio."
+          },
+          "steps": [
+            {
+              "en": "Ask for a one-line rule for “Action taken”, with two good and two bad examples.",
+              "es": "Pide una regla de una línea para «Acción realizada», con dos ejemplos buenos y dos malos."
+            },
+            {
+              "en": "Ask for formulas that flag blank times, closed tickets with vague actions and same-user, same-problem repeats.",
+              "es": "Pide fórmulas que marquen tiempos vacíos, tickets cerrados con acciones vagas y repeticiones del mismo usuario con el mismo problema."
+            },
+            {
+              "en": "Test the formulas on the 10 tickets plus 3 you break on purpose.",
+              "es": "Prueba las fórmulas con los 10 tickets más 3 que rompas a propósito."
+            }
+          ],
+          "prompt": {
+            "en": "My ticket log in [spreadsheet app] has columns [columns]. Give me formulas that flag (1) closed tickets with a blank time, (2) actions shorter than [n] words or equal to [vague words], (3) the same user and problem within [days]. Explain each formula and list cases where it would flag wrongly. Do not change or fill in the data.",
+            "es": "Mi registro de tickets en [aplicación de hojas de cálculo] tiene las columnas [columnas]. Dame fórmulas que marquen (1) tickets cerrados sin tiempo, (2) acciones de menos de [n] palabras o iguales a [palabras vagas], (3) el mismo usuario y problema dentro de [días]. Explica cada fórmula y lista los casos en que marcaría mal. No cambies ni completes los datos."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Run your weekly check on a copy of your team’s ticket export in an approved tool, with names removed if its rules require it, and ask the technicians for missing details rather than filling them in.",
+            "es": "Usa tu control semanal con una copia de la exportación de tickets de tu equipo en una herramienta aprobada, sin nombres si sus reglas lo exigen, y pide a los técnicos los detalles que faltan en lugar de completarlos."
+          },
+          "simulated": {
+            "en": "Invent 15 tickets with your team’s usual problems (vague actions, repeats, blanks) and run the check on them.",
+            "es": "Inventa 15 tickets con los problemas habituales de tu equipo (acciones vagas, repeticiones, vacíos) y usa el control con ellos."
+          }
+        },
+        "privacy": {
+          "en": "Ticket logs name users and describe their problems and accounts: practice with invented logs, and use only approved tools for your team’s.",
+          "es": "Los registros de tickets nombran a los usuarios y describen sus problemas y cuentas: practica con registros inventados y usa solo herramientas aprobadas para los de tu equipo."
+        },
+        "starter_prompt": {
+          "en": "I work in IT support on a help desk and I'm practising with an invented ticket log.\nPropose a clean-up so the log is useful later:\n1) List tickets that look like duplicates, comparing user, date, problem and time, and say why; mark them, don't delete or merge them.\n2) List entries where the action is vague or a value is blank, and say who should supply the missing detail.\n3) Do not write any action or time that is not in the log, even if it seems likely.\nShow which fields you compared, and end with what you are unsure about.\n\n{material}",
+          "es": "Trabajo en soporte informático, en una mesa de ayuda, y estoy practicando con un registro de tickets inventado.\nPropón una limpieza para que el registro sirva más adelante:\n1) Lista los tickets que parezcan duplicados, comparando usuario, fecha, problema y tiempo, y explica por qué; márcalos, no los borres ni los fusiones.\n2) Lista las entradas con una acción vaga o con un valor vacío, y di quién debería aportar el dato que falta.\n3) No escribas ninguna acción ni tiempo que no esté en el registro, aunque parezca probable.\nMuestra qué campos comparaste y termina con lo que no tienes claro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 1,
+          "error_type": "invented_fact",
+          "ai_answer": {
+            "en": "Clean-up proposal (no tickets deleted):\n- T-202 and T-204: same user (D. Moreau), date (Mar 2), problem and time (10 min). Keep T-202 and mark T-204 “duplicate of T-202”.\n- T-202: action says only “fixed”; ask the technician who closed it what was done.\n- T-206: action updated to “Remapped drive S:” and time set to 10 min, the usual time for this kind of ticket.\n- T-205 and T-210 stay Open: waiting for the user and for an adapter.\n- The other tickets already describe the action and the time.\n\nUnsure: whether T-209 is linked to T-202, since both involve P2-02; they are on different dates with different users, so I kept them separate.",
+            "es": "Propuesta de limpieza (no se borró ningún ticket):\n- T-202 y T-204: mismo usuario (D. Moreau), fecha (2 mar), problema y tiempo (10 min). Conservar T-202 y marcar T-204 como «duplicado de T-202».\n- T-202: la acción solo dice «resuelto»; preguntar al técnico que lo cerró qué se hizo.\n- T-206: acción actualizada a «Se volvió a conectar la unidad S:» y tiempo de 10 min, lo habitual para este tipo de ticket.\n- T-205 y T-210 siguen abiertos: esperan al usuario y un adaptador.\n- Los demás tickets ya describen la acción y el tiempo.\n\nNo estoy seguro: si T-209 está relacionado con T-202, porque los dos son de la P2-02; tienen fechas y usuarios distintos, así que los dejé separados."
+          },
+          "question": {
+            "en": "What did the AI get wrong in the clean-up?",
+            "es": "¿En qué se equivocó la IA en la limpieza?"
+          },
+          "options": [
+            {
+              "en": "It marked T-204 as a duplicate of T-202, but they come from different users.",
+              "es": "Marcó T-204 como duplicado de T-202, pero son de usuarios distintos."
+            },
+            {
+              "en": "For T-206 it wrote an action and a 10-minute time that nobody recorded; the log says only “fixed” and the time is blank.",
+              "es": "Para T-206 escribió una acción y un tiempo de 10 minutos que nadie registró; el registro solo dice «resuelto» y el tiempo está vacío."
+            },
+            {
+              "en": "It should have merged T-209 into T-202, because both tickets are about printer P2-02.",
+              "es": "Debió fusionar T-209 con T-202, porque los dos tickets son sobre la impresora P2-02."
+            }
+          ],
+          "correct": 1,
+          "feedback": {
+            "what": {
+              "en": "T-206 now reads “Remapped drive S:”, 10 min, but the log shows only “fixed” and a blank time; the AI made both up from what is “usual”.",
+              "es": "T-206 ahora dice «Se volvió a conectar la unidad S:», 10 min, pero el registro solo muestra «resuelto» y el tiempo vacío; la IA inventó las dos cosas a partir de lo «habitual»."
+            },
+            "why": {
+              "en": "The log is used later to find repeat problems and measure workload; an invented fix or time sends the next technician the wrong way.",
+              "es": "El registro se usa después para encontrar problemas repetidos y medir la carga de trabajo; una solución o un tiempo inventados mandan al próximo técnico por el camino equivocado."
+            },
+            "check": {
+              "en": "Compare every changed cell with the original log; any value that wasn't there before must come from the person who did the work.",
+              "es": "Compara cada celda cambiada con el registro original; cualquier valor que antes no estaba tiene que venir de quien hizo el trabajo."
+            },
+            "fix": {
+              "en": "Put T-206 back to “fixed” with the time blank, flag it “action and time missing” and ask the technician who closed it, as with T-202.",
+              "es": "Devuelve T-206 a «resuelto» con el tiempo vacío, márcalo «faltan acción y tiempo» y pregunta al técnico que lo cerró, como con T-202."
+            },
+            "lesson": {
+              "en": "A blank in a log is information; never let a tool fill it with what is “usual”.",
+              "es": "Un espacio vacío en un registro también es información: nunca dejes que una herramienta lo llene con lo «habitual»."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "action updated to “Remapped drive S:” and time set to 10 min",
+              "es": "acción actualizada a «Se volvió a conectar la unidad S:» y tiempo de 10 min"
+            },
+            "material": {
+              "en": "Shared drive S: missing | fixed | (blank)",
+              "es": "No aparece la unidad compartida S: | resuelto | (vacío)"
+            }
+          }
+        }
+      }
+    }
+  ],
+  "exposure": {
+    "isco08": "3512",
+    "gradient": "Exposed: Gradient 2",
+    "mean": 0.47,
+    "highest": [
+      {
+        "task": "Consulting user guides, technical manuals and other documents to research and implement solutions",
+        "score": 0.67
+      },
+      {
+        "task": "Assisting applications programmers, systems developers and other ICT professionals to develop and test ICT products and services",
+        "score": 0.64
+      },
+      {
+        "task": "Answering user inquiries regarding software or hardware operation to resolve problems",
+        "score": 0.63
+      }
+    ],
+    "lowest": [
+      {
+        "task": "Installing and performing minor repairs to hardware, software or peripheral equipment, following design or installation specifications",
+        "score": 0.14
+      },
+      {
+        "task": "Setting up equipment for employee use and performing or ensuring proper installation of cables, operating systems or appropriate software",
+        "score": 0.27
+      },
+      {
+        "task": "Entering commands and observing system functioning to verify correct operations and detect errors",
+        "score": 0.3
+      }
+    ],
+    "source_id": "ilo-2025-genai-index"
+  },
+  "scenario": {
+    "en": "Practice setting: you work on the IT team at Meridale Accounting Group, an invented firm with 120 staff in two offices. Every name, device, ticket and figure in these exercises is made up.",
+    "es": "Escenario de práctica: trabajas en el equipo de sistemas de Meridale Accounting Group, un estudio contable inventado con 120 personas en dos oficinas. Todos los nombres, equipos, tickets y cifras de estos ejercicios son inventados."
+  },
+  "sources": [
+    "onet-31-tasks",
+    "onet-31-ratings",
+    "onet-31-titles",
+    "futuro-editorial",
+    "ilo-2025-genai-index"
+  ],
+  "review": {
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

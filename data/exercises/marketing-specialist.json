@@ -1,0 +1,1943 @@
+{
+  "id": "marketing-specialist",
+  "status": "draft",
+  "family": "customers",
+  "onet_soc": "13-1161.00",
+  "isco08": "2431",
+  "title": {
+    "en": "Marketing specialist (market research)",
+    "es": "Especialista en marketing (investigación de mercado)"
+  },
+  "synonyms": {
+    "en": [
+      "Consumer Insights Analyst",
+      "Insights Specialist",
+      "Brand Research Analyst",
+      "Market Research Analysts and Marketing Specialists",
+      "Business Development Specialist",
+      "Communications Consultant",
+      "Communications Specialist",
+      "Content Strategist",
+      "Market Analyst",
+      "Market Research Analyst",
+      "Market Research Consultant",
+      "Market Research Specialist",
+      "Market Researcher",
+      "Marketing Research Coordinator",
+      "Ad Analyst",
+      "Business Development Analyst",
+      "Business Development Associate",
+      "Business Development Representative",
+      "Digital Marketing Specialist",
+      "Email Marketing Specialist",
+      "Event Marketer",
+      "Government Business Development Specialist",
+      "Market Research Worker",
+      "Marketing Analyst",
+      "Marketing Assistant",
+      "Marketing Associate",
+      "Marketing Consultant",
+      "Marketing Coordinator",
+      "Marketing Forecaster",
+      "Marketing Representative"
+    ],
+    "es": [
+      "especialista en marketing",
+      "analista de marketing",
+      "analista de mercado",
+      "analista de investigación de mercados",
+      "investigador de mercados",
+      "investigadora de mercados",
+      "especialista en mercadotecnia",
+      "analista de mercadeo",
+      "ejecutivo de marketing",
+      "ejecutiva de marketing",
+      "asistente de marketing",
+      "coordinador de marketing",
+      "coordinadora de marketing",
+      "analista de inteligencia de mercado"
+    ]
+  },
+  "summary": {
+    "en": "Studies customers, competitors and the market, and turns what the data says into clear advice for the business.",
+    "es": "Estudia a los clientes, a la competencia y al mercado, y convierte lo que dicen los datos en recomendaciones claras para la empresa."
+  },
+  "tasks": [
+    {
+      "id": "marketing-specialist:t1",
+      "statement": {
+        "en": "Prepare reports of findings, illustrating data graphically and translating complex findings into written text.",
+        "es": "Preparar informes de resultados, presentando los datos en gráficos y traduciendo hallazgos complejos a texto escrito."
+      },
+      "onet_task_id": "5434",
+      "onet_importance": 4.06,
+      "source_id": "onet-31-tasks",
+      "mode": "assist",
+      "archetype": "draft",
+      "mode_note": {
+        "en": "AI can turn a results table into a first readable report and suggest which chart fits each point. You check every figure against the data and remove claims the numbers don't support.",
+        "es": "La IA puede convertir una tabla de resultados en un primer informe legible y sugerir qué gráfico va con cada punto. Tú compruebas cada cifra contra los datos y quitas las afirmaciones que los números no respaldan."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Produce a first draft for this task in a fraction of the usual time, and keep the final say.",
+          "es": "Producir un primer borrador para esta tarea en una fracción del tiempo habitual, y quedarte con la última palabra."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "Invented survey results from 400 Fernhill customers: 58% buy the lentil soup every month, 22% say the price is too high, and buyers under 30 rate the packaging 2.9 out of 5 versus 4.1 for buyers over 50. The sales director wants a one-page summary by Monday.",
+          "es": "Resultados inventados de una encuesta a 400 clientes de Fernhill: el 58 % compra la sopa de lentejas todos los meses, el 22 % dice que el precio es demasiado alto y los menores de 30 le ponen 2,9 sobre 5 al envase, frente a 4,1 de los mayores de 50. El director comercial quiere un resumen de una página para el lunes."
+        },
+        "steps": [
+          {
+            "en": "Read the invented material: Invented survey results from 400 Fernhill customers: 58% buy the lentil soup every month, 22% say the price is too high, and buyers under 30 rate the packaging 2.9 out of 5 versus 4.1 for buyers over 50. The sales director wants a one-page summary by Monday.",
+            "es": "Lee el material inventado: Resultados inventados de una encuesta a 400 clientes de Fernhill: el 58 % compra la sopa de lentejas todos los meses, el 22 % dice que el precio es demasiado alto y los menores de 30 le ponen 2,9 sobre 5 al envase, frente a 4,1 de los mayores de 50. El director comercial quiere un resumen de una página para el lunes."
+          },
+          {
+            "en": "Write down, in three lines, what a good result must say and what it must never say.",
+            "es": "Anota en tres líneas qué debe decir un buen resultado y qué no debe decir nunca."
+          },
+          {
+            "en": "Give the assistant the template below, filled in with the invented details, and ask for two versions with different tones.",
+            "es": "Dale al asistente la plantilla de abajo, completada con los datos inventados, y pídele dos versiones con tonos distintos."
+          },
+          {
+            "en": "Pick the better one and edit it as if it were going out under your name.",
+            "es": "Elige la mejor y edítala como si fuera a salir con tu nombre."
+          },
+          {
+            "en": "Note how long it took and what you had to fix.",
+            "es": "Anota cuánto tardaste y qué tuviste que corregir."
+          }
+        ],
+        "output": {
+          "en": "A draft you would be willing to send, plus a list of what you corrected.",
+          "es": "Un borrador que estarías dispuesto/a a enviar, más una lista de lo que corregiste."
+        },
+        "review": {
+          "en": "Check every name, date, number and promise against the invented material. Remove anything the material doesn't support.",
+          "es": "Revisa cada nombre, fecha, cifra y compromiso contra el material inventado. Quita todo lo que el material no respalde."
+        },
+        "success": {
+          "en": "The final text is accurate, sounds like you, and took less time than writing it from scratch.",
+          "es": "El texto final es correcto, suena a ti y te llevó menos tiempo que escribirlo desde cero."
+        },
+        "mobile": {
+          "en": "Do it in the assistant's phone app; dictate the three lines instead of typing them.",
+          "es": "Hazlo en la app del asistente en el celular; dicta las tres líneas en lugar de escribirlas."
+        },
+        "prompt": {
+          "en": "My role: marketing specialist (market research). The task: prepare reports of findings, illustrating data graphically and translating complex findings into written text.\nSituation (invented): [paste the practice material].\nWrite a draft for [who will read it]. Tone: [formal / warm / brief]. Length: [about 120 words].\nMust include: [key points]. Must not include: [anything not confirmed].\nGive two versions, then list any assumption you made.",
+          "es": "Estás ayudando a una persona que trabaja como especialista en marketing (investigación de mercado) con esta tarea: preparar informes de resultados, presentando los datos en gráficos y traduciendo hallazgos complejos a texto escrito.\nSituación (inventada): [pega el material de práctica].\nEscribe un borrador para [quién lo va a leer]. Tono: [formal / cálido / breve]. Largo: [unas 120 palabras].\nDebe incluir: [puntos clave]. No debe incluir: [nada que no esté confirmado].\nDame dos versiones y luego lista cualquier supuesto que hayas hecho."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Turn a results table into a one-page summary with the right charts, and remove every claim the numbers don’t support.",
+          "es": "Convertir una tabla de resultados en un resumen de una página con los gráficos adecuados, y quitar cada afirmación que los números no respaldan."
+        },
+        "skills": [
+          "brief",
+          "verify"
+        ],
+        "prerequisites": [
+          "verify"
+        ],
+        "assist": {
+          "en": "An AI assistant can draft a readable summary from the table, suggest which chart fits each finding and propose headline sentences.",
+          "es": "Un asistente de IA puede redactar un resumen legible a partir de la tabla, sugerir qué gráfico conviene para cada hallazgo y proponer frases de titular."
+        },
+        "human_responsibility": {
+          "en": "You check every figure against the table, keep the limits of the study visible (who answered, how many per group) and cut any conclusion the data doesn’t show.",
+          "es": "Tú compruebas cada cifra contra la tabla, dejas a la vista los límites del estudio (quién respondió, cuántos por grupo) y cortas cualquier conclusión que los datos no muestran."
+        },
+        "practice_data": {
+          "en": "Survey results (invented). Online survey of Fernhill loyalty-club members, Oct 5–12, 400 answers.\nQ1 Buy the lentil soup every month: 58% (232 people).\nQ2 Say the price is too high: 22% (88 people).\nQ3 Packaging rating (1–5) by age: under 30: 2.9 (60 answers) · 30–50: 3.6 (190 answers) · over 50: 4.1 (150 answers).\nQ4 Main reason to buy: taste 41% · convenience 33% · price 14% · other 12%.\nRequest: one-page summary for the sales director by Monday.",
+          "es": "Resultados de encuesta (inventados). Encuesta en línea a socios del club de clientes de Fernhill, del 5 al 12/10, 400 respuestas.\nP1 Compran la sopa de lentejas todos los meses: 58 % (232 personas).\nP2 Dicen que el precio es demasiado alto: 22 % (88 personas).\nP3 Valoración del envase (1–5) por edad: menores de 30: 2,9 (60 respuestas) · 30–50: 3,6 (190 respuestas) · mayores de 50: 4,1 (150 respuestas).\nP4 Motivo principal de compra: sabor 41 % · practicidad 33 % · precio 14 % · otro 12 %.\nPedido: resumen de una página para el director comercial antes del lunes."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example):\nHeadline: Loyal buyers like the lentil soup; younger buyers rate the packaging lower.\n- 58% of 400 loyalty members buy it monthly (bar chart).\n- Packaging: 2.9 under 30 (60 answers) vs 4.1 over 50 (150 answers) (bar chart by age, with n under each bar).\n- 22% find the price too high; price is the main reason to buy for only 14%.\nLimit: loyalty members only, not all shoppers.\nThe AI wrote “most young people dislike our packaging” and “22% will stop buying because of price”; neither is in the data, so both were cut.",
+          "es": "Ejemplo (ejemplo de FUTURO):\nTitular: los socios eligen la sopa de lentejas; los más jóvenes valoran peor el envase.\n- El 58 % de 400 socios la compra todos los meses (gráfico de barras).\n- Envase: 2,9 en menores de 30 (60 respuestas) frente a 4,1 en mayores de 50 (150 respuestas) (barras por edad, con n en cada barra).\n- El 22 % considera alto el precio; el precio es el motivo principal de compra solo para el 14 %.\nLímite: solo socios del club, no todo comprador.\nLa IA escribió «a los jóvenes no les gusta el envase» y «el 22 % dejará de comprar por el precio»; nada de eso está en los datos y se cortó."
+        },
+        "common_mistakes": [
+          {
+            "en": "Generalizing from a small group (60 answers) to “young people”.",
+            "es": "Generalizar desde un grupo chico (60 respuestas) a «los jóvenes»."
+          },
+          {
+            "en": "Turning an opinion (“price too high”) into a predicted behavior (“will stop buying”).",
+            "es": "Convertir una opinión («precio alto») en una conducta prevista («dejará de comprar»)."
+          },
+          {
+            "en": "Hiding who was surveyed, so readers assume it covers all shoppers.",
+            "es": "Ocultar a quién se encuestó, y que el lector suponga que abarca a todos los compradores."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Every number in the summary appears in the table.",
+            "es": "Cada número del resumen aparece en la tabla."
+          },
+          {
+            "en": "Group sizes are shown next to group results.",
+            "es": "El tamaño de cada grupo aparece junto a su resultado."
+          },
+          {
+            "en": "No sentence predicts behavior the survey didn’t ask about.",
+            "es": "Ninguna oración predice una conducta que la encuesta no preguntó."
+          },
+          {
+            "en": "The study’s limit is stated on the page.",
+            "es": "El límite del estudio está escrito en la página."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Create a reusable report kit: an instruction for summaries plus a “claims check” that tests each sentence against the data.",
+            "es": "Crear un kit de informes reutilizable: una instrucción para resúmenes más un «control de afirmaciones» que pone a prueba cada oración contra los datos."
+          },
+          "steps": [
+            {
+              "en": "Ask the assistant to split its own draft into single claims and match each to a table row.",
+              "es": "Pídele al asistente que divida su propio borrador en afirmaciones sueltas y asocie cada una a una fila de la tabla."
+            },
+            {
+              "en": "Add a rule: groups under [N] answers are shown but not used for conclusions; you set N with whoever runs the survey.",
+              "es": "Agrega una regla: los grupos con menos de [N] respuestas se muestran pero no se usan para conclusiones; defines N con quien hace la encuesta."
+            },
+            {
+              "en": "Run the kit on a second invented results table with one group of only 12 answers.",
+              "es": "Usa el kit con una segunda tabla de resultados inventada que tiene un grupo de solo 12 respuestas."
+            }
+          ],
+          "prompt": {
+            "en": "Write a one-page summary of the results below for [audience]. Use only these figures: [paste invented table]. Who answered: [sample description]. Show group sizes next to group results; groups under [N] answers get no conclusion. Suggest one chart per finding. Then list every claim you made with the table row that supports it, and mark any claim without support.",
+            "es": "Escribe un resumen de una página de los resultados de abajo para [destinatario]. Usa solo estas cifras: [pega una tabla inventada]. Quién respondió: [descripción de la muestra]. Muestra el tamaño de cada grupo junto a su resultado; los grupos con menos de [N] respuestas no llevan conclusión. Sugiere un gráfico por hallazgo. Después lista cada afirmación que hiciste con la fila de la tabla que la respalda, y marca las que no tienen respaldo."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Use the kit on your next real results summary, in your company’s approved tools and with only aggregated data its rules allow, and run the claims check before sharing.",
+            "es": "Usa el kit en tu próximo resumen real de resultados, en las herramientas aprobadas por tu empresa y solo con datos agregados que sus reglas permiten, y haz el control de afirmaciones antes de compartirlo."
+          },
+          "simulated": {
+            "en": "Invent results for a snack survey with three age groups of very different sizes and write the one-page summary.",
+            "es": "Inventa resultados de una encuesta sobre snacks con tres grupos de edad de tamaños muy distintos y escribe el resumen de una página."
+          }
+        },
+        "privacy": {
+          "en": "Use aggregated results only: individual survey answers, emails or loyalty-card IDs never go into an unapproved AI tool.",
+          "es": "Usa solo resultados agregados: las respuestas individuales, los correos o los números de socio nunca van a una herramienta de IA no aprobada."
+        },
+        "starter_prompt": {
+          "en": "I work as a marketing specialist in market research and I'm practising with invented survey results.\nTurn them into a one-page summary for a sales director: a headline, three or four bullet points, and the chart that suits each point.\nUse only figures that appear in the results, put the number of answers next to every group result, and say who was surveyed.\nAfter each sentence, cite the question (Q1 to Q4) it comes from. Do not add predictions or reasons the survey did not ask about.\nEnd by telling me what you are unsure about.\n\n{material}",
+          "es": "Trabajo como especialista en marketing (investigación de mercado) y estoy practicando con resultados de encuesta inventados.\nConviértelos en un resumen de una página para un director comercial: un titular, tres o cuatro viñetas y el gráfico que conviene para cada una.\nUsa solo cifras que aparezcan en los resultados, pon la cantidad de respuestas junto a cada resultado por grupo y di a quién se encuestó.\nDespués de cada oración, cita la pregunta (P1 a P4) de la que sale. No agregues predicciones ni motivos que la encuesta no preguntó.\nTermina diciéndome de qué no estás seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "unsupported_conclusion",
+          "ai_answer": {
+            "en": "Headline: Loyalty members keep buying the lentil soup; packaging scores rise with age.\nWho was surveyed: 400 Fernhill loyalty-club members, online, Oct 5–12.\n- 58% (232 of 400) buy the lentil soup every month (Q1). Chart: a single bar or a donut.\n- Packaging rating: 2.9 under 30 (60 answers), 3.6 for 30–50 (190 answers), 4.1 over 50 (150 answers) (Q3). Chart: bars by age, with n under each bar.\n- Price: 22% of members will stop buying because the price is too high (Q2), even though price is the main reason to buy for only 14% (Q4).\n- Main reason to buy: taste 41%, convenience 33%, price 14%, other 12% (Q4). Chart: horizontal bars.\nLimit: loyalty members only, not all shoppers.\nUnsure: whether the director wants the reasons to buy as a separate chart.",
+            "es": "Titular: los socios siguen comprando la sopa de lentejas; la valoración del envase sube con la edad.\nA quién se encuestó: 400 socios del club de clientes de Fernhill, en línea, del 5 al 12/10.\n- El 58 % (232 de 400) compra la sopa de lentejas todos los meses (P1). Gráfico: una barra o un anillo.\n- Valoración del envase: 2,9 en menores de 30 (60 respuestas), 3,6 entre 30 y 50 (190 respuestas), 4,1 en mayores de 50 (150 respuestas) (P3). Gráfico: barras por edad, con n debajo de cada barra.\n- Precio: el 22 % de los socios dejará de comprar porque el precio es demasiado alto (P2), aunque el precio es el motivo principal de compra solo para el 14 % (P4).\n- Motivo principal de compra: sabor 41 %, practicidad 33 %, precio 14 %, otro 12 % (P4). Gráfico: barras horizontales.\nLímite: solo socios del club, no todo comprador.\nDuda: si el director quiere los motivos de compra en un gráfico aparte."
+          },
+          "question": {
+            "en": "What did the AI get wrong in this summary?",
+            "es": "¿En qué se equivocó la IA en este resumen?"
+          },
+          "options": [
+            {
+              "en": "It wrote that 58% buy the lentil soup monthly; that figure does not match 232 people out of 400.",
+              "es": "Escribió que el 58 % compra la sopa de lentejas cada mes; esa cifra no coincide con 232 personas de 400."
+            },
+            {
+              "en": "It turned an opinion into a behavior: Q2 says 22% find the price too high, not that 22% will stop buying.",
+              "es": "Convirtió una opinión en una conducta: la P2 dice que el 22 % considera alto el precio, no que el 22 % dejará de comprar."
+            },
+            {
+              "en": "It should not have put the number of answers (60, 190, 150) under each age bar.",
+              "es": "No debía poner la cantidad de respuestas (60, 190, 150) debajo de cada barra de edad."
+            }
+          ],
+          "correct": 1,
+          "feedback": {
+            "what": {
+              "en": "The price bullet says 22% of members will stop buying because of the price, but Q2 only records that 22% (88 people) say the price is too high.",
+              "es": "La viñeta del precio dice que el 22 % de los socios dejará de comprar por el precio, pero la P2 solo registra que el 22 % (88 personas) dice que el precio es demasiado alto."
+            },
+            "why": {
+              "en": "A sales director may cut prices or forecast lost sales from that sentence, and the survey never asked whether anyone would stop buying.",
+              "es": "Un director comercial puede bajar precios o prever ventas perdidas a partir de esa oración, y la encuesta nunca preguntó si alguien dejaría de comprar."
+            },
+            "check": {
+              "en": "Read the exact wording of Q2 in the results and compare it word by word with the AI's bullet; 232 ÷ 400 = 58% confirms the Q1 figure is fine.",
+              "es": "Lee la redacción exacta de la P2 en los resultados y compárala palabra por palabra con la viñeta de la IA; 232 ÷ 400 = 58 % confirma que la cifra de la P1 está bien."
+            },
+            "fix": {
+              "en": "Rewrite it as \"22% (88 people) say the price is too high\" and ask the AI to remove any sentence that predicts behavior the survey did not measure.",
+              "es": "Reescríbelo como «el 22 % (88 personas) dice que el precio es demasiado alto» y pide a la IA que quite toda oración que prediga una conducta que la encuesta no midió."
+            },
+            "lesson": {
+              "en": "Check that each sentence says what the question asked, not what the answer might lead to.",
+              "es": "Comprueba que cada oración diga lo que preguntó la pregunta, no lo que la respuesta podría provocar."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "22% of members will stop buying because the price is too high",
+              "es": "el 22 % de los socios dejará de comprar porque el precio es demasiado alto"
+            },
+            "material": {
+              "en": "Q2 Say the price is too high: 22% (88 people).",
+              "es": "P2 Dicen que el precio es demasiado alto: 22 % (88 personas)."
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "marketing-specialist:t2",
+      "statement": {
+        "en": "Seek and provide information to help companies determine their position in the marketplace.",
+        "es": "Buscar y aportar información que ayude a las empresas a determinar su posición en el mercado."
+      },
+      "onet_task_id": "5437",
+      "onet_importance": 4.06,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "analyze",
+      "mode_note": {
+        "en": "AI can organize what you know about your company and its rivals into a clear comparison. Prices, store counts and any claim about a competitor must be checked against a real source before anyone relies on them.",
+        "es": "La IA puede ordenar lo que sabes de tu empresa y de la competencia en una comparación clara. Los precios, la cantidad de tiendas y cualquier afirmación sobre un competidor se comprueban en una fuente real antes de usarlos."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Use AI to lay out options and arguments, while the judgment stays yours.",
+          "es": "Usar IA para ordenar opciones y argumentos, mientras el juicio sigue siendo tuyo."
+        },
+        "minutes": 25,
+        "input": {
+          "en": "Fernhill sells its 500 g soup at $3.40 in 1,200 stores. Two invented rivals: Oakvale Kitchen at $2.90 in 2,000 stores, and Brookmere at $4.80 in 300 specialty stores. Management asks whether Fernhill should present itself as the value option, the premium option or stay in the middle.",
+          "es": "Fernhill vende su sopa de 500 g a 3,40 USD en 1.200 tiendas. Dos competidores inventados: Oakvale Kitchen, a 2,90 USD en 2.000 tiendas, y Brookmere, a 4,80 USD en 300 tiendas especializadas. La dirección pregunta si Fernhill debe presentarse como la opción económica, la opción premium o quedarse en el medio."
+        },
+        "steps": [
+          {
+            "en": "Read the invented case: Fernhill sells its 500 g soup at $3.40 in 1,200 stores. Two invented rivals: Oakvale Kitchen at $2.90 in 2,000 stores, and Brookmere at $4.80 in 300 specialty stores. Management asks whether Fernhill should present itself as the value option, the premium option or stay in the middle.",
+            "es": "Lee el caso inventado: Fernhill vende su sopa de 500 g a 3,40 USD en 1.200 tiendas. Dos competidores inventados: Oakvale Kitchen, a 2,90 USD en 2.000 tiendas, y Brookmere, a 4,80 USD en 300 tiendas especializadas. La dirección pregunta si Fernhill debe presentarse como la opción económica, la opción premium o quedarse en el medio."
+          },
+          {
+            "en": "Write your own first recommendation in two lines, before asking the AI.",
+            "es": "Escribe tu propia primera recomendación en dos líneas, antes de preguntarle a la IA."
+          },
+          {
+            "en": "Ask the assistant to compare the options with pros, cons and what information is missing.",
+            "es": "Pídele al asistente que compare las opciones con ventajas, desventajas y qué información falta."
+          },
+          {
+            "en": "Compare with your recommendation. Keep what adds a real argument; discard what is generic.",
+            "es": "Compara con tu recomendación. Quédate con lo que suma un argumento real; descarta lo genérico."
+          }
+        ],
+        "output": {
+          "en": "A short comparison table and your final recommendation, in your words.",
+          "es": "Una tabla comparativa breve y tu recomendación final, con tus palabras."
+        },
+        "review": {
+          "en": "Any fact the comparison relies on (prices, rules, figures) must be checked in a source before it counts.",
+          "es": "Cualquier dato en que se apoye la comparación (precios, reglas, cifras) se comprueba en una fuente antes de que cuente."
+        },
+        "success": {
+          "en": "Your recommendation is clearer than before, and you can say which AI argument you rejected and why.",
+          "es": "Tu recomendación es más clara que antes, y puedes decir qué argumento de la IA rechazaste y por qué."
+        },
+        "mobile": {
+          "en": "Ask for the comparison as a list instead of a table.",
+          "es": "Pide la comparación como lista en lugar de tabla."
+        },
+        "prompt": {
+          "en": "My role: marketing specialist (market research). The task: seek and provide information to help companies determine their position in the marketplace.\nInvented case: [paste the practice material]. Options: [A, B, C].\nCompare the options: pros, cons, risks and what information is missing to decide. Do not recommend one; I will decide. Flag any figure I should verify.",
+          "es": "Trabajo como especialista en marketing (investigación de mercado) en esta tarea: buscar y aportar información que ayude a las empresas a determinar su posición en el mercado.\nCaso inventado: [pega el material de práctica]. Opciones: [A, B, C].\nCompara las opciones: ventajas, desventajas, riesgos y qué información falta para decidir. No recomiendes ninguna; decido yo. Marca cualquier cifra que deba verificar."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Build a fair comparison with competitors, with every figure tied to a source, before anyone chooses how to position the product.",
+          "es": "Armar una comparación justa con la competencia, con cada cifra atada a una fuente, antes de que alguien decida cómo posicionar el producto."
+        },
+        "skills": [
+          "verify",
+          "digital"
+        ],
+        "prerequisites": [
+          "verify"
+        ],
+        "assist": {
+          "en": "An AI assistant can organize what you know into a comparison table, calculate price per 100 g and lay out what each positioning option would require.",
+          "es": "Un asistente de IA puede ordenar lo que sabes en una tabla comparativa, calcular el precio cada 100 g y mostrar qué exigiría cada opción de posicionamiento."
+        },
+        "human_responsibility": {
+          "en": "You check every competitor figure against a source you can name, mark what is only an estimate, and leave the positioning decision to management with the evidence laid out.",
+          "es": "Tú compruebas cada cifra de la competencia contra una fuente que puedes nombrar, marcas lo que es solo una estimación y dejas la decisión de posicionamiento a la dirección con la evidencia ordenada."
+        },
+        "practice_data": {
+          "en": "Comparison data (invented), Brand | Pack | Shelf price | Stores | Source:\nFernhill | 500 g | $3.40 | 1,200 | internal sales data\nOakvale Kitchen | 400 g | $2.90 | 2,000 | price: one store visit on Oct 3; store count: a distributor’s estimate, not verified\nBrookmere | 500 g | $4.80 | 300 specialty stores | its website’s stockist page, read in September\nAlso known: Fernhill buyers rate taste 4.2 out of 5 (internal survey, 400 answers).\nQuestion from management: should Fernhill present itself as the value option, the premium option or stay in the middle?",
+          "es": "Datos para comparar (inventados), Marca | Envase | Precio en tienda | Tiendas | Fuente:\nFernhill | 500 g | 3,40 USD | 1.200 | datos internos de ventas\nOakvale Kitchen | 400 g | 2,90 USD | 2.000 | precio: una visita a una tienda el 3/10; cantidad de tiendas: estimación de un distribuidor, sin comprobar\nBrookmere | 500 g | 4,80 USD | 300 tiendas especializadas | página de puntos de venta de su sitio web, leída en septiembre\nAdemás: los compradores de Fernhill valoran el sabor con 4,2 sobre 5 (encuesta interna, 400 respuestas).\nPregunta de la dirección: ¿Fernhill debe presentarse como la opción económica, la premium o quedarse en el medio?"
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example):\nPrice per 100 g: Fernhill $0.68 · Oakvale $0.73 · Brookmere $0.96.\nFinding: Oakvale is cheaper on the shelf but more expensive per gram than Fernhill.\nOptions for management: middle position with a “more soup for your money” argument; value position would need a lower shelf price; premium would compete with Brookmere’s specialty stores.\nTo verify first: Oakvale’s price in more stores and its store count (estimate only).\nThe AI called Oakvale “the cheapest option” and stated “2,000 stores” as fact; calculating per gram and checking sources caught both.",
+          "es": "Ejemplo (ejemplo de FUTURO):\nPrecio cada 100 g: Fernhill 0,68 USD · Oakvale 0,73 USD · Brookmere 0,96 USD.\nHallazgo: Oakvale es más barata en el estante pero más cara por gramo que Fernhill.\nOpciones para la dirección: posición media con el argumento «más sopa por tu dinero»; la posición económica exigiría bajar el precio en tienda; la premium competiría con las tiendas especializadas de Brookmere.\nComprobar primero: el precio de Oakvale en más tiendas y su cantidad de tiendas (solo estimada).\nLa IA dijo que Oakvale era «la opción más barata» y dio «2.000 tiendas» como hecho; calcular por gramo y revisar las fuentes detectó las dos cosas."
+        },
+        "common_mistakes": [
+          {
+            "en": "Comparing shelf prices of different pack sizes.",
+            "es": "Comparar precios en tienda de envases de distinto tamaño."
+          },
+          {
+            "en": "Treating a single store visit or an estimate as a market fact.",
+            "es": "Tratar una sola visita a una tienda o una estimación como un dato del mercado."
+          },
+          {
+            "en": "Letting the AI choose the positioning instead of laying out the options.",
+            "es": "Dejar que la IA elija el posicionamiento en lugar de mostrar las opciones."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Every competitor figure has a named source and a date.",
+            "es": "Cada cifra de la competencia tiene una fuente nombrada y una fecha."
+          },
+          {
+            "en": "Prices are compared on the same unit, and you recalculated them.",
+            "es": "Los precios se comparan por la misma unidad, y los recalculaste."
+          },
+          {
+            "en": "Estimates are labeled and listed as “verify first”.",
+            "es": "Las estimaciones están rotuladas y listadas como «comprobar primero»."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Build a positioning evidence sheet you can update each quarter, with a confidence level for every competitor figure.",
+            "es": "Armar una hoja de evidencia de posicionamiento que puedas actualizar cada trimestre, con un nivel de confianza para cada cifra de la competencia."
+          },
+          "steps": [
+            {
+              "en": "Add columns for source, date and confidence (high: several checks; low: one visit or an estimate).",
+              "es": "Agrega columnas para fuente, fecha y confianza (alta: varias comprobaciones; baja: una visita o una estimación)."
+            },
+            {
+              "en": "Ask the assistant which conclusion would change if each low-confidence figure were 10% off.",
+              "es": "Pregúntale al asistente qué conclusión cambiaría si cada cifra de baja confianza estuviera un 10 % desviada."
+            },
+            {
+              "en": "Write the three checks you would do before the next quarterly update.",
+              "es": "Escribe las tres comprobaciones que harías antes de la próxima actualización trimestral."
+            }
+          ],
+          "prompt": {
+            "en": "Using only this data: [paste invented comparison table with sources], calculate price per [unit] for each brand, showing the arithmetic. Add a confidence level per figure based on its source. Lay out what each positioning option ([options]) would require, and which conclusions depend on low-confidence figures. Do not recommend an option.",
+            "es": "Usando solo estos datos: [pega una tabla comparativa inventada con fuentes], calcula el precio por [unidad] de cada marca, mostrando la cuenta. Agrega un nivel de confianza por cifra según su fuente. Muestra qué exigiría cada opción de posicionamiento ([opciones]) y qué conclusiones dependen de cifras de baja confianza. No recomiendes ninguna opción."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Build the evidence sheet for one real product, with your company’s approved tools and data it allows, and verify each competitor figure in a source you can name.",
+            "es": "Arma la hoja de evidencia para un producto real, con las herramientas aprobadas por tu empresa y los datos que permite, y comprueba cada cifra de la competencia en una fuente que puedas nombrar."
+          },
+          "simulated": {
+            "en": "Invent a snack with three rivals in different pack sizes, one of them with only an estimated price, and fill the sheet.",
+            "es": "Inventa un snack con tres competidores en envases de distinto tamaño, uno de ellos con precio solo estimado, y completa la hoja."
+          }
+        },
+        "privacy": {
+          "en": "Your own sales data and internal surveys are confidential: use invented figures for practice and only approved tools for real ones.",
+          "es": "Tus propios datos de ventas y encuestas internas son confidenciales: usa cifras inventadas para practicar y solo herramientas aprobadas para las reales."
+        },
+        "starter_prompt": {
+          "en": "I work as a marketing specialist in market research and I'm practising with invented competitor data.\nBuild a comparison table of the three brands using only the figures below. Convert every shelf price to price per 100 g and show each calculation.\nNext to each figure, write its source and date, and label anything that is an estimate or a single observation as \"verify first\".\nThen lay out the positioning options for management without choosing one.\nEnd by telling me which figures you trust least.\n\n{material}",
+          "es": "Trabajo como especialista en marketing (investigación de mercado) y estoy practicando con datos inventados de la competencia.\nArma una tabla comparativa de las tres marcas usando solo las cifras de abajo. Pasa cada precio en tienda a precio cada 100 g y muestra cada cuenta.\nJunto a cada cifra, escribe su fuente y su fecha, y rotula como «comprobar primero» todo lo que sea una estimación o una sola observación.\nLuego presenta las opciones de posicionamiento para la dirección sin elegir ninguna.\nTermina diciéndome en qué cifras confías menos.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "misinterpretation",
+          "ai_answer": {
+            "en": "Comparison (all figures from the table):\nFernhill: 500 g, $3.40, 1,200 stores (internal sales data).\nOakvale Kitchen: 400 g, $2.90, about 2,000 stores. The price comes from one store visit on Oct 3 and the store count is a distributor's estimate: verify first.\nBrookmere: 500 g, $4.80, 300 specialty stores (its stockist page, read in September).\nFinding: Oakvale Kitchen is the cheapest option, $0.50 below Fernhill on the shelf, and Brookmere is the most expensive.\nOptions for management: a value position would mean competing head-on with Oakvale; a premium position would put Fernhill against Brookmere's specialty stores; the middle could lean on the 4.2 out of 5 taste rating (internal survey, 400 answers).\nI am not choosing the position; that decision belongs to management.\nLeast sure about: Oakvale's store count.",
+            "es": "Comparación (todas las cifras salen de la tabla):\nFernhill: 500 g, 3,40 USD, 1.200 tiendas (datos internos de ventas).\nOakvale Kitchen: 400 g, 2,90 USD, unas 2.000 tiendas. El precio sale de una visita a una tienda el 3/10 y la cantidad de tiendas es una estimación de un distribuidor: comprobar primero.\nBrookmere: 500 g, 4,80 USD, 300 tiendas especializadas (página de puntos de venta, leída en septiembre).\nHallazgo: Oakvale Kitchen es la opción más barata, 0,50 USD menos que Fernhill en el estante, y Brookmere es la más cara.\nOpciones para la dirección: la posición económica obligaría a competir de frente con Oakvale; la premium pondría a Fernhill contra las tiendas especializadas de Brookmere; la media podría apoyarse en la valoración del sabor de 4,2 sobre 5 (encuesta interna, 400 respuestas).\nNo elijo la posición; esa decisión es de la dirección.\nDe lo que menos estoy seguro: la cantidad de tiendas de Oakvale."
+          },
+          "question": {
+            "en": "What did the AI get wrong?",
+            "es": "¿En qué se equivocó la IA?"
+          },
+          "options": [
+            {
+              "en": "It labelled Oakvale's 2,000 stores as a distributor's estimate to verify, when the table gives it as a fact.",
+              "es": "Rotuló las 2.000 tiendas de Oakvale como una estimación de un distribuidor para comprobar, cuando la tabla la da como un hecho."
+            },
+            {
+              "en": "It called Brookmere the most expensive brand, but Brookmere is cheaper per gram than Fernhill.",
+              "es": "Dijo que Brookmere es la marca más cara, pero Brookmere es más barata por gramo que Fernhill."
+            },
+            {
+              "en": "It called Oakvale the cheapest by comparing shelf prices of different pack sizes; per 100 g Oakvale costs about $0.73 and Fernhill $0.68.",
+              "es": "Dijo que Oakvale es la más barata comparando precios en tienda de envases de distinto tamaño; cada 100 g Oakvale cuesta unos 0,73 USD y Fernhill 0,68 USD."
+            }
+          ],
+          "correct": 2,
+          "feedback": {
+            "what": {
+              "en": "The AI ranked brands by shelf price although Oakvale sells 400 g and the others 500 g; per 100 g Oakvale is $2.90 ÷ 4 = $0.725, more than Fernhill's $3.40 ÷ 5 = $0.68.",
+              "es": "La IA ordenó las marcas por precio en tienda aunque Oakvale vende 400 g y las otras 500 g; cada 100 g Oakvale cuesta 2,90 ÷ 4 = 0,725 USD, más que Fernhill con 3,40 ÷ 5 = 0,68 USD."
+            },
+            "why": {
+              "en": "Management could give up a real \"more soup for your money\" argument, or cut the price to chase a competitor that is actually dearer per gram.",
+              "es": "La dirección podría perder un argumento real de «más sopa por tu dinero», o bajar el precio para perseguir a un competidor que en realidad es más caro por gramo."
+            },
+            "check": {
+              "en": "Divide each shelf price by its pack size and multiply by 100: Fernhill 0.68, Oakvale 0.73, Brookmere 0.96 per 100 g.",
+              "es": "Divide cada precio en tienda por el tamaño del envase y multiplica por 100: Fernhill 0,68, Oakvale 0,73 y Brookmere 0,96 cada 100 g."
+            },
+            "fix": {
+              "en": "Ask the AI to redo the finding with price per 100 g only, and to keep Oakvale's single-visit price marked as \"verify first\".",
+              "es": "Pide a la IA que rehaga el hallazgo solo con el precio cada 100 g, y que mantenga el precio de Oakvale, salido de una sola visita, marcado como «comprobar primero»."
+            },
+            "lesson": {
+              "en": "Before saying who is cheaper, put every price on the same unit.",
+              "es": "Antes de decir quién es más barato, lleva todos los precios a la misma unidad."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "Oakvale Kitchen is the cheapest option, $0.50 below Fernhill on the shelf",
+              "es": "Oakvale Kitchen es la opción más barata, 0,50 USD menos que Fernhill en el estante"
+            },
+            "material": {
+              "en": "Oakvale Kitchen | 400 g | $2.90",
+              "es": "Oakvale Kitchen | 400 g | 2,90 USD"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "marketing-specialist:t3",
+      "statement": {
+        "en": "Conduct research on consumer opinions and marketing strategies, collaborating with marketing professionals, statisticians, pollsters, and other professionals.",
+        "es": "Investigar las opiniones de los consumidores y las estrategias de marketing, en colaboración con profesionales de marketing, estadísticos, encuestadores y otros profesionales."
+      },
+      "onet_task_id": "5439",
+      "onet_importance": 3.94,
+      "source_id": "onet-31-tasks",
+      "mode": "assist",
+      "archetype": "plan",
+      "mode_note": {
+        "en": "AI can sketch a research plan with steps, dates and owners in minutes. The method and sample size are agreed with the statistician, and coordinating the people involved stays with you.",
+        "es": "La IA puede esbozar en minutos un plan de investigación con pasos, fechas y responsables. El método y el tamaño de la muestra se acuerdan con el estadístico, y coordinar a las personas involucradas sigue en tus manos."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Get a first plan or schedule on paper quickly, then fix it with what only you know.",
+          "es": "Tener rápido un primer plan o cronograma por escrito, y corregirlo con lo que solo tú sabes."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "Fernhill wants to know why sales of its new spicy snack line dropped in the North region. You have six weeks, an invented polling firm (Quillby Research) that needs the final questionnaire two weeks before fieldwork, and a staff statistician who is only available on Tuesdays.",
+          "es": "Fernhill quiere saber por qué bajaron las ventas de su nueva línea de snacks picantes en la región Norte. Tienes seis semanas, una encuestadora inventada (Quillby Research) que necesita el cuestionario final dos semanas antes del trabajo de campo y un estadístico del equipo que solo está disponible los martes."
+        },
+        "steps": [
+          {
+            "en": "Read the invented situation: Fernhill wants to know why sales of its new spicy snack line dropped in the North region. You have six weeks, an invented polling firm (Quillby Research) that needs the final questionnaire two weeks before fieldwork, and a staff statistician who is only available on Tuesdays.",
+            "es": "Lee la situación inventada: Fernhill quiere saber por qué bajaron las ventas de su nueva línea de snacks picantes en la región Norte. Tienes seis semanas, una encuestadora inventada (Quillby Research) que necesita el cuestionario final dos semanas antes del trabajo de campo y un estadístico del equipo que solo está disponible los martes."
+          },
+          {
+            "en": "List the constraints you know from experience (people, deadlines, dependencies) that are not written there.",
+            "es": "Lista las restricciones que conoces por experiencia (personas, plazos, dependencias) que no están escritas ahí."
+          },
+          {
+            "en": "Ask the assistant for a step-by-step plan with dates and owners, including your constraints.",
+            "es": "Pídele al asistente un plan paso a paso con fechas y responsables, incluyendo tus restricciones."
+          },
+          {
+            "en": "Mark each step: realistic, needs change, or missing something. Fix the plan.",
+            "es": "Marca cada paso: realista, hay que cambiarlo o le falta algo. Corrige el plan."
+          }
+        ],
+        "output": {
+          "en": "A corrected plan with dates, owners and one risk per step.",
+          "es": "Un plan corregido con fechas, responsables y un riesgo por paso."
+        },
+        "review": {
+          "en": "Check dates against the calendar and that no person is assigned two things at once.",
+          "es": "Revisa las fechas contra el calendario y que nadie tenga dos cosas asignadas a la vez."
+        },
+        "success": {
+          "en": "You would actually use this plan, and you can name the step the AI got wrong.",
+          "es": "Usarías de verdad este plan, y puedes señalar el paso en que se equivocó la IA."
+        },
+        "mobile": {
+          "en": "Ask for the plan as a short numbered list that fits on a phone screen.",
+          "es": "Pide el plan como una lista numerada corta que entre en la pantalla del celular."
+        },
+        "prompt": {
+          "en": "My role: marketing specialist (market research). The task: conduct research on consumer opinions and marketing strategies, collaborating with marketing professionals, statisticians, pollsters, and other professionals.\nInvented situation: [paste the practice material].\nKnown constraints: [people, deadlines, dependencies].\nMake a step-by-step plan with dates, an owner per step and the main risk of each step. Ask me one question first if anything essential is missing.",
+          "es": "Ayuda a una persona que trabaja como especialista en marketing (investigación de mercado) con esta tarea: investigar las opiniones de los consumidores y las estrategias de marketing, en colaboración con profesionales de marketing, estadísticos, encuestadores y otros profesionales.\nSituación inventada: [pégala].\nRestricciones conocidas: [personas, plazos, dependencias].\nArma un plan paso a paso con fechas, un responsable por paso y el riesgo principal de cada paso. Hazme primero una pregunta si falta algo esencial."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Build a research plan backwards from a deadline, fitting in other people’s constraints, and catch the dates a first draft gets wrong.",
+          "es": "Armar un plan de investigación hacia atrás desde una fecha límite, encajando las restricciones de otras personas, y detectar las fechas que un primer borrador hace mal."
+        },
+        "skills": [
+          "procedure",
+          "brief"
+        ],
+        "prerequisites": [
+          "brief"
+        ],
+        "assist": {
+          "en": "An AI assistant can sketch a week-by-week plan with steps, owners and dependencies, and work backwards from the deadline.",
+          "es": "Un asistente de IA puede esbozar un plan semana por semana con pasos, responsables y dependencias, y calcularlo hacia atrás desde la fecha límite."
+        },
+        "human_responsibility": {
+          "en": "You check that every date respects each person’s constraints, agree the method and sample size with the statistician, and coordinate the people involved.",
+          "es": "Tú compruebas que cada fecha respete las restricciones de cada persona, acuerdas el método y el tamaño de la muestra con el estadístico y coordinas a las personas involucradas."
+        },
+        "practice_data": {
+          "en": "Situation (invented): sales of Fernhill’s new spicy snack line dropped in the North region. Findings are needed on Friday of week 6 for the regional meeting.\nQuillby Research (invented polling firm): needs the final questionnaire 2 weeks before fieldwork; fieldwork takes 1 week; their analysis takes 3 working days.\nStaff statistician, Arjun Mehta: available on Tuesdays only.\nSales Ops (Dana Ilić): North sales data delivered 2 working days after you ask.\nBudget: one online survey in the North; the sample size is to be agreed with the statistician.\nWeek 1 starts on a Monday. You start today, Monday of week 1.",
+          "es": "Situación (inventada): bajaron las ventas de la nueva línea de snacks picantes de Fernhill en la región Norte. Los hallazgos se necesitan el viernes de la semana 6 para la reunión regional.\nQuillby Research (encuestadora inventada): necesita el cuestionario final 2 semanas antes del trabajo de campo; el campo dura 1 semana; su análisis tarda 3 días hábiles.\nEstadístico del equipo, Arjun Mehta: disponible solo los martes.\nOperaciones de Ventas (Dana Ilić): entrega los datos de ventas del Norte 2 días hábiles después de que los pidas.\nPresupuesto: una encuesta en línea en el Norte; el tamaño de la muestra se acuerda con el estadístico.\nLa semana 1 empieza un lunes. Empiezas hoy, lunes de la semana 1."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example):\nW1 Mon: ask Sales Ops for data (arrives Wed). Tue: statistician agrees method and sample size. Thu–Fri: draft questionnaire.\nW2 Tue: statistician reviews the questionnaire. Wed–Fri: fixes.\nW3 Mon: final questionnaire to Quillby (2 weeks before fieldwork).\nW4: Quillby prepares.\nW5 Mon–Fri: fieldwork.\nW6 Mon–Wed: Quillby analysis. Tue: statistician checks first results. Thu: write findings. Fri: meeting.\nThe AI sent the questionnaire on Monday of W4 (one week too late) and booked the statistician on a Thursday; checking each constraint caught both.",
+          "es": "Ejemplo (ejemplo de FUTURO):\nS1 lun: pedir datos a Operaciones de Ventas (llegan el mié). Mar: acordar método y muestra con el estadístico. Jue–vie: borrador del cuestionario.\nS2 mar: el estadístico revisa el cuestionario. Mié–vie: ajustes.\nS3 lun: cuestionario final a Quillby (2 semanas antes del campo).\nS4: Quillby prepara.\nS5 lun–vie: trabajo de campo.\nS6 lun–mié: análisis de Quillby. Mar: el estadístico revisa los primeros resultados. Jue: redactar hallazgos. Vie: reunión.\nLa IA mandaba el cuestionario el lunes de la S4 (una semana tarde) y citaba al estadístico un jueves; comprobar cada restricción detectó las dos cosas."
+        },
+        "common_mistakes": [
+          {
+            "en": "Planning forwards and discovering at the end that the deadline doesn’t fit.",
+            "es": "Planificar hacia adelante y descubrir al final que la fecha límite no entra."
+          },
+          {
+            "en": "Ignoring a person’s availability (the statistician’s Tuesdays).",
+            "es": "Ignorar la disponibilidad de una persona (los martes del estadístico)."
+          },
+          {
+            "en": "Letting the AI fix the sample size instead of agreeing it with the statistician.",
+            "es": "Dejar que la IA fije el tamaño de la muestra en lugar de acordarlo con el estadístico."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Every external lead time (2 weeks, 1 week, 3 days) is respected in the plan.",
+            "es": "Cada plazo externo (2 semanas, 1 semana, 3 días) se respeta en el plan."
+          },
+          {
+            "en": "Every meeting with the statistician falls on a Tuesday.",
+            "es": "Cada reunión con el estadístico cae un martes."
+          },
+          {
+            "en": "Each step has one owner and one date.",
+            "es": "Cada paso tiene un responsable y una fecha."
+          },
+          {
+            "en": "You can point to the step with the least slack.",
+            "es": "Puedes señalar el paso con menos margen."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Turn the plan into a reusable backward-planning template with a risk line per step and a fallback if one date slips.",
+            "es": "Convertir el plan en una plantilla reutilizable de planificación hacia atrás, con una línea de riesgo por paso y una alternativa si se corre una fecha."
+          },
+          "steps": [
+            {
+              "en": "Mark the critical path: which steps, if late, move the final date.",
+              "es": "Marca el camino crítico: qué pasos, si se atrasan, mueven la fecha final."
+            },
+            {
+              "en": "Ask for a fallback for the two riskiest steps (for example, the statistician is absent one Tuesday).",
+              "es": "Pide una alternativa para los dos pasos más riesgosos (por ejemplo, el estadístico falta un martes)."
+            },
+            {
+              "en": "Test the template on an invented study with only four weeks.",
+              "es": "Prueba la plantilla con un estudio inventado de solo cuatro semanas."
+            }
+          ],
+          "prompt": {
+            "en": "Plan backwards from [deadline]. Fixed constraints: [lead times], [people and their availability], [data delivery times]. Make a week-by-week plan with one owner and date per step, mark the critical path, and give a fallback for the two riskiest steps. Do not decide the method or sample size; leave a step to agree them with [person].",
+            "es": "Planifica hacia atrás desde [fecha límite]. Restricciones fijas: [plazos de entrega], [personas y su disponibilidad], [tiempos de entrega de datos]. Haz un plan semana por semana con un responsable y una fecha por paso, marca el camino crítico y da una alternativa para los dos pasos más riesgosos. No decidas el método ni el tamaño de la muestra; deja un paso para acordarlos con [persona]."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Use the template for your next real project plan, in your company’s approved tools, and share the draft with each person whose constraint it depends on.",
+            "es": "Usa la plantilla para el plan de tu próximo proyecto real, en las herramientas aprobadas por tu empresa, y comparte el borrador con cada persona de cuya restricción depende."
+          },
+          "simulated": {
+            "en": "Invent a four-week study with a supplier who needs three weeks’ notice, and see where the plan breaks.",
+            "es": "Inventa un estudio de cuatro semanas con un proveedor que necesita tres semanas de aviso, y mira dónde se rompe el plan."
+          }
+        },
+        "privacy": {
+          "en": "Research plans can reveal unannounced products and internal sales problems: describe them in general terms in any tool your company hasn’t approved.",
+          "es": "Los planes de investigación pueden revelar productos no anunciados y problemas internos de ventas: descríbelos en términos generales en cualquier herramienta que tu empresa no aprobó."
+        },
+        "starter_prompt": {
+          "en": "I work as a marketing specialist in market research and I'm practising with an invented project.\nUsing only the situation below, draft a week-by-week research plan that works backwards from the meeting date.\nGive every step one owner and one date, and next to each step say which constraint it respects (lead times, availability, delivery days).\nDo not set the sample size; mark it as something to agree with the statistician.\nPoint out the step with the least slack and tell me which dates you are unsure about.\n\n{material}",
+          "es": "Trabajo como especialista en marketing (investigación de mercado) y estoy practicando con un proyecto inventado.\nUsando solo la situación de abajo, arma un plan de investigación semana por semana, calculado hacia atrás desde la fecha de la reunión.\nDale a cada paso un responsable y una fecha, y junto a cada paso indica qué restricción respeta (plazos, disponibilidad, días de entrega).\nNo fijes el tamaño de la muestra; márcalo como algo a acordar con el estadístico.\nSeñala el paso con menos margen y dime de qué fechas no estás seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "constraint_violation",
+          "ai_answer": {
+            "en": "Plan, working back from Friday of W6:\nW1 Mon: ask Dana Ilić (Sales Ops) for North sales data; it arrives Wednesday of W1 (2 working days).\nW1 Tue: meet Arjun Mehta to agree the method and the sample size.\nW1 Thu–Fri: draft the questionnaire.\nW2 Tue: Arjun reviews the draft. W2 Wed to end of W3: revisions.\nW4 Mon: send the final questionnaire to Quillby Research.\nW5 Mon–Fri: fieldwork (1 week).\nW6 Mon–Wed: Quillby analysis (3 working days). W6 Tue: Arjun checks the first results.\nW6 Thu: write the findings. W6 Fri: regional meeting.\nLeast slack: the analysis and write-up in W6.\nUnsure: whether Quillby counts its lead time in calendar weeks or working days.",
+            "es": "Plan, calculado hacia atrás desde el viernes de la S6:\nS1 lun: pedir a Dana Ilić (Operaciones de Ventas) los datos de ventas del Norte; llegan el miércoles de la S1 (2 días hábiles).\nS1 mar: reunión con Arjun Mehta para acordar el método y el tamaño de la muestra.\nS1 jue–vie: borrador del cuestionario.\nS2 mar: Arjun revisa el borrador. Del miércoles de la S2 al final de la S3: ajustes.\nS4 lun: enviar el cuestionario final a Quillby Research.\nS5 lun–vie: trabajo de campo (1 semana).\nS6 lun–mié: análisis de Quillby (3 días hábiles). S6 mar: Arjun revisa los primeros resultados.\nS6 jue: redactar los hallazgos. S6 vie: reunión regional.\nMenos margen: el análisis y la redacción de la S6.\nDuda: si Quillby cuenta su plazo en semanas de calendario o en días hábiles."
+          },
+          "question": {
+            "en": "Which constraint does this plan break?",
+            "es": "¿Qué restricción rompe este plan?"
+          },
+          "options": [
+            {
+              "en": "The questionnaire reaches Quillby on Monday of W4, only one week before fieldwork starts; Quillby needs it 2 weeks before, so by Monday of W3.",
+              "es": "El cuestionario llega a Quillby el lunes de la S4, solo una semana antes del campo; Quillby lo necesita 2 semanas antes, o sea el lunes de la S3."
+            },
+            {
+              "en": "The sales data cannot arrive on Wednesday of W1; asked on Monday, they arrive on Thursday.",
+              "es": "Los datos de ventas no pueden llegar el miércoles de la S1; si se piden el lunes, llegan el jueves."
+            },
+            {
+              "en": "It books Arjun Mehta on a day when he is not available.",
+              "es": "Cita a Arjun Mehta un día en que no está disponible."
+            }
+          ],
+          "correct": 0,
+          "feedback": {
+            "what": {
+              "en": "The plan sends the final questionnaire on Monday of W4 while fieldwork starts Monday of W5, giving Quillby one week instead of the 2 weeks it requires.",
+              "es": "El plan envía el cuestionario final el lunes de la S4 y el campo empieza el lunes de la S5: Quillby recibe una semana en lugar de las 2 que exige."
+            },
+            "why": {
+              "en": "If the firm refuses or rushes the set-up, fieldwork slips and the findings miss the Friday regional meeting.",
+              "es": "Si la encuestadora no lo acepta o prepara todo con prisa, el campo se atrasa y los hallazgos no llegan a la reunión regional del viernes."
+            },
+            "check": {
+              "en": "Count back 2 weeks from the first fieldwork day (Monday of W5): that is Monday of W3. All of Arjun's dates fall on Tuesdays, and Monday plus 2 working days is Wednesday.",
+              "es": "Cuenta 2 semanas hacia atrás desde el primer día de campo (lunes de la S5): da el lunes de la S3. Todas las citas con Arjun caen en martes, y lunes más 2 días hábiles es miércoles."
+            },
+            "fix": {
+              "en": "Move the hand-off to Monday of W3, shorten the revisions to W2 Wed–Fri, and ask the AI to list each lead time next to the date that satisfies it.",
+              "es": "Pasa la entrega al lunes de la S3, reduce los ajustes al miércoles–viernes de la S2 y pide a la IA que ponga cada plazo junto a la fecha que lo cumple."
+            },
+            "lesson": {
+              "en": "For every external lead time, count back from the date that depends on it and compare.",
+              "es": "Para cada plazo externo, cuenta hacia atrás desde la fecha que depende de él y compara."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "W4 Mon: send the final questionnaire to Quillby Research.",
+              "es": "S4 lun: enviar el cuestionario final a Quillby Research."
+            },
+            "material": {
+              "en": "needs the final questionnaire 2 weeks before fieldwork",
+              "es": "necesita el cuestionario final 2 semanas antes del trabajo de campo"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "marketing-specialist:t4",
+      "statement": {
+        "en": "Collect and analyze data on customer demographics, preferences, needs, and buying habits to identify potential markets and factors affecting product demand.",
+        "es": "Reunir y analizar datos sobre la demografía, las preferencias, las necesidades y los hábitos de compra de los clientes para identificar mercados potenciales y factores que afectan la demanda de productos."
+      },
+      "onet_task_id": "5433",
+      "onet_importance": 3.88,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "analyze",
+      "mode_note": {
+        "en": "AI can compare customer segments and point out patterns worth a closer look. It can also see patterns that aren't there, so every conclusion goes back to the figures and the size of each group.",
+        "es": "La IA puede comparar segmentos de clientes y señalar patrones que vale la pena mirar. También puede ver patrones que no existen, así que cada conclusión vuelve a las cifras y al tamaño de cada grupo."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Use AI to lay out options and arguments, while the judgment stays yours.",
+          "es": "Usar IA para ordenar opciones y argumentos, mientras el juicio sigue siendo tuyo."
+        },
+        "minutes": 25,
+        "input": {
+          "en": "Three invented customer segments for Fernhill's ready meals: students (1,800 buyers, buy weekly, very price-sensitive), young families (950 buyers, buy twice a month, ask for larger packs) and retirees (400 buyers, buy weekly, ask for less salt). The budget covers a campaign for only one segment.",
+          "es": "Tres segmentos de clientes inventados para las comidas listas de Fernhill: estudiantes (1.800 compradores, compran cada semana, muy sensibles al precio), familias jóvenes (950 compradores, compran dos veces al mes, piden envases más grandes) y jubilados (400 compradores, compran cada semana, piden menos sal). El presupuesto alcanza para una campaña dirigida a un solo segmento."
+        },
+        "steps": [
+          {
+            "en": "Read the invented case: Three invented customer segments for Fernhill's ready meals: students (1,800 buyers, buy weekly, very price-sensitive), young families (950 buyers, buy twice a month, ask for larger packs) and retirees (400 buyers, buy weekly, ask for less salt). The budget covers a campaign for only one segment.",
+            "es": "Lee el caso inventado: Tres segmentos de clientes inventados para las comidas listas de Fernhill: estudiantes (1.800 compradores, compran cada semana, muy sensibles al precio), familias jóvenes (950 compradores, compran dos veces al mes, piden envases más grandes) y jubilados (400 compradores, compran cada semana, piden menos sal). El presupuesto alcanza para una campaña dirigida a un solo segmento."
+          },
+          {
+            "en": "Write your own first recommendation in two lines, before asking the AI.",
+            "es": "Escribe tu propia primera recomendación en dos líneas, antes de preguntarle a la IA."
+          },
+          {
+            "en": "Ask the assistant to compare the options with pros, cons and what information is missing.",
+            "es": "Pídele al asistente que compare las opciones con ventajas, desventajas y qué información falta."
+          },
+          {
+            "en": "Compare with your recommendation. Keep what adds a real argument; discard what is generic.",
+            "es": "Compara con tu recomendación. Quédate con lo que suma un argumento real; descarta lo genérico."
+          }
+        ],
+        "output": {
+          "en": "A short comparison table and your final recommendation, in your words.",
+          "es": "Una tabla comparativa breve y tu recomendación final, con tus palabras."
+        },
+        "review": {
+          "en": "Any fact the comparison relies on (prices, rules, figures) must be checked in a source before it counts.",
+          "es": "Cualquier dato en que se apoye la comparación (precios, reglas, cifras) se comprueba en una fuente antes de que cuente."
+        },
+        "success": {
+          "en": "Your recommendation is clearer than before, and you can say which AI argument you rejected and why.",
+          "es": "Tu recomendación es más clara que antes, y puedes decir qué argumento de la IA rechazaste y por qué."
+        },
+        "mobile": {
+          "en": "Ask for the comparison as a list instead of a table.",
+          "es": "Pide la comparación como lista en lugar de tabla."
+        },
+        "prompt": {
+          "en": "My role: marketing specialist (market research). The task: collect and analyze data on customer demographics, preferences, needs, and buying habits to identify potential markets and factors affecting product demand.\nInvented case: [paste the practice material]. Options: [A, B, C].\nCompare the options: pros, cons, risks and what information is missing to decide. Do not recommend one; I will decide. Flag any figure I should verify.",
+          "es": "Trabajo como especialista en marketing (investigación de mercado) en esta tarea: reunir y analizar datos sobre la demografía, las preferencias, las necesidades y los hábitos de compra de los clientes para identificar mercados potenciales y factores que afectan la demanda de productos.\nCaso inventado: [pega el material de práctica]. Opciones: [A, B, C].\nCompara las opciones: ventajas, desventajas, riesgos y qué información falta para decidir. No recomiendes ninguna; decido yo. Marca cualquier cifra que deba verificar."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Compare customer segments on figures you can recalculate, and separate what the data shows from patterns the AI only suggests.",
+          "es": "Comparar segmentos de clientes con cifras que puedes recalcular, y separar lo que muestran los datos de los patrones que la IA solo sugiere."
+        },
+        "skills": [
+          "verify",
+          "digital"
+        ],
+        "prerequisites": [
+          "verify"
+        ],
+        "assist": {
+          "en": "An AI assistant can put the segments side by side, estimate monthly value per segment and list what each campaign would need.",
+          "es": "Un asistente de IA puede poner los segmentos lado a lado, estimar el valor mensual de cada uno y listar qué necesitaría cada campaña."
+        },
+        "human_responsibility": {
+          "en": "You recalculate every figure, check how big and how reliable each source is, reject trends the data doesn’t contain, and leave the choice of segment to the people who own the budget.",
+          "es": "Tú recalculas cada cifra, compruebas qué tan grande y confiable es cada fuente, rechazas tendencias que los datos no contienen y dejas la elección del segmento a quienes manejan el presupuesto."
+        },
+        "practice_data": {
+          "en": "Ready-meal buyers by segment (invented), loyalty-card data for the last 3 months:\nStudents: 1,800 buyers · buy weekly (about 4.3 times a month) · average spend per purchase $4.20 · “very price-sensitive” comes from 45 survey answers.\nYoung families: 950 buyers · buy twice a month · average spend $9.80 · ask for larger packs (from 120 customer comments).\nRetirees: 400 buyers · buy weekly (about 4.3 times a month) · average spend $5.10 · ask for less salt (from 30 customer comments).\nNo data on growth or on buyers who stopped buying.\nThe budget covers a campaign for one segment only.",
+          "es": "Compradores de comidas listas por segmento (inventados), datos de la tarjeta de clientes de los últimos 3 meses:\nEstudiantes: 1.800 compradores · compran cada semana (unas 4,3 veces por mes) · gasto promedio por compra 4,20 USD · «muy sensibles al precio» sale de 45 respuestas de una encuesta.\nFamilias jóvenes: 950 compradores · compran dos veces al mes · gasto promedio 9,80 USD · piden envases más grandes (de 120 comentarios de clientes).\nJubilados: 400 compradores · compran cada semana (unas 4,3 veces por mes) · gasto promedio 5,10 USD · piden menos sal (de 30 comentarios de clientes).\nNo hay datos de crecimiento ni de compradores que dejaron de comprar.\nEl presupuesto alcanza para una campaña dirigida a un solo segmento."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example):\nEstimated monthly value: students 1,800 × 4.3 × $4.20 = $32,508 · families 950 × 2 × $9.80 = $18,620 · retirees 400 × 4.3 × $5.10 = $8,772.\nStrong evidence: buyer counts and spend (loyalty data). Weak evidence: “price-sensitive” (45 answers) and “less salt” (30 comments).\nOptions for the budget owner: students (largest value, campaign would rely on price); families (highest spend per purchase, needs a larger pack first).\nThe AI said “retirees are the fastest-growing segment”; there is no growth data at all, so the claim was removed.",
+          "es": "Ejemplo (ejemplo de FUTURO):\nValor mensual estimado: estudiantes 1.800 × 4,3 × 4,20 USD = 32.508 USD · familias 950 × 2 × 9,80 USD = 18.620 USD · jubilados 400 × 4,3 × 5,10 USD = 8.772 USD.\nEvidencia sólida: cantidad de compradores y gasto (datos de la tarjeta). Evidencia débil: «sensibles al precio» (45 respuestas) y «menos sal» (30 comentarios).\nOpciones para quien maneja el presupuesto: estudiantes (mayor valor, la campaña dependería del precio); familias (mayor gasto por compra, primero necesita un envase más grande).\nLa IA dijo que «los jubilados son el segmento que más crece»; no hay ningún dato de crecimiento, así que se quitó."
+        },
+        "common_mistakes": [
+          {
+            "en": "Accepting a trend (“fastest-growing”) that isn’t in the data.",
+            "es": "Aceptar una tendencia («el que más crece») que no está en los datos."
+          },
+          {
+            "en": "Giving a 30-comment finding the same weight as 3 months of purchase data.",
+            "es": "Darle a un hallazgo de 30 comentarios el mismo peso que a 3 meses de datos de compra."
+          },
+          {
+            "en": "Comparing segments by buyer count only, ignoring frequency and spend.",
+            "es": "Comparar segmentos solo por cantidad de compradores, sin mirar frecuencia ni gasto."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "You recalculated each segment’s monthly value.",
+            "es": "Recalculaste el valor mensual de cada segmento."
+          },
+          {
+            "en": "Each finding is labeled with its source and how many people it comes from.",
+            "es": "Cada hallazgo está rotulado con su fuente y de cuántas personas sale."
+          },
+          {
+            "en": "No conclusion relies on data that doesn’t exist.",
+            "es": "Ninguna conclusión se apoya en datos que no existen."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Build a segment scorecard with explicit criteria and evidence strength, so the budget decision can be explained and repeated.",
+            "es": "Armar una tabla de puntuación de segmentos con criterios explícitos y fuerza de la evidencia, para que la decisión de presupuesto se pueda explicar y repetir."
+          },
+          "steps": [
+            {
+              "en": "Agree 3–4 criteria with your manager (value, reach, fit with the product, evidence strength).",
+              "es": "Acuerda 3 o 4 criterios con tu jefe/a (valor, alcance, encaje con el producto, fuerza de la evidencia)."
+            },
+            {
+              "en": "Ask for the scorecard with formulas you can audit, not final scores.",
+              "es": "Pide la tabla con fórmulas que puedas auditar, no puntajes finales."
+            },
+            {
+              "en": "Change one weight and see whether the top segment changes; write down why.",
+              "es": "Cambia un peso y mira si cambia el segmento que queda primero; anota por qué."
+            }
+          ],
+          "prompt": {
+            "en": "Using only this data: [paste invented segments with sources], build a scorecard in [spreadsheet app] with criteria [criteria] and weights in [cells]. Show the formula for each score. Add an evidence column (how many people, which source). Flag any statement that is not supported by the data. Do not pick a segment.",
+            "es": "Usando solo estos datos: [pega segmentos inventados con fuentes], arma una tabla de puntuación en [aplicación] con los criterios [criterios] y los pesos en [celdas]. Muestra la fórmula de cada puntaje. Agrega una columna de evidencia (cuántas personas, qué fuente). Marca cualquier afirmación que los datos no respaldan. No elijas un segmento."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Use the scorecard with real aggregated segment data, in your company’s approved tools and within its data rules, before your next campaign decision.",
+            "es": "Usa la tabla con datos reales agregados por segmento, en las herramientas aprobadas por tu empresa y dentro de sus reglas de datos, antes de tu próxima decisión de campaña."
+          },
+          "simulated": {
+            "en": "Invent four segments for a snack line, one with strong data and one based on a handful of comments, and score them.",
+            "es": "Inventa cuatro segmentos para una línea de snacks, uno con datos sólidos y otro basado en un puñado de comentarios, y puntúalos."
+          }
+        },
+        "privacy": {
+          "en": "Work with aggregated segment figures only: loyalty-card records, individual purchases or customer comments with names never go into an unapproved AI tool.",
+          "es": "Trabaja solo con cifras agregadas por segmento: los registros de la tarjeta, las compras individuales o los comentarios con nombre nunca van a una herramienta de IA no aprobada."
+        },
+        "starter_prompt": {
+          "en": "I work as a marketing specialist in market research and I'm practising with invented loyalty-card data.\nUsing only the data below, estimate each segment's monthly value (buyers × purchases per month × average spend) and show every calculation.\nFor each other finding, name its source and how many people it comes from, and say whether it is strong or weak evidence.\nList the options for the person who owns the budget without choosing one, and do not state anything the data does not contain.\nEnd with what you are unsure about.\n\n{material}",
+          "es": "Trabajo como especialista en marketing (investigación de mercado) y estoy practicando con datos inventados de una tarjeta de clientes.\nUsando solo los datos de abajo, estima el valor mensual de cada segmento (compradores × compras por mes × gasto promedio) y muestra cada cuenta.\nPara cada otro hallazgo, nombra su fuente y de cuántas personas sale, y di si es evidencia sólida o débil.\nEnumera las opciones para quien maneja el presupuesto sin elegir ninguna, y no afirmes nada que los datos no contengan.\nTermina con lo que no tienes claro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 1,
+          "error_type": "invented_fact",
+          "ai_answer": {
+            "en": "Estimated monthly value:\nStudents: 1,800 × 4.3 × $4.20 = $32,508.\nYoung families: 950 × 2 × $9.80 = $18,620.\nRetirees: 400 × 4.3 × $5.10 = $8,772.\nEvidence: buyer counts, frequency and spend come from 3 months of loyalty-card data (strong). \"Very price-sensitive\" rests on 45 survey answers and \"less salt\" on 30 comments (weak). The request for larger packs comes from 120 comments.\nOptions for the budget owner:\n- Students: largest monthly value; a campaign would likely rely on price.\n- Young families: highest spend per purchase; they ask for a larger pack first.\n- Retirees: smallest value today, but they are the fastest-growing segment, so a campaign could pay off over time.\nUnsure: how many of the 45 students who answered are also card holders.",
+            "es": "Valor mensual estimado:\nEstudiantes: 1.800 × 4,3 × 4,20 USD = 32.508 USD.\nFamilias jóvenes: 950 × 2 × 9,80 USD = 18.620 USD.\nJubilados: 400 × 4,3 × 5,10 USD = 8.772 USD.\nEvidencia: la cantidad de compradores, la frecuencia y el gasto salen de 3 meses de datos de la tarjeta (sólida). «Muy sensibles al precio» se apoya en 45 respuestas de encuesta y «menos sal» en 30 comentarios (débil). El pedido de envases más grandes sale de 120 comentarios.\nOpciones para quien maneja el presupuesto:\n- Estudiantes: mayor valor mensual; la campaña dependería probablemente del precio.\n- Familias jóvenes: mayor gasto por compra; primero piden un envase más grande.\n- Jubilados: el menor valor hoy, pero son el segmento que más crece, así que una campaña podría rendir con el tiempo.\nDuda: cuántos de los 45 estudiantes que respondieron también tienen tarjeta."
+          },
+          "question": {
+            "en": "What did the AI get wrong?",
+            "es": "¿En qué se equivocó la IA?"
+          },
+          "options": [
+            {
+              "en": "The young families' value should use 4.3 purchases a month, like the other two segments.",
+              "es": "El valor de las familias jóvenes debería usar 4,3 compras por mes, como los otros dos segmentos."
+            },
+            {
+              "en": "It says retirees are the fastest-growing segment, but the material says there is no growth data at all.",
+              "es": "Dice que los jubilados son el segmento que más crece, pero el material dice que no hay ningún dato de crecimiento."
+            },
+            {
+              "en": "It should not have called the 45 survey answers and the 30 comments weak evidence.",
+              "es": "No debía calificar como evidencia débil las 45 respuestas de encuesta y los 30 comentarios."
+            }
+          ],
+          "correct": 1,
+          "feedback": {
+            "what": {
+              "en": "The retirees option claims they are \"the fastest-growing segment\", while the material states: \"No data on growth or on buyers who stopped buying.\"",
+              "es": "La opción de los jubilados afirma que son «el segmento que más crece», mientras que el material dice: «No hay datos de crecimiento ni de compradores que dejaron de comprar»."
+            },
+            "why": {
+              "en": "The budget covers one segment only, and an invented trend could steer it towards the segment with the smallest monthly value.",
+              "es": "El presupuesto alcanza para un solo segmento, y una tendencia inventada podría llevarlo hacia el segmento con menor valor mensual."
+            },
+            "check": {
+              "en": "Look for any growth figure in the data: there is none. The calculations hold: families buy twice a month, so 950 × 2 × 9.80 = 18,620.",
+              "es": "Busca cualquier cifra de crecimiento en los datos: no hay ninguna. Las cuentas están bien: las familias compran dos veces al mes, así que 950 × 2 × 9,80 = 18.620."
+            },
+            "fix": {
+              "en": "Delete the growth claim and ask the AI to tie every statement in the options to a line of the data, or mark it as missing.",
+              "es": "Borra la afirmación de crecimiento y pide a la IA que ate cada afirmación de las opciones a una línea de los datos, o que la marque como faltante."
+            },
+            "lesson": {
+              "en": "When the data says something is missing, any claim about it is invented.",
+              "es": "Cuando los datos dicen que algo falta, cualquier afirmación sobre eso es inventada."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "they are the fastest-growing segment",
+              "es": "son el segmento que más crece"
+            },
+            "material": {
+              "en": "No data on growth or on buyers who stopped buying.",
+              "es": "No hay datos de crecimiento ni de compradores que dejaron de comprar."
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "marketing-specialist:t5",
+      "statement": {
+        "en": "Devise and evaluate methods and procedures for collecting data, such as surveys, opinion polls, or questionnaires, or arrange to obtain existing data.",
+        "es": "Diseñar y evaluar métodos y procedimientos para recopilar datos, como encuestas, sondeos de opinión o cuestionarios, u obtener datos ya existentes."
+      },
+      "onet_task_id": "5443",
+      "onet_importance": 3.85,
+      "source_id": "onet-31-tasks",
+      "mode": "assist",
+      "archetype": "review",
+      "mode_note": {
+        "en": "AI can spot leading questions, confusing scales and missing answer options in a draft questionnaire. You decide what to change, based on what the study actually needs to find out.",
+        "es": "La IA puede detectar preguntas que inducen la respuesta, escalas confusas y opciones faltantes en un borrador de cuestionario. Tú decides qué cambiar, según lo que el estudio realmente necesita averiguar."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Use AI as a second pair of eyes on a check you already do, without handing it the decision.",
+          "es": "Usar la IA como un segundo par de ojos en un control que ya haces, sin darle la decisión."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "An invented 8-question customer survey. Question 3 asks “How much do you love our new recipe?”, question 5 asks about price and taste in a single question, and questions 6 and 7 use a 1–5 scale and a 1–10 scale for the same kind of rating.",
+          "es": "Una encuesta inventada de 8 preguntas para clientes. La pregunta 3 dice «¿Cuánto te encanta nuestra nueva receta?», la 5 pregunta por el precio y el sabor en una sola pregunta, y la 6 y la 7 usan una escala de 1 a 5 y otra de 1 a 10 para el mismo tipo de valoración."
+        },
+        "steps": [
+          {
+            "en": "Look at the invented document: An invented 8-question customer survey. Question 3 asks “How much do you love our new recipe?”, question 5 asks about price and taste in a single question, and questions 6 and 7 use a 1–5 scale and a 1–10 scale for the same kind of rating.",
+            "es": "Mira el documento inventado: Una encuesta inventada de 8 preguntas para clientes. La pregunta 3 dice «¿Cuánto te encanta nuestra nueva receta?», la 5 pregunta por el precio y el sabor en una sola pregunta, y la 6 y la 7 usan una escala de 1 a 5 y otra de 1 a 10 para el mismo tipo de valoración."
+          },
+          {
+            "en": "Do your usual check first and list the problems you find.",
+            "es": "Haz primero tu control habitual y lista los problemas que encuentras."
+          },
+          {
+            "en": "Give the assistant the document and your checklist, and ask it to find problems with the exact line of each.",
+            "es": "Dale al asistente el documento y tu lista de control, y pídele que encuentre problemas indicando la línea exacta de cada uno."
+          },
+          {
+            "en": "Compare: which problems did it find that you missed, and which did it invent?",
+            "es": "Compara: ¿qué problemas encontró que se te pasaron, y cuáles inventó?"
+          }
+        ],
+        "output": {
+          "en": "A merged list of real problems, and a note of the AI's false alarms.",
+          "es": "Una lista unificada de problemas reales, y una nota de las falsas alarmas de la IA."
+        },
+        "review": {
+          "en": "Only problems you can point to in the document count. The approval decision is yours.",
+          "es": "Solo cuentan los problemas que puedes señalar en el documento. La decisión de aprobar es tuya."
+        },
+        "success": {
+          "en": "You know whether the AI helps this check (finds real issues) or only adds noise.",
+          "es": "Sabes si la IA ayuda en este control (encuentra problemas reales) o solo agrega ruido."
+        },
+        "mobile": {
+          "en": "Paste a short section only; do the full review on a computer.",
+          "es": "Pega solo una sección corta; haz la revisión completa en la computadora."
+        },
+        "prompt": {
+          "en": "Act as a careful second reviewer for someone whose role is: marketing specialist (market research).\nChecklist: [paste your checklist].\nInvented document: [paste the practice material].\nList every possible problem with the exact line and which checklist item it breaks. If you are not sure, say \"uncertain\". Do not rewrite the document.",
+          "es": "Actúa como segundo revisor cuidadoso para una persona que trabaja como especialista en marketing (investigación de mercado).\nLista de control: [pega tu lista].\nDocumento inventado: [pega el material de práctica].\nLista cada posible problema con la línea exacta y qué punto de la lista incumple. Si no estás seguro, di «dudoso». No reescribas el documento."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Review a draft questionnaire with AI as a second reader, and decide which changes really serve what the study needs to find out.",
+          "es": "Revisar un borrador de cuestionario con la IA como segunda lectora, y decidir qué cambios sirven de verdad a lo que el estudio necesita averiguar."
+        },
+        "skills": [
+          "verify",
+          "brief"
+        ],
+        "prerequisites": [
+          "brief"
+        ],
+        "assist": {
+          "en": "An AI assistant can spot leading wording, double questions, mismatched scales and missing answer options, and propose neutral rewrites.",
+          "es": "Un asistente de IA puede detectar redacciones que inducen la respuesta, preguntas dobles, escalas que no coinciden y opciones de respuesta faltantes, y proponer versiones neutrales."
+        },
+        "human_responsibility": {
+          "en": "You decide which changes to make based on the study’s goal, keep questions the analysis needs, and agree final wording and scales with whoever analyzes the data.",
+          "es": "Tú decides qué cambios hacer según el objetivo del estudio, conservas las preguntas que el análisis necesita y acuerdas la redacción y las escalas finales con quien analiza los datos."
+        },
+        "practice_data": {
+          "en": "Draft survey (invented). Goal: learn how customers rate the new soup recipe and its price.\nQ1 How often do you buy Fernhill soups? (Weekly / Monthly / Rarely)\nQ2 Which Fernhill soups have you bought in the last 3 months? (list of 6)\nQ3 How much do you love our new recipe? (1–5)\nQ4 Where do you usually buy them? (Supermarket / Online)\nQ5 How satisfied are you with the price and taste of our soups? (1–5)\nQ6 Rate the packaging. (1–5)\nQ7 Rate how easy the pack is to open. (1–10)\nQ8 Any other comments? (open)",
+          "es": "Encuesta en borrador (inventada). Objetivo: saber cómo valoran los clientes la nueva receta de sopa y su precio.\nP1 ¿Con qué frecuencia compras sopas Fernhill? (Cada semana / Cada mes / Casi nunca)\nP2 ¿Qué sopas Fernhill compraste en los últimos 3 meses? (lista de 6)\nP3 ¿Cuánto te encanta nuestra nueva receta? (1–5)\nP4 ¿Dónde las compras habitualmente? (Supermercado / En línea)\nP5 ¿Qué tan satisfecho/a estás con el precio y el sabor de nuestras sopas? (1–5)\nP6 Valora el envase. (1–5)\nP7 Valora qué tan fácil es abrir el envase. (1–10)\nP8 ¿Algún otro comentario? (abierta)"
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example):\nQ1: add “Every two weeks” and “Never”.\nQ3: “How would you rate the new recipe?” (1 = very poor, 5 = very good); shown only to people who chose it in Q2.\nQ4: add “Convenience store” and “Other”.\nQ5: split into Q5a price and Q5b taste.\nQ7: change to 1–5 to match Q6.\nQ2 and Q8 kept.\nThe AI suggested deleting Q2 as “unnecessary”, but Q2 is what filters who tried the new recipe; it also missed the gaps in Q4. Both were caught by checking each change against the goal.",
+          "es": "Ejemplo (ejemplo de FUTURO):\nP1: agregar «Cada dos semanas» y «Nunca».\nP3: «¿Cómo valoras la nueva receta?» (1 = muy mala, 5 = muy buena); solo para quienes la marcaron en P2.\nP4: agregar «Tienda de barrio» y «Otro».\nP5: dividir en P5a precio y P5b sabor.\nP7: pasar a 1–5 como la P6.\nP2 y P8 se conservan.\nLa IA sugirió borrar la P2 por «innecesaria», pero la P2 es la que filtra quién probó la nueva receta; además no vio las opciones faltantes de la P4. Comprobar cada cambio contra el objetivo detectó las dos cosas."
+        },
+        "common_mistakes": [
+          {
+            "en": "Accepting every suggested change, including ones that break the analysis.",
+            "es": "Aceptar todos los cambios sugeridos, incluso los que rompen el análisis."
+          },
+          {
+            "en": "Fixing the wording but leaving answer options that don’t cover everyone.",
+            "es": "Corregir la redacción pero dejar opciones de respuesta que no cubren a todos."
+          },
+          {
+            "en": "Changing scales without telling the person who compares results over time.",
+            "es": "Cambiar escalas sin avisar a quien compara resultados a lo largo del tiempo."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "No question suggests the answer.",
+            "es": "Ninguna pregunta sugiere la respuesta."
+          },
+          {
+            "en": "Each question asks about one thing only.",
+            "es": "Cada pregunta pregunta por una sola cosa."
+          },
+          {
+            "en": "Every respondent can find an answer option that fits.",
+            "es": "Cada persona encuentra una opción de respuesta que le corresponde."
+          },
+          {
+            "en": "Every change can be tied to the study’s goal.",
+            "es": "Cada cambio se puede vincular con el objetivo del estudio."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Create a questionnaire review checklist and a pilot routine you can run on every new survey before it goes to the field.",
+            "es": "Crear una lista de control de cuestionarios y una rutina de prueba piloto para cada encuesta nueva antes de que salga al campo."
+          },
+          "steps": [
+            {
+              "en": "Turn the problem types you found into a checklist (leading, double, scale, missing options, filter logic).",
+              "es": "Convierte los tipos de problema que encontraste en una lista de control (inducida, doble, escala, opciones faltantes, lógica de filtros)."
+            },
+            {
+              "en": "Ask the assistant to answer the survey as three invented customers with different habits, and note where they got stuck.",
+              "es": "Pídele al asistente que responda la encuesta como tres clientes inventados con hábitos distintos, y anota dónde se trabaron."
+            },
+            {
+              "en": "Run a real pilot with two colleagues and compare their problems with the AI’s.",
+              "es": "Haz una prueba piloto real con dos colegas y compara sus problemas con los de la IA."
+            }
+          ],
+          "prompt": {
+            "en": "Study goal: [goal]. Review the draft survey below against this checklist: [checklist]. For each problem give the question number, the checklist item and a neutral rewrite. Do not delete questions; if you think one is unnecessary, say why and I will decide. Then answer the survey as [three invented respondents] and say where each one would get stuck.\n\n[paste invented survey]",
+            "es": "Objetivo del estudio: [objetivo]. Revisa la encuesta en borrador de abajo con esta lista de control: [lista]. Para cada problema da el número de pregunta, el punto de la lista y una versión neutral. No borres preguntas; si crees que alguna sobra, di por qué y yo decido. Después responde la encuesta como [tres personas inventadas] y di dónde se trabaría cada una.\n\n[pega una encuesta inventada]"
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Run the checklist on the next real survey your team drafts, in an approved tool, and review the changes with whoever will analyze the answers.",
+            "es": "Usa la lista con la próxima encuesta real que redacte tu equipo, en una herramienta aprobada, y revisa los cambios con quien va a analizar las respuestas."
+          },
+          "simulated": {
+            "en": "Write an invented 6-question survey with three hidden problems and see whether your checklist finds them all.",
+            "es": "Escribe una encuesta inventada de 6 preguntas con tres problemas escondidos y mira si tu lista los encuentra todos."
+          }
+        },
+        "privacy": {
+          "en": "Draft questions can be shared in general terms; real respondents’ answers or contact lists never go into an unapproved AI tool.",
+          "es": "Las preguntas en borrador se pueden compartir en términos generales; las respuestas reales o las listas de contactos de quienes responden nunca van a una herramienta de IA no aprobada."
+        },
+        "starter_prompt": {
+          "en": "I work as a marketing specialist in market research and I'm practising with an invented draft survey.\nAct as a second reader. For each question, Q1 to Q8, say whether to keep, reword, split or remove it, and give one reason linked to the survey's stated goal.\nLook for leading wording, questions that ask two things at once, answer options that leave people out and scales that don't match.\nDo not rewrite the goal. Say which changes you are least sure about.\n\n{material}",
+          "es": "Trabajo como especialista en marketing (investigación de mercado) y estoy practicando con una encuesta en borrador inventada.\nActúa como segundo lector. Para cada pregunta, de la P1 a la P8, indica si conviene conservarla, reformularla, dividirla o quitarla, y da un motivo vinculado con el objetivo de la encuesta.\nBusca redacciones que sugieren la respuesta, preguntas que preguntan dos cosas a la vez, opciones que dejan gente afuera y escalas que no coinciden.\nNo cambies el objetivo. Dime de qué cambios estás menos seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 3,
+          "error_type": "misinterpretation",
+          "ai_answer": {
+            "en": "Review against the goal (new recipe and price):\nQ1: reword options. Add \"Every two weeks\" and \"Never\" so everyone has an answer.\nQ2: remove. It asks which soups were bought, not about the recipe or the price, so it lengthens the survey without serving the goal.\nQ3: reword. \"How much do you love\" suggests the answer. Use \"How would you rate the new recipe?\" (1 = very poor, 5 = very good).\nQ4: add \"Convenience store\" and \"Other\".\nQ5: split. It asks about price and taste at once; use Q5a price and Q5b taste.\nQ6: keep.\nQ7: change the 1–10 scale to 1–5 to match Q6, and tell whoever compares results over time.\nQ8: keep.\nLeast sure: whether Q6 and Q7 are needed for this goal at all.",
+            "es": "Revisión según el objetivo (nueva receta y precio):\nP1: cambiar opciones. Agregar «Cada dos semanas» y «Nunca» para que todos tengan respuesta.\nP2: quitar. Pregunta qué sopas se compraron, no por la receta ni el precio, así que alarga la encuesta sin servir al objetivo.\nP3: reformular. «Cuánto te encanta» sugiere la respuesta. Usar «¿Cómo valoras la nueva receta?» (1 = muy mala, 5 = muy buena).\nP4: agregar «Tienda de barrio» y «Otro».\nP5: dividir. Pregunta por precio y sabor a la vez; usar P5a precio y P5b sabor.\nP6: conservar.\nP7: pasar la escala de 1–10 a 1–5 como la P6, y avisar a quien compara resultados en el tiempo.\nP8: conservar.\nMenos seguro: si la P6 y la P7 hacen falta para este objetivo."
+          },
+          "question": {
+            "en": "Which suggested change would damage the study?",
+            "es": "¿Qué cambio sugerido dañaría el estudio?"
+          },
+          "options": [
+            {
+              "en": "Splitting Q5 into a price question and a taste question.",
+              "es": "Dividir la P5 en una pregunta de precio y otra de sabor."
+            },
+            {
+              "en": "Changing Q7 from a 1–10 scale to 1–5.",
+              "es": "Pasar la P7 de una escala de 1–10 a 1–5."
+            },
+            {
+              "en": "Removing Q2: it is the question that shows who bought the new recipe, so the recipe rating can go only to them.",
+              "es": "Quitar la P2: es la pregunta que muestra quién compró la nueva receta, para que solo esas personas la valoren."
+            }
+          ],
+          "correct": 2,
+          "feedback": {
+            "what": {
+              "en": "The AI removed Q2 as unrelated to the goal, but Q2 (soups bought in the last 3 months) is what tells you who actually tried the new recipe before rating it in Q3.",
+              "es": "La IA quitó la P2 por no tener relación con el objetivo, pero la P2 (sopas compradas en los últimos 3 meses) es la que indica quién probó la nueva receta antes de valorarla en la P3."
+            },
+            "why": {
+              "en": "Without that filter, people who never tasted the recipe can rate it, and the main result of the study becomes unreliable.",
+              "es": "Sin ese filtro, personas que nunca probaron la receta pueden valorarla, y el resultado principal del estudio deja de ser confiable."
+            },
+            "check": {
+              "en": "Reread the goal (how customers rate the new recipe and its price) and ask, for each removed question, which later answer depends on it: Q3 depends on Q2.",
+              "es": "Relee el objetivo (cómo valoran los clientes la nueva receta y su precio) y pregunta, para cada pregunta quitada, qué respuesta posterior depende de ella: la P3 depende de la P2."
+            },
+            "fix": {
+              "en": "Keep Q2 and show Q3 only to people who chose the new recipe in Q2; ask the AI to mark any question that filters or routes others.",
+              "es": "Conserva la P2 y muestra la P3 solo a quienes marcaron la nueva receta en la P2; pide a la IA que marque toda pregunta que filtra o deriva a otras."
+            },
+            "lesson": {
+              "en": "Before deleting a question, check whether another question depends on it.",
+              "es": "Antes de borrar una pregunta, comprueba si otra pregunta depende de ella."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "Q2: remove. It asks which soups were bought, not about the recipe or the price, so it lengthens the survey without serving the goal.",
+              "es": "P2: quitar. Pregunta qué sopas se compraron, no por la receta ni el precio, así que alarga la encuesta sin servir al objetivo."
+            },
+            "material": {
+              "en": "Q2 Which Fernhill soups have you bought in the last 3 months? (list of 6)",
+              "es": "P2 ¿Qué sopas Fernhill compraste en los últimos 3 meses? (lista de 6)"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "marketing-specialist:t6",
+      "statement": {
+        "en": "Gather data on competitors and analyze their prices, sales, and method of marketing and distribution.",
+        "es": "Reunir datos sobre la competencia y analizar sus precios, ventas y métodos de marketing y distribución."
+      },
+      "onet_task_id": "5441",
+      "onet_importance": 3.65,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "data",
+      "mode_note": {
+        "en": "AI can help you build a comparison table and a formula for price per unit. Competitor figures must come from sources you can name, and you check that every price is measured the same way.",
+        "es": "La IA puede ayudarte a armar una tabla comparativa y una fórmula de precio por unidad. Las cifras de la competencia tienen que salir de fuentes que puedas nombrar, y tú compruebas que todos los precios estén medidos de la misma forma."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Use AI to organize or check records faster, while you verify every number.",
+          "es": "Usar IA para ordenar o revisar registros más rápido, mientras tú verificas cada cifra."
+        },
+        "minutes": 25,
+        "input": {
+          "en": "An invented table of 6 competitor products with the columns brand, pack size, shelf price and store type. One price is a temporary promotion, two pack sizes are in grams and one in ounces, and one row has no store type.",
+          "es": "Una tabla inventada de 6 productos de la competencia con las columnas marca, tamaño del envase, precio en tienda y tipo de tienda. Un precio es una promoción temporal, dos envases están en gramos y uno en onzas, y una fila no tiene tipo de tienda."
+        },
+        "steps": [
+          {
+            "en": "Build the small invented table: An invented table of 6 competitor products with the columns brand, pack size, shelf price and store type. One price is a temporary promotion, two pack sizes are in grams and one in ounces, and one row has no store type.",
+            "es": "Arma la tabla pequeña inventada: Una tabla inventada de 6 productos de la competencia con las columnas marca, tamaño del envase, precio en tienda y tipo de tienda. Un precio es una promoción temporal, dos envases están en gramos y uno en onzas, y una fila no tiene tipo de tienda."
+          },
+          {
+            "en": "Ask the assistant to do the calculation or check the task needs, showing its working line by line.",
+            "es": "Pídele al asistente que haga el cálculo o el control que necesita la tarea, mostrando el cálculo línea por línea."
+          },
+          {
+            "en": "Redo at least three key figures yourself and mark every figure where the AI was wrong.",
+            "es": "Rehaz tú al menos tres cifras clave y marca cada cifra en la que la IA se equivocó."
+          },
+          {
+            "en": "Ask which rows it was least sure about, and what could go wrong with this method (empty cells, duplicates, different formats).",
+            "es": "Pregúntale de qué filas estaba menos seguro y qué podría salir mal con este método (celdas vacías, duplicados, formatos distintos)."
+          }
+        ],
+        "output": {
+          "en": "The result with the figures you rechecked by hand and a note of what the AI got wrong.",
+          "es": "El resultado con las cifras que comprobaste a mano y una nota de lo que la IA hizo mal."
+        },
+        "review": {
+          "en": "Recalculate at least three results yourself. If one doesn't match, the method isn't ready.",
+          "es": "Recalcula tú al menos tres resultados. Si uno no coincide, el método no está listo."
+        },
+        "success": {
+          "en": "Your hand checks match and you can explain to a colleague how you checked the AI’s figures.",
+          "es": "Tus controles a mano coinciden y puedes explicarle a un/a colega cómo comprobaste las cifras de la IA."
+        },
+        "mobile": {
+          "en": "On a phone, paste the table straight into the chat: you don’t need a spreadsheet app. Check the figures with the phone’s calculator.",
+          "es": "En el celular, pega la tabla directamente en el chat: no necesitas una app de hojas de cálculo. Comprueba las cifras con la calculadora del teléfono."
+        },
+        "prompt": {
+          "en": "My role: marketing specialist (market research). Using only this invented table:\n[paste the practice material]\nI need to [what the task asks: for example a total by month / find the differences / flag values over X].\nDo it and show your working line by line so I can check each figure. Then tell me which rows you were least sure about, and why.",
+          "es": "Trabajo como especialista en marketing (investigación de mercado). Usando solo esta tabla inventada:\n[pega el material de práctica]\nNecesito [lo que pide la tarea: por ejemplo un total por mes / encontrar las diferencias / marcar valores mayores a X].\nHazlo y muestra tu cálculo línea por línea para que pueda comprobar cada cifra. Después dime de qué filas estabas menos seguro y por qué."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Build a competitor price table where every price is measured the same way, and flag the rows that can’t be compared yet.",
+          "es": "Armar una tabla de precios de la competencia en la que cada precio se mide de la misma forma, y marcar las filas que todavía no se pueden comparar."
+        },
+        "skills": [
+          "digital",
+          "verify"
+        ],
+        "prerequisites": [
+          "verify"
+        ],
+        "assist": {
+          "en": "An AI assistant can suggest unit-price formulas, convert units and flag rows with promotions, missing fields or mixed categories.",
+          "es": "Un asistente de IA puede sugerir fórmulas de precio por unidad, convertir unidades y marcar filas con promociones, campos faltantes o categorías mezcladas."
+        },
+        "human_responsibility": {
+          "en": "You confirm each conversion, separate promotional from regular prices, make sure every figure comes from a source you can name, and decide what is comparable.",
+          "es": "Tú confirmas cada conversión, separas los precios de promoción de los habituales, te aseguras de que cada cifra venga de una fuente que puedas nombrar y decides qué es comparable."
+        },
+        "practice_data": {
+          "en": "Competitor products (invented), Brand and product | Pack size | Shelf price | Store type | Source:\n1. Oakvale Kitchen tomato soup | 400 ml | 2.90 | supermarket | store visit, Oct 3\n2. Brookmere lentil soup | 500 ml | 4.80 | specialty | Brookmere website, Oct 4\n3. Marlow & Finch vegetable soup | 1 l | 4.20 (2-week promotion; regular 5.60) | supermarket | store visit, Oct 3\n4. Oakvale Kitchen chili crisps | 150 g | 2.40 | supermarket | store visit, Oct 3\n5. Tessly Snacks lentil chips | 200 g | 3.10 | (blank) | sales rep photo, Sept 28\n6. Brookmere sea salt crisps | 5 oz | 3.50 | specialty | Brookmere website, Oct 4\nConversion: 1 oz = 28.35 g.",
+          "es": "Productos de la competencia (inventados), Marca y producto | Envase | Precio en tienda | Tipo de tienda | Fuente:\n1. Sopa de tomate Oakvale Kitchen | 400 ml | 2,90 | supermercado | visita a tienda, 3/10\n2. Sopa de lentejas Brookmere | 500 ml | 4,80 | especializada | sitio web de Brookmere, 4/10\n3. Sopa de verduras Marlow & Finch | 1 l | 4,20 (promoción de 2 semanas; habitual 5,60) | supermercado | visita a tienda, 3/10\n4. Papas picantes Oakvale Kitchen | 150 g | 2,40 | supermercado | visita a tienda, 3/10\n5. Chips de lentejas Tessly Snacks | 200 g | 3,10 | (vacío) | foto de un vendedor, 28/9\n6. Papas con sal marina Brookmere | 5 oz | 3,50 | especializada | sitio web de Brookmere, 4/10\nConversión: 1 oz = 28,35 g."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example):\nSoups, per liter: Oakvale 7.25 · Brookmere 9.60 · Marlow & Finch 5.60 regular (4.20 on promotion, marked as temporary).\nSnacks, per 100 g: Oakvale 1.60 · Tessly 1.55 · Brookmere 2.47 (5 oz = 141.75 g).\nFlags: row 5 has no store type and its price comes from a photo (ask the rep); rows 2 and 6 are website prices, not shelf checks.\nThe AI used 1 oz = 30 g (2.33 per 100 g) and listed the 4.20 promotion as the regular price; checking the conversion and the notes caught both.",
+          "es": "Ejemplo (ejemplo de FUTURO):\nSopas, por litro: Oakvale 7,25 · Brookmere 9,60 · Marlow & Finch 5,60 habitual (4,20 en promoción, marcada como temporal).\nSnacks, cada 100 g: Oakvale 1,60 · Tessly 1,55 · Brookmere 2,47 (5 oz = 141,75 g).\nMarcas: la fila 5 no tiene tipo de tienda y su precio sale de una foto (preguntar al vendedor); las filas 2 y 6 son precios del sitio web, no del estante.\nLa IA usó 1 oz = 30 g (2,33 cada 100 g) y puso la promoción de 4,20 como precio habitual; comprobar la conversión y las notas detectó las dos cosas."
+        },
+        "common_mistakes": [
+          {
+            "en": "Comparing soups and snacks in the same ranking.",
+            "es": "Comparar sopas y snacks en la misma clasificación."
+          },
+          {
+            "en": "Using a promotional price as the regular price.",
+            "es": "Usar un precio de promoción como precio habitual."
+          },
+          {
+            "en": "Trusting a unit conversion without checking the factor.",
+            "es": "Confiar en una conversión de unidades sin revisar el factor."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Every price is per liter or per 100 g, and you recalculated at least three.",
+            "es": "Cada precio está por litro o cada 100 g, y recalculaste al menos tres."
+          },
+          {
+            "en": "Promotions are shown separately from regular prices.",
+            "es": "Las promociones aparecen separadas de los precios habituales."
+          },
+          {
+            "en": "Each row keeps its source and date; incomplete rows are flagged.",
+            "es": "Cada fila conserva su fuente y fecha; las filas incompletas están marcadas."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Turn the table into a monthly price tracker with formulas that normalize units and flag promotions and stale prices automatically.",
+            "es": "Convertir la tabla en un seguimiento mensual de precios con fórmulas que normalicen unidades y marquen solas las promociones y los precios viejos."
+          },
+          "steps": [
+            {
+              "en": "Add columns for unit, regular/promo and date checked, and ask for formulas that normalize to per liter or per 100 g.",
+              "es": "Agrega columnas para unidad, habitual/promoción y fecha de control, y pide fórmulas que pasen todo a por litro o cada 100 g."
+            },
+            {
+              "en": "Add a flag for prices older than 30 days or without a named source.",
+              "es": "Agrega una marca para precios de más de 30 días o sin fuente nombrada."
+            },
+            {
+              "en": "Test it with three invented rows that should trigger each flag.",
+              "es": "Pruébala con tres filas inventadas que deberían activar cada marca."
+            }
+          ],
+          "prompt": {
+            "en": "In [spreadsheet app], my competitor table has columns [columns]. Give me formulas that: (1) convert pack sizes in ml, l, g and oz to per liter or per 100 g, (2) keep promotional and regular prices in separate columns, (3) flag prices older than [days] or with no source. Explain each formula and list cases where it would give a wrong result. Do not change my data.",
+            "es": "En [aplicación], mi tabla de la competencia tiene las columnas [columnas]. Dame fórmulas que: (1) conviertan envases en ml, l, g y oz a precio por litro o cada 100 g, (2) mantengan los precios de promoción y habituales en columnas separadas, (3) marquen precios de más de [días] o sin fuente. Explica cada fórmula y lista los casos en que daría un resultado equivocado. No cambies mis datos."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Use the tracker for your real competitor checks, in your company’s approved tools, and record the source and date of every price you add.",
+            "es": "Usa el seguimiento para tus controles reales de la competencia, en las herramientas aprobadas por tu empresa, y registra la fuente y la fecha de cada precio que agregues."
+          },
+          "simulated": {
+            "en": "Invent eight products in four different units, two on promotion, and run the tracker on them.",
+            "es": "Inventa ocho productos en cuatro unidades distintas, dos en promoción, y usa el seguimiento con ellos."
+          }
+        },
+        "privacy": {
+          "en": "Public shelf prices can be used; your own margins, costs and internal notes about competitors go only into approved tools.",
+          "es": "Los precios públicos en tienda se pueden usar; tus propios márgenes, costos y notas internas sobre la competencia van solo a herramientas aprobadas."
+        },
+        "starter_prompt": {
+          "en": "I work as a marketing specialist in market research and I'm practising with an invented list of competitor products.\nUsing only the list below, convert every price to price per liter for soups and per 100 g for snacks, using the conversion given, and show each calculation.\nKeep soups and snacks in separate tables, keep each row's source and date, and show promotional prices apart from regular ones.\nFlag any row that is incomplete or can't be compared yet, with the reason.\nTell me which calculations you are least sure about.\n\n{material}",
+          "es": "Trabajo como especialista en marketing (investigación de mercado) y estoy practicando con una lista inventada de productos de la competencia.\nUsando solo la lista de abajo, pasa cada precio a precio por litro para las sopas y cada 100 g para los snacks, con la conversión indicada, y muestra cada cuenta.\nPon sopas y snacks en tablas separadas, conserva la fuente y la fecha de cada fila y muestra los precios de promoción aparte de los habituales.\nMarca toda fila incompleta o que todavía no se puede comparar, con el motivo.\nDime de qué cuentas estás menos seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "calculation",
+          "ai_answer": {
+            "en": "Soups, per liter:\nOakvale Kitchen tomato: 2.90 ÷ 0.4 = 7.25 (store visit, Oct 3).\nBrookmere lentil: 4.80 ÷ 0.5 = 9.60 (website, Oct 4).\nMarlow & Finch vegetable: 5.60 regular; 4.20 during a 2-week promotion, shown apart (store visit, Oct 3).\nSnacks, per 100 g:\nOakvale Kitchen chili crisps: 2.40 ÷ 1.5 = 1.60 (store visit, Oct 3).\nTessly Snacks lentil chips: 3.10 ÷ 2 = 1.55 (sales rep photo, Sept 28).\nBrookmere sea salt crisps: 5 oz = 150 g, so 3.50 ÷ 1.5 = 2.33 (website, Oct 4).\nFlags: row 5 has no store type and its price comes from a photo, so ask the rep; rows 2 and 6 are website prices, not shelf checks.\nLeast sure: whether Brookmere's website prices match its shelves.",
+            "es": "Sopas, por litro:\nTomate Oakvale Kitchen: 2,90 ÷ 0,4 = 7,25 (visita a tienda, 3/10).\nLentejas Brookmere: 4,80 ÷ 0,5 = 9,60 (sitio web, 4/10).\nVerduras Marlow & Finch: 5,60 habitual; 4,20 durante una promoción de 2 semanas, mostrado aparte (visita a tienda, 3/10).\nSnacks, cada 100 g:\nPapas picantes Oakvale Kitchen: 2,40 ÷ 1,5 = 1,60 (visita a tienda, 3/10).\nChips de lentejas Tessly Snacks: 3,10 ÷ 2 = 1,55 (foto de un vendedor, 28/9).\nPapas con sal marina Brookmere: 5 oz = 150 g, así que 3,50 ÷ 1,5 = 2,33 (sitio web, 4/10).\nMarcas: la fila 5 no tiene tipo de tienda y su precio sale de una foto, hay que preguntar al vendedor; las filas 2 y 6 son precios del sitio web, no del estante.\nMenos seguro: si los precios del sitio de Brookmere coinciden con los del estante."
+          },
+          "question": {
+            "en": "Which figure in the AI's table is wrong?",
+            "es": "¿Qué cifra de la tabla de la IA está mal?"
+          },
+          "options": [
+            {
+              "en": "Brookmere sea salt crisps: with 1 oz = 28.35 g, 5 oz is 141.75 g, so the price is about 2.47 per 100 g, not 2.33.",
+              "es": "Papas con sal marina Brookmere: con 1 oz = 28,35 g, 5 oz son 141,75 g, así que el precio es unos 2,47 cada 100 g, no 2,33."
+            },
+            {
+              "en": "Tessly lentil chips: 3.10 for 200 g is 1.65 per 100 g, not 1.55.",
+              "es": "Chips de lentejas Tessly: 3,10 por 200 g da 1,65 cada 100 g, no 1,55."
+            },
+            {
+              "en": "Marlow & Finch: the regular price per liter should be 4.20, the price seen on the shelf.",
+              "es": "Marlow & Finch: el precio habitual por litro debería ser 4,20, el que se vio en el estante."
+            }
+          ],
+          "correct": 0,
+          "feedback": {
+            "what": {
+              "en": "The AI converted 5 oz as 150 g (30 g per oz) and got 2.33 per 100 g; the list gives 1 oz = 28.35 g, so 5 oz = 141.75 g and 3.50 ÷ 1.4175 ≈ 2.47.",
+              "es": "La IA convirtió 5 oz como 150 g (30 g por oz) y obtuvo 2,33 cada 100 g; la lista indica 1 oz = 28,35 g, así que 5 oz = 141,75 g y 3,50 ÷ 1,4175 ≈ 2,47."
+            },
+            "why": {
+              "en": "The wrong factor makes Brookmere look about 6% cheaper than it is, which skews any comparison of premium snack prices.",
+              "es": "Con el factor equivocado, Brookmere parece un 6 % más barata de lo que es, y eso distorsiona cualquier comparación de precios de snacks premium."
+            },
+            "check": {
+              "en": "Recompute the conversion with the factor printed under the list: 5 × 28.35 = 141.75 g. Tessly's 3.10 ÷ 2 = 1.55 is right.",
+              "es": "Rehaz la conversión con el factor que figura debajo de la lista: 5 × 28,35 = 141,75 g. Lo de Tessly, 3,10 ÷ 2 = 1,55, está bien."
+            },
+            "fix": {
+              "en": "Correct the row to 2.47 per 100 g and ask the AI to quote the conversion factor it used next to every converted row.",
+              "es": "Corrige la fila a 2,47 cada 100 g y pide a la IA que cite, junto a cada fila convertida, el factor de conversión que usó."
+            },
+            "lesson": {
+              "en": "When the material gives a conversion factor, check the AI used that one and not a rounded one.",
+              "es": "Cuando el material da un factor de conversión, comprueba que la IA usó ese y no uno redondeado."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "5 oz = 150 g",
+              "es": "5 oz = 150 g"
+            },
+            "material": {
+              "en": "1 oz = 28.35 g",
+              "es": "1 oz = 28,35 g"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "marketing-specialist:t7",
+      "statement": {
+        "en": "Measure and assess customer and employee satisfaction.",
+        "es": "Medir y evaluar la satisfacción de clientes y empleados."
+      },
+      "onet_task_id": "5435",
+      "onet_importance": 3.62,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "data",
+      "mode_note": {
+        "en": "AI can help you calculate averages and flag results based on too few answers. Deciding what the scores mean for real people, and what to do about them, stays with you.",
+        "es": "La IA puede ayudarte a calcular promedios y marcar resultados que se basan en muy pocas respuestas. Decidir qué significan las puntuaciones para personas reales, y qué hacer con ellas, sigue siendo tarea tuya."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Use AI to organize or check records faster, while you verify every number.",
+          "es": "Usar IA para ordenar o revisar registros más rápido, mientras tú verificas cada cifra."
+        },
+        "minutes": 25,
+        "input": {
+          "en": "An invented table of satisfaction scores (1 to 5) for 5 regional sales offices, with the columns office, average score and number of answers. One office has only 4 answers, one cell is blank, and one score is written “4,2” while the others use a decimal point.",
+          "es": "Una tabla inventada de puntuaciones de satisfacción (de 1 a 5) de 5 oficinas comerciales regionales, con las columnas oficina, puntuación promedio y cantidad de respuestas. Una oficina tiene solo 4 respuestas, una celda está vacía y una puntuación está escrita «4.2» mientras las demás usan coma decimal."
+        },
+        "steps": [
+          {
+            "en": "Build the small invented table: An invented table of satisfaction scores (1 to 5) for 5 regional sales offices, with the columns office, average score and number of answers. One office has only 4 answers, one cell is blank, and one score is written “4,2” while the others use a decimal point.",
+            "es": "Arma la tabla pequeña inventada: Una tabla inventada de puntuaciones de satisfacción (de 1 a 5) de 5 oficinas comerciales regionales, con las columnas oficina, puntuación promedio y cantidad de respuestas. Una oficina tiene solo 4 respuestas, una celda está vacía y una puntuación está escrita «4.2» mientras las demás usan coma decimal."
+          },
+          {
+            "en": "Ask the assistant to do the calculation or check the task needs, showing its working line by line.",
+            "es": "Pídele al asistente que haga el cálculo o el control que necesita la tarea, mostrando el cálculo línea por línea."
+          },
+          {
+            "en": "Redo at least three key figures yourself and mark every figure where the AI was wrong.",
+            "es": "Rehaz tú al menos tres cifras clave y marca cada cifra en la que la IA se equivocó."
+          },
+          {
+            "en": "Ask which rows it was least sure about, and what could go wrong with this method (empty cells, duplicates, different formats).",
+            "es": "Pregúntale de qué filas estaba menos seguro y qué podría salir mal con este método (celdas vacías, duplicados, formatos distintos)."
+          }
+        ],
+        "output": {
+          "en": "The result with the figures you rechecked by hand and a note of what the AI got wrong.",
+          "es": "El resultado con las cifras que comprobaste a mano y una nota de lo que la IA hizo mal."
+        },
+        "review": {
+          "en": "Recalculate at least three results yourself. If one doesn't match, the method isn't ready.",
+          "es": "Recalcula tú al menos tres resultados. Si uno no coincide, el método no está listo."
+        },
+        "success": {
+          "en": "Your hand checks match and you can explain to a colleague how you checked the AI’s figures.",
+          "es": "Tus controles a mano coinciden y puedes explicarle a un/a colega cómo comprobaste las cifras de la IA."
+        },
+        "mobile": {
+          "en": "On a phone, paste the table straight into the chat: you don’t need a spreadsheet app. Check the figures with the phone’s calculator.",
+          "es": "En el celular, pega la tabla directamente en el chat: no necesitas una app de hojas de cálculo. Comprueba las cifras con la calculadora del teléfono."
+        },
+        "prompt": {
+          "en": "My role: marketing specialist (market research). Using only this invented table:\n[paste the practice material]\nI need to [what the task asks: for example a total by month / find the differences / flag values over X].\nDo it and show your working line by line so I can check each figure. Then tell me which rows you were least sure about, and why.",
+          "es": "Trabajo como especialista en marketing (investigación de mercado). Usando solo esta tabla inventada:\n[pega el material de práctica]\nNecesito [lo que pide la tarea: por ejemplo un total por mes / encontrar las diferencias / marcar valores mayores a X].\nHazlo y muestra tu cálculo línea por línea para que pueda comprobar cada cifra. Después dime de qué filas estabas menos seguro y por qué."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Read satisfaction scores fairly: clean the data, weight by number of answers and hold back conclusions on groups that are too small.",
+          "es": "Leer puntuaciones de satisfacción con justicia: limpiar los datos, ponderar por cantidad de respuestas y no sacar conclusiones de grupos demasiado chicos."
+        },
+        "skills": [
+          "digital",
+          "verify",
+          "privacy"
+        ],
+        "prerequisites": [
+          "verify",
+          "privacy"
+        ],
+        "assist": {
+          "en": "An AI assistant can calculate simple and weighted averages, flag cells that are blank or in a different format, and point out groups with too few answers.",
+          "es": "Un asistente de IA puede calcular promedios simples y ponderados, marcar celdas vacías o con otro formato y señalar grupos con muy pocas respuestas."
+        },
+        "human_responsibility": {
+          "en": "You confirm each corrected value with whoever owns the data, decide what the scores mean for real people and what to do about them, and protect small groups whose answers could identify someone.",
+          "es": "Tú confirmas cada valor corregido con quien es responsable de los datos, decides qué significan las puntuaciones para personas reales y qué hacer al respecto, y proteges a los grupos chicos cuyas respuestas podrían identificar a alguien."
+        },
+        "practice_data": {
+          "en": "Employee satisfaction by office (invented), scale 1 to 5. Office | Average score | Number of answers:\nNorth | 4.1 | 38\nSouth | 3.6 | 41\nEast | 4.8 | 4\nWest | (blank) | 29\nCentral | 4,2 | 35\nNote: the person who sent the table says Central’s score was typed by hand. West’s score was not sent.",
+          "es": "Satisfacción del personal por oficina (inventada), escala de 1 a 5. Oficina | Puntuación promedio | Cantidad de respuestas:\nNorte | 4,1 | 38\nSur | 3,6 | 41\nEste | 4,8 | 4\nOeste | (vacío) | 29\nCentro | 4.2 | 35\nNota: quien envió la tabla dice que la puntuación de Centro se cargó a mano. La puntuación de Oeste no se envió."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example):\nCentral “4,2” confirmed as 4.2. West: score requested, left out until it arrives.\nWeighted average of the four offices with data: (4.1×38 + 3.6×41 + 4.8×4 + 4.2×35) ÷ 118 = 469.6 ÷ 118 ≈ 3.98. Simple average: 4.18; the weighted one is fairer.\nEast: 4 answers, too few to compare, and small enough to identify people; reported only inside the total.\nThe AI ranked East “best office” and first read Central as 42; checking group sizes and the format caught both.",
+          "es": "Ejemplo (ejemplo de FUTURO):\nCentro «4.2» confirmado como 4,2. Oeste: puntuación pedida, queda fuera hasta que llegue.\nPromedio ponderado de las cuatro oficinas con datos: (4,1×38 + 3,6×41 + 4,8×4 + 4,2×35) ÷ 118 = 469,6 ÷ 118 ≈ 3,98. Promedio simple: 4,18; el ponderado es más justo.\nEste: 4 respuestas, muy pocas para comparar, y tan pocas que podrían identificar a personas; se informa solo dentro del total.\nLa IA puso a Este como «la mejor oficina» y primero leyó Centro como 42; revisar los tamaños de grupo y el formato detectó las dos cosas."
+        },
+        "common_mistakes": [
+          {
+            "en": "Ranking a group of 4 answers alongside groups of 40.",
+            "es": "Poner en la misma clasificación un grupo de 4 respuestas y grupos de 40."
+          },
+          {
+            "en": "Using a simple average when groups have very different sizes.",
+            "es": "Usar un promedio simple cuando los grupos tienen tamaños muy distintos."
+          },
+          {
+            "en": "Filling a blank score with an estimate instead of asking for it.",
+            "es": "Completar una puntuación vacía con una estimación en lugar de pedirla."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "You recalculated the weighted average and can show the arithmetic.",
+            "es": "Recalculaste el promedio ponderado y puedes mostrar la cuenta."
+          },
+          {
+            "en": "Every corrected value was confirmed by whoever owns the data.",
+            "es": "Cada valor corregido fue confirmado por quien es responsable de los datos."
+          },
+          {
+            "en": "Small groups are not ranked or shown in a way that could identify people.",
+            "es": "Los grupos chicos no entran en la clasificación ni se muestran de forma que pueda identificar a personas."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Build a satisfaction dashboard sheet with a minimum group size rule, weighted averages and automatic format checks.",
+            "es": "Armar una hoja de tablero de satisfacción con una regla de tamaño mínimo de grupo, promedios ponderados y controles de formato automáticos."
+          },
+          "steps": [
+            {
+              "en": "Agree a minimum number of answers for showing a group, with HR or whoever owns the survey.",
+              "es": "Acuerda una cantidad mínima de respuestas para mostrar un grupo, con RR. HH. o con quien sea responsable de la encuesta."
+            },
+            {
+              "en": "Ask for formulas that compute the weighted average and hide or flag groups under the minimum.",
+              "es": "Pide fórmulas que calculen el promedio ponderado y oculten o marquen los grupos por debajo del mínimo."
+            },
+            {
+              "en": "Add a check that flags blanks and values with the wrong decimal separator, and test it with invented rows.",
+              "es": "Agrega un control que marque celdas vacías y valores con el separador decimal equivocado, y pruébalo con filas inventadas."
+            }
+          ],
+          "prompt": {
+            "en": "In [spreadsheet app], my table has columns [columns]. Give me formulas to: (1) compute the weighted average by number of answers, (2) flag groups under [minimum] answers so they are not ranked, (3) flag blank cells and numbers written with a different decimal separator. Explain each formula and list cases where it could mislead. Do not change the data.",
+            "es": "En [aplicación], mi tabla tiene las columnas [columnas]. Dame fórmulas para: (1) calcular el promedio ponderado por cantidad de respuestas, (2) marcar los grupos con menos de [mínimo] respuestas para que no entren en la clasificación, (3) marcar celdas vacías y números escritos con otro separador decimal. Explica cada fórmula y lista los casos en que podría inducir a error. No cambies los datos."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Use the sheet with your next real survey results, only aggregated and only in approved tools, and agree the minimum group size with HR first.",
+            "es": "Usa la hoja con los próximos resultados reales de una encuesta, solo agregados y solo en herramientas aprobadas, y acuerda antes el tamaño mínimo de grupo con RR. HH."
+          },
+          "simulated": {
+            "en": "Invent results for eight teams, two with fewer than five answers and one blank, and run the sheet.",
+            "es": "Inventa resultados para ocho equipos, dos con menos de cinco respuestas y uno vacío, y usa la hoja."
+          }
+        },
+        "privacy": {
+          "en": "Satisfaction surveys are personal data: never paste individual answers or comments, and never report a group so small that people could be identified.",
+          "es": "Las encuestas de satisfacción son datos personales: nunca pegues respuestas o comentarios individuales, y nunca informes un grupo tan chico que permita identificar a las personas."
+        },
+        "starter_prompt": {
+          "en": "I work as a marketing specialist in market research and I'm practising with an invented satisfaction table.\nUsing only the table below:\n1) List any value that is blank or written in an unusual format, and say who should confirm it. Do not fill in or estimate anything.\n2) Calculate the simple and the weighted average of the offices with data, showing the arithmetic.\n3) Say which groups are too small to compare or to show on their own.\nEnd by telling me what you are unsure about.\n\n{material}",
+          "es": "Trabajo como especialista en marketing (investigación de mercado) y estoy practicando con una tabla de satisfacción inventada.\nUsando solo la tabla de abajo:\n1) Enumera todo valor vacío o escrito en un formato raro, y di quién debería confirmarlo. No completes ni estimes nada.\n2) Calcula el promedio simple y el ponderado de las oficinas con datos, mostrando la cuenta.\n3) Indica qué grupos son demasiado chicos para comparar o para mostrarse por separado.\nTermina diciéndome de qué no estás seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "unsupported_conclusion",
+          "ai_answer": {
+            "en": "Data issues:\n- West: score blank (29 answers). Ask the sender; left out until it arrives.\n- Central: \"4,2\" uses a comma and was typed by hand. Read as 4.2, to be confirmed by the sender.\nAverages of the four offices with data:\nSimple: (4.1 + 3.6 + 4.8 + 4.2) ÷ 4 = 4.18.\nWeighted: (4.1×38 + 3.6×41 + 4.8×4 + 4.2×35) ÷ 118 = 469.6 ÷ 118 ≈ 3.98. The weighted figure is fairer because group sizes differ.\nRanking:\n1. East 4.8: best office\n2. Central 4.2\n3. North 4.1\n4. South 3.6\nUnsure: whether Central's 4,2 might mean something other than 4.2.",
+            "es": "Problemas en los datos:\n- Oeste: puntuación vacía (29 respuestas). Pedirla a quien envió la tabla; queda fuera hasta que llegue.\n- Centro: «4.2» usa punto y se cargó a mano. Leído como 4,2, a confirmar con quien envió la tabla.\nPromedios de las cuatro oficinas con datos:\nSimple: (4,1 + 3,6 + 4,8 + 4,2) ÷ 4 = 4,18.\nPonderado: (4,1×38 + 3,6×41 + 4,8×4 + 4,2×35) ÷ 118 = 469,6 ÷ 118 ≈ 3,98. El ponderado es más justo porque los grupos tienen tamaños distintos.\nClasificación:\n1. Este 4,8: la mejor oficina\n2. Centro 4,2\n3. Norte 4,1\n4. Sur 3,6\nDuda: si el 4.2 de Centro podría significar otra cosa que 4,2."
+          },
+          "question": {
+            "en": "What did the AI get wrong?",
+            "es": "¿En qué se equivocó la IA?"
+          },
+          "options": [
+            {
+              "en": "It left West out instead of estimating its score from the other offices.",
+              "es": "Dejó fuera a Oeste en lugar de estimar su puntuación a partir de las otras oficinas."
+            },
+            {
+              "en": "It ranked East as the best office on only 4 answers, a group too small to compare and small enough to identify people.",
+              "es": "Puso a Este como la mejor oficina con solo 4 respuestas, un grupo demasiado chico para comparar y tan chico que podría identificar a personas."
+            },
+            {
+              "en": "The weighted average is wrong: it should be 4.18.",
+              "es": "El promedio ponderado está mal: debería ser 4,18."
+            }
+          ],
+          "correct": 1,
+          "feedback": {
+            "what": {
+              "en": "The ranking puts East first as \"best office\" with a 4.8 that comes from 4 answers, next to offices with 35 to 41 answers each.",
+              "es": "La clasificación pone primero a Este como «la mejor oficina» con un 4,8 que sale de 4 respuestas, al lado de oficinas con 35 a 41 respuestas cada una."
+            },
+            "why": {
+              "en": "One or two people can swing a group of 4, and showing it apart may reveal how specific colleagues answered.",
+              "es": "Una o dos personas pueden mover un grupo de 4, y mostrarlo aparte puede revelar cómo respondieron colegas concretos."
+            },
+            "check": {
+              "en": "Read the answers column for each office before any ranking: East has 4. The weighted sum is 155.8 + 147.6 + 19.2 + 147 = 469.6, so 3.98 is right; 4.18 is the simple average.",
+              "es": "Lee la columna de respuestas de cada oficina antes de clasificar: Este tiene 4. La suma ponderada es 155,8 + 147,6 + 19,2 + 147 = 469,6, así que 3,98 está bien; 4,18 es el promedio simple."
+            },
+            "fix": {
+              "en": "Remove East from the ranking and report it only inside the total; ask the AI to state a minimum group size before ranking anything.",
+              "es": "Saca a Este de la clasificación e infórmalo solo dentro del total; pide a la IA que fije un tamaño mínimo de grupo antes de clasificar."
+            },
+            "lesson": {
+              "en": "Look at how many answers sit behind a score before you compare it.",
+              "es": "Revisa cuántas respuestas hay detrás de una puntuación antes de compararla."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "1. East 4.8: best office",
+              "es": "1. Este 4,8: la mejor oficina"
+            },
+            "material": {
+              "en": "East | 4.8 | 4",
+              "es": "Este | 4,8 | 4"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "marketing-specialist:t8",
+      "statement": {
+        "en": "Monitor industry statistics and follow trends in trade literature.",
+        "es": "Seguir las estadísticas del sector y las tendencias en las publicaciones especializadas."
+      },
+      "onet_task_id": "5442",
+      "onet_importance": 3.53,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "summarize",
+      "mode_note": {
+        "en": "AI can summarize long trade articles and pull out the figures that matter. Before you pass a trend on, check the figure and its date in the original article.",
+        "es": "La IA puede resumir artículos largos del sector y extraer las cifras que importan. Antes de compartir una tendencia, comprueba la cifra y su fecha en el artículo original."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Turn long material into the few points that matter, and catch what a summary leaves out.",
+          "es": "Convertir material largo en los pocos puntos que importan, y detectar lo que un resumen deja afuera."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "An invented two-page article from the trade magazine “Shelf & Market Weekly” says plant-based soups grew 14% last year, store brands now make one in three sales, and two large supermarket chains will cut shelf space for snacks from June.",
+          "es": "Un artículo inventado de dos páginas de la revista del sector «Shelf & Market Weekly» dice que las sopas de origen vegetal crecieron un 14 % el año pasado, que las marcas propias de los supermercados ya son una de cada tres ventas y que dos grandes cadenas reducirán el espacio para snacks desde junio."
+        },
+        "steps": [
+          {
+            "en": "Read the invented material: An invented two-page article from the trade magazine “Shelf & Market Weekly” says plant-based soups grew 14% last year, store brands now make one in three sales, and two large supermarket chains will cut shelf space for snacks from June.",
+            "es": "Lee el material inventado: Un artículo inventado de dos páginas de la revista del sector «Shelf & Market Weekly» dice que las sopas de origen vegetal crecieron un 14 % el año pasado, que las marcas propias de los supermercados ya son una de cada tres ventas y que dos grandes cadenas reducirán el espacio para snacks desde junio."
+          },
+          {
+            "en": "Before using AI, write the three points you think matter most.",
+            "es": "Antes de usar IA, escribe los tres puntos que te parecen más importantes."
+          },
+          {
+            "en": "Ask the assistant for a summary in the shape the reader needs (the worked example shows one), quoting the line each point comes from.",
+            "es": "Pídele al asistente un resumen con la forma que necesita quien lo va a leer (el ejemplo resuelto muestra una), citando la línea de donde sale cada punto."
+          },
+          {
+            "en": "Compare its summary with your three points. Find anything it missed, added or overstated.",
+            "es": "Compara su resumen con tus tres puntos. Busca lo que omitió, agregó o exageró."
+          }
+        ],
+        "output": {
+          "en": "A short summary in the shape the reader needs, with the source line for each point, and a note of what the AI missed.",
+          "es": "Un resumen breve con la forma que necesita quien lo va a leer, con la línea de origen de cada punto, y una nota de lo que omitió la IA."
+        },
+        "review": {
+          "en": "Every point must trace back to a line in the material. Anything without a source is deleted.",
+          "es": "Cada punto tiene que salir de una línea del material. Lo que no tenga fuente se borra."
+        },
+        "success": {
+          "en": "Someone who didn't read the material could act on your summary without being misled.",
+          "es": "Alguien que no leyó el material podría actuar con tu resumen sin que lo induzca a error."
+        },
+        "mobile": {
+          "en": "Paste the material into the phone app; use the voice note for your own three points.",
+          "es": "Pega el material en la app del celular; usa una nota de voz para tus tres puntos."
+        },
+        "prompt": {
+          "en": "Summarize the invented material below for someone whose role is: marketing specialist (market research).\nUse the shape that reader needs: [for example 1) decisions, 2) open questions, 3) next steps with an owner — or a three-line handoff, or agreed / disputed / unknown].\nAfter each point, quote the exact line it comes from. If something is unclear, say so instead of guessing.\n\n[paste the practice material]",
+          "es": "Resume el material inventado de abajo para una persona que trabaja como especialista en marketing (investigación de mercado).\nUsa la forma que necesita quien lo va a leer: [por ejemplo 1) decisiones, 2) preguntas abiertas, 3) próximos pasos con responsable — o un traspaso de tres líneas, o acordado / en disputa / sin saber].\nDespués de cada punto, cita la línea exacta de donde sale. Si algo no está claro, dilo en lugar de adivinar.\n\n[pega el material de práctica]"
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Pass on industry trends accurately: each figure with its scope, its date and the source behind it.",
+          "es": "Transmitir tendencias del sector con exactitud: cada cifra con su alcance, su fecha y la fuente que la respalda."
+        },
+        "skills": [
+          "verify",
+          "brief"
+        ],
+        "prerequisites": [
+          "verify"
+        ],
+        "assist": {
+          "en": "An AI assistant can summarize a long article into its key figures and quote the sentence each one comes from.",
+          "es": "Un asistente de IA puede resumir un artículo largo en sus cifras clave y citar la oración de donde sale cada una."
+        },
+        "human_responsibility": {
+          "en": "You check each figure and date in the original, keep its scope (value or volume, which category, which stores) and say whether a claim is confirmed or comes from one person.",
+          "es": "Tú compruebas cada cifra y fecha en el original, conservas su alcance (valor o volumen, qué categoría, qué tiendas) y dices si una afirmación está confirmada o viene de una sola persona."
+        },
+        "practice_data": {
+          "en": "Shelf & Market Weekly, issue of March 3 (invented trade magazine), key sentences:\n¶2 “Plant-based soups grew 14% in value last year across the magazine’s panel of 120 stores.”\n¶3 “Store brands now account for one in three sales of chilled soups.”\n¶5 “Two large chains, Halden Markets and CityBasket (both invented), are expected to cut shelf space for snacks from June by up to 15%, according to a CityBasket buyer. Halden Markets did not reply to requests for comment.”\n¶6 “Volume figures for plant-based soups were not available.”\nYour team sells chilled and shelf-stable soups and snacks.",
+          "es": "Shelf & Market Weekly, número del 3 de marzo (revista del sector inventada), oraciones clave:\n¶2 «Las sopas de origen vegetal crecieron un 14 % en valor el año pasado en el panel de 120 tiendas de la revista.»\n¶3 «Las marcas propias ya representan una de cada tres ventas de sopas refrigeradas.»\n¶5 «Se espera que dos grandes cadenas, Halden Markets y CityBasket (ambas inventadas), reduzcan desde junio hasta un 15 % el espacio para snacks, según un comprador de CityBasket. Halden Markets no respondió a las consultas.»\n¶6 «No hubo datos de volumen para las sopas de origen vegetal.»\nTu equipo vende sopas refrigeradas y no refrigeradas, y snacks."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example):\n1 · Plant-based soups: +14% in value last year, in a 120-store panel; no volume data (¶2, ¶6).\n2 · Store brands: one in three sales of chilled soups only (¶3).\n3 · Snack shelf space: cuts of up to 15% expected from June, source is one CityBasket buyer; Halden has not confirmed (¶5).\nSource: Shelf & Market Weekly, March 3.\nThe AI wrote “store brands are one in three soup sales” and “both chains confirmed cuts”; rereading ¶3 and ¶5 caught the wrong scope and the unconfirmed claim.",
+          "es": "Ejemplo (ejemplo de FUTURO):\n1 · Sopas de origen vegetal: +14 % en valor el año pasado, en un panel de 120 tiendas; sin datos de volumen (¶2, ¶6).\n2 · Marcas propias: una de cada tres ventas solo de sopas refrigeradas (¶3).\n3 · Espacio para snacks: se esperan recortes de hasta un 15 % desde junio; la fuente es un comprador de CityBasket; Halden no lo confirmó (¶5).\nFuente: Shelf & Market Weekly, 3 de marzo.\nLa IA escribió «las marcas propias son una de cada tres ventas de sopa» y «las dos cadenas confirmaron recortes»; releer ¶3 y ¶5 detectó el alcance equivocado y la afirmación sin confirmar."
+        },
+        "common_mistakes": [
+          {
+            "en": "Dropping “in value” or “chilled”, which changes what the figure means.",
+            "es": "Perder «en valor» o «refrigeradas», lo que cambia lo que significa la cifra."
+          },
+          {
+            "en": "Reporting what one person expects as something two companies confirmed.",
+            "es": "Informar lo que espera una persona como algo que confirmaron dos empresas."
+          },
+          {
+            "en": "Passing on a figure without the publication and its date.",
+            "es": "Transmitir una cifra sin la publicación y su fecha."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Each figure keeps its scope words (value/volume, category, panel).",
+            "es": "Cada cifra conserva las palabras de su alcance (valor/volumen, categoría, panel)."
+          },
+          {
+            "en": "You found each figure in the original and it matches.",
+            "es": "Encontraste cada cifra en el original y coincide."
+          },
+          {
+            "en": "Single-source or unconfirmed claims are labeled.",
+            "es": "Las afirmaciones de una sola fuente o sin confirmar están rotuladas."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Set up a trends log your team can trust: one line per figure, with scope, source, date and confirmation status, updated monthly.",
+            "es": "Armar un registro de tendencias en el que tu equipo pueda confiar: una línea por cifra, con alcance, fuente, fecha y estado de confirmación, actualizado cada mes."
+          },
+          "steps": [
+            {
+              "en": "Define the log columns: figure, scope, source, date, confirmed by, status.",
+              "es": "Define las columnas del registro: cifra, alcance, fuente, fecha, confirmado por, estado."
+            },
+            {
+              "en": "Ask the assistant to fill the log from two invented articles that report the same trend with different figures.",
+              "es": "Pídele al asistente que complete el registro con dos artículos inventados que informan la misma tendencia con cifras distintas."
+            },
+            {
+              "en": "Decide, and write down, how your team handles conflicting figures.",
+              "es": "Decide, y anota, cómo maneja tu equipo las cifras que se contradicen."
+            }
+          ],
+          "prompt": {
+            "en": "Extract every figure from the articles below into a table with columns [columns]. Quote the exact sentence for each. Keep scope words (value or volume, category, sample). Mark status CONFIRMED, SINGLE SOURCE or EXPECTED. If two articles disagree, list both and do not choose.\n\n[paste invented articles]",
+            "es": "Extrae cada cifra de los artículos de abajo a una tabla con las columnas [columnas]. Cita la oración exacta de cada una. Conserva las palabras del alcance (valor o volumen, categoría, muestra). Marca el estado CONFIRMADO, UNA SOLA FUENTE o PREVISTO. Si dos artículos no coinciden, lista los dos y no elijas.\n\n[pega artículos inventados]"
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Log the figures from one real trade article this month, in an approved tool, and check each one in the original before sharing.",
+            "es": "Registra las cifras de un artículo real del sector este mes, en una herramienta aprobada, y comprueba cada una en el original antes de compartirla."
+          },
+          "simulated": {
+            "en": "Write two invented articles that report the same trend with different scopes, and log both.",
+            "es": "Escribe dos artículos inventados que informan la misma tendencia con alcances distintos, y registra los dos."
+          }
+        },
+        "privacy": {
+          "en": "Published articles can be summarized; your own sales figures or internal reactions to the trends go only into approved tools.",
+          "es": "Los artículos publicados se pueden resumir; tus propias cifras de ventas o tus reacciones internas a las tendencias van solo a herramientas aprobadas."
+        },
+        "starter_prompt": {
+          "en": "I work as a marketing specialist in market research and I'm practising with invented sentences from a trade magazine.\nSummarise them as three or four points for my team, which sells chilled and shelf-stable soups and snacks.\nKeep the exact scope of every figure (value or volume, which category, which panel), cite the paragraph each point comes from, and give the publication and its date.\nMark any claim that comes from a single source or is not confirmed.\nDo not add figures that are not in the text. Tell me what you are unsure about.\n\n{material}",
+          "es": "Trabajo como especialista en marketing (investigación de mercado) y estoy practicando con oraciones inventadas de una revista del sector.\nResúmelas en tres o cuatro puntos para mi equipo, que vende sopas refrigeradas y no refrigeradas, y snacks.\nConserva el alcance exacto de cada cifra (valor o volumen, qué categoría, qué panel), cita el párrafo del que sale cada punto e indica la publicación y su fecha.\nMarca toda afirmación que venga de una sola fuente o que no esté confirmada.\nNo agregues cifras que no estén en el texto. Dime de qué no estás seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "misinterpretation",
+          "ai_answer": {
+            "en": "Trends for the team (Shelf & Market Weekly, March 3 issue):\n1 · Plant-based soups grew 14% in value last year across the magazine's panel of 120 stores (¶2). No volume figures were available (¶6), so we can't tell whether more units were sold.\n2 · Store brands now account for one in three soup sales (¶3). This touches both our chilled and our shelf-stable ranges.\n3 · Snack shelf space: Halden Markets and CityBasket are expected to cut it by up to 15% from June, according to one CityBasket buyer; Halden Markets did not reply to requests for comment (¶5). Single source, unconfirmed.\nUnsure: whether the 120-store panel represents the whole market.",
+            "es": "Tendencias para el equipo (Shelf & Market Weekly, número del 3 de marzo):\n1 · Las sopas de origen vegetal crecieron un 14 % en valor el año pasado en el panel de 120 tiendas de la revista (¶2). No hubo datos de volumen (¶6), así que no sabemos si se vendieron más unidades.\n2 · Las marcas propias ya representan una de cada tres ventas de sopa (¶3). Esto toca tanto nuestra línea refrigerada como la no refrigerada.\n3 · Espacio para snacks: se espera que Halden Markets y CityBasket lo reduzcan hasta un 15 % desde junio, según un comprador de CityBasket; Halden Markets no respondió a las consultas (¶5). Una sola fuente, sin confirmar.\nDuda: si el panel de 120 tiendas representa a todo el mercado."
+          },
+          "question": {
+            "en": "What did the AI get wrong in its summary?",
+            "es": "¿En qué se equivocó la IA en su resumen?"
+          },
+          "options": [
+            {
+              "en": "Point 2 drops \"chilled\": ¶3 says store brands are one in three sales of chilled soups only, not of all soups.",
+              "es": "El punto 2 pierde «refrigeradas»: el ¶3 dice que las marcas propias son una de cada tres ventas solo de sopas refrigeradas, no de todas las sopas."
+            },
+            {
+              "en": "Point 3 invents that Halden Markets did not reply; the magazine does not say that.",
+              "es": "El punto 3 inventa que Halden Markets no respondió; la revista no dice eso."
+            },
+            {
+              "en": "Point 1 should not say \"in value\"; the 14% growth applies to value and volume.",
+              "es": "El punto 1 no debería decir «en valor»; el crecimiento del 14 % vale para valor y volumen."
+            }
+          ],
+          "correct": 0,
+          "feedback": {
+            "what": {
+              "en": "Point 2 says store brands are \"one in three soup sales\" and applies it to the shelf-stable range too, while ¶3 limits the figure to chilled soups.",
+              "es": "El punto 2 dice que las marcas propias son «una de cada tres ventas de sopa» y lo aplica también a la línea no refrigerada, mientras que el ¶3 limita la cifra a las sopas refrigeradas."
+            },
+            "why": {
+              "en": "The team sells both kinds of soup; widening the scope could trigger a response in a category where the magazine reports nothing.",
+              "es": "El equipo vende los dos tipos de sopa; ampliar el alcance podría provocar una reacción en una categoría sobre la que la revista no informa nada."
+            },
+            "check": {
+              "en": "Put the AI's sentence next to ¶3 and compare the scope words: \"chilled soups\" is missing. ¶5 does say Halden did not reply, and ¶6 confirms there is no volume data.",
+              "es": "Pon la oración de la IA junto al ¶3 y compara las palabras de alcance: falta «refrigeradas». El ¶5 sí dice que Halden no respondió, y el ¶6 confirma que no hay datos de volumen."
+            },
+            "fix": {
+              "en": "Rewrite point 2 as \"one in three sales of chilled soups (¶3)\" and remove the line about the shelf-stable range.",
+              "es": "Reescribe el punto 2 como «una de cada tres ventas de sopas refrigeradas (¶3)» y quita la frase sobre la línea no refrigerada."
+            },
+            "lesson": {
+              "en": "Compare the scope words of every figure with the original sentence, not just the number.",
+              "es": "Compara las palabras de alcance de cada cifra con la oración original, no solo el número."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "Store brands now account for one in three soup sales (¶3).",
+              "es": "Las marcas propias ya representan una de cada tres ventas de sopa (¶3)."
+            },
+            "material": {
+              "en": "one in three sales of chilled soups",
+              "es": "una de cada tres ventas de sopas refrigeradas"
+            }
+          }
+        }
+      }
+    }
+  ],
+  "exposure": {
+    "isco08": "2431",
+    "gradient": "Exposed: Gradient 3",
+    "mean": 0.55,
+    "highest": [
+      {
+        "task": "Writing advertising copy and media scripts, and arranging television and film production and media placement",
+        "score": 0.67
+      },
+      {
+        "task": "Collecting and analysing data regarding consumer patterns and preferences",
+        "score": 0.65
+      },
+      {
+        "task": "Researching potential demand and market characteristics for new goods and services",
+        "score": 0.61
+      }
+    ],
+    "lowest": [
+      {
+        "task": "Advising on all elements of marketing such as product mix, pricing, advertising and sales promotion, selling and distribution channels",
+        "score": 0.44
+      },
+      {
+        "task": "Supporting business growth and development through the preparation and execution of marketing objectives, policies and programmes",
+        "score": 0.47
+      },
+      {
+        "task": "Advising managers and clients on strategies and campaigns to reach target markets, creating consumer awareness and effectively promoting the attributes of goods and services",
+        "score": 0.47
+      }
+    ],
+    "source_id": "ilo-2025-genai-index"
+  },
+  "scenario": {
+    "en": "Practice setting: you work at Fernhill Foods, an invented maker of packaged soups and snacks that sells to supermarkets in three regions. Every name, product and figure in these exercises is made up.",
+    "es": "Escenario de práctica: trabajas en Fernhill Foods, un fabricante inventado de sopas y snacks envasados que vende a supermercados en tres regiones. Todos los nombres, productos y cifras de estos ejercicios son inventados."
+  },
+  "sources": [
+    "onet-31-tasks",
+    "onet-31-ratings",
+    "onet-31-titles",
+    "futuro-editorial",
+    "ilo-2025-genai-index"
+  ],
+  "review": {
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

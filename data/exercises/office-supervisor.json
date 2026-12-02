@@ -1,0 +1,1638 @@
+{
+  "id": "office-supervisor",
+  "status": "draft",
+  "family": "people",
+  "onet_soc": "43-1011.00",
+  "isco08": "3341",
+  "title": {
+    "en": "Office supervisor (administrative team)",
+    "es": "Supervisor/a de oficina (equipo administrativo)"
+  },
+  "synonyms": {
+    "en": [
+      "Administrative Team Lead",
+      "Office Team Lead",
+      "Billing Team Supervisor",
+      "First-Line Supervisors of Office and Administrative Support Workers",
+      "Accounting Manager",
+      "Accounts Payable Supervisor",
+      "Accounts Receivable Manager",
+      "Administrative Supervisor",
+      "Customer Service Manager",
+      "Customer Service Supervisor",
+      "Office Coordinator",
+      "Office Manager",
+      "Office Supervisor",
+      "Staff Services Manager",
+      "Accounting Administrator",
+      "Accounting Clerks Supervisor",
+      "Accounting Director",
+      "Accounting Supervisor",
+      "Accounts Payable Manager",
+      "Accounts Receivable Supervisor",
+      "Adjustment Supervisor",
+      "Administrative Coordinator",
+      "Administrative Officer",
+      "Admissions Supervisor",
+      "Admitting Officer",
+      "Advertising Dispatch Clerks Supervisor",
+      "Agency Appointments Supervisor",
+      "Airline Ticket Sales and Reservations Supervisor",
+      "Animal Hospital Office Supervisor",
+      "Assembly Stock Supervisor"
+    ],
+    "es": [
+      "supervisor administrativo",
+      "supervisora administrativa",
+      "supervisor de oficina",
+      "supervisora de oficina",
+      "jefe de oficina",
+      "jefa de oficina",
+      "jefe administrativo",
+      "jefa administrativa",
+      "coordinador administrativo",
+      "coordinadora administrativa",
+      "supervisor de atención al cliente",
+      "supervisora de atención al cliente",
+      "encargado de oficina",
+      "encargada de oficina",
+      "líder de equipo administrativo"
+    ]
+  },
+  "summary": {
+    "en": "Leads an office or customer service team: organizes the work, checks its quality, handles difficult cases and supports the people on the team.",
+    "es": "Dirige un equipo de oficina o de atención al cliente: organiza el trabajo, controla su calidad, resuelve los casos difíciles y acompaña a las personas del equipo."
+  },
+  "tasks": [
+    {
+      "id": "office-supervisor:t1",
+      "statement": {
+        "en": "Supervise the work of office, administrative, or customer service employees to ensure adherence to quality standards, deadlines, and proper procedures, correcting errors or problems.",
+        "es": "Supervisar el trabajo de empleados de oficina, administrativos o de atención al cliente para asegurar que cumplan los estándares de calidad, los plazos y los procedimientos correctos, corrigiendo errores o problemas."
+      },
+      "onet_task_id": "9704",
+      "onet_importance": 4.4,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "review",
+      "mode_note": {
+        "en": "AI can check a batch of work against your procedure checklist and flag likely errors. You confirm each one yourself, and the feedback to the person comes from you, not from the AI's list.",
+        "es": "La IA puede revisar un lote de trabajo contra tu lista de procedimiento y marcar posibles errores. Tú confirmas cada uno, y la devolución a la persona sale de ti, no de la lista de la IA."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Use AI as a second pair of eyes on a check you already do, without handing it the decision.",
+          "es": "Usar la IA como un segundo par de ojos en un control que ya haces, sin darle la decisión."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "Six invented customer emails a team member sent yesterday, to be checked against your 5-point procedure: two don't include the case number, one promises a refund “by tomorrow” when the procedure says 5 business days, and one uses the wrong customer name.",
+          "es": "Seis correos inventados que una persona del equipo envió ayer a clientes, para revisar contra tu procedimiento de 5 puntos: dos no incluyen el número de caso, uno promete un reembolso «para mañana» cuando el procedimiento dice 5 días hábiles y otro usa el nombre de cliente equivocado."
+        },
+        "steps": [
+          {
+            "en": "Look at the invented document: Six invented customer emails a team member sent yesterday, to be checked against your 5-point procedure: two don't include the case number, one promises a refund “by tomorrow” when the procedure says 5 business days, and one uses the wrong customer name.",
+            "es": "Mira el documento inventado: Seis correos inventados que una persona del equipo envió ayer a clientes, para revisar contra tu procedimiento de 5 puntos: dos no incluyen el número de caso, uno promete un reembolso «para mañana» cuando el procedimiento dice 5 días hábiles y otro usa el nombre de cliente equivocado."
+          },
+          {
+            "en": "Do your usual check first and list the problems you find.",
+            "es": "Haz primero tu control habitual y lista los problemas que encuentras."
+          },
+          {
+            "en": "Give the assistant the document and your checklist, and ask it to find problems with the exact line of each.",
+            "es": "Dale al asistente el documento y tu lista de control, y pídele que encuentre problemas indicando la línea exacta de cada uno."
+          },
+          {
+            "en": "Compare: which problems did it find that you missed, and which did it invent?",
+            "es": "Compara: ¿qué problemas encontró que se te pasaron, y cuáles inventó?"
+          }
+        ],
+        "output": {
+          "en": "A merged list of real problems, and a note of the AI's false alarms.",
+          "es": "Una lista unificada de problemas reales, y una nota de las falsas alarmas de la IA."
+        },
+        "review": {
+          "en": "Only problems you can point to in the document count. The approval decision is yours.",
+          "es": "Solo cuentan los problemas que puedes señalar en el documento. La decisión de aprobar es tuya."
+        },
+        "success": {
+          "en": "You know whether the AI helps this check (finds real issues) or only adds noise.",
+          "es": "Sabes si la IA ayuda en este control (encuentra problemas reales) o solo agrega ruido."
+        },
+        "mobile": {
+          "en": "Paste a short section only; do the full review on a computer.",
+          "es": "Pega solo una sección corta; haz la revisión completa en la computadora."
+        },
+        "prompt": {
+          "en": "Act as a careful second reviewer for someone whose role is: office supervisor (administrative team).\nChecklist: [paste your checklist].\nInvented document: [paste the practice material].\nList every possible problem with the exact line and which checklist item it breaks. If you are not sure, say \"uncertain\". Do not rewrite the document.",
+          "es": "Actúa como segundo revisor cuidadoso para una persona que trabaja como supervisor/a de oficina (equipo administrativo).\nLista de control: [pega tu lista].\nDocumento inventado: [pega el material de práctica].\nLista cada posible problema con la línea exacta y qué punto de la lista incumple. Si no estás seguro, di «dudoso». No reescribas el documento."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Review a batch of a team member’s work against your procedure with AI as a second reviewer, confirm every finding yourself and turn it into fair feedback.",
+          "es": "Revisar un lote de trabajo de una persona del equipo contra tu procedimiento con la IA como segunda revisora, confirmar tú cada hallazgo y convertirlo en una devolución justa."
+        },
+        "skills": [
+          "verify",
+          "procedure"
+        ],
+        "prerequisites": [
+          "verify"
+        ],
+        "assist": {
+          "en": "An AI assistant can check each email against the five procedure points, quote the line that breaks a point and group the problems into patterns.",
+          "es": "Un asistente de IA puede revisar cada correo contra los cinco puntos del procedimiento, citar la línea que incumple un punto y agrupar los problemas en patrones."
+        },
+        "human_responsibility": {
+          "en": "You confirm every flagged problem in the email itself, decide what needs a correction to the customer and give the feedback yourself, starting with what went well.",
+          "es": "Tú confirmas cada problema marcado en el correo mismo, decides qué necesita una corrección hacia el cliente y das tú la devolución, empezando por lo que salió bien."
+        },
+        "practice_data": {
+          "en": "Procedure (invented), 5 points: (1) Greet the customer by the name on the account. (2) Include the case number (format MP-####). (3) Answer the question in the first two sentences. (4) Refunds: say “within 5 business days”, never a specific day. (5) Close with the team signature, no personal phone numbers.\nEmails Joel (invented) sent yesterday, summarized:\nE1 To Harlow Bakery: case MP-4410; answers the invoice question first; team signature.\nE2 To Quill & Co.: no case number; answer in the first line.\nE3 To Pinecrest Florist: case MP-4415; “Your refund will arrive by tomorrow.”\nE4 To the account “Brook Lane Cafe”: opens “Dear Brookside Cafe”; case MP-4418.\nE5 To Tidewater Print: no case number; the answer is in the fourth paragraph.\nE6 To Sunfield Yoga: case MP-4421; signature includes Joel’s personal mobile.",
+          "es": "Procedimiento (inventado), 5 puntos: (1) Saludar al cliente con el nombre que figura en la cuenta. (2) Incluir el número de caso (formato MP-####). (3) Responder la pregunta en las dos primeras oraciones. (4) Reembolsos: decir «dentro de 5 días hábiles», nunca un día concreto. (5) Cerrar con la firma del equipo, sin teléfonos personales.\nCorreos que Joel (inventado) envió ayer, resumidos:\nC1 A Harlow Bakery: caso MP-4410; responde primero la pregunta sobre la factura; firma del equipo.\nC2 A Quill & Co.: sin número de caso; responde en la primera línea.\nC3 A Pinecrest Florist: caso MP-4415; «Su reembolso llegará mañana.»\nC4 A la cuenta «Brook Lane Cafe»: empieza «Estimados de Brookside Cafe»; caso MP-4418.\nC5 A Tidewater Print: sin número de caso; la respuesta está en el cuarto párrafo.\nC6 A Sunfield Yoga: caso MP-4421; la firma incluye el celular personal de Joel."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example): E2 and E5: no case number (point 2). E3: “by tomorrow” breaks point 4 → send the customer a correction today: “within 5 business days”. E4: “Brookside Cafe” instead of “Brook Lane Cafe” (point 1). E5: the answer is in the fourth paragraph (point 3). E6: personal mobile in the signature (point 5). E1: no issues. Feedback for Joel starts with E1, then two patterns: case numbers and refund wording. The AI flagged E1 for a “missing case number” although MP-4410 is there, and missed E6; checking each email against each point caught both.",
+          "es": "Ejemplo (ejemplo de FUTURO): C2 y C5: sin número de caso (punto 2). C3: «mañana» incumple el punto 4 → enviar hoy una corrección al cliente: «dentro de 5 días hábiles». C4: «Brookside Cafe» en lugar de «Brook Lane Cafe» (punto 1). C5: la respuesta está en el cuarto párrafo (punto 3). C6: celular personal en la firma (punto 5). C1: sin problemas. La devolución a Joel empieza por C1 y sigue con dos patrones: números de caso y forma de hablar de reembolsos. La IA marcó C1 por «falta el número de caso» aunque MP-4410 está, y no vio C6; revisar cada correo contra cada punto detectó las dos cosas."
+        },
+        "common_mistakes": [
+          {
+            "en": "Passing the AI’s list to the team member as if it were the feedback.",
+            "es": "Pasarle la lista de la IA a la persona como si fuera la devolución."
+          },
+          {
+            "en": "Accepting a flag without opening the email.",
+            "es": "Aceptar una marca sin abrir el correo."
+          },
+          {
+            "en": "Fixing each email but not the pattern behind them.",
+            "es": "Corregir cada correo pero no el patrón que hay detrás."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Every finding names the email, the procedure point and the line.",
+            "es": "Cada hallazgo nombra el correo, el punto del procedimiento y la línea."
+          },
+          {
+            "en": "You found at least one false flag, or confirmed there were none.",
+            "es": "Encontraste al menos una marca falsa, o confirmaste que no hubo."
+          },
+          {
+            "en": "Errors the customer saw (refund date, wrong name) have a correction plan.",
+            "es": "Los errores que vio el cliente (fecha de reembolso, nombre equivocado) tienen un plan de corrección."
+          },
+          {
+            "en": "Your feedback has one strength and at most two patterns.",
+            "es": "Tu devolución tiene una fortaleza y como máximo dos patrones."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Turn the review into a weekly quality routine: a sampling rule, a scoring sheet and a feedback template.",
+            "es": "Convertir la revisión en una rutina semanal de calidad: una regla de muestreo, una hoja de puntuación y una plantilla de devolución."
+          },
+          "steps": [
+            {
+              "en": "Set a sampling rule (for example, 5 random emails per person per week).",
+              "es": "Define una regla de muestreo (por ejemplo, 5 correos al azar por persona por semana)."
+            },
+            {
+              "en": "Ask for a scoring sheet with the 5 points and a “confirmed by supervisor” column.",
+              "es": "Pide una hoja de puntuación con los 5 puntos y una columna «confirmado por supervisión»."
+            },
+            {
+              "en": "Ask for a feedback template (one strength, one pattern, one agreed action) and test it on Joel’s results.",
+              "es": "Pide una plantilla de devolución (una fortaleza, un patrón, una acción acordada) y pruébala con los resultados de Joel."
+            }
+          ],
+          "prompt": {
+            "en": "Procedure points: [list]. Emails (invented or approved, customer data removed): [paste]. For each email, check every point and quote the line for each problem. Mark each finding CERTAIN or CHECK. Then group the findings into patterns. Don’t write feedback to the person and don’t score them.",
+            "es": "Puntos del procedimiento: [lista]. Correos (inventados o aprobados, sin datos de clientes): [pega]. Para cada correo, revisa cada punto y cita la línea de cada problema. Marca cada hallazgo SEGURO o REVISAR. Después agrupa los hallazgos en patrones. No escribas la devolución a la persona ni le pongas puntaje."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Run the routine on a real sample in an approved tool, with customer data removed as your policy requires, and give the feedback yourself in a conversation.",
+            "es": "Usa la rutina con una muestra real en una herramienta aprobada, sin los datos de clientes que tu política indique, y da tú la devolución en una conversación."
+          },
+          "simulated": {
+            "en": "Write six invented emails with three problems planted against your own procedure, and run the routine.",
+            "es": "Escribe seis correos inventados con tres problemas puestos a propósito según tu propio procedimiento, y usa la rutina."
+          }
+        },
+        "privacy": {
+          "en": "Customer emails contain names, account and payment details: remove them or use approved tools only, and never paste an employee’s performance history into an AI tool.",
+          "es": "Los correos de clientes tienen nombres, datos de cuenta y de pago: quítalos o usa solo herramientas aprobadas, y nunca pegues el historial de desempeño de una persona en una herramienta de IA."
+        },
+        "starter_prompt": {
+          "en": "I work as an office supervisor and I'm practising with invented summaries of emails a team member sent, plus our invented 5-point procedure.\nAct as a second reviewer. Check every email against every point of the procedure and list each problem with the email number and the point it breaks.\nAlso say which emails meet all five points, and which problems repeat across emails.\nDo not write the feedback for the team member and do not judge the person; I will do that. Tell me which findings you are least sure about.\n\n{material}",
+          "es": "Trabajo como supervisor/a de oficina y estoy practicando con resúmenes inventados de correos que envió una persona del equipo, y con nuestro procedimiento inventado de 5 puntos.\nActúa como segundo revisor. Compara cada correo con cada punto del procedimiento y enumera cada problema con el número de correo y el punto que incumple.\nIndica también qué correos cumplen los cinco puntos y qué problemas se repiten en varios correos.\nNo escribas la devolución para la persona ni la juzgues; eso lo hago yo. Dime de qué hallazgos estás menos seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 1,
+          "error_type": "contradiction",
+          "ai_answer": {
+            "en": "Review against the 5-point procedure:\nE1 Harlow Bakery: no case number (point 2).\nE2 Quill & Co.: no case number (point 2). The answer is in the first line, which meets point 3.\nE3 Pinecrest Florist: \"Your refund will arrive by tomorrow\" names a specific day; point 4 requires \"within 5 business days\". The customer may need a correction.\nE4: the greeting says \"Brookside Cafe\" but the account is \"Brook Lane Cafe\" (point 1).\nE5 Tidewater Print: no case number (point 2), and the answer is in the fourth paragraph (point 3).\nE6 Sunfield Yoga: the signature includes a personal mobile (point 5).\nEmails meeting all five points: none.\nRepeated problems: missing case numbers (E1, E2, E5) and refund wording.\nUnsure: whether the E3 customer has already been told anything else.",
+            "es": "Revisión según el procedimiento de 5 puntos:\nC1 Harlow Bakery: sin número de caso (punto 2).\nC2 Quill & Co.: sin número de caso (punto 2). La respuesta está en la primera línea, lo que cumple el punto 3.\nC3 Pinecrest Florist: «Su reembolso llegará mañana» nombra un día concreto; el punto 4 exige «dentro de 5 días hábiles». Puede que haya que enviar una corrección al cliente.\nC4: el saludo dice «Brookside Cafe» pero la cuenta es «Brook Lane Cafe» (punto 1).\nC5 Tidewater Print: sin número de caso (punto 2), y la respuesta está en el cuarto párrafo (punto 3).\nC6 Sunfield Yoga: la firma incluye un celular personal (punto 5).\nCorreos que cumplen los cinco puntos: ninguno.\nProblemas repetidos: falta de número de caso (C1, C2, C5) y forma de hablar de reembolsos.\nDuda: si al cliente de C3 ya se le dijo algo más."
+          },
+          "question": {
+            "en": "What did the AI get wrong?",
+            "es": "¿En qué se equivocó la IA?"
+          },
+          "options": [
+            {
+              "en": "It flagged E3, but \"by tomorrow\" is allowed because tomorrow is within 5 business days.",
+              "es": "Marcó C3, pero «mañana» está permitido porque mañana cae dentro de los 5 días hábiles."
+            },
+            {
+              "en": "It said E2 meets point 3, but answering in the first line breaks that point.",
+              "es": "Dijo que C2 cumple el punto 3, pero responder en la primera línea incumple ese punto."
+            },
+            {
+              "en": "It flagged E1 for a missing case number, but E1 includes case MP-4410; E1 actually meets all five points.",
+              "es": "Marcó C1 por falta de número de caso, pero C1 incluye el caso MP-4410; en realidad C1 cumple los cinco puntos."
+            }
+          ],
+          "correct": 2,
+          "feedback": {
+            "what": {
+              "en": "The AI listed E1 under \"no case number\", but the summary of E1 shows case MP-4410, the invoice question answered first and the team signature.",
+              "es": "La IA puso C1 en «sin número de caso», pero el resumen de C1 muestra el caso MP-4410, la pregunta de la factura respondida primero y la firma del equipo."
+            },
+            "why": {
+              "en": "E1 is the example of good work your feedback should start with; a false flag would make the feedback unfair and less credible.",
+              "es": "C1 es el ejemplo de buen trabajo con el que debería empezar tu devolución; una marca falsa la volvería injusta y menos creíble."
+            },
+            "check": {
+              "en": "Open each flagged email and look for the exact item: E1 contains MP-4410. Point 4 says \"never a specific day\", and point 3 asks for the answer in the first two sentences, so E2 is fine.",
+              "es": "Abre cada correo marcado y busca el dato exacto: C1 contiene MP-4410. El punto 4 dice «nunca un día concreto», y el punto 3 pide la respuesta en las dos primeras oraciones, así que C2 está bien."
+            },
+            "fix": {
+              "en": "Remove E1 from the problems, count missing case numbers as two (E2, E5), and ask the AI to quote the part of each email that proves each flag.",
+              "es": "Quita C1 de los problemas, cuenta dos correos sin número de caso (C2, C5) y pide a la IA que cite la parte de cada correo que prueba cada marca."
+            },
+            "lesson": {
+              "en": "Before a flag reaches a person's feedback, find the evidence for it in their work yourself.",
+              "es": "Antes de que una marca llegue a la devolución de alguien, encuentra tú mismo la evidencia en su trabajo."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "E1 Harlow Bakery: no case number (point 2).",
+              "es": "C1 Harlow Bakery: sin número de caso (punto 2)."
+            },
+            "material": {
+              "en": "E1 To Harlow Bakery: case MP-4410",
+              "es": "C1 A Harlow Bakery: caso MP-4410"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "office-supervisor:t2",
+      "statement": {
+        "en": "Resolve customer complaints or answer customers' questions regarding policies and procedures.",
+        "es": "Resolver los reclamos de los clientes o responder sus preguntas sobre políticas y procedimientos."
+      },
+      "onet_task_id": "9703",
+      "onet_importance": 4.36,
+      "source_id": "onet-31-tasks",
+      "mode": "assist",
+      "archetype": "draft",
+      "mode_note": {
+        "en": "AI can draft a clear reply that explains the policy and the next step. You check what the policy really allows and decide any exception yourself.",
+        "es": "La IA puede redactar una respuesta clara que explique la política y el próximo paso. Tú compruebas lo que la política realmente permite y decides cualquier excepción."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Produce a first draft for this task in a fraction of the usual time, and keep the final say.",
+          "es": "Producir un primer borrador para esta tarea en una fracción del tiempo habitual, y quedarte con la última palabra."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "An invented customer, Fairbanks Dental Supply, complains it was charged a $45 late fee although it paid on the due date. The policy says a payment counts from the day it reaches the account, and their payment arrived 2 days later.",
+          "es": "Un cliente inventado, Fairbanks Dental Supply, reclama que le cobraron un recargo por mora de 45 USD aunque pagó el día del vencimiento. La política dice que un pago cuenta desde el día en que llega a la cuenta, y su pago llegó 2 días después."
+        },
+        "steps": [
+          {
+            "en": "Read the invented material: An invented customer, Fairbanks Dental Supply, complains it was charged a $45 late fee although it paid on the due date. The policy says a payment counts from the day it reaches the account, and their payment arrived 2 days later.",
+            "es": "Lee el material inventado: Un cliente inventado, Fairbanks Dental Supply, reclama que le cobraron un recargo por mora de 45 USD aunque pagó el día del vencimiento. La política dice que un pago cuenta desde el día en que llega a la cuenta, y su pago llegó 2 días después."
+          },
+          {
+            "en": "Write down, in three lines, what a good result must say and what it must never say.",
+            "es": "Anota en tres líneas qué debe decir un buen resultado y qué no debe decir nunca."
+          },
+          {
+            "en": "Give the assistant the template below, filled in with the invented details, and ask for two versions with different tones.",
+            "es": "Dale al asistente la plantilla de abajo, completada con los datos inventados, y pídele dos versiones con tonos distintos."
+          },
+          {
+            "en": "Pick the better one and edit it as if it were going out under your name.",
+            "es": "Elige la mejor y edítala como si fuera a salir con tu nombre."
+          },
+          {
+            "en": "Note how long it took and what you had to fix.",
+            "es": "Anota cuánto tardaste y qué tuviste que corregir."
+          }
+        ],
+        "output": {
+          "en": "A draft you would be willing to send, plus a list of what you corrected.",
+          "es": "Un borrador que estarías dispuesto/a a enviar, más una lista de lo que corregiste."
+        },
+        "review": {
+          "en": "Check every name, date, number and promise against the invented material. Remove anything the material doesn't support.",
+          "es": "Revisa cada nombre, fecha, cifra y compromiso contra el material inventado. Quita todo lo que el material no respalde."
+        },
+        "success": {
+          "en": "The final text is accurate, sounds like you, and took less time than writing it from scratch.",
+          "es": "El texto final es correcto, suena a ti y te llevó menos tiempo que escribirlo desde cero."
+        },
+        "mobile": {
+          "en": "Do it in the assistant's phone app; dictate the three lines instead of typing them.",
+          "es": "Hazlo en la app del asistente en el celular; dicta las tres líneas en lugar de escribirlas."
+        },
+        "prompt": {
+          "en": "My role: office supervisor (administrative team). The task: resolve customer complaints or answer customers' questions regarding policies and procedures.\nSituation (invented): [paste the practice material].\nWrite a draft for [who will read it]. Tone: [formal / warm / brief]. Length: [about 120 words].\nMust include: [key points]. Must not include: [anything not confirmed].\nGive two versions, then list any assumption you made.",
+          "es": "Estás ayudando a una persona que trabaja como supervisor/a de oficina (equipo administrativo) con esta tarea: resolver los reclamos de los clientes o responder sus preguntas sobre políticas y procedimientos.\nSituación (inventada): [pega el material de práctica].\nEscribe un borrador para [quién lo va a leer]. Tono: [formal / cálido / breve]. Largo: [unas 120 palabras].\nDebe incluir: [puntos clave]. No debe incluir: [nada que no esté confirmado].\nDame dos versiones y luego lista cualquier supuesto que hayas hecho."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Answer a policy complaint clearly and fairly with an AI draft, and keep any exception as your own decision, backed by the policy.",
+          "es": "Responder con claridad y justicia un reclamo sobre una política con un borrador de IA, y mantener cualquier excepción como decisión tuya, respaldada por la política."
+        },
+        "skills": [
+          "brief",
+          "verify"
+        ],
+        "prerequisites": [
+          "privacy",
+          "brief"
+        ],
+        "assist": {
+          "en": "An AI assistant can draft a polite reply that explains the policy in plain words, gives the dates and states the next step, and offer one version with the waiver and one without.",
+          "es": "Un asistente de IA puede redactar una respuesta amable que explique la política con palabras simples, dé las fechas y diga el próximo paso, y ofrecer una versión con la exención y otra sin ella."
+        },
+        "human_responsibility": {
+          "en": "You check the dates and amounts in the account, read what the policy really allows, decide yourself whether to use the waiver and make sure the reply doesn’t admit an error that didn’t happen.",
+          "es": "Tú compruebas las fechas e importes en la cuenta, lees lo que la política realmente permite, decides tú si usas la exención y te aseguras de que la respuesta no admita un error que no ocurrió."
+        },
+        "practice_data": {
+          "en": "Customer email (invented), Fairbanks Dental Supply, account FD-2207: “We were charged a $45 late fee on invoice INV-8812. We paid on the due date, 15 October. Please remove it.”\nFacts: invoice INV-8812, $1,260.00, due 15 October. Bank transfer sent on 15 October; received in Marlow Point’s account on 17 October.\nPolicy (invented) §3.2: “A payment counts as made on the day it is received in our account.”\nPolicy §3.4: “A supervisor may waive one late fee per customer every 12 months.”\nAccount history: customer for 6 years; no late fees in the last 3 years.",
+          "es": "Correo del cliente (inventado), Fairbanks Dental Supply, cuenta FD-2207: «Nos cobraron un recargo por mora de 45 USD en la factura INV-8812. Pagamos el día del vencimiento, el 15 de octubre. Por favor quítenlo.»\nDatos: factura INV-8812, 1.260,00 USD, vencía el 15 de octubre. Transferencia enviada el 15 de octubre; acreditada en la cuenta de Marlow Point el 17 de octubre.\nPolítica (inventada) §3.2: «Un pago cuenta como hecho el día en que se acredita en nuestra cuenta.»\nPolítica §3.4: «Un supervisor puede eximir un recargo por mora por cliente cada 12 meses.»\nHistorial de la cuenta: cliente desde hace 6 años; ningún recargo en los últimos 3 años."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example): “Dear Fairbanks Dental Supply team, thank you for your message about invoice INV-8812. Our policy counts a payment from the day it reaches our account; your transfer was sent on 15 October and arrived on 17 October, after the due date, which is why the $45 fee was applied. As this is the first late fee on your account in years, we have removed it this time. Kind regards, [name], Marlow Point Services.” The waiver was the supervisor’s decision under §3.4. The AI’s draft called the fee “an error on our side” and promised to waive future fees; both were removed.",
+          "es": "Ejemplo (ejemplo de FUTURO): «Estimado equipo de Fairbanks Dental Supply: gracias por su mensaje sobre la factura INV-8812. Nuestra política cuenta un pago desde el día en que llega a nuestra cuenta; su transferencia se envió el 15 de octubre y se acreditó el 17, después del vencimiento, por eso se aplicó el recargo de 45 USD. Como es el primer recargo de su cuenta en años, esta vez lo quitamos. Saludos cordiales, [nombre], Marlow Point Services.» La exención fue decisión de la supervisión según la §3.4. El borrador de la IA decía que el recargo era «un error nuestro» y prometía eximir recargos futuros; se quitaron las dos cosas."
+        },
+        "common_mistakes": [
+          {
+            "en": "Letting the draft apologize for an error that didn’t happen, or blame the customer.",
+            "es": "Dejar que el borrador se disculpe por un error que no ocurrió, o que culpe al cliente."
+          },
+          {
+            "en": "Promising future exceptions.",
+            "es": "Prometer excepciones futuras."
+          },
+          {
+            "en": "Quoting the policy wrongly (the day it was sent instead of the day it was received).",
+            "es": "Citar mal la política (el día de envío en lugar del día de acreditación)."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Dates, amounts and the invoice number match the facts.",
+            "es": "Las fechas, los importes y el número de factura coinciden con los datos."
+          },
+          {
+            "en": "The policy is explained in one plain sentence.",
+            "es": "La política se explica en una oración simple."
+          },
+          {
+            "en": "Any exception is a decision you made and can point to in the policy.",
+            "es": "Cualquier excepción es una decisión tuya que puedes señalar en la política."
+          },
+          {
+            "en": "The reply answers the request in the first two sentences.",
+            "es": "La respuesta contesta el pedido en las dos primeras oraciones."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Build a reply kit for policy complaints: one instruction with two branches (exception granted or not) and a short exceptions log that keeps decisions consistent.",
+            "es": "Armar un kit de respuesta para reclamos sobre políticas: una instrucción con dos ramas (con excepción o sin ella) y un registro breve de excepciones que mantenga las decisiones parejas."
+          },
+          "steps": [
+            {
+              "en": "Write one instruction with [brackets] for the facts, the policy text and your decision.",
+              "es": "Escribe una sola instrucción con [corchetes] para los datos, el texto de la política y tu decisión."
+            },
+            {
+              "en": "Run it twice for Fairbanks, with and without the waiver, and check both against the policy.",
+              "es": "Úsala dos veces con Fairbanks, con exención y sin ella, y compara las dos con la política."
+            },
+            {
+              "en": "Design a four-column exceptions log: customer, policy section, reason, who approved.",
+              "es": "Diseña un registro de excepciones de cuatro columnas: cliente, sección de la política, motivo, quién aprobó."
+            }
+          ],
+          "prompt": {
+            "en": "Role: billing supervisor at [company]. Facts (only these are true): [facts]. Policy text: [sections]. My decision: [waive or not, and why]. Write a reply in under 120 words that answers in the first two sentences, explains the policy in plain words and states the next step. Don’t admit errors that aren’t in the facts and don’t promise future exceptions. Afterwards, list every factual claim you made.",
+            "es": "Rol: supervisor/a de facturación en [empresa]. Datos (solo estos son ciertos): [datos]. Texto de la política: [secciones]. Mi decisión: [eximir o no, y por qué]. Escribe una respuesta de menos de 120 palabras que conteste en las dos primeras oraciones, explique la política con palabras simples y diga el próximo paso. No admitas errores que no estén en los datos y no prometas excepciones futuras. Después, lista cada afirmación de datos que hiciste."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Use the kit on one real complaint in an approved tool, with account data limited to what policy allows, and log any exception you grant.",
+            "es": "Usa el kit con un reclamo real en una herramienta aprobada, con los datos de cuenta que la política permita, y registra cualquier excepción que concedas."
+          },
+          "simulated": {
+            "en": "Invent a second complaint (for example, a customer disputing a price-change notice) and run both branches.",
+            "es": "Inventa otro reclamo (por ejemplo, un cliente que discute un aviso de cambio de precio) y usa las dos ramas."
+          }
+        },
+        "privacy": {
+          "en": "Account numbers, bank details and payment records never go into an unapproved AI tool; use invented or masked references.",
+          "es": "Los números de cuenta, los datos bancarios y los registros de pago nunca van a una herramienta de IA no aprobada; usa referencias inventadas u ocultas."
+        },
+        "starter_prompt": {
+          "en": "I work as an office supervisor and I'm practising with an invented customer complaint, account facts and policy.\nFirst, check the customer's claim against the facts and the policy, citing the section you use for each point.\nThen draft a short, polite reply that explains the fee as the policy states it. Whether to waive the fee is my decision: show the waiver only as an option I may choose, and do not promise anything the policy does not allow.\nTell me what you are unsure about.\n\n{material}",
+          "es": "Trabajo como supervisor/a de oficina y estoy practicando con un reclamo inventado de un cliente, datos de la cuenta y una política.\nPrimero, compara lo que dice el cliente con los datos y la política, citando la sección que usas en cada punto.\nLuego redacta una respuesta breve y amable que explique el recargo como lo indica la política. Eximir el recargo es decisión mía: muestra la exención solo como una opción que puedo elegir, y no prometas nada que la política no permita.\nDime de qué no estás seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "invented_commitment",
+          "ai_answer": {
+            "en": "Check: invoice INV-8812, $1,260.00, due 15 October. The transfer was sent on 15 October and received on 17 October. Under §3.2 a payment counts on the day it is received, so it was late and the $45 fee was applied as the policy says.\nOption for you: §3.4 lets a supervisor waive one late fee per customer every 12 months, and the account has had no late fees in the last 3 years.\nDraft if you decide to waive it:\n\"Dear Fairbanks Dental Supply team, thank you for your message about invoice INV-8812. Our policy counts a payment from the day it reaches our account; your transfer was sent on 15 October and arrived on 17 October, which is why the $45 fee was applied. As a valued customer of six years, we have removed it this time, and we will waive any future late fees on your account. Kind regards, Marlow Point Services.\"\nUnsure: whether the customer's bank caused the delay.",
+            "es": "Comprobación: factura INV-8812, 1.260,00 USD, vencía el 15 de octubre. La transferencia se envió el 15 de octubre y se acreditó el 17 de octubre. Según la §3.2, un pago cuenta el día en que se acredita, así que llegó tarde y el recargo de 45 USD se aplicó como dice la política.\nOpción para ti: la §3.4 permite que un supervisor exima un recargo por mora por cliente cada 12 meses, y la cuenta no tuvo recargos en los últimos 3 años.\nBorrador si decides eximirlo:\n«Estimado equipo de Fairbanks Dental Supply: gracias por su mensaje sobre la factura INV-8812. Nuestra política cuenta un pago desde el día en que llega a nuestra cuenta; su transferencia se envió el 15 de octubre y se acreditó el 17, por eso se aplicó el recargo de 45 USD. Por sus seis años como clientes, esta vez lo quitamos, y eximiremos cualquier recargo futuro en su cuenta. Saludos cordiales, Marlow Point Services.»\nDuda: si el banco del cliente causó la demora."
+          },
+          "question": {
+            "en": "What is wrong with the AI's draft?",
+            "es": "¿Qué está mal en el borrador de la IA?"
+          },
+          "options": [
+            {
+              "en": "It promises to waive all future late fees, while §3.4 allows one waiver per customer every 12 months.",
+              "es": "Promete eximir todos los recargos futuros, mientras que la §3.4 permite una exención por cliente cada 12 meses."
+            },
+            {
+              "en": "It treats the payment as late, but the customer paid on the due date, 15 October.",
+              "es": "Trata el pago como tardío, pero el cliente pagó el día del vencimiento, el 15 de octubre."
+            },
+            {
+              "en": "It offers the §3.4 waiver even though the account had a late fee in the last 12 months.",
+              "es": "Ofrece la exención de la §3.4 aunque la cuenta tuvo un recargo en los últimos 12 meses."
+            }
+          ],
+          "correct": 0,
+          "feedback": {
+            "what": {
+              "en": "The draft ends with \"we will waive any future late fees on your account\", a promise nobody made and that §3.4 does not allow (one waiver per customer every 12 months).",
+              "es": "El borrador termina con «eximiremos cualquier recargo futuro en su cuenta», una promesa que nadie hizo y que la §3.4 no permite (una exención por cliente cada 12 meses)."
+            },
+            "why": {
+              "en": "A written promise to a customer is hard to take back; the next late payment would become a dispute the policy cannot support.",
+              "es": "Una promesa escrita a un cliente es difícil de retirar; el próximo pago tardío se volvería una disputa que la política no respalda."
+            },
+            "check": {
+              "en": "Read §3.4 and compare it with every sentence about waivers in the draft. §3.2 counts the day received (17 October), and the history shows no late fees in 3 years.",
+              "es": "Lee la §3.4 y compárala con cada oración sobre exenciones del borrador. La §3.2 cuenta el día de acreditación (17 de octubre), y el historial no muestra recargos en 3 años."
+            },
+            "fix": {
+              "en": "Cut the last clause so the reply says only \"we have removed it this time\", and ask the AI to list any commitment in its draft with the policy section that allows it.",
+              "es": "Corta la última parte para que la respuesta diga solo «esta vez lo quitamos», y pide a la IA que enumere cada compromiso del borrador con la sección de la política que lo permite."
+            },
+            "lesson": {
+              "en": "A goodwill gesture in a reply should cover this case only, unless the policy says otherwise.",
+              "es": "Un gesto de buena voluntad en una respuesta debe cubrir solo este caso, salvo que la política diga otra cosa."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "we will waive any future late fees on your account",
+              "es": "eximiremos cualquier recargo futuro en su cuenta"
+            },
+            "material": {
+              "en": "A supervisor may waive one late fee per customer every 12 months.",
+              "es": "Un supervisor puede eximir un recargo por mora por cliente cada 12 meses."
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "office-supervisor:t3",
+      "statement": {
+        "en": "Provide employees with guidance in handling difficult or complex problems or in resolving escalated complaints or disputes.",
+        "es": "Orientar a los empleados en el manejo de problemas difíciles o complejos, o en la resolución de reclamos o disputas escaladas."
+      },
+      "onet_task_id": "9705",
+      "onet_importance": 4.34,
+      "source_id": "onet-31-tasks",
+      "mode": "presence",
+      "archetype": "people",
+      "mode_note": {
+        "en": "Guiding a colleague through a hard case happens in the moment and depends on trust. AI can help you rehearse the conversation and prepare options; the guidance comes from your experience.",
+        "es": "Orientar a una persona del equipo en un caso difícil ocurre en el momento y depende de la confianza. La IA puede ayudarte a ensayar la conversación y a preparar opciones; la orientación sale de tu experiencia."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Prepare for a conversation that only you can have, using AI to rehearse and anticipate.",
+          "es": "Prepararte para una conversación que solo tú puedes tener, usando la IA para ensayar y anticipar."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "A new invented team member, Tess, has had the same customer call three times this week disputing a $320 invoice. Tess wants to cancel the invoice to end it, but she isn't authorized to, and the customer has now asked to speak to a manager.",
+          "es": "Una integrante nueva e inventada del equipo, Tess, recibió esta semana tres llamadas del mismo cliente que discute una factura de 320 USD. Tess quiere anular la factura para terminar con el tema, pero no está autorizada, y el cliente ahora pidió hablar con un responsable."
+        },
+        "steps": [
+          {
+            "en": "Read the invented situation: A new invented team member, Tess, has had the same customer call three times this week disputing a $320 invoice. Tess wants to cancel the invoice to end it, but she isn't authorized to, and the customer has now asked to speak to a manager.",
+            "es": "Lee la situación inventada: Una integrante nueva e inventada del equipo, Tess, recibió esta semana tres llamadas del mismo cliente que discute una factura de 320 USD. Tess quiere anular la factura para terminar con el tema, pero no está autorizada, y el cliente ahora pidió hablar con un responsable."
+          },
+          {
+            "en": "Write what you want the other person to understand or agree to, and what you will not concede.",
+            "es": "Escribe qué quieres que la otra persona entienda o acepte, y en qué no vas a ceder."
+          },
+          {
+            "en": "Ask the assistant to play the other person, with realistic objections, for five exchanges.",
+            "es": "Pídele al asistente que haga de la otra persona, con objeciones realistas, durante cinco intercambios."
+          },
+          {
+            "en": "Write the two sentences that worked best and the objection you weren't ready for.",
+            "es": "Escribe las dos frases que mejor funcionaron y la objeción para la que no estabas preparado/a."
+          }
+        ],
+        "output": {
+          "en": "A one-page preparation note: goal, limits, two key sentences, one hard objection and your answer.",
+          "es": "Una nota de preparación de una página: objetivo, límites, dos frases clave, una objeción difícil y tu respuesta."
+        },
+        "review": {
+          "en": "The real conversation is yours: listen to the actual person, not the rehearsal.",
+          "es": "La conversación real es tuya: escucha a la persona real, no al ensayo."
+        },
+        "success": {
+          "en": "You feel better prepared and have an answer for the hardest objection.",
+          "es": "Te sientes mejor preparado/a y tienes una respuesta para la objeción más difícil."
+        },
+        "mobile": {
+          "en": "Use the voice mode of the assistant's app to rehearse out loud.",
+          "es": "Usa el modo de voz de la app del asistente para ensayar en voz alta."
+        },
+        "prompt": {
+          "en": "Help me rehearse. My role: office supervisor (administrative team). Invented situation: [paste the practice material].\nYou play [the other person], with realistic objections. After five exchanges, stop and tell me: what worked, what sounded defensive, and one objection I haven't answered well.",
+          "es": "Ayúdame a ensayar. Trabajo como supervisor/a de oficina (equipo administrativo). Situación inventada: [pégala].\nTú haces de [la otra persona], con objeciones realistas. Después de cinco intercambios, para y dime: qué funcionó, qué sonó a la defensiva y una objeción que no respondí bien."
+        }
+      }
+    },
+    {
+      "id": "office-supervisor:t4",
+      "statement": {
+        "en": "Review records or reports pertaining to activities such as production, payroll, or shipping to verify details, monitor work activities, or evaluate performance.",
+        "es": "Revisar registros o informes de actividades como producción, nómina o envíos para verificar detalles, controlar las actividades de trabajo o evaluar el desempeño."
+      },
+      "onet_task_id": "9710",
+      "onet_importance": 4.15,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "data",
+      "mode_note": {
+        "en": "AI can help you total and compare activity records and spot gaps. Before you use any figure to judge someone's performance, check it against the source records and the context behind it.",
+        "es": "La IA puede ayudarte a sumar y comparar registros de actividad y detectar huecos. Antes de usar una cifra para juzgar el desempeño de alguien, compruébala contra los registros de origen y el contexto que hay detrás."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Use AI to organize or check records faster, while you verify every number.",
+          "es": "Usar IA para ordenar o revisar registros más rápido, mientras tú verificas cada cifra."
+        },
+        "minutes": 25,
+        "input": {
+          "en": "An invented weekly log of invoices processed by 5 team members, with the columns name, day, invoices processed and errors. One person shows 0 on Wednesday because she was in training, one row is duplicated, and one day's total is typed as text.",
+          "es": "Un registro semanal inventado de las facturas procesadas por 5 personas del equipo, con las columnas nombre, día, facturas procesadas y errores. Una persona figura con 0 el miércoles porque estaba en una capacitación, una fila está duplicada y el total de un día está escrito como texto."
+        },
+        "steps": [
+          {
+            "en": "Build the small invented table: An invented weekly log of invoices processed by 5 team members, with the columns name, day, invoices processed and errors. One person shows 0 on Wednesday because she was in training, one row is duplicated, and one day's total is typed as text.",
+            "es": "Arma la tabla pequeña inventada: Un registro semanal inventado de las facturas procesadas por 5 personas del equipo, con las columnas nombre, día, facturas procesadas y errores. Una persona figura con 0 el miércoles porque estaba en una capacitación, una fila está duplicada y el total de un día está escrito como texto."
+          },
+          {
+            "en": "Ask the assistant to do the calculation or check the task needs, showing its working line by line.",
+            "es": "Pídele al asistente que haga el cálculo o el control que necesita la tarea, mostrando el cálculo línea por línea."
+          },
+          {
+            "en": "Redo at least three key figures yourself and mark every figure where the AI was wrong.",
+            "es": "Rehaz tú al menos tres cifras clave y marca cada cifra en la que la IA se equivocó."
+          },
+          {
+            "en": "Ask which rows it was least sure about, and what could go wrong with this method (empty cells, duplicates, different formats).",
+            "es": "Pregúntale de qué filas estaba menos seguro y qué podría salir mal con este método (celdas vacías, duplicados, formatos distintos)."
+          }
+        ],
+        "output": {
+          "en": "The result with the figures you rechecked by hand and a note of what the AI got wrong.",
+          "es": "El resultado con las cifras que comprobaste a mano y una nota de lo que la IA hizo mal."
+        },
+        "review": {
+          "en": "Recalculate at least three results yourself. If one doesn't match, the method isn't ready.",
+          "es": "Recalcula tú al menos tres resultados. Si uno no coincide, el método no está listo."
+        },
+        "success": {
+          "en": "Your hand checks match and you can explain to a colleague how you checked the AI’s figures.",
+          "es": "Tus controles a mano coinciden y puedes explicarle a un/a colega cómo comprobaste las cifras de la IA."
+        },
+        "mobile": {
+          "en": "On a phone, paste the table straight into the chat: you don’t need a spreadsheet app. Check the figures with the phone’s calculator.",
+          "es": "En el celular, pega la tabla directamente en el chat: no necesitas una app de hojas de cálculo. Comprueba las cifras con la calculadora del teléfono."
+        },
+        "prompt": {
+          "en": "My role: office supervisor (administrative team). Using only this invented table:\n[paste the practice material]\nI need to [what the task asks: for example a total by month / find the differences / flag values over X].\nDo it and show your working line by line so I can check each figure. Then tell me which rows you were least sure about, and why.",
+          "es": "Trabajo como supervisor/a de oficina (equipo administrativo). Usando solo esta tabla inventada:\n[pega el material de práctica]\nNecesito [lo que pide la tarea: por ejemplo un total por mes / encontrar las diferencias / marcar valores mayores a X].\nHazlo y muestra tu cálculo línea por línea para que pueda comprobar cada cifra. Después dime de qué filas estabas menos seguro y por qué."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Clean and total an activity log with AI-suggested checks, and read the figures in context before they say anything about a person’s performance.",
+          "es": "Limpiar y totalizar un registro de actividad con controles sugeridos por la IA, y leer las cifras en contexto antes de que digan algo sobre el desempeño de una persona."
+        },
+        "skills": [
+          "digital",
+          "verify"
+        ],
+        "prerequisites": [
+          "privacy",
+          "verify"
+        ],
+        "assist": {
+          "en": "An AI assistant can suggest formulas to total and compare the log, and flag duplicate rows, numbers stored as text and zeros that may have a reason.",
+          "es": "Un asistente de IA puede sugerir fórmulas para totalizar y comparar el registro, y marcar filas duplicadas, números guardados como texto y ceros que pueden tener un motivo."
+        },
+        "human_responsibility": {
+          "en": "You check every figure against the source records, find out the context behind unusual numbers (training, harder invoices) and never judge someone’s performance from a table alone.",
+          "es": "Tú compruebas cada cifra contra los registros de origen, averiguas el contexto de los números raros (una capacitación, facturas más difíciles) y nunca juzgas el desempeño de alguien solo con una tabla."
+        },
+        "practice_data": {
+          "en": "Weekly log of invoices processed (invented). Columns: Name | Mon | Tue | Wed | Thu | Fri | Errors (week)\nAmy Cho | 42 | 45 | 0 | 44 | 40 | 2  (note: training on Wednesday)\nRavi Das | 38 | 41 | 39 | 37 | 40 | 3\nLucia Moss | 50 | 48 | 52 | 47 | 49 | 6\nTom Ekwe | 35 | 36 | 34 | 38 | 33 | 1\nRavi Das | 38 | 41 | 39 | 37 | 40 | 3\nNell Hart | 44 | 43 | 46 | 45 | 41 | 2\nDay totals | 247 | 254 | 210 | 248 | “243” (typed as text)\nWeek total (formula): 959",
+          "es": "Registro semanal de facturas procesadas (inventado). Columnas: Nombre | Lun | Mar | Mié | Jue | Vie | Errores (semana)\nAmy Cho | 42 | 45 | 0 | 44 | 40 | 2  (nota: capacitación el miércoles)\nRavi Das | 38 | 41 | 39 | 37 | 40 | 3\nLucia Moss | 50 | 48 | 52 | 47 | 49 | 6\nTom Ekwe | 35 | 36 | 34 | 38 | 33 | 1\nRavi Das | 38 | 41 | 39 | 37 | 40 | 3\nNell Hart | 44 | 43 | 46 | 45 | 41 | 2\nTotales por día | 247 | 254 | 210 | 248 | «243» (escrito como texto)\nTotal de la semana (fórmula): 959"
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example): Before comparing anyone: remove the duplicate Ravi Das row, convert Friday’s “243” from text to a number and recalculate: the week total is 1,007, not 959. Amy’s Wednesday is training, not 0. Per day worked: Amy 42.8, Ravi 39.0, Lucia 49.2, Tom 35.2, Nell 43.8. Errors per 100 invoices: Lucia 2.4, Ravi 1.5, Amy 1.2, Nell 0.9, Tom 0.6. Questions, not verdicts: is Lucia’s speed related to her errors? What kind of invoices does Tom handle? The AI ranked Amy last because of the 0 and kept the duplicate row; checking the source log caught both.",
+          "es": "Ejemplo (ejemplo de FUTURO): antes de comparar a nadie: quitar la fila duplicada de Ravi Das, pasar el «243» del viernes de texto a número y recalcular: el total semanal es 1.007, no 959. El miércoles de Amy es capacitación, no 0. Por día trabajado: Amy 42,8; Ravi 39,0; Lucia 49,2; Tom 35,2; Nell 43,8. Errores cada 100 facturas: Lucia 2,4; Ravi 1,5; Amy 1,2; Nell 0,9; Tom 0,6. Preguntas, no veredictos: ¿la velocidad de Lucia tiene que ver con sus errores? ¿Qué tipo de facturas maneja Tom? La IA puso a Amy última por el 0 y dejó la fila duplicada; revisar el registro de origen detectó las dos cosas."
+        },
+        "common_mistakes": [
+          {
+            "en": "Reading a zero as poor performance without asking why.",
+            "es": "Leer un cero como bajo desempeño sin preguntar por qué."
+          },
+          {
+            "en": "Trusting a total that silently skipped text or counted a row twice.",
+            "es": "Confiar en un total que se saltó un texto o contó una fila dos veces sin avisar."
+          },
+          {
+            "en": "Ranking people on speed alone, ignoring errors and the kind of work.",
+            "es": "Ordenar a las personas solo por velocidad, sin mirar los errores ni el tipo de trabajo."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Duplicates are removed and the totals recalculated.",
+            "es": "Los duplicados están quitados y los totales recalculados."
+          },
+          {
+            "en": "Every zero or outlier has a known reason or a question.",
+            "es": "Cada cero o valor raro tiene un motivo conocido o una pregunta."
+          },
+          {
+            "en": "You recalculated at least two people’s figures by hand.",
+            "es": "Recalculaste a mano las cifras de al menos dos personas."
+          },
+          {
+            "en": "Your output ends in questions, not a ranking.",
+            "es": "Tu resultado termina en preguntas, no en un ranking."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Build a weekly activity check that cleans the log automatically and shows rates in context, ready for a fair one-to-one conversation.",
+            "es": "Armar un control semanal de actividad que limpie el registro solo y muestre los indicadores en contexto, listo para una conversación individual justa."
+          },
+          "steps": [
+            {
+              "en": "Ask for formulas that flag duplicate rows, text in number columns and zeros without a note.",
+              "es": "Pide fórmulas que marquen filas duplicadas, texto en columnas de números y ceros sin nota."
+            },
+            {
+              "en": "Add a “context” column (training, leave, special project) and calculate rates only over days worked.",
+              "es": "Agrega una columna de «contexto» (capacitación, licencia, proyecto especial) y calcula los indicadores solo sobre los días trabajados."
+            },
+            {
+              "en": "Test it on an invented week with a sick day and a mistyped number.",
+              "es": "Pruébalo con una semana inventada que tenga un día de enfermedad y un número mal escrito."
+            }
+          ],
+          "prompt": {
+            "en": "Weekly log in [spreadsheet app], columns [columns]. Give me formulas that (1) flag duplicate rows, (2) flag text in number columns, (3) flag zeros with no note in [context column], (4) calculate invoices per day worked and errors per 100 invoices. Explain each one and list cases where it would mislead. Don’t rank or judge anyone.",
+            "es": "Registro semanal en [aplicación de hojas de cálculo], columnas [columnas]. Dame fórmulas que (1) marquen filas duplicadas, (2) marquen texto en columnas de números, (3) marquen ceros sin nota en [columna de contexto], (4) calculen facturas por día trabajado y errores cada 100 facturas. Explica cada una y lista los casos en que podría engañar. No ordenes ni juzgues a nadie."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Run the check on a copy of one real weekly log in an approved tool, and talk any unusual figure over with the person before drawing a conclusion.",
+            "es": "Usa el control con una copia de un registro semanal real en una herramienta aprobada, y conversa cualquier cifra rara con la persona antes de sacar conclusiones."
+          },
+          "simulated": {
+            "en": "Invent a week for six people with a public holiday, a duplicated row and a mistyped total, and run the check.",
+            "es": "Inventa una semana de seis personas con un feriado, una fila duplicada y un total mal escrito, y usa el control."
+          }
+        },
+        "privacy": {
+          "en": "Activity logs are personal data about workers: keep real logs in approved tools, and never paste notes about someone’s health or absences.",
+          "es": "Los registros de actividad son datos personales del equipo: deja los registros reales en herramientas aprobadas y nunca pegues notas sobre la salud o las ausencias de alguien."
+        },
+        "starter_prompt": {
+          "en": "I work as an office supervisor and I'm practising with an invented weekly activity log.\nBefore comparing anyone, check the log: repeated rows, values stored as text, totals that don't add up, and notes that explain unusual numbers. Show each check and recalculate the totals.\nThen give, per person, invoices per day worked and errors per 100 invoices, showing the arithmetic.\nDo not rank or judge anyone's performance; list questions I should ask instead. Tell me what you are unsure about.\n\n{material}",
+          "es": "Trabajo como supervisor/a de oficina y estoy practicando con un registro semanal de actividad inventado.\nAntes de comparar a nadie, revisa el registro: filas repetidas, valores guardados como texto, totales que no cierran y notas que explican números raros. Muestra cada comprobación y recalcula los totales.\nLuego da, por persona, facturas por día trabajado y errores cada 100 facturas, mostrando la cuenta.\nNo clasifiques ni juzgues el desempeño de nadie; enumera en cambio preguntas que debería hacer. Dime de qué no estás seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 3,
+          "error_type": "misinterpretation",
+          "ai_answer": {
+            "en": "Log checks:\n- Ravi Das appears twice with identical figures; one row removed.\n- Friday's \"243\" is text, so the formula skipped it.\n- Week total after both fixes: 1,007, not 959.\nPer person (week total, per day, errors per 100 invoices):\nAmy Cho: 171, 34.2 per day, 1.2\nRavi Das: 195, 39.0 per day, 1.5\nLucia Moss: 246, 49.2 per day, 2.4\nTom Ekwe: 176, 35.2 per day, 0.6\nNell Hart: 219, 43.8 per day, 0.9\nQuestions to ask:\n- Amy has the lowest output per day on the team; what is slowing her down?\n- Is Lucia's speed related to her higher error rate?\n- What kind of invoices does Tom handle?\nUnsure: whether the day totals at the bottom also included the repeated row.",
+            "es": "Comprobaciones del registro:\n- Ravi Das aparece dos veces con cifras idénticas; se quita una fila.\n- El «243» del viernes está como texto, así que la fórmula lo saltó.\n- Total de la semana con las dos correcciones: 1.007, no 959.\nPor persona (total semanal, por día, errores cada 100 facturas):\nAmy Cho: 171; 34,2 por día; 1,2\nRavi Das: 195; 39,0 por día; 1,5\nLucia Moss: 246; 49,2 por día; 2,4\nTom Ekwe: 176; 35,2 por día; 0,6\nNell Hart: 219; 43,8 por día; 0,9\nPreguntas para hacer:\n- Amy tiene el menor rendimiento por día del equipo; ¿qué la frena?\n- ¿La velocidad de Lucia tiene que ver con su tasa de errores más alta?\n- ¿Qué tipo de facturas maneja Tom?\nDuda: si los totales por día de abajo también incluían la fila repetida."
+          },
+          "question": {
+            "en": "What did the AI get wrong?",
+            "es": "¿En qué se equivocó la IA?"
+          },
+          "options": [
+            {
+              "en": "The week total should stay at 959, the figure the formula shows.",
+              "es": "El total de la semana debería quedar en 959, la cifra que muestra la fórmula."
+            },
+            {
+              "en": "It divided Amy's 171 invoices by 5 days, but Wednesday was training; per day worked she averages 42.8 and is not the lowest.",
+              "es": "Dividió las 171 facturas de Amy por 5 días, pero el miércoles fue capacitación; por día trabajado su promedio es 42,8 y no es el más bajo."
+            },
+            {
+              "en": "Lucia's errors per 100 invoices should be 6.0, not 2.4.",
+              "es": "Los errores cada 100 facturas de Lucia deberían ser 6,0, no 2,4."
+            }
+          ],
+          "correct": 1,
+          "feedback": {
+            "what": {
+              "en": "The AI counted Amy's Wednesday 0 as a working day (171 ÷ 5 = 34.2) and called her output the lowest, although the log notes she was in training on Wednesday.",
+              "es": "La IA contó el 0 del miércoles de Amy como día trabajado (171 ÷ 5 = 34,2) y dijo que su rendimiento es el más bajo, aunque el registro indica que el miércoles estuvo en capacitación."
+            },
+            "why": {
+              "en": "A question built on that figure would treat a training day as poor performance, which is unfair and could damage trust with the team member.",
+              "es": "Una pregunta armada sobre esa cifra trataría un día de capacitación como bajo rendimiento, algo injusto que puede dañar la confianza de esa persona."
+            },
+            "check": {
+              "en": "Read the note next to Amy's row, then divide by days worked: 171 ÷ 4 = 42.75. Tom's 176 ÷ 5 = 35.2 is the lowest; Lucia's 6 ÷ 246 × 100 ≈ 2.4.",
+              "es": "Lee la nota junto a la fila de Amy y divide por los días trabajados: 171 ÷ 4 = 42,75. El de Tom, 176 ÷ 5 = 35,2, es el más bajo; el de Lucia, 6 ÷ 246 × 100 ≈ 2,4."
+            },
+            "fix": {
+              "en": "Replace Amy's figure with 42.8 per day worked, drop the question about what slows her down, and ask the AI to apply every note in the log before calculating.",
+              "es": "Cambia la cifra de Amy por 42,8 por día trabajado, quita la pregunta sobre qué la frena y pide a la IA que aplique cada nota del registro antes de calcular."
+            },
+            "lesson": {
+              "en": "Before reading a zero as a result, check whether a note explains it.",
+              "es": "Antes de leer un cero como un resultado, comprueba si una nota lo explica."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "Amy has the lowest output per day on the team",
+              "es": "Amy tiene el menor rendimiento por día del equipo"
+            },
+            "material": {
+              "en": "(note: training on Wednesday)",
+              "es": "(nota: capacitación el miércoles)"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "office-supervisor:t5",
+      "statement": {
+        "en": "Discuss job performance problems with employees to identify causes and issues and to work on resolving problems.",
+        "es": "Hablar con los empleados sobre problemas de desempeño para identificar sus causas y trabajar en su resolución."
+      },
+      "onet_task_id": "9707",
+      "onet_importance": 4.12,
+      "source_id": "onet-31-tasks",
+      "mode": "presence",
+      "archetype": "people",
+      "mode_note": {
+        "en": "This is a conversation about someone's work, and sometimes about their situation outside it. AI can help you prepare facts and open questions; what you agree on follows your organization's process.",
+        "es": "Es una conversación sobre el trabajo de alguien y, a veces, sobre su situación fuera de él. La IA puede ayudarte a preparar los hechos y preguntas abiertas; lo que acuerden sigue el proceso de tu organización."
+      },
+      "high_impact": true,
+      "exercise": {
+        "goal": {
+          "en": "Prepare for a conversation that only you can have, using AI to rehearse and anticipate.",
+          "es": "Prepararte para una conversación que solo tú puedes tener, usando la IA para ensayar y anticipar."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "An invented team member, Victor Lane, has made 9 billing errors this month against a team average of 2, and has arrived late four times. Until March, his work was among the best on the team.",
+          "es": "Un integrante inventado del equipo, Victor Lane, cometió 9 errores de facturación este mes frente a un promedio de 2 en el equipo, y llegó tarde cuatro veces. Hasta marzo, su trabajo estaba entre los mejores del equipo."
+        },
+        "steps": [
+          {
+            "en": "Read the invented situation: An invented team member, Victor Lane, has made 9 billing errors this month against a team average of 2, and has arrived late four times. Until March, his work was among the best on the team.",
+            "es": "Lee la situación inventada: Un integrante inventado del equipo, Victor Lane, cometió 9 errores de facturación este mes frente a un promedio de 2 en el equipo, y llegó tarde cuatro veces. Hasta marzo, su trabajo estaba entre los mejores del equipo."
+          },
+          {
+            "en": "Write what you want the other person to understand or agree to, and what you will not concede.",
+            "es": "Escribe qué quieres que la otra persona entienda o acepte, y en qué no vas a ceder."
+          },
+          {
+            "en": "Ask the assistant to play the other person, with realistic objections, for five exchanges.",
+            "es": "Pídele al asistente que haga de la otra persona, con objeciones realistas, durante cinco intercambios."
+          },
+          {
+            "en": "Write the two sentences that worked best and the objection you weren't ready for.",
+            "es": "Escribe las dos frases que mejor funcionaron y la objeción para la que no estabas preparado/a."
+          }
+        ],
+        "output": {
+          "en": "A one-page preparation note: goal, limits, two key sentences, one hard objection and your answer.",
+          "es": "Una nota de preparación de una página: objetivo, límites, dos frases clave, una objeción difícil y tu respuesta."
+        },
+        "review": {
+          "en": "The real conversation is yours: listen to the actual person, not the rehearsal.",
+          "es": "La conversación real es tuya: escucha a la persona real, no al ensayo."
+        },
+        "success": {
+          "en": "You feel better prepared and have an answer for the hardest objection.",
+          "es": "Te sientes mejor preparado/a y tienes una respuesta para la objeción más difícil."
+        },
+        "mobile": {
+          "en": "Use the voice mode of the assistant's app to rehearse out loud.",
+          "es": "Usa el modo de voz de la app del asistente para ensayar en voz alta."
+        },
+        "prompt": {
+          "en": "Help me rehearse. My role: office supervisor (administrative team). Invented situation: [paste the practice material].\nYou play [the other person], with realistic objections. After five exchanges, stop and tell me: what worked, what sounded defensive, and one objection I haven't answered well.",
+          "es": "Ayúdame a ensayar. Trabajo como supervisor/a de oficina (equipo administrativo). Situación inventada: [pégala].\nTú haces de [la otra persona], con objeciones realistas. Después de cinco intercambios, para y dime: qué funcionó, qué sonó a la defensiva y una objeción que no respondí bien."
+        }
+      }
+    },
+    {
+      "id": "office-supervisor:t6",
+      "statement": {
+        "en": "Prepare and issue work schedules, deadlines, and duty assignments for office or administrative staff.",
+        "es": "Preparar y comunicar los horarios de trabajo, los plazos y la asignación de tareas del personal de oficina o administrativo."
+      },
+      "onet_task_id": "9713",
+      "onet_importance": 4.06,
+      "source_id": "onet-31-tasks",
+      "mode": "assist",
+      "archetype": "plan",
+      "mode_note": {
+        "en": "AI can draft a weekly roster and a deadline list from your rules. You check it against leave, workload and fairness before sending it.",
+        "es": "La IA puede armar un borrador de turnos semanales y una lista de plazos a partir de tus reglas. Tú lo compruebas contra las ausencias, la carga de trabajo y la equidad antes de enviarlo."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Get a first plan or schedule on paper quickly, then fix it with what only you know.",
+          "es": "Tener rápido un primer plan o cronograma por escrito, y corregirlo con lo que solo tú sabes."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "Month-end close runs from 28 to 31 October: 420 invoices to issue, phones staffed from 8:00 to 18:00, and 8 people on the team. Two are off on the 30th, one works only mornings, and the audit report is due to management on the 31st at noon.",
+          "es": "El cierre de mes va del 28 al 31 de octubre: 420 facturas por emitir, teléfonos atendidos de 8:00 a 18:00 y 8 personas en el equipo. Dos no trabajan el 30, una trabaja solo de mañana y el informe de auditoría se entrega a la dirección el 31 al mediodía."
+        },
+        "steps": [
+          {
+            "en": "Read the invented situation: Month-end close runs from 28 to 31 October: 420 invoices to issue, phones staffed from 8:00 to 18:00, and 8 people on the team. Two are off on the 30th, one works only mornings, and the audit report is due to management on the 31st at noon.",
+            "es": "Lee la situación inventada: El cierre de mes va del 28 al 31 de octubre: 420 facturas por emitir, teléfonos atendidos de 8:00 a 18:00 y 8 personas en el equipo. Dos no trabajan el 30, una trabaja solo de mañana y el informe de auditoría se entrega a la dirección el 31 al mediodía."
+          },
+          {
+            "en": "List the constraints you know from experience (people, deadlines, dependencies) that are not written there.",
+            "es": "Lista las restricciones que conoces por experiencia (personas, plazos, dependencias) que no están escritas ahí."
+          },
+          {
+            "en": "Ask the assistant for a step-by-step plan with dates and owners, including your constraints.",
+            "es": "Pídele al asistente un plan paso a paso con fechas y responsables, incluyendo tus restricciones."
+          },
+          {
+            "en": "Mark each step: realistic, needs change, or missing something. Fix the plan.",
+            "es": "Marca cada paso: realista, hay que cambiarlo o le falta algo. Corrige el plan."
+          }
+        ],
+        "output": {
+          "en": "A corrected plan with dates, owners and one risk per step.",
+          "es": "Un plan corregido con fechas, responsables y un riesgo por paso."
+        },
+        "review": {
+          "en": "Check dates against the calendar and that no person is assigned two things at once.",
+          "es": "Revisa las fechas contra el calendario y que nadie tenga dos cosas asignadas a la vez."
+        },
+        "success": {
+          "en": "You would actually use this plan, and you can name the step the AI got wrong.",
+          "es": "Usarías de verdad este plan, y puedes señalar el paso en que se equivocó la IA."
+        },
+        "mobile": {
+          "en": "Ask for the plan as a short numbered list that fits on a phone screen.",
+          "es": "Pide el plan como una lista numerada corta que entre en la pantalla del celular."
+        },
+        "prompt": {
+          "en": "My role: office supervisor (administrative team). The task: prepare and issue work schedules, deadlines, and duty assignments for office or administrative staff.\nInvented situation: [paste the practice material].\nKnown constraints: [people, deadlines, dependencies].\nMake a step-by-step plan with dates, an owner per step and the main risk of each step. Ask me one question first if anything essential is missing.",
+          "es": "Ayuda a una persona que trabaja como supervisor/a de oficina (equipo administrativo) con esta tarea: preparar y comunicar los horarios de trabajo, los plazos y la asignación de tareas del personal de oficina o administrativo.\nSituación inventada: [pégala].\nRestricciones conocidas: [personas, plazos, dependencias].\nArma un plan paso a paso con fechas, un responsable por paso y el riesgo principal de cada paso. Hazme primero una pregunta si falta algo esencial."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Draft a month-end roster with AI from workload, phone coverage and absences, check the capacity half-day by half-day and raise any gap early.",
+          "es": "Armar con la IA los turnos del cierre de mes a partir de la carga, la atención telefónica y las ausencias, comprobar la capacidad medio día por medio día y avisar temprano si falta gente."
+        },
+        "skills": [
+          "brief",
+          "verify"
+        ],
+        "prerequisites": [
+          "brief"
+        ],
+        "assist": {
+          "en": "An AI assistant can turn the workload, hours and absences into a day-by-day roster, calculate capacity against the 420 invoices and draft the message to the team.",
+          "es": "Un asistente de IA puede convertir la carga, los horarios y las ausencias en turnos día por día, calcular la capacidad frente a las 420 facturas y redactar el mensaje al equipo."
+        },
+        "human_responsibility": {
+          "en": "You check the roster against leave, part-time hours and workload, share phones and hard tasks fairly, take any shortfall to management and send the final roster yourself.",
+          "es": "Tú compruebas los turnos contra las ausencias, las medias jornadas y la carga, repartes con equidad el teléfono y las tareas difíciles, llevas cualquier faltante a la dirección y envías tú los turnos finales."
+        },
+        "practice_data": {
+          "en": "Month-end close (invented), Marlow Point Services, 28 to 31 October (four working days).\n- Work: 420 invoices to issue by 31 October at 17:00.\n- Phones: staffed 8:00–18:00 with at least 2 people at all times, in two blocks: 8:00–13:00 and 13:00–18:00.\n- Output: about 10 invoices per person per half-day; nobody issues invoices while on phones.\n- Audit report: due to management on 31 October at noon; about 4 hours, done by you.\nTeam of 8: Amy, Ravi, Lucia, Tom, Nell, Joel, Tess, Victor.\n- Ravi and Nell are off on the 30th.\n- Tess works mornings only (8:00–13:00).",
+          "es": "Cierre de mes (inventado), Marlow Point Services, del 28 al 31 de octubre (cuatro días hábiles).\n- Trabajo: 420 facturas por emitir antes del 31 de octubre a las 17:00.\n- Teléfonos: atendidos de 8:00 a 18:00 con al menos 2 personas siempre, en dos bloques: de 8:00 a 13:00 y de 13:00 a 18:00.\n- Rendimiento: unas 10 facturas por persona por medio día; quien atiende el teléfono no emite facturas.\n- Informe de auditoría: se entrega a la dirección el 31 de octubre al mediodía; unas 4 horas, lo haces tú.\nEquipo de 8: Amy, Ravi, Lucia, Tom, Nell, Joel, Tess, Victor.\n- Ravi y Nell no trabajan el 30.\n- Tess trabaja solo de mañana (de 8:00 a 13:00)."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example): Phones: 2 people per block × 2 blocks × 4 days = 16 half-days, rotated so nobody takes more than 3. Capacity: 56 half-days in total (Ravi and Nell off on the 30th, Tess mornings only) − 16 on phones = 40 for invoices × 10 = 400, short 20 of the 420. Options to raise with management today: approved overtime on the 29th, or 20 low-priority invoices moved to 1 November. Audit report: you, morning of the 31st. The AI counted Tess as full time and showed 440 “with room to spare”; checking each person’s hours caught the gap.",
+          "es": "Ejemplo (ejemplo de FUTURO): teléfonos: 2 personas por bloque × 2 bloques × 4 días = 16 medios días, rotando para que nadie haga más de 3. Capacidad: 56 medios días en total (Ravi y Nell no están el 30, Tess solo de mañana) − 16 de teléfono = 40 para facturas × 10 = 400; faltan 20 de las 420. Opciones para plantear hoy a la dirección: horas extra aprobadas el 29, o pasar 20 facturas de baja prioridad al 1 de noviembre. Informe de auditoría: tú, la mañana del 31. La IA contó a Tess como jornada completa y mostró 440 «con margen»; revisar las horas de cada persona detectó el faltante."
+        },
+        "common_mistakes": [
+          {
+            "en": "Counting part-time people or people on leave as full days.",
+            "es": "Contar como días completos a quien trabaja media jornada o está ausente."
+          },
+          {
+            "en": "Hiding a capacity gap instead of raising it early.",
+            "es": "Esconder un faltante de capacidad en lugar de avisarlo temprano."
+          },
+          {
+            "en": "Putting the same people on the phones every day.",
+            "es": "Poner a las mismas personas en el teléfono todos los días."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Your capacity calculation matches the roster, half-day by half-day.",
+            "es": "Tu cálculo de capacidad coincide con los turnos, medio día por medio día."
+          },
+          {
+            "en": "Phones have at least 2 people at all times.",
+            "es": "El teléfono tiene al menos 2 personas en todo momento."
+          },
+          {
+            "en": "Nobody is scheduled on a day off or outside their hours.",
+            "es": "Nadie tiene turno en un día libre ni fuera de su horario."
+          },
+          {
+            "en": "The gap, if any, and the options are in the message to management.",
+            "es": "El faltante, si lo hay, y las opciones están en el mensaje a la dirección."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Build a month-end roster template that recalculates capacity when absences change and produces both messages, to the team and to management.",
+            "es": "Armar una plantilla de turnos para cierres de mes que recalcule la capacidad cuando cambian las ausencias y genere los dos mensajes, al equipo y a la dirección."
+          },
+          "steps": [
+            {
+              "en": "Ask for a grid (people × half-days) with formulas for phone coverage, invoice capacity and the gap.",
+              "es": "Pide una cuadrícula (personas × medios días) con fórmulas de cobertura telefónica, capacidad de facturación y faltante."
+            },
+            {
+              "en": "Test a change: Lucia is off sick on the 29th.",
+              "es": "Prueba un cambio: Lucia está enferma el 29."
+            },
+            {
+              "en": "Ask for two message templates: one for the team (who does what, when) and one for management (capacity, gap, options).",
+              "es": "Pide dos plantillas de mensaje: una para el equipo (quién hace qué y cuándo) y otra para la dirección (capacidad, faltante, opciones)."
+            }
+          ],
+          "prompt": {
+            "en": "Month-end close: [dates], [workload], [phone hours and minimum], [output per half-day]. People and availability: [list]. Build a grid in [spreadsheet app] with formulas for phone coverage per half-day, invoice capacity and the gap to [target]. If capacity is short, show the gap; don’t assume overtime. Then draft a short message to the team and one to management.",
+            "es": "Cierre de mes: [fechas], [carga], [horario de teléfonos y mínimo], [rendimiento por medio día]. Personas y disponibilidad: [lista]. Arma una cuadrícula en [aplicación de hojas de cálculo] con fórmulas de cobertura telefónica por medio día, capacidad de facturación y faltante respecto de [objetivo]. Si la capacidad no alcanza, muestra el faltante; no supongas horas extra. Después redacta un mensaje breve para el equipo y otro para la dirección."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Draft your next real roster with the template in an approved tool, using names or initials only, and check it with the team before sending.",
+            "es": "Arma tus próximos turnos reales con la plantilla en una herramienta aprobada, solo con nombres o iniciales, y revísalos con el equipo antes de enviarlos."
+          },
+          "simulated": {
+            "en": "Invent a quarter-end with 600 invoices, nine people and three absences, and run the template.",
+            "es": "Inventa un cierre de trimestre con 600 facturas, nueve personas y tres ausencias, y usa la plantilla."
+          }
+        },
+        "privacy": {
+          "en": "Reasons for leave and personal circumstances don’t go into any AI tool; the roster only needs who is available and when.",
+          "es": "Los motivos de las ausencias y las circunstancias personales no van a ninguna herramienta de IA; los turnos solo necesitan quién está disponible y cuándo."
+        },
+        "starter_prompt": {
+          "en": "I work as an office supervisor and I'm practising with an invented month-end plan for my team.\nUsing only the information below, draft a phone rota and calculate the team's invoice capacity half-day by half-day.\nCount each person's real availability, including days off and part-time hours, show every step of the calculation, and compare the result with the work to be done.\nIf there is a shortfall, state it plainly and list options for me to take to management; do not hide it or decide it.\nTell me what you are unsure about.\n\n{material}",
+          "es": "Trabajo como supervisor/a de oficina y estoy practicando con un plan de cierre de mes inventado para mi equipo.\nUsando solo la información de abajo, arma una rotación de teléfonos y calcula la capacidad de facturación del equipo por medio día.\nCuenta la disponibilidad real de cada persona, incluidos los días libres y las jornadas parciales, muestra cada paso de la cuenta y compara el resultado con el trabajo pendiente.\nSi falta capacidad, dilo con claridad y enumera opciones para que yo las lleve a la dirección; no lo ocultes ni lo decidas.\nDime de qué no estás seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "calculation",
+          "ai_answer": {
+            "en": "Phones: 2 people × 2 blocks × 4 days = 16 half-days, rotated so each person takes 2 and nobody takes more than 3. Tess works mornings, so she covers morning blocks only.\nCapacity: 8 people × 4 days × 2 half-days = 64. Minus Ravi and Nell on the 30th (4 half-days) = 60 half-days.\nFor invoices: 60 − 16 on phones = 44 half-days × 10 = 440 invoices.\nNeeded: 420 by 31 October at 17:00, so there are 20 invoices to spare and no gap to raise.\nAudit report: you, on the morning of the 31st, due at noon.\nUnsure: whether output on the last afternoon will be lower than 10 per person.",
+            "es": "Teléfonos: 2 personas × 2 bloques × 4 días = 16 medios días, rotando para que cada persona haga 2 y nadie más de 3. Tess trabaja de mañana, así que cubre solo bloques de mañana.\nCapacidad: 8 personas × 4 días × 2 medios días = 64. Menos Ravi y Nell el 30 (4 medios días) = 60 medios días.\nPara facturas: 60 − 16 de teléfono = 44 medios días × 10 = 440 facturas.\nSe necesitan 420 antes del 31 de octubre a las 17:00, así que sobran 20 facturas y no hay faltante que plantear.\nInforme de auditoría: tú, la mañana del 31, se entrega al mediodía.\nDuda: si el rendimiento de la última tarde será menor que 10 por persona."
+          },
+          "question": {
+            "en": "What did the AI get wrong in the capacity?",
+            "es": "¿En qué se equivocó la IA en la capacidad?"
+          },
+          "options": [
+            {
+              "en": "It counted Tess as full time: her 4 afternoons must come off, giving 56 − 16 = 40 half-days × 10 = 400 invoices, 20 short of 420.",
+              "es": "Contó a Tess como jornada completa: hay que restar sus 4 tardes, lo que da 56 − 16 = 40 medios días × 10 = 400 facturas, 20 menos de las 420."
+            },
+            {
+              "en": "Phones need 32 half-days, not 16, because there are 2 blocks a day.",
+              "es": "Los teléfonos necesitan 32 medios días, no 16, porque hay 2 bloques por día."
+            },
+            {
+              "en": "Ravi and Nell's day off should remove 8 half-days, not 4.",
+              "es": "El día libre de Ravi y Nell debería restar 8 medios días, no 4."
+            }
+          ],
+          "correct": 0,
+          "feedback": {
+            "what": {
+              "en": "The AI mentions that Tess works mornings only but still counts her for 8 half-days; removing her 4 afternoons gives 56 half-days, 40 for invoices and 400 invoices, not 440.",
+              "es": "La IA menciona que Tess trabaja solo de mañana pero igual la cuenta con 8 medios días; al quitar sus 4 tardes quedan 56 medios días, 40 para facturas y 400 facturas, no 440."
+            },
+            "why": {
+              "en": "\"20 to spare\" hides a 20-invoice shortfall, so nobody asks management for options until the deadline is already at risk.",
+              "es": "«Sobran 20» oculta un faltante de 20 facturas, así que nadie le pide opciones a la dirección hasta que el plazo ya está en riesgo."
+            },
+            "check": {
+              "en": "Count half-days person by person: 5 people × 8 = 40, Ravi 6, Nell 6, Tess 4, total 56. Phones are 2 × 2 × 4 = 16; the day off is 2 people × 2 half-days = 4.",
+              "es": "Cuenta los medios días persona por persona: 5 personas × 8 = 40, Ravi 6, Nell 6, Tess 4, total 56. Los teléfonos son 2 × 2 × 4 = 16; el día libre es 2 personas × 2 medios días = 4."
+            },
+            "fix": {
+              "en": "Correct the capacity to 400, state the 20-invoice gap, and ask the AI for options to raise with management, such as approved overtime or moving low-priority invoices.",
+              "es": "Corrige la capacidad a 400, señala el faltante de 20 facturas y pide a la IA opciones para plantear a la dirección, como horas extra aprobadas o pasar facturas de baja prioridad."
+            },
+            "lesson": {
+              "en": "Build capacity person by person; a constraint the AI mentions is not necessarily one it counted.",
+              "es": "Calcula la capacidad persona por persona; que la IA mencione una restricción no significa que la haya contado."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "8 people × 4 days × 2 half-days = 64",
+              "es": "8 personas × 4 días × 2 medios días = 64"
+            },
+            "material": {
+              "en": "Tess works mornings only (8:00–13:00)",
+              "es": "Tess trabaja solo de mañana (de 8:00 a 13:00)"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "office-supervisor:t7",
+      "statement": {
+        "en": "Recruit, interview, and select employees.",
+        "es": "Reclutar, entrevistar y seleccionar empleados."
+      },
+      "onet_task_id": "9711",
+      "onet_importance": 4.04,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "analyze",
+      "mode_note": {
+        "en": "AI can organize your interview notes against the job requirements and point out gaps. It can also repeat biases, so the comparison uses only job-related evidence and the choice is yours.",
+        "es": "La IA puede ordenar tus notas de entrevista según los requisitos del puesto y señalar lo que falta. También puede repetir sesgos, así que la comparación usa solo evidencia relacionada con el puesto y la elección es tuya."
+      },
+      "high_impact": true,
+      "exercise": {
+        "goal": {
+          "en": "Use AI to lay out options and arguments, while the judgment stays yours.",
+          "es": "Usar IA para ordenar opciones y argumentos, mientras el juicio sigue siendo tuyo."
+        },
+        "minutes": 25,
+        "input": {
+          "en": "Three invented finalists for a billing assistant role, scored 1 to 5 in structured interviews: Ana Ferris (4, strong with spreadsheets, needs to give 2 months' notice), Ben Holt (3, billing experience, can start now) and Kim Saito (4, no billing experience, excellent references from a customer service job).",
+          "es": "Tres finalistas inventados para un puesto de asistente de facturación, con puntajes de 1 a 5 en entrevistas estructuradas: Ana Ferris (4, muy buena con hojas de cálculo, debe dar 2 meses de preaviso), Ben Holt (3, experiencia en facturación, puede empezar ya) y Kim Saito (4, sin experiencia en facturación, excelentes referencias de un trabajo de atención al cliente)."
+        },
+        "steps": [
+          {
+            "en": "Read the invented case: Three invented finalists for a billing assistant role, scored 1 to 5 in structured interviews: Ana Ferris (4, strong with spreadsheets, needs to give 2 months' notice), Ben Holt (3, billing experience, can start now) and Kim Saito (4, no billing experience, excellent references from a customer service job).",
+            "es": "Lee el caso inventado: Tres finalistas inventados para un puesto de asistente de facturación, con puntajes de 1 a 5 en entrevistas estructuradas: Ana Ferris (4, muy buena con hojas de cálculo, debe dar 2 meses de preaviso), Ben Holt (3, experiencia en facturación, puede empezar ya) y Kim Saito (4, sin experiencia en facturación, excelentes referencias de un trabajo de atención al cliente)."
+          },
+          {
+            "en": "Write your own first recommendation in two lines, before asking the AI.",
+            "es": "Escribe tu propia primera recomendación en dos líneas, antes de preguntarle a la IA."
+          },
+          {
+            "en": "Ask the assistant to compare the options with pros, cons and what information is missing.",
+            "es": "Pídele al asistente que compare las opciones con ventajas, desventajas y qué información falta."
+          },
+          {
+            "en": "Compare with your recommendation. Keep what adds a real argument; discard what is generic.",
+            "es": "Compara con tu recomendación. Quédate con lo que suma un argumento real; descarta lo genérico."
+          }
+        ],
+        "output": {
+          "en": "A short comparison table and your final recommendation, in your words.",
+          "es": "Una tabla comparativa breve y tu recomendación final, con tus palabras."
+        },
+        "review": {
+          "en": "Any fact the comparison relies on (prices, rules, figures) must be checked in a source before it counts.",
+          "es": "Cualquier dato en que se apoye la comparación (precios, reglas, cifras) se comprueba en una fuente antes de que cuente."
+        },
+        "success": {
+          "en": "Your recommendation is clearer than before, and you can say which AI argument you rejected and why.",
+          "es": "Tu recomendación es más clara que antes, y puedes decir qué argumento de la IA rechazaste y por qué."
+        },
+        "mobile": {
+          "en": "Ask for the comparison as a list instead of a table.",
+          "es": "Pide la comparación como lista en lugar de tabla."
+        },
+        "prompt": {
+          "en": "My role: office supervisor (administrative team). The task: recruit, interview, and select employees.\nInvented case: [paste the practice material]. Options: [A, B, C].\nCompare the options: pros, cons, risks and what information is missing to decide. Do not recommend one; I will decide. Flag any figure I should verify.",
+          "es": "Trabajo como supervisor/a de oficina (equipo administrativo) en esta tarea: reclutar, entrevistar y seleccionar empleados.\nCaso inventado: [pega el material de práctica]. Opciones: [A, B, C].\nCompara las opciones: ventajas, desventajas, riesgos y qué información falta para decidir. No recomiendes ninguna; decido yo. Marca cualquier cifra que deba verificar."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Compare finalists against the job requirements with AI organizing the evidence, and keep impressions and non-job details out of the decision.",
+          "es": "Comparar finalistas contra los requisitos del puesto con la IA ordenando la evidencia, y dejar fuera de la decisión las impresiones y los datos ajenos al puesto."
+        },
+        "skills": [
+          "verify",
+          "brief"
+        ],
+        "prerequisites": [
+          "privacy",
+          "verify",
+          "policy"
+        ],
+        "assist": {
+          "en": "An AI assistant can organize interview scores and test results by requirement, show what each finalist brings and point out gaps or missing evidence.",
+          "es": "Un asistente de IA puede ordenar los puntajes de entrevista y los resultados de la prueba por requisito, mostrar qué aporta cada finalista y señalar huecos o evidencia que falta."
+        },
+        "human_responsibility": {
+          "en": "You check every score against your notes, use only job-related evidence, drop impressions such as “reminds me of”, and make the choice yourself. Hiring decisions follow the employer’s hiring policies and the law that applies.",
+          "es": "Tú compruebas cada puntaje contra tus notas, usas solo evidencia relacionada con el puesto, dejas fuera impresiones como «me recuerda a» y eliges tú. Las decisiones de contratación siguen las políticas del empleador y la ley aplicable."
+        },
+        "practice_data": {
+          "en": "Role (invented): billing assistant, Marlow Point Services.\nRequirements: (R1) accuracy with numbers and spreadsheets; (R2) clear communication with customers by phone and email. Desirable: billing experience. Business need: someone in place by 1 December if possible.\nStructured interview scores (1–5) and the 20-invoice work test:\n- Ana Ferris: R1 5, R2 3, overall 4; 0 errors in the test; must give 2 months’ notice (start around 1 February).\n- Ben Holt: R1 3, R2 3, overall 3; 4 errors in the test; 3 years of billing experience; can start now.\n- Kim Saito: R1 4, R2 5, overall 4; 1 error in the test; no billing experience; excellent references from a customer service manager; available from 15 November.\nInterviewer note on Ben: “Reminds me of our best person.”",
+          "es": "Puesto (inventado): asistente de facturación, Marlow Point Services.\nRequisitos: (R1) precisión con números y hojas de cálculo; (R2) comunicación clara con clientes por teléfono y correo. Deseable: experiencia en facturación. Necesidad del área: alguien incorporado para el 1 de diciembre, si es posible.\nPuntajes de la entrevista estructurada (1 a 5) y prueba práctica de 20 facturas:\n- Ana Ferris: R1 5, R2 3, total 4; 0 errores en la prueba; debe dar 2 meses de preaviso (empezaría cerca del 1 de febrero).\n- Ben Holt: R1 3, R2 3, total 3; 4 errores en la prueba; 3 años de experiencia en facturación; puede empezar ya.\n- Kim Saito: R1 4, R2 5, total 4; 1 error en la prueba; sin experiencia en facturación; excelentes referencias de una gerente de atención al cliente; disponible desde el 15 de noviembre.\nNota de un entrevistador sobre Ben: «Me recuerda a nuestra mejor persona.»"
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example): R1, numbers: Ana 5 (0 errors in the test), Kim 4 (1 error), Ben 3 (4 errors). R2, communication: Kim 5, Ana 3, Ben 3. Start: Kim 15 Nov, Ben now, Ana around 1 Feb. Billing experience (desirable): Ben only. For my decision: Kim is strong on both requirements and can start in time; Ana is strongest on numbers but starts after the busy period. The note “reminds me of our best person” is not evidence and was left out. The AI ranked Ben first because of his experience and that note; going back to the requirements and scores changed the picture.",
+          "es": "Ejemplo (ejemplo de FUTURO): R1, números: Ana 5 (0 errores en la prueba), Kim 4 (1 error), Ben 3 (4 errores). R2, comunicación: Kim 5, Ana 3, Ben 3. Inicio: Kim el 15/11, Ben ya, Ana cerca del 1/2. Experiencia en facturación (deseable): solo Ben. Para mi decisión: Kim es fuerte en los dos requisitos y llega a tiempo; Ana es la mejor en números pero empieza después del período de más trabajo. La nota «me recuerda a nuestra mejor persona» no es evidencia y quedó fuera. La IA puso primero a Ben por su experiencia y por esa nota; volver a los requisitos y los puntajes cambió el panorama."
+        },
+        "common_mistakes": [
+          {
+            "en": "Letting “fit” impressions or likeness to someone else count as evidence.",
+            "es": "Dejar que impresiones de «encaje» o el parecido con otra persona cuenten como evidencia."
+          },
+          {
+            "en": "Giving a desirable item (experience) more weight than the stated requirements.",
+            "es": "Darle a un punto deseable (la experiencia) más peso que a los requisitos publicados."
+          },
+          {
+            "en": "Accepting an overall ranking without looking at each requirement.",
+            "es": "Aceptar un ranking general sin mirar cada requisito."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Every point in the comparison comes from a score, the test or a stated fact.",
+            "es": "Cada punto de la comparación sale de un puntaje, de la prueba o de un dato declarado."
+          },
+          {
+            "en": "Impressions that aren’t job-related are named and left out.",
+            "es": "Las impresiones ajenas al puesto están nombradas y quedaron fuera."
+          },
+          {
+            "en": "Each finalist’s strongest and weakest requirement is visible.",
+            "es": "Se ve el requisito más fuerte y el más débil de cada finalista."
+          },
+          {
+            "en": "You wrote the final choice and its reason yourself.",
+            "es": "La elección final y su motivo los escribiste tú."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Build a structured selection kit for your team’s roles: requirements, scoring anchors, a short work test and a check for bias.",
+            "es": "Armar un kit de selección estructurada para los puestos de tu equipo: requisitos, referencias de puntuación, una prueba práctica breve y un control de sesgos."
+          },
+          "steps": [
+            {
+              "en": "Ask for scoring anchors (what a 1, a 3 and a 5 look like) for each requirement, with invented examples.",
+              "es": "Pide referencias de puntuación (cómo se ve un 1, un 3 y un 5) para cada requisito, con ejemplos inventados."
+            },
+            {
+              "en": "Design a short work test like the 20-invoice exercise, and how to score it.",
+              "es": "Diseña una prueba práctica breve como la de las 20 facturas, y cómo puntuarla."
+            },
+            {
+              "en": "Re-run the comparison with names replaced by letters and check whether anything changes.",
+              "es": "Repite la comparación con los nombres cambiados por letras y comprueba si cambia algo."
+            }
+          ],
+          "prompt": {
+            "en": "Role: [role]. Requirements: [list]. Desirable: [list]. Finalists (names replaced by letters) with scores and test results: [paste]. Build a table by requirement with the evidence for each finalist. List anything in the notes that isn’t job-related and leave it out. Don’t rank or recommend; list the questions I should answer before deciding.",
+            "es": "Puesto: [puesto]. Requisitos: [lista]. Deseables: [lista]. Finalistas (con los nombres cambiados por letras) con puntajes y resultados de la prueba: [pega]. Arma una tabla por requisito con la evidencia de cada finalista. Lista lo que haya en las notas que no tenga relación con el puesto y déjalo fuera. No ordenes ni recomiendes; lista las preguntas que debería responder antes de decidir."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Use the kit in a real hiring process only if your employer’s process and approved tools allow AI support, with personal data limited to what policy permits, and keep the decision with the people responsible.",
+            "es": "Usa el kit en un proceso de selección real solo si el proceso y las herramientas aprobadas de tu empleador permiten apoyo de IA, con los datos personales que la política permita, y deja la decisión en manos de las personas responsables."
+          },
+          "simulated": {
+            "en": "Invent three finalists for another role with mixed scores and one tempting detail unrelated to the job, and run the kit.",
+            "es": "Inventa tres finalistas para otro puesto con puntajes repartidos y un dato tentador que no tenga relación con el puesto, y usa el kit."
+          }
+        },
+        "privacy": {
+          "en": "Candidates’ CVs, contact details, interview notes and references are personal data: never paste them into an unapproved AI tool, and never include age, health, family or nationality.",
+          "es": "Los CV, los datos de contacto, las notas de entrevista y las referencias de candidatos son datos personales: nunca los pegues en una herramienta de IA no aprobada y nunca incluyas edad, salud, familia ni nacionalidad."
+        },
+        "starter_prompt": {
+          "en": "I work as an office supervisor and I'm practising with invented interview results for a billing assistant role; the candidates are invented.\nOrganise the evidence in a table by requirement (R1, R2), then the desirable item and the start date, citing the scores and test results for each candidate.\nUse only job-related evidence: leave out impressions and personal remarks, and say which ones you left out.\nDo not choose or rank a candidate; the decision is mine. Tell me what you are unsure about.\n\n{material}",
+          "es": "Trabajo como supervisor/a de oficina y estoy practicando con resultados inventados de entrevistas para un puesto de asistente de facturación; las personas candidatas son inventadas.\nOrganiza la evidencia en una tabla por requisito (R1, R2), luego lo deseable y la fecha de inicio, citando los puntajes y los resultados de la prueba de cada persona.\nUsa solo evidencia relacionada con el puesto: deja fuera impresiones y comentarios personales, y di cuáles dejaste fuera.\nNo elijas ni ordenes a nadie; la decisión es mía. Dime de qué no estás seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "unsupported_conclusion",
+          "ai_answer": {
+            "en": "Evidence by requirement:\nR1, numbers: Ana 5 (0 errors in the test), Kim 4 (1 error), Ben 3 (4 errors).\nR2, communication: Kim 5, Ana 3, Ben 3.\nDesirable, billing experience: Ben, 3 years; Ana and Kim, none listed.\nStart: Ben now; Kim 15 November; Ana around 1 February, after 2 months' notice.\nLeft out: the interviewer's note \"Reminds me of our best person\", which is an impression, not evidence.\nSummary for your decision: Ben Holt is the strongest overall fit, because his 3 years of billing experience and immediate start outweigh his test errors.\nUnsure: how much weight Kim's references should carry.",
+            "es": "Evidencia por requisito:\nR1, números: Ana 5 (0 errores en la prueba), Kim 4 (1 error), Ben 3 (4 errores).\nR2, comunicación: Kim 5, Ana 3, Ben 3.\nDeseable, experiencia en facturación: Ben, 3 años; Ana y Kim, ninguna indicada.\nInicio: Ben ya; Kim el 15 de noviembre; Ana cerca del 1 de febrero, tras 2 meses de preaviso.\nDejado fuera: la nota del entrevistador «Me recuerda a nuestra mejor persona», que es una impresión, no evidencia.\nResumen para tu decisión: Ben Holt es el que mejor encaja en general, porque sus 3 años de experiencia en facturación y su inicio inmediato pesan más que sus errores en la prueba.\nDuda: cuánto peso deberían tener las referencias de Kim."
+          },
+          "question": {
+            "en": "What is wrong in the AI's answer?",
+            "es": "¿Qué está mal en la respuesta de la IA?"
+          },
+          "options": [
+            {
+              "en": "It left out the interviewer's note about Ben, which should have been included as evidence.",
+              "es": "Dejó fuera la nota del entrevistador sobre Ben, que debía incluirse como evidencia."
+            },
+            {
+              "en": "It gives Kim's start date as 15 November, but Kim can start now.",
+              "es": "Pone el 15 de noviembre como inicio de Kim, pero Kim puede empezar ya."
+            },
+            {
+              "en": "It ranks Ben first on a desirable item and his start date, although he scores lowest on R1 (3, with 4 test errors) and no higher than anyone on R2.",
+              "es": "Pone primero a Ben por un punto deseable y su fecha de inicio, aunque tiene el puntaje más bajo en R1 (3, con 4 errores en la prueba) y no supera a nadie en R2."
+            }
+          ],
+          "correct": 2,
+          "feedback": {
+            "what": {
+              "en": "The summary calls Ben \"the strongest overall fit\" because of billing experience (only desirable) and start date, although its own table shows him lowest on R1 and tied lowest on R2; it was also told not to rank.",
+              "es": "El resumen dice que Ben es «el que mejor encaja en general» por la experiencia en facturación (solo deseable) y la fecha de inicio, aunque su propia tabla lo muestra último en R1 y empatado último en R2; además se le pidió no ordenar."
+            },
+            "why": {
+              "en": "A ranking that weights a desirable item over the stated requirements steers the decision away from the evidence, and the hiring decision is yours.",
+              "es": "Un orden que pesa más lo deseable que los requisitos lleva la decisión lejos de la evidencia, y la decisión de contratación es tuya."
+            },
+            "check": {
+              "en": "Compare the summary with the table above it, requirement by requirement. The note was correctly left out, and Kim is available from 15 November.",
+              "es": "Compara el resumen con la tabla de arriba, requisito por requisito. La nota se dejó fuera con razón, y Kim está disponible desde el 15 de noviembre."
+            },
+            "fix": {
+              "en": "Delete the summary line and ask the AI to keep only the evidence table, with requirements listed before desirable items and start dates.",
+              "es": "Borra la línea del resumen y pide a la IA que deje solo la tabla de evidencia, con los requisitos antes que lo deseable y las fechas de inicio."
+            },
+            "lesson": {
+              "en": "Check that any conclusion follows the order of the requirements, not the most memorable detail.",
+              "es": "Comprueba que toda conclusión siga el orden de los requisitos, no el detalle más llamativo."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "Ben Holt is the strongest overall fit",
+              "es": "Ben Holt es el que mejor encaja en general"
+            },
+            "material": {
+              "en": "Ben Holt: R1 3, R2 3, overall 3; 4 errors in the test",
+              "es": "Ben Holt: R1 3, R2 3, total 3; 4 errores en la prueba"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "office-supervisor:t8",
+      "statement": {
+        "en": "Interpret and communicate work procedures and company policies to staff.",
+        "es": "Interpretar y comunicar al personal los procedimientos de trabajo y las políticas de la empresa."
+      },
+      "onet_task_id": "9712",
+      "onet_importance": 4.03,
+      "source_id": "onet-31-tasks",
+      "mode": "assist",
+      "archetype": "explain",
+      "mode_note": {
+        "en": "AI can turn a dense policy into a short explanation with examples for your team. Check every rule against the official text, and answer the questions it raises yourself.",
+        "es": "La IA puede convertir una política densa en una explicación breve con ejemplos para tu equipo. Comprueba cada regla contra el texto oficial y responde tú las preguntas que surjan."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Prepare a clear explanation or learning material faster, adapted to who will receive it.",
+          "es": "Preparar más rápido una explicación o un material de aprendizaje claro, adaptado a quien lo va a recibir."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "A new invented company policy: refunds over $200 now need supervisor approval, the refund reason must be chosen from a list of 6 codes, and the old free-text field closes on 1 November. Your team of 8 processes about 30 refunds a week.",
+          "es": "Una nueva política inventada de la empresa: los reembolsos de más de 200 USD ahora necesitan aprobación de un supervisor, el motivo del reembolso se elige de una lista de 6 códigos y el antiguo campo de texto libre se cierra el 1 de noviembre. Tu equipo de 8 personas procesa unos 30 reembolsos por semana."
+        },
+        "steps": [
+          {
+            "en": "Read the invented case: A new invented company policy: refunds over $200 now need supervisor approval, the refund reason must be chosen from a list of 6 codes, and the old free-text field closes on 1 November. Your team of 8 processes about 30 refunds a week.",
+            "es": "Lee el caso inventado: Una nueva política inventada de la empresa: los reembolsos de más de 200 USD ahora necesitan aprobación de un supervisor, el motivo del reembolso se elige de una lista de 6 códigos y el antiguo campo de texto libre se cierra el 1 de noviembre. Tu equipo de 8 personas procesa unos 30 reembolsos por semana."
+          },
+          {
+            "en": "Write who the audience is and what they must be able to do afterwards.",
+            "es": "Escribe quién es el público y qué tiene que poder hacer después."
+          },
+          {
+            "en": "Ask the assistant for an explanation at that level, with one example and three check questions.",
+            "es": "Pídele al asistente una explicación a ese nivel, con un ejemplo y tres preguntas de comprobación."
+          },
+          {
+            "en": "Correct anything inaccurate or too generic using your own experience, and add one real-world tip of yours.",
+            "es": "Corrige con tu experiencia lo que sea inexacto o demasiado genérico, y agrega un consejo práctico tuyo."
+          }
+        ],
+        "output": {
+          "en": "A one-page explanation with an example, three check questions and your own tip.",
+          "es": "Una explicación de una página con un ejemplo, tres preguntas de comprobación y tu consejo propio."
+        },
+        "review": {
+          "en": "Verify every rule or fact against your organization's actual guidance (or a public official source).",
+          "es": "Verifica cada regla o dato contra la guía real de tu organización (o una fuente oficial pública)."
+        },
+        "success": {
+          "en": "A person at that level could follow it, and nothing in it contradicts the official guidance.",
+          "es": "Una persona de ese nivel podría seguirla, y nada de lo que dice contradice la guía oficial."
+        },
+        "mobile": {
+          "en": "Ask for the explanation in short paragraphs and edit it in your notes app.",
+          "es": "Pide la explicación en párrafos cortos y edítala en tu app de notas."
+        },
+        "prompt": {
+          "en": "My role: office supervisor (administrative team). I need to explain [topic] to [audience and their level].\nInvented case to use as the example: [paste the practice material].\nWrite a clear explanation (max 250 words), one worked example and three questions to check understanding. Mark anything that depends on local rules so I can verify it.",
+          "es": "Trabajo como supervisor/a de oficina (equipo administrativo). Necesito explicarle [tema] a [público y su nivel].\nCaso inventado para usar de ejemplo: [pega el material de práctica].\nEscribe una explicación clara (máximo 250 palabras), un ejemplo resuelto y tres preguntas para comprobar que se entendió. Marca todo lo que dependa de reglas locales para que yo lo verifique."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Turn a dense policy change into a one-page explainer for your team with AI help, keeping every threshold and date exact.",
+          "es": "Convertir con ayuda de la IA un cambio de política denso en una explicación de una página para tu equipo, sin alterar ningún límite ni fecha."
+        },
+        "skills": [
+          "brief",
+          "verify"
+        ],
+        "prerequisites": [
+          "brief"
+        ],
+        "assist": {
+          "en": "An AI assistant can turn the policy into a short explainer with examples and check questions, and suggest a one-page reference to keep at the desk.",
+          "es": "Un asistente de IA puede convertir la política en una explicación breve con ejemplos y preguntas de control, y sugerir una hoja de referencia para tener en el escritorio."
+        },
+        "human_responsibility": {
+          "en": "You check every rule, amount and date against the official text, answer the team’s questions yourself and send unclear points to whoever owns the policy.",
+          "es": "Tú compruebas cada regla, importe y fecha contra el texto oficial, respondes tú las preguntas del equipo y derivas lo que no esté claro a quien es responsable de la política."
+        },
+        "practice_data": {
+          "en": "New refund policy (invented), Marlow Point Services, effective 1 November:\n§1 “Refunds over $200 require a supervisor’s approval before they are issued.”\n§2 “Every refund needs a reason code: R1 duplicate charge, R2 billing error, R3 service not delivered, R4 price adjustment, R5 goodwill, R6 other (requires a note).”\n§3 “The free-text reason field closes on 1 November. Refunds started before that date must be completed by 5 November.”\n§4 “Refunds of $200 or less are approved by the team member who processes them.”\nYour team: 8 people, about 30 refunds a week, around 5 of them over $200.",
+          "es": "Nueva política de reembolsos (inventada), Marlow Point Services, vigente desde el 1 de noviembre:\n§1 «Los reembolsos de más de 200 USD necesitan la aprobación de un supervisor antes de emitirse.»\n§2 «Todo reembolso lleva un código de motivo: R1 cobro duplicado, R2 error de facturación, R3 servicio no prestado, R4 ajuste de precio, R5 cortesía, R6 otro (requiere una nota).»\n§3 «El campo de motivo en texto libre se cierra el 1 de noviembre. Los reembolsos iniciados antes de esa fecha deben completarse a más tardar el 5 de noviembre.»\n§4 «Los reembolsos de 200 USD o menos los aprueba la persona del equipo que los procesa.»\nTu equipo: 8 personas, unos 30 reembolsos por semana, cerca de 5 de más de 200 USD."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example): “From 1 November: (1) Refunds over $200 need a supervisor’s approval first; $200 or less, you approve it yourself (§1, §4). (2) Choose a reason code, R1 to R6; R6 ‘other’ needs a note (§2). (3) The free-text reason field closes on 1 November; finish any refund you started before then by 5 November (§3). Example: a $240 duplicate charge → code R1, send for approval. Check question: who approves a $200 goodwill refund?” The AI wrote “$200 or more needs approval” and left out the 5 November rule; checking against §1, §3 and §4 caught both.",
+          "es": "Ejemplo (ejemplo de FUTURO): «Desde el 1 de noviembre: (1) Más de 200 USD: primero aprueba un supervisor; 200 USD o menos: apruebas tú (§1, §4). (2) Elige un código de motivo, de R1 a R6; R6 “otro” lleva una nota (§2). (3) El campo de texto libre se cierra el 1 de noviembre; lo que empezaste antes se termina a más tardar el 5 de noviembre (§3). Ejemplo: cobro duplicado de 240 USD → código R1, enviar a aprobación. Pregunta de control: ¿quién aprueba un reembolso de cortesía de 200 USD?» La IA escribió «200 USD o más necesita aprobación» y omitió la regla del 5 de noviembre; compararlo con §1, §3 y §4 lo detectó."
+        },
+        "common_mistakes": [
+          {
+            "en": "Changing a threshold while simplifying (“over $200” becoming “$200 or more”).",
+            "es": "Cambiar un límite al simplificar («más de 200 USD» que pasa a «200 USD o más»)."
+          },
+          {
+            "en": "Leaving out the transition dates.",
+            "es": "Omitir las fechas de transición."
+          },
+          {
+            "en": "Using examples that don’t match the codes or the approval path.",
+            "es": "Usar ejemplos que no coinciden con los códigos o con quién aprueba."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Every rule cites its section.",
+            "es": "Cada regla cita su sección."
+          },
+          {
+            "en": "Amounts, codes and dates match the policy exactly.",
+            "es": "Los importes, los códigos y las fechas coinciden exactamente con la política."
+          },
+          {
+            "en": "Each example uses the right code and approval path.",
+            "es": "Cada ejemplo usa el código correcto y la aprobación que corresponde."
+          },
+          {
+            "en": "The explainer fits on one page.",
+            "es": "La explicación entra en una página."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Turn the explainer into a short team session: a 10-minute walkthrough, six practice cases with edge cases and a list of questions for the policy owner.",
+            "es": "Convertir la explicación en una sesión breve para el equipo: un recorrido de 10 minutos, seis casos de práctica con casos límite y una lista de preguntas para quien es responsable de la política."
+          },
+          "steps": [
+            {
+              "en": "Ask for six invented refund cases, including edge cases: exactly $200, a refund started on 31 October, a case that fits no code.",
+              "es": "Pide seis casos de reembolso inventados, con casos límite: exactamente 200 USD, un reembolso iniciado el 31 de octubre, un caso que no encaja en ningún código."
+            },
+            {
+              "en": "Answer them yourself first, then compare with the AI’s answers and with the policy.",
+              "es": "Respóndelos tú primero y después compáralos con las respuestas de la IA y con la política."
+            },
+            {
+              "en": "Collect the cases the policy doesn’t answer clearly and send them to the policy owner.",
+              "es": "Junta los casos que la política no responde con claridad y envíalos a quien es responsable de ella."
+            }
+          ],
+          "prompt": {
+            "en": "Policy text (the only source): [paste]. Audience: [team and experience level]. Write a one-page explainer citing sections, with three examples, and six practice cases with answers, including edge cases at the thresholds and dates. Mark any case the policy doesn’t answer clearly as ASK [policy owner]. Keep every amount and date exactly as written.",
+            "es": "Texto de la política (única fuente): [pega]. Público: [equipo y nivel de experiencia]. Escribe una explicación de una página que cite las secciones, con tres ejemplos, y seis casos de práctica con respuesta, incluidos casos límite en los importes y las fechas. Marca cualquier caso que la política no responda con claridad como CONSULTAR A [responsable de la política]. Mantén cada importe y cada fecha tal como están escritos."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Prepare a real policy briefing this way in an approved tool, check it against the official text and run it with your team.",
+            "es": "Prepara así una explicación de una política real en una herramienta aprobada, compárala con el texto oficial y preséntala a tu equipo."
+          },
+          "simulated": {
+            "en": "Invent another policy change (for example, new rules for payment plans) with one threshold and one transition date, and follow the same steps.",
+            "es": "Inventa otro cambio de política (por ejemplo, reglas nuevas para planes de pago) con un límite y una fecha de transición, y sigue los mismos pasos."
+          }
+        },
+        "privacy": {
+          "en": "Internal policies may be confidential: use approved tools for real ones, and never paste customer refund cases with names or account numbers.",
+          "es": "Las políticas internas pueden ser confidenciales: usa herramientas aprobadas para las reales y nunca pegues casos de reembolso de clientes con nombres o números de cuenta."
+        },
+        "starter_prompt": {
+          "en": "I work as an office supervisor and I'm practising with an invented policy change.\nTurn the policy below into a short explainer for my team of 8: what changes, from when, and what each person has to do.\nKeep every amount, threshold word (such as \"over\" or \"or less\"), code and date exactly as in the text, and cite the section for each point.\nAdd one worked example and one check question for the team.\nDo not interpret unclear points; list them for me to ask the policy owner. Tell me what you are unsure about.\n\n{material}",
+          "es": "Trabajo como supervisor/a de oficina y estoy practicando con un cambio de política inventado.\nConvierte la política de abajo en una explicación breve para mi equipo de 8 personas: qué cambia, desde cuándo y qué tiene que hacer cada uno.\nMantén cada monto, palabra de límite (como «más de» o «o menos»), código y fecha exactamente como en el texto, y cita la sección de cada punto.\nAgrega un ejemplo resuelto y una pregunta de control para el equipo.\nNo interpretes los puntos dudosos; enuméralos para que yo consulte a quien es responsable de la política. Dime de qué no estás seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "misinterpretation",
+          "ai_answer": {
+            "en": "New refund policy, from 1 November:\n1. Refunds of $200 or more need a supervisor's approval before they are issued; below $200, the person who processes the refund approves it (§1, §4).\n2. Every refund needs a reason code: R1 duplicate charge, R2 billing error, R3 service not delivered, R4 price adjustment, R5 goodwill, R6 other, which requires a note (§2).\n3. The free-text reason field closes on 1 November. Refunds started before that date must be completed by 5 November (§3).\nExample: a $240 duplicate charge → code R1, send to a supervisor for approval.\nCheck question: who approves a $150 price adjustment? Answer: the person processing it, code R4.\nUnclear: nothing found.\nUnsure: how many of the 30 weekly refunds will need the R6 note.",
+            "es": "Nueva política de reembolsos, desde el 1 de noviembre:\n1. Los reembolsos de 200 USD o más necesitan la aprobación de un supervisor antes de emitirse; por debajo de 200 USD, los aprueba la persona que procesa el reembolso (§1, §4).\n2. Todo reembolso lleva un código de motivo: R1 cobro duplicado, R2 error de facturación, R3 servicio no prestado, R4 ajuste de precio, R5 cortesía, R6 otro, que requiere una nota (§2).\n3. El campo de motivo en texto libre se cierra el 1 de noviembre. Los reembolsos iniciados antes de esa fecha deben completarse a más tardar el 5 de noviembre (§3).\nEjemplo: cobro duplicado de 240 USD → código R1, enviar a un supervisor para aprobación.\nPregunta de control: ¿quién aprueba un ajuste de precio de 150 USD? Respuesta: la persona que lo procesa, código R4.\nPuntos dudosos: ninguno.\nDuda: cuántos de los 30 reembolsos semanales necesitarán la nota de R6."
+          },
+          "question": {
+            "en": "What did the AI get wrong?",
+            "es": "¿En qué se equivocó la IA?"
+          },
+          "options": [
+            {
+              "en": "In the example, a duplicate charge should use code R2, billing error.",
+              "es": "En el ejemplo, un cobro duplicado debería usar el código R2, error de facturación."
+            },
+            {
+              "en": "It changed the threshold: §1 says over $200 and §4 says $200 or less is approved by the processor, so a refund of exactly $200 does not need a supervisor.",
+              "es": "Cambió el límite: la §1 dice más de 200 USD y la §4 dice que 200 USD o menos los aprueba quien procesa, así que un reembolso de exactamente 200 USD no necesita supervisor."
+            },
+            {
+              "en": "It left out the deadline for refunds started before 1 November.",
+              "es": "Omitió el plazo para los reembolsos iniciados antes del 1 de noviembre."
+            }
+          ],
+          "correct": 1,
+          "feedback": {
+            "what": {
+              "en": "Point 1 says \"$200 or more\" needs approval and \"below $200\" is self-approved, while §1 says \"over $200\" and §4 says \"$200 or less\"; a $200 refund lands on the wrong side.",
+              "es": "El punto 1 dice que «200 USD o más» necesita aprobación y que «por debajo de 200 USD» se autoaprueba, mientras que la §1 dice «más de 200 USD» y la §4 «200 USD o menos»; un reembolso de 200 USD cae del lado equivocado."
+            },
+            "why": {
+              "en": "With about 30 refunds a week, refunds of exactly $200 would wait for an approval the policy does not require, and the team would learn the wrong rule.",
+              "es": "Con unos 30 reembolsos por semana, los de exactamente 200 USD esperarían una aprobación que la política no exige, y el equipo aprendería una regla equivocada."
+            },
+            "check": {
+              "en": "Put the threshold words of §1 and §4 next to point 1 and test the edge case: $200. R1 is the duplicate charge code, and point 3 includes the 5 November rule.",
+              "es": "Pon las palabras de límite de la §1 y la §4 junto al punto 1 y prueba el caso límite: 200 USD. R1 es el código de cobro duplicado, y el punto 3 incluye la regla del 5 de noviembre."
+            },
+            "fix": {
+              "en": "Rewrite point 1 as \"over $200: supervisor approves first; $200 or less: you approve it\", and use a $200 refund as the check question.",
+              "es": "Reescribe el punto 1 como «más de 200 USD: primero aprueba un supervisor; 200 USD o menos: lo apruebas tú», y usa un reembolso de 200 USD como pregunta de control."
+            },
+            "lesson": {
+              "en": "When a rule has a threshold, test the exact boundary value against the original wording.",
+              "es": "Cuando una regla tiene un límite, prueba el valor exacto del borde contra la redacción original."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "Refunds of $200 or more need a supervisor's approval",
+              "es": "Los reembolsos de 200 USD o más necesitan la aprobación de un supervisor"
+            },
+            "material": {
+              "en": "Refunds of $200 or less are approved by the team member who processes them.",
+              "es": "Los reembolsos de 200 USD o menos los aprueba la persona del equipo que los procesa."
+            }
+          }
+        }
+      }
+    }
+  ],
+  "exposure": {
+    "isco08": "3341",
+    "gradient": "Exposed: Gradient 2",
+    "mean": 0.43,
+    "highest": [
+      {
+        "task": "Coordinating, assigning and reviewing the work of clerks engaged in the following duties: word processing, record keeping and filing, operating telephones and switchboards; data entry, desktop publishing and other activities involving general office and administrative skills",
+        "score": 0.64
+      },
+      {
+        "task": "Resolving work-related problems and preparing and submitting progress and other reports",
+        "score": 0.47
+      },
+      {
+        "task": "Assisting in recruitment, interviewing and selection of employees",
+        "score": 0.41
+      }
+    ],
+    "lowest": [
+      {
+        "task": "Evaluating employees‚Äô job performance and conformity with regulations, and recommending appropriate personnel action",
+        "score": 0.34
+      },
+      {
+        "task": "Training and instructing employees in job duties, safety procedures and company policies, or arranging for training to be provided",
+        "score": 0.34
+      },
+      {
+        "task": "Establishing work schedules and procedures and co-coordinating activities with other work units or departments",
+        "score": 0.39
+      }
+    ],
+    "source_id": "ilo-2025-genai-index"
+  },
+  "scenario": {
+    "en": "Practice setting: you supervise the 8-person billing and customer service team at Marlow Point Services, an invented company that handles invoicing for small businesses. Every name, customer and figure in these exercises is made up.",
+    "es": "Escenario de práctica: supervisas el equipo de facturación y atención al cliente de 8 personas de Marlow Point Services, una empresa inventada que gestiona la facturación de pequeños negocios. Todos los nombres, clientes y cifras de estos ejercicios son inventados."
+  },
+  "sources": [
+    "onet-31-tasks",
+    "onet-31-ratings",
+    "onet-31-titles",
+    "futuro-editorial",
+    "ilo-2025-genai-index"
+  ],
+  "review": {
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

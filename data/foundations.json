@@ -1,0 +1,448 @@
+{
+  "first_session": {
+    "title": {
+      "en": "Your first guided session with an AI assistant",
+      "es": "Tu primera sesión guiada con un asistente de IA"
+    },
+    "goal": {
+      "en": "Open a free AI assistant, ask it something harmless and judge the answer.",
+      "es": "Abrir un asistente de IA gratuito, pedirle algo inofensivo y juzgar la respuesta."
+    },
+    "minutes": 15,
+    "input": {
+      "en": "A topic you know well that has nothing to do with work, such as a recipe, a sport or your town.",
+      "es": "Un tema que conozcas bien y que no tenga que ver con el trabajo, como una receta, un deporte o tu ciudad."
+    },
+    "steps": [
+      {
+        "en": "Open the free version of any AI assistant (ChatGPT, Gemini, Copilot or Claude). You don't need to pay.",
+        "es": "Abre la versión gratuita de cualquier asistente de IA (ChatGPT, Gemini, Copilot o Claude). No hace falta pagar."
+      },
+      {
+        "en": "Ask it to explain your chosen topic in five short points.",
+        "es": "Pídele que explique el tema que elegiste en cinco puntos breves."
+      },
+      {
+        "en": "Read the answer and mark each point: right, wrong or not sure.",
+        "es": "Lee la respuesta y marca cada punto: correcto, incorrecto o no estoy seguro/a."
+      },
+      {
+        "en": "Reply with a correction for one point and see how it responds.",
+        "es": "Respóndele corrigiendo un punto y mira cómo reacciona."
+      }
+    ],
+    "output": {
+      "en": "Five points with your own marks next to them.",
+      "es": "Cinco puntos con tus marcas al lado."
+    },
+    "review": {
+      "en": "Notice where it sounded sure but was wrong. That is the habit every later exercise builds on.",
+      "es": "Fíjate dónde sonó segura pero se equivocó. Ese es el hábito sobre el que se apoya cada ejercicio posterior."
+    },
+    "success": {
+      "en": "You can say one thing it did well and one thing you had to fix.",
+      "es": "Puedes decir una cosa que hizo bien y una que tuviste que corregir."
+    },
+    "mobile": {
+      "en": "Works fully on a phone, in the assistant's free app or website.",
+      "es": "Funciona completo en el celular, en la app o el sitio gratuito del asistente."
+    },
+    "prompt": {
+      "en": "Explain [a topic I know well] in five short points, for someone who knows nothing about it.",
+      "es": "Explica [un tema que conozco bien] en cinco puntos breves, para alguien que no sabe nada del tema."
+    },
+    "practice_data": {
+      "en": "Topic example: “How to keep a sourdough starter alive.” What you already know: feed it flour and water daily; keep it at room temperature; it should smell sour, not rotten.",
+      "es": "Tema de ejemplo: «Cómo mantener viva una masa madre». Lo que ya sabes: se alimenta con harina y agua todos los días; se guarda a temperatura ambiente; debe oler ácido, no podrido."
+    },
+    "worked_example": {
+      "en": "Example (FUTURO example): the assistant gave five points. Marks: 1 right, 2 right, 3 wrong (it said to refrigerate it daily), 4 not sure, 5 right. Correction sent: “Point 3 is wrong: at room temperature it’s fed daily.” It apologized and fixed it — a reminder that it can sound sure and still be wrong.",
+      "es": "Ejemplo (ejemplo de FUTURO): el asistente dio cinco puntos. Marcas: 1 correcto, 2 correcto, 3 incorrecto (decía refrigerarla a diario), 4 no estoy seguro, 5 correcto. Corrección enviada: «El punto 3 está mal: a temperatura ambiente se alimenta a diario». Se disculpó y lo corrigió — un recordatorio de que puede sonar segura y aun así equivocarse."
+    },
+    "check_criteria": [
+      {
+        "en": "You marked each point right, wrong or not sure.",
+        "es": "Marcaste cada punto como correcto, incorrecto o no estoy seguro."
+      },
+      {
+        "en": "You sent one correction and read how it answered.",
+        "es": "Enviaste una corrección y leíste cómo respondió."
+      },
+      {
+        "en": "You can name one thing it did well and one it got wrong.",
+        "es": "Puedes nombrar una cosa que hizo bien y una en la que se equivocó."
+      }
+    ]
+  },
+  "privacy": {
+    "title": {
+      "en": "Your “never paste” list",
+      "es": "Tu lista de «nunca pegar»"
+    },
+    "goal": {
+      "en": "Write down, for your own work, which information must never go into an AI tool.",
+      "es": "Anotar, para tu propio trabajo, qué información nunca debe ir a una herramienta de IA."
+    },
+    "minutes": 15,
+    "input": {
+      "en": "Nothing from work is needed: you write categories, not real data.",
+      "es": "No hace falta nada del trabajo: escribes categorías, no datos reales."
+    },
+    "steps": [
+      {
+        "en": "List the kinds of information you handle: names, contact details, account numbers, health or money details, contracts, internal plans.",
+        "es": "Haz una lista de los tipos de información que manejas: nombres, datos de contacto, números de cuenta, datos de salud o de dinero, contratos, planes internos."
+      },
+      {
+        "en": "Mark each one: never paste, only in an approved tool, or fine if made up.",
+        "es": "Marca cada uno: nunca pegar, solo en una herramienta aprobada, o se puede si es inventado."
+      },
+      {
+        "en": "Write how you would replace each real detail with an invented one (for example “Client A”, “$1,000”).",
+        "es": "Escribe cómo reemplazarías cada dato real por uno inventado (por ejemplo «Cliente A», «$1.000»)."
+      },
+      {
+        "en": "If your workplace has a policy on AI tools, note where it is. If you don't know, that becomes a question to ask.",
+        "es": "Si tu lugar de trabajo tiene una política sobre herramientas de IA, anota dónde está. Si no lo sabes, eso se vuelve una pregunta para hacer."
+      }
+    ],
+    "output": {
+      "en": "A one-page list you keep next to you while practicing.",
+      "es": "Una lista de una página que tienes a mano mientras practicas."
+    },
+    "review": {
+      "en": "Read it as if you were the person whose data it is. Would they be comfortable?",
+      "es": "Léela como si fueras la persona dueña de esos datos. ¿Estaría tranquila?"
+    },
+    "success": {
+      "en": "For any document in your work, you can say in seconds what you would remove or invent before using AI.",
+      "es": "Ante cualquier documento de tu trabajo, puedes decir en segundos qué quitarías o inventarías antes de usar IA."
+    },
+    "mobile": {
+      "en": "Write the list in your phone's notes app.",
+      "es": "Escribe la lista en la app de notas del celular."
+    },
+    "prompt": {
+      "en": "I work as [my role]. Help me list the kinds of information people in this role usually handle and which of them are usually considered confidential. Don't ask me for any real data.",
+      "es": "Trabajo como [mi puesto]. Ayúdame a listar los tipos de información que suele manejar alguien en este rol y cuáles suelen considerarse confidenciales. No me pidas ningún dato real."
+    },
+    "practice_data": {
+      "en": "Kinds of information an office handles (example): customer names and emails; invoice and account numbers; employee schedules; supplier prices; contracts; internal plans.",
+      "es": "Tipos de información que maneja una oficina (ejemplo): nombres y correos de clientes; números de factura y de cuenta; horarios del personal; precios de proveedores; contratos; planes internos."
+    },
+    "worked_example": {
+      "en": "Example (FUTURO example): Never paste — customer emails, account numbers, employee data, contracts. Only in an approved tool — supplier price lists, internal plans. Fine if invented — any of these with names like “Client A” and round numbers. Replacement rule: names → Client A/B, amounts → round invented numbers, dates → keep only the weekday.",
+      "es": "Ejemplo (ejemplo de FUTURO): Nunca pegar — correos de clientes, números de cuenta, datos de empleados, contratos. Solo en herramienta aprobada — listas de precios de proveedores, planes internos. Se puede si es inventado — cualquiera de estos con nombres como «Cliente A» y números redondos. Regla de reemplazo: nombres → Cliente A/B, importes → números inventados redondos, fechas → solo el día de la semana."
+    },
+    "check_criteria": [
+      {
+        "en": "Every kind of information you handle is in one of the three columns.",
+        "es": "Cada tipo de información que manejas está en una de las tres columnas."
+      },
+      {
+        "en": "You wrote how to replace each real detail with an invented one.",
+        "es": "Escribiste cómo reemplazar cada dato real por uno inventado."
+      },
+      {
+        "en": "You know where your workplace’s AI rules are, or that you need to ask.",
+        "es": "Sabes dónde están las reglas de IA de tu trabajo, o que tienes que preguntar."
+      }
+    ]
+  },
+  "verify": {
+    "title": {
+      "en": "Check an answer against a source",
+      "es": "Comprobar una respuesta contra una fuente"
+    },
+    "goal": {
+      "en": "Catch unsupported claims in an AI answer before they reach anyone.",
+      "es": "Detectar afirmaciones sin respaldo en una respuesta de IA antes de que lleguen a alguien."
+    },
+    "minutes": 20,
+    "input": {
+      "en": "A short public document you can trust: an official guide, a product manual or a public policy page related to your field.",
+      "es": "Un documento público breve en el que puedas confiar: una guía oficial, un manual de producto o una página pública de políticas de tu área."
+    },
+    "steps": [
+      {
+        "en": "Ask the AI assistant three questions whose answers are in the document, without giving it the document.",
+        "es": "Hazle al asistente de IA tres preguntas cuya respuesta está en el documento, sin darle el documento."
+      },
+      {
+        "en": "Compare each answer with the document, line by line.",
+        "es": "Compara cada respuesta con el documento, línea por línea."
+      },
+      {
+        "en": "Mark each claim: supported, contradicted, or not in the document.",
+        "es": "Marca cada afirmación: respaldada, contradicha o ausente en el documento."
+      },
+      {
+        "en": "Ask again, this time pasting the document and asking it to quote the exact sentence it relied on.",
+        "es": "Vuelve a preguntar, esta vez pegando el documento y pidiéndole que cite la frase exacta en la que se basó."
+      }
+    ],
+    "output": {
+      "en": "A three-column table: claim, what the source says, verdict.",
+      "es": "Una tabla de tres columnas: afirmación, qué dice la fuente, veredicto."
+    },
+    "review": {
+      "en": "Any claim without a quote you can find yourself does not get used.",
+      "es": "Ninguna afirmación sin una cita que puedas encontrar tú se usa."
+    },
+    "success": {
+      "en": "You found at least one claim that was not supported, or you confirmed every claim with a quote.",
+      "es": "Encontraste al menos una afirmación sin respaldo, o confirmaste cada afirmación con una cita."
+    },
+    "mobile": {
+      "en": "Use split screen or two tabs; a paper note for the verdicts works too.",
+      "es": "Usa pantalla dividida o dos pestañas; una nota en papel para los veredictos también sirve."
+    },
+    "prompt": {
+      "en": "Answer using ONLY the text below. For every statement, quote the sentence you used. If the text doesn't say it, write “not in the text”.\n\n[paste a public document]\n\nQuestion: [your question]",
+      "es": "Responde usando SOLO el texto de abajo. Para cada afirmación, cita la frase que usaste. Si el texto no lo dice, escribe «no está en el texto».\n\n[pega un documento público]\n\nPregunta: [tu pregunta]"
+    },
+    "practice_data": {
+      "en": "A public page you trust, for example the help page of your bank or a government page about a procedure you know. Three questions whose answers are on that page.",
+      "es": "Una página pública en la que confíes, por ejemplo la ayuda de tu banco o una página oficial sobre un trámite que conoces. Tres preguntas cuyas respuestas estén en esa página."
+    },
+    "worked_example": {
+      "en": "Example (FUTURO example): question “How many days do I have to dispute a charge?” — AI answer without the page: “90 days”. The page says 60. Verdict: contradicted. With the page pasted and “quote the sentence”, it answered 60 and quoted it. Lesson: ask it to quote, then check the quote yourself.",
+      "es": "Ejemplo (ejemplo de FUTURO): pregunta «¿Cuántos días tengo para reclamar un cobro?» — respuesta de la IA sin la página: «90 días». La página dice 60. Veredicto: contradicha. Con la página pegada y «cita la frase», respondió 60 y la citó. Lección: pídele que cite, y después comprueba tú la cita."
+    },
+    "check_criteria": [
+      {
+        "en": "Each claim has a verdict: supported, contradicted or not in the source.",
+        "es": "Cada afirmación tiene veredicto: respaldada, contradicha o ausente en la fuente."
+      },
+      {
+        "en": "You found the quoted sentence in the source yourself.",
+        "es": "Encontraste tú la frase citada en la fuente."
+      },
+      {
+        "en": "Nothing without a quote went into your final answer.",
+        "es": "Nada sin cita entró en tu respuesta final."
+      }
+    ]
+  },
+  "brief": {
+    "title": {
+      "en": "Goal, context, format: a clear instruction",
+      "es": "Objetivo, contexto, formato: una instrucción clara"
+    },
+    "goal": {
+      "en": "See how much a clear instruction changes the result.",
+      "es": "Ver cuánto cambia el resultado con una instrucción clara."
+    },
+    "minutes": 15,
+    "input": {
+      "en": "An invented situation from your work (the one in your plan's scenario works).",
+      "es": "Una situación inventada de tu trabajo (sirve la del escenario de tu plan)."
+    },
+    "steps": [
+      {
+        "en": "Ask for something in one vague line, for example “write an email about the delay”.",
+        "es": "Pide algo en una línea vaga, por ejemplo «escribe un correo sobre la demora»."
+      },
+      {
+        "en": "Ask again with three parts: the goal, the context (who reads it, what they already know) and the format (length, tone, structure).",
+        "es": "Vuelve a pedirlo con tres partes: el objetivo, el contexto (quién lo lee, qué sabe ya) y el formato (largo, tono, estructura)."
+      },
+      {
+        "en": "Compare both results and note what the second one got right.",
+        "es": "Compara los dos resultados y anota qué acertó el segundo."
+      },
+      {
+        "en": "Save the three-part instruction: it's the first entry of your template library.",
+        "es": "Guarda la instrucción de tres partes: es la primera entrada de tu biblioteca de plantillas."
+      }
+    ],
+    "output": {
+      "en": "Two versions side by side and one saved instruction.",
+      "es": "Dos versiones lado a lado y una instrucción guardada."
+    },
+    "review": {
+      "en": "Check facts, names and numbers: a better-written answer can still be wrong.",
+      "es": "Revisa datos, nombres y cifras: una respuesta mejor escrita igual puede estar equivocada."
+    },
+    "success": {
+      "en": "The second version needs clearly fewer changes before you could use it.",
+      "es": "La segunda versión necesita claramente menos cambios antes de poder usarla."
+    },
+    "mobile": {
+      "en": "Fully doable on a phone.",
+      "es": "Se puede hacer completo en el celular."
+    },
+    "prompt": {
+      "en": "Goal: [what you need].\nContext: [who will read it, what they already know, what happened — invented details only].\nFormat: [length, tone, structure].\nBefore writing, ask me up to two questions if something important is missing.",
+      "es": "Objetivo: [lo que necesitas].\nContexto: [quién lo va a leer, qué sabe ya, qué pasó — solo datos inventados].\nFormato: [largo, tono, estructura].\nAntes de escribir, hazme hasta dos preguntas si falta algo importante."
+    },
+    "practice_data": {
+      "en": "Invented situation: a delivery of office chairs is 6 days late; the customer (a small dental clinic) needs them for an inspection next Monday; you can offer temporary chairs for free.",
+      "es": "Situación inventada: una entrega de sillas de oficina está atrasada 6 días; el cliente (un pequeño consultorio dental) las necesita para una inspección el lunes; puedes ofrecer sillas temporales gratis."
+    },
+    "worked_example": {
+      "en": "Example (FUTURO example): vague request “write an email about the delay” → a generic apology with no date. Three-part request (goal: keep the customer and solve Monday; context: dental clinic, inspection, free temporary chairs; format: 100 words, warm, with next step) → a usable email offering the chairs. Fix needed: it invented a delivery date — replaced with “we will confirm by Thursday”.",
+      "es": "Ejemplo (ejemplo de FUTURO): pedido vago «escribe un correo sobre la demora» → una disculpa genérica sin fecha. Pedido de tres partes (objetivo: conservar al cliente y resolver el lunes; contexto: consultorio, inspección, sillas temporales gratis; formato: 100 palabras, cálido, con próximo paso) → un correo usable que ofrece las sillas. Corrección necesaria: inventó una fecha de entrega — se reemplazó por «confirmamos antes del jueves»."
+    },
+    "check_criteria": [
+      {
+        "en": "Your instruction has a goal, context and format.",
+        "es": "Tu instrucción tiene objetivo, contexto y formato."
+      },
+      {
+        "en": "The second version needs clearly fewer changes.",
+        "es": "La segunda versión necesita claramente menos cambios."
+      },
+      {
+        "en": "You removed anything it invented.",
+        "es": "Quitaste todo lo que inventó."
+      }
+    ]
+  },
+  "routine": {
+    "title": {
+      "en": "Turn what worked into a routine",
+      "es": "Convertir lo que funcionó en una rutina"
+    },
+    "goal": {
+      "en": "Save one instruction and one checklist you can reuse every week.",
+      "es": "Guardar una instrucción y una lista de control que puedas reutilizar cada semana."
+    },
+    "minutes": 20,
+    "input": {
+      "en": "The instruction that worked best in your previous exercises.",
+      "es": "La instrucción que mejor funcionó en tus ejercicios anteriores."
+    },
+    "steps": [
+      {
+        "en": "Rewrite the instruction with [brackets] for the parts that change each time.",
+        "es": "Reescribe la instrucción con [corchetes] para las partes que cambian cada vez."
+      },
+      {
+        "en": "Write a five-line review checklist for the result: facts, numbers, names, tone, what must never be sent.",
+        "es": "Escribe una lista de revisión de cinco líneas para el resultado: datos, cifras, nombres, tono, lo que nunca debe enviarse."
+      },
+      {
+        "en": "Try the template twice with two different invented cases.",
+        "es": "Prueba la plantilla dos veces con dos casos inventados distintos."
+      },
+      {
+        "en": "Write down how long the task took with and without the template.",
+        "es": "Anota cuánto tardó la tarea con y sin la plantilla."
+      }
+    ],
+    "output": {
+      "en": "A saved template, a checklist and two time notes.",
+      "es": "Una plantilla guardada, una lista de control y dos notas de tiempo."
+    },
+    "review": {
+      "en": "If the checklist catches nothing in two tries, make it stricter; if the template fails on the second case, it's not ready.",
+      "es": "Si la lista no detecta nada en dos pruebas, hazla más exigente; si la plantilla falla en el segundo caso, no está lista."
+    },
+    "success": {
+      "en": "You can run the routine in less time than doing the task without it, and the checklist catches problems.",
+      "es": "Puedes aplicar la rutina en menos tiempo que haciendo la tarea sin ella, y la lista detecta problemas."
+    },
+    "mobile": {
+      "en": "Keep the template in a phone note and copy it into the assistant.",
+      "es": "Guarda la plantilla en una nota del celular y cópiala en el asistente."
+    },
+    "prompt": {
+      "en": "Here is an instruction that worked for me: [paste it]. Turn it into a reusable template with [brackets] for what changes each time, and add a 5-point checklist to review the result before using it.",
+      "es": "Esta es una instrucción que me funcionó: [pégala]. Conviértela en una plantilla reutilizable con [corchetes] para lo que cambia cada vez, y agrega una lista de 5 puntos para revisar el resultado antes de usarlo."
+    },
+    "practice_data": {
+      "en": "Your best instruction from earlier exercises, and two new invented cases of the same kind.",
+      "es": "Tu mejor instrucción de los ejercicios anteriores, y dos casos inventados nuevos del mismo tipo."
+    },
+    "worked_example": {
+      "en": "Example (FUTURO example): template “Facts (only these are true): [facts]. Message: [message]. Reply in under 120 words, answer in the first two sentences, never promise [list].” Checklist: dates, numbers, names, promises, tone. Times: 11 min by hand, 5 min with the template including the check.",
+      "es": "Ejemplo (ejemplo de FUTURO): plantilla «Datos (solo estos son ciertos): [datos]. Mensaje: [mensaje]. Responde en menos de 120 palabras, contesta en las dos primeras oraciones, nunca prometas [lista].» Lista de control: fechas, números, nombres, promesas, tono. Tiempos: 11 min a mano, 5 min con la plantilla incluida la revisión."
+    },
+    "check_criteria": [
+      {
+        "en": "The template has [brackets] for everything that changes.",
+        "es": "La plantilla tiene [corchetes] para todo lo que cambia."
+      },
+      {
+        "en": "It worked on two different invented cases.",
+        "es": "Funcionó con dos casos inventados distintos."
+      },
+      {
+        "en": "You wrote down both times.",
+        "es": "Anotaste los dos tiempos."
+      }
+    ]
+  },
+  "policy": {
+    "title": {
+      "en": "Find out the rules before using AI at work",
+      "es": "Conocer las reglas antes de usar IA en el trabajo"
+    },
+    "goal": {
+      "en": "Know which tools and data your workplace allows, without guessing.",
+      "es": "Saber qué herramientas y qué datos permite tu lugar de trabajo, sin adivinar."
+    },
+    "minutes": 15,
+    "input": {
+      "en": "Your workplace intranet, handbook or the person who handles IT or compliance.",
+      "es": "La intranet, el manual interno o la persona que se ocupa de sistemas o de cumplimiento en tu trabajo."
+    },
+    "steps": [
+      {
+        "en": "Look for an existing AI or acceptable-use policy.",
+        "es": "Busca si existe una política de IA o de uso aceptable."
+      },
+      {
+        "en": "If there isn't one, write three short questions: which tools are approved, what data may go in, who reviews the output.",
+        "es": "Si no existe, escribe tres preguntas cortas: qué herramientas están aprobadas, qué datos pueden usarse, quién revisa el resultado."
+      },
+      {
+        "en": "Ask them through the usual channel. Until you get an answer, practice only with invented data outside work systems.",
+        "es": "Hazlas por el canal habitual. Hasta tener respuesta, practica solo con datos inventados y fuera de los sistemas del trabajo."
+      }
+    ],
+    "output": {
+      "en": "A clear yes / no / not yet, written down.",
+      "es": "Un sí / no / todavía no, por escrito."
+    },
+    "review": {
+      "en": "This plan never asks you to use a tool your workplace doesn't allow.",
+      "es": "Este plan nunca te pide usar una herramienta que tu lugar de trabajo no permite."
+    },
+    "success": {
+      "en": "You know what you may do at work, and your practice stays within it.",
+      "es": "Sabes qué puedes hacer en el trabajo, y tu práctica se mantiene dentro de eso."
+    },
+    "mobile": {
+      "en": "Send the questions from your phone.",
+      "es": "Envía las preguntas desde el celular."
+    },
+    "prompt": {
+      "en": "Help me write a short, neutral message to [IT / my manager] asking which AI tools are approved at [my workplace], what kind of information may be used with them and who should review the results.",
+      "es": "Ayúdame a escribir un mensaje breve y neutral para [sistemas / mi jefe/a] preguntando qué herramientas de IA están aprobadas en [mi trabajo], qué tipo de información se puede usar con ellas y quién debería revisar los resultados."
+    },
+    "practice_data": {
+      "en": "Three questions to ask: Which AI tools are approved? What kind of information may be used with them? Who reviews what they produce?",
+      "es": "Tres preguntas para hacer: ¿qué herramientas de IA están aprobadas? ¿Qué tipo de información se puede usar con ellas? ¿Quién revisa lo que producen?"
+    },
+    "worked_example": {
+      "en": "Example (FUTURO example): “Hi Sam, I’d like to use AI tools carefully in my work. Could you tell me which tools are approved, what information can be used with them, and who should review the results? Until I hear back I’ll only practice with invented examples. Thanks!”",
+      "es": "Ejemplo (ejemplo de FUTURO): «Hola Sam, quiero usar herramientas de IA con cuidado en mi trabajo. ¿Me dices qué herramientas están aprobadas, qué información se puede usar con ellas y quién debería revisar los resultados? Hasta tener respuesta voy a practicar solo con ejemplos inventados. ¡Gracias!»"
+    },
+    "check_criteria": [
+      {
+        "en": "You found the policy, or you sent the three questions.",
+        "es": "Encontraste la política, o enviaste las tres preguntas."
+      },
+      {
+        "en": "You wrote down the answer: yes, no or not yet.",
+        "es": "Anotaste la respuesta: sí, no o todavía no."
+      },
+      {
+        "en": "Your practice stays within that answer.",
+        "es": "Tu práctica se mantiene dentro de esa respuesta."
+      }
+    ]
+  }
+}

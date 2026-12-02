@@ -1,0 +1,1798 @@
+{
+  "id": "logistician",
+  "status": "draft",
+  "family": "operations",
+  "onet_soc": "13-1081.00",
+  "isco08": "1324",
+  "title": {
+    "en": "Logistician (logistics analyst or coordinator)",
+    "es": "Especialista en logística (analista o coordinador/a)"
+  },
+  "synonyms": {
+    "en": [
+      "Logistics Analyst",
+      "Supply Chain Analyst",
+      "Logistics Manager",
+      "Logisticians",
+      "Client Services Administrator",
+      "Logistician",
+      "Production Planner",
+      "Supply Management Specialist",
+      "Acquisition Analyst",
+      "Automated Logistics Specialist",
+      "Delivery Coordinator",
+      "Demand Planner",
+      "Distribution Associate",
+      "Distribution Specialist",
+      "Inventory Analyst",
+      "Logistics Associate",
+      "Logistics Clerk",
+      "Logistics Coordinator",
+      "Logistics Planner",
+      "Logistics Specialist",
+      "Logistics Team Member",
+      "Logistics Technician",
+      "Manufacturing Planner",
+      "Material Coordinator",
+      "Material Planner",
+      "Materials Planner",
+      "Planner",
+      "Scheduler",
+      "Supply Chain Associate",
+      "Supply Chain Consultant"
+    ],
+    "es": [
+      "analista de logística",
+      "coordinador de logística",
+      "coordinadora de logística",
+      "especialista en logística",
+      "planificador logístico",
+      "planificadora logística",
+      "jefe de logística",
+      "jefa de logística",
+      "encargado de logística",
+      "encargada de logística",
+      "responsable de logística",
+      "analista de cadena de suministro",
+      "coordinador de operaciones logísticas",
+      "técnico en logística",
+      "planificador de la demanda"
+    ]
+  },
+  "summary": {
+    "en": "Plans how goods and materials move from supplier to customer, and keeps customers, carriers and teams working to the same plan.",
+    "es": "Planifica cómo se mueven los productos y materiales desde el proveedor hasta el cliente, y mantiene a clientes, transportistas y equipos trabajando con el mismo plan."
+  },
+  "tasks": [
+    {
+      "id": "logistician:t1",
+      "statement": {
+        "en": "Maintain and develop positive business relationships with a customer's key personnel involved in, or directly relevant to, a logistics activity.",
+        "es": "Mantener y desarrollar relaciones comerciales positivas con el personal clave del cliente que participa en una actividad logística o que es directamente relevante para ella."
+      },
+      "onet_task_id": "8932",
+      "onet_importance": 4.46,
+      "source_id": "onet-31-tasks",
+      "mode": "presence",
+      "archetype": "people",
+      "mode_note": {
+        "en": "A business relationship is built in real conversations over time. AI can help you prepare a call or review the account history; the trust is earned by you.",
+        "es": "Una relación comercial se construye en conversaciones reales a lo largo del tiempo. La IA puede ayudarte a preparar una llamada o a repasar el historial de la cuenta; la confianza la ganas tú."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Prepare for a conversation that only you can have, using AI to rehearse and anticipate.",
+          "es": "Prepararte para una conversación que solo tú puedes tener, usando la IA para ensayar y anticipar."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "Greta, the invented warehouse manager at your customer Halverson Home Goods, writes that three late deliveries this month made her look bad in front of her boss. She wants a call today and hints that they might move the contract.",
+          "es": "Greta, la gerente de almacén inventada de tu cliente Halverson Home Goods, escribe que tres entregas atrasadas este mes la dejaron mal frente a su jefe. Quiere una llamada hoy y deja entrever que podrían llevarse el contrato."
+        },
+        "steps": [
+          {
+            "en": "Read the invented situation: Greta, the invented warehouse manager at your customer Halverson Home Goods, writes that three late deliveries this month made her look bad in front of her boss. She wants a call today and hints that they might move the contract.",
+            "es": "Lee la situación inventada: Greta, la gerente de almacén inventada de tu cliente Halverson Home Goods, escribe que tres entregas atrasadas este mes la dejaron mal frente a su jefe. Quiere una llamada hoy y deja entrever que podrían llevarse el contrato."
+          },
+          {
+            "en": "Write what you want the other person to understand or agree to, and what you will not concede.",
+            "es": "Escribe qué quieres que la otra persona entienda o acepte, y en qué no vas a ceder."
+          },
+          {
+            "en": "Ask the assistant to play the other person, with realistic objections, for five exchanges.",
+            "es": "Pídele al asistente que haga de la otra persona, con objeciones realistas, durante cinco intercambios."
+          },
+          {
+            "en": "Write the two sentences that worked best and the objection you weren't ready for.",
+            "es": "Escribe las dos frases que mejor funcionaron y la objeción para la que no estabas preparado/a."
+          }
+        ],
+        "output": {
+          "en": "A one-page preparation note: goal, limits, two key sentences, one hard objection and your answer.",
+          "es": "Una nota de preparación de una página: objetivo, límites, dos frases clave, una objeción difícil y tu respuesta."
+        },
+        "review": {
+          "en": "The real conversation is yours: listen to the actual person, not the rehearsal.",
+          "es": "La conversación real es tuya: escucha a la persona real, no al ensayo."
+        },
+        "success": {
+          "en": "You feel better prepared and have an answer for the hardest objection.",
+          "es": "Te sientes mejor preparado/a y tienes una respuesta para la objeción más difícil."
+        },
+        "mobile": {
+          "en": "Use the voice mode of the assistant's app to rehearse out loud.",
+          "es": "Usa el modo de voz de la app del asistente para ensayar en voz alta."
+        },
+        "prompt": {
+          "en": "Help me rehearse. My role: logistician (logistics analyst or coordinator). Invented situation: [paste the practice material].\nYou play [the other person], with realistic objections. After five exchanges, stop and tell me: what worked, what sounded defensive, and one objection I haven't answered well.",
+          "es": "Ayúdame a ensayar. Trabajo como especialista en logística (analista o coordinador/a). Situación inventada: [pégala].\nTú haces de [la otra persona], con objeciones realistas. Después de cinco intercambios, para y dime: qué funcionó, qué sonó a la defensiva y una objeción que no respondí bien."
+        }
+      }
+    },
+    {
+      "id": "logistician:t2",
+      "statement": {
+        "en": "Develop an understanding of customers' needs and take actions to ensure that such needs are met.",
+        "es": "Comprender las necesidades de los clientes y tomar medidas para asegurar que se satisfagan."
+      },
+      "onet_task_id": "8933",
+      "onet_importance": 4.33,
+      "source_id": "onet-31-tasks",
+      "mode": "assist",
+      "archetype": "summarize",
+      "mode_note": {
+        "en": "AI can turn meeting notes into a clear list of needs and open questions. Confirm it with the customer before acting, because a summary can turn a guess into a requirement.",
+        "es": "La IA puede convertir notas de una reunión en una lista clara de necesidades y preguntas abiertas. Confírmala con el cliente antes de actuar, porque un resumen puede convertir una suposición en un requisito."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Turn long material into the few points that matter, and catch what a summary leaves out.",
+          "es": "Convertir material largo en los pocos puntos que importan, y detectar lo que un resumen deja afuera."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "Notes from a 40-minute call with Ostara Garden Supply, an invented new customer: peak season is March to May, 70% of orders go to small shops that only receive goods from 8 a.m. to noon, they want same-day dispatch for orders placed before 2 p.m., and “returns are a mess right now”.",
+          "es": "Notas de una llamada de 40 minutos con Ostara Garden Supply, un cliente nuevo inventado: la temporada alta va de marzo a mayo, el 70 % de los pedidos va a comercios pequeños que solo reciben mercadería de 8 a 12 h, quieren despacho en el día para los pedidos hechos antes de las 14 h y «las devoluciones hoy son un caos»."
+        },
+        "steps": [
+          {
+            "en": "Read the invented material: Notes from a 40-minute call with Ostara Garden Supply, an invented new customer: peak season is March to May, 70% of orders go to small shops that only receive goods from 8 a.m. to noon, they want same-day dispatch for orders placed before 2 p.m., and “returns are a mess right now”.",
+            "es": "Lee el material inventado: Notas de una llamada de 40 minutos con Ostara Garden Supply, un cliente nuevo inventado: la temporada alta va de marzo a mayo, el 70 % de los pedidos va a comercios pequeños que solo reciben mercadería de 8 a 12 h, quieren despacho en el día para los pedidos hechos antes de las 14 h y «las devoluciones hoy son un caos»."
+          },
+          {
+            "en": "Before using AI, write the three points you think matter most.",
+            "es": "Antes de usar IA, escribe los tres puntos que te parecen más importantes."
+          },
+          {
+            "en": "Ask the assistant for a summary in the shape the reader needs (the worked example shows one), quoting the line each point comes from.",
+            "es": "Pídele al asistente un resumen con la forma que necesita quien lo va a leer (el ejemplo resuelto muestra una), citando la línea de donde sale cada punto."
+          },
+          {
+            "en": "Compare its summary with your three points. Find anything it missed, added or overstated.",
+            "es": "Compara su resumen con tus tres puntos. Busca lo que omitió, agregó o exageró."
+          }
+        ],
+        "output": {
+          "en": "A short summary in the shape the reader needs, with the source line for each point, and a note of what the AI missed.",
+          "es": "Un resumen breve con la forma que necesita quien lo va a leer, con la línea de origen de cada punto, y una nota de lo que omitió la IA."
+        },
+        "review": {
+          "en": "Every point must trace back to a line in the material. Anything without a source is deleted.",
+          "es": "Cada punto tiene que salir de una línea del material. Lo que no tenga fuente se borra."
+        },
+        "success": {
+          "en": "Someone who didn't read the material could act on your summary without being misled.",
+          "es": "Alguien que no leyó el material podría actuar con tu resumen sin que lo induzca a error."
+        },
+        "mobile": {
+          "en": "Paste the material into the phone app; use the voice note for your own three points.",
+          "es": "Pega el material en la app del celular; usa una nota de voz para tus tres puntos."
+        },
+        "prompt": {
+          "en": "Summarize the invented material below for someone whose role is: logistician (logistics analyst or coordinator).\nUse the shape that reader needs: [for example 1) decisions, 2) open questions, 3) next steps with an owner — or a three-line handoff, or agreed / disputed / unknown].\nAfter each point, quote the exact line it comes from. If something is unclear, say so instead of guessing.\n\n[paste the practice material]",
+          "es": "Resume el material inventado de abajo para una persona que trabaja como especialista en logística (analista o coordinador/a).\nUsa la forma que necesita quien lo va a leer: [por ejemplo 1) decisiones, 2) preguntas abiertas, 3) próximos pasos con responsable — o un traspaso de tres líneas, o acordado / en disputa / sin saber].\nDespués de cada punto, cita la línea exacta de donde sale. Si algo no está claro, dilo en lugar de adivinar.\n\n[pega el material de práctica]"
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Turn call notes into a list of customer needs the customer can confirm, keeping guesses and passing comments out of the requirements.",
+          "es": "Convertir las notas de una llamada en una lista de necesidades que el cliente pueda confirmar, dejando fuera de los requisitos las suposiciones y los comentarios al pasar."
+        },
+        "skills": [
+          "brief",
+          "verify"
+        ],
+        "prerequisites": [
+          "privacy"
+        ],
+        "assist": {
+          "en": "An AI assistant can turn messy call notes into clean lists of confirmed needs, open questions and next steps, plus a short email asking the customer to confirm them.",
+          "es": "Un asistente de IA puede convertir notas desordenadas de una llamada en listas claras de necesidades confirmadas, preguntas abiertas y próximos pasos, más un correo breve que pida al cliente confirmarlas."
+        },
+        "human_responsibility": {
+          "en": "You check every point against what was actually said, keep guesses out of the requirements, and get the customer’s confirmation before acting on the summary.",
+          "es": "Tú compruebas cada punto contra lo que realmente se dijo, dejas las suposiciones fuera de los requisitos y consigues la confirmación del cliente antes de actuar según el resumen."
+        },
+        "practice_data": {
+          "en": "Call notes (invented), Ostara Garden Supply, 40 minutes, with Lena (operations) and Paul (sales):\n- Peak season March to May; volume “maybe doubles” (Paul); no figure confirmed.\n- 70% of orders go to small shops that only receive goods from 8 a.m. to noon.\n- They want same-day dispatch for orders placed before 2 p.m.\n- “Returns are a mess right now” (Lena): no process; returns arrive mixed with new stock.\n- Today they use their own van for local shops; unclear whether that continues.\n- Lena: “Labels must show the shop’s own order number.”\n- Paul mentioned “maybe a second warehouse next year”; not discussed further.\n- Agreed next step: we send a summary by Friday.",
+          "es": "Notas de la llamada (inventadas), Ostara Garden Supply, 40 minutos, con Lena (operaciones) y Paul (ventas):\n- Temporada alta de marzo a mayo; el volumen «quizás se duplica» (Paul); ninguna cifra confirmada.\n- El 70 % de los pedidos va a comercios pequeños que solo reciben mercadería de 8 a 12 h.\n- Quieren despacho en el día para los pedidos hechos antes de las 14 h.\n- «Las devoluciones hoy son un caos» (Lena): no hay proceso; las devoluciones llegan mezcladas con mercadería nueva.\n- Hoy usan su propia camioneta para los comercios cercanos; no está claro si eso sigue.\n- Lena: «Las etiquetas tienen que mostrar el número de pedido del propio comercio.»\n- Paul mencionó «quizás un segundo almacén el año que viene»; no se habló más del tema.\n- Próximo paso acordado: enviamos un resumen antes del viernes."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example): Confirmed needs: (1) same-day dispatch for orders placed before 2 p.m.; (2) delivery to small shops between 8 a.m. and noon (70% of orders); (3) the shop’s own order number on every label. To confirm: peak-season volume (“maybe doubles”; we need monthly figures); whether their van keeps the local deliveries; what a returns process should cover. Not a requirement: the second warehouse (only mentioned). The AI’s summary stated “volume doubles in peak season” and “Ostara requires a returns process within 30 days”; neither was said, so both moved to “to confirm” before the summary went to Lena.",
+          "es": "Ejemplo (ejemplo de FUTURO): Confirmado: (1) despacho en el día para pedidos hechos antes de las 14 h; (2) entrega a comercios pequeños de 8 a 12 h (70 % de los pedidos); (3) el número de pedido del comercio en cada etiqueta. A confirmar: volumen en temporada alta («quizás se duplica»; faltan cifras mensuales); si su camioneta sigue con las entregas cercanas; qué debe cubrir un proceso de devoluciones. No es requisito: el segundo almacén (solo se mencionó). El resumen de la IA afirmaba que «el volumen se duplica en temporada alta» y que «Ostara exige un proceso de devoluciones en 30 días»; nadie lo dijo, así que ambas cosas pasaron a «a confirmar» antes de enviarlo a Lena."
+        },
+        "common_mistakes": [
+          {
+            "en": "Letting a guess or a passing comment become a firm requirement.",
+            "es": "Dejar que una suposición o un comentario al pasar se convierta en un requisito firme."
+          },
+          {
+            "en": "Dropping details that change operations, such as receiving hours or label format.",
+            "es": "Perder detalles que cambian la operación, como el horario de recepción o el formato de las etiquetas."
+          },
+          {
+            "en": "Sending the summary without the open questions.",
+            "es": "Enviar el resumen sin las preguntas abiertas."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Each confirmed need traces to a line in the notes.",
+            "es": "Cada necesidad confirmada sale de una línea de las notas."
+          },
+          {
+            "en": "Guesses are labeled “to confirm”.",
+            "es": "Las suposiciones están marcadas «a confirmar»."
+          },
+          {
+            "en": "Next steps have an owner and a date.",
+            "es": "Los próximos pasos tienen responsable y fecha."
+          },
+          {
+            "en": "The customer could answer “yes” or correct each point in one line.",
+            "es": "El cliente podría responder «sí» o corregir cada punto en una línea."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Turn the confirmed needs into a draft of service requirements with measurable targets and what the customer must provide for each one.",
+            "es": "Convertir las necesidades confirmadas en un borrador de requisitos de servicio con metas medibles y lo que el cliente debe aportar para cada una."
+          },
+          "steps": [
+            {
+              "en": "Ask for each confirmed need as a measurable target (for example, “orders received before 2 p.m. leave the same day”), marked as a proposal.",
+              "es": "Pide cada necesidad confirmada como una meta medible (por ejemplo, «los pedidos recibidos antes de las 14 h salen el mismo día»), marcada como propuesta."
+            },
+            {
+              "en": "List what Ostara must provide for each target: order cut-off, shop hours, label data.",
+              "es": "Lista lo que Ostara debe aportar para cada meta: horario de corte de pedidos, horarios de los comercios, datos para las etiquetas."
+            },
+            {
+              "en": "Mark which targets depend on figures still unconfirmed and keep them out of any contract text.",
+              "es": "Marca qué metas dependen de cifras todavía sin confirmar y déjalas fuera de cualquier texto contractual."
+            }
+          ],
+          "prompt": {
+            "en": "Invented call notes: [paste]. Make three lists: (1) needs the customer clearly stated, quoting the line; (2) things mentioned but not confirmed, written as questions; (3) next steps with an owner and a date. Don’t turn guesses into requirements. Then write a short email to [contact] asking them to confirm or correct list 1 and answer list 2.",
+            "es": "Notas inventadas de la llamada: [pegar]. Arma tres listas: (1) necesidades que el cliente expresó con claridad, citando la línea; (2) cosas mencionadas pero no confirmadas, escritas como preguntas; (3) próximos pasos con responsable y fecha. No conviertas suposiciones en requisitos. Después escribe un correo breve a [contacto] pidiéndole que confirme o corrija la lista 1 y responda la lista 2."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "After your next customer call, summarize your own notes with an approved tool, without personal contact details, and send the summary for the customer to confirm.",
+            "es": "Después de tu próxima llamada con un cliente, resume tus propias notas con una herramienta aprobada, sin datos personales de contacto, y envía el resumen para que el cliente lo confirme."
+          },
+          "simulated": {
+            "en": "Invent notes from a call with a second customer (for example, a pet-food brand with refrigerated items) and run the same process.",
+            "es": "Inventa las notas de una llamada con un segundo cliente (por ejemplo, una marca de alimento para mascotas con productos refrigerados) y haz el mismo proceso."
+          }
+        },
+        "privacy": {
+          "en": "Don’t paste customer contracts, personal contact details or commercially sensitive volumes into a tool your workplace hasn’t approved; use invented or anonymized notes.",
+          "es": "No pegues contratos de clientes, datos personales de contacto ni volúmenes comercialmente sensibles en una herramienta que tu trabajo no aprobó; usa notas inventadas o anonimizadas."
+        },
+        "starter_prompt": {
+          "en": "I work as a logistician and I'm practising with invented notes from a call with a customer.\nTurn the notes into a summary the customer can confirm, in three parts: confirmed needs, points to confirm, and comments that are not requirements. Next to each point, quote the note it comes from and who said it.\nKeep guesses and words like “maybe” as points to confirm; don't turn them into figures or requirements, and don't add anything that wasn't said.\nEnd with the questions to send with the summary and what you are unsure about.\n\n{material}",
+          "es": "Trabajo como especialista en logística y estoy practicando con notas inventadas de una llamada con un cliente.\nConvierte las notas en un resumen que el cliente pueda confirmar, en tres partes: necesidades confirmadas, puntos a confirmar y comentarios que no son requisitos. Junto a cada punto, cita la nota de la que sale y quién lo dijo.\nDeja las suposiciones y las palabras como «quizás» como puntos a confirmar; no las conviertas en cifras ni en requisitos, y no agregues nada que no se haya dicho.\nTermina con las preguntas para enviar junto al resumen y con lo que no tienes claro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "unsupported_conclusion",
+          "ai_answer": {
+            "en": "Summary for Ostara Garden Supply (draft for Lena to confirm)\nConfirmed needs:\n1. Same-day dispatch for orders placed before 2 p.m.\n2. 70% of orders go to small shops that receive only from 8 a.m. to noon; deliveries must fit that window.\n3. Labels must show the shop's own order number (Lena).\n4. Peak season runs March to May, when volume doubles; we need capacity for twice the normal volume.\nTo confirm:\n- Whether their own van keeps doing the local deliveries.\n- What a returns process should cover; today returns arrive mixed with new stock (Lena).\nNot a requirement for now: a possible second warehouse next year (Paul, only mentioned).\n\nUnsure: whether the 8-to-noon window also applies to the other 30% of orders.",
+            "es": "Resumen para Ostara Garden Supply (borrador para que Lena lo confirme)\nNecesidades confirmadas:\n1. Despacho en el día para los pedidos hechos antes de las 14 h.\n2. El 70 % de los pedidos va a comercios pequeños que solo reciben de 8 a 12 h; las entregas tienen que entrar en esa franja.\n3. Las etiquetas tienen que mostrar el número de pedido del propio comercio (Lena).\n4. La temporada alta va de marzo a mayo, cuando el volumen se duplica; necesitamos capacidad para el doble del volumen normal.\nA confirmar:\n- Si su propia camioneta sigue haciendo las entregas cercanas.\n- Qué debería cubrir un proceso de devoluciones; hoy llegan mezcladas con mercadería nueva (Lena).\nNo es un requisito por ahora: un posible segundo almacén el año que viene (Paul, solo lo mencionó).\n\nNo tengo claro: si la franja de 8 a 12 h también se aplica al otro 30 % de los pedidos."
+          },
+          "question": {
+            "en": "What did the AI get wrong in the summary?",
+            "es": "¿En qué se equivocó la IA en el resumen?"
+          },
+          "options": [
+            {
+              "en": "It listed peak-season volume doubling as a confirmed need; Paul only said it “maybe doubles” and no figure was confirmed.",
+              "es": "Puso como necesidad confirmada que el volumen se duplica en temporada alta; Paul solo dijo que «quizás se duplica» y no hay ninguna cifra confirmada."
+            },
+            {
+              "en": "It left out Lena's requirement that labels show the shop's own order number.",
+              "es": "Dejó afuera el requisito de Lena de que las etiquetas muestren el número de pedido del propio comercio."
+            },
+            {
+              "en": "It should have listed the second warehouse as a confirmed need, since Paul raised it on the call.",
+              "es": "Debió poner el segundo almacén como necesidad confirmada, ya que Paul lo planteó en la llamada."
+            }
+          ],
+          "correct": 0,
+          "feedback": {
+            "what": {
+              "en": "Need 4 states that volume doubles from March to May and asks for twice the capacity, but the notes say volume “maybe doubles” (Paul) and “no figure confirmed”.",
+              "es": "La necesidad 4 afirma que el volumen se duplica de marzo a mayo y pide el doble de capacidad, pero las notas dicen que «quizás se duplica» (Paul) y «ninguna cifra confirmada»."
+            },
+            "why": {
+              "en": "Capacity, staff and price may be planned on a guess; if Lena confirms the summary without noticing, the guess becomes a commitment.",
+              "es": "La capacidad, el personal y el precio pueden planificarse sobre una suposición; si Lena confirma el resumen sin notarlo, la suposición se vuelve un compromiso."
+            },
+            "check": {
+              "en": "For each confirmed need, find the note and look for hedging words such as “maybe”, “unclear” or “no figure confirmed”.",
+              "es": "Para cada necesidad confirmada, busca la nota y fíjate si tiene palabras de duda como «quizás», «no está claro» o «ninguna cifra confirmada»."
+            },
+            "fix": {
+              "en": "Move it to “To confirm: peak-season volume (Paul said it maybe doubles); please send monthly figures for last March to May.”",
+              "es": "Pásalo a «A confirmar: volumen de temporada alta (Paul dijo que quizás se duplica); por favor envíen las cifras mensuales de marzo a mayo del año pasado»."
+            },
+            "lesson": {
+              "en": "A “maybe” in the notes stays a question in the summary until the customer gives a figure.",
+              "es": "Un «quizás» en las notas sigue siendo una pregunta en el resumen hasta que el cliente da una cifra."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "when volume doubles",
+              "es": "cuando el volumen se duplica"
+            },
+            "material": {
+              "en": "volume “maybe doubles” (Paul); no figure confirmed",
+              "es": "el volumen «quizás se duplica» (Paul); ninguna cifra confirmada"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "logistician:t3",
+      "statement": {
+        "en": "Manage subcontractor activities, reviewing proposals, developing performance specifications, and serving as liaisons between subcontractors and organizations.",
+        "es": "Gestionar las actividades de los subcontratistas: revisar sus propuestas, elaborar especificaciones de desempeño y actuar como enlace entre los subcontratistas y las organizaciones."
+      },
+      "onet_task_id": "8950",
+      "onet_importance": 4.17,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "review",
+      "mode_note": {
+        "en": "AI can check a subcontractor's proposal against your specification line by line, but it may miss what the fine print implies. You confirm every condition and manage the relationship with the subcontractor.",
+        "es": "La IA puede contrastar línea por línea la propuesta de un subcontratista con tu especificación, pero puede pasar por alto lo que implica la letra chica. Tú confirmas cada condición y manejas la relación con el subcontratista."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Use AI as a second pair of eyes on a check you already do, without handing it the decision.",
+          "es": "Usar la IA como un segundo par de ojos en un control que ya haces, sin darle la decisión."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "A one-page invented proposal from the carrier Redline Haulage to cover your northern routes. It promises 98% on-time delivery but defines “on time” as within 24 hours of the slot, excludes the Saturday deliveries you require, and lists a fuel surcharge with no cap.",
+          "es": "Una propuesta inventada de una página del transportista Redline Haulage para cubrir tus rutas del norte. Promete un 98 % de entregas a tiempo, pero define «a tiempo» como dentro de las 24 horas del turno pactado, excluye las entregas de los sábados que necesitas e incluye un recargo por combustible sin tope."
+        },
+        "steps": [
+          {
+            "en": "Look at the invented document: A one-page invented proposal from the carrier Redline Haulage to cover your northern routes. It promises 98% on-time delivery but defines “on time” as within 24 hours of the slot, excludes the Saturday deliveries you require, and lists a fuel surcharge with no cap.",
+            "es": "Mira el documento inventado: Una propuesta inventada de una página del transportista Redline Haulage para cubrir tus rutas del norte. Promete un 98 % de entregas a tiempo, pero define «a tiempo» como dentro de las 24 horas del turno pactado, excluye las entregas de los sábados que necesitas e incluye un recargo por combustible sin tope."
+          },
+          {
+            "en": "Do your usual check first and list the problems you find.",
+            "es": "Haz primero tu control habitual y lista los problemas que encuentras."
+          },
+          {
+            "en": "Give the assistant the document and your checklist, and ask it to find problems with the exact line of each.",
+            "es": "Dale al asistente el documento y tu lista de control, y pídele que encuentre problemas indicando la línea exacta de cada uno."
+          },
+          {
+            "en": "Compare: which problems did it find that you missed, and which did it invent?",
+            "es": "Compara: ¿qué problemas encontró que se te pasaron, y cuáles inventó?"
+          }
+        ],
+        "output": {
+          "en": "A merged list of real problems, and a note of the AI's false alarms.",
+          "es": "Una lista unificada de problemas reales, y una nota de las falsas alarmas de la IA."
+        },
+        "review": {
+          "en": "Only problems you can point to in the document count. The approval decision is yours.",
+          "es": "Solo cuentan los problemas que puedes señalar en el documento. La decisión de aprobar es tuya."
+        },
+        "success": {
+          "en": "You know whether the AI helps this check (finds real issues) or only adds noise.",
+          "es": "Sabes si la IA ayuda en este control (encuentra problemas reales) o solo agrega ruido."
+        },
+        "mobile": {
+          "en": "Paste a short section only; do the full review on a computer.",
+          "es": "Pega solo una sección corta; haz la revisión completa en la computadora."
+        },
+        "prompt": {
+          "en": "Act as a careful second reviewer for someone whose role is: logistician (logistics analyst or coordinator).\nChecklist: [paste your checklist].\nInvented document: [paste the practice material].\nList every possible problem with the exact line and which checklist item it breaks. If you are not sure, say \"uncertain\". Do not rewrite the document.",
+          "es": "Actúa como segundo revisor cuidadoso para una persona que trabaja como especialista en logística (analista o coordinador/a).\nLista de control: [pega tu lista].\nDocumento inventado: [pega el material de práctica].\nLista cada posible problema con la línea exacta y qué punto de la lista incumple. Si no estás seguro, di «dudoso». No reescribas el documento."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Check a subcontractor’s proposal against your specification line by line, comparing definitions and fine print, not just the headline numbers.",
+          "es": "Revisar línea por línea la propuesta de un subcontratista contra tu especificación, comparando definiciones y letra chica, no solo los números de portada."
+        },
+        "skills": [
+          "verify",
+          "brief"
+        ],
+        "prerequisites": [
+          "verify"
+        ],
+        "assist": {
+          "en": "An AI assistant can compare the proposal with your specification line by line and list each gap next to the clause it comes from.",
+          "es": "Un asistente de IA puede contrastar la propuesta con tu especificación línea por línea y listar cada diferencia junto a la cláusula de la que sale."
+        },
+        "human_responsibility": {
+          "en": "You read the definitions and fine print yourself, decide which gaps are deal-breakers, refer legal or insurance questions, and handle the negotiation and the relationship with the subcontractor.",
+          "es": "Tú lees las definiciones y la letra chica, decides qué diferencias son excluyentes, derivas las preguntas legales o de seguros, y manejas la negociación y la relación con el subcontratista."
+        },
+        "practice_data": {
+          "en": "Your specification (invented), northern routes: deliveries Monday to Saturday; “on time” = within the agreed 2-hour slot; on-time target 95%; fuel surcharge capped at 8% of the base rate; penalty of 2% of the monthly invoice for each point below target; 15 stores, about 120 deliveries a week.\nRedline Haulage proposal (invented), excerpts:\n1. Service: Monday to Friday deliveries to all northern stores.\n2. Performance: 98% on-time delivery. On time means delivered within 24 hours of the scheduled slot.\n3. Fuel surcharge: adjusted monthly according to fuel prices.\n4. Rate: USD 2,850 per week for up to 130 deliveries; extra deliveries USD 28 each.\n5. Liability: limited to USD 5,000 per incident.\n6. Penalties: none stated.",
+          "es": "Tu especificación (inventada), rutas del norte: entregas de lunes a sábado; «a tiempo» = dentro del turno pactado de 2 horas; meta de puntualidad 95 %; recargo por combustible con tope del 8 % de la tarifa base; multa del 2 % de la factura mensual por cada punto por debajo de la meta; 15 tiendas, unas 120 entregas por semana.\nPropuesta de Redline Haulage (inventada), fragmentos:\n1. Servicio: entregas de lunes a viernes en todas las tiendas del norte.\n2. Desempeño: 98 % de entregas a tiempo. A tiempo significa entregado dentro de las 24 horas del turno programado.\n3. Recargo por combustible: se ajusta cada mes según el precio del combustible.\n4. Tarifa: USD 2.850 por semana hasta 130 entregas; entregas adicionales a USD 28 cada una.\n5. Responsabilidad: limitada a USD 5.000 por incidente.\n6. Multas: no se mencionan."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example): Gaps against our specification: (1) No Saturday deliveries (item 1); we require Monday to Saturday. (2) “On time” means within 24 hours (item 2), not our 2-hour slot, so their 98% can’t be compared with our 95% target. (3) The fuel surcharge has no cap (item 3); we require at most 8%. (4) No penalties (item 6). To ask Redline: a Saturday price, their on-time rate measured on 2-hour slots, a surcharge cap. Liability limit (item 5): refer to whoever handles insurance. The AI listed “98% beats our 95% target” as a strength; reading the definition showed the two figures measure different things.",
+          "es": "Ejemplo (ejemplo de FUTURO): Diferencias con nuestra especificación: (1) sin entregas los sábados (punto 1); exigimos de lunes a sábado. (2) «A tiempo» es dentro de 24 horas (punto 2), no nuestro turno de 2 horas: su 98 % no es comparable con nuestra meta del 95 %. (3) Recargo por combustible sin tope (punto 3); exigimos un máximo del 8 %. (4) Sin multas (punto 6). Preguntar a Redline: precio de los sábados, puntualidad medida en turnos de 2 horas, tope de recargo. Responsabilidad (punto 5): derivar a quien maneja los seguros. La IA puso «98 % supera nuestra meta del 95 %» como fortaleza; leer la definición mostró que las dos cifras miden cosas distintas."
+        },
+        "common_mistakes": [
+          {
+            "en": "Comparing headline numbers without reading how they are defined.",
+            "es": "Comparar los números de portada sin leer cómo se definen."
+          },
+          {
+            "en": "Missing what the proposal leaves out (penalties, Saturdays).",
+            "es": "No ver lo que la propuesta deja fuera (multas, sábados)."
+          },
+          {
+            "en": "Giving your own legal view on liability instead of referring it.",
+            "es": "Dar tu propia opinión legal sobre la responsabilidad en lugar de derivarla."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Each gap cites the proposal item and the line of your specification.",
+            "es": "Cada diferencia cita el punto de la propuesta y la línea de tu especificación."
+          },
+          {
+            "en": "Definitions are compared, not just figures.",
+            "es": "Se comparan definiciones, no solo cifras."
+          },
+          {
+            "en": "What the proposal leaves out is listed as a gap.",
+            "es": "Lo que la propuesta deja fuera figura como diferencia."
+          },
+          {
+            "en": "Each question for the subcontractor can be answered with a number or a yes/no.",
+            "es": "Cada pregunta al subcontratista se puede responder con un número o con sí o no."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Draft a counter-proposal and compare two carriers on exactly the same terms, so the cheaper headline price doesn’t win by default.",
+            "es": "Redactar una contrapropuesta y comparar dos transportistas en exactamente las mismas condiciones, para que el precio de portada más bajo no gane por defecto."
+          },
+          "steps": [
+            {
+              "en": "Write the clauses you would ask Redline to change, with your specification as the reference.",
+              "es": "Escribe las cláusulas que pedirías cambiar a Redline, con tu especificación como referencia."
+            },
+            {
+              "en": "Invent a second carrier’s proposal and ask the AI to restate both in your definitions (2-hour slots, Monday to Saturday, capped surcharge).",
+              "es": "Inventa la propuesta de un segundo transportista y pide a la IA que exprese las dos con tus definiciones (turnos de 2 horas, de lunes a sábado, recargo con tope)."
+            },
+            {
+              "en": "Check the restated figures yourself and list what you still need from each carrier.",
+              "es": "Comprueba tú las cifras reexpresadas y lista lo que todavía necesitas de cada transportista."
+            }
+          ],
+          "prompt": {
+            "en": "Our specification: [paste]. Subcontractor proposal (invented): [paste]. For each line of our specification, say whether the proposal meets it, doesn’t, or says nothing, quoting the proposal item. Compare definitions, not just numbers. List the questions to send the subcontractor. Mark anything that needs legal or insurance review. Don’t give a recommendation.",
+            "es": "Nuestra especificación: [pegar]. Propuesta del subcontratista (inventada): [pegar]. Para cada línea de nuestra especificación, di si la propuesta la cumple, no la cumple o no dice nada, citando el punto de la propuesta. Compara definiciones, no solo números. Lista las preguntas para enviar al subcontratista. Marca lo que necesite revisión legal o de seguros. No des una recomendación."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Review one subcontractor proposal at your workplace against your specification with an approved tool, if your rules allow it, and keep the negotiation in your hands.",
+            "es": "Revisa una propuesta de subcontratista de tu trabajo contra tu especificación con una herramienta aprobada, si tus reglas lo permiten, y quédate tú con la negociación."
+          },
+          "simulated": {
+            "en": "Invent a proposal from a warehouse-staffing agency and a specification to check it against, with two hidden gaps.",
+            "es": "Inventa la propuesta de una agencia de personal para almacenes y una especificación para revisarla, con dos diferencias escondidas."
+          }
+        },
+        "privacy": {
+          "en": "Subcontractor proposals and rates are confidential: practice with invented ones and use only approved tools for the ones from your workplace.",
+          "es": "Las propuestas y tarifas de subcontratistas son confidenciales: practica con inventadas y usa solo herramientas aprobadas para las de tu trabajo."
+        },
+        "starter_prompt": {
+          "en": "I work as a logistician and I'm practising with an invented specification and an invented subcontractor proposal.\nCompare the proposal with the specification line by line: service days, how “on time” is defined, on-time target, fuel surcharge, rate and volume, penalties and liability.\nFor each line, quote both texts, including definitions and fine print, and say whether it matches, differs or is missing.\nDo not give a legal opinion on liability or insurance; mark it for referral.\nEnd with questions to ask the subcontractor and what you are unsure about.\n\n{material}",
+          "es": "Trabajo como especialista en logística y estoy practicando con una especificación y una propuesta de un subcontratista, ambas inventadas.\nCompara la propuesta con la especificación línea por línea: días de servicio, cómo se define «a tiempo», meta de puntualidad, recargo por combustible, tarifa y volumen, multas y responsabilidad.\nEn cada línea, cita los dos textos, incluidas las definiciones y la letra chica, y di si coincide, si difiere o si falta.\nNo des una opinión legal sobre responsabilidad ni seguros; márcalo para derivar.\nTermina con preguntas para el subcontratista y con lo que no tienes claro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 3,
+          "error_type": "misinterpretation",
+          "ai_answer": {
+            "en": "Comparison with your specification:\n- Days: the proposal covers Monday to Friday (item 1); you require Monday to Saturday. Gap: ask for a Saturday price.\n- On time: Redline offers 98% on-time delivery (item 2), above your 95% target. Strength.\n- Fuel surcharge: adjusted monthly with no cap (item 3); you require at most 8% of the base rate. Gap.\n- Rate: USD 2,850 a week covers up to 130 deliveries (item 4); your volume is about 120 a week, so it fits.\n- Penalties: none stated (item 6); your specification sets 2% of the monthly invoice for each point below target. Gap.\n- Liability: limited to USD 5,000 per incident (item 5). Refer to whoever handles insurance.\n\nUnsure: how often your weekly volume goes above 130.",
+            "es": "Comparación con tu especificación:\n- Días: la propuesta cubre de lunes a viernes (punto 1); tú pides de lunes a sábado. Diferencia: pedir precio para los sábados.\n- Puntualidad: Redline ofrece 98 % de entregas a tiempo (punto 2), por encima de tu meta del 95 %. Fortaleza.\n- Recargo por combustible: se ajusta cada mes sin tope (punto 3); tú pides como máximo el 8 % de la tarifa base. Diferencia.\n- Tarifa: USD 2.850 por semana cubre hasta 130 entregas (punto 4); tu volumen es de unas 120 por semana, así que alcanza.\n- Multas: no se mencionan (punto 6); tu especificación fija el 2 % de la factura mensual por cada punto por debajo de la meta. Diferencia.\n- Responsabilidad: limitada a USD 5.000 por incidente (punto 5). Derivar a quien maneja los seguros.\n\nNo tengo claro: con qué frecuencia tu volumen semanal supera las 130."
+          },
+          "question": {
+            "en": "What did the AI get wrong in the comparison?",
+            "es": "¿En qué se equivocó la IA en la comparación?"
+          },
+          "options": [
+            {
+              "en": "It said the USD 2,850 rate covers your volume, but about 120 deliveries a week is more than the 130 included.",
+              "es": "Dijo que la tarifa de USD 2.850 cubre tu volumen, pero unas 120 entregas por semana superan las 130 incluidas."
+            },
+            {
+              "en": "It should have given its own legal view on the USD 5,000 liability limit instead of referring it.",
+              "es": "Debió dar su propia opinión legal sobre el límite de responsabilidad de USD 5.000 en lugar de derivarlo."
+            },
+            {
+              "en": "It called Redline's 98% a strength, but their “on time” means within 24 hours of the slot, not within your 2-hour slot, so the figures can't be compared.",
+              "es": "Llamó fortaleza al 98 % de Redline, pero para ellos «a tiempo» significa dentro de las 24 horas del turno, no dentro de tu turno de 2 horas, así que las cifras no se pueden comparar."
+            }
+          ],
+          "correct": 2,
+          "feedback": {
+            "what": {
+              "en": "The on-time line compares 98% with your 95% target, but item 2 defines on time as “within 24 hours of the scheduled slot”, while your specification means within the agreed 2-hour slot.",
+              "es": "La línea de puntualidad compara el 98 % con tu meta del 95 %, pero el punto 2 define a tiempo como «dentro de las 24 horas del turno programado», mientras tu especificación habla del turno pactado de 2 horas."
+            },
+            "why": {
+              "en": "Stores waiting for a 2-hour slot could get deliveries a day late while Redline still reports 98%; a weak term ends up listed as a strength.",
+              "es": "Las tiendas que esperan un turno de 2 horas podrían recibir con un día de demora mientras Redline sigue informando 98 %; una condición débil termina listada como fortaleza."
+            },
+            "check": {
+              "en": "Before comparing any two percentages, read how each side defines what is being counted; here, item 2 and the “on time” line of your specification.",
+              "es": "Antes de comparar dos porcentajes, lee cómo define cada parte lo que se cuenta; aquí, el punto 2 y la línea «a tiempo» de tu especificación."
+            },
+            "fix": {
+              "en": "Change it to a gap and ask Redline for their on-time rate measured against 2-hour slots. Ask the AI to quote the definition behind every figure it compares.",
+              "es": "Cámbialo a diferencia y pide a Redline su puntualidad medida sobre turnos de 2 horas. Pide a la IA que cite la definición detrás de cada cifra que compara."
+            },
+            "lesson": {
+              "en": "Two numbers with the same label can measure different things; compare the definitions before the figures.",
+              "es": "Dos cifras con el mismo nombre pueden medir cosas distintas: compara las definiciones antes que los números."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "Redline offers 98% on-time delivery (item 2), above your 95% target. Strength.",
+              "es": "Redline ofrece 98 % de entregas a tiempo (punto 2), por encima de tu meta del 95 %. Fortaleza."
+            },
+            "material": {
+              "en": "On time means delivered within 24 hours of the scheduled slot.",
+              "es": "A tiempo significa entregado dentro de las 24 horas del turno programado."
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "logistician:t4",
+      "statement": {
+        "en": "Develop proposals that include documentation for estimates.",
+        "es": "Elaborar propuestas que incluyan la documentación de respaldo de las estimaciones."
+      },
+      "onet_task_id": "8943",
+      "onet_importance": 4.13,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "draft",
+      "mode_note": {
+        "en": "AI can draft the proposal text and set out the estimate's assumptions clearly. You check every rate and calculation, because the customer will hold you to them.",
+        "es": "La IA puede redactar el texto de la propuesta y dejar claros los supuestos de la estimación. Tú compruebas cada tarifa y cada cálculo, porque el cliente te los va a exigir."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Produce a first draft for this task in a fraction of the usual time, and keep the final say.",
+          "es": "Producir un primer borrador para esta tarea en una fracción del tiempo habitual, y quedarte con la última palabra."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "Ostara Garden Supply asks for a quote to store 600 pallets and ship about 250 orders a week. Your invented rates: USD 14 per pallet per month, USD 3.20 per order picked, and transport estimated at USD 1,900 a week; the estimate assumes returns stay under 10%.",
+          "es": "Ostara Garden Supply pide una cotización para almacenar 600 pallets y despachar unos 250 pedidos por semana. Tus tarifas inventadas: USD 14 por pallet por mes, USD 3,20 por pedido preparado y un transporte estimado en USD 1.900 por semana; la estimación supone que las devoluciones no superan el 10 %."
+        },
+        "steps": [
+          {
+            "en": "Read the invented material: Ostara Garden Supply asks for a quote to store 600 pallets and ship about 250 orders a week. Your invented rates: USD 14 per pallet per month, USD 3.20 per order picked, and transport estimated at USD 1,900 a week; the estimate assumes returns stay under 10%.",
+            "es": "Lee el material inventado: Ostara Garden Supply pide una cotización para almacenar 600 pallets y despachar unos 250 pedidos por semana. Tus tarifas inventadas: USD 14 por pallet por mes, USD 3,20 por pedido preparado y un transporte estimado en USD 1.900 por semana; la estimación supone que las devoluciones no superan el 10 %."
+          },
+          {
+            "en": "Write down, in three lines, what a good result must say and what it must never say.",
+            "es": "Anota en tres líneas qué debe decir un buen resultado y qué no debe decir nunca."
+          },
+          {
+            "en": "Give the assistant the template below, filled in with the invented details, and ask for two versions with different tones.",
+            "es": "Dale al asistente la plantilla de abajo, completada con los datos inventados, y pídele dos versiones con tonos distintos."
+          },
+          {
+            "en": "Pick the better one and edit it as if it were going out under your name.",
+            "es": "Elige la mejor y edítala como si fuera a salir con tu nombre."
+          },
+          {
+            "en": "Note how long it took and what you had to fix.",
+            "es": "Anota cuánto tardaste y qué tuviste que corregir."
+          }
+        ],
+        "output": {
+          "en": "A draft you would be willing to send, plus a list of what you corrected.",
+          "es": "Un borrador que estarías dispuesto/a a enviar, más una lista de lo que corregiste."
+        },
+        "review": {
+          "en": "Check every name, date, number and promise against the invented material. Remove anything the material doesn't support.",
+          "es": "Revisa cada nombre, fecha, cifra y compromiso contra el material inventado. Quita todo lo que el material no respalde."
+        },
+        "success": {
+          "en": "The final text is accurate, sounds like you, and took less time than writing it from scratch.",
+          "es": "El texto final es correcto, suena a ti y te llevó menos tiempo que escribirlo desde cero."
+        },
+        "mobile": {
+          "en": "Do it in the assistant's phone app; dictate the three lines instead of typing them.",
+          "es": "Hazlo en la app del asistente en el celular; dicta las tres líneas en lugar de escribirlas."
+        },
+        "prompt": {
+          "en": "My role: logistician (logistics analyst or coordinator). The task: develop proposals that include documentation for estimates.\nSituation (invented): [paste the practice material].\nWrite a draft for [who will read it]. Tone: [formal / warm / brief]. Length: [about 120 words].\nMust include: [key points]. Must not include: [anything not confirmed].\nGive two versions, then list any assumption you made.",
+          "es": "Estás ayudando a una persona que trabaja como especialista en logística (analista o coordinador/a) con esta tarea: elaborar propuestas que incluyan la documentación de respaldo de las estimaciones.\nSituación (inventada): [pega el material de práctica].\nEscribe un borrador para [quién lo va a leer]. Tono: [formal / cálido / breve]. Largo: [unas 120 palabras].\nDebe incluir: [puntos clave]. No debe incluir: [nada que no esté confirmado].\nDame dos versiones y luego lista cualquier supuesto que hayas hecho."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Draft a proposal whose estimate shows every calculation and assumption, and recalculate it before the customer holds you to it.",
+          "es": "Redactar una propuesta cuya estimación muestre cada cálculo y supuesto, y recalcularla antes de que el cliente te la exija."
+        },
+        "skills": [
+          "verify",
+          "digital"
+        ],
+        "prerequisites": [
+          "verify"
+        ],
+        "assist": {
+          "en": "An AI assistant can draft the proposal text, lay out the estimate as a clear table and write the assumptions and exclusions in plain language.",
+          "es": "Un asistente de IA puede redactar el texto de la propuesta, presentar la estimación en una tabla clara y escribir los supuestos y exclusiones en lenguaje sencillo."
+        },
+        "human_responsibility": {
+          "en": "You check every rate and calculation, make sure the assumptions, exclusions and validity are stated, and get the price approved before it goes to the customer.",
+          "es": "Tú compruebas cada tarifa y cada cálculo, te aseguras de que estén los supuestos, las exclusiones y la vigencia, y consigues la aprobación del precio antes de que llegue al cliente."
+        },
+        "practice_data": {
+          "en": "Request (invented): Ostara Garden Supply wants a quote to store 600 pallets and ship about 250 orders a week, starting March 1.\nYour rates (invented): storage USD 14 per pallet per month; picking USD 3.20 per order; transport estimated at USD 1,900 per week for the current delivery zones.\nPricing rule: one month = 52 ÷ 12 weeks (about 4.33).\nAssumptions to state: returns under 10% of orders; orders received before 2 p.m. leave the same day; peak-season volumes (March–May) to be reviewed.\nNot included: returns handling above 10%, special packaging, deliveries outside the current zones.\nValidity of the quote: 30 days.",
+          "es": "Pedido (inventado): Ostara Garden Supply quiere una cotización para almacenar 600 pallets y despachar unos 250 pedidos por semana, desde el 1 de marzo.\nTus tarifas (inventadas): almacenamiento USD 14 por pallet por mes; preparación USD 3,20 por pedido; transporte estimado en USD 1.900 por semana para las zonas de entrega actuales.\nRegla de precios: un mes = 52 ÷ 12 semanas (unas 4,33).\nSupuestos a declarar: devoluciones por debajo del 10 % de los pedidos; los pedidos recibidos antes de las 14 h salen el mismo día; los volúmenes de temporada alta (marzo a mayo) se revisarán.\nNo incluye: manejo de devoluciones por encima del 10 %, embalaje especial, entregas fuera de las zonas actuales.\nVigencia de la cotización: 30 días."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example): Monthly estimate: storage 600 × USD 14 = USD 8,400; picking 250 × USD 3.20 = USD 800 a week; transport USD 1,900 a week; weekly items USD 2,700 × 52 ÷ 12 = USD 11,700 a month. Total: about USD 20,100 a month, valid for 30 days. Assumptions: returns under 10%; current delivery zones; peak-season volumes reviewed in February. The AI’s draft multiplied weekly costs by 4 (total USD 19,200, which is USD 900 a month too low) and described the rate as “fixed for 12 months”; recalculating and checking the validity rule caught both.",
+          "es": "Ejemplo (ejemplo de FUTURO): Estimación mensual: almacenamiento 600 × USD 14 = USD 8.400; preparación 250 × USD 3,20 = USD 800 por semana; transporte USD 1.900 por semana; conceptos semanales USD 2.700 × 52 ÷ 12 = USD 11.700 por mes. Total: unos USD 20.100 por mes, con vigencia de 30 días. Supuestos: devoluciones por debajo del 10 %; zonas de entrega actuales; volúmenes de temporada alta revisados en febrero. El borrador de la IA multiplicaba los costos semanales por 4 (total USD 19.200, USD 900 por mes menos de lo correcto) y presentaba la tarifa como «fija por 12 meses»; recalcular y revisar la regla de vigencia detectó las dos cosas."
+        },
+        "common_mistakes": [
+          {
+            "en": "Converting weekly costs to monthly with 4 weeks instead of 52 ÷ 12.",
+            "es": "Pasar costos semanales a mensuales con 4 semanas en lugar de 52 ÷ 12."
+          },
+          {
+            "en": "Leaving the assumptions out of the text, so the customer reads the estimate as fixed.",
+            "es": "Dejar los supuestos fuera del texto, de modo que el cliente lee la estimación como precio cerrado."
+          },
+          {
+            "en": "Letting the draft promise a price period or a service level nobody approved.",
+            "es": "Dejar que el borrador prometa un período de precio o un nivel de servicio que nadie aprobó."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "You recalculated each line and the total yourself.",
+            "es": "Recalculaste tú cada línea y el total."
+          },
+          {
+            "en": "The weekly-to-monthly conversion follows the pricing rule.",
+            "es": "El paso de semanal a mensual sigue la regla de precios."
+          },
+          {
+            "en": "Assumptions, exclusions and validity are all in the document.",
+            "es": "Los supuestos, las exclusiones y la vigencia están en el documento."
+          },
+          {
+            "en": "Nothing is promised beyond the rates and conditions you were given.",
+            "es": "No se promete nada más allá de las tarifas y condiciones que tenías."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Add a sensitivity section that shows the customer how the monthly price moves if volume or returns change, so the assumptions do visible work.",
+            "es": "Agregar una sección de sensibilidad que muestre al cliente cómo cambia el precio mensual si cambian el volumen o las devoluciones, para que los supuestos se vean en acción."
+          },
+          "steps": [
+            {
+              "en": "Build a small sheet with the three cost lines as formulas, using the 52 ÷ 12 rule.",
+              "es": "Arma una hoja pequeña con las tres líneas de costo como fórmulas, con la regla de 52 ÷ 12."
+            },
+            {
+              "en": "Calculate the total with 400 orders a week in peak season, and with returns at 15% using an invented returns rate (for example, USD 4.50 per return above the 10%).",
+              "es": "Calcula el total con 400 pedidos por semana en temporada alta, y con devoluciones del 15 % usando una tarifa inventada (por ejemplo, USD 4,50 por devolución por encima del 10 %)."
+            },
+            {
+              "en": "Ask the AI for two plain sentences explaining the sensitivity, then check every figure in them.",
+              "es": "Pide a la IA dos oraciones sencillas que expliquen la sensibilidad, y después comprueba cada cifra que usen."
+            }
+          ],
+          "prompt": {
+            "en": "Rates (invented): [rates]. Volumes: [volumes]. Pricing rules: [for example, one month = 52 ÷ 12 weeks]. Write a proposal section with a cost table that shows each calculation, the monthly total, assumptions, exclusions and validity. Show the arithmetic for every line. Don’t add discounts, commitments or service levels I didn’t give you.",
+            "es": "Tarifas (inventadas): [tarifas]. Volúmenes: [volúmenes]. Reglas de precios: [por ejemplo, un mes = 52 ÷ 12 semanas]. Escribe una sección de propuesta con una tabla de costos que muestre cada cálculo, el total mensual, los supuestos, las exclusiones y la vigencia. Muestra la cuenta de cada línea. No agregues descuentos, compromisos ni niveles de servicio que yo no te haya dado."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Draft your next proposal text with an approved tool, enter the rates yourself, and have the estimate checked by whoever approves pricing.",
+            "es": "Redacta el texto de tu próxima propuesta con una herramienta aprobada, carga tú las tarifas y haz que revise la estimación quien aprueba los precios."
+          },
+          "simulated": {
+            "en": "Invent a second request (for example, 200 pallets of frozen goods at a higher storage rate) and write the proposal.",
+            "es": "Inventa un segundo pedido (por ejemplo, 200 pallets de congelados con una tarifa de almacenamiento más alta) y escribe la propuesta."
+          }
+        },
+        "privacy": {
+          "en": "Rates, margins and customer volumes are commercially sensitive: don’t paste them into a tool your workplace hasn’t approved.",
+          "es": "Las tarifas, los márgenes y los volúmenes de clientes son información comercial sensible: no los pegues en una herramienta que tu trabajo no aprobó."
+        },
+        "starter_prompt": {
+          "en": "I work as a logistician and I'm practising with an invented quote request, invented rates and a pricing rule.\nDraft the estimate section of a proposal:\n1) Calculate each cost line and the monthly total, showing every multiplication.\n2) Convert weekly costs to monthly using the pricing rule in the material.\n3) State the assumptions, what is not included and the validity exactly as given.\nDon't promise any price period or service level that isn't in the material; someone else approves the price before it goes out.\nTell me which figures you are least sure about.\n\n{material}",
+          "es": "Trabajo como especialista en logística y estoy practicando con un pedido de cotización, tarifas y una regla de precios, todo inventado.\nRedacta la sección de estimación de una propuesta:\n1) Calcula cada línea de costo y el total mensual, mostrando cada multiplicación.\n2) Pasa los costos semanales a mensuales con la regla de precios del material.\n3) Declara los supuestos, lo que no incluye y la vigencia tal como aparecen.\nNo prometas ningún período de precio ni nivel de servicio que no esté en el material; el precio lo aprueba otra persona antes de enviarlo.\nDime de qué cifras estás menos seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "calculation",
+          "ai_answer": {
+            "en": "Estimate for Ostara Garden Supply (from March 1)\nStorage: 600 pallets × USD 14 = USD 8,400 a month.\nPicking: 250 orders × USD 3.20 = USD 800 a week.\nTransport: USD 1,900 a week for the current delivery zones.\nWeekly items: USD 800 + USD 1,900 = USD 2,700 a week × 4 weeks = USD 10,800 a month.\nTotal: USD 19,200 a month.\nAssumptions: returns under 10% of orders; orders received before 2 p.m. leave the same day; peak-season volumes (March–May) to be reviewed.\nNot included: returns handling above 10%, special packaging, deliveries outside the current zones.\nValid for 30 days.\n\nUnsure: whether 250 orders a week holds in peak season.",
+            "es": "Estimación para Ostara Garden Supply (desde el 1 de marzo)\nAlmacenamiento: 600 pallets × USD 14 = USD 8.400 por mes.\nPreparación: 250 pedidos × USD 3,20 = USD 800 por semana.\nTransporte: USD 1.900 por semana para las zonas de entrega actuales.\nCostos semanales: USD 800 + USD 1.900 = USD 2.700 por semana × 4 semanas = USD 10.800 por mes.\nTotal: USD 19.200 por mes.\nSupuestos: devoluciones por debajo del 10 % de los pedidos; los pedidos recibidos antes de las 14 h salen el mismo día; los volúmenes de temporada alta (marzo a mayo) se revisarán.\nNo incluye: manejo de devoluciones por encima del 10 %, embalaje especial, entregas fuera de las zonas actuales.\nVigencia: 30 días.\n\nNo estoy seguro: si los 250 pedidos por semana se mantienen en temporada alta."
+          },
+          "question": {
+            "en": "What did the AI get wrong in the estimate?",
+            "es": "¿En qué se equivocó la IA en la estimación?"
+          },
+          "options": [
+            {
+              "en": "The storage line is wrong: 600 × USD 14 is USD 7,400 a month.",
+              "es": "La línea de almacenamiento está mal: 600 × USD 14 da USD 7.400 por mes."
+            },
+            {
+              "en": "It turned weekly costs into monthly with 4 weeks; the rule is 52 ÷ 12, so USD 2,700 a week is USD 11,700 a month and the total is USD 20,100.",
+              "es": "Pasó los costos semanales a mensuales con 4 semanas; la regla es 52 ÷ 12, así que USD 2.700 por semana son USD 11.700 por mes y el total es USD 20.100."
+            },
+            {
+              "en": "It left out the 30-day validity of the quote.",
+              "es": "Omitió la vigencia de 30 días de la cotización."
+            }
+          ],
+          "correct": 1,
+          "feedback": {
+            "what": {
+              "en": "The weekly items were multiplied by 4 (USD 10,800), but the pricing rule says one month = 52 ÷ 12 weeks: USD 2,700 × 52 ÷ 12 = USD 11,700, so the total is USD 20,100, not USD 19,200.",
+              "es": "Los costos semanales se multiplicaron por 4 (USD 10.800), pero la regla dice que un mes = 52 ÷ 12 semanas: USD 2.700 × 52 ÷ 12 = USD 11.700, así que el total es USD 20.100, no USD 19.200."
+            },
+            "why": {
+              "en": "The quote would be USD 900 a month too low; once the customer accepts it, that gap comes out of the margin for as long as the contract runs.",
+              "es": "La cotización quedaría USD 900 por mes por debajo; una vez que el cliente la acepta, esa diferencia sale del margen mientras dure el contrato."
+            },
+            "check": {
+              "en": "Redo every multiplication yourself and look for the pricing rule in the material; any conversion between weeks and months must use it.",
+              "es": "Rehaz tú cada multiplicación y busca la regla de precios en el material; cualquier conversión entre semanas y meses tiene que usarla."
+            },
+            "fix": {
+              "en": "Change the line to “USD 2,700 × 52 ÷ 12 = USD 11,700 a month” and the total to USD 20,100, then ask the AI to state which rule it used for each conversion.",
+              "es": "Cambia la línea por «USD 2.700 × 52 ÷ 12 = USD 11.700 por mes» y el total por USD 20.100; luego pide a la IA que diga qué regla usó en cada conversión."
+            },
+            "lesson": {
+              "en": "A month is not four weeks; check every unit conversion against your own pricing rule.",
+              "es": "Un mes no son cuatro semanas: revisa cada conversión de unidades con tu propia regla de precios."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "USD 2,700 a week × 4 weeks = USD 10,800 a month",
+              "es": "USD 2.700 por semana × 4 semanas = USD 10.800 por mes"
+            },
+            "material": {
+              "en": "one month = 52 ÷ 12 weeks",
+              "es": "un mes = 52 ÷ 12 semanas"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "logistician:t5",
+      "statement": {
+        "en": "Review logistics performance with customers against targets, benchmarks, and service agreements.",
+        "es": "Revisar con los clientes el desempeño logístico frente a metas, referencias y acuerdos de nivel de servicio."
+      },
+      "onet_task_id": "8937",
+      "onet_importance": 4.12,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "data",
+      "mode_note": {
+        "en": "AI can calculate rates against targets and draft talking points, but a wrong formula changes the story. Check the figures before you review them with the customer.",
+        "es": "La IA puede calcular indicadores frente a las metas y preparar puntos para la conversación, pero una fórmula mal hecha cambia la historia. Comprueba las cifras antes de revisarlas con el cliente."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Use AI to organize or check records faster, while you verify every number.",
+          "es": "Usar IA para ordenar o revisar registros más rápido, mientras tú verificas cada cifra."
+        },
+        "minutes": 25,
+        "input": {
+          "en": "6 weeks of invented results for Halverson Home Goods with columns Week, Orders shipped, Shipped on time, Order accuracy (%) and On-time target (95%); week 3 shows more orders on time than orders shipped, and week 5 has no accuracy figure.",
+          "es": "6 semanas de resultados inventados de Halverson Home Goods con las columnas Semana, Pedidos despachados, Despachados a tiempo, Exactitud de pedidos (%) y Meta de puntualidad (95 %); la semana 3 tiene más pedidos a tiempo que pedidos despachados y la semana 5 no tiene dato de exactitud."
+        },
+        "steps": [
+          {
+            "en": "Build the small invented table: 6 weeks of invented results for Halverson Home Goods with columns Week, Orders shipped, Shipped on time, Order accuracy (%) and On-time target (95%); week 3 shows more orders on time than orders shipped, and week 5 has no accuracy figure.",
+            "es": "Arma la tabla pequeña inventada: 6 semanas de resultados inventados de Halverson Home Goods con las columnas Semana, Pedidos despachados, Despachados a tiempo, Exactitud de pedidos (%) y Meta de puntualidad (95 %); la semana 3 tiene más pedidos a tiempo que pedidos despachados y la semana 5 no tiene dato de exactitud."
+          },
+          {
+            "en": "Ask the assistant to do the calculation or check the task needs, showing its working line by line.",
+            "es": "Pídele al asistente que haga el cálculo o el control que necesita la tarea, mostrando el cálculo línea por línea."
+          },
+          {
+            "en": "Redo at least three key figures yourself and mark every figure where the AI was wrong.",
+            "es": "Rehaz tú al menos tres cifras clave y marca cada cifra en la que la IA se equivocó."
+          },
+          {
+            "en": "Ask which rows it was least sure about, and what could go wrong with this method (empty cells, duplicates, different formats).",
+            "es": "Pregúntale de qué filas estaba menos seguro y qué podría salir mal con este método (celdas vacías, duplicados, formatos distintos)."
+          }
+        ],
+        "output": {
+          "en": "The result with the figures you rechecked by hand and a note of what the AI got wrong.",
+          "es": "El resultado con las cifras que comprobaste a mano y una nota de lo que la IA hizo mal."
+        },
+        "review": {
+          "en": "Recalculate at least three results yourself. If one doesn't match, the method isn't ready.",
+          "es": "Recalcula tú al menos tres resultados. Si uno no coincide, el método no está listo."
+        },
+        "success": {
+          "en": "Your hand checks match and you can explain to a colleague how you checked the AI’s figures.",
+          "es": "Tus controles a mano coinciden y puedes explicarle a un/a colega cómo comprobaste las cifras de la IA."
+        },
+        "mobile": {
+          "en": "On a phone, paste the table straight into the chat: you don’t need a spreadsheet app. Check the figures with the phone’s calculator.",
+          "es": "En el celular, pega la tabla directamente en el chat: no necesitas una app de hojas de cálculo. Comprueba las cifras con la calculadora del teléfono."
+        },
+        "prompt": {
+          "en": "My role: logistician (logistics analyst or coordinator). Using only this invented table:\n[paste the practice material]\nI need to [what the task asks: for example a total by month / find the differences / flag values over X].\nDo it and show your working line by line so I can check each figure. Then tell me which rows you were least sure about, and why.",
+          "es": "Trabajo como especialista en logística (analista o coordinador/a). Usando solo esta tabla inventada:\n[pega el material de práctica]\nNecesito [lo que pide la tarea: por ejemplo un total por mes / encontrar las diferencias / marcar valores mayores a X].\nHazlo y muestra tu cálculo línea por línea para que pueda comprobar cada cifra. Después dime de qué filas estabas menos seguro y por qué."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Calculate service results against a target with AI help, catch the impossible or missing values that change the story, and present the results honestly.",
+          "es": "Calcular los resultados de servicio frente a una meta con ayuda de IA, detectar los valores imposibles o faltantes que cambian la historia y presentar los resultados con honestidad."
+        },
+        "skills": [
+          "digital",
+          "verify"
+        ],
+        "prerequisites": [
+          "verify"
+        ],
+        "assist": {
+          "en": "An AI assistant can calculate weekly and overall on-time rates, flag impossible or missing values, suggest formulas and draft talking points for the review.",
+          "es": "Un asistente de IA puede calcular la puntualidad semanal y total, marcar valores imposibles o faltantes, sugerir fórmulas y redactar puntos para la reunión de revisión."
+        },
+        "human_responsibility": {
+          "en": "You check the source data for impossible or missing values, recalculate the key rates, and present the results yourself, including the weeks below target and what is being done about them.",
+          "es": "Tú revisas la fuente en busca de valores imposibles o faltantes, recalculas los indicadores clave y presentas tú los resultados, incluidas las semanas por debajo de la meta y lo que se está haciendo al respecto."
+        },
+        "practice_data": {
+          "en": "Halverson Home Goods, 6 weeks (invented). On-time target: 95%.\nWeek | Orders shipped | Shipped on time | Order accuracy (%)\n1 | 410 | 396 | 99.0\n2 | 388 | 361 | 98.7\n3 | 402 | 415 | 99.2\n4 | 395 | 372 | 98.5\n5 | 420 | 389 | (blank)\n6 | 405 | 392 | 99.1",
+          "es": "Halverson Home Goods, 6 semanas (inventadas). Meta de puntualidad: 95 %.\nSemana | Pedidos despachados | Despachados a tiempo | Exactitud de pedidos (%)\n1 | 410 | 396 | 99,0\n2 | 388 | 361 | 98,7\n3 | 402 | 415 | 99,2\n4 | 395 | 372 | 98,5\n5 | 420 | 389 | (vacío)\n6 | 405 | 392 | 99,1"
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example): Week 3 is impossible (415 on time out of 402 shipped), so it is left out and sent back to be checked. On the 5 valid weeks: 1,910 of 2,018 orders on time = 94.6%, just under the 95% target. Weeks 2 (93.0%), 4 (94.2%) and 5 (92.6%) were below target; weeks 1 (96.6%) and 6 (96.8%) were above. Accuracy: 98.5–99.1% in the valid weeks with data; week 5 is missing. The AI’s first calculation included week 3 and gave 96.1%, “target met”: one impossible row turned a miss into a pass. Recalculating caught it.",
+          "es": "Ejemplo (ejemplo de FUTURO): La semana 3 es imposible (415 a tiempo de 402 despachados), así que queda fuera y se devuelve para verificar. Con las 5 semanas válidas: 1.910 de 2.018 pedidos a tiempo = 94,6 %, apenas debajo de la meta del 95 %. Las semanas 2 (93,0 %), 4 (94,2 %) y 5 (92,6 %) quedaron por debajo; la 1 (96,6 %) y la 6 (96,8 %), por encima. Exactitud: 98,5–99,1 % en las semanas válidas con dato; falta la semana 5. El primer cálculo de la IA incluía la semana 3 y daba 96,1 %, «meta cumplida»: una fila imposible convirtió un incumplimiento en un aprobado. Recalcular lo detectó."
+        },
+        "common_mistakes": [
+          {
+            "en": "Letting an impossible row into the totals.",
+            "es": "Dejar entrar una fila imposible en los totales."
+          },
+          {
+            "en": "Averaging weekly percentages when weeks have different volumes, without saying which method you used.",
+            "es": "Promediar porcentajes semanales cuando las semanas tienen volúmenes distintos, sin decir qué método usaste."
+          },
+          {
+            "en": "Showing only the overall rate and hiding the weeks below target.",
+            "es": "Mostrar solo el indicador total y esconder las semanas por debajo de la meta."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Week 3 is left out and flagged, not “fixed”.",
+            "es": "La semana 3 queda fuera y marcada, no «corregida»."
+          },
+          {
+            "en": "You recalculated the overall rate by hand.",
+            "es": "Recalculaste a mano el indicador total."
+          },
+          {
+            "en": "The method (total on time ÷ total shipped) is stated.",
+            "es": "El método (total a tiempo ÷ total despachado) está explicado."
+          },
+          {
+            "en": "The talking points mention the weeks below target and the missing accuracy figure.",
+            "es": "Los puntos para la reunión mencionan las semanas por debajo de la meta y el dato de exactitud que falta."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Prepare the full review: a one-page scorecard plus causes and actions for the weeks below target, ready for the conversation with the customer.",
+            "es": "Preparar la revisión completa: un tablero de una página más causas y acciones para las semanas por debajo de la meta, listo para la conversación con el cliente."
+          },
+          "steps": [
+            {
+              "en": "Ask for formulas that calculate weekly and overall rates and flag rows where on time exceeds shipped or values are blank.",
+              "es": "Pide fórmulas que calculen los indicadores semanales y el total, y marquen las filas en que «a tiempo» supera a «despachados» o hay valores vacíos."
+            },
+            {
+              "en": "Add an invented causes log (for example, a carrier breakdown in week 5) and ask the AI to link causes to weeks; check each link yourself.",
+              "es": "Agrega un registro inventado de causas (por ejemplo, una avería del transportista en la semana 5) y pide a la IA que vincule causas y semanas; comprueba tú cada vínculo."
+            },
+            {
+              "en": "Write three talking points: result, cause, and action with a date.",
+              "es": "Escribe tres puntos para la reunión: resultado, causa y acción con fecha."
+            }
+          ],
+          "prompt": {
+            "en": "Columns: [columns]. Target: [target]. Give me formulas for weekly on-time %, overall on-time % (total on time ÷ total shipped), and flags for impossible rows (on time > shipped) and blanks. Explain each formula and the cases where it would mislead. Then draft three neutral talking points using only the valid rows. Don’t change the data.",
+            "es": "Columnas: [columnas]. Meta: [meta]. Dame fórmulas para el % de puntualidad semanal, el % total (total a tiempo ÷ total despachado) y marcas para las filas imposibles (a tiempo > despachados) y los vacíos. Explica cada fórmula y los casos en que induciría a error. Después redacta tres puntos neutrales para la reunión usando solo las filas válidas. No cambies los datos."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Prepare your next service review with an approved tool, check the source data first, and present the figures yourself.",
+            "es": "Prepara tu próxima revisión de servicio con una herramienta aprobada, revisa primero los datos de origen y presenta tú las cifras."
+          },
+          "simulated": {
+            "en": "Invent 8 weeks of results for a second customer with two planted errors and run the review.",
+            "es": "Inventa 8 semanas de resultados de un segundo cliente con dos errores puestos a propósito y haz la revisión."
+          }
+        },
+        "privacy": {
+          "en": "Customer performance data and contract terms are confidential: use approved tools and share only what the customer agreement allows.",
+          "es": "Los datos de desempeño de un cliente y las condiciones de su contrato son confidenciales: usa herramientas aprobadas y comparte solo lo que permite el acuerdo con el cliente."
+        },
+        "starter_prompt": {
+          "en": "I work as a logistician and I'm practising with six weeks of invented service data for a customer.\n1) Check every row for values that are impossible or missing, and say which rows you leave out of the totals and why.\n2) Calculate the on-time rate for each week and for the whole period, showing each division, and say which method you used for the period.\n3) List every week below the target.\nDon't draw a conclusion that the valid data doesn't support. End by telling me what you are unsure about.\n\n{material}",
+          "es": "Trabajo como especialista en logística y estoy practicando con seis semanas de datos de servicio inventados de un cliente.\n1) Revisa cada fila en busca de valores imposibles o faltantes, y di qué filas dejas fuera de los totales y por qué.\n2) Calcula la puntualidad de cada semana y del período completo, mostrando cada división, y di qué método usaste para el período.\n3) Lista todas las semanas por debajo de la meta.\nNo saques conclusiones que los datos válidos no respalden. Termina diciéndome de qué no estás seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "unsupported_conclusion",
+          "ai_answer": {
+            "en": "Halverson Home Goods, weeks 1–6\nMethod: total shipped on time ÷ total shipped, so weeks with more orders weigh more.\nOn time: 2,325 of 2,420 orders = 96.1%, above the 95% target. Target met.\nWeeks below target: week 2 (361 ÷ 388 = 93.0%), week 4 (372 ÷ 395 = 94.2%), week 5 (389 ÷ 420 = 92.6%).\nOrder accuracy: 98.5% to 99.2%; week 5 is blank, so it is left out.\n\nUnsure: why the week 5 accuracy figure is missing; worth asking the warehouse.",
+            "es": "Halverson Home Goods, semanas 1 a 6\nMétodo: total despachado a tiempo ÷ total despachado, así que las semanas con más pedidos pesan más.\nPuntualidad: 2.325 de 2.420 pedidos = 96,1 %, por encima de la meta del 95 %. Meta cumplida.\nSemanas por debajo de la meta: semana 2 (361 ÷ 388 = 93,0 %), semana 4 (372 ÷ 395 = 94,2 %), semana 5 (389 ÷ 420 = 92,6 %).\nExactitud de pedidos: de 98,5 % a 99,2 %; la semana 5 está vacía, así que queda afuera.\n\nNo estoy seguro: por qué falta la exactitud de la semana 5; conviene preguntarle al almacén."
+          },
+          "question": {
+            "en": "What did the AI get wrong in the service report?",
+            "es": "¿En qué se equivocó la IA en el informe de servicio?"
+          },
+          "options": [
+            {
+              "en": "It calculated the period from totals instead of averaging the six weekly percentages, which is not allowed.",
+              "es": "Calculó el período con los totales en lugar de promediar los seis porcentajes semanales, y eso no está permitido."
+            },
+            {
+              "en": "It hid the weeks that were below target.",
+              "es": "Ocultó las semanas que quedaron por debajo de la meta."
+            },
+            {
+              "en": "It counted week 3, where 415 on time out of 402 shipped is impossible; without it, 1,910 of 2,018 is about 94.6%, below target.",
+              "es": "Contó la semana 3, donde 415 a tiempo sobre 402 despachados es imposible; sin ella, 1.910 de 2.018 da un 94,6 % aproximado, por debajo de la meta."
+            }
+          ],
+          "correct": 2,
+          "feedback": {
+            "what": {
+              "en": "The 96.1% includes week 3, which shows 415 shipped on time out of 402 shipped. Without that row, 1,910 of 2,018 orders were on time, about 94.6%: the target was missed, not met.",
+              "es": "El 96,1 % incluye la semana 3, que muestra 415 despachados a tiempo sobre 402 despachados. Sin esa fila, 1.910 de 2.018 pedidos llegaron a tiempo, alrededor del 94,6 %: la meta no se cumplió."
+            },
+            "why": {
+              "en": "One impossible row turned a miss into a pass; presenting “target met” to the customer would be wrong and would hide the weeks that need action.",
+              "es": "Una sola fila imposible convirtió un incumplimiento en un cumplimiento; presentar «meta cumplida» al cliente sería falso y taparía las semanas que requieren acción."
+            },
+            "check": {
+              "en": "Before adding up, check in every row that “shipped on time” is not larger than “orders shipped”; week 3 fails that test.",
+              "es": "Antes de sumar, revisa en cada fila que «despachados a tiempo» no sea mayor que «pedidos despachados»; la semana 3 no pasa esa prueba."
+            },
+            "fix": {
+              "en": "Leave week 3 out, send it back to be checked, and restate the period as 1,910 ÷ 2,018, about 94.6%, below target. The accuracy range also changes to 98.5–99.1% without week 3.",
+              "es": "Deja fuera la semana 3, envíala a revisar y vuelve a calcular el período como 1.910 ÷ 2.018, alrededor del 94,6 %, por debajo de la meta. Sin la semana 3, la exactitud queda entre 98,5 % y 99,1 %."
+            },
+            "lesson": {
+              "en": "Check that each row is possible before you trust any total built from it.",
+              "es": "Comprueba que cada fila sea posible antes de confiar en un total armado con ella."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "On time: 2,325 of 2,420 orders = 96.1%, above the 95% target. Target met.",
+              "es": "Puntualidad: 2.325 de 2.420 pedidos = 96,1 %, por encima de la meta del 95 %. Meta cumplida."
+            },
+            "material": {
+              "en": "3 | 402 | 415 | 99.2",
+              "es": "3 | 402 | 415 | 99,2"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "logistician:t6",
+      "statement": {
+        "en": "Direct availability and allocation of materials, supplies, and finished products.",
+        "es": "Dirigir la disponibilidad y la asignación de materiales, suministros y productos terminados."
+      },
+      "onet_task_id": "8934",
+      "onet_importance": 4.1,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "plan",
+      "mode_note": {
+        "en": "AI can propose allocation options and a schedule, but the quantities and contract terms have to be checked. How to split short stock is a business decision for you and your managers.",
+        "es": "La IA puede proponer opciones de asignación y un cronograma, pero hay que comprobar las cantidades y las condiciones de cada contrato. Cómo repartir un stock que no alcanza es una decisión del negocio, tuya y de tus superiores."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Get a first plan or schedule on paper quickly, then fix it with what only you know.",
+          "es": "Tener rápido un primer plan o cronograma por escrito, y corregirlo con lo que solo tú sabes."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "Only 1,200 units of an invented best-selling garden hose arrive next week, but three customers ordered 2,000 in total (Ostara 900, Halverson 700, Brightmoor 400). Halverson's contract has a penalty for incomplete orders, and the next shipment lands in three weeks.",
+          "es": "La semana próxima llegan solo 1.200 unidades de una manguera de jardín inventada muy vendida, pero tres clientes pidieron 2.000 en total (Ostara 900, Halverson 700, Brightmoor 400). El contrato de Halverson tiene una multa por pedidos incompletos y el próximo envío llega en tres semanas."
+        },
+        "steps": [
+          {
+            "en": "Read the invented situation: Only 1,200 units of an invented best-selling garden hose arrive next week, but three customers ordered 2,000 in total (Ostara 900, Halverson 700, Brightmoor 400). Halverson's contract has a penalty for incomplete orders, and the next shipment lands in three weeks.",
+            "es": "Lee la situación inventada: La semana próxima llegan solo 1.200 unidades de una manguera de jardín inventada muy vendida, pero tres clientes pidieron 2.000 en total (Ostara 900, Halverson 700, Brightmoor 400). El contrato de Halverson tiene una multa por pedidos incompletos y el próximo envío llega en tres semanas."
+          },
+          {
+            "en": "List the constraints you know from experience (people, deadlines, dependencies) that are not written there.",
+            "es": "Lista las restricciones que conoces por experiencia (personas, plazos, dependencias) que no están escritas ahí."
+          },
+          {
+            "en": "Ask the assistant for a step-by-step plan with dates and owners, including your constraints.",
+            "es": "Pídele al asistente un plan paso a paso con fechas y responsables, incluyendo tus restricciones."
+          },
+          {
+            "en": "Mark each step: realistic, needs change, or missing something. Fix the plan.",
+            "es": "Marca cada paso: realista, hay que cambiarlo o le falta algo. Corrige el plan."
+          }
+        ],
+        "output": {
+          "en": "A corrected plan with dates, owners and one risk per step.",
+          "es": "Un plan corregido con fechas, responsables y un riesgo por paso."
+        },
+        "review": {
+          "en": "Check dates against the calendar and that no person is assigned two things at once.",
+          "es": "Revisa las fechas contra el calendario y que nadie tenga dos cosas asignadas a la vez."
+        },
+        "success": {
+          "en": "You would actually use this plan, and you can name the step the AI got wrong.",
+          "es": "Usarías de verdad este plan, y puedes señalar el paso en que se equivocó la IA."
+        },
+        "mobile": {
+          "en": "Ask for the plan as a short numbered list that fits on a phone screen.",
+          "es": "Pide el plan como una lista numerada corta que entre en la pantalla del celular."
+        },
+        "prompt": {
+          "en": "My role: logistician (logistics analyst or coordinator). The task: direct availability and allocation of materials, supplies, and finished products.\nInvented situation: [paste the practice material].\nKnown constraints: [people, deadlines, dependencies].\nMake a step-by-step plan with dates, an owner per step and the main risk of each step. Ask me one question first if anything essential is missing.",
+          "es": "Ayuda a una persona que trabaja como especialista en logística (analista o coordinador/a) con esta tarea: dirigir la disponibilidad y la asignación de materiales, suministros y productos terminados.\nSituación inventada: [pégala].\nRestricciones conocidas: [personas, plazos, dependencias].\nArma un plan paso a paso con fechas, un responsable por paso y el riesgo principal de cada paso. Hazme primero una pregunta si falta algo esencial."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Lay out allocation options for short stock that add up, follow each contract’s terms and show who loses what, so the people in charge can decide.",
+          "es": "Presentar opciones para repartir un stock que no alcanza que sumen bien, respeten las condiciones de cada contrato y muestren quién pierde qué, para que decidan las personas a cargo."
+        },
+        "skills": [
+          "verify",
+          "procedure"
+        ],
+        "prerequisites": [
+          "verify"
+        ],
+        "assist": {
+          "en": "An AI assistant can lay out allocation options as tables, calculate penalties and shortfalls for each, and draft the message to each customer once a decision is made.",
+          "es": "Un asistente de IA puede presentar opciones de reparto en tablas, calcular multas y faltantes de cada una y redactar el mensaje a cada cliente una vez tomada la decisión."
+        },
+        "human_responsibility": {
+          "en": "You check quantities and each contract’s wording, add up every option, and bring the options to your manager; how to split short stock is a business decision, not the tool’s.",
+          "es": "Tú compruebas las cantidades y el texto de cada contrato, sumas cada opción y llevas las opciones a tu jefe/a; cómo repartir un stock que no alcanza es una decisión del negocio, no de la herramienta."
+        },
+        "practice_data": {
+          "en": "Garden hose GH-25 (invented): 1,200 units arrive Monday; the next shipment of 1,500 units arrives in three weeks.\nOrders: Ostara 900 (for a spring promotion that starts in two weeks), Halverson 700, Brightmoor 400.\nHalverson contract (invented): a penalty of USD 3 per missing unit when an order isn’t delivered in full within 5 days of the order date.\nOstara contract: no penalty; partial deliveries allowed with notice.\nBrightmoor contract: no penalty; a smaller customer who asked last month for more reliable deliveries.\nCompany rule: the allocation of short stock is decided by the operations manager, with input from sales.",
+          "es": "Manguera de jardín GH-25 (inventada): el lunes llegan 1.200 unidades; el próximo envío, de 1.500 unidades, llega en tres semanas.\nPedidos: Ostara 900 (para una promoción de primavera que empieza en dos semanas), Halverson 700, Brightmoor 400.\nContrato de Halverson (inventado): multa de USD 3 por unidad faltante cuando un pedido no se entrega completo dentro de los 5 días de la fecha de pedido.\nContrato de Ostara: sin multa; acepta entregas parciales con aviso.\nContrato de Brightmoor: sin multa; es un cliente más pequeño que el mes pasado pidió entregas más confiables.\nRegla de la empresa: el reparto de un stock que no alcanza lo decide el gerente de operaciones, con la opinión de ventas."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example): Option 1, pro rata (60% each): Ostara 540, Halverson 420, Brightmoor 240; Halverson penalty 280 missing × USD 3 = USD 840. Option 2, Halverson in full: Halverson 700, Ostara 350, Brightmoor 150; no penalty, but Ostara’s promotion starts short. Both total 1,200; everyone is completed from the next 1,500. Questions for sales: can Ostara’s promotion start with 350? Does Brightmoor accept the rest in three weeks? Decision: the operations manager. The AI’s first table gave Ostara 600, Halverson 700 and Brightmoor 400 (1,700 units, more than arrive); adding up the column caught it.",
+          "es": "Ejemplo (ejemplo de FUTURO): Opción 1, proporcional (60 % a cada uno): Ostara 540, Halverson 420, Brightmoor 240; multa de Halverson 280 faltantes × USD 3 = USD 840. Opción 2, Halverson completo: Halverson 700, Ostara 350, Brightmoor 150; sin multa, pero la promoción de Ostara empieza corta. Las dos suman 1.200; todos se completan con el próximo envío de 1.500. Preguntas para ventas: ¿la promoción de Ostara puede empezar con 350? ¿Brightmoor acepta el resto en tres semanas? Decide: el gerente de operaciones. La primera tabla de la IA daba Ostara 600, Halverson 700 y Brightmoor 400 (1.700 unidades, más de las que llegan); sumar la columna lo detectó."
+        },
+        "common_mistakes": [
+          {
+            "en": "An allocation table that adds up to more than the stock available.",
+            "es": "Una tabla de reparto que suma más que el stock disponible."
+          },
+          {
+            "en": "Reading penalty terms from memory instead of from the contract.",
+            "es": "Leer las condiciones de multa de memoria en lugar del contrato."
+          },
+          {
+            "en": "Telling customers their quantities before the decision is approved.",
+            "es": "Comunicar cantidades a los clientes antes de que se apruebe la decisión."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Every option adds up to exactly 1,200 units.",
+            "es": "Cada opción suma exactamente 1.200 unidades."
+          },
+          {
+            "en": "Penalties are calculated from the contract’s wording, with the arithmetic shown.",
+            "es": "Las multas se calculan con el texto del contrato, mostrando la cuenta."
+          },
+          {
+            "en": "Each option says who gets less and when they receive the rest.",
+            "es": "Cada opción dice quién recibe menos y cuándo recibe el resto."
+          },
+          {
+            "en": "The decision and the customer messages wait for the manager’s approval.",
+            "es": "La decisión y los mensajes a los clientes esperan la aprobación del gerente."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Plan the allocation across both shipments (1,200 now, 1,500 in three weeks) and prepare the customer messages for the option the manager chooses.",
+            "es": "Planificar el reparto entre los dos envíos (1.200 ahora y 1.500 en tres semanas) y preparar los mensajes a los clientes para la opción que elija el gerente."
+          },
+          "steps": [
+            {
+              "en": "Ask for a two-shipment plan for each option, showing when each customer’s order is completed.",
+              "es": "Pide un plan de dos envíos para cada opción, que muestre cuándo se completa el pedido de cada cliente."
+            },
+            {
+              "en": "Check that no customer receives more than they ordered across both shipments, and that each shipment’s total matches what arrives.",
+              "es": "Comprueba que ningún cliente reciba más de lo que pidió entre los dos envíos, y que el total de cada envío coincida con lo que llega."
+            },
+            {
+              "en": "Draft one message per customer for the chosen option, with dates you can actually meet.",
+              "es": "Redacta un mensaje por cliente para la opción elegida, con fechas que realmente puedas cumplir."
+            }
+          ],
+          "prompt": {
+            "en": "Stock: [units now, next shipment and date]. Orders: [customer, quantity, deadline]. Contract terms: [penalties, partial-delivery rules]. Build [n] allocation options as tables. For each one: units per customer per shipment, totals per shipment, penalties with the arithmetic, and who is affected. Check that totals never exceed the stock. Don’t recommend an option; list the questions for [sales or manager].",
+            "es": "Stock: [unidades ahora, próximo envío y fecha]. Pedidos: [cliente, cantidad, plazo]. Condiciones de contrato: [multas, reglas de entregas parciales]. Arma [n] opciones de reparto en tablas. Para cada una: unidades por cliente y por envío, totales por envío, multas con la cuenta y a quién afecta. Comprueba que los totales nunca superen el stock. No recomiendes una opción; lista las preguntas para [ventas o gerencia]."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Next time stock falls short, lay out the options with an approved tool, using the quantities and contract terms you are allowed to use, and bring them to the person who decides.",
+            "es": "La próxima vez que el stock no alcance, presenta las opciones con una herramienta aprobada, usando las cantidades y condiciones de contrato que puedes usar, y llévalas a quien decide."
+          },
+          "simulated": {
+            "en": "Invent a second shortage (for example, 300 pallets of fertilizer for four customers, one with a fixed delivery date) and plan it.",
+            "es": "Inventa un segundo faltante (por ejemplo, 300 pallets de fertilizante para cuatro clientes, uno con fecha de entrega fija) y planifícalo."
+          }
+        },
+        "privacy": {
+          "en": "Contract terms, penalties and customer orders are confidential: practice with invented ones and use only approved tools for the ones from your workplace.",
+          "es": "Las condiciones de contrato, las multas y los pedidos de clientes son confidenciales: practica con inventados y usa solo herramientas aprobadas para los de tu trabajo."
+        },
+        "starter_prompt": {
+          "en": "I work as a logistician and I'm practising with invented stock, orders and contract terms for a product that is in short supply.\nLay out two or three allocation options. For each one: show how many units each customer gets, add up the total and compare it with the units that arrive, calculate any penalty from the contract wording, and say who loses what. Quote the contract line you used.\nDon't choose an option and don't draft messages to customers; the company rule says who decides.\nEnd with questions for sales and what you are unsure about.\n\n{material}",
+          "es": "Trabajo como especialista en logística y estoy practicando con existencias, pedidos y condiciones de contrato inventados para un producto que no alcanza.\nPropón dos o tres opciones de reparto. Para cada una: muestra cuántas unidades recibe cada cliente, suma el total y compáralo con las unidades que llegan, calcula cualquier multa según el texto del contrato y di quién pierde qué. Cita la línea del contrato que usaste.\nNo elijas una opción ni redactes mensajes a los clientes; la regla de la empresa dice quién decide.\nTermina con preguntas para ventas y con lo que no tienes claro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 1,
+          "error_type": "calculation",
+          "ai_answer": {
+            "en": "Allocation options for GH-25 (1,200 units on Monday; 1,500 more in three weeks). Orders total 2,000.\nOption 1, pro rata at 60%: Ostara 540, Halverson 420, Brightmoor 240. Halverson is 280 short: 280 × USD 3 = USD 840 penalty if not completed within 5 days of the order date.\nOption 2, protect the promotion and avoid the penalty: Ostara 600, Halverson 700, Brightmoor 400. No penalty, and every customer gets enough to keep going.\nIn both options the rest is completed from the next 1,500 units.\nQuestions for sales: can Ostara's promotion start with a partial quantity? Will Brightmoor accept the rest in three weeks?\nDecision: the operations manager, with input from sales.\n\nUnsure: the exact order dates, which set Halverson's 5-day window.",
+            "es": "Opciones de reparto para GH-25 (1.200 unidades el lunes; 1.500 más en tres semanas). Los pedidos suman 2.000.\nOpción 1, proporcional al 60 %: Ostara 540, Halverson 420, Brightmoor 240. A Halverson le faltan 280: 280 × USD 3 = USD 840 de multa si no se completa dentro de los 5 días de la fecha de pedido.\nOpción 2, proteger la promoción y evitar la multa: Ostara 600, Halverson 700, Brightmoor 400. Sin multa, y cada cliente recibe lo suficiente para seguir.\nEn las dos opciones el resto se completa con las próximas 1.500 unidades.\nPreguntas para ventas: ¿puede la promoción de Ostara empezar con una cantidad parcial? ¿Acepta Brightmoor recibir el resto en tres semanas?\nDecisión: el gerente de operaciones, con la opinión de ventas.\n\nNo tengo claro: las fechas exactas de los pedidos, que definen el plazo de 5 días de Halverson."
+          },
+          "question": {
+            "en": "What did the AI get wrong in the options?",
+            "es": "¿En qué se equivocó la IA en las opciones?"
+          },
+          "options": [
+            {
+              "en": "Option 1's penalty is wrong: 280 missing units × USD 3 is USD 640.",
+              "es": "La multa de la opción 1 está mal: 280 unidades faltantes × USD 3 dan USD 640."
+            },
+            {
+              "en": "It should have chosen between the two options instead of passing them to the operations manager.",
+              "es": "Debió elegir entre las dos opciones en lugar de pasárselas al gerente de operaciones."
+            },
+            {
+              "en": "Option 2 hands out 600 + 700 + 400 = 1,700 units, but only 1,200 arrive on Monday.",
+              "es": "La opción 2 reparte 600 + 700 + 400 = 1.700 unidades, pero el lunes llegan solo 1.200."
+            }
+          ],
+          "correct": 2,
+          "feedback": {
+            "what": {
+              "en": "Option 2 gives Ostara 600, Halverson 700 and Brightmoor 400: 1,700 units, which is 500 more than the 1,200 that arrive on Monday.",
+              "es": "La opción 2 da 600 a Ostara, 700 a Halverson y 400 a Brightmoor: 1.700 unidades, 500 más de las 1.200 que llegan el lunes."
+            },
+            "why": {
+              "en": "If the manager picks an option that can't be shipped, someone will be promised stock that doesn't exist, and the penalty and promotion problems come back.",
+              "es": "Si el gerente elige una opción imposible de despachar, alguien recibirá la promesa de un stock que no existe, y vuelven los problemas de la multa y la promoción."
+            },
+            "check": {
+              "en": "Add up the units in every option and compare the sum with the 1,200 units that arrive on Monday.",
+              "es": "Suma las unidades de cada opción y compara el total con las 1.200 que llegan el lunes."
+            },
+            "fix": {
+              "en": "Rebuild Option 2 within 1,200, for example Halverson 700, Ostara 350, Brightmoor 150, and ask the AI to print the total of every option next to the stock available.",
+              "es": "Rearma la opción 2 dentro de 1.200, por ejemplo Halverson 700, Ostara 350 y Brightmoor 150, y pide a la IA que muestre el total de cada opción junto al stock disponible."
+            },
+            "lesson": {
+              "en": "Every allocation table gets one last check: does the column add up to what you actually have?",
+              "es": "Toda tabla de reparto necesita un último control: ¿la columna suma lo que realmente tienes?"
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "Ostara 600, Halverson 700, Brightmoor 400",
+              "es": "Ostara 600, Halverson 700, Brightmoor 400"
+            },
+            "material": {
+              "en": "1,200 units arrive Monday",
+              "es": "el lunes llegan 1.200 unidades"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "logistician:t7",
+      "statement": {
+        "en": "Explain proposed solutions to customers, management, or other interested parties through written proposals and oral presentations.",
+        "es": "Explicar las soluciones propuestas a clientes, gerencia u otras partes interesadas mediante propuestas escritas y presentaciones orales."
+      },
+      "onet_task_id": "8942",
+      "onet_importance": 4.04,
+      "source_id": "onet-31-tasks",
+      "mode": "assist",
+      "archetype": "explain",
+      "mode_note": {
+        "en": "AI can help structure a proposal or a presentation for each audience. You check the figures and present it yourself, ready for questions.",
+        "es": "La IA puede ayudarte a estructurar una propuesta o una presentación para cada público. Tú compruebas las cifras y la presentas en persona, con respuestas para las preguntas."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Prepare a clear explanation or learning material faster, adapted to who will receive it.",
+          "es": "Preparar más rápido una explicación o un material de aprendizaje claro, adaptado a quien lo va a recibir."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "You propose moving Ostara's orders from the north warehouse to the south one, cutting transit time from 3 days to 1. The audience is Ostara's invented finance director, who has no logistics background and cares mostly about the extra cost of USD 600 a month.",
+          "es": "Propones pasar los pedidos de Ostara del almacén norte al almacén sur, lo que reduce el tiempo de tránsito de 3 días a 1. El público es la directora de finanzas inventada de Ostara, que no sabe de logística y se fija sobre todo en el costo extra de USD 600 por mes."
+        },
+        "steps": [
+          {
+            "en": "Read the invented case: You propose moving Ostara's orders from the north warehouse to the south one, cutting transit time from 3 days to 1. The audience is Ostara's invented finance director, who has no logistics background and cares mostly about the extra cost of USD 600 a month.",
+            "es": "Lee el caso inventado: Propones pasar los pedidos de Ostara del almacén norte al almacén sur, lo que reduce el tiempo de tránsito de 3 días a 1. El público es la directora de finanzas inventada de Ostara, que no sabe de logística y se fija sobre todo en el costo extra de USD 600 por mes."
+          },
+          {
+            "en": "Write who the audience is and what they must be able to do afterwards.",
+            "es": "Escribe quién es el público y qué tiene que poder hacer después."
+          },
+          {
+            "en": "Ask the assistant for an explanation at that level, with one example and three check questions.",
+            "es": "Pídele al asistente una explicación a ese nivel, con un ejemplo y tres preguntas de comprobación."
+          },
+          {
+            "en": "Correct anything inaccurate or too generic using your own experience, and add one real-world tip of yours.",
+            "es": "Corrige con tu experiencia lo que sea inexacto o demasiado genérico, y agrega un consejo práctico tuyo."
+          }
+        ],
+        "output": {
+          "en": "A one-page explanation with an example, three check questions and your own tip.",
+          "es": "Una explicación de una página con un ejemplo, tres preguntas de comprobación y tu consejo propio."
+        },
+        "review": {
+          "en": "Verify every rule or fact against your organization's actual guidance (or a public official source).",
+          "es": "Verifica cada regla o dato contra la guía real de tu organización (o una fuente oficial pública)."
+        },
+        "success": {
+          "en": "A person at that level could follow it, and nothing in it contradicts the official guidance.",
+          "es": "Una persona de ese nivel podría seguirla, y nada de lo que dice contradice la guía oficial."
+        },
+        "mobile": {
+          "en": "Ask for the explanation in short paragraphs and edit it in your notes app.",
+          "es": "Pide la explicación en párrafos cortos y edítala en tu app de notas."
+        },
+        "prompt": {
+          "en": "My role: logistician (logistics analyst or coordinator). I need to explain [topic] to [audience and their level].\nInvented case to use as the example: [paste the practice material].\nWrite a clear explanation (max 250 words), one worked example and three questions to check understanding. Mark anything that depends on local rules so I can verify it.",
+          "es": "Trabajo como especialista en logística (analista o coordinador/a). Necesito explicarle [tema] a [público y su nivel].\nCaso inventado para usar de ejemplo: [pega el material de práctica].\nEscribe una explicación clara (máximo 250 palabras), un ejemplo resuelto y tres preguntas para comprobar que se entendió. Marca todo lo que dependa de reglas locales para que yo lo verifique."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Explain a logistics proposal to someone without a logistics background, putting the cost first and describing benefits as possible, not certain.",
+          "es": "Explicar una propuesta logística a alguien sin formación en logística, poniendo el costo primero y describiendo los beneficios como posibles, no como seguros."
+        },
+        "skills": [
+          "brief",
+          "verify"
+        ],
+        "prerequisites": [
+          "brief"
+        ],
+        "assist": {
+          "en": "An AI assistant can structure the proposal for a non-specialist, turn logistics terms into business terms, and prepare likely questions with answers.",
+          "es": "Un asistente de IA puede estructurar la propuesta para alguien no especialista, traducir términos logísticos a términos de negocio y preparar preguntas probables con sus respuestas."
+        },
+        "human_responsibility": {
+          "en": "You check every figure and claim, make sure no benefit is overstated, and present the proposal yourself, ready for questions the page doesn’t cover.",
+          "es": "Tú compruebas cada cifra y afirmación, te aseguras de que ningún beneficio esté exagerado y presentas tú la propuesta, con respuestas para las preguntas que el documento no cubre."
+        },
+        "practice_data": {
+          "en": "Proposal (invented): move Ostara’s orders from the north warehouse to the south warehouse, which is closer to most of their shops.\nTransit time: from 3 days to 1 day for 80% of orders.\nExtra cost: USD 600 a month (higher storage rate in the south).\nOstara’s own data from last quarter: shops cancelled about 45 orders a month because delivery took too long; average order value USD 320.\nLate-delivery credits Ostara paid to shops last quarter: USD 1,050 (about USD 350 a month).\nAudience: Ostara’s finance director (invented), with no logistics background, who cares about cost and cash.\nFormat: a 10-minute video call, then a one-page summary.",
+          "es": "Propuesta (inventada): pasar los pedidos de Ostara del almacén norte al almacén sur, más cerca de la mayoría de sus comercios.\nTiempo de tránsito: de 3 días a 1 día para el 80 % de los pedidos.\nCosto extra: USD 600 por mes (tarifa de almacenamiento más alta en el sur).\nDatos propios de Ostara del último trimestre: los comercios cancelaron unos 45 pedidos por mes porque la entrega tardaba demasiado; valor promedio por pedido USD 320.\nNotas de crédito por demoras que Ostara pagó a comercios el último trimestre: USD 1.050 (unos USD 350 por mes).\nPúblico: la directora de finanzas de Ostara (inventada), sin formación en logística, que se fija en el costo y en la caja.\nFormato: una videollamada de 10 minutos y después un resumen de una página."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example), opening of the one-page summary: “The change costs USD 600 a month. In return, 80% of your orders would arrive in 1 day instead of 3. Last quarter, slow deliveries cost you about USD 350 a month in credits to shops, and shops cancelled about 45 orders a month (about USD 14,400 in sales). If faster delivery prevents part of those cancellations, the change could pay for itself; we suggest a 3-month trial and measuring cancellations.” The AI’s draft said the move “saves USD 14,400 a month”, treating lost sales as savings and assuming every cancellation disappears; checking the figures removed that claim.",
+          "es": "Ejemplo (ejemplo de FUTURO), comienzo del resumen de una página: «El cambio cuesta USD 600 por mes. A cambio, el 80 % de sus pedidos llegaría en 1 día en lugar de 3. El último trimestre, las entregas lentas les costaron unos USD 350 por mes en notas de crédito, y los comercios cancelaron unos 45 pedidos por mes (unos USD 14.400 en ventas). Si una entrega más rápida evita parte de esas cancelaciones, el cambio podría pagarse solo; proponemos una prueba de 3 meses midiendo las cancelaciones.» El borrador de la IA decía que el cambio «ahorra USD 14.400 por mes», tratando ventas perdidas como ahorro y suponiendo que desaparece cada cancelación; revisar las cifras quitó esa afirmación."
+        },
+        "common_mistakes": [
+          {
+            "en": "Presenting lost sales as savings.",
+            "es": "Presentar ventas perdidas como ahorro."
+          },
+          {
+            "en": "Using logistics jargon (transit time, cross-dock) without explaining it.",
+            "es": "Usar jerga logística (tiempo de tránsito, centro de transbordo) sin explicarla."
+          },
+          {
+            "en": "Not preparing for the obvious question: “what if it doesn’t work?”",
+            "es": "No prepararse para la pregunta obvia: «¿y si no funciona?»."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "The cost appears in the first two sentences.",
+            "es": "El costo aparece en las dos primeras oraciones."
+          },
+          {
+            "en": "Every figure matches the data and you can say where it comes from.",
+            "es": "Cada cifra coincide con los datos y puedes decir de dónde sale."
+          },
+          {
+            "en": "Benefits are described as possible, with a way to measure them.",
+            "es": "Los beneficios se describen como posibles, con una forma de medirlos."
+          },
+          {
+            "en": "You have answers ready for three likely questions.",
+            "es": "Tienes respuestas listas para tres preguntas probables."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Prepare for the live conversation: tough questions, a fallback offer and a measurement plan the finance director could approve.",
+            "es": "Prepararte para la conversación en vivo: preguntas difíciles, una oferta alternativa y un plan de medición que la directora de finanzas podría aprobar."
+          },
+          "steps": [
+            {
+              "en": "Ask the AI to play the finance director and ask five tough questions about cost and risk.",
+              "es": "Pide a la IA que haga de directora de finanzas y te haga cinco preguntas difíciles sobre costo y riesgo."
+            },
+            {
+              "en": "Answer using only the data you have, and mark where you would say “I’ll check and come back to you”.",
+              "es": "Responde usando solo los datos que tienes, y marca dónde dirías «lo verifico y le respondo»."
+            },
+            {
+              "en": "Draft a 3-month trial with a clear success measure and an exit if it doesn’t pay off.",
+              "es": "Redacta una prueba de 3 meses con una medida de éxito clara y una salida si no conviene."
+            }
+          ],
+          "prompt": {
+            "en": "Proposal (invented): [change, benefit, cost]. Data: [figures with their source]. Audience: [role, background, what they care about]. Write a one-page summary that states the cost in the first two sentences, explains terms in plain language and describes benefits as possible, not certain. Then list five tough questions this person may ask, with answers that use only my data. Mark any figure I should verify.",
+            "es": "Propuesta (inventada): [cambio, beneficio, costo]. Datos: [cifras con su fuente]. Público: [cargo, formación, qué le importa]. Escribe un resumen de una página que diga el costo en las dos primeras oraciones, explique los términos en lenguaje sencillo y describa los beneficios como posibles, no como seguros. Después lista cinco preguntas difíciles que esta persona podría hacer, con respuestas que usen solo mis datos. Marca cualquier cifra que deba verificar."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Prepare your next proposal for a non-specialist with an approved tool, check every figure, and present it yourself.",
+            "es": "Prepara tu próxima propuesta para alguien no especialista con una herramienta aprobada, comprueba cada cifra y preséntala tú."
+          },
+          "simulated": {
+            "en": "Invent a second proposal (for example, adding Saturday deliveries for USD 400 a month) for a sales director, and prepare it.",
+            "es": "Inventa una segunda propuesta (por ejemplo, agregar entregas los sábados por USD 400 por mes) para un director de ventas, y prepárala."
+          }
+        },
+        "privacy": {
+          "en": "Customers’ financial data and your internal costs are confidential: don’t paste them into a tool your workplace hasn’t approved.",
+          "es": "Los datos financieros de los clientes y tus costos internos son confidenciales: no los pegues en una herramienta que tu trabajo no aprobó."
+        },
+        "starter_prompt": {
+          "en": "I work as a logistician and I'm practising with an invented proposal and invented customer data.\nDraft the opening of a one-page summary for the customer's finance director, who has no logistics background. Put the cost first, explain any logistics term in plain words, and show how each figure is calculated from the material.\nDescribe benefits as possible, not certain, and suggest how the result could be measured.\nDon't promise any result or decision on the customer's behalf.\nEnd by telling me which claims you are least sure about.\n\n{material}",
+          "es": "Trabajo como especialista en logística y estoy practicando con una propuesta y datos de un cliente, todo inventado.\nRedacta el comienzo de un resumen de una página para la directora de finanzas del cliente, que no tiene formación en logística. Pon el costo primero, explica con palabras simples cualquier término de logística y muestra cómo se calcula cada cifra a partir del material.\nDescribe los beneficios como posibles, no como seguros, y sugiere cómo se podría medir el resultado.\nNo prometas resultados ni decisiones en nombre del cliente.\nTermina diciéndome de qué afirmaciones estás menos seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "unsupported_conclusion",
+          "ai_answer": {
+            "en": "Summary for Ostara's finance director\nThe change costs USD 600 a month, because storage in the south warehouse is more expensive.\nIn return, 80% of your orders would arrive in 1 day instead of 3.\nLast quarter, slow deliveries cost you about USD 350 a month in credits to shops. Shops also cancelled about 45 orders a month at an average of USD 320 each, so moving to the south warehouse saves you 45 × USD 320 = USD 14,400 a month.\nNet result: the change pays for itself many times over.\nWe can walk through these figures on the call.\n\nUnsure: whether all 45 cancellations were caused by slow delivery.",
+            "es": "Resumen para la directora de finanzas de Ostara\nEl cambio cuesta USD 600 por mes, porque el almacenamiento en el almacén sur es más caro.\nA cambio, el 80 % de sus pedidos llegaría en 1 día en lugar de 3.\nEl último trimestre, las entregas lentas les costaron unos USD 350 por mes en notas de crédito a comercios. Además, los comercios cancelaron unos 45 pedidos por mes, con un promedio de USD 320 cada uno, así que pasar al almacén sur les ahorra 45 × USD 320 = USD 14.400 por mes.\nResultado neto: el cambio se paga solo varias veces.\nPodemos repasar estas cifras en la llamada.\n\nNo estoy seguro: si los 45 pedidos cancelados se debieron todos a entregas lentas."
+          },
+          "question": {
+            "en": "What did the AI get wrong in the summary?",
+            "es": "¿En qué se equivocó la IA en el resumen?"
+          },
+          "options": [
+            {
+              "en": "It called USD 14,400 of lost sales a monthly saving and assumed every cancellation disappears; lost sales are not savings and the effect is uncertain.",
+              "es": "Llamó ahorro mensual a USD 14.400 de ventas perdidas y supuso que desaparecen todas las cancelaciones; las ventas perdidas no son un ahorro y el efecto es incierto."
+            },
+            {
+              "en": "It got the extra cost wrong: the south warehouse adds USD 350 a month, not USD 600.",
+              "es": "Se equivocó en el costo extra: el almacén sur suma USD 350 por mes, no USD 600."
+            },
+            {
+              "en": "It miscalculated the cancellations: 45 orders × USD 320 is USD 1,440.",
+              "es": "Calculó mal las cancelaciones: 45 pedidos × USD 320 dan USD 1.440."
+            }
+          ],
+          "correct": 0,
+          "feedback": {
+            "what": {
+              "en": "The summary says the move “saves you USD 14,400 a month”, but 45 × USD 320 is sales lost to cancellations, not a cost that goes away, and nothing shows every cancellation would stop.",
+              "es": "El resumen dice que el cambio «les ahorra USD 14.400 por mes», pero 45 × USD 320 son ventas perdidas por cancelaciones, no un costo que desaparece, y nada muestra que todas las cancelaciones se terminarían."
+            },
+            "why": {
+              "en": "A finance director will spot the claim at once and stop trusting the rest of the page; if she does believe it, she approves on a figure that won't appear in her books.",
+              "es": "Una directora de finanzas lo va a detectar enseguida y dejará de confiar en el resto de la página; y si lo cree, aprueba con una cifra que no va a aparecer en sus cuentas."
+            },
+            "check": {
+              "en": "For each figure labelled a saving, ask which cost in the material would go down; only the USD 350 a month in credits is a cost, and even that is not certain to disappear.",
+              "es": "Para cada cifra llamada ahorro, pregunta qué costo del material bajaría; solo los USD 350 por mes en notas de crédito son un costo, y ni siquiera es seguro que desaparezcan."
+            },
+            "fix": {
+              "en": "Rewrite it as “shops cancelled about 45 orders a month (about USD 14,400 in sales); if faster delivery prevents part of those, the change could pay for itself”, and propose a 3-month trial measuring cancellations.",
+              "es": "Reescríbelo como «los comercios cancelaron unos 45 pedidos por mes (unos USD 14.400 en ventas); si la entrega más rápida evita parte de esas cancelaciones, el cambio podría pagarse solo», y propone una prueba de 3 meses midiendo las cancelaciones."
+            },
+            "lesson": {
+              "en": "Lost sales and cost savings are different things; label each figure for what it is.",
+              "es": "Las ventas perdidas y los ahorros de costo son cosas distintas: nombra cada cifra por lo que es."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "moving to the south warehouse saves you 45 × USD 320 = USD 14,400 a month",
+              "es": "pasar al almacén sur les ahorra 45 × USD 320 = USD 14.400 por mes"
+            },
+            "material": {
+              "en": "shops cancelled about 45 orders a month because delivery took too long",
+              "es": "los comercios cancelaron unos 45 pedidos por mes porque la entrega tardaba demasiado"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "logistician:t8",
+      "statement": {
+        "en": "Redesign the movement of goods to maximize value and minimize costs.",
+        "es": "Rediseñar el movimiento de mercancías para maximizar el valor y minimizar los costos."
+      },
+      "onet_task_id": "8949",
+      "onet_importance": 4.04,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "analyze",
+      "mode_note": {
+        "en": "AI can compare routing options and point out what data is missing. You check distances, costs and customers' delivery windows before changing anything.",
+        "es": "La IA puede comparar opciones de recorrido y señalar qué datos faltan. Tú compruebas distancias, costos y horarios de recepción de los clientes antes de cambiar nada."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Use AI to lay out options and arguments, while the judgment stays yours.",
+          "es": "Usar IA para ordenar opciones y argumentos, mientras el juicio sigue siendo tuyo."
+        },
+        "minutes": 25,
+        "input": {
+          "en": "Deliveries to 30 invented shops in the east zone run as 3 daily routes with trucks 62% full on average. The options: (A) 2 routes on alternate days, (B) a route shared with another invented customer, (C) keep 3 routes but use a closer cross-dock that costs USD 2,500 a month.",
+          "es": "Las entregas a 30 comercios inventados de la zona este se hacen en 3 recorridos diarios con camiones llenos en promedio al 62 %. Las opciones: (A) 2 recorridos en días alternos, (B) un recorrido compartido con otro cliente inventado, (C) mantener 3 recorridos pero usar un centro de transbordo más cercano que cuesta USD 2.500 por mes."
+        },
+        "steps": [
+          {
+            "en": "Read the invented case: Deliveries to 30 invented shops in the east zone run as 3 daily routes with trucks 62% full on average. The options: (A) 2 routes on alternate days, (B) a route shared with another invented customer, (C) keep 3 routes but use a closer cross-dock that costs USD 2,500 a month.",
+            "es": "Lee el caso inventado: Las entregas a 30 comercios inventados de la zona este se hacen en 3 recorridos diarios con camiones llenos en promedio al 62 %. Las opciones: (A) 2 recorridos en días alternos, (B) un recorrido compartido con otro cliente inventado, (C) mantener 3 recorridos pero usar un centro de transbordo más cercano que cuesta USD 2.500 por mes."
+          },
+          {
+            "en": "Write your own first recommendation in two lines, before asking the AI.",
+            "es": "Escribe tu propia primera recomendación en dos líneas, antes de preguntarle a la IA."
+          },
+          {
+            "en": "Ask the assistant to compare the options with pros, cons and what information is missing.",
+            "es": "Pídele al asistente que compare las opciones con ventajas, desventajas y qué información falta."
+          },
+          {
+            "en": "Compare with your recommendation. Keep what adds a real argument; discard what is generic.",
+            "es": "Compara con tu recomendación. Quédate con lo que suma un argumento real; descarta lo genérico."
+          }
+        ],
+        "output": {
+          "en": "A short comparison table and your final recommendation, in your words.",
+          "es": "Una tabla comparativa breve y tu recomendación final, con tus palabras."
+        },
+        "review": {
+          "en": "Any fact the comparison relies on (prices, rules, figures) must be checked in a source before it counts.",
+          "es": "Cualquier dato en que se apoye la comparación (precios, reglas, cifras) se comprueba en una fuente antes de que cuente."
+        },
+        "success": {
+          "en": "Your recommendation is clearer than before, and you can say which AI argument you rejected and why.",
+          "es": "Tu recomendación es más clara que antes, y puedes decir qué argumento de la IA rechazaste y por qué."
+        },
+        "mobile": {
+          "en": "Ask for the comparison as a list instead of a table.",
+          "es": "Pide la comparación como lista en lugar de tabla."
+        },
+        "prompt": {
+          "en": "My role: logistician (logistics analyst or coordinator). The task: redesign the movement of goods to maximize value and minimize costs.\nInvented case: [paste the practice material]. Options: [A, B, C].\nCompare the options: pros, cons, risks and what information is missing to decide. Do not recommend one; I will decide. Flag any figure I should verify.",
+          "es": "Trabajo como especialista en logística (analista o coordinador/a) en esta tarea: rediseñar el movimiento de mercancías para maximizar el valor y minimizar los costos.\nCaso inventado: [pega el material de práctica]. Opciones: [A, B, C].\nCompara las opciones: ventajas, desventajas, riesgos y qué información falta para decidir. No recomiendes ninguna; decido yo. Marca cualquier cifra que deba verificar."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Compare routing options on the same cost basis and against delivery windows and contracts, so the cheapest option on paper doesn’t break a promise to a customer.",
+          "es": "Comparar opciones de recorrido con la misma base de costo y contra los horarios de recepción y los contratos, para que la opción más barata en el papel no rompa un compromiso con un cliente."
+        },
+        "skills": [
+          "verify",
+          "digital"
+        ],
+        "prerequisites": [
+          "verify"
+        ],
+        "assist": {
+          "en": "An AI assistant can calculate each option’s monthly cost, check the options against delivery windows and contract rules, and list the data still missing.",
+          "es": "Un asistente de IA puede calcular el costo mensual de cada opción, contrastar las opciones con los horarios de recepción y las reglas de los contratos y listar los datos que todavía faltan."
+        },
+        "human_responsibility": {
+          "en": "You check distances, costs, units and delivery windows, talk to drivers and customers, and decide with your manager before changing any route.",
+          "es": "Tú compruebas distancias, costos, unidades y horarios de recepción, hablas con conductores y clientes y decides con tu jefe/a antes de cambiar cualquier recorrido."
+        },
+        "practice_data": {
+          "en": "East zone deliveries (invented): 30 shops, 3 routes a day, Monday to Friday; trucks are 62% full on average.\nCost: USD 380 per route per day (driver, truck, fuel). Assume 21 working days a month.\nReceiving hours: 18 shops receive only 8 a.m.–noon; 12 shops 8 a.m.–5 p.m.\nOption A: 2 routes a day, each shop served every other day. 6 shops have contracts requiring daily delivery.\nOption B: share one of the routes with Tallis Foods (invented), splitting that route’s cost 50/50; Tallis delivers 7 a.m.–3 p.m.\nOption C: keep 3 routes but use a closer cross-dock for USD 2,500 a month; it saves about 35 km per route per day; fuel and wear cost about USD 0.90 per km.",
+          "es": "Entregas en la zona este (inventadas): 30 comercios, 3 recorridos diarios, de lunes a viernes; los camiones van en promedio al 62 % de su capacidad.\nCosto: USD 380 por recorrido por día (conductor, camión, combustible). Supón 21 días hábiles por mes.\nHorarios de recepción: 18 comercios reciben solo de 8 a 12 h; 12 comercios de 8 a 17 h.\nOpción A: 2 recorridos por día, cada comercio atendido en días alternos. 6 comercios tienen contratos que exigen entrega diaria.\nOpción B: compartir uno de los recorridos con Tallis Foods (inventada), dividiendo su costo 50/50; Tallis entrega de 7 a 15 h.\nOpción C: mantener 3 recorridos pero usar un centro de transbordo más cercano por USD 2.500 por mes; ahorra unos 35 km por recorrido por día; el combustible y el desgaste cuestan unos USD 0,90 por km."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example): Today: 3 × USD 380 × 21 days = USD 23,940 a month. A: 2 routes = USD 15,960, saving USD 7,980, but 6 shops require daily delivery and trucks would run about 93% full (1.86 loads on 2 trucks); check before proposing. B: saves USD 190 a day (USD 3,990 a month); Tallis’s hours fit, but the stop order must be agreed. C: saves 35 km × USD 0.90 × 3 routes × 21 days ≈ USD 1,985 a month but costs USD 2,500, so about USD 515 more. The AI first read the cross-dock fee as yearly and called C the cheapest; checking the units caught it.",
+          "es": "Ejemplo (ejemplo de FUTURO): Hoy: 3 × USD 380 × 21 días = USD 23.940 por mes. A: 2 recorridos = USD 15.960, ahorro de USD 7.980, pero 6 comercios exigen entrega diaria y los camiones irían al 93 % (1,86 cargas en 2 camiones); verificar antes de proponer. B: ahorra USD 190 por día (USD 3.990 por mes); los horarios de Tallis encajan, falta acordar el orden de paradas. C: ahorra 35 km × USD 0,90 × 3 × 21 ≈ USD 1.985 por mes y cuesta USD 2.500: unos USD 515 más. La IA primero leyó el costo del centro de transbordo como anual y eligió C como la más barata; revisar las unidades lo detectó."
+        },
+        "common_mistakes": [
+          {
+            "en": "Mixing time units (daily, monthly and yearly costs) in the same comparison.",
+            "es": "Mezclar unidades de tiempo (costos diarios, mensuales y anuales) en la misma comparación."
+          },
+          {
+            "en": "Choosing the cheapest option without checking contracts and receiving hours.",
+            "es": "Elegir la opción más barata sin revisar contratos y horarios de recepción."
+          },
+          {
+            "en": "Treating an average (62% full) as if every route were the same.",
+            "es": "Tomar un promedio (62 % de carga) como si todos los recorridos fueran iguales."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Each option’s monthly cost is recalculated with the same number of days.",
+            "es": "El costo mensual de cada opción está recalculado con la misma cantidad de días."
+          },
+          {
+            "en": "Contract and receiving-hour constraints are checked for every option.",
+            "es": "Las condiciones de contratos y horarios de recepción están revisadas en cada opción."
+          },
+          {
+            "en": "Missing data is listed (load per route, Tallis’s volumes).",
+            "es": "Los datos faltantes están listados (carga por recorrido, volúmenes de Tallis)."
+          },
+          {
+            "en": "The result is presented as options with trade-offs, not as a decision.",
+            "es": "El resultado se presenta como opciones con ventajas y desventajas, no como una decisión."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Design a mixed option and a pilot: daily delivery only for the 6 shops that need it and every other day for the rest, tested for 4 weeks before any permanent change.",
+            "es": "Diseñar una opción mixta y una prueba piloto: entrega diaria solo para los 6 comercios que la necesitan y en días alternos para el resto, probada durante 4 semanas antes de cualquier cambio permanente."
+          },
+          "steps": [
+            {
+              "en": "Ask the AI to sketch the mixed option with route counts and cost, and the data you need per shop (volume, window, contract).",
+              "es": "Pide a la IA un esquema de la opción mixta con cantidad de recorridos y costo, y los datos que necesitas por comercio (volumen, horario, contrato)."
+            },
+            {
+              "en": "Recalculate its cost and check truck capacity against invented volumes per shop.",
+              "es": "Recalcula su costo y comprueba la capacidad de los camiones con volúmenes inventados por comercio."
+            },
+            {
+              "en": "Define the pilot: which shops, what to measure (cost per stop, on-time rate, complaints) and when to stop it.",
+              "es": "Define la prueba piloto: qué comercios, qué medir (costo por parada, puntualidad, reclamos) y cuándo frenarla."
+            }
+          ],
+          "prompt": {
+            "en": "Current setup (invented): [routes, cost per route, days, average load]. Constraints: [receiving hours, contracts]. Options: [A, B, C with costs]. Calculate each option’s monthly cost using [n] days, showing the arithmetic and the units. For each option, list which constraints it breaks or needs checked. List the missing data. Don’t recommend; I decide.",
+            "es": "Situación actual (inventada): [recorridos, costo por recorrido, días, carga promedio]. Condiciones: [horarios de recepción, contratos]. Opciones: [A, B, C con costos]. Calcula el costo mensual de cada opción con [n] días, mostrando la cuenta y las unidades. Para cada opción, lista qué condiciones incumple o hay que verificar. Lista los datos faltantes. No recomiendes; decido yo."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Compare route options for one zone at your workplace with an approved tool, using data you are allowed to share, and check with drivers and customers before any change.",
+            "es": "Compara opciones de recorrido para una zona de tu trabajo con una herramienta aprobada, usando datos que puedes compartir, y consulta a conductores y clientes antes de cualquier cambio."
+          },
+          "simulated": {
+            "en": "Invent a second zone (for example, 12 rural shops served twice a week) and test two options.",
+            "es": "Inventa una segunda zona (por ejemplo, 12 comercios rurales atendidos dos veces por semana) y prueba dos opciones."
+          }
+        },
+        "privacy": {
+          "en": "Customer addresses, delivery records and driver details are confidential or personal: practice with invented data.",
+          "es": "Las direcciones de clientes, los registros de entregas y los datos de conductores son confidenciales o personales: practica con datos inventados."
+        },
+        "starter_prompt": {
+          "en": "I work as a logistician and I'm practising with invented data on delivery routes and three options to cut costs.\nCompare today's cost and each option on the same basis, a monthly cost using the working days given. Show every calculation and the unit of each figure: per day, per month or per year.\nFor each option, also check it against receiving hours, contracts and how full the trucks would be.\nDon't pick an option; I'll decide with my manager.\nEnd by telling me which figures or assumptions you are least sure about.\n\n{material}",
+          "es": "Trabajo como especialista en logística y estoy practicando con datos inventados de recorridos de entrega y tres opciones para bajar costos.\nCompara el costo actual y cada opción sobre la misma base, un costo mensual con los días hábiles indicados. Muestra cada cálculo y la unidad de cada cifra: por día, por mes o por año.\nPara cada opción, revisa también los horarios de recepción, los contratos y qué tan llenos irían los camiones.\nNo elijas una opción; lo decido con mi gerente.\nTermina diciéndome de qué cifras o supuestos estás menos seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "misinterpretation",
+          "ai_answer": {
+            "en": "Today: 3 routes × USD 380 × 21 days = USD 23,940 a month.\nOption A: 2 routes = USD 15,960 a month, saving USD 7,980. But 6 shops have contracts requiring daily delivery, and trucks would run about 93% full. Check before proposing.\nOption B: splitting one route 50/50 with Tallis Foods saves USD 190 a day, USD 3,990 a month. Tallis delivers 7 a.m.–3 p.m., which can fit the 8 a.m.–noon shops if the stop order is agreed.\nOption C: the cross-dock costs USD 2,500 a year, about USD 208 a month. It saves 35 km × USD 0.90 × 3 routes × 21 days ≈ USD 1,985 a month, a net saving of about USD 1,777 a month without changing any route.\n\nUnsure: whether the 35 km saving holds on every route.",
+            "es": "Hoy: 3 recorridos × USD 380 × 21 días = USD 23.940 por mes.\nOpción A: 2 recorridos = USD 15.960 por mes, un ahorro de USD 7.980. Pero 6 comercios tienen contratos con entrega diaria, y los camiones irían al 93 % de su capacidad. Revisar antes de proponerla.\nOpción B: dividir un recorrido 50/50 con Tallis Foods ahorra USD 190 por día, USD 3.990 por mes. Tallis entrega de 7 a 15 h, lo que puede encajar con los comercios de 8 a 12 h si se acuerda el orden de las paradas.\nOpción C: el centro de transbordo cuesta USD 2.500 por año, unos USD 208 por mes. Ahorra 35 km × USD 0,90 × 3 recorridos × 21 días ≈ USD 1.985 por mes, un ahorro neto de unos USD 1.777 por mes sin cambiar ningún recorrido.\n\nNo estoy seguro: si el ahorro de 35 km se mantiene en todos los recorridos."
+          },
+          "question": {
+            "en": "What did the AI get wrong in the comparison?",
+            "es": "¿En qué se equivocó la IA en la comparación?"
+          },
+          "options": [
+            {
+              "en": "Option A's saving is wrong: dropping one route saves USD 380 × 21 = USD 7,890 a month.",
+              "es": "El ahorro de la opción A está mal: quitar un recorrido ahorra USD 380 × 21 = USD 7.890 por mes."
+            },
+            {
+              "en": "Option C treats the USD 2,500 cross-dock fee as yearly, but it is monthly; C costs about USD 515 a month more, not USD 1,777 less.",
+              "es": "La opción C toma la tarifa de USD 2.500 del centro de transbordo como anual, pero es mensual; C cuesta unos USD 515 más por mes, no USD 1.777 menos."
+            },
+            {
+              "en": "It ignored the 6 shops whose contracts require daily delivery.",
+              "es": "Ignoró a los 6 comercios cuyos contratos exigen entrega diaria."
+            }
+          ],
+          "correct": 1,
+          "feedback": {
+            "what": {
+              "en": "Option C reads the cross-dock fee as “USD 2,500 a year”, but the material says USD 2,500 a month; against about USD 1,985 a month saved, C costs about USD 515 a month more.",
+              "es": "La opción C lee la tarifa del centro de transbordo como «USD 2.500 por año», pero el material dice USD 2.500 por mes; frente a unos USD 1.985 de ahorro mensual, C cuesta unos USD 515 más por mes."
+            },
+            "why": {
+              "en": "A unit mix-up turns an option that adds cost into one that looks like a safe saving, and it could be chosen precisely because it “changes no route”.",
+              "es": "Una confusión de unidades convierte una opción que suma costo en una que parece un ahorro seguro, y podría elegirse justamente porque «no cambia ningún recorrido»."
+            },
+            "check": {
+              "en": "Go back to each figure in the material and copy its unit next to it; then confirm every line of the comparison is converted to per month.",
+              "es": "Vuelve a cada cifra del material y anota su unidad al lado; después confirma que cada línea de la comparación esté pasada a por mes."
+            },
+            "fix": {
+              "en": "Correct C to “USD 1,985 saved − USD 2,500 fee = about USD 515 a month more” and ask the AI to quote the original unit for every cost it uses.",
+              "es": "Corrige C a «USD 1.985 de ahorro − USD 2.500 de tarifa = unos USD 515 más por mes» y pide a la IA que cite la unidad original de cada costo que usa."
+            },
+            "lesson": {
+              "en": "Before comparing options, put every cost in the same unit and check that unit against the source.",
+              "es": "Antes de comparar opciones, pon todos los costos en la misma unidad y verifica esa unidad contra la fuente."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "the cross-dock costs USD 2,500 a year",
+              "es": "el centro de transbordo cuesta USD 2.500 por año"
+            },
+            "material": {
+              "en": "USD 2,500 a month",
+              "es": "USD 2.500 por mes"
+            }
+          }
+        }
+      }
+    }
+  ],
+  "exposure": {
+    "isco08": "1324",
+    "gradient": "Minimal Exposure",
+    "mean": 0.38,
+    "highest": [
+      {
+        "task": "Overseeing the recording of purchase, storage and distribution transactions",
+        "score": 0.46
+      },
+      {
+        "task": "Monitoring and reviewing storage and inventory systems to meet supply requirements and control stock levels",
+        "score": 0.45
+      },
+      {
+        "task": "Determining, implementing and monitoring purchasing, storage and distribution strategies, policies and plans",
+        "score": 0.44
+      }
+    ],
+    "lowest": [
+      {
+        "task": "Negotiating contracts with suppliers to meet quality, cost and delivery requirements",
+        "score": 0.32
+      },
+      {
+        "task": "Overseeing the selection, training and performance of staff",
+        "score": 0.32
+      },
+      {
+        "task": "Planning and directing daily operations",
+        "score": 0.33
+      }
+    ],
+    "source_id": "ilo-2025-genai-index"
+  },
+  "scenario": {
+    "en": "Practice setting: you work at Pinecrest Freight Solutions, an invented logistics provider that stores and delivers goods for 40 business customers from two warehouses. Every name, order and figure in these exercises is made up.",
+    "es": "Escenario de práctica: trabajas en Pinecrest Freight Solutions, un operador logístico inventado que almacena y entrega mercadería para 40 empresas clientes desde dos almacenes. Todos los nombres, pedidos y cifras de estos ejercicios son inventados."
+  },
+  "sources": [
+    "onet-31-tasks",
+    "onet-31-ratings",
+    "onet-31-titles",
+    "futuro-editorial",
+    "ilo-2025-genai-index"
+  ],
+  "review": {
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

@@ -1,0 +1,43 @@
+FUTURO · resultados de pruebas automáticas · commit 533bf6f · 2026-12-02T21:31Z
+
+== npx vitest run
+ Test Files  25 passed (25)
+      Tests  355 passed (355)
+   Duration  75.09s (transform 239.78s, setup 0ms, import 416.02s, tests 120.69s, environment 56ms)
+
+== npm run lint
+lint: 658 archivos, 0 problemas
+
+== npm run typecheck (errores)
+0
+
+== check-practice --evidence
+OK: 144 tareas en 24 ocupaciones (144 con evidencia)
+
+== build-possibilities --check
+OK poss-2026-12-02.c2dccc10: 15 capacidades, 47 herramientas (3 sin verificar)
+
+== readiness:check
+{"occupations":24,"written":0,"unchanged":24,"problems":0}
+
+== release-check --ci
+CI OK: venta cerrada en producción y compuerta sana. Bloqueos registrados: 17 fallas, 23 pendientes humanos.
+
+== profiles-sim (equilibrio y estabilidad de perfiles)
+
+## Respuestas al azar (peor caso: sin ninguna preferencia) (N=20000)
+principal: analyst 12.6% · builder 12.6% · creator 12.6% · optimizer 12.5% · connector 12.3% · strategist 12.7% · specialist 12.2% · explorer 12.5%
+estado: clear 46.7% · blend 53.3% · con secundario 81.7%
+al cambiar una respuesta: mismo principal 52.7% · el anterior sigue entre los dos primeros 77.2%
+
+## Azar con 20 % de «No sé» (N=20000)
+principal: analyst 11.8% · builder 11.3% · creator 11.6% · optimizer 12.0% · connector 11.9% · strategist 11.9% · specialist 11.7% · explorer 12.1%
+estado: blend 35.2% · clear 59.2% · open 5.6% · con secundario 46.0%
+al cambiar una respuesta: mismo principal 54.2% · el anterior sigue entre los dos primeros 74.5%
+
+## Preferencia marcada (70 % por un perfil, rotando entre los ocho) (N=20000)
+principal: analyst 12.5% · builder 12.4% · creator 12.7% · optimizer 12.4% · connector 12.5% · strategist 12.5% · specialist 12.6% · explorer 12.4%
+estado: clear 80.3% · blend 19.7% · con secundario 76.2%
+al cambiar una respuesta: mismo principal 76.1% · el anterior sigue entre los dos primeros 91.4%
+
+No ejecutado al generar este portal: suite Playwright tests/e2e completa, mediciones de rendimiento. Ver docs/VISUAL_QA y docs/PERFORMANCE_BUDGET para las últimas corridas registradas.

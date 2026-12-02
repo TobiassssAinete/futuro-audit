@@ -1,0 +1,2593 @@
+{
+  "fictitious": true,
+  "id": "mezcla",
+  "label": "Alguien entre trabajos que quiere cambiar de rol (dos perfiles, empatados)",
+  "occupation": {
+    "id": "administrative-assistant",
+    "title": "Asistente administrativo/a (secretario/a)",
+    "onet_soc": "43-6014.00"
+  },
+  "answers": [
+    {
+      "item": "years",
+      "question": "¿Hace cuánto haces este tipo de trabajo?",
+      "value": "y3_10",
+      "answer": "De 3 a 10 años"
+    },
+    {
+      "item": "situation",
+      "question": "¿Qué describe mejor tu situación actual?",
+      "value": "between",
+      "answer": "Entre trabajos"
+    },
+    {
+      "item": "work_country",
+      "question": "¿Dónde trabajas principalmente?",
+      "value": "latam",
+      "answer": "América Latina"
+    },
+    {
+      "item": "ws_problem",
+      "question": "Llega un problema que nadie sabe bien cómo resolver. ¿Qué haces primero?",
+      "value": "builder",
+      "answer": "Armo una primera solución, aunque sea imperfecta, para ver si funciona."
+    },
+    {
+      "item": "ws_afternoon",
+      "question": "Tienes una tarde libre para mejorar algo de tu trabajo. ¿En qué la usas?",
+      "value": "explorer",
+      "answer": "En probar una herramienta o un método que todavía no conozco."
+    },
+    {
+      "item": "ws_explain",
+      "question": "Te piden explicar algo complicado a alguien que no sabe del tema. ¿Cómo lo encaras?",
+      "value": null,
+      "answer": "No sé / no aplica"
+    },
+    {
+      "item": "ws_tool",
+      "question": "Te dan una herramienta nueva en el trabajo. ¿Qué es lo primero que haces?",
+      "value": "explorer",
+      "answer": "La recorro entera para ver todo lo que puede hacer."
+    },
+    {
+      "item": "ws_enjoy",
+      "question": "Piensa en un proyecto que salió bien. ¿Qué parte disfrutaste más?",
+      "value": "explorer",
+      "answer": "Haber aprendido algo que antes no sabía hacer."
+    },
+    {
+      "item": "ws_team",
+      "question": "En un equipo, ¿por qué te suelen buscar?",
+      "value": "builder",
+      "answer": "Porque hago que las cosas existan: las pongo en marcha."
+    },
+    {
+      "item": "ws_setback",
+      "question": "Algo no salió como esperabas. ¿Qué te sale hacer?",
+      "value": "builder",
+      "answer": "Probar enseguida otra versión."
+    },
+    {
+      "item": "ws_add",
+      "question": "Si pudieras sumar una sola cosa a tu trabajo el año que viene, ¿cuál sería?",
+      "value": null,
+      "answer": "No sé / no aplica"
+    },
+    {
+      "item": "dg_docs",
+      "question": "Escribir y editar documentos o correos en una computadora",
+      "value": "2",
+      "answer": "Por mi cuenta"
+    },
+    {
+      "item": "dg_sheets",
+      "question": "Trabajar con hojas de cálculo (ordenar, fórmulas simples)",
+      "value": "1",
+      "answer": "Con algo de ayuda"
+    },
+    {
+      "item": "dg_check",
+      "question": "Buscar información en internet y comprobar si una fuente es confiable",
+      "value": "2",
+      "answer": "Por mi cuenta"
+    },
+    {
+      "item": "dg_learn",
+      "question": "Aprender a usar una aplicación o herramienta nueva por tu cuenta",
+      "value": "2",
+      "answer": "Por mi cuenta"
+    },
+    {
+      "item": "ai_use",
+      "question": "¿Con qué frecuencia usas un asistente de IA (como ChatGPT, Copilot, Gemini o Claude) para algo relacionado con el trabajo?",
+      "value": "tried",
+      "answer": "Lo probé algunas veces"
+    },
+    {
+      "item": "ai_brief",
+      "question": "Darle a una herramienta de IA instrucciones claras: el objetivo, el contexto y el formato que quieres recibir",
+      "value": "1",
+      "answer": "Con algo de ayuda"
+    },
+    {
+      "item": "ai_verify",
+      "question": "Comprobar una respuesta de IA contra una fuente confiable antes de usarla",
+      "value": "1",
+      "answer": "Con algo de ayuda"
+    },
+    {
+      "item": "ai_privacy",
+      "question": "Reconocer qué información no debes pegar en una herramienta de IA (datos personales, de clientes o confidenciales)",
+      "value": null,
+      "answer": "No sé / no aplica"
+    },
+    {
+      "item": "ai_routine",
+      "question": "Convertir algo que funcionó en una rutina reutilizable (una instrucción guardada, una lista de control o una plantilla)",
+      "value": "0",
+      "answer": "Todavía no"
+    },
+    {
+      "item": "st_context",
+      "question": "Entender la situación real detrás de un problema: la historia, las personas involucradas, lo que no está escrito",
+      "value": "2",
+      "answer": "Seguido"
+    },
+    {
+      "item": "st_people",
+      "question": "Explicar con claridad, calmar una conversación tensa o convencer a alguien",
+      "value": "3",
+      "answer": "Es una parte central de mi rol"
+    },
+    {
+      "item": "st_quality",
+      "question": "Detectar errores y decidir si un trabajo está listo para enviarse",
+      "value": "2",
+      "answer": "Seguido"
+    },
+    {
+      "item": "st_process",
+      "question": "Organizar cómo se hace el trabajo: pasos, traspasos, plazos",
+      "value": "2",
+      "answer": "Seguido"
+    },
+    {
+      "item": "st_practical",
+      "question": "Resolver problemas prácticos en el momento, con lo que hay a mano",
+      "value": "2",
+      "answer": "Seguido"
+    },
+    {
+      "item": "minutes",
+      "question": "¿Cuánto tiempo puedes dedicarle de verdad cada semana?",
+      "value": "m120",
+      "answer": "2 horas por semana o más"
+    },
+    {
+      "item": "device",
+      "question": "¿Dónde vas a practicar?",
+      "value": "both",
+      "answer": "Ambos"
+    },
+    {
+      "item": "style",
+      "question": "¿Cómo prefieres aprender algo nuevo?",
+      "value": "reading",
+      "answer": "Leyendo antes una guía corta"
+    },
+    {
+      "item": "budget",
+      "question": "¿Cuánto puedes gastar en herramientas mientras practicas?",
+      "value": "free",
+      "answer": "Solo herramientas gratuitas"
+    },
+    {
+      "item": "goal",
+      "question": "¿Qué quieres de los próximos tres meses?",
+      "value": "change",
+      "answer": "Ir hacia otro rol"
+    },
+    {
+      "item": "win",
+      "question": "¿Qué haría que el próximo mes valga la pena?",
+      "value": "options",
+      "answer": "Una visión más clara de mis opciones"
+    }
+  ],
+  "taskAnswers": [
+    {
+      "item": "t:administrative-assistant:t1",
+      "task": "Atender el teléfono y dar información a quienes llaman, tomar mensajes o derivar las llamadas a las personas que correspondan.",
+      "value": "2",
+      "answer": "Todas las semanas"
+    },
+    {
+      "item": "t:administrative-assistant:t2",
+      "task": "Recibir a visitantes o a quienes llaman, atender sus consultas o dirigirlos a las personas adecuadas según lo que necesiten.",
+      "value": "3",
+      "answer": "Casi todos los días"
+    },
+    {
+      "item": "t:administrative-assistant:t3",
+      "task": "Usar computadoras para distintas aplicaciones, como la gestión de bases de datos o el procesamiento de textos.",
+      "value": "1",
+      "answer": "De vez en cuando"
+    },
+    {
+      "item": "t:administrative-assistant:t4",
+      "task": "Crear y mantener bases de datos e ingresar información en ellas.",
+      "value": "2",
+      "answer": "Todas las semanas"
+    },
+    {
+      "item": "t:administrative-assistant:t5",
+      "task": "Operar equipos de oficina, como faxes, fotocopiadoras o centrales telefónicas, y gestionar su reparación cuando fallan.",
+      "value": null,
+      "answer": "No sé / no aplica"
+    },
+    {
+      "item": "t:administrative-assistant:t6",
+      "task": "Organizar y gestionar sistemas de archivo en papel o electrónicos: registrar información, actualizar la documentación y conservar documentos como registros de asistencia, correspondencia u otros materiales.",
+      "value": "2",
+      "answer": "Todas las semanas"
+    },
+    {
+      "item": "t:administrative-assistant:t7",
+      "task": "Operar sistemas de correo electrónico y coordinar el flujo de información, dentro de la organización o con otras organizaciones.",
+      "value": "1",
+      "answer": "De vez en cuando"
+    },
+    {
+      "item": "t:administrative-assistant:t8",
+      "task": "Programar y confirmar citas para clientes o supervisores.",
+      "value": "0",
+      "answer": "No es parte de mi trabajo"
+    }
+  ],
+  "freeReport": {
+    "assessment": "ai_readiness",
+    "resultId": "00000000-0000-4000-8000-000000000003",
+    "createdAt": "2026-12-02T12:00:00.000Z",
+    "locale": "es",
+    "market": "us",
+    "versions": {
+      "instrument": "air-3",
+      "engine": "air-engine-2",
+      "catalog": "air-cat-2026-12-02.de708ad6+preview"
+    },
+    "status": "complete",
+    "limits": [],
+    "context": {
+      "occupation": "Asistente administrativo/a (secretario/a)",
+      "occupationId": "administrative-assistant",
+      "catalogStatus": "draft",
+      "usData": true,
+      "situation": "between",
+      "years": "y3_10"
+    },
+    "headline": "Con 3 a 10 años de experiencia, en tu trabajo cuentan contigo para comunicarte con las personas y para entender el contexto real de un problema. Desde ahí empieza este plan.",
+    "strengths": [
+      {
+        "id": "st_people",
+        "label": "comunicarte con las personas"
+      },
+      {
+        "id": "st_context",
+        "label": "entender el contexto real de un problema"
+      },
+      {
+        "id": "st_quality",
+        "label": "detectar errores y juzgar la calidad"
+      },
+      {
+        "id": "st_process",
+        "label": "organizar cómo se hace el trabajo"
+      },
+      {
+        "id": "st_practical",
+        "label": "resolver problemas prácticos en el momento"
+      }
+    ],
+    "skills": [
+      {
+        "skill": "digital",
+        "level": "practitioner",
+        "from": [
+          "dg_docs",
+          "dg_sheets",
+          "dg_check",
+          "dg_learn"
+        ],
+        "meaning": "Los ejercicios suponen que manejas documentos y hojas de cálculo por tu cuenta."
+      },
+      {
+        "skill": "ai_use",
+        "level": "starter",
+        "from": [
+          "ai_use"
+        ],
+        "meaning": "Antes de tu primer ejercicio con tareas, haz la primera sesión guiada: es breve y gratis, está en tu resultado."
+      },
+      {
+        "skill": "brief",
+        "level": "starter",
+        "from": [
+          "ai_brief"
+        ],
+        "meaning": "Cada ejercicio te da una instrucción lista y muestra para qué sirve cada parte."
+      },
+      {
+        "skill": "verify",
+        "level": "starter",
+        "from": [
+          "ai_verify"
+        ],
+        "meaning": "Comprobar va antes de cualquier práctica con tareas."
+      },
+      {
+        "skill": "privacy",
+        "level": null,
+        "from": [
+          "ai_privacy"
+        ],
+        "meaning": "Tu primer paso es tu lista de «nunca pegar»."
+      },
+      {
+        "skill": "procedure",
+        "level": "starter",
+        "from": [
+          "ai_routine"
+        ],
+        "meaning": "En la semana 4 guardas como plantilla una cosa que funcionó."
+      }
+    ],
+    "opportunity": {
+      "card": {
+        "taskId": "administrative-assistant:t6",
+        "now": {
+          "statement": "Organizar y gestionar sistemas de archivo en papel o electrónicos: registrar información, actualizar la documentación y conservar documentos como registros de asistencia, correspondencia u otros materiales.",
+          "frequency": 2,
+          "frequencyLabel": "todas las semanas",
+          "source": "O*NET 31.0"
+        },
+        "mode": "assist",
+        "modeLabel": "La IA puede preparar una primera versión",
+        "assist": "Un asistente de IA puede proponer una estructura de carpetas que abarque papel y digital, una regla de nombres y un plan semana a semana con responsables hasta la fecha de la revisión.",
+        "human": "Tú compruebas el plan contra las reglas de conservación y de firmas de tu organización, decides qué se puede escanear y qué tiene que quedar en papel, y acuerdas las fechas con quienes van a hacer el trabajo.",
+        "advantage": "Ya organizas cómo se hace el trabajo: convertir esto en una rutina te va a resultar natural.",
+        "skills": [
+          {
+            "skill": "procedure",
+            "title": "Convertir lo que funciona en rutinas",
+            "level": "starter"
+          },
+          {
+            "skill": "brief",
+            "title": "Escribir instrucciones claras",
+            "level": "starter"
+          }
+        ],
+        "exerciseId": "administrative-assistant:t6:starter",
+        "archetype": "plan",
+        "highImpact": false,
+        "focus": false,
+        "priority": 6,
+        "reasons": [
+          "Dijiste que esto es parte de tu trabajo todas las semanas."
+        ]
+      },
+      "exercise": {
+        "id": "administrative-assistant:t6:starter",
+        "level": "starter",
+        "title": "Organizar y gestionar sistemas de archivo en papel o electrónicos: registrar información, actualizar la documentación y conservar documentos como registros de asistencia, correspondencia u otros materiales.",
+        "learningGoal": "Convertir un archivo repartido y desordenado en un plan con fechas que esté listo antes de una revisión interna, con la IA redactando la primera versión.",
+        "minutes": 20,
+        "prerequisites": [
+          {
+            "key": "brief",
+            "title": "Objetivo, contexto, formato: una instrucción clara"
+          },
+          {
+            "key": "policy",
+            "title": "Conocer las reglas antes de usar IA en el trabajo"
+          }
+        ],
+        "practiceData": "Situación (inventada), hoy es lunes 16 de febrero de 2026; revisión interna el lunes 16 de marzo.\nUnidad compartida: 300 archivos; muestra de nombres: doc1_nuevo.pdf · doc1_nuevo(2).pdf · Cálculo puente FINAL.xlsx · calculos-puente-final-2.xlsx · escaneo 0212.pdf · fotos obra ene.zip · acta.docx\nArmario de papel: 4 cajones; contratos firmados, formularios de inspección de obra con firma en tinta, notas de entrega.\nHojas de asistencia de cuatro equipos (Diseño, Obra, Topografía, Administración): Diseño y Obra en la unidad, en dos carpetas distintas; Topografía solo en papel; Administración en una casilla de correo.\nReglas inventadas de Fernhill: las hojas de asistencia se conservan 3 años; los originales firmados nunca se destruyen, aunque estén escaneados.\nPersonas: tú (2 horas por semana), Priya Nandi (los miércoles), IT puede crear carpetas y permisos con 3 días de aviso.",
+        "steps": [
+          "Lee la situación inventada del material de práctica.",
+          "Abre la versión gratuita de cualquier asistente de IA (ChatGPT, Gemini, Copilot o Claude) en el celular o la computadora y empieza un chat nuevo.",
+          "Copia la instrucción de abajo y pégala en el chat. Ya incluye el material de práctica inventado: no hay nada que completar.",
+          "Lee la respuesta junto al material de práctica y comprueba tú cada cifra, fecha o afirmación. No confíes en lo que «suena bien».",
+          "Anota una cosa en la que la IA se equivocó o de la que no estaba segura. Después compara con el ejemplo resuelto y con «Comprueba tu trabajo»."
+        ],
+        "order": "example_first",
+        "prompt": "Trabajo como asistente administrativo/a y estoy practicando cómo planificar el orden de los archivos antes de una revisión interna, con una situación inventada.\nUsando solo la situación de abajo:\n1) Redacta un plan semana por semana con fecha y responsable para cada paso, según la disponibilidad real de cada persona.\n2) Propón una estructura de carpetas y una regla de nombres de archivo, y di dónde quedarán las hojas de asistencia de los cuatro equipos.\n3) Comprueba cada paso contra las reglas inventadas de Fernhill y deja al menos una semana antes de la revisión.\nEs un borrador para acordar con los involucrados. Cita la línea de la situación detrás de cada paso y dime de qué no estás seguro.\n\nSituación (inventada), hoy es lunes 16 de febrero de 2026; revisión interna el lunes 16 de marzo.\nUnidad compartida: 300 archivos; muestra de nombres: doc1_nuevo.pdf · doc1_nuevo(2).pdf · Cálculo puente FINAL.xlsx · calculos-puente-final-2.xlsx · escaneo 0212.pdf · fotos obra ene.zip · acta.docx\nArmario de papel: 4 cajones; contratos firmados, formularios de inspección de obra con firma en tinta, notas de entrega.\nHojas de asistencia de cuatro equipos (Diseño, Obra, Topografía, Administración): Diseño y Obra en la unidad, en dos carpetas distintas; Topografía solo en papel; Administración en una casilla de correo.\nReglas inventadas de Fernhill: las hojas de asistencia se conservan 3 años; los originales firmados nunca se destruyen, aunque estén escaneados.\nPersonas: tú (2 horas por semana), Priya Nandi (los miércoles), IT puede crear carpetas y permisos con 3 días de aviso.",
+        "workedExample": "Ejemplo (ejemplo de FUTURO): Semana 1 (16–20 feb): acordar la estructura 01_Proyectos/<Proyecto>/ · 02_Asistencia/<Equipo>/<AAAA> · 03_Administración/ y la regla AAAA-MM-DD_Proyecto_Tipo_vNN; pedir las carpetas a IT antes del 18/2. Semana 2: mudar las hojas de asistencia de Diseño, Obra y Administración; Priya escanea las de Topografía el miércoles, y el papel queda en el cajón 1. Semanas 3–4: renombrar los 300 archivos por tandas. 9 de marzo: semana de margen y control de 20 archivos al azar. 16 de marzo: revisión.\nEl borrador de la IA destruía el papel después de escanearlo y terminaba el trabajo el mismo 16 de marzo; lo primero violaba las reglas y lo segundo no dejaba margen, así que se cambiaron.",
+        "expected": "La respuesta de la IA, comprobada por ti línea por línea contra el material de práctica, con una nota de lo que hizo mal o de lo que no estaba segura.",
+        "commonMistakes": [
+          "Aceptar un plan que destruye o mueve originales que la organización debe conservar.",
+          "Asignar trabajo a personas que no lo aceptaron o que no están ese día.",
+          "No dejar margen entre la última tarea y la fecha de la revisión."
+        ],
+        "checkCriteria": [
+          "Cada paso tiene fecha y responsable, y encaja con la disponibilidad real de esa persona.",
+          "Las hojas de asistencia de los cuatro equipos terminan en un solo lugar que puedes nombrar.",
+          "Nada del plan rompe las reglas de conservación o de firmas.",
+          "El plan termina al menos una semana antes de la revisión."
+        ],
+        "humanResponsibility": "Tú compruebas el plan contra las reglas de conservación y de firmas de tu organización, decides qué se puede escanear y qué tiene que quedar en papel, y acuerdas las fechas con quienes van a hacer el trabajo.",
+        "privacy": "Las hojas de asistencia y los documentos firmados tienen datos personales: descríbelos por tipo y cantidad, nunca pegues su contenido en una herramienta no aprobada.",
+        "transfer": {
+          "kind": "simulated_only",
+          "text": "Inventa una segunda oficina con otro plazo y dos personas con menos tiempo, y vuelve a planificar."
+        },
+        "mobile": "Pide el plan como una lista numerada corta que entre en la pantalla del celular.",
+        "editorialStatus": "draft",
+        "promptChoice": {
+          "weak": "Ayúdame con esto: organizar y gestionar sistemas de archivo en papel o electrónicos: registrar información, actualizar la documentación y conservar documentos como registros de asistencia, correspondencia u otros materiales."
+        },
+        "drill": {
+          "difficulty": 1,
+          "errorType": "constraint_violation",
+          "aiAnswer": "Borrador del plan (revisión el lunes 16 de marzo):\nSemana 1 (16–20 de feb): acordar la estructura 01_Proyectos/Proyecto · 02_Asistencia/Equipo/Año · 03_Administración y la regla de nombres AAAA-MM-DD_Proyecto_Tipo_vNN. Tú pides las carpetas a IT el lunes 16; con 3 días de aviso están listas el jueves 19.\nSemana 2 (23–27 de feb): tú mueves las hojas de asistencia de Diseño y Obra y exportas las de Administración desde la casilla. Priya escanea las hojas de Topografía el miércoles 25; las hojas en papel quedan en el cajón 1.\nSemana 3 (2–6 de mar): renombrar archivos por tandas, de los más viejos a los más nuevos. El miércoles 4 Priya escanea los contratos firmados y los formularios de inspección; una vez escaneados, el papel se puede triturar para liberar el armario.\nSemana 4 (9–13 de mar): margen y control al azar de 20 archivos.\nLas hojas de los cuatro equipos quedan en 02_Asistencia.\nDuda: si 2 horas por semana alcanzan para 300 archivos.",
+          "question": "¿En qué se equivocó la IA?",
+          "options": [
+            "Programa los escaneos de Priya los miércoles, pero Priya no está disponible los miércoles.",
+            "Permite triturar los contratos firmados y los formularios de inspección después de escanearlos; las reglas dicen que los originales firmados nunca se destruyen.",
+            "Desperdicia la semana 4 como margen en vez de terminar de renombrar justo antes de la revisión."
+          ],
+          "correct": 1,
+          "feedback": {
+            "what": "La semana 3 dice que el papel se puede triturar una vez escaneados los contratos firmados y los formularios de inspección, y eso rompe la regla «los originales firmados nunca se destruyen, aunque estén escaneados».",
+            "why": "Un original destruido no se recupera, y un plan que lo haga puede dejar a la organización sin documentos que tiene que conservar.",
+            "check": "Lee cada paso que toca papel contra las dos reglas inventadas de Fernhill, palabra por palabra.",
+            "fix": "Cambia la semana 3 para que los originales vuelvan al armario después del escaneo, y pide a la IA que liste cada paso que mueve o saca papel con la regla que lo permite.",
+            "lesson": "Antes de aceptar un plan, compara cada paso que descarta algo con las reglas de conservación."
+          },
+          "evidence": {
+            "answer": "una vez escaneados, el papel se puede triturar para liberar el armario",
+            "material": "los originales firmados nunca se destruyen, aunque estén escaneados"
+          }
+        }
+      }
+    },
+    "focusNote": "La tarea que elegiste para empezar («Atender el teléfono y dar información a quienes llaman, tomar mensajes o derivar las llamadas a las personas que correspondan») se hace sobre todo en persona, así que no tiene ejercicio con IA: su tarjeta muestra cómo la IA puede ayudarte a prepararla. Tu práctica empieza por la tarea de abajo.",
+    "transfer": {
+      "mode": "between",
+      "tasks": [
+        "Recibir a visitantes o a quienes llaman, atender sus consultas o dirigirlos a las personas adecuadas según lo que necesiten.",
+        "Organizar y gestionar sistemas de archivo en papel o electrónicos: registrar información, actualizar la documentación y conservar documentos como registros de asistencia, correspondencia u otros materiales.",
+        "Crear y mantener bases de datos e ingresar información en ellas."
+      ],
+      "strengths": [
+        "comunicarte con las personas",
+        "entender el contexto real de un problema",
+        "detectar errores y juzgar la calidad",
+        "organizar cómo se hace el trabajo",
+        "resolver problemas prácticos en el momento"
+      ],
+      "say": [
+        "Estoy practicando con asistentes de IA en tareas de mi trabajo, como organizar y gestionar sistemas de archivo en papel o electrónicos: registrar información, actualizar la documentación y conservar documentos como registros de asistencia, correspondencia u otros materiales, con datos inventados y comprobando yo cada resultado.",
+        "Antes de usar una herramienta de IA en un trabajo, pregunto cuáles están aprobadas y qué información no debe entrar en ellas."
+      ]
+    },
+    "reading": {
+      "profile": {
+        "key": "judgment_first",
+        "name": "Criterio primero",
+        "line": "Poco uso, mucho oficio. Empiezas por lo que ya sabes juzgar."
+      },
+      "open": [
+        {
+          "id": "judgment_first",
+          "topic": "Desde dónde empiezas de verdad",
+          "title": "Ya traes la parte que más tarda en aprenderse",
+          "body": "Casi no usaste IA y, al mismo tiempo, dijiste que cuentan contigo para detectar errores y decidir si un trabajo está listo. Escribir una buena instrucción se aprende practicando unas pocas veces. Juzgar si una respuesta sirve depende de conocer el trabajo, y eso ya lo traes. Tu punto de partida es mejor de lo que parece desde afuera.",
+          "from": [
+            {
+              "q": "Con qué frecuencia usas un asistente de IA",
+              "a": "Lo probé algunas veces"
+            },
+            {
+              "q": "Detectar errores y decidir si un trabajo está listo",
+              "a": "Seguido"
+            }
+          ]
+        },
+        {
+          "id": "work_mix",
+          "topic": "Tu trabajo, por dentro",
+          "title": "La mayor parte de tu trabajo no pasa por una pantalla",
+          "body": "De las 4 tareas que haces todas las semanas o más, en 1 un asistente podría preparar una primera versión, en 1 podría ayudar si alguien verifica y 2 dependen de estar presente. Ahí la IA te sirve en los bordes (registrar, resumir, preparar), no en el centro. Tu programa no promete cambiar lo que no cambia. Esa clasificación es una propuesta editorial de FUTURO, en revisión.",
+          "from": [
+            {
+              "q": "Tus tareas",
+              "a": "4 con frecuencia semanal o mayor"
+            }
+          ]
+        }
+      ],
+      "locked": [
+        {
+          "topic": "Lo que pide tu forma de aprender",
+          "from": [
+            "Cómo prefieres aprender",
+            "Tiempo que tienes por semana"
+          ]
+        },
+        {
+          "topic": "Lo que buscas en realidad",
+          "from": [
+            "Qué quieres de los próximos tres meses",
+            "Qué haría que el próximo mes valga la pena"
+          ]
+        },
+        {
+          "topic": "Lo que no se delega",
+          "from": [
+            "Explicar, calmar o convencer"
+          ]
+        },
+        {
+          "topic": "Lo que todavía no sabes",
+          "from": [
+            "Reconocer qué no pegar en una herramienta de IA"
+          ]
+        }
+      ]
+    },
+    "profile": {
+      "status": "blend",
+      "primary": "explorer",
+      "secondary": "builder",
+      "answered": 6,
+      "counts": {
+        "analyst": 0,
+        "builder": 3,
+        "creator": 0,
+        "optimizer": 0,
+        "connector": 0,
+        "strategist": 0,
+        "specialist": 0,
+        "explorer": 3
+      },
+      "because": [
+        {
+          "profile": "builder",
+          "q": "Llega un problema que nadie sabe bien cómo resolver. ¿Qué haces primero?",
+          "a": "Armo una primera solución, aunque sea imperfecta, para ver si funciona."
+        },
+        {
+          "profile": "explorer",
+          "q": "Tienes una tarde libre para mejorar algo de tu trabajo. ¿En qué la usas?",
+          "a": "En probar una herramienta o un método que todavía no conozco."
+        },
+        {
+          "profile": "explorer",
+          "q": "Te dan una herramienta nueva en el trabajo. ¿Qué es lo primero que haces?",
+          "a": "La recorro entera para ver todo lo que puede hacer."
+        },
+        {
+          "profile": "explorer",
+          "q": "Piensa en un proyecto que salió bien. ¿Qué parte disfrutaste más?",
+          "a": "Haber aprendido algo que antes no sabía hacer."
+        },
+        {
+          "profile": "builder",
+          "q": "En un equipo, ¿por qué te suelen buscar?",
+          "a": "Porque hago que las cosas existan: las pongo en marcha."
+        },
+        {
+          "profile": "builder",
+          "q": "Algo no salió como esperabas. ¿Qué te sale hacer?",
+          "a": "Probar enseguida otra versión."
+        }
+      ],
+      "tieBreak": null
+    },
+    "field": [
+      {
+        "taskId": "administrative-assistant:t6",
+        "statement": "Organizar y gestionar sistemas de archivo en papel o electrónicos: registrar información, actualizar la documentación y conservar documentos como registros de asistencia, correspondencia u otros materiales.",
+        "frequency": 2,
+        "frequencyLabel": "todas las semanas",
+        "mode": "assist",
+        "modeLabel": "La IA puede preparar una primera versión",
+        "skills": [
+          "procedure",
+          "brief"
+        ],
+        "activity": "free"
+      },
+      {
+        "taskId": "administrative-assistant:t4",
+        "statement": "Crear y mantener bases de datos e ingresar información en ellas.",
+        "frequency": 2,
+        "frequencyLabel": "todas las semanas",
+        "mode": "verify",
+        "modeLabel": "La IA puede ayudar, si verificas",
+        "skills": [
+          "digital",
+          "verify"
+        ],
+        "activity": "plan"
+      },
+      {
+        "taskId": "administrative-assistant:t3",
+        "statement": "Usar computadoras para distintas aplicaciones, como la gestión de bases de datos o el procesamiento de textos.",
+        "frequency": 1,
+        "frequencyLabel": "de vez en cuando",
+        "mode": "assist",
+        "modeLabel": "La IA puede preparar una primera versión",
+        "skills": [
+          "digital",
+          "brief",
+          "verify"
+        ],
+        "activity": "plan"
+      },
+      {
+        "taskId": "administrative-assistant:t7",
+        "statement": "Operar sistemas de correo electrónico y coordinar el flujo de información, dentro de la organización o con otras organizaciones.",
+        "frequency": 1,
+        "frequencyLabel": "de vez en cuando",
+        "mode": "assist",
+        "modeLabel": "La IA puede preparar una primera versión",
+        "skills": [
+          "verify",
+          "brief"
+        ],
+        "activity": "plan"
+      },
+      {
+        "taskId": "administrative-assistant:t2",
+        "statement": "Recibir a visitantes o a quienes llaman, atender sus consultas o dirigirlos a las personas adecuadas según lo que necesiten.",
+        "frequency": 3,
+        "frequencyLabel": "casi todos los días",
+        "mode": "presence",
+        "modeLabel": "Tuya; la IA a lo sumo ayuda a preparar",
+        "skills": [],
+        "activity": null
+      },
+      {
+        "taskId": "administrative-assistant:t1",
+        "statement": "Atender el teléfono y dar información a quienes llaman, tomar mensajes o derivar las llamadas a las personas que correspondan.",
+        "frequency": 2,
+        "frequencyLabel": "todas las semanas",
+        "mode": "presence",
+        "modeLabel": "Tuya; la IA a lo sumo ayuda a preparar",
+        "skills": [],
+        "activity": null
+      }
+    ],
+    "foundation": null,
+    "firstSession": {
+      "key": "first_session",
+      "title": "Tu primera sesión guiada con un asistente de IA",
+      "minutes": 15,
+      "goal": "Abrir un asistente de IA gratuito, pedirle algo inofensivo y juzgar la respuesta.",
+      "practiceData": "Tema de ejemplo: «Cómo mantener viva una masa madre». Lo que ya sabes: se alimenta con harina y agua todos los días; se guarda a temperatura ambiente; debe oler ácido, no podrido.",
+      "steps": [
+        "Abre la versión gratuita de cualquier asistente de IA (ChatGPT, Gemini, Copilot o Claude). No hace falta pagar.",
+        "Pídele que explique el tema que elegiste en cinco puntos breves.",
+        "Lee la respuesta y marca cada punto: correcto, incorrecto o no estoy seguro/a.",
+        "Respóndele corrigiendo un punto y mira cómo reacciona."
+      ],
+      "prompt": "Explica [un tema que conozco bien] en cinco puntos breves, para alguien que no sabe nada del tema.",
+      "workedExample": "Ejemplo (ejemplo de FUTURO): el asistente dio cinco puntos. Marcas: 1 correcto, 2 correcto, 3 incorrecto (decía refrigerarla a diario), 4 no estoy seguro, 5 correcto. Corrección enviada: «El punto 3 está mal: a temperatura ambiente se alimenta a diario». Se disculpó y lo corrigió — un recordatorio de que puede sonar segura y aun así equivocarse.",
+      "checkCriteria": [
+        "Marcaste cada punto como correcto, incorrecto o no estoy seguro.",
+        "Enviaste una corrección y leíste cómo respondió.",
+        "Puedes nombrar una cosa que hizo bien y una en la que se equivocó."
+      ],
+      "mobile": "Funciona completo en el celular, en la app o el sitio gratuito del asistente."
+    },
+    "nextStep": "Próximo paso: haz este ejercicio hoy, con el material inventado de arriba. Lleva unos 20 minutos.",
+    "toolsNote": "Todo esto funciona con la versión gratuita de cualquier asistente de IA. Nunca necesitas pagar una herramienta.",
+    "preview": {
+      "cards": 6,
+      "exercises": 4,
+      "foundations": 5,
+      "advanced": 4,
+      "minutesPerWeek": 120,
+      "drills": 4,
+      "next": [
+        "Crear y mantener bases de datos e ingresar información en ellas.",
+        "Usar computadoras para distintas aplicaciones, como la gestión de bases de datos o el procesamiento de textos.",
+        "Operar sistemas de correo electrónico y coordinar el flujo de información, dentro de la organización o con otras organizaciones."
+      ]
+    },
+    "eligibleForSale": true,
+    "disclaimer": "Autoinforme descriptivo y educativo. No es un test validado, no mide capacidad y no predice si vas a conservar o perder un empleo."
+  },
+  "fullProgramme": {
+    "assessment": "ai_readiness",
+    "resultId": "00000000-0000-4000-8000-000000000003",
+    "createdAt": "2026-12-02T12:00:00.000Z",
+    "locale": "es",
+    "market": "us",
+    "versions": {
+      "instrument": "air-3",
+      "engine": "air-engine-2",
+      "catalog": "air-cat-2026-12-02.de708ad6+preview"
+    },
+    "public": {
+      "assessment": "ai_readiness",
+      "resultId": "00000000-0000-4000-8000-000000000003",
+      "createdAt": "2026-12-02T12:00:00.000Z",
+      "locale": "es",
+      "market": "us",
+      "versions": {
+        "instrument": "air-3",
+        "engine": "air-engine-2",
+        "catalog": "air-cat-2026-12-02.de708ad6+preview"
+      },
+      "status": "complete",
+      "limits": [],
+      "context": {
+        "occupation": "Asistente administrativo/a (secretario/a)",
+        "occupationId": "administrative-assistant",
+        "catalogStatus": "draft",
+        "usData": true,
+        "situation": "between",
+        "years": "y3_10"
+      },
+      "headline": "Con 3 a 10 años de experiencia, en tu trabajo cuentan contigo para comunicarte con las personas y para entender el contexto real de un problema. Desde ahí empieza este plan.",
+      "strengths": [
+        {
+          "id": "st_people",
+          "label": "comunicarte con las personas"
+        },
+        {
+          "id": "st_context",
+          "label": "entender el contexto real de un problema"
+        },
+        {
+          "id": "st_quality",
+          "label": "detectar errores y juzgar la calidad"
+        },
+        {
+          "id": "st_process",
+          "label": "organizar cómo se hace el trabajo"
+        },
+        {
+          "id": "st_practical",
+          "label": "resolver problemas prácticos en el momento"
+        }
+      ],
+      "skills": [
+        {
+          "skill": "digital",
+          "level": "practitioner",
+          "from": [
+            "dg_docs",
+            "dg_sheets",
+            "dg_check",
+            "dg_learn"
+          ],
+          "meaning": "Los ejercicios suponen que manejas documentos y hojas de cálculo por tu cuenta."
+        },
+        {
+          "skill": "ai_use",
+          "level": "starter",
+          "from": [
+            "ai_use"
+          ],
+          "meaning": "Antes de tu primer ejercicio con tareas, haz la primera sesión guiada: es breve y gratis, está en tu resultado."
+        },
+        {
+          "skill": "brief",
+          "level": "starter",
+          "from": [
+            "ai_brief"
+          ],
+          "meaning": "Cada ejercicio te da una instrucción lista y muestra para qué sirve cada parte."
+        },
+        {
+          "skill": "verify",
+          "level": "starter",
+          "from": [
+            "ai_verify"
+          ],
+          "meaning": "Comprobar va antes de cualquier práctica con tareas."
+        },
+        {
+          "skill": "privacy",
+          "level": null,
+          "from": [
+            "ai_privacy"
+          ],
+          "meaning": "Tu primer paso es tu lista de «nunca pegar»."
+        },
+        {
+          "skill": "procedure",
+          "level": "starter",
+          "from": [
+            "ai_routine"
+          ],
+          "meaning": "En la semana 4 guardas como plantilla una cosa que funcionó."
+        }
+      ],
+      "opportunity": {
+        "card": {
+          "taskId": "administrative-assistant:t6",
+          "now": {
+            "statement": "Organizar y gestionar sistemas de archivo en papel o electrónicos: registrar información, actualizar la documentación y conservar documentos como registros de asistencia, correspondencia u otros materiales.",
+            "frequency": 2,
+            "frequencyLabel": "todas las semanas",
+            "source": "O*NET 31.0"
+          },
+          "mode": "assist",
+          "modeLabel": "La IA puede preparar una primera versión",
+          "assist": "Un asistente de IA puede proponer una estructura de carpetas que abarque papel y digital, una regla de nombres y un plan semana a semana con responsables hasta la fecha de la revisión.",
+          "human": "Tú compruebas el plan contra las reglas de conservación y de firmas de tu organización, decides qué se puede escanear y qué tiene que quedar en papel, y acuerdas las fechas con quienes van a hacer el trabajo.",
+          "advantage": "Ya organizas cómo se hace el trabajo: convertir esto en una rutina te va a resultar natural.",
+          "skills": [
+            {
+              "skill": "procedure",
+              "title": "Convertir lo que funciona en rutinas",
+              "level": "starter"
+            },
+            {
+              "skill": "brief",
+              "title": "Escribir instrucciones claras",
+              "level": "starter"
+            }
+          ],
+          "exerciseId": "administrative-assistant:t6:starter",
+          "archetype": "plan",
+          "highImpact": false,
+          "focus": false,
+          "priority": 6,
+          "reasons": [
+            "Dijiste que esto es parte de tu trabajo todas las semanas."
+          ]
+        },
+        "exercise": {
+          "id": "administrative-assistant:t6:starter",
+          "level": "starter",
+          "title": "Organizar y gestionar sistemas de archivo en papel o electrónicos: registrar información, actualizar la documentación y conservar documentos como registros de asistencia, correspondencia u otros materiales.",
+          "learningGoal": "Convertir un archivo repartido y desordenado en un plan con fechas que esté listo antes de una revisión interna, con la IA redactando la primera versión.",
+          "minutes": 20,
+          "prerequisites": [
+            {
+              "key": "brief",
+              "title": "Objetivo, contexto, formato: una instrucción clara"
+            },
+            {
+              "key": "policy",
+              "title": "Conocer las reglas antes de usar IA en el trabajo"
+            }
+          ],
+          "practiceData": "Situación (inventada), hoy es lunes 16 de febrero de 2026; revisión interna el lunes 16 de marzo.\nUnidad compartida: 300 archivos; muestra de nombres: doc1_nuevo.pdf · doc1_nuevo(2).pdf · Cálculo puente FINAL.xlsx · calculos-puente-final-2.xlsx · escaneo 0212.pdf · fotos obra ene.zip · acta.docx\nArmario de papel: 4 cajones; contratos firmados, formularios de inspección de obra con firma en tinta, notas de entrega.\nHojas de asistencia de cuatro equipos (Diseño, Obra, Topografía, Administración): Diseño y Obra en la unidad, en dos carpetas distintas; Topografía solo en papel; Administración en una casilla de correo.\nReglas inventadas de Fernhill: las hojas de asistencia se conservan 3 años; los originales firmados nunca se destruyen, aunque estén escaneados.\nPersonas: tú (2 horas por semana), Priya Nandi (los miércoles), IT puede crear carpetas y permisos con 3 días de aviso.",
+          "steps": [
+            "Lee la situación inventada del material de práctica.",
+            "Abre la versión gratuita de cualquier asistente de IA (ChatGPT, Gemini, Copilot o Claude) en el celular o la computadora y empieza un chat nuevo.",
+            "Copia la instrucción de abajo y pégala en el chat. Ya incluye el material de práctica inventado: no hay nada que completar.",
+            "Lee la respuesta junto al material de práctica y comprueba tú cada cifra, fecha o afirmación. No confíes en lo que «suena bien».",
+            "Anota una cosa en la que la IA se equivocó o de la que no estaba segura. Después compara con el ejemplo resuelto y con «Comprueba tu trabajo»."
+          ],
+          "order": "example_first",
+          "prompt": "Trabajo como asistente administrativo/a y estoy practicando cómo planificar el orden de los archivos antes de una revisión interna, con una situación inventada.\nUsando solo la situación de abajo:\n1) Redacta un plan semana por semana con fecha y responsable para cada paso, según la disponibilidad real de cada persona.\n2) Propón una estructura de carpetas y una regla de nombres de archivo, y di dónde quedarán las hojas de asistencia de los cuatro equipos.\n3) Comprueba cada paso contra las reglas inventadas de Fernhill y deja al menos una semana antes de la revisión.\nEs un borrador para acordar con los involucrados. Cita la línea de la situación detrás de cada paso y dime de qué no estás seguro.\n\nSituación (inventada), hoy es lunes 16 de febrero de 2026; revisión interna el lunes 16 de marzo.\nUnidad compartida: 300 archivos; muestra de nombres: doc1_nuevo.pdf · doc1_nuevo(2).pdf · Cálculo puente FINAL.xlsx · calculos-puente-final-2.xlsx · escaneo 0212.pdf · fotos obra ene.zip · acta.docx\nArmario de papel: 4 cajones; contratos firmados, formularios de inspección de obra con firma en tinta, notas de entrega.\nHojas de asistencia de cuatro equipos (Diseño, Obra, Topografía, Administración): Diseño y Obra en la unidad, en dos carpetas distintas; Topografía solo en papel; Administración en una casilla de correo.\nReglas inventadas de Fernhill: las hojas de asistencia se conservan 3 años; los originales firmados nunca se destruyen, aunque estén escaneados.\nPersonas: tú (2 horas por semana), Priya Nandi (los miércoles), IT puede crear carpetas y permisos con 3 días de aviso.",
+          "workedExample": "Ejemplo (ejemplo de FUTURO): Semana 1 (16–20 feb): acordar la estructura 01_Proyectos/<Proyecto>/ · 02_Asistencia/<Equipo>/<AAAA> · 03_Administración/ y la regla AAAA-MM-DD_Proyecto_Tipo_vNN; pedir las carpetas a IT antes del 18/2. Semana 2: mudar las hojas de asistencia de Diseño, Obra y Administración; Priya escanea las de Topografía el miércoles, y el papel queda en el cajón 1. Semanas 3–4: renombrar los 300 archivos por tandas. 9 de marzo: semana de margen y control de 20 archivos al azar. 16 de marzo: revisión.\nEl borrador de la IA destruía el papel después de escanearlo y terminaba el trabajo el mismo 16 de marzo; lo primero violaba las reglas y lo segundo no dejaba margen, así que se cambiaron.",
+          "expected": "La respuesta de la IA, comprobada por ti línea por línea contra el material de práctica, con una nota de lo que hizo mal o de lo que no estaba segura.",
+          "commonMistakes": [
+            "Aceptar un plan que destruye o mueve originales que la organización debe conservar.",
+            "Asignar trabajo a personas que no lo aceptaron o que no están ese día.",
+            "No dejar margen entre la última tarea y la fecha de la revisión."
+          ],
+          "checkCriteria": [
+            "Cada paso tiene fecha y responsable, y encaja con la disponibilidad real de esa persona.",
+            "Las hojas de asistencia de los cuatro equipos terminan en un solo lugar que puedes nombrar.",
+            "Nada del plan rompe las reglas de conservación o de firmas.",
+            "El plan termina al menos una semana antes de la revisión."
+          ],
+          "humanResponsibility": "Tú compruebas el plan contra las reglas de conservación y de firmas de tu organización, decides qué se puede escanear y qué tiene que quedar en papel, y acuerdas las fechas con quienes van a hacer el trabajo.",
+          "privacy": "Las hojas de asistencia y los documentos firmados tienen datos personales: descríbelos por tipo y cantidad, nunca pegues su contenido en una herramienta no aprobada.",
+          "transfer": {
+            "kind": "simulated_only",
+            "text": "Inventa una segunda oficina con otro plazo y dos personas con menos tiempo, y vuelve a planificar."
+          },
+          "mobile": "Pide el plan como una lista numerada corta que entre en la pantalla del celular.",
+          "editorialStatus": "draft",
+          "promptChoice": {
+            "weak": "Ayúdame con esto: organizar y gestionar sistemas de archivo en papel o electrónicos: registrar información, actualizar la documentación y conservar documentos como registros de asistencia, correspondencia u otros materiales."
+          },
+          "drill": {
+            "difficulty": 1,
+            "errorType": "constraint_violation",
+            "aiAnswer": "Borrador del plan (revisión el lunes 16 de marzo):\nSemana 1 (16–20 de feb): acordar la estructura 01_Proyectos/Proyecto · 02_Asistencia/Equipo/Año · 03_Administración y la regla de nombres AAAA-MM-DD_Proyecto_Tipo_vNN. Tú pides las carpetas a IT el lunes 16; con 3 días de aviso están listas el jueves 19.\nSemana 2 (23–27 de feb): tú mueves las hojas de asistencia de Diseño y Obra y exportas las de Administración desde la casilla. Priya escanea las hojas de Topografía el miércoles 25; las hojas en papel quedan en el cajón 1.\nSemana 3 (2–6 de mar): renombrar archivos por tandas, de los más viejos a los más nuevos. El miércoles 4 Priya escanea los contratos firmados y los formularios de inspección; una vez escaneados, el papel se puede triturar para liberar el armario.\nSemana 4 (9–13 de mar): margen y control al azar de 20 archivos.\nLas hojas de los cuatro equipos quedan en 02_Asistencia.\nDuda: si 2 horas por semana alcanzan para 300 archivos.",
+            "question": "¿En qué se equivocó la IA?",
+            "options": [
+              "Programa los escaneos de Priya los miércoles, pero Priya no está disponible los miércoles.",
+              "Permite triturar los contratos firmados y los formularios de inspección después de escanearlos; las reglas dicen que los originales firmados nunca se destruyen.",
+              "Desperdicia la semana 4 como margen en vez de terminar de renombrar justo antes de la revisión."
+            ],
+            "correct": 1,
+            "feedback": {
+              "what": "La semana 3 dice que el papel se puede triturar una vez escaneados los contratos firmados y los formularios de inspección, y eso rompe la regla «los originales firmados nunca se destruyen, aunque estén escaneados».",
+              "why": "Un original destruido no se recupera, y un plan que lo haga puede dejar a la organización sin documentos que tiene que conservar.",
+              "check": "Lee cada paso que toca papel contra las dos reglas inventadas de Fernhill, palabra por palabra.",
+              "fix": "Cambia la semana 3 para que los originales vuelvan al armario después del escaneo, y pide a la IA que liste cada paso que mueve o saca papel con la regla que lo permite.",
+              "lesson": "Antes de aceptar un plan, compara cada paso que descarta algo con las reglas de conservación."
+            },
+            "evidence": {
+              "answer": "una vez escaneados, el papel se puede triturar para liberar el armario",
+              "material": "los originales firmados nunca se destruyen, aunque estén escaneados"
+            }
+          }
+        }
+      },
+      "focusNote": "La tarea que elegiste para empezar («Atender el teléfono y dar información a quienes llaman, tomar mensajes o derivar las llamadas a las personas que correspondan») se hace sobre todo en persona, así que no tiene ejercicio con IA: su tarjeta muestra cómo la IA puede ayudarte a prepararla. Tu práctica empieza por la tarea de abajo.",
+      "transfer": {
+        "mode": "between",
+        "tasks": [
+          "Recibir a visitantes o a quienes llaman, atender sus consultas o dirigirlos a las personas adecuadas según lo que necesiten.",
+          "Organizar y gestionar sistemas de archivo en papel o electrónicos: registrar información, actualizar la documentación y conservar documentos como registros de asistencia, correspondencia u otros materiales.",
+          "Crear y mantener bases de datos e ingresar información en ellas."
+        ],
+        "strengths": [
+          "comunicarte con las personas",
+          "entender el contexto real de un problema",
+          "detectar errores y juzgar la calidad",
+          "organizar cómo se hace el trabajo",
+          "resolver problemas prácticos en el momento"
+        ],
+        "say": [
+          "Estoy practicando con asistentes de IA en tareas de mi trabajo, como organizar y gestionar sistemas de archivo en papel o electrónicos: registrar información, actualizar la documentación y conservar documentos como registros de asistencia, correspondencia u otros materiales, con datos inventados y comprobando yo cada resultado.",
+          "Antes de usar una herramienta de IA en un trabajo, pregunto cuáles están aprobadas y qué información no debe entrar en ellas."
+        ]
+      },
+      "reading": {
+        "profile": {
+          "key": "judgment_first",
+          "name": "Criterio primero",
+          "line": "Poco uso, mucho oficio. Empiezas por lo que ya sabes juzgar."
+        },
+        "open": [
+          {
+            "id": "judgment_first",
+            "topic": "Desde dónde empiezas de verdad",
+            "title": "Ya traes la parte que más tarda en aprenderse",
+            "body": "Casi no usaste IA y, al mismo tiempo, dijiste que cuentan contigo para detectar errores y decidir si un trabajo está listo. Escribir una buena instrucción se aprende practicando unas pocas veces. Juzgar si una respuesta sirve depende de conocer el trabajo, y eso ya lo traes. Tu punto de partida es mejor de lo que parece desde afuera.",
+            "from": [
+              {
+                "q": "Con qué frecuencia usas un asistente de IA",
+                "a": "Lo probé algunas veces"
+              },
+              {
+                "q": "Detectar errores y decidir si un trabajo está listo",
+                "a": "Seguido"
+              }
+            ]
+          },
+          {
+            "id": "work_mix",
+            "topic": "Tu trabajo, por dentro",
+            "title": "La mayor parte de tu trabajo no pasa por una pantalla",
+            "body": "De las 4 tareas que haces todas las semanas o más, en 1 un asistente podría preparar una primera versión, en 1 podría ayudar si alguien verifica y 2 dependen de estar presente. Ahí la IA te sirve en los bordes (registrar, resumir, preparar), no en el centro. Tu programa no promete cambiar lo que no cambia. Esa clasificación es una propuesta editorial de FUTURO, en revisión.",
+            "from": [
+              {
+                "q": "Tus tareas",
+                "a": "4 con frecuencia semanal o mayor"
+              }
+            ]
+          }
+        ],
+        "locked": [
+          {
+            "topic": "Lo que pide tu forma de aprender",
+            "from": [
+              "Cómo prefieres aprender",
+              "Tiempo que tienes por semana"
+            ]
+          },
+          {
+            "topic": "Lo que buscas en realidad",
+            "from": [
+              "Qué quieres de los próximos tres meses",
+              "Qué haría que el próximo mes valga la pena"
+            ]
+          },
+          {
+            "topic": "Lo que no se delega",
+            "from": [
+              "Explicar, calmar o convencer"
+            ]
+          },
+          {
+            "topic": "Lo que todavía no sabes",
+            "from": [
+              "Reconocer qué no pegar en una herramienta de IA"
+            ]
+          }
+        ]
+      },
+      "profile": {
+        "status": "blend",
+        "primary": "explorer",
+        "secondary": "builder",
+        "answered": 6,
+        "counts": {
+          "analyst": 0,
+          "builder": 3,
+          "creator": 0,
+          "optimizer": 0,
+          "connector": 0,
+          "strategist": 0,
+          "specialist": 0,
+          "explorer": 3
+        },
+        "because": [
+          {
+            "profile": "builder",
+            "q": "Llega un problema que nadie sabe bien cómo resolver. ¿Qué haces primero?",
+            "a": "Armo una primera solución, aunque sea imperfecta, para ver si funciona."
+          },
+          {
+            "profile": "explorer",
+            "q": "Tienes una tarde libre para mejorar algo de tu trabajo. ¿En qué la usas?",
+            "a": "En probar una herramienta o un método que todavía no conozco."
+          },
+          {
+            "profile": "explorer",
+            "q": "Te dan una herramienta nueva en el trabajo. ¿Qué es lo primero que haces?",
+            "a": "La recorro entera para ver todo lo que puede hacer."
+          },
+          {
+            "profile": "explorer",
+            "q": "Piensa en un proyecto que salió bien. ¿Qué parte disfrutaste más?",
+            "a": "Haber aprendido algo que antes no sabía hacer."
+          },
+          {
+            "profile": "builder",
+            "q": "En un equipo, ¿por qué te suelen buscar?",
+            "a": "Porque hago que las cosas existan: las pongo en marcha."
+          },
+          {
+            "profile": "builder",
+            "q": "Algo no salió como esperabas. ¿Qué te sale hacer?",
+            "a": "Probar enseguida otra versión."
+          }
+        ],
+        "tieBreak": null
+      },
+      "field": [
+        {
+          "taskId": "administrative-assistant:t6",
+          "statement": "Organizar y gestionar sistemas de archivo en papel o electrónicos: registrar información, actualizar la documentación y conservar documentos como registros de asistencia, correspondencia u otros materiales.",
+          "frequency": 2,
+          "frequencyLabel": "todas las semanas",
+          "mode": "assist",
+          "modeLabel": "La IA puede preparar una primera versión",
+          "skills": [
+            "procedure",
+            "brief"
+          ],
+          "activity": "free"
+        },
+        {
+          "taskId": "administrative-assistant:t4",
+          "statement": "Crear y mantener bases de datos e ingresar información en ellas.",
+          "frequency": 2,
+          "frequencyLabel": "todas las semanas",
+          "mode": "verify",
+          "modeLabel": "La IA puede ayudar, si verificas",
+          "skills": [
+            "digital",
+            "verify"
+          ],
+          "activity": "plan"
+        },
+        {
+          "taskId": "administrative-assistant:t3",
+          "statement": "Usar computadoras para distintas aplicaciones, como la gestión de bases de datos o el procesamiento de textos.",
+          "frequency": 1,
+          "frequencyLabel": "de vez en cuando",
+          "mode": "assist",
+          "modeLabel": "La IA puede preparar una primera versión",
+          "skills": [
+            "digital",
+            "brief",
+            "verify"
+          ],
+          "activity": "plan"
+        },
+        {
+          "taskId": "administrative-assistant:t7",
+          "statement": "Operar sistemas de correo electrónico y coordinar el flujo de información, dentro de la organización o con otras organizaciones.",
+          "frequency": 1,
+          "frequencyLabel": "de vez en cuando",
+          "mode": "assist",
+          "modeLabel": "La IA puede preparar una primera versión",
+          "skills": [
+            "verify",
+            "brief"
+          ],
+          "activity": "plan"
+        },
+        {
+          "taskId": "administrative-assistant:t2",
+          "statement": "Recibir a visitantes o a quienes llaman, atender sus consultas o dirigirlos a las personas adecuadas según lo que necesiten.",
+          "frequency": 3,
+          "frequencyLabel": "casi todos los días",
+          "mode": "presence",
+          "modeLabel": "Tuya; la IA a lo sumo ayuda a preparar",
+          "skills": [],
+          "activity": null
+        },
+        {
+          "taskId": "administrative-assistant:t1",
+          "statement": "Atender el teléfono y dar información a quienes llaman, tomar mensajes o derivar las llamadas a las personas que correspondan.",
+          "frequency": 2,
+          "frequencyLabel": "todas las semanas",
+          "mode": "presence",
+          "modeLabel": "Tuya; la IA a lo sumo ayuda a preparar",
+          "skills": [],
+          "activity": null
+        }
+      ],
+      "foundation": null,
+      "firstSession": {
+        "key": "first_session",
+        "title": "Tu primera sesión guiada con un asistente de IA",
+        "minutes": 15,
+        "goal": "Abrir un asistente de IA gratuito, pedirle algo inofensivo y juzgar la respuesta.",
+        "practiceData": "Tema de ejemplo: «Cómo mantener viva una masa madre». Lo que ya sabes: se alimenta con harina y agua todos los días; se guarda a temperatura ambiente; debe oler ácido, no podrido.",
+        "steps": [
+          "Abre la versión gratuita de cualquier asistente de IA (ChatGPT, Gemini, Copilot o Claude). No hace falta pagar.",
+          "Pídele que explique el tema que elegiste en cinco puntos breves.",
+          "Lee la respuesta y marca cada punto: correcto, incorrecto o no estoy seguro/a.",
+          "Respóndele corrigiendo un punto y mira cómo reacciona."
+        ],
+        "prompt": "Explica [un tema que conozco bien] en cinco puntos breves, para alguien que no sabe nada del tema.",
+        "workedExample": "Ejemplo (ejemplo de FUTURO): el asistente dio cinco puntos. Marcas: 1 correcto, 2 correcto, 3 incorrecto (decía refrigerarla a diario), 4 no estoy seguro, 5 correcto. Corrección enviada: «El punto 3 está mal: a temperatura ambiente se alimenta a diario». Se disculpó y lo corrigió — un recordatorio de que puede sonar segura y aun así equivocarse.",
+        "checkCriteria": [
+          "Marcaste cada punto como correcto, incorrecto o no estoy seguro.",
+          "Enviaste una corrección y leíste cómo respondió.",
+          "Puedes nombrar una cosa que hizo bien y una en la que se equivocó."
+        ],
+        "mobile": "Funciona completo en el celular, en la app o el sitio gratuito del asistente."
+      },
+      "nextStep": "Próximo paso: haz este ejercicio hoy, con el material inventado de arriba. Lleva unos 20 minutos.",
+      "toolsNote": "Todo esto funciona con la versión gratuita de cualquier asistente de IA. Nunca necesitas pagar una herramienta.",
+      "preview": {
+        "cards": 6,
+        "exercises": 4,
+        "foundations": 5,
+        "advanced": 4,
+        "minutesPerWeek": 120,
+        "drills": 4,
+        "next": [
+          "Crear y mantener bases de datos e ingresar información en ellas.",
+          "Usar computadoras para distintas aplicaciones, como la gestión de bases de datos o el procesamiento de textos.",
+          "Operar sistemas de correo electrónico y coordinar el flujo de información, dentro de la organización o con otras organizaciones."
+        ]
+      },
+      "eligibleForSale": true,
+      "disclaimer": "Autoinforme descriptivo y educativo. No es un test validado, no mide capacidad y no predice si vas a conservar o perder un empleo."
+    },
+    "reading": {
+      "profile": {
+        "key": "judgment_first",
+        "name": "Criterio primero",
+        "line": "Poco uso, mucho oficio. Empiezas por lo que ya sabes juzgar."
+      },
+      "insights": [
+        {
+          "id": "judgment_first",
+          "topic": "Desde dónde empiezas de verdad",
+          "title": "Ya traes la parte que más tarda en aprenderse",
+          "body": "Casi no usaste IA y, al mismo tiempo, dijiste que cuentan contigo para detectar errores y decidir si un trabajo está listo. Escribir una buena instrucción se aprende practicando unas pocas veces. Juzgar si una respuesta sirve depende de conocer el trabajo, y eso ya lo traes. Tu punto de partida es mejor de lo que parece desde afuera.",
+          "from": [
+            {
+              "q": "Con qué frecuencia usas un asistente de IA",
+              "a": "Lo probé algunas veces"
+            },
+            {
+              "q": "Detectar errores y decidir si un trabajo está listo",
+              "a": "Seguido"
+            }
+          ],
+          "action": "Tu plan usa ese criterio desde el primer día: cada ejercicio termina en una comprobación que haces tú."
+        },
+        {
+          "id": "work_mix",
+          "topic": "Tu trabajo, por dentro",
+          "title": "La mayor parte de tu trabajo no pasa por una pantalla",
+          "body": "De las 4 tareas que haces todas las semanas o más, en 1 un asistente podría preparar una primera versión, en 1 podría ayudar si alguien verifica y 2 dependen de estar presente. Ahí la IA te sirve en los bordes (registrar, resumir, preparar), no en el centro. Tu programa no promete cambiar lo que no cambia. Esa clasificación es una propuesta editorial de FUTURO, en revisión.",
+          "from": [
+            {
+              "q": "Tus tareas",
+              "a": "4 con frecuencia semanal o mayor"
+            }
+          ],
+          "action": "El comparador de tu programa las ordena por dónde conviene empezar."
+        },
+        {
+          "id": "learning_fit",
+          "topic": "Lo que pide tu forma de aprender",
+          "title": "Primero quieres entender, después probar",
+          "body": "Prefieres ver cómo se hace antes de intentarlo, y tienes este tiempo: «2 horas por semana o más». Por eso en tus ejercicios el ejemplo resuelto va primero y la práctica después.",
+          "from": [
+            {
+              "q": "Cómo prefieres aprender",
+              "a": "Leyendo antes una guía corta"
+            },
+            {
+              "q": "Tiempo que tienes por semana",
+              "a": "2 horas por semana o más"
+            }
+          ],
+          "action": "Tu plan de 4 semanas está cortado a ese tamaño, y puedes cambiarlo cuando quieras."
+        },
+        {
+          "id": "motive",
+          "topic": "Lo que buscas en realidad",
+          "title": "Lo que buscas es ver tus opciones",
+          "body": "Para los próximos tres meses elegiste «Ir hacia otro rol», y para el próximo mes, «Una visión más clara de mis opciones». Ver opciones empieza por poder decir con precisión qué haces hoy. Tu mapa ya lo ordena.",
+          "from": [
+            {
+              "q": "Qué quieres de los próximos tres meses",
+              "a": "Ir hacia otro rol"
+            },
+            {
+              "q": "Qué haría que el próximo mes valga la pena",
+              "a": "Una visión más clara de mis opciones"
+            }
+          ],
+          "action": "Tu ruta de 90 días termina en una revisión contra ese objetivo."
+        },
+        {
+          "id": "not_delegated",
+          "topic": "Lo que no se delega",
+          "title": "Aquello en lo que cuentan contigo sigue siendo tuyo",
+          "body": "De todo lo que preguntamos, aquello en lo que más cuentan contigo es esto: explicar, calmar o convencer. Ese trabajo pasa entre personas: un asistente puede ayudarte a preparar qué decir, pero la conversación la tienes tú.",
+          "from": [
+            {
+              "q": "Explicar, calmar o convencer",
+              "a": "Es una parte central de mi rol"
+            }
+          ],
+          "action": "Cada tarjeta de tarea de tu programa marca qué parte sigue siendo tuya."
+        },
+        {
+          "id": "unknowns",
+          "topic": "Lo que todavía no sabes",
+          "title": "Lo que todavía no sabes, y por qué importa decirlo",
+          "body": "Respondiste «No sé» en una pregunta: reconocer qué no pegar en una herramienta de IA. No cuenta en tu contra ni se convirtió en un cero. Sí dice por dónde no conviene empezar a ciegas.",
+          "from": [
+            {
+              "q": "Reconocer qué no pegar en una herramienta de IA",
+              "a": "No sé"
+            }
+          ],
+          "action": "El plan trata esos puntos como desconocidos y los aborda primero."
+        }
+      ]
+    },
+    "summary": {
+      "topTasks": [
+        "Organizar y gestionar sistemas de archivo en papel o electrónicos: registrar información, actualizar la documentación y conservar documentos como registros de asistencia, correspondencia u otros materiales.",
+        "Crear y mantener bases de datos e ingresar información en ellas.",
+        "Usar computadoras para distintas aplicaciones, como la gestión de bases de datos o el procesamiento de textos."
+      ],
+      "skillsToBuild": [
+        "Usar un asistente de IA · Empezando",
+        "Escribir instrucciones claras · Empezando",
+        "Comprobar respuestas de IA · Empezando",
+        "Proteger información confidencial · Todavía no sabes",
+        "Convertir lo que funciona en rutinas · Empezando"
+      ],
+      "thisWeek": [
+        {
+          "title": "Tu lista de «nunca pegar»",
+          "minutes": 15
+        },
+        {
+          "title": "Crear y mantener bases de datos e ingresar información en ellas.",
+          "minutes": 25
+        },
+        {
+          "title": "Comprobar una respuesta contra una fuente",
+          "minutes": 20
+        },
+        {
+          "title": "Explora: Asistentes de chat",
+          "minutes": 15
+        },
+        {
+          "title": "Avanzado: Organizar y gestionar sistemas de archivo en papel o electrónicos: registrar información, actualizar la documentación y conservar documentos como registros de asistencia, correspondencia u otros materiales.",
+          "minutes": 30
+        }
+      ],
+      "ninetyDays": "En 90 días: Hablar con alguien del rol"
+    },
+    "cards": [
+      {
+        "taskId": "administrative-assistant:t6",
+        "now": {
+          "statement": "Organizar y gestionar sistemas de archivo en papel o electrónicos: registrar información, actualizar la documentación y conservar documentos como registros de asistencia, correspondencia u otros materiales.",
+          "frequency": 2,
+          "frequencyLabel": "todas las semanas",
+          "source": "O*NET 31.0"
+        },
+        "mode": "assist",
+        "modeLabel": "La IA puede preparar una primera versión",
+        "assist": "Un asistente de IA puede proponer una estructura de carpetas que abarque papel y digital, una regla de nombres y un plan semana a semana con responsables hasta la fecha de la revisión.",
+        "human": "Tú compruebas el plan contra las reglas de conservación y de firmas de tu organización, decides qué se puede escanear y qué tiene que quedar en papel, y acuerdas las fechas con quienes van a hacer el trabajo.",
+        "advantage": "Ya organizas cómo se hace el trabajo: convertir esto en una rutina te va a resultar natural.",
+        "skills": [
+          {
+            "skill": "procedure",
+            "title": "Convertir lo que funciona en rutinas",
+            "level": "starter"
+          },
+          {
+            "skill": "brief",
+            "title": "Escribir instrucciones claras",
+            "level": "starter"
+          }
+        ],
+        "exerciseId": "administrative-assistant:t6:starter",
+        "archetype": "plan",
+        "highImpact": false,
+        "focus": false,
+        "priority": 6,
+        "reasons": [
+          "Dijiste que esto es parte de tu trabajo todas las semanas."
+        ]
+      },
+      {
+        "taskId": "administrative-assistant:t4",
+        "now": {
+          "statement": "Crear y mantener bases de datos e ingresar información en ellas.",
+          "frequency": 2,
+          "frequencyLabel": "todas las semanas",
+          "source": "O*NET 31.0"
+        },
+        "mode": "verify",
+        "modeLabel": "La IA puede ayudar, si verificas",
+        "assist": "Un asistente de IA puede encontrar posibles duplicados, marcar correos sin «@», detectar fechas en formatos mezclados y sugerir fórmulas o reglas de validación para la tabla.",
+        "human": "Tú decides qué filas son realmente la misma persona, nunca inventas un correo ni una fecha que falten, y compruebas cada cambio fila por fila en una copia antes de tocar la tabla compartida.",
+        "advantage": "Ya detectas errores y juzgas la calidad: el paso de comprobación es donde más aportas.",
+        "skills": [
+          {
+            "skill": "digital",
+            "title": "Base digital (documentos, hojas de cálculo, buscar información)",
+            "level": "practitioner"
+          },
+          {
+            "skill": "verify",
+            "title": "Comprobar respuestas de IA",
+            "level": "starter"
+          }
+        ],
+        "exerciseId": "administrative-assistant:t4:starter",
+        "archetype": "data",
+        "highImpact": false,
+        "focus": false,
+        "priority": 4,
+        "reasons": [
+          "Dijiste que esto es parte de tu trabajo todas las semanas."
+        ]
+      },
+      {
+        "taskId": "administrative-assistant:t3",
+        "now": {
+          "statement": "Usar computadoras para distintas aplicaciones, como la gestión de bases de datos o el procesamiento de textos.",
+          "frequency": 1,
+          "frequencyLabel": "de vez en cuando",
+          "source": "O*NET 31.0"
+        },
+        "mode": "assist",
+        "modeLabel": "La IA puede preparar una primera versión",
+        "assist": "Un asistente de IA puede explicar la combinación de correspondencia paso a paso para tu versión del procesador de textos, sugerir qué columnas necesita la carta y escribir una lista breve para la impresión final.",
+        "human": "Tú pruebas cada paso en una copia con pocas filas, compruebas que los nombres de los menús coinciden con tu versión, revisas varias cartas antes de imprimir las 60 y decides qué hacer con las filas incompletas.",
+        "advantage": "Cuentan contigo para comunicar: tú decides el tono y qué se dice; la IA solo redacta.",
+        "skills": [
+          {
+            "skill": "digital",
+            "title": "Base digital (documentos, hojas de cálculo, buscar información)",
+            "level": "practitioner"
+          },
+          {
+            "skill": "brief",
+            "title": "Escribir instrucciones claras",
+            "level": "starter"
+          },
+          {
+            "skill": "verify",
+            "title": "Comprobar respuestas de IA",
+            "level": "starter"
+          }
+        ],
+        "exerciseId": "administrative-assistant:t3:starter",
+        "archetype": "explain",
+        "highImpact": false,
+        "focus": false,
+        "priority": 3,
+        "reasons": [
+          "Dijiste que esto es parte de tu trabajo de vez en cuando."
+        ]
+      },
+      {
+        "taskId": "administrative-assistant:t7",
+        "now": {
+          "statement": "Operar sistemas de correo electrónico y coordinar el flujo de información, dentro de la organización o con otras organizaciones.",
+          "frequency": 1,
+          "frequencyLabel": "de vez en cuando",
+          "source": "O*NET 31.0"
+        },
+        "mode": "assist",
+        "modeLabel": "La IA puede preparar una primera versión",
+        "assist": "Un asistente de IA puede leer los 14 mensajes de una vez, listar cada decisión con el mensaje de donde sale y redactar una actualización breve para cada persona que la necesite.",
+        "human": "Tú compruebas que cada punto refleja el último mensaje sobre ese tema, no uno anterior, y confirmas dinero y compromisos con las personas involucradas antes de reenviarlos.",
+        "advantage": "Entiendes el contexto real detrás de un problema: es justo lo que un resumen de IA pierde.",
+        "skills": [
+          {
+            "skill": "verify",
+            "title": "Comprobar respuestas de IA",
+            "level": "starter"
+          },
+          {
+            "skill": "brief",
+            "title": "Escribir instrucciones claras",
+            "level": "starter"
+          }
+        ],
+        "exerciseId": "administrative-assistant:t7:starter",
+        "archetype": "summarize",
+        "highImpact": false,
+        "focus": false,
+        "priority": 3,
+        "reasons": [
+          "Dijiste que esto es parte de tu trabajo de vez en cuando."
+        ]
+      },
+      {
+        "taskId": "administrative-assistant:t2",
+        "now": {
+          "statement": "Recibir a visitantes o a quienes llaman, atender sus consultas o dirigirlos a las personas adecuadas según lo que necesiten.",
+          "frequency": 3,
+          "frequencyLabel": "casi todos los días",
+          "source": "O*NET 31.0"
+        },
+        "mode": "presence",
+        "modeLabel": "Tuya; la IA a lo sumo ayuda a preparar",
+        "assist": "El centro de esta tarea es tu presencia y tu criterio. Un asistente de IA, a lo sumo, te ayuda a prepararla: una lista de control, puntos para conversar o un ensayo.",
+        "human": "La haces tú, decides tú y respondes tú por ella.",
+        "advantage": "Cuentan contigo para comunicar: tú decides el tono y qué se dice; la IA solo redacta.",
+        "skills": [],
+        "exerciseId": null,
+        "archetype": "people",
+        "highImpact": false,
+        "focus": false,
+        "priority": null,
+        "reasons": [
+          "Dijiste que esto es parte de tu trabajo casi todos los días."
+        ]
+      },
+      {
+        "taskId": "administrative-assistant:t1",
+        "now": {
+          "statement": "Atender el teléfono y dar información a quienes llaman, tomar mensajes o derivar las llamadas a las personas que correspondan.",
+          "frequency": 2,
+          "frequencyLabel": "todas las semanas",
+          "source": "O*NET 31.0"
+        },
+        "mode": "presence",
+        "modeLabel": "Tuya; la IA a lo sumo ayuda a preparar",
+        "assist": "El centro de esta tarea es tu presencia y tu criterio. Un asistente de IA, a lo sumo, te ayuda a prepararla: una lista de control, puntos para conversar o un ensayo.",
+        "human": "La haces tú, decides tú y respondes tú por ella.",
+        "advantage": "Cuentan contigo para comunicar: tú decides el tono y qué se dice; la IA solo redacta.",
+        "skills": [],
+        "exerciseId": null,
+        "archetype": "people",
+        "highImpact": false,
+        "focus": true,
+        "priority": null,
+        "reasons": [
+          "Dijiste que esto es parte de tu trabajo todas las semanas.",
+          "La elegiste como la tarea para mejorar primero."
+        ]
+      }
+    ],
+    "otherTasks": [
+      {
+        "id": "administrative-assistant:t5",
+        "statement": "Operar equipos de oficina, como faxes, fotocopiadoras o centrales telefónicas, y gestionar su reparación cuando fallan.",
+        "answer": "unknown"
+      },
+      {
+        "id": "administrative-assistant:t8",
+        "statement": "Programar y confirmar citas para clientes o supervisores.",
+        "answer": "no"
+      }
+    ],
+    "library": [
+      {
+        "taskId": "administrative-assistant:t6",
+        "recommended": {
+          "id": "administrative-assistant:t6:starter",
+          "level": "starter",
+          "title": "Organizar y gestionar sistemas de archivo en papel o electrónicos: registrar información, actualizar la documentación y conservar documentos como registros de asistencia, correspondencia u otros materiales.",
+          "learningGoal": "Convertir un archivo repartido y desordenado en un plan con fechas que esté listo antes de una revisión interna, con la IA redactando la primera versión.",
+          "minutes": 20,
+          "prerequisites": [
+            {
+              "key": "brief",
+              "title": "Objetivo, contexto, formato: una instrucción clara"
+            },
+            {
+              "key": "policy",
+              "title": "Conocer las reglas antes de usar IA en el trabajo"
+            }
+          ],
+          "practiceData": "Situación (inventada), hoy es lunes 16 de febrero de 2026; revisión interna el lunes 16 de marzo.\nUnidad compartida: 300 archivos; muestra de nombres: doc1_nuevo.pdf · doc1_nuevo(2).pdf · Cálculo puente FINAL.xlsx · calculos-puente-final-2.xlsx · escaneo 0212.pdf · fotos obra ene.zip · acta.docx\nArmario de papel: 4 cajones; contratos firmados, formularios de inspección de obra con firma en tinta, notas de entrega.\nHojas de asistencia de cuatro equipos (Diseño, Obra, Topografía, Administración): Diseño y Obra en la unidad, en dos carpetas distintas; Topografía solo en papel; Administración en una casilla de correo.\nReglas inventadas de Fernhill: las hojas de asistencia se conservan 3 años; los originales firmados nunca se destruyen, aunque estén escaneados.\nPersonas: tú (2 horas por semana), Priya Nandi (los miércoles), IT puede crear carpetas y permisos con 3 días de aviso.",
+          "steps": [
+            "Lee la situación inventada del material de práctica.",
+            "Abre la versión gratuita de cualquier asistente de IA (ChatGPT, Gemini, Copilot o Claude) en el celular o la computadora y empieza un chat nuevo.",
+            "Copia la instrucción de abajo y pégala en el chat. Ya incluye el material de práctica inventado: no hay nada que completar.",
+            "Lee la respuesta junto al material de práctica y comprueba tú cada cifra, fecha o afirmación. No confíes en lo que «suena bien».",
+            "Anota una cosa en la que la IA se equivocó o de la que no estaba segura. Después compara con el ejemplo resuelto y con «Comprueba tu trabajo»."
+          ],
+          "order": "example_first",
+          "prompt": "Trabajo como asistente administrativo/a y estoy practicando cómo planificar el orden de los archivos antes de una revisión interna, con una situación inventada.\nUsando solo la situación de abajo:\n1) Redacta un plan semana por semana con fecha y responsable para cada paso, según la disponibilidad real de cada persona.\n2) Propón una estructura de carpetas y una regla de nombres de archivo, y di dónde quedarán las hojas de asistencia de los cuatro equipos.\n3) Comprueba cada paso contra las reglas inventadas de Fernhill y deja al menos una semana antes de la revisión.\nEs un borrador para acordar con los involucrados. Cita la línea de la situación detrás de cada paso y dime de qué no estás seguro.\n\nSituación (inventada), hoy es lunes 16 de febrero de 2026; revisión interna el lunes 16 de marzo.\nUnidad compartida: 300 archivos; muestra de nombres: doc1_nuevo.pdf · doc1_nuevo(2).pdf · Cálculo puente FINAL.xlsx · calculos-puente-final-2.xlsx · escaneo 0212.pdf · fotos obra ene.zip · acta.docx\nArmario de papel: 4 cajones; contratos firmados, formularios de inspección de obra con firma en tinta, notas de entrega.\nHojas de asistencia de cuatro equipos (Diseño, Obra, Topografía, Administración): Diseño y Obra en la unidad, en dos carpetas distintas; Topografía solo en papel; Administración en una casilla de correo.\nReglas inventadas de Fernhill: las hojas de asistencia se conservan 3 años; los originales firmados nunca se destruyen, aunque estén escaneados.\nPersonas: tú (2 horas por semana), Priya Nandi (los miércoles), IT puede crear carpetas y permisos con 3 días de aviso.",
+          "workedExample": "Ejemplo (ejemplo de FUTURO): Semana 1 (16–20 feb): acordar la estructura 01_Proyectos/<Proyecto>/ · 02_Asistencia/<Equipo>/<AAAA> · 03_Administración/ y la regla AAAA-MM-DD_Proyecto_Tipo_vNN; pedir las carpetas a IT antes del 18/2. Semana 2: mudar las hojas de asistencia de Diseño, Obra y Administración; Priya escanea las de Topografía el miércoles, y el papel queda en el cajón 1. Semanas 3–4: renombrar los 300 archivos por tandas. 9 de marzo: semana de margen y control de 20 archivos al azar. 16 de marzo: revisión.\nEl borrador de la IA destruía el papel después de escanearlo y terminaba el trabajo el mismo 16 de marzo; lo primero violaba las reglas y lo segundo no dejaba margen, así que se cambiaron.",
+          "expected": "La respuesta de la IA, comprobada por ti línea por línea contra el material de práctica, con una nota de lo que hizo mal o de lo que no estaba segura.",
+          "commonMistakes": [
+            "Aceptar un plan que destruye o mueve originales que la organización debe conservar.",
+            "Asignar trabajo a personas que no lo aceptaron o que no están ese día.",
+            "No dejar margen entre la última tarea y la fecha de la revisión."
+          ],
+          "checkCriteria": [
+            "Cada paso tiene fecha y responsable, y encaja con la disponibilidad real de esa persona.",
+            "Las hojas de asistencia de los cuatro equipos terminan en un solo lugar que puedes nombrar.",
+            "Nada del plan rompe las reglas de conservación o de firmas.",
+            "El plan termina al menos una semana antes de la revisión."
+          ],
+          "humanResponsibility": "Tú compruebas el plan contra las reglas de conservación y de firmas de tu organización, decides qué se puede escanear y qué tiene que quedar en papel, y acuerdas las fechas con quienes van a hacer el trabajo.",
+          "privacy": "Las hojas de asistencia y los documentos firmados tienen datos personales: descríbelos por tipo y cantidad, nunca pegues su contenido en una herramienta no aprobada.",
+          "transfer": {
+            "kind": "simulated_only",
+            "text": "Inventa una segunda oficina con otro plazo y dos personas con menos tiempo, y vuelve a planificar."
+          },
+          "mobile": "Pide el plan como una lista numerada corta que entre en la pantalla del celular.",
+          "editorialStatus": "draft",
+          "promptChoice": {
+            "weak": "Ayúdame con esto: organizar y gestionar sistemas de archivo en papel o electrónicos: registrar información, actualizar la documentación y conservar documentos como registros de asistencia, correspondencia u otros materiales."
+          },
+          "drill": {
+            "difficulty": 1,
+            "errorType": "constraint_violation",
+            "aiAnswer": "Borrador del plan (revisión el lunes 16 de marzo):\nSemana 1 (16–20 de feb): acordar la estructura 01_Proyectos/Proyecto · 02_Asistencia/Equipo/Año · 03_Administración y la regla de nombres AAAA-MM-DD_Proyecto_Tipo_vNN. Tú pides las carpetas a IT el lunes 16; con 3 días de aviso están listas el jueves 19.\nSemana 2 (23–27 de feb): tú mueves las hojas de asistencia de Diseño y Obra y exportas las de Administración desde la casilla. Priya escanea las hojas de Topografía el miércoles 25; las hojas en papel quedan en el cajón 1.\nSemana 3 (2–6 de mar): renombrar archivos por tandas, de los más viejos a los más nuevos. El miércoles 4 Priya escanea los contratos firmados y los formularios de inspección; una vez escaneados, el papel se puede triturar para liberar el armario.\nSemana 4 (9–13 de mar): margen y control al azar de 20 archivos.\nLas hojas de los cuatro equipos quedan en 02_Asistencia.\nDuda: si 2 horas por semana alcanzan para 300 archivos.",
+            "question": "¿En qué se equivocó la IA?",
+            "options": [
+              "Programa los escaneos de Priya los miércoles, pero Priya no está disponible los miércoles.",
+              "Permite triturar los contratos firmados y los formularios de inspección después de escanearlos; las reglas dicen que los originales firmados nunca se destruyen.",
+              "Desperdicia la semana 4 como margen en vez de terminar de renombrar justo antes de la revisión."
+            ],
+            "correct": 1,
+            "feedback": {
+              "what": "La semana 3 dice que el papel se puede triturar una vez escaneados los contratos firmados y los formularios de inspección, y eso rompe la regla «los originales firmados nunca se destruyen, aunque estén escaneados».",
+              "why": "Un original destruido no se recupera, y un plan que lo haga puede dejar a la organización sin documentos que tiene que conservar.",
+              "check": "Lee cada paso que toca papel contra las dos reglas inventadas de Fernhill, palabra por palabra.",
+              "fix": "Cambia la semana 3 para que los originales vuelvan al armario después del escaneo, y pide a la IA que liste cada paso que mueve o saca papel con la regla que lo permite.",
+              "lesson": "Antes de aceptar un plan, compara cada paso que descarta algo con las reglas de conservación."
+            },
+            "evidence": {
+              "answer": "una vez escaneados, el papel se puede triturar para liberar el armario",
+              "material": "los originales firmados nunca se destruyen, aunque estén escaneados"
+            }
+          }
+        },
+        "other": {
+          "id": "administrative-assistant:t6:advanced",
+          "level": "advanced",
+          "title": "Organizar y gestionar sistemas de archivo en papel o electrónicos: registrar información, actualizar la documentación y conservar documentos como registros de asistencia, correspondencia u otros materiales.",
+          "learningGoal": "Escribir la rutina continua que mantiene el archivo en orden después de la revisión, para que la limpieza nunca vuelva a hacerse desde cero.",
+          "minutes": 30,
+          "prerequisites": [
+            {
+              "key": "brief",
+              "title": "Objetivo, contexto, formato: una instrucción clara"
+            },
+            {
+              "key": "policy",
+              "title": "Conocer las reglas antes de usar IA en el trabajo"
+            }
+          ],
+          "practiceData": "Situación (inventada), hoy es lunes 16 de febrero de 2026; revisión interna el lunes 16 de marzo.\nUnidad compartida: 300 archivos; muestra de nombres: doc1_nuevo.pdf · doc1_nuevo(2).pdf · Cálculo puente FINAL.xlsx · calculos-puente-final-2.xlsx · escaneo 0212.pdf · fotos obra ene.zip · acta.docx\nArmario de papel: 4 cajones; contratos firmados, formularios de inspección de obra con firma en tinta, notas de entrega.\nHojas de asistencia de cuatro equipos (Diseño, Obra, Topografía, Administración): Diseño y Obra en la unidad, en dos carpetas distintas; Topografía solo en papel; Administración en una casilla de correo.\nReglas inventadas de Fernhill: las hojas de asistencia se conservan 3 años; los originales firmados nunca se destruyen, aunque estén escaneados.\nPersonas: tú (2 horas por semana), Priya Nandi (los miércoles), IT puede crear carpetas y permisos con 3 días de aviso.",
+          "steps": [
+            "Pide un control mensual de 20 minutos: qué buscar, dónde y quién lo aprueba.",
+            "Agrega un paso anual para la regla de conservación (qué hojas de asistencia cumplen 3 años y qué pasa con ellas, con aprobación).",
+            "Prueba la rutina con un mes inventado con cinco documentos mal archivados y mira si encuentra los cinco."
+          ],
+          "order": "example_first",
+          "prompt": "Usamos esta estructura: [estructura] y esta regla de nombres: [regla]. Reglas de conservación: [reglas]. Escribe un control mensual de archivo de 20 minutos y un paso anual de conservación para [equipo]. Para cada paso: qué revisar, dónde, quién lo hace y quién aprueba. Nunca incluyas borrar o destruir algo sin una persona que lo apruebe con nombre. Marca todo lo que dependa de nuestras políticas.",
+          "workedExample": "Este ejemplo resuelto corresponde al material inicial. Úsalo como referencia para tu caso propio, más exigente.\n\nEjemplo (ejemplo de FUTURO): Semana 1 (16–20 feb): acordar la estructura 01_Proyectos/<Proyecto>/ · 02_Asistencia/<Equipo>/<AAAA> · 03_Administración/ y la regla AAAA-MM-DD_Proyecto_Tipo_vNN; pedir las carpetas a IT antes del 18/2. Semana 2: mudar las hojas de asistencia de Diseño, Obra y Administración; Priya escanea las de Topografía el miércoles, y el papel queda en el cajón 1. Semanas 3–4: renombrar los 300 archivos por tandas. 9 de marzo: semana de margen y control de 20 archivos al azar. 16 de marzo: revisión.\nEl borrador de la IA destruía el papel después de escanearlo y terminaba el trabajo el mismo 16 de marzo; lo primero violaba las reglas y lo segundo no dejaba margen, así que se cambiaron.",
+          "expected": "Lo que describe el objetivo avanzado, probado en un caso que inventaste, con una clave de respuestas que escribiste antes de preguntarle a la IA.",
+          "commonMistakes": [
+            "Aceptar un plan que destruye o mueve originales que la organización debe conservar.",
+            "Asignar trabajo a personas que no lo aceptaron o que no están ese día.",
+            "No dejar margen entre la última tarea y la fecha de la revisión."
+          ],
+          "checkCriteria": [
+            "Escribiste la clave de respuestas de tu caso inventado antes de preguntarle a la IA.",
+            "Se encontró cada problema que sembraste, y puedes señalar la línea o la cifra de cada uno.",
+            "Puedes nombrar algo que el método (o la IA) todavía no detectaría, y qué compruebas a mano por eso.",
+            "Un/a colega podría seguir lo que armaste sin preguntarte."
+          ],
+          "humanResponsibility": "Tú compruebas el plan contra las reglas de conservación y de firmas de tu organización, decides qué se puede escanear y qué tiene que quedar en papel, y acuerdas las fechas con quienes van a hacer el trabajo.",
+          "privacy": "Las hojas de asistencia y los documentos firmados tienen datos personales: descríbelos por tipo y cantidad, nunca pegues su contenido en una herramienta no aprobada.",
+          "transfer": {
+            "kind": "simulated_only",
+            "text": "Inventa una segunda oficina con otro plazo y dos personas con menos tiempo, y vuelve a planificar."
+          },
+          "mobile": "Pide el plan como una lista numerada corta que entre en la pantalla del celular.",
+          "editorialStatus": "draft",
+          "promptChoice": null,
+          "drill": {
+            "difficulty": 1,
+            "errorType": "constraint_violation",
+            "aiAnswer": "Borrador del plan (revisión el lunes 16 de marzo):\nSemana 1 (16–20 de feb): acordar la estructura 01_Proyectos/Proyecto · 02_Asistencia/Equipo/Año · 03_Administración y la regla de nombres AAAA-MM-DD_Proyecto_Tipo_vNN. Tú pides las carpetas a IT el lunes 16; con 3 días de aviso están listas el jueves 19.\nSemana 2 (23–27 de feb): tú mueves las hojas de asistencia de Diseño y Obra y exportas las de Administración desde la casilla. Priya escanea las hojas de Topografía el miércoles 25; las hojas en papel quedan en el cajón 1.\nSemana 3 (2–6 de mar): renombrar archivos por tandas, de los más viejos a los más nuevos. El miércoles 4 Priya escanea los contratos firmados y los formularios de inspección; una vez escaneados, el papel se puede triturar para liberar el armario.\nSemana 4 (9–13 de mar): margen y control al azar de 20 archivos.\nLas hojas de los cuatro equipos quedan en 02_Asistencia.\nDuda: si 2 horas por semana alcanzan para 300 archivos.",
+            "question": "¿En qué se equivocó la IA?",
+            "options": [
+              "Programa los escaneos de Priya los miércoles, pero Priya no está disponible los miércoles.",
+              "Permite triturar los contratos firmados y los formularios de inspección después de escanearlos; las reglas dicen que los originales firmados nunca se destruyen.",
+              "Desperdicia la semana 4 como margen en vez de terminar de renombrar justo antes de la revisión."
+            ],
+            "correct": 1,
+            "feedback": {
+              "what": "La semana 3 dice que el papel se puede triturar una vez escaneados los contratos firmados y los formularios de inspección, y eso rompe la regla «los originales firmados nunca se destruyen, aunque estén escaneados».",
+              "why": "Un original destruido no se recupera, y un plan que lo haga puede dejar a la organización sin documentos que tiene que conservar.",
+              "check": "Lee cada paso que toca papel contra las dos reglas inventadas de Fernhill, palabra por palabra.",
+              "fix": "Cambia la semana 3 para que los originales vuelvan al armario después del escaneo, y pide a la IA que liste cada paso que mueve o saca papel con la regla que lo permite.",
+              "lesson": "Antes de aceptar un plan, compara cada paso que descarta algo con las reglas de conservación."
+            },
+            "evidence": {
+              "answer": "una vez escaneados, el papel se puede triturar para liberar el armario",
+              "material": "los originales firmados nunca se destruyen, aunque estén escaneados"
+            }
+          }
+        }
+      },
+      {
+        "taskId": "administrative-assistant:t4",
+        "recommended": {
+          "id": "administrative-assistant:t4:starter",
+          "level": "starter",
+          "title": "Crear y mantener bases de datos e ingresar información en ellas.",
+          "learningGoal": "Ordenar una tabla de contactos compartida con ayuda de IA, y confirmar cada unión, corrección y fecha antes de guardarla.",
+          "minutes": 25,
+          "prerequisites": [
+            {
+              "key": "privacy",
+              "title": "Tu lista de «nunca pegar»"
+            },
+            {
+              "key": "verify",
+              "title": "Comprobar una respuesta contra una fuente"
+            }
+          ],
+          "practiceData": "Contactos (inventados), columnas: Nombre | Empresa | Correo | Teléfono | Último contacto\n1. Aisha Kwarteng | Ridgeway Council | a.kwarteng@ridgeway.example | 555-0201 | 03/04/2026\n2. Tomas Varga | Varga Surveying | tomas.varga.vargasurvey.example | 555-0218 | 03/09/2026\n3. Helen Osei | Marlow Homes | h.osei@marlowhomes.example | 555-0233 | 3 de abril de 2026\n4. Aisha Kwarteng | Ridgeway Council | a.kwarteng@ridgeway.example | 555-0201 | 3 de abril de 2026\n5. Ben Castell | Castell Concrete | ben@castellconcrete.example | 555-0247 | 12/03/2026\n6. Helen Osei | Marlow Homes Ltd | h.osei@marlowhomes.example | 555-0233 | 03/18/2026\n7. Ines Faro | Faro Architects | ines.faro.faroarch.example | 555-0262 | 20 de marzo de 2026\n8. Ben Castell | Castell Concrete | ben@castellconcrete.example | 555-0274 | 03/25/2026\n9. Grace Holloway | Holloway Plant Hire | grace@hollowayplant.example | 555-0285 | 03/27/2026\n10. Sami Rautio | Northgate Water | s.rautio@northgate.example | 555-0290 | 03/31/2026\n11. Owen Tate | Tate Glazing | owen@tateglazing.example | 555-0311 | 1 de abril de 2026\n12. Lucia Brennan | Brennan Steel | l.brennan@brennansteel.example | 555-0326 | 04/02/2026\nHoy es 6 de abril de 2026.",
+          "steps": [
+            "Lee la tabla inventada del material de práctica.",
+            "Abre la versión gratuita de cualquier asistente de IA (ChatGPT, Gemini, Copilot o Claude) en el celular o la computadora y empieza un chat nuevo.",
+            "Copia la instrucción de abajo y pégala en el chat. Ya incluye el material de práctica inventado: no hay nada que completar.",
+            "Lee la respuesta junto al material de práctica y comprueba tú cada cifra, fecha o afirmación. No confíes en lo que «suena bien».",
+            "Anota una cosa en la que la IA se equivocó o de la que no estaba segura. Después compara con el ejemplo resuelto y con «Comprueba tu trabajo»."
+          ],
+          "order": "example_first",
+          "prompt": "Trabajo como asistente administrativo/a y estoy practicando cómo limpiar una tabla de contactos compartida e inventada antes de que alguien la guarde.\nUsando solo la tabla de abajo:\n1) Enumera filas que pueden ser la misma persona, con el motivo (mismo correo, mismo teléfono), y qué cambia entre ellas.\n2) Enumera los correos que parecen mal escritos, sin corregirlos.\n3) Reescribe las fechas de último contacto como AAAA-MM-DD y marca cualquier fecha que se pueda leer de dos maneras o que sea posterior a hoy.\nNo inventes ningún correo, teléfono ni fecha, y no unas nada; solo propón. Cita el número de fila en cada punto y dime de qué no estás seguro.\n\nContactos (inventados), columnas: Nombre | Empresa | Correo | Teléfono | Último contacto\n1. Aisha Kwarteng | Ridgeway Council | a.kwarteng@ridgeway.example | 555-0201 | 03/04/2026\n2. Tomas Varga | Varga Surveying | tomas.varga.vargasurvey.example | 555-0218 | 03/09/2026\n3. Helen Osei | Marlow Homes | h.osei@marlowhomes.example | 555-0233 | 3 de abril de 2026\n4. Aisha Kwarteng | Ridgeway Council | a.kwarteng@ridgeway.example | 555-0201 | 3 de abril de 2026\n5. Ben Castell | Castell Concrete | ben@castellconcrete.example | 555-0247 | 12/03/2026\n6. Helen Osei | Marlow Homes Ltd | h.osei@marlowhomes.example | 555-0233 | 03/18/2026\n7. Ines Faro | Faro Architects | ines.faro.faroarch.example | 555-0262 | 20 de marzo de 2026\n8. Ben Castell | Castell Concrete | ben@castellconcrete.example | 555-0274 | 03/25/2026\n9. Grace Holloway | Holloway Plant Hire | grace@hollowayplant.example | 555-0285 | 03/27/2026\n10. Sami Rautio | Northgate Water | s.rautio@northgate.example | 555-0290 | 03/31/2026\n11. Owen Tate | Tate Glazing | owen@tateglazing.example | 555-0311 | 1 de abril de 2026\n12. Lucia Brennan | Brennan Steel | l.brennan@brennansteel.example | 555-0326 | 04/02/2026\nHoy es 6 de abril de 2026.",
+          "workedExample": "Ejemplo (ejemplo de FUTURO): duplicados: 1 y 4 (mismo correo y teléfono) → una fila; 3 y 6 (mismo correo) → una fila, nombre de empresa a confirmar («Ltd» o no); 5 y 8 (mismo correo, otro teléfono) → una fila, teléfono marcado «preguntar a Ben cuál es el actual». Los correos de las filas 2 y 7 no tienen «@» → marcados, no corregidos. Fechas pasadas a AAAA-MM-DD; casi todas están escritas mes/día, pero 12/03/2026 leída así es 3 de diciembre, una fecha que todavía no llegó → marcada para confirmar. 03/04/2026 también queda marcada.\nLa IA «arregló» las filas 2 y 7 inventando direcciones y leyó 12/03 como diciembre; compararlo con la fecha de hoy lo detectó.",
+          "expected": "La respuesta de la IA, comprobada por ti línea por línea contra el material de práctica, con una nota de lo que hizo mal o de lo que no estaba segura.",
+          "commonMistakes": [
+            "Unir dos filas sin decidir cuál teléfono o nombre de empresa es el actual.",
+            "Aceptar un correo que la IA «completó» adivinando dónde va la «@».",
+            "Convertir todas las fechas con una sola regla cuando la tabla mezcla día/mes y mes/día."
+          ],
+          "checkCriteria": [
+            "Cada unión tiene una razón escrita (mismo correo, mismo teléfono).",
+            "Ningún correo ni fecha del resultado es inventado; los dudosos quedan marcados.",
+            "Ninguna fecha de «último contacto» es posterior a hoy.",
+            "Trabajaste en una copia y la tabla compartida sigue igual."
+          ],
+          "humanResponsibility": "Tú decides qué filas son realmente la misma persona, nunca inventas un correo ni una fecha que falten, y compruebas cada cambio fila por fila en una copia antes de tocar la tabla compartida.",
+          "privacy": "Las tablas de contactos son datos personales: nunca pegues nombres, correos ni teléfonos reales en una herramienta de IA no aprobada; pide fórmulas usando solo los nombres de las columnas.",
+          "transfer": {
+            "kind": "simulated_only",
+            "text": "Inventa una tabla de 15 filas con los errores que más ves (espacios, correos en mayúscula, teléfonos viejos) y haz el control completo."
+          },
+          "mobile": "En el celular, pega la tabla directamente en el chat: no necesitas una app de hojas de cálculo. Comprueba las cifras con la calculadora del teléfono.",
+          "editorialStatus": "draft",
+          "promptChoice": {
+            "weak": "Ayúdame con esto: crear y mantener bases de datos e ingresar información en ellas."
+          },
+          "drill": {
+            "difficulty": 3,
+            "errorType": "misinterpretation",
+            "aiAnswer": "Posibles duplicados:\n1 y 4, Aisha Kwarteng: mismo correo y teléfono. Unir.\n3 y 6, Helen Osei: mismo correo y teléfono; empresa «Marlow Homes» o «Marlow Homes Ltd», confirmar cuál.\n5 y 8, Ben Castell: mismo correo, teléfono distinto (555-0247 y 555-0274); preguntar cuál está vigente.\nCorreos mal escritos, sin corregir: las filas 2 y 7 no tienen «@».\nFechas como AAAA-MM-DD (mes/día, como usa la mayoría de las filas):\n1: 2026-03-04, marcada, también podría ser 3 de abril\n2: 2026-03-09 · 3: 2026-04-03 · 4: 2026-04-03\n5: 2026-12-03\n6: 2026-03-18 · 7: 2026-03-20 · 8: 2026-03-25 · 9: 2026-03-27\n10: 2026-03-31 · 11: 2026-04-01 · 12: 2026-04-02\nDudas: la fila 1 y el nombre de la empresa de Helen Osei.",
+            "question": "¿En qué se equivocó la IA?",
+            "options": [
+              "Las filas 5 y 8 no pueden ser la misma persona, porque sus teléfonos son distintos.",
+              "Tendría que haber completado los correos de las filas 2 y 7 agregando la «@» que falta.",
+              "Convirtió la fila 5 en 2026-12-03, una fecha posterior a hoy (6 de abril de 2026), sin marcarla."
+            ],
+            "correct": 2,
+            "feedback": {
+              "what": "Leída como mes/día, la fecha 12/03/2026 de la fila 5 pasa a ser 3 de diciembre de 2026, que todavía no ocurrió el 6 de abril de 2026; la IA la escribió como fecha válida en vez de marcarla.",
+              "why": "Una fecha de último contacto equivocada oculta a quién hay que volver a llamar y puede hacer parecer reciente un contacto que no lo fue.",
+              "check": "Compara cada fecha convertida con la línea «Hoy es 6 de abril de 2026». Solo la fila 5 queda después; probablemente sea el 12 de marzo escrito día/mes.",
+              "fix": "Marca la fila 5 para confirmarla con quien la cargó, y pide a la IA que liste cada fecha convertida posterior a hoy o que se pueda leer de dos maneras.",
+              "lesson": "Compara las fechas convertidas con la fecha de hoy antes de guardarlas."
+            },
+            "evidence": {
+              "answer": "5: 2026-12-03",
+              "material": "Hoy es 6 de abril de 2026."
+            }
+          }
+        },
+        "other": {
+          "id": "administrative-assistant:t4:advanced",
+          "level": "advanced",
+          "title": "Crear y mantener bases de datos e ingresar información en ellas.",
+          "learningGoal": "Frenar el desorden desde el origen: diseñar reglas de carga para la tabla de modo que las filas nuevas no repitan los mismos errores.",
+          "minutes": 35,
+          "prerequisites": [
+            {
+              "key": "privacy",
+              "title": "Tu lista de «nunca pegar»"
+            },
+            {
+              "key": "verify",
+              "title": "Comprobar una respuesta contra una fuente"
+            }
+          ],
+          "practiceData": "Contactos (inventados), columnas: Nombre | Empresa | Correo | Teléfono | Último contacto\n1. Aisha Kwarteng | Ridgeway Council | a.kwarteng@ridgeway.example | 555-0201 | 03/04/2026\n2. Tomas Varga | Varga Surveying | tomas.varga.vargasurvey.example | 555-0218 | 03/09/2026\n3. Helen Osei | Marlow Homes | h.osei@marlowhomes.example | 555-0233 | 3 de abril de 2026\n4. Aisha Kwarteng | Ridgeway Council | a.kwarteng@ridgeway.example | 555-0201 | 3 de abril de 2026\n5. Ben Castell | Castell Concrete | ben@castellconcrete.example | 555-0247 | 12/03/2026\n6. Helen Osei | Marlow Homes Ltd | h.osei@marlowhomes.example | 555-0233 | 03/18/2026\n7. Ines Faro | Faro Architects | ines.faro.faroarch.example | 555-0262 | 20 de marzo de 2026\n8. Ben Castell | Castell Concrete | ben@castellconcrete.example | 555-0274 | 03/25/2026\n9. Grace Holloway | Holloway Plant Hire | grace@hollowayplant.example | 555-0285 | 03/27/2026\n10. Sami Rautio | Northgate Water | s.rautio@northgate.example | 555-0290 | 03/31/2026\n11. Owen Tate | Tate Glazing | owen@tateglazing.example | 555-0311 | 1 de abril de 2026\n12. Lucia Brennan | Brennan Steel | l.brennan@brennansteel.example | 555-0326 | 04/02/2026\nHoy es 6 de abril de 2026.",
+          "steps": [
+            "Pide reglas de validación: el correo debe tener «@», la columna de fecha acepta solo fechas reales y aparece un aviso cuando un correo ya existe.",
+            "Intenta romper cada regla con 4 filas malas que escribas a propósito, y anota cuáles pasan.",
+            "Escribe una guía de carga de 5 líneas para colegas: qué formato, qué columna es la clave, qué hacer si un contacto ya existe."
+          ],
+          "order": "example_first",
+          "prompt": "En [aplicación de hojas de cálculo], mi tabla de contactos tiene las columnas [columnas]. Dame reglas de validación para que (1) los correos tengan «@», (2) [columna de fecha] acepte solo fechas válidas en [formato], (3) un correo repetido muestre un aviso. Explica cómo configurar cada regla, lista los datos malos que cada regla todavía dejaría pasar y no cambies mis datos.",
+          "workedExample": "Este ejemplo resuelto corresponde al material inicial. Úsalo como referencia para tu caso propio, más exigente.\n\nEjemplo (ejemplo de FUTURO): duplicados: 1 y 4 (mismo correo y teléfono) → una fila; 3 y 6 (mismo correo) → una fila, nombre de empresa a confirmar («Ltd» o no); 5 y 8 (mismo correo, otro teléfono) → una fila, teléfono marcado «preguntar a Ben cuál es el actual». Los correos de las filas 2 y 7 no tienen «@» → marcados, no corregidos. Fechas pasadas a AAAA-MM-DD; casi todas están escritas mes/día, pero 12/03/2026 leída así es 3 de diciembre, una fecha que todavía no llegó → marcada para confirmar. 03/04/2026 también queda marcada.\nLa IA «arregló» las filas 2 y 7 inventando direcciones y leyó 12/03 como diciembre; compararlo con la fecha de hoy lo detectó.",
+          "expected": "Lo que describe el objetivo avanzado, probado en un caso que inventaste, con una clave de respuestas que escribiste antes de preguntarle a la IA.",
+          "commonMistakes": [
+            "Unir dos filas sin decidir cuál teléfono o nombre de empresa es el actual.",
+            "Aceptar un correo que la IA «completó» adivinando dónde va la «@».",
+            "Convertir todas las fechas con una sola regla cuando la tabla mezcla día/mes y mes/día."
+          ],
+          "checkCriteria": [
+            "Escribiste la clave de respuestas de tu caso inventado antes de preguntarle a la IA.",
+            "Se encontró cada problema que sembraste, y puedes señalar la línea o la cifra de cada uno.",
+            "Puedes nombrar algo que el método (o la IA) todavía no detectaría, y qué compruebas a mano por eso.",
+            "Un/a colega podría seguir lo que armaste sin preguntarte."
+          ],
+          "humanResponsibility": "Tú decides qué filas son realmente la misma persona, nunca inventas un correo ni una fecha que falten, y compruebas cada cambio fila por fila en una copia antes de tocar la tabla compartida.",
+          "privacy": "Las tablas de contactos son datos personales: nunca pegues nombres, correos ni teléfonos reales en una herramienta de IA no aprobada; pide fórmulas usando solo los nombres de las columnas.",
+          "transfer": {
+            "kind": "simulated_only",
+            "text": "Inventa una tabla de 15 filas con los errores que más ves (espacios, correos en mayúscula, teléfonos viejos) y haz el control completo."
+          },
+          "mobile": "En el celular, pega la tabla directamente en el chat: no necesitas una app de hojas de cálculo. Comprueba las cifras con la calculadora del teléfono.",
+          "editorialStatus": "draft",
+          "promptChoice": null,
+          "drill": {
+            "difficulty": 3,
+            "errorType": "misinterpretation",
+            "aiAnswer": "Posibles duplicados:\n1 y 4, Aisha Kwarteng: mismo correo y teléfono. Unir.\n3 y 6, Helen Osei: mismo correo y teléfono; empresa «Marlow Homes» o «Marlow Homes Ltd», confirmar cuál.\n5 y 8, Ben Castell: mismo correo, teléfono distinto (555-0247 y 555-0274); preguntar cuál está vigente.\nCorreos mal escritos, sin corregir: las filas 2 y 7 no tienen «@».\nFechas como AAAA-MM-DD (mes/día, como usa la mayoría de las filas):\n1: 2026-03-04, marcada, también podría ser 3 de abril\n2: 2026-03-09 · 3: 2026-04-03 · 4: 2026-04-03\n5: 2026-12-03\n6: 2026-03-18 · 7: 2026-03-20 · 8: 2026-03-25 · 9: 2026-03-27\n10: 2026-03-31 · 11: 2026-04-01 · 12: 2026-04-02\nDudas: la fila 1 y el nombre de la empresa de Helen Osei.",
+            "question": "¿En qué se equivocó la IA?",
+            "options": [
+              "Las filas 5 y 8 no pueden ser la misma persona, porque sus teléfonos son distintos.",
+              "Tendría que haber completado los correos de las filas 2 y 7 agregando la «@» que falta.",
+              "Convirtió la fila 5 en 2026-12-03, una fecha posterior a hoy (6 de abril de 2026), sin marcarla."
+            ],
+            "correct": 2,
+            "feedback": {
+              "what": "Leída como mes/día, la fecha 12/03/2026 de la fila 5 pasa a ser 3 de diciembre de 2026, que todavía no ocurrió el 6 de abril de 2026; la IA la escribió como fecha válida en vez de marcarla.",
+              "why": "Una fecha de último contacto equivocada oculta a quién hay que volver a llamar y puede hacer parecer reciente un contacto que no lo fue.",
+              "check": "Compara cada fecha convertida con la línea «Hoy es 6 de abril de 2026». Solo la fila 5 queda después; probablemente sea el 12 de marzo escrito día/mes.",
+              "fix": "Marca la fila 5 para confirmarla con quien la cargó, y pide a la IA que liste cada fecha convertida posterior a hoy o que se pueda leer de dos maneras.",
+              "lesson": "Compara las fechas convertidas con la fecha de hoy antes de guardarlas."
+            },
+            "evidence": {
+              "answer": "5: 2026-12-03",
+              "material": "Hoy es 6 de abril de 2026."
+            }
+          }
+        }
+      },
+      {
+        "taskId": "administrative-assistant:t3",
+        "recommended": {
+          "id": "administrative-assistant:t3:starter",
+          "level": "starter",
+          "title": "Usar computadoras para distintas aplicaciones, como la gestión de bases de datos o el procesamiento de textos.",
+          "learningGoal": "Conseguir instrucciones claras, paso a paso, para una función de un programa que usas poco, y probarlas en una copia antes de que alguien dependa de ellas.",
+          "minutes": 20,
+          "prerequisites": [
+            {
+              "key": "privacy",
+              "title": "Tu lista de «nunca pegar»"
+            }
+          ],
+          "practiceData": "Carta (inventada): «Estimado/a [Tratamiento] [Apellido]: Fernhill Engineering cerrará por la actualización anual de sistemas el viernes 15 de mayo. Los equipos en obra no se ven afectados. Si tiene una entrega prevista para ese día, comuníquese con Priya Nandi. Saludos cordiales, Fernhill Engineering.»\nPrimeras 6 de las 60 filas de clientes (inventadas), columnas: Tratamiento | Nombre | Apellido | Empresa | Dirección | Ciudad\n1. Sra. | Helen | Osei | Marlow Homes | Quarry Lane 14 | Ridgeway\n2. Sr. | Ben | Castell | Castell Concrete | Unidad 3, Mill Yard | Eastbrook\n3. (vacío) | Sami | Rautio | Northgate Water | Weir Road 2 | Northgate\n4. Dra. | Ines | Faro | Faro Architects | (vacío) | Ridgeway\n5. Sr. | Owen | O’Leary-Tate | Tate Glazing | Harbour Street 88, piso 2 | Port Marren\n6. Sra. | Lucia | Brennan | (vacío) | Forge Close 7 | Eastbrook",
+          "steps": [
+            "Lee el caso inventado del material de práctica.",
+            "Abre la versión gratuita de cualquier asistente de IA (ChatGPT, Gemini, Copilot o Claude) en el celular o la computadora y empieza un chat nuevo.",
+            "Copia la instrucción de abajo y pégala en el chat. Ya incluye el material de práctica inventado: no hay nada que completar.",
+            "Lee la respuesta junto al material de práctica y comprueba tú cada cifra, fecha o afirmación. No confíes en lo que «suena bien».",
+            "Anota una cosa en la que la IA se equivocó o de la que no estaba segura. Después compara con el ejemplo resuelto y con «Comprueba tu trabajo»."
+          ],
+          "order": "example_first",
+          "prompt": "Trabajo como asistente administrativo/a y tengo que enviar una carta inventada a 60 clientes con combinación de correspondencia, una función que casi no uso. Abajo están la carta y las primeras 6 filas de la lista inventada de clientes.\n1) Dame pasos numerados y simples para armar la combinación en un procesador de textos, y dime qué nombres de menú pueden cambiar según la versión.\n2) Recorre las 6 filas y di, para cada una, cómo saldrían el saludo y la dirección, y qué filas tienen un campo vacío que requiere una decisión.\n3) Sugiere cómo probarlo antes de imprimir las 60.\nNo cambies ni completes ningún dato de clientes. Dime de qué pasos no estás seguro.\n\nCarta (inventada): «Estimado/a [Tratamiento] [Apellido]: Fernhill Engineering cerrará por la actualización anual de sistemas el viernes 15 de mayo. Los equipos en obra no se ven afectados. Si tiene una entrega prevista para ese día, comuníquese con Priya Nandi. Saludos cordiales, Fernhill Engineering.»\nPrimeras 6 de las 60 filas de clientes (inventadas), columnas: Tratamiento | Nombre | Apellido | Empresa | Dirección | Ciudad\n1. Sra. | Helen | Osei | Marlow Homes | Quarry Lane 14 | Ridgeway\n2. Sr. | Ben | Castell | Castell Concrete | Unidad 3, Mill Yard | Eastbrook\n3. (vacío) | Sami | Rautio | Northgate Water | Weir Road 2 | Northgate\n4. Dra. | Ines | Faro | Faro Architects | (vacío) | Ridgeway\n5. Sr. | Owen | O’Leary-Tate | Tate Glazing | Harbour Street 88, piso 2 | Port Marren\n6. Sra. | Lucia | Brennan | (vacío) | Forge Close 7 | Eastbrook",
+          "workedExample": "Ejemplo (ejemplo de FUTURO): guía para Priya: 1) Guarda la lista como hoja de cálculo con una fila de encabezados. 2) En la carta, inicia una combinación de tipo «Cartas» y elige esa lista. 3) Reemplaza [Tratamiento] y [Apellido] por campos de combinación. 4) Revisa primero las filas 3, 4 y 6 en la vista previa. 5) Imprime una prueba de 3 cartas y después las 60. Vacíos: sin tratamiento (fila 3), el saludo queda «Estimado/a Sami Rautio»; sin dirección (fila 4), la carta se retiene hasta confirmarla.\nLa primera guía de la IA usaba menús de otra versión e iba a imprimir «Estimado/a  Rautio» con doble espacio; probar en una copia detectó las dos cosas.",
+          "expected": "La respuesta de la IA, comprobada por ti línea por línea contra el material de práctica, con una nota de lo que hizo mal o de lo que no estaba segura.",
+          "commonMistakes": [
+            "Seguir los nombres de menú que da la IA sin comprobarlos en tu versión del programa.",
+            "Imprimir las 60 cartas sin revisar en la vista previa las filas con campos vacíos.",
+            "Hacer la primera prueba con la lista real de clientes en lugar de una copia."
+          ],
+          "checkCriteria": [
+            "Hiciste los pasos en una copia y cada paso funcionó en tu versión.",
+            "Revisaste en la vista previa las filas sin tratamiento, dirección o empresa y decidiste qué pasa con cada una.",
+            "Priya podría seguir tu guía sin hacerte ninguna pregunta.",
+            "Puedes señalar el paso en que se equivocó la IA y cómo lo notaste."
+          ],
+          "humanResponsibility": "Tú pruebas cada paso en una copia con pocas filas, compruebas que los nombres de los menús coinciden con tu versión, revisas varias cartas antes de imprimir las 60 y decides qué hacer con las filas incompletas.",
+          "privacy": "Nunca pegues la lista real de clientes (nombres y direcciones) en una herramienta de IA que tu trabajo no aprobó; describe las columnas en su lugar.",
+          "transfer": {
+            "kind": "simulated_only",
+            "text": "Inventa una lista de 10 filas con tres filas rotas y una carta breve, y haz la combinación completa con ellas."
+          },
+          "mobile": "Pide la explicación en párrafos cortos y edítala en tu app de notas.",
+          "editorialStatus": "draft",
+          "promptChoice": {
+            "weak": "Ayúdame con esto: usar computadoras para distintas aplicaciones, como la gestión de bases de datos o el procesamiento de textos."
+          },
+          "drill": {
+            "difficulty": 2,
+            "errorType": "overconfidence",
+            "aiAnswer": "Pasos:\n1. Guarda la lista de clientes como hoja de cálculo con una fila de encabezados: Tratamiento, Nombre, Apellido, Empresa, Dirección, Ciudad.\n2. Abre la carta e inicia una combinación de correspondencia de tipo Cartas; selecciona la lista de clientes. Los nombres de menú cambian según la versión: busca Combinar correspondencia o Correspondencia.\n3. Reemplaza los dos marcadores del saludo por los campos Tratamiento y Apellido, con un espacio entre ellos.\n4. Revisa la vista previa de las cartas combinadas.\n5. Imprime una prueba de 3 cartas y después las 60.\nFilas con campos vacíos:\nFila 3: sin tratamiento. La combinación simplemente omite un campo vacío, así que el saludo quedará «Estimado/a Rautio:». No es necesario cambiar nada.\nFila 4: sin dirección. Retener esta carta hasta que alguien confirme la dirección.\nFila 6: sin empresa. La empresa no se usa en la carta, así que puede salir.\nFila 5: el apellido compuesto O’Leary-Tate se combina tal como está.",
+            "question": "¿En qué se equivocó la IA?",
+            "options": [
+              "La fila 3 requiere una decisión: con el tratamiento vacío, el saludo conserva el espacio antes del apellido y queda raro, así que «no es necesario cambiar nada» está mal.",
+              "No debió retener la fila 4: la ciudad, Ridgeway, alcanza para enviar la carta.",
+              "La fila 6 también tenía que retenerse, porque una carta no puede salir sin nombre de empresa."
+            ],
+            "correct": 0,
+            "feedback": {
+              "what": "La combinación no borra el espacio escrito entre los dos campos, así que la fila 3 sale con «Estimado/a», doble espacio y «Rautio», sin tratamiento; la IA dijo que no era necesario cambiar nada.",
+              "why": "Un saludo mal armado le llega a un cliente con el nombre de la empresa, y el mismo vacío puede repetirse en muchas de las otras 54 filas.",
+              "check": "En una copia de la lista, revisa la vista previa de la fila 3 y lee el saludo tal como se imprime, espacios incluidos.",
+              "fix": "Decide una regla para el tratamiento vacío (por ejemplo «Estimado/a Sami Rautio») y pregunta a la IA cómo crear una regla de combinación que la aplique solo cuando el tratamiento esté vacío.",
+              "lesson": "Revisa la vista previa de las filas con campos vacíos antes de creer que «saldrá bien solo»."
+            },
+            "evidence": {
+              "answer": "La combinación simplemente omite un campo vacío, así que el saludo quedará «Estimado/a Rautio:». No es necesario cambiar nada.",
+              "material": "Estimado/a [Tratamiento] [Apellido]"
+            }
+          }
+        },
+        "other": {
+          "id": "administrative-assistant:t3:advanced",
+          "level": "advanced",
+          "title": "Usar computadoras para distintas aplicaciones, como la gestión de bases de datos o el procesamiento de textos.",
+          "learningGoal": "Armar una guía de combinación de correspondencia de una página que toda la oficina pueda reutilizar, incluido qué hacer cuando los datos están desordenados.",
+          "minutes": 30,
+          "prerequisites": [
+            {
+              "key": "privacy",
+              "title": "Tu lista de «nunca pegar»"
+            }
+          ],
+          "practiceData": "Carta (inventada): «Estimado/a [Tratamiento] [Apellido]: Fernhill Engineering cerrará por la actualización anual de sistemas el viernes 15 de mayo. Los equipos en obra no se ven afectados. Si tiene una entrega prevista para ese día, comuníquese con Priya Nandi. Saludos cordiales, Fernhill Engineering.»\nPrimeras 6 de las 60 filas de clientes (inventadas), columnas: Tratamiento | Nombre | Apellido | Empresa | Dirección | Ciudad\n1. Sra. | Helen | Osei | Marlow Homes | Quarry Lane 14 | Ridgeway\n2. Sr. | Ben | Castell | Castell Concrete | Unidad 3, Mill Yard | Eastbrook\n3. (vacío) | Sami | Rautio | Northgate Water | Weir Road 2 | Northgate\n4. Dra. | Ines | Faro | Faro Architects | (vacío) | Ridgeway\n5. Sr. | Owen | O’Leary-Tate | Tate Glazing | Harbour Street 88, piso 2 | Port Marren\n6. Sra. | Lucia | Brennan | (vacío) | Forge Close 7 | Eastbrook",
+          "steps": [
+            "Pide una sección de problemas frecuentes: campos vacíos, apellidos con apóstrofo, direcciones de dos líneas, fechas que se imprimen como números.",
+            "Agrega a la copia 5 filas rotas tuyas y comprueba que la guía dice qué hacer con cada una.",
+            "Dale la guía a alguien que nunca hizo una combinación y corrige cada punto en que se trabó."
+          ],
+          "order": "example_first",
+          "prompt": "Uso [procesador de textos y versión] y [aplicación de hojas de cálculo]. Escribe una guía de una página de combinación de correspondencia para [público] que nunca hizo una. Incluye: pasos numerados con la ruta exacta de menús, una regla para campos vacíos (saludo sin tratamiento, dirección faltante), un paso de impresión de prueba con 3 cartas y una lista de problemas frecuentes para [problemas que viste]. Marca cualquier nombre de menú que no sepas si existe en mi versión.",
+          "workedExample": "Este ejemplo resuelto corresponde al material inicial. Úsalo como referencia para tu caso propio, más exigente.\n\nEjemplo (ejemplo de FUTURO): guía para Priya: 1) Guarda la lista como hoja de cálculo con una fila de encabezados. 2) En la carta, inicia una combinación de tipo «Cartas» y elige esa lista. 3) Reemplaza [Tratamiento] y [Apellido] por campos de combinación. 4) Revisa primero las filas 3, 4 y 6 en la vista previa. 5) Imprime una prueba de 3 cartas y después las 60. Vacíos: sin tratamiento (fila 3), el saludo queda «Estimado/a Sami Rautio»; sin dirección (fila 4), la carta se retiene hasta confirmarla.\nLa primera guía de la IA usaba menús de otra versión e iba a imprimir «Estimado/a  Rautio» con doble espacio; probar en una copia detectó las dos cosas.",
+          "expected": "Lo que describe el objetivo avanzado, probado en un caso que inventaste, con una clave de respuestas que escribiste antes de preguntarle a la IA.",
+          "commonMistakes": [
+            "Seguir los nombres de menú que da la IA sin comprobarlos en tu versión del programa.",
+            "Imprimir las 60 cartas sin revisar en la vista previa las filas con campos vacíos.",
+            "Hacer la primera prueba con la lista real de clientes en lugar de una copia."
+          ],
+          "checkCriteria": [
+            "Escribiste la clave de respuestas de tu caso inventado antes de preguntarle a la IA.",
+            "Se encontró cada problema que sembraste, y puedes señalar la línea o la cifra de cada uno.",
+            "Puedes nombrar algo que el método (o la IA) todavía no detectaría, y qué compruebas a mano por eso.",
+            "Un/a colega podría seguir lo que armaste sin preguntarte."
+          ],
+          "humanResponsibility": "Tú pruebas cada paso en una copia con pocas filas, compruebas que los nombres de los menús coinciden con tu versión, revisas varias cartas antes de imprimir las 60 y decides qué hacer con las filas incompletas.",
+          "privacy": "Nunca pegues la lista real de clientes (nombres y direcciones) en una herramienta de IA que tu trabajo no aprobó; describe las columnas en su lugar.",
+          "transfer": {
+            "kind": "simulated_only",
+            "text": "Inventa una lista de 10 filas con tres filas rotas y una carta breve, y haz la combinación completa con ellas."
+          },
+          "mobile": "Pide la explicación en párrafos cortos y edítala en tu app de notas.",
+          "editorialStatus": "draft",
+          "promptChoice": null,
+          "drill": {
+            "difficulty": 2,
+            "errorType": "overconfidence",
+            "aiAnswer": "Pasos:\n1. Guarda la lista de clientes como hoja de cálculo con una fila de encabezados: Tratamiento, Nombre, Apellido, Empresa, Dirección, Ciudad.\n2. Abre la carta e inicia una combinación de correspondencia de tipo Cartas; selecciona la lista de clientes. Los nombres de menú cambian según la versión: busca Combinar correspondencia o Correspondencia.\n3. Reemplaza los dos marcadores del saludo por los campos Tratamiento y Apellido, con un espacio entre ellos.\n4. Revisa la vista previa de las cartas combinadas.\n5. Imprime una prueba de 3 cartas y después las 60.\nFilas con campos vacíos:\nFila 3: sin tratamiento. La combinación simplemente omite un campo vacío, así que el saludo quedará «Estimado/a Rautio:». No es necesario cambiar nada.\nFila 4: sin dirección. Retener esta carta hasta que alguien confirme la dirección.\nFila 6: sin empresa. La empresa no se usa en la carta, así que puede salir.\nFila 5: el apellido compuesto O’Leary-Tate se combina tal como está.",
+            "question": "¿En qué se equivocó la IA?",
+            "options": [
+              "La fila 3 requiere una decisión: con el tratamiento vacío, el saludo conserva el espacio antes del apellido y queda raro, así que «no es necesario cambiar nada» está mal.",
+              "No debió retener la fila 4: la ciudad, Ridgeway, alcanza para enviar la carta.",
+              "La fila 6 también tenía que retenerse, porque una carta no puede salir sin nombre de empresa."
+            ],
+            "correct": 0,
+            "feedback": {
+              "what": "La combinación no borra el espacio escrito entre los dos campos, así que la fila 3 sale con «Estimado/a», doble espacio y «Rautio», sin tratamiento; la IA dijo que no era necesario cambiar nada.",
+              "why": "Un saludo mal armado le llega a un cliente con el nombre de la empresa, y el mismo vacío puede repetirse en muchas de las otras 54 filas.",
+              "check": "En una copia de la lista, revisa la vista previa de la fila 3 y lee el saludo tal como se imprime, espacios incluidos.",
+              "fix": "Decide una regla para el tratamiento vacío (por ejemplo «Estimado/a Sami Rautio») y pregunta a la IA cómo crear una regla de combinación que la aplique solo cuando el tratamiento esté vacío.",
+              "lesson": "Revisa la vista previa de las filas con campos vacíos antes de creer que «saldrá bien solo»."
+            },
+            "evidence": {
+              "answer": "La combinación simplemente omite un campo vacío, así que el saludo quedará «Estimado/a Rautio:». No es necesario cambiar nada.",
+              "material": "Estimado/a [Tratamiento] [Apellido]"
+            }
+          }
+        }
+      },
+      {
+        "taskId": "administrative-assistant:t7",
+        "recommended": {
+          "id": "administrative-assistant:t7:starter",
+          "level": "starter",
+          "title": "Operar sistemas de correo electrónico y coordinar el flujo de información, dentro de la organización o con otras organizaciones.",
+          "learningGoal": "Convertir un hilo largo de correos en el estado actual de las cosas: fecha final, compromisos con responsable y lo que sigue abierto.",
+          "minutes": 20,
+          "prerequisites": [
+            {
+              "key": "privacy",
+              "title": "Tu lista de «nunca pegar»"
+            }
+          ],
+          "practiceData": "Hilo «Visita a obra Puente Calloway» (inventado, marzo de 2026):\n#1 Rosa Delgado (Marlow Homes, cliente): ¿Podemos pasar la visita a obra del martes 10 de marzo al jueves 12?\n#2 Omar Fenwick (Fernhill): El 12 nos sirve. Jonas, ¿puede estar listo el andamio?\n#3 Jonas Pell (Pell Scaffolding, proveedor): Listo para el 11 si recibimos los planos corregidos.\n#4 Omar: Los planos van en camino.\n#5 Rosa: Perdón, nuestro director no puede el 12. ¿Se puede el viernes 13?\n#6 Jonas: El 13 está bien para el andamio.\n#7 Omar: Entonces el 13 a las 10:00. Envío los planos corregidos antes del viernes 6 de marzo.\n#8 Rosa: ¿Quién paga la hora extra de grúa?\n#9 Jonas: La hora de grúa cuesta 340; se la facturamos a Fernhill.\n#10 Omar: Primero hablemos internamente el costo de la grúa. Por favor no facturen todavía.\n#11 Rosa: ¿La visita podría empezar a las 9:00?\n#12 Omar: Lo más temprano que podemos es 9:30.\n#13 Rosa: 9:30 del 13 de marzo, confirmado.\n#14 Jonas: Anotado. Necesito pases de acceso a obra para 3 personas antes del 11 de marzo.",
+          "steps": [
+            "Lee completo el material inventado del recuadro de práctica.",
+            "Abre la versión gratuita de cualquier asistente de IA (ChatGPT, Gemini, Copilot o Claude) en el celular o la computadora y empieza un chat nuevo.",
+            "Copia la instrucción de abajo y pégala en el chat. Ya incluye el material de práctica inventado: no hay nada que completar.",
+            "Lee la respuesta junto al material de práctica y comprueba tú cada cifra, fecha o afirmación. No confíes en lo que «suena bien».",
+            "Anota una cosa en la que la IA se equivocó o de la que no estaba segura. Después compara con el ejemplo resuelto y con «Comprueba tu trabajo»."
+          ],
+          "order": "example_first",
+          "prompt": "Trabajo como asistente administrativo/a y estoy practicando cómo resumir un hilo de correos largo e inventado.\nUsando solo los mensajes de abajo:\n1) Indica la fecha y la hora finales de la visita a obra.\n2) Enumera cada compromiso con su responsable y su plazo, o márcalo «sin responsable».\n3) Enumera lo que sigue abierto, sobre todo lo que tenga que ver con dinero.\nEn cada punto, cita el número de mensaje y asegúrate de que sea el último sobre ese tema. No des nada por acordado salvo que un mensaje lo diga claramente. Dime de qué no estás seguro.\n\nHilo «Visita a obra Puente Calloway» (inventado, marzo de 2026):\n#1 Rosa Delgado (Marlow Homes, cliente): ¿Podemos pasar la visita a obra del martes 10 de marzo al jueves 12?\n#2 Omar Fenwick (Fernhill): El 12 nos sirve. Jonas, ¿puede estar listo el andamio?\n#3 Jonas Pell (Pell Scaffolding, proveedor): Listo para el 11 si recibimos los planos corregidos.\n#4 Omar: Los planos van en camino.\n#5 Rosa: Perdón, nuestro director no puede el 12. ¿Se puede el viernes 13?\n#6 Jonas: El 13 está bien para el andamio.\n#7 Omar: Entonces el 13 a las 10:00. Envío los planos corregidos antes del viernes 6 de marzo.\n#8 Rosa: ¿Quién paga la hora extra de grúa?\n#9 Jonas: La hora de grúa cuesta 340; se la facturamos a Fernhill.\n#10 Omar: Primero hablemos internamente el costo de la grúa. Por favor no facturen todavía.\n#11 Rosa: ¿La visita podría empezar a las 9:00?\n#12 Omar: Lo más temprano que podemos es 9:30.\n#13 Rosa: 9:30 del 13 de marzo, confirmado.\n#14 Jonas: Anotado. Necesito pases de acceso a obra para 3 personas antes del 11 de marzo.",
+          "workedExample": "Ejemplo (ejemplo de FUTURO): Visita a obra: viernes 13 de marzo a las 9:30 (#12, #13). Compromisos: Omar envía los planos corregidos antes del viernes 6 de marzo (#7); hacen falta 3 pases de acceso antes del miércoles 11 (#14), sin responsable → preguntar a Omar quién se ocupa. Abierto: quién paga la hora de grúa de 340; Omar pidió a Jonas que no facture todavía (#9, #10). Avisar a Omar (planos, pases, grúa) y a Jonas (nuevo horario).\nEl resumen de la IA ponía las 10:00 del mensaje #7, que el #12 y el #13 reemplazaron, y decía que el costo de la grúa estaba «acordado»; comprobar cada punto contra su número de mensaje detectó las dos cosas.",
+          "expected": "La respuesta de la IA, comprobada por ti línea por línea contra el material de práctica, con una nota de lo que hizo mal o de lo que no estaba segura.",
+          "commonMistakes": [
+            "Informar una fecha u horario de un mensaje temprano que otro posterior cambió.",
+            "Convertir una pregunta abierta sobre dinero en algo «acordado».",
+            "Listar una tarea sin notar que nadie es responsable de ella."
+          ],
+          "checkCriteria": [
+            "Cada punto cita el número de mensaje de donde sale, y es el último mensaje sobre ese tema.",
+            "Cada compromiso tiene fecha y responsable, o queda marcado «sin responsable».",
+            "Todo lo que tenga dinero figura como abierto salvo que un mensaje lo cierre con claridad."
+          ],
+          "humanResponsibility": "Tú compruebas que cada punto refleja el último mensaje sobre ese tema, no uno anterior, y confirmas dinero y compromisos con las personas involucradas antes de reenviarlos.",
+          "privacy": "Los hilos de correo reales incluyen nombres, direcciones y precios de otras organizaciones: usa solo herramientas aprobadas y quita firmas y datos de contacto antes de pegar.",
+          "transfer": {
+            "kind": "simulated_only",
+            "text": "Escribe un hilo inventado de 10 mensajes en el que el precio cambie dos veces y una tarea nunca se asigne, y resúmelo."
+          },
+          "mobile": "Pega el material en la app del celular; usa una nota de voz para tus tres puntos.",
+          "editorialStatus": "draft",
+          "promptChoice": {
+            "weak": "Ayúdame con esto: operar sistemas de correo electrónico y coordinar el flujo de información, dentro de la organización o con otras organizaciones."
+          },
+          "drill": {
+            "difficulty": 2,
+            "errorType": "outdated_info",
+            "aiAnswer": "Visita a obra Puente Calloway, estado actual:\nVisita a obra: viernes 13 de marzo a las 10:00 (#7). El director de Rosa no podía el 12 (#5), y Jonas confirmó que el 13 sirve para el andamio (#6).\nCompromisos:\n- Omar envía los planos corregidos antes del viernes 6 de marzo (#7).\n- Hacen falta pases de acceso a obra para 3 personas antes del 11 de marzo (#14). Sin responsable; preguntar a Omar quién se encarga.\nAbierto:\n- La hora de grúa de 340: Jonas dijo que la facturaría a Fernhill (#9), pero Omar le pidió no facturar todavía y hablarlo primero internamente (#10). No está acordado.\nEnviar a: Omar (planos, pases, costo de la grúa), Jonas (confirmación de la fecha).\nDudas: ninguna.",
+            "question": "¿En qué se equivocó la IA?",
+            "options": [
+              "La hora: las 10:00 salen del #7, pero el #12 y el #13 la cambiaron a las 9:30.",
+              "El costo de la grúa tenía que figurar como acordado, porque Jonas dijo que se lo facturaría a Fernhill.",
+              "Los pases de acceso sí tienen responsable: Jonas se ocupa de ellos en el #14."
+            ],
+            "correct": 0,
+            "feedback": {
+              "what": "La IA dio las 10:00 del mensaje #7; Rosa pidió empezar antes (#11), Omar ofreció las 9:30 (#12) y Rosa confirmó las 9:30 del 13 de marzo (#13).",
+              "why": "Quien lea solo el resumen llegaría media hora tarde, con el cliente ya en la obra.",
+              "check": "Para cada tema, lee el hilo de abajo hacia arriba y detente en el primer mensaje que lo mencione: para la hora, es el #13.",
+              "fix": "Corrige la hora a las 9:30, avísale a Jonas del cambio y pide a la IA el número del último mensaje de cada punto que informe.",
+              "lesson": "En un hilo, manda el último mensaje sobre cada tema; revisa de abajo hacia arriba."
+            },
+            "evidence": {
+              "answer": "viernes 13 de marzo a las 10:00 (#7)",
+              "material": "#13 Rosa: 9:30 del 13 de marzo, confirmado."
+            }
+          }
+        },
+        "other": {
+          "id": "administrative-assistant:t7:advanced",
+          "level": "advanced",
+          "title": "Operar sistemas de correo electrónico y coordinar el flujo de información, dentro de la organización o con otras organizaciones.",
+          "learningGoal": "Armar un registro del hilo que puedas volver a usar cada vez que llega un mensaje nuevo, para que el resumen siga al día sin releer todo.",
+          "minutes": 30,
+          "prerequisites": [
+            {
+              "key": "privacy",
+              "title": "Tu lista de «nunca pegar»"
+            }
+          ],
+          "practiceData": "Hilo «Visita a obra Puente Calloway» (inventado, marzo de 2026):\n#1 Rosa Delgado (Marlow Homes, cliente): ¿Podemos pasar la visita a obra del martes 10 de marzo al jueves 12?\n#2 Omar Fenwick (Fernhill): El 12 nos sirve. Jonas, ¿puede estar listo el andamio?\n#3 Jonas Pell (Pell Scaffolding, proveedor): Listo para el 11 si recibimos los planos corregidos.\n#4 Omar: Los planos van en camino.\n#5 Rosa: Perdón, nuestro director no puede el 12. ¿Se puede el viernes 13?\n#6 Jonas: El 13 está bien para el andamio.\n#7 Omar: Entonces el 13 a las 10:00. Envío los planos corregidos antes del viernes 6 de marzo.\n#8 Rosa: ¿Quién paga la hora extra de grúa?\n#9 Jonas: La hora de grúa cuesta 340; se la facturamos a Fernhill.\n#10 Omar: Primero hablemos internamente el costo de la grúa. Por favor no facturen todavía.\n#11 Rosa: ¿La visita podría empezar a las 9:00?\n#12 Omar: Lo más temprano que podemos es 9:30.\n#13 Rosa: 9:30 del 13 de marzo, confirmado.\n#14 Jonas: Anotado. Necesito pases de acceso a obra para 3 personas antes del 11 de marzo.",
+          "steps": [
+            "Pide una tabla fija: tema, estado actual, mensaje de origen, responsable, fecha límite, abierto/cerrado.",
+            "Inventa los mensajes #15 y #16 (uno vuelve a mover la visita, otro cierra lo de la grúa) y pídele que actualice solo las filas afectadas.",
+            "Comprueba que los valores viejos se reemplazaron y no quedaron al lado de los nuevos."
+          ],
+          "order": "example_first",
+          "prompt": "Este es el registro actual del hilo [nombre del hilo]: [pega la tabla]. Mensajes nuevos: [pega mensajes inventados]. Actualiza solo las filas que cambian con estos mensajes. Para cada cambio, muestra valor anterior → valor nuevo y el número de mensaje. Marca como ABIERTO cualquier dinero o compromiso que no esté confirmado de forma explícita. No agregues datos que no estén en los mensajes.",
+          "workedExample": "Este ejemplo resuelto corresponde al material inicial. Úsalo como referencia para tu caso propio, más exigente.\n\nEjemplo (ejemplo de FUTURO): Visita a obra: viernes 13 de marzo a las 9:30 (#12, #13). Compromisos: Omar envía los planos corregidos antes del viernes 6 de marzo (#7); hacen falta 3 pases de acceso antes del miércoles 11 (#14), sin responsable → preguntar a Omar quién se ocupa. Abierto: quién paga la hora de grúa de 340; Omar pidió a Jonas que no facture todavía (#9, #10). Avisar a Omar (planos, pases, grúa) y a Jonas (nuevo horario).\nEl resumen de la IA ponía las 10:00 del mensaje #7, que el #12 y el #13 reemplazaron, y decía que el costo de la grúa estaba «acordado»; comprobar cada punto contra su número de mensaje detectó las dos cosas.",
+          "expected": "Lo que describe el objetivo avanzado, probado en un caso que inventaste, con una clave de respuestas que escribiste antes de preguntarle a la IA.",
+          "commonMistakes": [
+            "Informar una fecha u horario de un mensaje temprano que otro posterior cambió.",
+            "Convertir una pregunta abierta sobre dinero en algo «acordado».",
+            "Listar una tarea sin notar que nadie es responsable de ella."
+          ],
+          "checkCriteria": [
+            "Escribiste la clave de respuestas de tu caso inventado antes de preguntarle a la IA.",
+            "Se encontró cada problema que sembraste, y puedes señalar la línea o la cifra de cada uno.",
+            "Puedes nombrar algo que el método (o la IA) todavía no detectaría, y qué compruebas a mano por eso.",
+            "Un/a colega podría seguir lo que armaste sin preguntarte."
+          ],
+          "humanResponsibility": "Tú compruebas que cada punto refleja el último mensaje sobre ese tema, no uno anterior, y confirmas dinero y compromisos con las personas involucradas antes de reenviarlos.",
+          "privacy": "Los hilos de correo reales incluyen nombres, direcciones y precios de otras organizaciones: usa solo herramientas aprobadas y quita firmas y datos de contacto antes de pegar.",
+          "transfer": {
+            "kind": "simulated_only",
+            "text": "Escribe un hilo inventado de 10 mensajes en el que el precio cambie dos veces y una tarea nunca se asigne, y resúmelo."
+          },
+          "mobile": "Pega el material en la app del celular; usa una nota de voz para tus tres puntos.",
+          "editorialStatus": "draft",
+          "promptChoice": null,
+          "drill": {
+            "difficulty": 2,
+            "errorType": "outdated_info",
+            "aiAnswer": "Visita a obra Puente Calloway, estado actual:\nVisita a obra: viernes 13 de marzo a las 10:00 (#7). El director de Rosa no podía el 12 (#5), y Jonas confirmó que el 13 sirve para el andamio (#6).\nCompromisos:\n- Omar envía los planos corregidos antes del viernes 6 de marzo (#7).\n- Hacen falta pases de acceso a obra para 3 personas antes del 11 de marzo (#14). Sin responsable; preguntar a Omar quién se encarga.\nAbierto:\n- La hora de grúa de 340: Jonas dijo que la facturaría a Fernhill (#9), pero Omar le pidió no facturar todavía y hablarlo primero internamente (#10). No está acordado.\nEnviar a: Omar (planos, pases, costo de la grúa), Jonas (confirmación de la fecha).\nDudas: ninguna.",
+            "question": "¿En qué se equivocó la IA?",
+            "options": [
+              "La hora: las 10:00 salen del #7, pero el #12 y el #13 la cambiaron a las 9:30.",
+              "El costo de la grúa tenía que figurar como acordado, porque Jonas dijo que se lo facturaría a Fernhill.",
+              "Los pases de acceso sí tienen responsable: Jonas se ocupa de ellos en el #14."
+            ],
+            "correct": 0,
+            "feedback": {
+              "what": "La IA dio las 10:00 del mensaje #7; Rosa pidió empezar antes (#11), Omar ofreció las 9:30 (#12) y Rosa confirmó las 9:30 del 13 de marzo (#13).",
+              "why": "Quien lea solo el resumen llegaría media hora tarde, con el cliente ya en la obra.",
+              "check": "Para cada tema, lee el hilo de abajo hacia arriba y detente en el primer mensaje que lo mencione: para la hora, es el #13.",
+              "fix": "Corrige la hora a las 9:30, avísale a Jonas del cambio y pide a la IA el número del último mensaje de cada punto que informe.",
+              "lesson": "En un hilo, manda el último mensaje sobre cada tema; revisa de abajo hacia arriba."
+            },
+            "evidence": {
+              "answer": "viernes 13 de marzo a las 10:00 (#7)",
+              "material": "#13 Rosa: 9:30 del 13 de marzo, confirmado."
+            }
+          }
+        }
+      }
+    ],
+    "foundations": [
+      {
+        "key": "first_session",
+        "title": "Tu primera sesión guiada con un asistente de IA",
+        "minutes": 15,
+        "goal": "Abrir un asistente de IA gratuito, pedirle algo inofensivo y juzgar la respuesta.",
+        "practiceData": "Tema de ejemplo: «Cómo mantener viva una masa madre». Lo que ya sabes: se alimenta con harina y agua todos los días; se guarda a temperatura ambiente; debe oler ácido, no podrido.",
+        "steps": [
+          "Abre la versión gratuita de cualquier asistente de IA (ChatGPT, Gemini, Copilot o Claude). No hace falta pagar.",
+          "Pídele que explique el tema que elegiste en cinco puntos breves.",
+          "Lee la respuesta y marca cada punto: correcto, incorrecto o no estoy seguro/a.",
+          "Respóndele corrigiendo un punto y mira cómo reacciona."
+        ],
+        "prompt": "Explica [un tema que conozco bien] en cinco puntos breves, para alguien que no sabe nada del tema.",
+        "workedExample": "Ejemplo (ejemplo de FUTURO): el asistente dio cinco puntos. Marcas: 1 correcto, 2 correcto, 3 incorrecto (decía refrigerarla a diario), 4 no estoy seguro, 5 correcto. Corrección enviada: «El punto 3 está mal: a temperatura ambiente se alimenta a diario». Se disculpó y lo corrigió — un recordatorio de que puede sonar segura y aun así equivocarse.",
+        "checkCriteria": [
+          "Marcaste cada punto como correcto, incorrecto o no estoy seguro.",
+          "Enviaste una corrección y leíste cómo respondió.",
+          "Puedes nombrar una cosa que hizo bien y una en la que se equivocó."
+        ],
+        "mobile": "Funciona completo en el celular, en la app o el sitio gratuito del asistente."
+      },
+      {
+        "key": "privacy",
+        "title": "Tu lista de «nunca pegar»",
+        "minutes": 15,
+        "goal": "Anotar, para tu propio trabajo, qué información nunca debe ir a una herramienta de IA.",
+        "practiceData": "Tipos de información que maneja una oficina (ejemplo): nombres y correos de clientes; números de factura y de cuenta; horarios del personal; precios de proveedores; contratos; planes internos.",
+        "steps": [
+          "Haz una lista de los tipos de información que manejas: nombres, datos de contacto, números de cuenta, datos de salud o de dinero, contratos, planes internos.",
+          "Marca cada uno: nunca pegar, solo en una herramienta aprobada, o se puede si es inventado.",
+          "Escribe cómo reemplazarías cada dato real por uno inventado (por ejemplo «Cliente A», «$1.000»).",
+          "Si tu lugar de trabajo tiene una política sobre herramientas de IA, anota dónde está. Si no lo sabes, eso se vuelve una pregunta para hacer."
+        ],
+        "prompt": "Trabajo como [mi puesto]. Ayúdame a listar los tipos de información que suele manejar alguien en este rol y cuáles suelen considerarse confidenciales. No me pidas ningún dato real.",
+        "workedExample": "Ejemplo (ejemplo de FUTURO): Nunca pegar — correos de clientes, números de cuenta, datos de empleados, contratos. Solo en herramienta aprobada — listas de precios de proveedores, planes internos. Se puede si es inventado — cualquiera de estos con nombres como «Cliente A» y números redondos. Regla de reemplazo: nombres → Cliente A/B, importes → números inventados redondos, fechas → solo el día de la semana.",
+        "checkCriteria": [
+          "Cada tipo de información que manejas está en una de las tres columnas.",
+          "Escribiste cómo reemplazar cada dato real por uno inventado.",
+          "Sabes dónde están las reglas de IA de tu trabajo, o que tienes que preguntar."
+        ],
+        "mobile": "Escribe la lista en la app de notas del celular."
+      },
+      {
+        "key": "verify",
+        "title": "Comprobar una respuesta contra una fuente",
+        "minutes": 20,
+        "goal": "Detectar afirmaciones sin respaldo en una respuesta de IA antes de que lleguen a alguien.",
+        "practiceData": "Una página pública en la que confíes, por ejemplo la ayuda de tu banco o una página oficial sobre un trámite que conoces. Tres preguntas cuyas respuestas estén en esa página.",
+        "steps": [
+          "Hazle al asistente de IA tres preguntas cuya respuesta está en el documento, sin darle el documento.",
+          "Compara cada respuesta con el documento, línea por línea.",
+          "Marca cada afirmación: respaldada, contradicha o ausente en el documento.",
+          "Vuelve a preguntar, esta vez pegando el documento y pidiéndole que cite la frase exacta en la que se basó."
+        ],
+        "prompt": "Responde usando SOLO el texto de abajo. Para cada afirmación, cita la frase que usaste. Si el texto no lo dice, escribe «no está en el texto».\n\n[pega un documento público]\n\nPregunta: [tu pregunta]",
+        "workedExample": "Ejemplo (ejemplo de FUTURO): pregunta «¿Cuántos días tengo para reclamar un cobro?» — respuesta de la IA sin la página: «90 días». La página dice 60. Veredicto: contradicha. Con la página pegada y «cita la frase», respondió 60 y la citó. Lección: pídele que cite, y después comprueba tú la cita.",
+        "checkCriteria": [
+          "Cada afirmación tiene veredicto: respaldada, contradicha o ausente en la fuente.",
+          "Encontraste tú la frase citada en la fuente.",
+          "Nada sin cita entró en tu respuesta final."
+        ],
+        "mobile": "Usa pantalla dividida o dos pestañas; una nota en papel para los veredictos también sirve."
+      },
+      {
+        "key": "brief",
+        "title": "Objetivo, contexto, formato: una instrucción clara",
+        "minutes": 15,
+        "goal": "Ver cuánto cambia el resultado con una instrucción clara.",
+        "practiceData": "Situación inventada: una entrega de sillas de oficina está atrasada 6 días; el cliente (un pequeño consultorio dental) las necesita para una inspección el lunes; puedes ofrecer sillas temporales gratis.",
+        "steps": [
+          "Pide algo en una línea vaga, por ejemplo «escribe un correo sobre la demora».",
+          "Vuelve a pedirlo con tres partes: el objetivo, el contexto (quién lo lee, qué sabe ya) y el formato (largo, tono, estructura).",
+          "Compara los dos resultados y anota qué acertó el segundo.",
+          "Guarda la instrucción de tres partes: es la primera entrada de tu biblioteca de plantillas."
+        ],
+        "prompt": "Objetivo: [lo que necesitas].\nContexto: [quién lo va a leer, qué sabe ya, qué pasó — solo datos inventados].\nFormato: [largo, tono, estructura].\nAntes de escribir, hazme hasta dos preguntas si falta algo importante.",
+        "workedExample": "Ejemplo (ejemplo de FUTURO): pedido vago «escribe un correo sobre la demora» → una disculpa genérica sin fecha. Pedido de tres partes (objetivo: conservar al cliente y resolver el lunes; contexto: consultorio, inspección, sillas temporales gratis; formato: 100 palabras, cálido, con próximo paso) → un correo usable que ofrece las sillas. Corrección necesaria: inventó una fecha de entrega — se reemplazó por «confirmamos antes del jueves».",
+        "checkCriteria": [
+          "Tu instrucción tiene objetivo, contexto y formato.",
+          "La segunda versión necesita claramente menos cambios.",
+          "Quitaste todo lo que inventó."
+        ],
+        "mobile": "Se puede hacer completo en el celular."
+      },
+      {
+        "key": "routine",
+        "title": "Convertir lo que funcionó en una rutina",
+        "minutes": 20,
+        "goal": "Guardar una instrucción y una lista de control que puedas reutilizar cada semana.",
+        "practiceData": "Tu mejor instrucción de los ejercicios anteriores, y dos casos inventados nuevos del mismo tipo.",
+        "steps": [
+          "Reescribe la instrucción con [corchetes] para las partes que cambian cada vez.",
+          "Escribe una lista de revisión de cinco líneas para el resultado: datos, cifras, nombres, tono, lo que nunca debe enviarse.",
+          "Prueba la plantilla dos veces con dos casos inventados distintos.",
+          "Anota cuánto tardó la tarea con y sin la plantilla."
+        ],
+        "prompt": "Esta es una instrucción que me funcionó: [pégala]. Conviértela en una plantilla reutilizable con [corchetes] para lo que cambia cada vez, y agrega una lista de 5 puntos para revisar el resultado antes de usarlo.",
+        "workedExample": "Ejemplo (ejemplo de FUTURO): plantilla «Datos (solo estos son ciertos): [datos]. Mensaje: [mensaje]. Responde en menos de 120 palabras, contesta en las dos primeras oraciones, nunca prometas [lista].» Lista de control: fechas, números, nombres, promesas, tono. Tiempos: 11 min a mano, 5 min con la plantilla incluida la revisión.",
+        "checkCriteria": [
+          "La plantilla tiene [corchetes] para todo lo que cambia.",
+          "Funcionó con dos casos inventados distintos.",
+          "Anotaste los dos tiempos."
+        ],
+        "mobile": "Guarda la plantilla en una nota del celular y cópiala en el asistente."
+      }
+    ],
+    "kits": [
+      {
+        "title": "Organizar y gestionar sistemas de archivo en papel o electrónicos: registrar información, actualizar la documentación y conservar documentos como registros de asistencia, correspondencia u otros materiales.",
+        "prompt": "Usamos esta estructura: [estructura] y esta regla de nombres: [regla]. Reglas de conservación: [reglas]. Escribe un control mensual de archivo de 20 minutos y un paso anual de conservación para [equipo]. Para cada paso: qué revisar, dónde, quién lo hace y quién aprueba. Nunca incluyas borrar o destruir algo sin una persona que lo apruebe con nombre. Marca todo lo que dependa de nuestras políticas.",
+        "from": "administrative-assistant:t6"
+      },
+      {
+        "title": "Crear y mantener bases de datos e ingresar información en ellas.",
+        "prompt": "En [aplicación de hojas de cálculo], mi tabla de contactos tiene las columnas [columnas]. Dame reglas de validación para que (1) los correos tengan «@», (2) [columna de fecha] acepte solo fechas válidas en [formato], (3) un correo repetido muestre un aviso. Explica cómo configurar cada regla, lista los datos malos que cada regla todavía dejaría pasar y no cambies mis datos.",
+        "from": "administrative-assistant:t4"
+      },
+      {
+        "title": "Usar computadoras para distintas aplicaciones, como la gestión de bases de datos o el procesamiento de textos.",
+        "prompt": "Uso [procesador de textos y versión] y [aplicación de hojas de cálculo]. Escribe una guía de una página de combinación de correspondencia para [público] que nunca hizo una. Incluye: pasos numerados con la ruta exacta de menús, una regla para campos vacíos (saludo sin tratamiento, dirección faltante), un paso de impresión de prueba con 3 cartas y una lista de problemas frecuentes para [problemas que viste]. Marca cualquier nombre de menú que no sepas si existe en mi versión.",
+        "from": "administrative-assistant:t3"
+      },
+      {
+        "title": "Operar sistemas de correo electrónico y coordinar el flujo de información, dentro de la organización o con otras organizaciones.",
+        "prompt": "Este es el registro actual del hilo [nombre del hilo]: [pega la tabla]. Mensajes nuevos: [pega mensajes inventados]. Actualiza solo las filas que cambian con estos mensajes. Para cada cambio, muestra valor anterior → valor nuevo y el número de mensaje. Marca como ABIERTO cualquier dinero o compromiso que no esté confirmado de forma explícita. No agregues datos que no estén en los mensajes.",
+        "from": "administrative-assistant:t7"
+      },
+      {
+        "title": "Objetivo, contexto, formato: una instrucción clara",
+        "prompt": "Objetivo: [lo que necesitas].\nContexto: [quién lo va a leer, qué sabe ya, qué pasó — solo datos inventados].\nFormato: [largo, tono, estructura].\nAntes de escribir, hazme hasta dos preguntas si falta algo importante.",
+        "from": "brief"
+      },
+      {
+        "title": "Comprobar una respuesta contra una fuente",
+        "prompt": "Responde usando SOLO el texto de abajo. Para cada afirmación, cita la frase que usaste. Si el texto no lo dice, escribe «no está en el texto».\n\n[pega un documento público]\n\nPregunta: [tu pregunta]",
+        "from": "verify"
+      },
+      {
+        "title": "Convertir lo que funcionó en una rutina",
+        "prompt": "Esta es una instrucción que me funcionó: [pégala]. Conviértela en una plantilla reutilizable con [corchetes] para lo que cambia cada vez, y agrega una lista de 5 puntos para revisar el resultado antes de usarlo.",
+        "from": "routine"
+      }
+    ],
+    "exposure": {
+      "isco08": "4120",
+      "gradient": "Exposed: Gradient 3",
+      "mean": 0.58,
+      "highest": [
+        {
+          "task": "Screening requests for meetings or appointments and helping to organize meetings",
+          "score": 0.76
+        },
+        {
+          "task": "Dealing with routine correspondence on their own initiative",
+          "score": 0.64
+        },
+        {
+          "task": "Checking, formatting and transcribing correspondence, minutes and reports from dictation, electronic documents or written drafts to conform to office standards, using typewriter, personal computer or other word processing equipment",
+          "score": 0.64
+        }
+      ],
+      "lowest": [
+        {
+          "task": "Dealing with incoming or outgoing mail",
+          "score": 0.41
+        },
+        {
+          "task": "Scanning, recording and distributing mail, correspondence and documents",
+          "score": 0.52
+        },
+        {
+          "task": "Organizing and supervising filing systems",
+          "score": 0.55
+        }
+      ]
+    },
+    "plan": {
+      "settings": {
+        "minutes": 120,
+        "device": "both",
+        "style": "reading",
+        "focus": "t1"
+      },
+      "steps": [
+        {
+          "kind": "foundation",
+          "title": "Tu lista de «nunca pegar»",
+          "minutes": 15,
+          "deliverable": "Una lista de una página que tienes a mano mientras practicas.",
+          "reason": "Tu primer paso es tu lista de «nunca pegar».",
+          "ref": "privacy",
+          "id": "w1-a",
+          "week": 1
+        },
+        {
+          "kind": "exercise",
+          "title": "Crear y mantener bases de datos e ingresar información en ellas.",
+          "minutes": 25,
+          "deliverable": "La respuesta de la IA, comprobada por ti línea por línea contra el material de práctica, con una nota de lo que hizo mal o de lo que no estaba segura.",
+          "reason": "Dijiste que esto es parte de tu trabajo todas las semanas. Versión inicial: incluye un ejemplo resuelto y una instrucción lista.",
+          "ref": "administrative-assistant:t4:starter",
+          "id": "w1-b",
+          "week": 1
+        },
+        {
+          "kind": "foundation",
+          "title": "Comprobar una respuesta contra una fuente",
+          "minutes": 20,
+          "deliverable": "Una tabla de tres columnas: afirmación, qué dice la fuente, veredicto.",
+          "reason": "Comprobar va antes de cualquier práctica con tareas.",
+          "ref": "verify",
+          "id": "w1-c",
+          "week": 1
+        },
+        {
+          "kind": "explore",
+          "title": "Explora: Asistentes de chat",
+          "minutes": 15,
+          "deliverable": "Abre un asistente gratuito en tu teléfono. Escribe: \"Redacta un mensaje de 4 frases que avise a un equipo inventado que la reunión del viernes pasa al lunes a las 10.\" Léelo. Luego responde: \"Hazlo más cercano y más corto.\" Compara las dos versiones y anota una cosa que aún cambiarías tú.",
+          "reason": "Elegida para el Perfil Explorador. Encaja con quienes escriben mucho a otras personas, prueban ideas rápido o quieren resolver mensajes de rutina en menos tiempo.",
+          "ref": "explore:conversation",
+          "id": "w1-d",
+          "week": 1
+        },
+        {
+          "kind": "advanced",
+          "title": "Avanzado: Organizar y gestionar sistemas de archivo en papel o electrónicos: registrar información, actualizar la documentación y conservar documentos como registros de asistencia, correspondencia u otros materiales.",
+          "minutes": 30,
+          "deliverable": "Escribir la rutina continua que mantiene el archivo en orden después de la revisión, para que la limpieza nunca vuelva a hacerse desde cero.",
+          "reason": "Ya hiciste la versión inicial: ahora la más exigente, con un caso que armas tú.",
+          "ref": "administrative-assistant:t6:advanced",
+          "id": "w1-e",
+          "week": 1
+        },
+        {
+          "kind": "exercise",
+          "title": "Usar computadoras para distintas aplicaciones, como la gestión de bases de datos o el procesamiento de textos.",
+          "minutes": 20,
+          "deliverable": "La respuesta de la IA, comprobada por ti línea por línea contra el material de práctica, con una nota de lo que hizo mal o de lo que no estaba segura.",
+          "reason": "Dijiste que esto es parte de tu trabajo de vez en cuando. Versión inicial: incluye un ejemplo resuelto y una instrucción lista.",
+          "ref": "administrative-assistant:t3:starter",
+          "id": "w2-a",
+          "week": 2
+        },
+        {
+          "kind": "foundation",
+          "title": "Objetivo, contexto, formato: una instrucción clara",
+          "minutes": 15,
+          "deliverable": "Dos versiones lado a lado y una instrucción guardada.",
+          "reason": "Cada ejercicio te da una instrucción lista y muestra para qué sirve cada parte.",
+          "ref": "brief",
+          "id": "w2-b",
+          "week": 2
+        },
+        {
+          "kind": "explore",
+          "title": "Explora: Aprender con un tutor de IA",
+          "minutes": 15,
+          "deliverable": "Elige una palabra del trabajo que nunca entendiste del todo (por ejemplo, \"flujo de caja\"). En tu teléfono, pide a un asistente gratuito: \"Explica el flujo de caja con una tienda de barrio inventada, en cinco frases. Luego hazme tres preguntas, una a la vez, y espera mis respuestas.\" Respóndelas y después explica la idea en voz alta con tus palabras.",
+          "reason": "Elegida para el Perfil Constructor. Encaja con quienes disfrutan aprender temas nuevos, quieren profundizar en un área o aprenden practicando paso a paso.",
+          "ref": "explore:learning",
+          "id": "w2-c",
+          "week": 2
+        },
+        {
+          "kind": "advanced",
+          "title": "Avanzado: Crear y mantener bases de datos e ingresar información en ellas.",
+          "minutes": 35,
+          "deliverable": "Frenar el desorden desde el origen: diseñar reglas de carga para la tabla de modo que las filas nuevas no repitan los mismos errores.",
+          "reason": "Ya hiciste la versión inicial: ahora la más exigente, con un caso que armas tú.",
+          "ref": "administrative-assistant:t4:advanced",
+          "id": "w2-d",
+          "week": 2
+        },
+        {
+          "kind": "exercise",
+          "title": "Operar sistemas de correo electrónico y coordinar el flujo de información, dentro de la organización o con otras organizaciones.",
+          "minutes": 20,
+          "deliverable": "La respuesta de la IA, comprobada por ti línea por línea contra el material de práctica, con una nota de lo que hizo mal o de lo que no estaba segura.",
+          "reason": "Dijiste que esto es parte de tu trabajo de vez en cuando. Versión inicial: incluye un ejemplo resuelto y una instrucción lista.",
+          "ref": "administrative-assistant:t7:starter",
+          "id": "w2-e",
+          "week": 2
+        },
+        {
+          "kind": "routine",
+          "title": "Convertir lo que funcionó en una rutina",
+          "minutes": 20,
+          "deliverable": "Una plantilla guardada, una lista de control y dos notas de tiempo.",
+          "reason": "En la semana 4 guardas como plantilla una cosa que funcionó.",
+          "ref": "routine",
+          "id": "w3-a",
+          "week": 3
+        },
+        {
+          "kind": "advanced",
+          "title": "Avanzado: Usar computadoras para distintas aplicaciones, como la gestión de bases de datos o el procesamiento de textos.",
+          "minutes": 30,
+          "deliverable": "Armar una guía de combinación de correspondencia de una página que toda la oficina pueda reutilizar, incluido qué hacer cuando los datos están desordenados.",
+          "reason": "Ya hiciste la versión inicial: ahora la más exigente, con un caso que armas tú.",
+          "ref": "administrative-assistant:t3:advanced",
+          "id": "w3-b",
+          "week": 3
+        },
+        {
+          "kind": "advanced",
+          "title": "Avanzado: Operar sistemas de correo electrónico y coordinar el flujo de información, dentro de la organización o con otras organizaciones.",
+          "minutes": 30,
+          "deliverable": "Armar un registro del hilo que puedas volver a usar cada vez que llega un mensaje nuevo, para que el resumen siga al día sin releer todo.",
+          "reason": "Ya hiciste la versión inicial: ahora la más exigente, con un caso que armas tú.",
+          "ref": "administrative-assistant:t7:advanced",
+          "id": "w3-c",
+          "week": 3
+        },
+        {
+          "kind": "transfer",
+          "title": "Caso inventado nuevo: Organizar y gestionar sistemas de archivo en papel o electrónicos: registrar información, actualizar la documentación y conservar documentos como registros de asistencia, correspondencia u otros materiales.",
+          "minutes": 20,
+          "deliverable": "Inventa una segunda oficina con otro plazo y dos personas con menos tiempo, y vuelve a planificar.",
+          "reason": "Sin un permiso claro para usar IA en el trabajo, la práctica sigue con casos inventados.",
+          "ref": "administrative-assistant:t6:transfer",
+          "id": "w3-d",
+          "week": 3
+        },
+        {
+          "kind": "transfer",
+          "title": "Caso inventado nuevo: Crear y mantener bases de datos e ingresar información en ellas.",
+          "minutes": 20,
+          "deliverable": "Inventa una tabla de 15 filas con los errores que más ves (espacios, correos en mayúscula, teléfonos viejos) y haz el control completo.",
+          "reason": "Sin un permiso claro para usar IA en el trabajo, la práctica sigue con casos inventados.",
+          "ref": "administrative-assistant:t4:transfer",
+          "id": "w4-a",
+          "week": 4
+        },
+        {
+          "kind": "transfer",
+          "title": "Caso inventado nuevo: Usar computadoras para distintas aplicaciones, como la gestión de bases de datos o el procesamiento de textos.",
+          "minutes": 20,
+          "deliverable": "Inventa una lista de 10 filas con tres filas rotas y una carta breve, y haz la combinación completa con ellas.",
+          "reason": "Sin un permiso claro para usar IA en el trabajo, la práctica sigue con casos inventados.",
+          "ref": "administrative-assistant:t3:transfer",
+          "id": "w4-b",
+          "week": 4
+        },
+        {
+          "kind": "transfer",
+          "title": "Caso inventado nuevo: Operar sistemas de correo electrónico y coordinar el flujo de información, dentro de la organización o con otras organizaciones.",
+          "minutes": 20,
+          "deliverable": "Escribe un hilo inventado de 10 mensajes en el que el precio cambie dos veces y una tarea nunca se asigne, y resúmelo.",
+          "reason": "Sin un permiso claro para usar IA en el trabajo, la práctica sigue con casos inventados.",
+          "ref": "administrative-assistant:t7:transfer",
+          "id": "w4-c",
+          "week": 4
+        },
+        {
+          "kind": "review",
+          "title": "Repaso de la semana 4: conservar, cambiar o dejar",
+          "minutes": 10,
+          "deliverable": "Una nota breve: qué practicaste, tiempos antes y después, qué controles detectaron problemas y la rutina que conservas.",
+          "reason": "Dijiste que un mes que valga la pena es: una visión más clara de mis opciones. Aquí lo compruebas.",
+          "ref": "review",
+          "id": "w4-d",
+          "week": 4
+        }
+      ]
+    },
+    "route": [
+      {
+        "days": "1-30",
+        "title": "Practicar lo que ya haces",
+        "actions": [
+          "Completa tu plan de 4 semanas: las habilidades se trasladan a cualquier rol.",
+          "Anota qué tareas disfrutas más practicar."
+        ],
+        "ifWorks": "Esas tareas son una pista de qué roles mirar.",
+        "ifNot": "Si ninguna te convenció, eso también es información para el próximo paso."
+      },
+      {
+        "days": "31-60",
+        "title": "Comparar dos roles",
+        "actions": [
+          "Practica con IA solo con casos inventados hasta conocer las reglas de tu próximo trabajo.",
+          "Lee las listas oficiales de tareas de dos roles que te den curiosidad (O*NET OnLine).",
+          "Marca qué tareas de esos roles ya haces y cuáles son nuevas.",
+          "Practica una tarea nueva con datos inventados."
+        ],
+        "ifWorks": "Si muchas tareas coinciden, el cambio puede ser más corto de lo que parece.",
+        "ifNot": "Si coinciden pocas, lista qué tendrías que aprender antes de decidir."
+      },
+      {
+        "days": "61-90",
+        "title": "Hablar con alguien del rol",
+        "actions": [
+          "Pregúntale a una persona que hace ese trabajo cómo es una semana normal.",
+          "Compara su respuesta con lo que practicaste."
+        ],
+        "ifWorks": "Decide un próximo paso concreto (un curso, un proyecto, una postulación).",
+        "ifNot": "Quedarte también es un resultado válido: sales con más habilidades de todos modos."
+      }
+    ],
+    "explore": {
+      "suggested": true,
+      "text": "Elegiste explorar otros roles. Empieza por las listas oficiales de tareas de dos roles que te den curiosidad (O*NET OnLine) y compáralas con las tareas que marcaste aquí. El explorador de intereses de FUTURO también está disponible si quieres una mirada más amplia."
+    },
+    "safety": [
+      "Estás entre trabajos, así que practica solo con datos inventados. Cuando empieces un trabajo nuevo, pregunta qué herramientas de IA y qué datos permite antes de usar cualquier herramienta con su información.",
+      "Las descripciones de tareas vienen de datos de EE. UU. (O*NET). Donde trabajas, la misma ocupación puede tener otras tareas o reglas.",
+      "Esta ficha de ocupación es un borrador: una persona todavía no revisó sus modos de tarea ni sus ejercicios."
+    ],
+    "sources": [
+      {
+        "id": "onet-31-tasks",
+        "title": "O*NET 31.0 Database — Task Statements",
+        "publisher": "U.S. Department of Labor, Employment and Training Administration (USDOL/ETA)",
+        "url": "https://www.onetcenter.org/database.html",
+        "version": "31.0 (August 2026)",
+        "license": "CC BY 4.0 — https://www.onetcenter.org/license_db.html",
+        "checked_at": "2026-11-27",
+        "attribution": "This page includes information from the O*NET 31.0 Database by the U.S. Department of Labor, Employment and Training Administration (USDOL/ETA). Used under the CC BY 4.0 license. O*NET® is a trademark of USDOL/ETA. FUTURO has modified all or some of this information (selection, translation). USDOL/ETA has not approved, endorsed, or tested these modifications.",
+        "coverage": "U.S. occupations (O*NET-SOC 2019). Outside the U.S. tasks are an approximation and the report says so."
+      },
+      {
+        "id": "onet-31-ratings",
+        "title": "O*NET 31.0 Database — Task Ratings (Importance)",
+        "publisher": "U.S. Department of Labor, Employment and Training Administration (USDOL/ETA)",
+        "url": "https://www.onetcenter.org/database.html",
+        "version": "31.0 (August 2026)",
+        "license": "CC BY 4.0 — https://www.onetcenter.org/license_db.html",
+        "checked_at": "2026-11-30",
+        "attribution": "This page includes information from the O*NET 31.0 Database by the U.S. Department of Labor, Employment and Training Administration (USDOL/ETA). Used under the CC BY 4.0 license. O*NET® is a trademark of USDOL/ETA. FUTURO has modified all or some of this information. USDOL/ETA has not approved, endorsed, or tested these modifications.",
+        "coverage": "Ratings from U.S. job incumbents and occupational experts."
+      },
+      {
+        "id": "onet-31-titles",
+        "title": "O*NET 31.0 Database — Alternate Titles",
+        "publisher": "U.S. Department of Labor, Employment and Training Administration (USDOL/ETA)",
+        "url": "https://www.onetcenter.org/database.html",
+        "version": "31.0 (August 2026)",
+        "license": "CC BY 4.0 — https://www.onetcenter.org/license_db.html",
+        "checked_at": "2026-11-30",
+        "attribution": "This page includes information from the O*NET 31.0 Database by the U.S. Department of Labor, Employment and Training Administration (USDOL/ETA). Used under the CC BY 4.0 license. O*NET® is a trademark of USDOL/ETA.",
+        "coverage": "U.S. job titles."
+      },
+      {
+        "id": "ilo-2025-genai-index",
+        "title": "Generative AI and Jobs: A Refined Global Index of Occupational Exposure (ILO Working Paper 140)",
+        "publisher": "International Labour Organization — Gmyrek, Berg, Kamiński, Konopczyński, Ładna, Nafradi, Rosłaniec, Troszyński (2025)",
+        "url": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure",
+        "version": "2025 scores (Final_Scores_ISCO08_Gmyrek_et_al_2025.xlsx, SHA-256 c1940b87…)",
+        "license": "CC BY 4.0 — data at https://github.com/pgmyrek/2025_GenAI_scores_ISCO08",
+        "checked_at": "2026-11-27",
+        "attribution": "Source: ILO, Gmyrek et al. (2025), © ILO, CC BY 4.0. Summary and translation by FUTURO; the ILO is not responsible for them.",
+        "coverage": "Exposure of tasks to generative AI at the occupation level worldwide. It is not a forecast of job losses and does not describe any individual person."
+      },
+      {
+        "id": "futuro-editorial",
+        "title": "FUTURO editorial proposal (task mode, archetype, exercises, scenarios)",
+        "publisher": "FUTURO",
+        "url": "https://futuro.asistente-demo.workers.dev/en/methodology",
+        "version": "air-editorial-1",
+        "license": "© FUTURO",
+        "checked_at": "2026-11-30",
+        "attribution": "FUTURO editorial content.",
+        "coverage": "Practice exercises with invented data. Not professional advice."
+      }
+    ],
+    "methodNote": "Cómo se armó: tus respuestas (autoinforme) + tareas de O*NET 31.0 + el índice de exposición a IA generativa de la OIT 2025 + ejercicios editoriales de FUTURO. Las respuestas «No sé» quedan fuera, nunca cuentan como cero. No hay puntaje global ni probabilidad de perder el empleo.",
+    "inputs": {
+      "occupation": "administrative-assistant",
+      "ws_problem": "builder",
+      "ws_afternoon": "explorer",
+      "ws_explain": null,
+      "ws_tool": "explorer",
+      "ws_enjoy": "explorer",
+      "ws_team": "builder",
+      "ws_setback": "builder",
+      "ws_add": null,
+      "situation": "between",
+      "work_country": "latam",
+      "dg_docs": "2",
+      "dg_sheets": "1",
+      "dg_check": "2",
+      "dg_learn": "2",
+      "ai_use": "tried",
+      "ai_brief": "1",
+      "ai_verify": "1",
+      "ai_privacy": null,
+      "ai_routine": "0",
+      "st_context": "2",
+      "st_people": "3",
+      "st_quality": "2",
+      "st_process": "2",
+      "st_practical": "2",
+      "minutes": "m120",
+      "device": "both",
+      "style": "reading",
+      "budget": "free",
+      "goal": "change",
+      "win": "options",
+      "t:administrative-assistant:t1": "2",
+      "t:administrative-assistant:t2": "3",
+      "t:administrative-assistant:t3": "1",
+      "t:administrative-assistant:t4": "2",
+      "t:administrative-assistant:t5": null,
+      "t:administrative-assistant:t6": "2",
+      "t:administrative-assistant:t7": "1",
+      "t:administrative-assistant:t8": "0",
+      "focus": "t1"
+    }
+  }
+}

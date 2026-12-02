@@ -1,0 +1,1781 @@
+{
+  "id": "graphic-designer",
+  "status": "draft",
+  "family": "tech",
+  "onet_soc": "27-1024.00",
+  "isco08": "2166",
+  "title": {
+    "en": "Graphic designer",
+    "es": "Diseñador/a gráfico/a"
+  },
+  "synonyms": {
+    "en": [
+      "Visual Designer",
+      "Layout Designer",
+      "Junior Graphic Designer",
+      "Print Designer",
+      "Digital Designer",
+      "Graphic Designers",
+      "Artist",
+      "Brand Designer",
+      "Designer",
+      "Graphic Artist",
+      "Graphic Design Coordinator",
+      "Graphic Designer",
+      "Online Producer",
+      "Production Artist",
+      "Publications Designer",
+      "Technical Illustrator",
+      "Ad Designer",
+      "Ad Layout Worker",
+      "Apparel Graphic Designer",
+      "Catalogue Illustrator",
+      "Commercial Artist",
+      "Concept Artist",
+      "Creative Designer",
+      "Design Consultant",
+      "Digital Artist",
+      "Forms Designer",
+      "Graphic Art Designer",
+      "Graphics Coordinator",
+      "Graphics Specialist",
+      "Interface Designer"
+    ],
+    "es": [
+      "diseñador gráfico",
+      "diseñadora gráfica",
+      "diseñador",
+      "diseñadora",
+      "diseñador visual",
+      "diseñadora visual",
+      "diseñador de comunicación visual",
+      "diseñadora de comunicación visual",
+      "maquetador",
+      "maquetadora",
+      "diagramador",
+      "diagramadora",
+      "diseñador digital",
+      "diseñadora digital",
+      "creativo gráfico"
+    ]
+  },
+  "summary": {
+    "en": "Turns a client's message into images and layouts: logos, menus, catalogs, web pages and print files.",
+    "es": "Convierte el mensaje de un cliente en imágenes y maquetas: logotipos, menús, catálogos, páginas web y archivos para imprenta."
+  },
+  "tasks": [
+    {
+      "id": "graphic-designer:t1",
+      "statement": {
+        "en": "Key information into computer equipment to create layouts for client or supervisor.",
+        "es": "Ingresar información en la computadora para crear maquetas para el cliente o el supervisor."
+      },
+      "onet_task_id": "307",
+      "onet_importance": 4.7,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "data",
+      "mode_note": {
+        "en": "AI can help clean and check the content before it goes into the layout. You confirm every price and detail against what the client approved.",
+        "es": "La IA puede ayudar a limpiar y revisar el contenido antes de que entre en la maqueta. Tú confirmas cada precio y cada dato contra lo que aprobó el cliente."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Use AI to organize or check records faster, while you verify every number.",
+          "es": "Usar IA para ordenar o revisar registros más rápido, mientras tú verificas cada cifra."
+        },
+        "minutes": 25,
+        "input": {
+          "en": "An invented menu spreadsheet for the fictional Corner Table Café, with columns item, description, price and allergens, that feeds a one-page menu layout: two prices use a comma and the rest a dot, one description is far longer than the 25 words the layout fits, and one item appears twice.",
+          "es": "Una hoja de cálculo inventada con el menú del café ficticio Corner Table, con columnas plato, descripción, precio y alérgenos, que alimenta una maqueta de menú de una página: dos precios usan coma y el resto punto, una descripción es mucho más larga que las 25 palabras que entran en la maqueta y un plato aparece dos veces."
+        },
+        "steps": [
+          {
+            "en": "Build the small invented table: An invented menu spreadsheet for the fictional Corner Table Café, with columns item, description, price and allergens, that feeds a one-page menu layout: two prices use a comma and the rest a dot, one description is far longer than the 25 words the layout fits, and one item appears twice.",
+            "es": "Arma la tabla pequeña inventada: Una hoja de cálculo inventada con el menú del café ficticio Corner Table, con columnas plato, descripción, precio y alérgenos, que alimenta una maqueta de menú de una página: dos precios usan coma y el resto punto, una descripción es mucho más larga que las 25 palabras que entran en la maqueta y un plato aparece dos veces."
+          },
+          {
+            "en": "Ask the assistant to do the calculation or check the task needs, showing its working line by line.",
+            "es": "Pídele al asistente que haga el cálculo o el control que necesita la tarea, mostrando el cálculo línea por línea."
+          },
+          {
+            "en": "Redo at least three key figures yourself and mark every figure where the AI was wrong.",
+            "es": "Rehaz tú al menos tres cifras clave y marca cada cifra en la que la IA se equivocó."
+          },
+          {
+            "en": "Ask which rows it was least sure about, and what could go wrong with this method (empty cells, duplicates, different formats).",
+            "es": "Pregúntale de qué filas estaba menos seguro y qué podría salir mal con este método (celdas vacías, duplicados, formatos distintos)."
+          }
+        ],
+        "output": {
+          "en": "The result with the figures you rechecked by hand and a note of what the AI got wrong.",
+          "es": "El resultado con las cifras que comprobaste a mano y una nota de lo que la IA hizo mal."
+        },
+        "review": {
+          "en": "Recalculate at least three results yourself. If one doesn't match, the method isn't ready.",
+          "es": "Recalcula tú al menos tres resultados. Si uno no coincide, el método no está listo."
+        },
+        "success": {
+          "en": "Your hand checks match and you can explain to a colleague how you checked the AI’s figures.",
+          "es": "Tus controles a mano coinciden y puedes explicarle a un/a colega cómo comprobaste las cifras de la IA."
+        },
+        "mobile": {
+          "en": "On a phone, paste the table straight into the chat: you don’t need a spreadsheet app. Check the figures with the phone’s calculator.",
+          "es": "En el celular, pega la tabla directamente en el chat: no necesitas una app de hojas de cálculo. Comprueba las cifras con la calculadora del teléfono."
+        },
+        "prompt": {
+          "en": "My role: graphic designer. Using only this invented table:\n[paste the practice material]\nI need to [what the task asks: for example a total by month / find the differences / flag values over X].\nDo it and show your working line by line so I can check each figure. Then tell me which rows you were least sure about, and why.",
+          "es": "Trabajo como diseñador/a gráfico/a. Usando solo esta tabla inventada:\n[pega el material de práctica]\nNecesito [lo que pide la tarea: por ejemplo un total por mes / encontrar las diferencias / marcar valores mayores a X].\nHazlo y muestra tu cálculo línea por línea para que pueda comprobar cada cifra. Después dime de qué filas estabas menos seguro y por qué."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Clean the content that feeds a layout with AI help, and check every price, allergen and line against what the client approved.",
+          "es": "Ordenar con ayuda de IA el contenido que alimenta una maqueta, y comprobar cada precio, alérgeno y línea contra lo que aprobó el cliente."
+        },
+        "skills": [
+          "digital",
+          "verify"
+        ],
+        "prerequisites": [
+          "verify"
+        ],
+        "assist": {
+          "en": "An AI assistant can standardize number formats, spot duplicate rows and shorten long descriptions to fit the space.",
+          "es": "Un asistente de IA puede unificar el formato de los números, detectar filas duplicadas y acortar descripciones largas para que entren en el espacio."
+        },
+        "human_responsibility": {
+          "en": "You confirm every price and allergen against the client’s approved list, send any rewritten text back for the client’s approval, and keep the original sheet untouched.",
+          "es": "Tú confirmas cada precio y cada alérgeno contra la lista aprobada por el cliente, le devuelves para aprobar cualquier texto reescrito y dejas intacta la hoja original."
+        },
+        "practice_data": {
+          "en": "Corner Table Café menu sheet (invented): Item | Description | Price | Allergens\n1. Oat flat white | Double espresso with steamed oat milk | 4.20 | none\n2. Butter croissant | Baked every morning | 3,10 | gluten, milk, egg\n3. Lemon loaf | Slice of lemon loaf with poppy seeds | 3.80 | gluten, egg\n4. Garden sandwich | Our garden sandwich starts at a small family farm two hours north of town, where the tomatoes, cucumbers and lettuce are picked the morning before they reach us. We layer them on sourdough baked overnight in our own oven, add a thin spread of house mustard, a little sea salt and fresh herbs from the window boxes, and finish it with olive oil. The recipe comes from the owner’s grandmother, who made it every summer for the whole street, and we still make each one by hand, to order, every single day. | 7.50 | gluten, mustard\n5. Tomato soup | Slow-cooked, served with sourdough | 6,00 | gluten, celery\n6. Butter croissant | Baked every morning | 3.10 | gluten, milk, egg\n7. Iced tea | House blend, lightly sweetened | 3.40 | none\nClient-approved price list (email): flat white 4.20 · croissant 3.10 · lemon loaf 3.80 · sandwich 7.50 · soup 6.50 · iced tea 3.40. Layout limit: 25 words per description.",
+          "es": "Hoja del menú de Corner Table Café (inventada): Plato | Descripción | Precio | Alérgenos\n1. Flat white de avena | Doble espresso con leche de avena vaporizada | 4.20 | ninguno\n2. Croissant de mantequilla | Horneado cada mañana | 3,10 | gluten, leche, huevo\n3. Bizcocho de limón | Porción de bizcocho de limón con semillas de amapola | 3.80 | gluten, huevo\n4. Sándwich de la huerta | Nuestro sándwich de la huerta empieza en una pequeña granja familiar a dos horas al norte de la ciudad, donde los tomates, los pepinos y la lechuga se cosechan la mañana anterior a llegar aquí. Los ponemos en pan de masa madre horneado durante la noche en nuestro propio horno, agregamos una capa fina de mostaza de la casa, un poco de sal marina y hierbas frescas de las macetas de la ventana, y terminamos con aceite de oliva. La receta es de la abuela de la dueña, que lo preparaba cada verano para todo el barrio, y todavía hacemos cada uno a mano, a pedido, todos los días. | 7.50 | gluten, mostaza\n5. Sopa de tomate | Cocida a fuego lento, con pan de masa madre | 6,00 | gluten, apio\n6. Croissant de mantequilla | Horneado cada mañana | 3.10 | gluten, leche, huevo\n7. Té helado | Mezcla de la casa, apenas endulzado | 3.40 | ninguno\nLista de precios aprobada por el cliente (correo): flat white 4.20 · croissant 3.10 · bizcocho 3.80 · sándwich 7.50 · sopa 6.50 · té helado 3.40. Límite de la maqueta: 25 palabras por descripción."
+        },
+        "worked_example": {
+          "en": "Example cleaned table (FUTURO example): all prices with a dot; row 6 removed as a duplicate of row 2, after checking it wasn’t a second size; soup corrected to 6.50 per the approved list; row 4 shortened to “Farm tomatoes, cucumber and lettuce on house sourdough with mustard, sea salt, herbs and olive oil. Made to order.” (19 words) and marked for the client’s approval.\nWhat checking caught: the AI turned “6,00” into 6.00 and kept it, and its version of row 4 dropped “mustard” from the allergens column; comparing with the approved list and the original sheet caught both.",
+          "es": "Ejemplo de tabla ordenada (ejemplo de FUTURO): todos los precios con punto; la fila 6 se quita por duplicar la 2, después de comprobar que no era otro tamaño; la sopa pasa a 6.50 según la lista aprobada; la fila 4 queda en «Tomate, pepino y lechuga de granja en pan de masa madre de la casa, con mostaza, sal marina, hierbas y aceite de oliva. A pedido.» (25 palabras), marcada para que la apruebe el cliente.\nQué detectó la revisión: la IA convirtió «6,00» en 6.00 y lo dejó, y en su versión de la fila 4 quitó «mostaza» de la columna de alérgenos; comparar con la lista aprobada y la hoja original detectó las dos cosas."
+        },
+        "common_mistakes": [
+          {
+            "en": "Fixing the format of a price without checking the value itself.",
+            "es": "Corregir el formato de un precio sin comprobar el valor."
+          },
+          {
+            "en": "Accepting a shortened description that drops an allergen or a key fact.",
+            "es": "Aceptar una descripción acortada que perdió un alérgeno o un dato clave."
+          },
+          {
+            "en": "Deleting a “duplicate” that was actually a different size or variant.",
+            "es": "Borrar un «duplicado» que en realidad era otro tamaño u otra variante."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Every price matches the client-approved list.",
+            "es": "Cada precio coincide con la lista aprobada por el cliente."
+          },
+          {
+            "en": "Allergens are identical to the original sheet for every item.",
+            "es": "Los alérgenos de cada plato son idénticos a los de la hoja original."
+          },
+          {
+            "en": "Each description fits 25 words, and rewritten ones are marked for client approval.",
+            "es": "Cada descripción entra en 25 palabras, y las reescritas están marcadas para que las apruebe el cliente."
+          },
+          {
+            "en": "The original sheet is still intact.",
+            "es": "La hoja original sigue intacta."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Build a pre-layout check that catches price, allergen and length problems every time the client sends a new menu.",
+            "es": "Armar un control previo a la maqueta que detecte problemas de precio, alérgenos y extensión cada vez que el cliente manda un menú nuevo."
+          },
+          "steps": [
+            {
+              "en": "Ask for formulas that flag prices that differ from the approved list, decimal commas and descriptions over 25 words.",
+              "es": "Pide fórmulas que marquen precios distintos de la lista aprobada, comas decimales y descripciones de más de 25 palabras."
+            },
+            {
+              "en": "Ask the AI to compare the allergen columns of the old and new sheet and list every difference.",
+              "es": "Pide a la IA que compare las columnas de alérgenos de la hoja vieja y la nueva y liste cada diferencia."
+            },
+            {
+              "en": "Test it on a new invented sheet where you plant three errors.",
+              "es": "Pruébalo con una hoja nueva inventada en la que pongas tres errores a propósito."
+            }
+          ],
+          "prompt": {
+            "en": "Menu sheet: [paste invented sheet]. Approved price list: [list]. Layout limit: [n] words per description. Give me formulas in [spreadsheet app] that flag (1) prices that differ from the approved list, (2) decimal commas, (3) descriptions over the limit. Then list every allergen difference between [old sheet] and [new sheet]. Don’t rewrite or delete anything.",
+            "es": "Hoja del menú: [pega una hoja inventada]. Lista de precios aprobada: [lista]. Límite de la maqueta: [n] palabras por descripción. Dame fórmulas en [aplicación de hojas de cálculo] que marquen (1) precios distintos de la lista aprobada, (2) comas decimales, (3) descripciones que superan el límite. Después lista cada diferencia de alérgenos entre [hoja vieja] y [hoja nueva]. No reescribas ni borres nada."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Run your check on the next client content sheet before it goes into a layout, in your studio’s approved tool, and get the client’s approval for any changed text or price.",
+            "es": "Usa tu control con la próxima hoja de contenido de un cliente antes de que entre en la maqueta, en la herramienta aprobada de tu estudio, y consigue la aprobación del cliente para cualquier texto o precio cambiado."
+          },
+          "simulated": {
+            "en": "Invent a 12-item price list for another fictional client (for example, a bakery) with three planted errors, and run the check on it.",
+            "es": "Inventa una lista de 12 productos para otro cliente ficticio (por ejemplo, una panadería) con tres errores puestos a propósito, y usa el control con ella."
+          }
+        },
+        "privacy": {
+          "en": "Client price lists and unreleased menus can be confidential: practice with invented content, and use only approved tools for client files.",
+          "es": "Las listas de precios y los menús que todavía no salieron pueden ser confidenciales: practica con contenido inventado y usa solo herramientas aprobadas para los archivos de clientes."
+        },
+        "starter_prompt": {
+          "en": "I work as a graphic designer and I'm practising with an invented café menu sheet that will feed a layout. Clean the table below so it is ready to place.\nUse one price format throughout, check every price against the client-approved list in the material, and flag any repeated row before removing it.\nShorten any description over the 25-word limit, keeping every ingredient linked to an allergen; give the new word count and mark it for client approval.\nList each change you made with its row number. End by telling me what you are least sure about.\n\n{material}",
+          "es": "Trabajo como diseñador/a gráfico/a y estoy practicando con una hoja de menú inventada de un café, que va a alimentar una maqueta. Limpia la tabla de abajo para que quede lista para diagramar.\nUsa un solo formato de precio en toda la tabla, controla cada precio contra la lista aprobada por el cliente que está en el material y avisa de cualquier fila repetida antes de quitarla.\nAcorta toda descripción que supere el límite de 25 palabras, conservando cada ingrediente ligado a un alérgeno; da el nuevo número de palabras y márcala para aprobación del cliente.\nLista cada cambio que hiciste con su número de fila. Al final, dime de qué estás menos seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "contradiction",
+          "ai_answer": {
+            "en": "Cleaned menu sheet:\n1. Oat flat white | Double espresso with steamed oat milk | 4.20 | none\n2. Butter croissant | Baked every morning | 3.10 | gluten, milk, egg\n3. Lemon loaf | Slice of lemon loaf with poppy seeds | 3.80 | gluten, egg\n4. Garden sandwich | Farm tomatoes, cucumber and lettuce on house sourdough with mustard, sea salt, herbs and olive oil. Made to order. | 7.50 | gluten, mustard\n5. Tomato soup | Slow-cooked, served with sourdough | 6.00 | gluten, celery\n7. Iced tea | House blend, lightly sweetened | 3.40 | none\nChanges: row 2 price 3,10 → 3.10; row 5 price 6,00 → 6.00; row 4 shortened to 19 words, for client approval; row 6 removed, identical to row 2 in name, description, price and allergens.\nPrices checked against the approved list: all match.\nLeast sure: whether row 6 could be a second size; nothing in the sheet says so.",
+            "es": "Hoja de menú limpia:\n1. Flat white de avena | Doble espresso con leche de avena vaporizada | 4.20 | ninguno\n2. Croissant de mantequilla | Horneado cada mañana | 3.10 | gluten, leche, huevo\n3. Bizcocho de limón | Porción de bizcocho de limón con semillas de amapola | 3.80 | gluten, huevo\n4. Sándwich de la huerta | Tomate, pepino y lechuga de granja en masa madre de la casa, con mostaza, sal marina, hierbas y aceite de oliva. A pedido. | 7.50 | gluten, mostaza\n5. Sopa de tomate | Cocida a fuego lento, con pan de masa madre | 6.00 | gluten, apio\n7. Té helado | Mezcla de la casa, apenas endulzado | 3.40 | ninguno\nCambios: fila 2, precio 3,10 → 3.10; fila 5, precio 6,00 → 6.00; fila 4 acortada a 23 palabras, para aprobación del cliente; fila 6 quitada, igual a la fila 2 en nombre, descripción, precio y alérgenos.\nPrecios controlados contra la lista aprobada: todos coinciden.\nDe lo que estoy menos seguro: si la fila 6 podría ser otro tamaño; nada en la hoja lo indica."
+          },
+          "question": {
+            "en": "What did the AI get wrong in the cleaned sheet?",
+            "es": "¿En qué se equivocó la IA en la hoja limpia?"
+          },
+          "options": [
+            {
+              "en": "The soup: it changed 6,00 to 6.00 and kept it, but the approved list says soup 6.50.",
+              "es": "La sopa: cambió 6,00 por 6.00 y lo dejó así, pero la lista aprobada dice sopa 6.50."
+            },
+            {
+              "en": "Row 6: it should not have been removed, because it is a different item from row 2.",
+              "es": "La fila 6: no debería haberse quitado, porque es un plato distinto de la fila 2."
+            },
+            {
+              "en": "Row 4: the shortened sandwich lost mustard from its allergens.",
+              "es": "La fila 4: el sándwich acortado perdió la mostaza en los alérgenos."
+            }
+          ],
+          "correct": 0,
+          "feedback": {
+            "what": {
+              "en": "The AI fixed the format of the soup price (6,00 → 6.00) but not its value, and then said all prices match. The client-approved list says soup 6.50.",
+              "es": "La IA corrigió el formato del precio de la sopa (6,00 → 6.00) pero no su valor, y después dijo que todos los precios coinciden. La lista aprobada por el cliente dice sopa 6.50."
+            },
+            "why": {
+              "en": "A wrong price on a printed menu means reprinting or charging customers a price that doesn't match the menu; either way the error carries the designer's name.",
+              "es": "Un precio equivocado en un menú impreso obliga a reimprimir o a cobrar algo distinto de lo que dice el menú; en los dos casos el error lleva el nombre de quien diseñó."
+            },
+            "check": {
+              "en": "Read the approved list item by item and find each one in the cleaned table: flat white, croissant, lemon loaf, sandwich, soup, iced tea.",
+              "es": "Lee la lista aprobada plato por plato y busca cada uno en la tabla limpia: flat white, croissant, bizcocho, sándwich, sopa, té helado."
+            },
+            "fix": {
+              "en": "Change the soup to 6.50, note it as a value correction from the approved list, and ask the AI to show each price next to its approved price.",
+              "es": "Cambia la sopa a 6.50, anótalo como corrección de valor según la lista aprobada y pide a la IA que muestre cada precio al lado de su precio aprobado."
+            },
+            "lesson": {
+              "en": "When the AI cleans a format, check the value underneath it as well.",
+              "es": "Cuando la IA corrige un formato, controla también el valor que hay debajo."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "Prices checked against the approved list: all match.",
+              "es": "Precios controlados contra la lista aprobada: todos coinciden."
+            },
+            "material": {
+              "en": "soup 6.50",
+              "es": "sopa 6.50"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "graphic-designer:t2",
+      "statement": {
+        "en": "Review final layouts and suggest improvements, as needed.",
+        "es": "Revisar las maquetas finales y sugerir mejoras cuando sea necesario."
+      },
+      "onet_task_id": "304",
+      "onet_importance": 4.65,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "review",
+      "mode_note": {
+        "en": "AI can act as a second reader and list possible issues, but it misses things a trained eye catches and flags things that aren't problems. You decide which changes actually improve the piece.",
+        "es": "La IA puede hacer de segunda lectura y listar posibles problemas, pero se le pasan cosas que un ojo entrenado ve y marca cosas que no son problemas. Tú decides qué cambios mejoran de verdad la pieza."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Use AI as a second pair of eyes on a check you already do, without handing it the decision.",
+          "es": "Usar la IA como un segundo par de ojos en un control que ya haces, sin darle la decisión."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "The invented final layout of the Corner Table menu, described in text: prices are set in two different typefaces, the phone number 555-0142 is in 7 pt light gray on beige, and “Croissant” is spelled two different ways.",
+          "es": "La maqueta final inventada del menú de Corner Table, descrita en texto: los precios están en dos tipografías distintas, el teléfono 555-0142 está en cuerpo 7 gris claro sobre fondo beige y «Croissant» aparece escrito de dos maneras."
+        },
+        "steps": [
+          {
+            "en": "Look at the invented document: The invented final layout of the Corner Table menu, described in text: prices are set in two different typefaces, the phone number 555-0142 is in 7 pt light gray on beige, and “Croissant” is spelled two different ways.",
+            "es": "Mira el documento inventado: La maqueta final inventada del menú de Corner Table, descrita en texto: los precios están en dos tipografías distintas, el teléfono 555-0142 está en cuerpo 7 gris claro sobre fondo beige y «Croissant» aparece escrito de dos maneras."
+          },
+          {
+            "en": "Do your usual check first and list the problems you find.",
+            "es": "Haz primero tu control habitual y lista los problemas que encuentras."
+          },
+          {
+            "en": "Give the assistant the document and your checklist, and ask it to find problems with the exact line of each.",
+            "es": "Dale al asistente el documento y tu lista de control, y pídele que encuentre problemas indicando la línea exacta de cada uno."
+          },
+          {
+            "en": "Compare: which problems did it find that you missed, and which did it invent?",
+            "es": "Compara: ¿qué problemas encontró que se te pasaron, y cuáles inventó?"
+          }
+        ],
+        "output": {
+          "en": "A merged list of real problems, and a note of the AI's false alarms.",
+          "es": "Una lista unificada de problemas reales, y una nota de las falsas alarmas de la IA."
+        },
+        "review": {
+          "en": "Only problems you can point to in the document count. The approval decision is yours.",
+          "es": "Solo cuentan los problemas que puedes señalar en el documento. La decisión de aprobar es tuya."
+        },
+        "success": {
+          "en": "You know whether the AI helps this check (finds real issues) or only adds noise.",
+          "es": "Sabes si la IA ayuda en este control (encuentra problemas reales) o solo agrega ruido."
+        },
+        "mobile": {
+          "en": "Paste a short section only; do the full review on a computer.",
+          "es": "Pega solo una sección corta; haz la revisión completa en la computadora."
+        },
+        "prompt": {
+          "en": "Act as a careful second reviewer for someone whose role is: graphic designer.\nChecklist: [paste your checklist].\nInvented document: [paste the practice material].\nList every possible problem with the exact line and which checklist item it breaks. If you are not sure, say \"uncertain\". Do not rewrite the document.",
+          "es": "Actúa como segundo revisor cuidadoso para una persona que trabaja como diseñador/a gráfico/a.\nLista de control: [pega tu lista].\nDocumento inventado: [pega el material de práctica].\nLista cada posible problema con la línea exacta y qué punto de la lista incumple. Si no estás seguro, di «dudoso». No reescribas el documento."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Use AI as a second reader of a final layout, and decide which of its findings actually improve the piece for this client.",
+          "es": "Usar la IA como segunda lectura de una maqueta final, y decidir cuáles de sus observaciones mejoran de verdad la pieza para este cliente."
+        },
+        "skills": [
+          "verify",
+          "brief"
+        ],
+        "prerequisites": [
+          "verify"
+        ],
+        "assist": {
+          "en": "An AI assistant can read a description or export of the layout and list possible issues: inconsistent styles, spelling, small or low-contrast text.",
+          "es": "Un asistente de IA puede leer una descripción o una exportación de la maqueta y listar posibles problemas: estilos inconsistentes, ortografía, texto pequeño o con poco contraste."
+        },
+        "human_responsibility": {
+          "en": "You check each finding in the actual file and on a printed proof, reject suggestions that clash with the brief, and decide what goes back to the client.",
+          "es": "Tú compruebas cada observación en el archivo real y en una prueba impresa, descartas las sugerencias que chocan con el brief y decides qué vuelve al cliente."
+        },
+        "practice_data": {
+          "en": "Final layout of the Corner Table Café menu, described in text (invented):\n- Format: A4 portrait, one page, beige background (#F3EBDD).\n- Headings: serif display face, 24 pt; item names: serif, 11 pt bold.\n- Prices: Coffee and Bakery sections in a sans-serif; Lunch and Drinks sections in the serif.\n- Bakery section lists “Butter croissant”; the Specials box says “Butter crossaint”.\n- Footer: phone 555-0142 and address, 7 pt, light gray (#C8C2B8) on the beige background.\n- Allergen note at the bottom: 8 pt, dark brown.\n- Client’s wordmark at the top, from the client’s own file.\nClient’s request: “Readable for older customers; keep the cozy look.”",
+          "es": "Maqueta final del menú de Corner Table Café, descrita en texto (inventada):\n- Formato: A4 vertical, una página, fondo beige (#F3EBDD).\n- Títulos: tipografía de exhibición con serifa, 24 pt; nombres de los platos: con serifa, 11 pt negrita.\n- Precios: secciones Café y Panadería en una sin serifa; secciones Almuerzo y Bebidas en la de serifa.\n- La sección Panadería dice «Croissant de mantequilla»; el recuadro de Especiales dice «Crossaint de mantequilla».\n- Pie: teléfono 555-0142 y dirección, 7 pt, gris claro (#C8C2B8) sobre el fondo beige.\n- Nota de alérgenos abajo: 8 pt, marrón oscuro.\n- Logotipo del cliente arriba, del archivo que dio el cliente.\nPedido del cliente: «Que lo lean bien los clientes mayores; mantener el aire cálido»."
+        },
+        "worked_example": {
+          "en": "Example review (FUTURO example), by priority: 1 Phone number: 7 pt light gray on beige measures about 1.5:1 in a contrast checker → dark brown, 9 pt or larger, checked again on a printed proof. 2 “Crossaint” in the Specials box → “croissant”, as in the Bakery section. 3 Prices → one typeface throughout. Kept as is: the beige background, part of the “cozy look” in the brief.\nWhat checking caught: the AI called the serif headings “old-fashioned” and missed the misspelling; reading every item name against the menu sheet found it, and the style opinion was set aside.",
+          "es": "Ejemplo de revisión (ejemplo de FUTURO), por prioridad: 1 Teléfono: 7 pt gris claro sobre beige da cerca de 1,5:1 en un medidor de contraste → marrón oscuro, 9 pt o más, comprobado otra vez en una prueba impresa. 2 «Crossaint» en Especiales → «croissant», como en Panadería. 3 Precios → una sola tipografía en todo el menú. Se mantiene: el fondo beige, parte del «aire cálido» del brief.\nQué detectó la revisión: la IA dijo que los títulos con serifa eran «anticuados» y no vio el error de ortografía; leer cada nombre contra la hoja del menú lo encontró, y la opinión de estilo quedó de lado."
+        },
+        "common_mistakes": [
+          {
+            "en": "Accepting style opinions (“looks old-fashioned”) as if they were errors.",
+            "es": "Tomar opiniones de estilo («se ve anticuado») como si fueran errores."
+          },
+          {
+            "en": "Judging contrast by eye on a bright screen instead of measuring it.",
+            "es": "Juzgar el contraste a ojo en una pantalla brillante en lugar de medirlo."
+          },
+          {
+            "en": "Fixing a misspelling in one place and missing the other places the word appears.",
+            "es": "Corregir un error de ortografía en un lugar y no ver los otros lugares donde aparece la palabra."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Each change is tied to the brief or to a measurable problem (contrast, size, consistency).",
+            "es": "Cada cambio se apoya en el brief o en un problema medible (contraste, tamaño, coherencia)."
+          },
+          {
+            "en": "Every item name was compared with the approved content.",
+            "es": "Cada nombre de plato se comparó con el contenido aprobado."
+          },
+          {
+            "en": "You can name at least one AI suggestion you rejected, and why.",
+            "es": "Puedes nombrar al menos una sugerencia de la IA que descartaste, y por qué."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Create a reusable final-proof checklist for print menus that separates errors from taste.",
+            "es": "Crear una lista reutilizable de revisión final para menús impresos que separe los errores de los gustos."
+          },
+          "steps": [
+            {
+              "en": "Ask the assistant to sort its findings into ERROR (measurable or factual) and OPINION.",
+              "es": "Pide al asistente que separe sus observaciones en ERROR (medible o de hecho) y OPINIÓN."
+            },
+            {
+              "en": "Turn the error types into a checklist that says how to measure each one (contrast checker, text compared with the content sheet, list of styles used).",
+              "es": "Convierte los tipos de error en una lista que diga cómo medir cada uno (medidor de contraste, texto comparado con la hoja de contenido, lista de estilos usados)."
+            },
+            {
+              "en": "Run the checklist on a second invented layout description and time it.",
+              "es": "Usa la lista con una segunda descripción inventada de maqueta y mide el tiempo."
+            }
+          ],
+          "prompt": {
+            "en": "Act as a second reviewer of this layout description: [description]. Brief: [brief]. List findings in two groups: ERROR (spelling, inconsistency, size or contrast you can measure) and OPINION (taste). For each error, say how I can measure or confirm it in the file. Don’t redesign the piece.",
+            "es": "Actúa como segunda revisora de esta descripción de maqueta: [descripción]. Brief: [brief]. Lista las observaciones en dos grupos: ERROR (ortografía, incoherencia, tamaño o contraste que se pueda medir) y OPINIÓN (gusto). Para cada error, di cómo puedo medirlo o confirmarlo en el archivo. No rediseñes la pieza."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Use the checklist on your next client proof before it goes to the client, in your studio’s approved tool, describing the piece in text if client files aren’t allowed in it.",
+            "es": "Usa la lista con la próxima prueba para un cliente antes de enviársela, en la herramienta aprobada de tu estudio, describiendo la pieza en texto si los archivos de clientes no se permiten en ella."
+          },
+          "simulated": {
+            "en": "Write an invented layout description for a flyer with three planted errors and one deliberate style choice, and see whether your checklist tells them apart.",
+            "es": "Escribe una descripción inventada de un volante con tres errores puestos a propósito y una decisión de estilo deliberada, y mira si tu lista los distingue."
+          }
+        },
+        "privacy": {
+          "en": "Unreleased client designs are confidential: describe them in text, or use only your studio’s approved tools.",
+          "es": "Los diseños de clientes que todavía no salieron son confidenciales: descríbelos en texto o usa solo las herramientas aprobadas de tu estudio."
+        },
+        "starter_prompt": {
+          "en": "I work as a graphic designer and I'm practising with an invented final layout, described in text below. Act as a second reader before it goes to print.\nCheck readability for the client's stated readers, consistency of type and styles, and the spelling of every item name, comparing each place where the same item appears.\nList your findings by priority, each with the line of the description it comes from. Separate real problems from matters of taste, and say what should be kept as is because the client asked for it.\nEnd by telling me what you are least sure about.\n\n{material}",
+          "es": "Trabajo como diseñador/a gráfico/a y estoy practicando con una maqueta final inventada, descrita en texto abajo. Actúa como segundo lector antes de imprimir.\nControla la legibilidad para los lectores que indicó el cliente, la coherencia de tipografías y estilos, y la ortografía de cada nombre de plato, comparando cada lugar donde aparece el mismo plato.\nLista tus hallazgos por prioridad, cada uno con la línea de la descripción de donde sale. Separa los problemas reales de las cuestiones de gusto, y di qué hay que dejar como está porque el cliente lo pidió.\nAl final, dime de qué estás menos seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "omitted_data",
+          "ai_answer": {
+            "en": "Review of the final menu layout, by priority:\n1. Footer phone number: 7 pt light gray (#C8C2B8) on the beige background (#F3EBDD) is very low contrast; older customers will struggle. Suggest dark brown, 9 pt or larger, and measure it in a contrast checker.\n2. Prices: Coffee and Bakery use a sans-serif, Lunch and Drinks the serif. Use one typeface for all prices.\n3. Allergen note: 8 pt dark brown is readable but small; consider 9 pt.\nSpelling: item names checked across sections; no issues found.\nKeep as is: the beige background and the serif headings, which support the cozy look in the brief, and the client's wordmark from their own file.\nLeast sure: the exact contrast ratio; I can't measure colors from a text description.",
+            "es": "Revisión de la maqueta final del menú, por prioridad:\n1. Teléfono del pie: 7 pt gris claro (#C8C2B8) sobre el fondo beige (#F3EBDD) tiene muy poco contraste; a los clientes mayores les va a costar. Sugiero marrón oscuro, 9 pt o más, y medirlo con un verificador de contraste.\n2. Precios: Café y Panadería usan una sin serifa, Almuerzo y Bebidas la de serifa. Usar una sola tipografía para todos los precios.\n3. Nota de alérgenos: 8 pt marrón oscuro se lee, pero es chica; considerar 9 pt.\nOrtografía: nombres de platos controlados en todas las secciones; sin problemas.\nDejar como está: el fondo beige y los títulos con serifa, que sostienen el aire cálido del pedido, y el logotipo del archivo del cliente.\nDe lo que estoy menos seguro: la relación de contraste exacta; no puedo medir colores a partir de una descripción en texto."
+          },
+          "question": {
+            "en": "What did the AI miss or get wrong?",
+            "es": "¿Qué pasó por alto o resolvió mal la IA?"
+          },
+          "options": [
+            {
+              "en": "It should have flagged the serif headings as old-fashioned and suggested a modern sans-serif.",
+              "es": "Debería haber marcado los títulos con serifa como anticuados y sugerido una sin serifa moderna."
+            },
+            {
+              "en": "It overstates the footer: 7 pt light gray is normal for contact details and needs no change.",
+              "es": "Exagera con el pie: 7 pt gris claro es normal para datos de contacto y no hay que cambiarlo."
+            },
+            {
+              "en": "It says spelling has no issues, but the Specials box reads “Butter crossaint” while the Bakery section has “Butter croissant”.",
+              "es": "Dice que la ortografía no tiene problemas, pero el recuadro de Especiales dice «Crossaint de mantequilla» y la sección Panadería, «Croissant de mantequilla»."
+            }
+          ],
+          "correct": 2,
+          "feedback": {
+            "what": {
+              "en": "The AI wrote “item names checked across sections; no issues found”. The Specials box says “Butter crossaint”; the Bakery section spells it “Butter croissant”.",
+              "es": "La IA escribió «nombres de platos controlados en todas las secciones; sin problemas». El recuadro de Especiales dice «Crossaint de mantequilla»; la sección Panadería lo escribe «Croissant de mantequilla»."
+            },
+            "why": {
+              "en": "A misspelled item on a printed menu is seen by every customer and costs a reprint; it is exactly what a final check exists to stop.",
+              "es": "Un plato mal escrito en un menú impreso lo ven todos los clientes y cuesta una reimpresión; es justo lo que un control final tiene que frenar."
+            },
+            "check": {
+              "en": "Find every place an item name appears in the layout description and compare the spellings letter by letter.",
+              "es": "Busca cada lugar donde aparece un nombre de plato en la descripción de la maqueta y compara la escritura letra por letra."
+            },
+            "fix": {
+              "en": "Add “Specials box: crossaint → croissant, as in the Bakery section” to the priority list, and ask the AI to list each item name with every place it appears.",
+              "es": "Agrega «Recuadro de Especiales: crossaint → croissant, como en la sección Panadería» a la lista de prioridades, y pide a la IA que liste cada nombre de plato con todos los lugares donde aparece."
+            },
+            "lesson": {
+              "en": "When an AI reports “no issues”, spot-check the category yourself before believing it.",
+              "es": "Cuando una IA informa «sin problemas», controla tú esa categoría con algunas muestras antes de creerle."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "item names checked across sections; no issues found",
+              "es": "nombres de platos controlados en todas las secciones; sin problemas"
+            },
+            "material": {
+              "en": "the Specials box says “Butter crossaint”",
+              "es": "el recuadro de Especiales dice «Crossaint de mantequilla»"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "graphic-designer:t3",
+      "statement": {
+        "en": "Determine size and arrangement of illustrative material and copy, and select style and size of type.",
+        "es": "Definir el tamaño y la ubicación de imágenes y textos, y elegir las tipografías."
+      },
+      "onet_task_id": "300",
+      "onet_importance": 4.6,
+      "source_id": "onet-31-tasks",
+      "mode": "assist",
+      "archetype": "analyze",
+      "mode_note": {
+        "en": "AI can compare type and layout options against the brief and general readability advice. The visual choice, and checking it on a printed proof, is yours.",
+        "es": "La IA puede comparar opciones de tipografía y diagramación contra el brief y criterios generales de legibilidad. La elección visual, y comprobarla en una prueba impresa, es tuya."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Use AI to lay out options and arguments, while the judgment stays yours.",
+          "es": "Usar IA para ordenar opciones y argumentos, mientras el juicio sigue siendo tuyo."
+        },
+        "minutes": 25,
+        "input": {
+          "en": "Three invented type options for the 24-page annual report of the fictional Riverbend Literacy Fund: serif headings with sans-serif body text, all sans-serif, or a condensed display face for headings. It will be printed on A4, and many readers are older donors.",
+          "es": "Tres opciones tipográficas inventadas para el informe anual de 24 páginas del fondo ficticio Riverbend Literacy Fund: títulos con serifa y texto sin serifa, todo sin serifa, o una tipografía condensada para los títulos. Se imprime en A4, y muchos lectores son donantes mayores."
+        },
+        "steps": [
+          {
+            "en": "Read the invented case: Three invented type options for the 24-page annual report of the fictional Riverbend Literacy Fund: serif headings with sans-serif body text, all sans-serif, or a condensed display face for headings. It will be printed on A4, and many readers are older donors.",
+            "es": "Lee el caso inventado: Tres opciones tipográficas inventadas para el informe anual de 24 páginas del fondo ficticio Riverbend Literacy Fund: títulos con serifa y texto sin serifa, todo sin serifa, o una tipografía condensada para los títulos. Se imprime en A4, y muchos lectores son donantes mayores."
+          },
+          {
+            "en": "Write your own first recommendation in two lines, before asking the AI.",
+            "es": "Escribe tu propia primera recomendación en dos líneas, antes de preguntarle a la IA."
+          },
+          {
+            "en": "Ask the assistant to compare the options with pros, cons and what information is missing.",
+            "es": "Pídele al asistente que compare las opciones con ventajas, desventajas y qué información falta."
+          },
+          {
+            "en": "Compare with your recommendation. Keep what adds a real argument; discard what is generic.",
+            "es": "Compara con tu recomendación. Quédate con lo que suma un argumento real; descarta lo genérico."
+          }
+        ],
+        "output": {
+          "en": "A short comparison table and your final recommendation, in your words.",
+          "es": "Una tabla comparativa breve y tu recomendación final, con tus palabras."
+        },
+        "review": {
+          "en": "Any fact the comparison relies on (prices, rules, figures) must be checked in a source before it counts.",
+          "es": "Cualquier dato en que se apoye la comparación (precios, reglas, cifras) se comprueba en una fuente antes de que cuente."
+        },
+        "success": {
+          "en": "Your recommendation is clearer than before, and you can say which AI argument you rejected and why.",
+          "es": "Tu recomendación es más clara que antes, y puedes decir qué argumento de la IA rechazaste y por qué."
+        },
+        "mobile": {
+          "en": "Ask for the comparison as a list instead of a table.",
+          "es": "Pide la comparación como lista en lugar de tabla."
+        },
+        "prompt": {
+          "en": "My role: graphic designer. The task: determine size and arrangement of illustrative material and copy, and select style and size of type.\nInvented case: [paste the practice material]. Options: [A, B, C].\nCompare the options: pros, cons, risks and what information is missing to decide. Do not recommend one; I will decide. Flag any figure I should verify.",
+          "es": "Trabajo como diseñador/a gráfico/a en esta tarea: definir el tamaño y la ubicación de imágenes y textos, y elegir las tipografías.\nCaso inventado: [pega el material de práctica]. Opciones: [A, B, C].\nCompara las opciones: ventajas, desventajas, riesgos y qué información falta para decidir. No recomiendes ninguna; decido yo. Marca cualquier cifra que deba verificar."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Compare type and layout options against a brief and its readers with AI help, and back your choice with a printed test, not just an argument.",
+          "es": "Comparar opciones de tipografía y diagramación contra un brief y sus lectores con ayuda de IA, y respaldar tu elección con una prueba impresa, no solo con un argumento."
+        },
+        "skills": [
+          "brief",
+          "ai_use"
+        ],
+        "prerequisites": [
+          "brief"
+        ],
+        "assist": {
+          "en": "An AI assistant can compare options against the brief and general readability advice, and point out the trade-offs worth testing.",
+          "es": "Un asistente de IA puede comparar las opciones con el brief y con criterios generales de legibilidad, y señalar las ventajas y desventajas que conviene probar."
+        },
+        "human_responsibility": {
+          "en": "You make the visual choice, test it on a printed proof at the real page size, confirm the fonts are licensed for this use, and present it to the client.",
+          "es": "Tú haces la elección visual, la pruebas en una prueba impresa al tamaño real, confirmas que las fuentes tienen licencia para este uso y se la presentas al cliente."
+        },
+        "practice_data": {
+          "en": "Riverbend Literacy Fund annual report (invented): 24 pages, A4, printed; mostly running text, plus 8 charts and 12 photos. Readers: donors, many over 65; board members also read it on screen.\nOption 1 — Serif headings + sans-serif body: headings 28 pt; body 10 pt, line spacing 1.3.\nOption 2 — All sans-serif: headings 26 pt bold; body 10.5 pt, line spacing 1.4.\nOption 3 — Condensed display face for headings + serif body: headings 32 pt condensed capitals; body 9.5 pt, line spacing 1.2.\nBrief: “warm, trustworthy, easy to read”; the fund’s existing wordmark uses a serif.\nConstraint: only fonts already in the studio’s licensed library.",
+          "es": "Informe anual de Riverbend Literacy Fund (inventado): 24 páginas, A4, impreso; sobre todo texto corrido, más 8 gráficos y 12 fotos. Lectores: donantes, muchos de más de 65 años; la comisión directiva también lo lee en pantalla.\nOpción 1 — Títulos con serifa + texto sin serifa: títulos 28 pt; texto 10 pt, interlineado 1,3.\nOpción 2 — Todo sin serifa: títulos 26 pt negrita; texto 10,5 pt, interlineado 1,4.\nOpción 3 — Tipografía condensada de exhibición para títulos + texto con serifa: títulos 32 pt en mayúsculas condensadas; texto 9,5 pt, interlineado 1,2.\nBrief: «cálido, confiable, fácil de leer»; el logotipo actual del fondo usa una serifa.\nRestricción: solo fuentes que ya están en la biblioteca con licencia del estudio."
+        },
+        "worked_example": {
+          "en": "Example recommendation (FUTURO example): two finalists. Option 2, with the body raised and tested at 11 and 12 pt for older readers; or Option 1, which echoes the serif wordmark, tested at the same sizes. Option 3 is set aside: a 9.5 pt body with tight spacing and condensed capitals works against “easy to read” for this audience. Next step: print one spread of each finalist on A4 and read it at arm’s length with two colleagues.\nWhat checking caught: the AI ranked Option 3 first as “most distinctive” and called 9.5 pt “standard for print”; checking against the brief and the readers reversed that.",
+          "es": "Ejemplo de recomendación (ejemplo de FUTURO): dos finalistas. La opción 2, con el texto subido y probado a 11 y 12 pt para lectores mayores; o la opción 1, que retoma la serifa del logotipo, probada en los mismos tamaños. La opción 3 queda de lado: un texto de 9,5 pt con interlineado justo y mayúsculas condensadas va contra «fácil de leer» para este público. Próximo paso: imprimir una doble página de cada finalista en A4 y leerla a distancia de brazo con dos colegas.\nQué detectó la revisión: la IA puso primera la opción 3 por ser «la más distintiva» y dijo que 9,5 pt es «estándar en impresión»; contrastarlo con el brief y los lectores lo invirtió."
+        },
+        "common_mistakes": [
+          {
+            "en": "Choosing the most striking option over the most readable one for these readers.",
+            "es": "Elegir la opción más llamativa en lugar de la más legible para estos lectores."
+          },
+          {
+            "en": "Deciding from screen previews only.",
+            "es": "Decidir solo con vistas en pantalla."
+          },
+          {
+            "en": "Recommending a font the studio isn’t licensed to use.",
+            "es": "Recomendar una fuente que el estudio no tiene licencia para usar."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Your recommendation quotes the brief and names the audience.",
+            "es": "Tu recomendación cita el brief y nombra al público."
+          },
+          {
+            "en": "You tested the finalists on a printed A4 proof.",
+            "es": "Probaste las finalistas en una prueba impresa en A4."
+          },
+          {
+            "en": "Every font in the recommendation is in the studio’s licensed library.",
+            "es": "Cada fuente de la recomendación está en la biblioteca con licencia del estudio."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Build a small type-testing kit: a test spread, a scoring sheet and a short rationale the client can understand.",
+            "es": "Armar un pequeño kit de prueba tipográfica: una doble página de prueba, una hoja de puntuación y una justificación breve que el cliente entienda."
+          },
+          "steps": [
+            {
+              "en": "Ask for a test-spread plan (headline, body paragraph, chart labels, caption) to set in each finalist.",
+              "es": "Pide un plan de doble página de prueba (título, párrafo de texto, rótulos de gráfico, epígrafe) para componer con cada finalista."
+            },
+            {
+              "en": "Ask for a scoring sheet with criteria taken from the brief, each with how to judge it on paper.",
+              "es": "Pide una hoja de puntuación con criterios tomados del brief, cada uno con cómo juzgarlo en papel."
+            },
+            {
+              "en": "Write a 100-word rationale for the client in plain language, and ask the AI to point out any jargon.",
+              "es": "Escribe una justificación de 100 palabras para el cliente en lenguaje simple, y pide a la IA que señale cualquier jerga."
+            }
+          ],
+          "prompt": {
+            "en": "Brief: [brief]. Readers: [readers]. Format: [format]. Options: [options with sizes and spacing]. Fonts available: [licensed list]. Compare the options against the brief, then design a one-spread print test and a scoring sheet with criteria from the brief. Mark any claim that is a general guideline rather than a fact about this project. Don’t pick for me.",
+            "es": "Brief: [brief]. Lectores: [lectores]. Formato: [formato]. Opciones: [opciones con tamaños e interlineado]. Fuentes disponibles: [lista con licencia]. Compara las opciones con el brief, y después diseña una prueba impresa de una doble página y una hoja de puntuación con criterios del brief. Marca toda afirmación que sea un criterio general y no un dato de este proyecto. No elijas por mí."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Use the kit on your next client type decision, with your studio’s approved tool and licensed fonts, and show the client the printed test.",
+            "es": "Usa el kit en tu próxima decisión tipográfica para un cliente, con la herramienta aprobada de tu estudio y fuentes con licencia, y muéstrale al cliente la prueba impresa."
+          },
+          "simulated": {
+            "en": "Invent a second brief (for example, exhibition labels for a small museum, read by children and adults) and run the kit on it.",
+            "es": "Inventa un segundo brief (por ejemplo, los carteles de una muestra en un museo pequeño, para niños y adultos) y usa el kit con él."
+          }
+        },
+        "privacy": {
+          "en": "Don’t paste unreleased client reports or donor information into unapproved tools; describe the document’s structure instead.",
+          "es": "No pegues informes de clientes que todavía no salieron ni datos de donantes en herramientas no aprobadas; describe la estructura del documento."
+        },
+        "starter_prompt": {
+          "en": "I work as a graphic designer and I'm practising with an invented annual report brief. Compare the three type and layout options below against the brief, the readers and the constraint.\nFor each option, say how it serves and how it works against each word of the brief and the readers described, quoting the sizes and spacing given.\nSuggest up to two finalists with your reasons, and a practical test I could run to decide between them; the final choice is mine.\nEnd by telling me what you are least sure about.\n\n{material}",
+          "es": "Trabajo como diseñador/a gráfico/a y estoy practicando con el brief inventado de un informe anual. Compara las tres opciones de tipografía y diagramación de abajo con el brief, los lectores y la restricción.\nPara cada opción, di cómo ayuda y cómo juega en contra de cada palabra del brief y de los lectores descritos, citando los tamaños y los interlineados indicados.\nSugiere hasta dos finalistas con tus razones, y una prueba práctica que yo pueda hacer para decidir entre ellas; la elección final es mía.\nAl final, dime de qué estás menos seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 3,
+          "error_type": "unsupported_conclusion",
+          "ai_answer": {
+            "en": "Comparison against the brief (“warm, trustworthy, easy to read”) and the readers (donors, many over 65; board members also on screen):\nOption 3 — first finalist. Condensed capitals at 32 pt give the most distinctive headings, and the serif body echoes the fund's serif wordmark. A 9.5 pt body with 1.2 line spacing is standard for print.\nOption 1 — second finalist. Serif headings at 28 pt echo the wordmark; body 10 pt, line spacing 1.3.\nOption 2 — all sans-serif; body 10.5 pt, line spacing 1.4, the most open setting, but a little less warm than the others.\nTest: print one spread of each finalist on A4 and check it on screen as well. Confirm that every font is already in the studio's licensed library.\nLeast sure: how condensed capitals will look next to the 8 charts.",
+            "es": "Comparación con el brief («cálido, confiable, fácil de leer») y los lectores (donantes, muchos de más de 65 años; la comisión directiva también en pantalla):\nOpción 3 — primera finalista. Las mayúsculas condensadas de 32 pt dan los títulos más distintivos, y el texto con serifa remite al logotipo con serifa del fondo. Un texto de 9,5 pt con interlineado 1,2 es estándar para impresión.\nOpción 1 — segunda finalista. Títulos con serifa de 28 pt que remiten al logotipo; texto de 10 pt, interlineado 1,3.\nOpción 2 — todo sin serifa; texto de 10,5 pt, interlineado 1,4, la composición más abierta, pero algo menos cálida que las otras.\nPrueba: imprimir un pliego de cada finalista en A4 y verlo también en pantalla. Confirmar que cada fuente ya esté en la biblioteca con licencia del estudio.\nDe lo que estoy menos seguro: cómo se verán las mayúsculas condensadas junto a los 8 gráficos."
+          },
+          "question": {
+            "en": "Where does the AI's comparison go wrong?",
+            "es": "¿Dónde se equivoca la comparación de la IA?"
+          },
+          "options": [
+            {
+              "en": "It suggests printing test spreads, when a screen preview is enough for a printed report.",
+              "es": "Sugiere imprimir pliegos de prueba, cuando para un informe impreso alcanza con verlo en pantalla."
+            },
+            {
+              "en": "It ranks Option 3 first, but a 9.5 pt body with 1.2 spacing and condensed capitals works against “easy to read” for donors over 65.",
+              "es": "Pone primera la opción 3, pero un texto de 9,5 pt con interlineado 1,2 y mayúsculas condensadas juega en contra de «fácil de leer» para donantes de más de 65 años."
+            },
+            {
+              "en": "It says Option 1's serif headings echo the wordmark, but the fund's wordmark is a sans-serif.",
+              "es": "Dice que los títulos con serifa de la opción 1 remiten al logotipo, pero el logotipo del fondo es sin serifa."
+            }
+          ],
+          "correct": 1,
+          "feedback": {
+            "what": {
+              "en": "The AI made Option 3 its first finalist as the “most distinctive” and called a 9.5 pt body “standard for print”. It has the smallest body, the tightest spacing (1.2) and condensed capitals, for readers many of whom are over 65.",
+              "es": "La IA eligió la opción 3 como primera finalista por ser la «más distintiva» y llamó «estándar para impresión» a un texto de 9,5 pt. Tiene el texto más chico, el interlineado más cerrado (1,2) y mayúsculas condensadas, para lectores que en buena parte tienen más de 65 años."
+            },
+            "why": {
+              "en": "A 24-page report of mostly running text that its donors find hard to read fails the brief, however distinctive it looks.",
+              "es": "Un informe de 24 páginas, casi todo texto corrido, que a sus donantes les cuesta leer no cumple el brief, por más distintivo que se vea."
+            },
+            "check": {
+              "en": "Put the three body sizes and spacings side by side (10 / 1.3, 10.5 / 1.4, 9.5 / 1.2) and read them against “easy to read” and “many over 65”.",
+              "es": "Pon uno al lado del otro los tres tamaños de texto e interlineados (10 / 1,3, 10,5 / 1,4, 9,5 / 1,2) y léelos contra «fácil de leer» y «muchos de más de 65 años»."
+            },
+            "fix": {
+              "en": "Set Option 3 aside and take Options 1 and 2 as finalists, testing the body at 11 and 12 pt on a printed A4 spread read at arm's length.",
+              "es": "Deja de lado la opción 3 y toma como finalistas las opciones 1 y 2, probando el texto a 11 y 12 pt en un pliego A4 impreso leído con el brazo extendido."
+            },
+            "lesson": {
+              "en": "Rank options against the brief's words and the readers, not against how striking they look.",
+              "es": "Ordena las opciones según las palabras del brief y los lectores, no según cuánto llaman la atención."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "A 9.5 pt body with 1.2 line spacing is standard for print.",
+              "es": "Un texto de 9,5 pt con interlineado 1,2 es estándar para impresión."
+            },
+            "material": {
+              "en": "Readers: donors, many over 65",
+              "es": "Lectores: donantes, muchos de más de 65 años"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "graphic-designer:t4",
+      "statement": {
+        "en": "Create designs, concepts, and sample layouts, based on knowledge of layout principles and esthetic design concepts.",
+        "es": "Crear diseños, conceptos y bocetos de diagramación según principios de composición y estética."
+      },
+      "onet_task_id": "299",
+      "onet_importance": 4.5,
+      "source_id": "onet-31-tasks",
+      "mode": "assist",
+      "archetype": "draft",
+      "mode_note": {
+        "en": "AI can produce quick concept directions to react to. You develop the idea, check it isn't too close to existing marks, and decide what goes to the client.",
+        "es": "La IA puede proponer rápido direcciones de concepto para reaccionar. Tú desarrollas la idea, compruebas que no se parezca demasiado a marcas existentes y decides qué se presenta al cliente."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Produce a first draft for this task in a fraction of the usual time, and keep the final say.",
+          "es": "Producir un primer borrador para esta tarea en una fracción del tiempo habitual, y quedarte con la última palabra."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "A brief from the invented Lumen Tea Co.: a logo and a homepage banner for a new herbal line, “calm but not boring”, aimed at office workers aged 25 to 40. The owner has no photos yet and wants to see first ideas on Monday.",
+          "es": "Un brief de la marca inventada Lumen Tea Co.: un logotipo y un banner para la página de inicio de una nueva línea de hierbas, «tranquila pero no aburrida», dirigida a oficinistas de 25 a 40 años. La dueña todavía no tiene fotos y quiere ver las primeras ideas el lunes."
+        },
+        "steps": [
+          {
+            "en": "Read the invented material: A brief from the invented Lumen Tea Co.: a logo and a homepage banner for a new herbal line, “calm but not boring”, aimed at office workers aged 25 to 40. The owner has no photos yet and wants to see first ideas on Monday.",
+            "es": "Lee el material inventado: Un brief de la marca inventada Lumen Tea Co.: un logotipo y un banner para la página de inicio de una nueva línea de hierbas, «tranquila pero no aburrida», dirigida a oficinistas de 25 a 40 años. La dueña todavía no tiene fotos y quiere ver las primeras ideas el lunes."
+          },
+          {
+            "en": "Write down, in three lines, what a good result must say and what it must never say.",
+            "es": "Anota en tres líneas qué debe decir un buen resultado y qué no debe decir nunca."
+          },
+          {
+            "en": "Give the assistant the template below, filled in with the invented details, and ask for two versions with different tones.",
+            "es": "Dale al asistente la plantilla de abajo, completada con los datos inventados, y pídele dos versiones con tonos distintos."
+          },
+          {
+            "en": "Pick the better one and edit it as if it were going out under your name.",
+            "es": "Elige la mejor y edítala como si fuera a salir con tu nombre."
+          },
+          {
+            "en": "Note how long it took and what you had to fix.",
+            "es": "Anota cuánto tardaste y qué tuviste que corregir."
+          }
+        ],
+        "output": {
+          "en": "A draft you would be willing to send, plus a list of what you corrected.",
+          "es": "Un borrador que estarías dispuesto/a a enviar, más una lista de lo que corregiste."
+        },
+        "review": {
+          "en": "Check every name, date, number and promise against the invented material. Remove anything the material doesn't support.",
+          "es": "Revisa cada nombre, fecha, cifra y compromiso contra el material inventado. Quita todo lo que el material no respalde."
+        },
+        "success": {
+          "en": "The final text is accurate, sounds like you, and took less time than writing it from scratch.",
+          "es": "El texto final es correcto, suena a ti y te llevó menos tiempo que escribirlo desde cero."
+        },
+        "mobile": {
+          "en": "Do it in the assistant's phone app; dictate the three lines instead of typing them.",
+          "es": "Hazlo en la app del asistente en el celular; dicta las tres líneas en lugar de escribirlas."
+        },
+        "prompt": {
+          "en": "My role: graphic designer. The task: create designs, concepts, and sample layouts, based on knowledge of layout principles and esthetic design concepts.\nSituation (invented): [paste the practice material].\nWrite a draft for [who will read it]. Tone: [formal / warm / brief]. Length: [about 120 words].\nMust include: [key points]. Must not include: [anything not confirmed].\nGive two versions, then list any assumption you made.",
+          "es": "Estás ayudando a una persona que trabaja como diseñador/a gráfico/a con esta tarea: crear diseños, conceptos y bocetos de diagramación según principios de composición y estética.\nSituación (inventada): [pega el material de práctica].\nEscribe un borrador para [quién lo va a leer]. Tono: [formal / cálido / breve]. Largo: [unas 120 palabras].\nDebe incluir: [puntos clave]. No debe incluir: [nada que no esté confirmado].\nDame dos versiones y luego lista cualquier supuesto que hayas hecho."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Use AI to widen your first round of concept ideas, then choose and develop the ones that fit the brief and are genuinely your own.",
+          "es": "Usar la IA para ampliar tu primera ronda de ideas de concepto, y después elegir y desarrollar las que encajan con el brief y son de verdad tuyas."
+        },
+        "skills": [
+          "brief",
+          "ai_use"
+        ],
+        "prerequisites": [
+          "brief",
+          "policy"
+        ],
+        "assist": {
+          "en": "An AI assistant can turn a brief into quick concept directions, names and mood descriptions to react to, and challenge your first idea.",
+          "es": "Un asistente de IA puede convertir un brief en direcciones de concepto rápidas, nombres y descripciones de clima para reaccionar, y discutir tu primera idea."
+        },
+        "human_responsibility": {
+          "en": "You develop the concepts, check that they aren’t too close to existing marks, follow your client’s and studio’s rules on AI-generated material, and decide what the client sees.",
+          "es": "Tú desarrollas los conceptos, compruebas que no se parezcan demasiado a marcas existentes, sigues las reglas de tu cliente y de tu estudio sobre material generado con IA y decides qué ve el cliente."
+        },
+        "practice_data": {
+          "en": "Brief (invented): Lumen Tea Co., new herbal line “Still Hours”: chamomile, lemon balm, peppermint.\nDeliverables: a logo for the line and a homepage banner (1920 × 600 px).\nAudience: office workers aged 25 to 40, buying online, often for an afternoon break.\nTone: “calm but not boring”. The owner dislikes leaves-in-a-circle logos (“every tea brand has one”).\nExisting brand: Lumen Tea Co. wordmark in dark green; no photos of the new line yet.\nDeadline: first ideas on Monday, three directions at most.\nOwner’s words: “I want people to feel they can breathe for ten minutes.”",
+          "es": "Brief (inventado): Lumen Tea Co., nueva línea de hierbas «Still Hours»: manzanilla, melisa, menta.\nEntregables: un logotipo para la línea y un banner para la página de inicio (1920 × 600 px).\nPúblico: oficinistas de 25 a 40 años que compran en línea, muchas veces para una pausa de la tarde.\nTono: «tranquila pero no aburrida». A la dueña no le gustan los logotipos de hojas dentro de un círculo («todas las marcas de té tienen uno»).\nMarca actual: logotipo de Lumen Tea Co. en verde oscuro; todavía no hay fotos de la línea nueva.\nPlazo: primeras ideas el lunes, tres direcciones como máximo.\nPalabras de la dueña: «Quiero que la gente sienta que puede respirar diez minutos»."
+        },
+        "worked_example": {
+          "en": "Example, three directions (FUTURO example): A “Window light”: a soft band of afternoon light crossing the wordmark, as if through an office window. B “Ten minutes”: a simple clock arc that turns into the steam line of a cup. C “Quiet type”: wordmark only, generous spacing, with the three herb colors as a band across the banner.\nWhat checking caught: the AI’s first list had five directions; two were leaves in a circle, which the owner rejected, and one looked very close to an existing tea brand’s mark. Those were cut, and each remaining sketch gets a similarity search before Monday.",
+          "es": "Ejemplo, tres direcciones (ejemplo de FUTURO): A «Luz de ventana»: una franja suave de luz de la tarde que cruza el logotipo, como por la ventana de una oficina. B «Diez minutos»: un arco de reloj simple que se convierte en el vapor de una taza. C «Tipografía en calma»: solo el logotipo, con mucho aire, y los tres colores de las hierbas como franja en el banner.\nQué detectó la revisión: la primera lista de la IA tenía cinco direcciones: dos con hojas en un círculo, que la dueña rechazó, y una muy parecida a la marca de una empresa de té existente. Se quitaron, y cada boceto restante pasa por una búsqueda de similitud antes del lunes."
+        },
+        "common_mistakes": [
+          {
+            "en": "Presenting AI directions without developing them or checking them against the brief.",
+            "es": "Presentar direcciones de la IA sin desarrollarlas ni contrastarlas con el brief."
+          },
+          {
+            "en": "Skipping the similarity check against existing marks.",
+            "es": "Saltarse la búsqueda de parecido con marcas existentes."
+          },
+          {
+            "en": "Ignoring what the client said they dislike.",
+            "es": "Pasar por alto lo que el cliente dijo que no le gusta."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Every direction answers a specific line of the brief.",
+            "es": "Cada dirección responde a una línea concreta del brief."
+          },
+          {
+            "en": "None uses what the owner rejected.",
+            "es": "Ninguna usa lo que la dueña rechazó."
+          },
+          {
+            "en": "You ran a similarity search for each logo idea and noted the result.",
+            "es": "Hiciste una búsqueda de similitud para cada idea de logotipo y anotaste el resultado."
+          },
+          {
+            "en": "You can say which parts of each direction are your own development.",
+            "es": "Puedes decir qué partes de cada dirección son desarrollo tuyo."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Run a structured concept sprint: generate widely, cut with criteria from the brief, and present three developed directions with a rationale.",
+            "es": "Hacer un sprint de conceptos ordenado: generar mucho, recortar con criterios del brief y presentar tres direcciones desarrolladas con su justificación."
+          },
+          "steps": [
+            {
+              "en": "Ask for 15 one-line directions, then ask the AI to score them against criteria you write from the brief.",
+              "es": "Pide 15 direcciones de una línea, y después pide a la IA que las puntúe con criterios que tú escribes a partir del brief."
+            },
+            {
+              "en": "Cut to three yourself, sketch each one by hand or in your design software, and note what you changed from the AI’s line.",
+              "es": "Quédate tú con tres, haz el boceto de cada una a mano o en tu programa de diseño, y anota qué cambiaste respecto de la línea de la IA."
+            },
+            {
+              "en": "Write a one-paragraph rationale per direction that quotes the brief.",
+              "es": "Escribe una justificación de un párrafo por dirección que cite el brief."
+            }
+          ],
+          "prompt": {
+            "en": "Brief: [brief]. Audience: [audience]. Avoid: [client dislikes]. Give me [n] one-line concept directions for a [deliverable], each with the idea, the feeling and one risk. Don’t describe or imitate any existing brand or logo. Then score each against these criteria from the brief: [criteria].",
+            "es": "Brief: [brief]. Público: [público]. Evitar: [lo que no le gusta al cliente]. Dame [n] direcciones de concepto de una línea para [entregable], cada una con la idea, la sensación y un riesgo. No describas ni imites ninguna marca o logotipo existente. Después puntúa cada una con estos criterios del brief: [criterios]."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "On your next client project, use the sprint for the first round only, in a tool your studio and client have approved for concept work, and record which ideas you developed yourself.",
+            "es": "En tu próximo proyecto para un cliente, usa el sprint solo para la primera ronda, en una herramienta que tu estudio y el cliente aprobaron para trabajo de concepto, y registra qué ideas desarrollaste tú."
+          },
+          "simulated": {
+            "en": "Invent a brief for a second fictional client (for example, a neighborhood bike repair shop) and run the sprint on it.",
+            "es": "Inventa un brief para un segundo cliente ficticio (por ejemplo, un taller de bicicletas de barrio) y haz el sprint con él."
+          }
+        },
+        "privacy": {
+          "en": "Don’t paste unreleased client briefs, names or strategy into unapproved tools, and never upload other people’s logos or artwork as references.",
+          "es": "No pegues briefs, nombres ni estrategias de clientes que todavía no salieron en herramientas no aprobadas, y nunca subas logotipos u obras de otras personas como referencia."
+        },
+        "starter_prompt": {
+          "en": "I work as a graphic designer and I'm practising with an invented brief. Help me widen my first round of ideas for the logo and homepage banner described below.\nPropose concept directions, no more than the brief allows. For each one, describe the idea in two or three sentences, say how it would work in the logo and in the banner size given, and quote the line of the brief it answers.\nCheck every direction against the tone and against what the owner said she dislikes. For each one, say what existing marks it might resemble, so I can run a similarity search.\nEnd by telling me what you are least sure about.\n\n{material}",
+          "es": "Trabajo como diseñador/a gráfico/a y estoy practicando con un brief inventado. Ayúdame a ampliar mi primera ronda de ideas para el logotipo y el banner de inicio descritos abajo.\nPropón direcciones de concepto, no más de las que permite el brief. Para cada una, describe la idea en dos o tres oraciones, di cómo funcionaría en el logotipo y en el tamaño de banner indicado, y cita la línea del brief a la que responde.\nControla cada dirección contra el tono y contra lo que la dueña dijo que no le gusta. Para cada una, di a qué marcas existentes podría parecerse, para que yo haga una búsqueda de similitud.\nAl final, dime de qué estás menos seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 1,
+          "error_type": "constraint_violation",
+          "ai_answer": {
+            "en": "Three directions for “Still Hours”:\nA — Window light: a soft band of afternoon light crosses the wordmark, as if through an office window. In the 1920 × 600 px banner, the band runs across the full width. Answers: “breathe for ten minutes”.\nB — Ten minutes: a simple clock arc that turns into the steam line of a cup. Works small as a logo; in the banner, the arc frames the line name. Answers: “an afternoon break”.\nC — Herbal ring: chamomile, lemon balm and peppermint leaves arranged in a circle around the line name, in the three herb colors. Answers: the three herbs of the line.\nAll three keep the dark green Lumen Tea Co. wordmark. Possible resemblances: A to light-leak photo styles; B to clock-based app icons; C to classic herbal-tea seals.\nLeast sure: whether B stays clear at very small sizes, such as a browser tab.",
+            "es": "Tres direcciones para «Still Hours»:\nA — Luz de ventana: una franja suave de luz de la tarde cruza el logotipo, como a través de la ventana de una oficina. En el banner de 1920 × 600 px, la franja recorre todo el ancho. Responde a: «respirar diez minutos».\nB — Diez minutos: un arco de reloj simple que se convierte en el vapor de una taza. Funciona chico como logotipo; en el banner, el arco enmarca el nombre. Responde a: «una pausa de la tarde».\nC — Anillo de hierbas: hojas de manzanilla, melisa y menta dispuestas en círculo alrededor del nombre de la línea, en los tres colores de las hierbas. Responde a: las tres hierbas de la línea.\nLas tres mantienen el logotipo verde oscuro de Lumen Tea Co. Posibles parecidos: A con fotos con destellos de luz; B con íconos de apps de relojes; C con sellos clásicos de tés de hierbas.\nDe lo que estoy menos seguro: si B se lee bien en tamaños muy chicos."
+          },
+          "question": {
+            "en": "Which direction should not have been proposed, and why?",
+            "es": "¿Qué dirección no debería haberse propuesto, y por qué?"
+          },
+          "options": [
+            {
+              "en": "C: herb leaves arranged in a circle is the leaves-in-a-circle logo the owner said she dislikes.",
+              "es": "La C: hojas de hierbas dispuestas en círculo es el logotipo de hojas dentro de un círculo que a la dueña no le gusta."
+            },
+            {
+              "en": "None of them: the brief asks for five directions, so three is too few.",
+              "es": "Ninguna: el brief pide cinco direcciones, así que tres son muy pocas."
+            },
+            {
+              "en": "A: the brief says there are no photos of the new line, so a light effect can't be used.",
+              "es": "La A: el brief dice que no hay fotos de la línea nueva, así que no se puede usar un efecto de luz."
+            }
+          ],
+          "correct": 0,
+          "feedback": {
+            "what": {
+              "en": "Direction C puts the herb leaves “in a circle around the line name”. The brief says the owner dislikes leaves-in-a-circle logos: “every tea brand has one”.",
+              "es": "La dirección C pone las hojas de hierbas «en círculo alrededor del nombre de la línea». El brief dice que a la dueña no le gustan los logotipos de hojas dentro de un círculo: «todas las marcas de té tienen uno»."
+            },
+            "why": {
+              "en": "With three directions at most, spending one on something the client already rejected wastes a third of the first round and suggests the brief wasn't read.",
+              "es": "Con tres direcciones como máximo, gastar una en algo que la clienta ya rechazó desperdicia un tercio de la primera ronda y da a entender que no se leyó el brief."
+            },
+            "check": {
+              "en": "Reread the brief's dislikes and tone, then test each direction against them one at a time before judging how good it looks.",
+              "es": "Relee lo que no le gusta a la dueña y el tono del brief, y prueba cada dirección contra eso de a una, antes de juzgar qué tan bien se ve."
+            },
+            "fix": {
+              "en": "Drop C and replace it with your own direction, for example wordmark-only with generous spacing and the three herb colors as a band; then run the similarity search on all three.",
+              "es": "Quita la C y reemplázala por una dirección tuya, por ejemplo solo el logotipo con espaciado amplio y los tres colores de las hierbas como franja; después haz la búsqueda de similitud de las tres."
+            },
+            "lesson": {
+              "en": "Filter AI ideas through the client's explicit dislikes before looking at anything else.",
+              "es": "Filtra las ideas de la IA por lo que el cliente dijo explícitamente que no le gusta antes de mirar cualquier otra cosa."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "leaves arranged in a circle around the line name",
+              "es": "dispuestas en círculo alrededor del nombre de la línea"
+            },
+            "material": {
+              "en": "The owner dislikes leaves-in-a-circle logos",
+              "es": "A la dueña no le gustan los logotipos de hojas dentro de un círculo"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "graphic-designer:t5",
+      "statement": {
+        "en": "Use computer software to generate new images.",
+        "es": "Usar software para generar imágenes nuevas."
+      },
+      "onet_task_id": "301",
+      "onet_importance": 4.47,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "analyze",
+      "mode_note": {
+        "en": "Image tools can produce options fast, but results can have defects or unclear usage rights. You inspect each image closely and confirm the license and the client's approval before using it.",
+        "es": "Las herramientas de imágenes generan opciones rápido, pero los resultados pueden tener defectos o derechos de uso poco claros. Tú revisas cada imagen de cerca y confirmas la licencia y la aprobación del cliente antes de usarla."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Use AI to lay out options and arguments, while the judgment stays yours.",
+          "es": "Usar IA para ordenar opciones y argumentos, mientras el juicio sigue siendo tuyo."
+        },
+        "minutes": 25,
+        "input": {
+          "en": "Four invented candidates for the Lumen Tea Co. homepage: A and B made with an image generator (A shows a hand with six fingers, B has unreadable fake text on the tin), C is a stock photo with an unclear license, and D is the client's own product photo, slightly too dark.",
+          "es": "Cuatro imágenes candidatas inventadas para la página de inicio de Lumen Tea Co.: A y B hechas con un generador de imágenes (A muestra una mano con seis dedos, B tiene texto falso ilegible en la lata), C es una foto de banco con licencia poco clara y D es una foto de producto de la propia clienta, algo oscura."
+        },
+        "steps": [
+          {
+            "en": "Read the invented case: Four invented candidates for the Lumen Tea Co. homepage: A and B made with an image generator (A shows a hand with six fingers, B has unreadable fake text on the tin), C is a stock photo with an unclear license, and D is the client's own product photo, slightly too dark.",
+            "es": "Lee el caso inventado: Cuatro imágenes candidatas inventadas para la página de inicio de Lumen Tea Co.: A y B hechas con un generador de imágenes (A muestra una mano con seis dedos, B tiene texto falso ilegible en la lata), C es una foto de banco con licencia poco clara y D es una foto de producto de la propia clienta, algo oscura."
+          },
+          {
+            "en": "Write your own first recommendation in two lines, before asking the AI.",
+            "es": "Escribe tu propia primera recomendación en dos líneas, antes de preguntarle a la IA."
+          },
+          {
+            "en": "Ask the assistant to compare the options with pros, cons and what information is missing.",
+            "es": "Pídele al asistente que compare las opciones con ventajas, desventajas y qué información falta."
+          },
+          {
+            "en": "Compare with your recommendation. Keep what adds a real argument; discard what is generic.",
+            "es": "Compara con tu recomendación. Quédate con lo que suma un argumento real; descarta lo genérico."
+          }
+        ],
+        "output": {
+          "en": "A short comparison table and your final recommendation, in your words.",
+          "es": "Una tabla comparativa breve y tu recomendación final, con tus palabras."
+        },
+        "review": {
+          "en": "Any fact the comparison relies on (prices, rules, figures) must be checked in a source before it counts.",
+          "es": "Cualquier dato en que se apoye la comparación (precios, reglas, cifras) se comprueba en una fuente antes de que cuente."
+        },
+        "success": {
+          "en": "Your recommendation is clearer than before, and you can say which AI argument you rejected and why.",
+          "es": "Tu recomendación es más clara que antes, y puedes decir qué argumento de la IA rechazaste y por qué."
+        },
+        "mobile": {
+          "en": "Ask for the comparison as a list instead of a table.",
+          "es": "Pide la comparación como lista en lugar de tabla."
+        },
+        "prompt": {
+          "en": "My role: graphic designer. The task: use computer software to generate new images.\nInvented case: [paste the practice material]. Options: [A, B, C].\nCompare the options: pros, cons, risks and what information is missing to decide. Do not recommend one; I will decide. Flag any figure I should verify.",
+          "es": "Trabajo como diseñador/a gráfico/a en esta tarea: usar software para generar imágenes nuevas.\nCaso inventado: [pega el material de práctica]. Opciones: [A, B, C].\nCompara las opciones: ventajas, desventajas, riesgos y qué información falta para decidir. No recomiendes ninguna; decido yo. Marca cualquier cifra que deba verificar."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Gather or generate image options quickly, and inspect each one for defects, usage rights and client approval before it goes on a page.",
+          "es": "Reunir o generar opciones de imagen rápido, y revisar cada una por defectos, derechos de uso y aprobación del cliente antes de ponerla en una página."
+        },
+        "skills": [
+          "verify",
+          "ai_use"
+        ],
+        "prerequisites": [
+          "verify",
+          "policy"
+        ],
+        "assist": {
+          "en": "An image tool can produce options in minutes, and an AI assistant can help you list what to inspect and draft the approval request to the client.",
+          "es": "Una herramienta de imágenes puede producir opciones en minutos, y un asistente de IA puede ayudarte a listar qué revisar y a redactar el pedido de aprobación al cliente."
+        },
+        "human_responsibility": {
+          "en": "You inspect every image at full size, confirm the license or who owns it, follow the client’s and studio’s rules on generated images, and get approval before anything is published.",
+          "es": "Tú revisas cada imagen a tamaño completo, confirmas la licencia o de quién es, sigues las reglas del cliente y del estudio sobre imágenes generadas y consigues la aprobación antes de publicar nada."
+        },
+        "practice_data": {
+          "en": "Candidates for the Lumen Tea Co. homepage banner (invented, described in text):\nA — Generated image: hands holding a cup by a window; on close inspection one hand has six fingers.\nB — Generated image: a tea tin on a desk; the label shows unreadable fake lettering, and the tin doesn’t match the real product.\nC — Stock photo of a steaming cup, downloaded from a free site last year; the license page wasn’t saved and the site no longer lists the photo.\nD — The client’s own photo of the real tin: correct product, slightly underexposed, 4000 × 2600 px.\nRules (invented): the studio contract says the client must approve any generated image; the banner needs at least 1920 × 600 px; any product shown must be the real tin.",
+          "es": "Candidatas para el banner de la página de inicio de Lumen Tea Co. (inventadas, descritas en texto):\nA — Imagen generada: manos con una taza junto a una ventana; mirando de cerca, una mano tiene seis dedos.\nB — Imagen generada: una lata de té sobre un escritorio; la etiqueta tiene letras falsas ilegibles, y la lata no es igual al producto real.\nC — Foto de banco de una taza humeante, descargada el año pasado de un sitio gratuito; no se guardó la página de la licencia y el sitio ya no muestra la foto.\nD — Foto de la propia clienta de la lata real: producto correcto, algo subexpuesta, 4000 × 2600 px.\nReglas (inventadas): el contrato del estudio dice que el cliente tiene que aprobar toda imagen generada; el banner necesita al menos 1920 × 600 px; cualquier producto que aparezca tiene que ser la lata real."
+        },
+        "worked_example": {
+          "en": "Example decision (FUTURO example): D is the base: real product, the client’s own photo, enough resolution; brighten it and send it for approval. B is rejected: it shows a tin that isn’t the real product, with fake lettering. A is rejected unless it is regenerated, inspected again at 100% and approved by the client. C is not used: without the license record, the right to use it can’t be shown.\nWhat checking caught: the AI rated A “ready to use” and said C was “free, so fine”; zooming to 100% found the sixth finger, and looking for the license record showed there was none.",
+          "es": "Ejemplo de decisión (ejemplo de FUTURO): D es la base: producto real, foto de la propia clienta, resolución suficiente; se aclara y se manda a aprobar. B se descarta: muestra una lata que no es el producto real, con letras falsas. A se descarta salvo que se genere de nuevo, se revise otra vez al 100 % y la apruebe la clienta. C no se usa: sin el registro de la licencia, no se puede demostrar el derecho a usarla.\nQué detectó la revisión: la IA calificó A como «lista para usar» y dijo que C era «gratis, así que está bien»; ampliar al 100 % mostró el sexto dedo, y no apareció ningún registro de licencia."
+        },
+        "common_mistakes": [
+          {
+            "en": "Judging images only as thumbnails.",
+            "es": "Juzgar las imágenes solo en miniatura."
+          },
+          {
+            "en": "Assuming “free download” means free to use commercially.",
+            "es": "Dar por hecho que «descarga gratuita» significa libre para uso comercial."
+          },
+          {
+            "en": "Using a generated image that shows a product that doesn’t exist.",
+            "es": "Usar una imagen generada que muestra un producto que no existe."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Every image was inspected at 100%, and its defects are listed.",
+            "es": "Cada imagen se revisó al 100 %, y sus defectos están listados."
+          },
+          {
+            "en": "Each image you keep has a recorded license or owner.",
+            "es": "Cada imagen que conservas tiene registrada una licencia o un dueño."
+          },
+          {
+            "en": "The chosen image meets the size rule and the real-product rule.",
+            "es": "La imagen elegida cumple la regla de tamaño y la de producto real."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Build an image-intake log and an inspection checklist your studio can use on every project.",
+            "es": "Armar un registro de ingreso de imágenes y una lista de revisión que tu estudio pueda usar en cada proyecto."
+          },
+          "steps": [
+            {
+              "en": "Ask for a log template with source, license or owner, date, approval and defects found.",
+              "es": "Pide una plantilla de registro con origen, licencia o dueño, fecha, aprobación y defectos encontrados."
+            },
+            {
+              "en": "Ask for an inspection checklist for generated images (hands, text, product accuracy, artifacts).",
+              "es": "Pide una lista de revisión para imágenes generadas (manos, texto, fidelidad del producto, artefactos)."
+            },
+            {
+              "en": "Run both on four new invented candidates and note what the checklist misses.",
+              "es": "Usa las dos con cuatro candidatas inventadas nuevas y anota qué se le escapa a la lista."
+            }
+          ],
+          "prompt": {
+            "en": "Create an image-intake log with columns for [fields] and an inspection checklist for [type of images]. For generated images, include checks for hands, text, product accuracy and artifacts. For every image, require a license or owner record before use. Candidates: [descriptions]. Fill in the log and mark anything that blocks use.",
+            "es": "Crea un registro de ingreso de imágenes con columnas para [campos] y una lista de revisión para [tipo de imágenes]. Para las imágenes generadas, incluye controles de manos, texto, fidelidad del producto y artefactos. Para toda imagen, exige un registro de licencia o de dueño antes de usarla. Candidatas: [descripciones]. Completa el registro y marca todo lo que impida usarlas."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Use the log for every image on your next client project, with tools your studio and client have approved, and attach it to the client approval.",
+            "es": "Usa el registro con cada imagen de tu próximo proyecto para un cliente, con herramientas que tu estudio y el cliente aprobaron, y adjúntalo a la aprobación del cliente."
+          },
+          "simulated": {
+            "en": "Describe four invented images for a second fictional client (for example, a bike shop) with one license gap and one generated defect, and run the checklist.",
+            "es": "Describe cuatro imágenes inventadas para un segundo cliente ficticio (por ejemplo, un taller de bicicletas) con un hueco de licencia y un defecto de generación, y usa la lista."
+          }
+        },
+        "privacy": {
+          "en": "Don’t upload client photos, unreleased products or people’s faces to unapproved tools, and never use real logos or copyrighted images as references.",
+          "es": "No subas fotos de clientes, productos que todavía no salieron ni caras de personas a herramientas no aprobadas, y nunca uses logotipos reales ni imágenes con derechos de autor como referencia."
+        },
+        "starter_prompt": {
+          "en": "I work as a graphic designer and I'm practising with four invented image candidates for a homepage banner. Assess each one against the rules in the material: visible defects, usage rights, the minimum size, whether the product shown is the real one, and what needs client approval.\nFor each candidate, say use, fix or reject, and quote the line of the description or the rule behind your verdict.\nDo not assume anything about rights or approval that the material doesn't state.\nEnd by telling me what you are least sure about.\n\n{material}",
+          "es": "Trabajo como diseñador/a gráfico/a y estoy practicando con cuatro imágenes candidatas inventadas para un banner de inicio. Evalúa cada una contra las reglas del material: defectos visibles, derechos de uso, el tamaño mínimo, si el producto que aparece es el real y qué necesita aprobación del cliente.\nPara cada candidata, di usar, arreglar o descartar, y cita la línea de la descripción o la regla que respalda tu decisión.\nNo des por sentado nada sobre derechos o aprobaciones que el material no diga.\nAl final, dime de qué estás menos seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "unsupported_conclusion",
+          "ai_answer": {
+            "en": "Banner candidates:\nD — Use as the base: the client's own photo of the real tin, 4000 × 2600 px, above the 1920 × 600 px minimum. Slightly underexposed; brighten it and send it for approval.\nA — Fix or reject: one hand has six fingers. It would need regenerating, inspecting again at 100% and approval by the client, as the studio contract requires for generated images.\nB — Reject: the tin doesn't match the real product and the label has fake lettering; the rules say any product shown must be the real tin.\nC — Use as a backup: it came from a free site, so there is no licensing issue and no cost.\nLeast sure: how much brightening D can take before it looks grainy at banner size.",
+            "es": "Candidatas para el banner:\nD — Usar como base: foto de la propia clienta de la lata real, 4000 × 2600 px, por encima del mínimo de 1920 × 600 px. Algo subexpuesta; aclararla y enviarla para aprobación.\nA — Arreglar o descartar: una mano tiene seis dedos. Habría que volver a generarla, revisarla otra vez al 100 % y que la apruebe la clienta, como exige el contrato del estudio para las imágenes generadas.\nB — Descartar: la lata no es igual al producto real y la etiqueta tiene letras falsas; las reglas dicen que cualquier producto que aparezca tiene que ser la lata real.\nC — Usar como reserva: viene de un sitio gratuito, así que no hay problema de licencia ni costo.\nDe lo que estoy menos seguro: cuánto se puede aclarar D antes de que se vea granulada en tamaño banner."
+          },
+          "question": {
+            "en": "Which verdict is not supported by the material?",
+            "es": "¿Qué decisión no está respaldada por el material?"
+          },
+          "options": [
+            {
+              "en": "D: at 4000 × 2600 px it is too small for the banner.",
+              "es": "La D: con 4000 × 2600 px es demasiado chica para el banner."
+            },
+            {
+              "en": "B: it could be used as long as the client approves it.",
+              "es": "La B: se podría usar siempre que la clienta la apruebe."
+            },
+            {
+              "en": "C: a free download is not proof of the right to use it; the license page wasn't saved and the site no longer lists the photo.",
+              "es": "La C: una descarga gratuita no prueba el derecho de uso; no se guardó la página de la licencia y el sitio ya no muestra la foto."
+            }
+          ],
+          "correct": 2,
+          "feedback": {
+            "what": {
+              "en": "The AI called C usable because it “came from a free site, so there is no licensing issue”. The material says the license page wasn't saved and the site no longer lists the photo.",
+              "es": "La IA consideró usable la C porque «viene de un sitio gratuito, así que no hay problema de licencia». El material dice que no se guardó la página de la licencia y que el sitio ya no muestra la foto."
+            },
+            "why": {
+              "en": "On a client's commercial homepage, an image whose right to use can't be shown exposes the client and the studio if the owner ever claims it.",
+              "es": "En la página comercial de un cliente, una imagen cuyo derecho de uso no se puede demostrar expone al cliente y al estudio si alguna vez el autor la reclama."
+            },
+            "check": {
+              "en": "For each image, ask where the proof of the right to use it is: D is the client's own photo; C has no saved license record at all.",
+              "es": "Para cada imagen, pregúntate dónde está la prueba del derecho de uso: la D es foto de la propia clienta; la C no tiene ningún registro de licencia guardado."
+            },
+            "fix": {
+              "en": "Mark C as not usable until a license record exists, and ask the AI to name the evidence of rights for every image it recommends.",
+              "es": "Marca la C como no usable hasta que exista un registro de licencia, y pide a la IA que nombre la prueba de derechos de cada imagen que recomiende."
+            },
+            "lesson": {
+              "en": "No saved license record means no proven right to use, whatever the site said at the time.",
+              "es": "Sin registro de licencia guardado no hay derecho de uso demostrado, diga lo que haya dicho el sitio en su momento."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "it came from a free site, so there is no licensing issue and no cost",
+              "es": "viene de un sitio gratuito, así que no hay problema de licencia ni costo"
+            },
+            "material": {
+              "en": "the license page wasn’t saved and the site no longer lists the photo",
+              "es": "no se guardó la página de la licencia y el sitio ya no muestra la foto"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "graphic-designer:t6",
+      "statement": {
+        "en": "Prepare digital files for printing.",
+        "es": "Preparar los archivos digitales para imprenta."
+      },
+      "onet_task_id": "23970",
+      "onet_importance": 4.45,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "review",
+      "mode_note": {
+        "en": "AI can turn the printer's specifications into a checklist and help you read a preflight report. You check the actual file in your design software and approve the proof.",
+        "es": "La IA puede convertir las especificaciones de la imprenta en una lista de control y ayudarte a leer un informe de verificación previa. Tú revisas el archivo real en tu programa de diseño y apruebas la prueba."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Use AI as a second pair of eyes on a check you already do, without handing it the decision.",
+          "es": "Usar la IA como un segundo par de ojos en un control que ya haces, sin darle la decisión."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "An invented print file for a two-sided A5 flyer: images at 72 dpi, colors in RGB, no bleed and one font not embedded. The invented printer's spec sheet asks for 300 dpi, CMYK and 3 mm bleed.",
+          "es": "Un archivo inventado para imprimir un volante A5 a dos caras: imágenes a 72 ppp, colores en RGB, sin sangrado y una fuente sin incrustar. La ficha técnica de la imprenta inventada pide 300 ppp, CMYK y 3 mm de sangrado."
+        },
+        "steps": [
+          {
+            "en": "Look at the invented document: An invented print file for a two-sided A5 flyer: images at 72 dpi, colors in RGB, no bleed and one font not embedded. The invented printer's spec sheet asks for 300 dpi, CMYK and 3 mm bleed.",
+            "es": "Mira el documento inventado: Un archivo inventado para imprimir un volante A5 a dos caras: imágenes a 72 ppp, colores en RGB, sin sangrado y una fuente sin incrustar. La ficha técnica de la imprenta inventada pide 300 ppp, CMYK y 3 mm de sangrado."
+          },
+          {
+            "en": "Do your usual check first and list the problems you find.",
+            "es": "Haz primero tu control habitual y lista los problemas que encuentras."
+          },
+          {
+            "en": "Give the assistant the document and your checklist, and ask it to find problems with the exact line of each.",
+            "es": "Dale al asistente el documento y tu lista de control, y pídele que encuentre problemas indicando la línea exacta de cada uno."
+          },
+          {
+            "en": "Compare: which problems did it find that you missed, and which did it invent?",
+            "es": "Compara: ¿qué problemas encontró que se te pasaron, y cuáles inventó?"
+          }
+        ],
+        "output": {
+          "en": "A merged list of real problems, and a note of the AI's false alarms.",
+          "es": "Una lista unificada de problemas reales, y una nota de las falsas alarmas de la IA."
+        },
+        "review": {
+          "en": "Only problems you can point to in the document count. The approval decision is yours.",
+          "es": "Solo cuentan los problemas que puedes señalar en el documento. La decisión de aprobar es tuya."
+        },
+        "success": {
+          "en": "You know whether the AI helps this check (finds real issues) or only adds noise.",
+          "es": "Sabes si la IA ayuda en este control (encuentra problemas reales) o solo agrega ruido."
+        },
+        "mobile": {
+          "en": "Paste a short section only; do the full review on a computer.",
+          "es": "Pega solo una sección corta; haz la revisión completa en la computadora."
+        },
+        "prompt": {
+          "en": "Act as a careful second reviewer for someone whose role is: graphic designer.\nChecklist: [paste your checklist].\nInvented document: [paste the practice material].\nList every possible problem with the exact line and which checklist item it breaks. If you are not sure, say \"uncertain\". Do not rewrite the document.",
+          "es": "Actúa como segundo revisor cuidadoso para una persona que trabaja como diseñador/a gráfico/a.\nLista de control: [pega tu lista].\nDocumento inventado: [pega el material de práctica].\nLista cada posible problema con la línea exacta y qué punto de la lista incumple. Si no estás seguro, di «dudoso». No reescribas el documento."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Turn a printer’s specifications into a checklist with AI help, and confirm every item in the actual file before you send it.",
+          "es": "Convertir las especificaciones de la imprenta en una lista de control con ayuda de IA, y confirmar cada punto en el archivo real antes de enviarlo."
+        },
+        "skills": [
+          "verify",
+          "procedure"
+        ],
+        "prerequisites": [
+          "verify"
+        ],
+        "assist": {
+          "en": "An AI assistant can turn a spec sheet into a checklist, compare it with a preflight report and explain each mismatch in plain words.",
+          "es": "Un asistente de IA puede convertir una ficha técnica en lista de control, compararla con un informe de verificación previa y explicar cada diferencia en palabras simples."
+        },
+        "human_responsibility": {
+          "en": "You check the actual file in your design software, fix the issues at the source, rerun the preflight and approve the printer’s proof yourself.",
+          "es": "Tú revisas el archivo real en tu programa de diseño, corriges los problemas en el origen, vuelves a hacer la verificación previa y apruebas tú la prueba de la imprenta."
+        },
+        "practice_data": {
+          "en": "Print file (invented): “riverbend-flyer-v3.pdf”, two-sided A5 flyer.\nPreflight summary: page 148 × 210 mm, no bleed; 3 images at 72 dpi (cover photo, map, team photo); color mode RGB; fonts: 2 embedded, 1 not embedded (“body regular”); one thin rule at 0.1 pt.\nPrinter spec sheet (invented): A5 trimmed; 3 mm bleed on every side; images 300 dpi at final size; CMYK; all fonts embedded or outlined; minimum line weight 0.25 pt; PDF/X preferred.\nDeadline: files to the printer by Thursday 12:00.\nAvailable: the original high-resolution photos are in the client’s shared folder.",
+          "es": "Archivo de imprenta (inventado): «riverbend-volante-v3.pdf», volante A5 a dos caras.\nResumen de la verificación previa: página de 148 × 210 mm, sin sangrado; 3 imágenes a 72 ppp (foto de portada, mapa, foto del equipo); modo de color RGB; fuentes: 2 incrustadas, 1 sin incrustar («texto regular»); un filete fino de 0,1 pt.\nFicha técnica de la imprenta (inventada): A5 refilado; 3 mm de sangrado en cada lado; imágenes a 300 ppp al tamaño final; CMYK; todas las fuentes incrustadas o convertidas a trazos; grosor mínimo de línea 0,25 pt; PDF/X de preferencia.\nPlazo: archivos en la imprenta el jueves a las 12:00.\nDisponible: las fotos originales en alta resolución están en la carpeta compartida del cliente."
+        },
+        "worked_example": {
+          "en": "Example checklist result (FUTURO example): 1 Size: add 3 mm bleed on every side → document 154 × 216 mm, background images extended. 2 Images: all three at 72 dpi → replace with the high-resolution originals; upscaling is not a fix. 3 Color: convert to CMYK with the printer’s profile and check the cover photo on a proof. 4 Fonts: embed “body regular”. 5 Line: 0.1 pt rule → 0.25 pt. 6 Export as PDF/X, rerun the preflight, approve the printer’s proof.\nWhat checking caught: the AI’s checklist skipped the 0.1 pt line and gave 151 × 213 mm, adding 3 mm once instead of on each side; comparing it with the spec line by line caught both.",
+          "es": "Ejemplo de resultado de la lista (ejemplo de FUTURO): 1 Tamaño: 3 mm de sangrado por lado → documento de 154 × 216 mm, fondos extendidos. 2 Imágenes a 72 ppp → reemplazar por los originales en alta; agrandarlas no sirve. 3 Color: CMYK con el perfil de la imprenta; revisar la portada en una prueba. 4 Fuentes: incrustar «texto regular». 5 Línea: filete de 0,1 pt → 0,25 pt. 6 PDF/X, nueva verificación previa, aprobar la prueba.\nQué detectó la revisión: la lista de la IA omitía el filete y daba 151 × 213 mm (3 mm una sola vez, no por lado); compararla línea por línea con la ficha detectó las dos cosas."
+        },
+        "common_mistakes": [
+          {
+            "en": "Trusting the checklist without reopening the file.",
+            "es": "Confiar en la lista sin volver a abrir el archivo."
+          },
+          {
+            "en": "Upscaling low-resolution images instead of getting the originals.",
+            "es": "Agrandar imágenes de baja resolución en lugar de conseguir los originales."
+          },
+          {
+            "en": "Forgetting that bleed is added on every side.",
+            "es": "Olvidar que el sangrado se suma en cada lado."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Every line of the spec sheet has a matching line in your checklist.",
+            "es": "Cada línea de la ficha técnica tiene su línea en tu lista."
+          },
+          {
+            "en": "Each fix was confirmed by a new preflight of the file.",
+            "es": "Cada corrección se confirmó con una nueva verificación previa del archivo."
+          },
+          {
+            "en": "Your bleed arithmetic is shown and correct.",
+            "es": "La cuenta del sangrado está a la vista y es correcta."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Build a reusable preflight routine for your studio: spec sheet in, checklist and handoff note out.",
+            "es": "Armar una rutina de verificación previa reutilizable para tu estudio: entra la ficha técnica, sale la lista de control y una nota de entrega."
+          },
+          "steps": [
+            {
+              "en": "Ask the assistant to turn any spec sheet into a table: requirement, how to check it in your design software, current value, PASS or FAIL.",
+              "es": "Pide al asistente que convierta cualquier ficha técnica en una tabla: requisito, cómo comprobarlo en tu programa de diseño, valor actual, CUMPLE o NO CUMPLE."
+            },
+            {
+              "en": "Test it with a second invented spec (different bleed and paper) and check that every value updates.",
+              "es": "Pruébala con una segunda ficha inventada (otro sangrado y otro papel) y comprueba que se actualiza cada valor."
+            },
+            {
+              "en": "Write a 5-line handoff note template for the printer.",
+              "es": "Escribe una plantilla de nota de entrega de 5 líneas para la imprenta."
+            }
+          ],
+          "prompt": {
+            "en": "Printer spec: [spec]. Preflight report: [report]. Build a table with each requirement, how to check it in [design software], the current value from the report and PASS/FAIL. Show any arithmetic (bleed, sizes). Don’t skip requirements that pass. Then list the fixes in the order I should do them.",
+            "es": "Ficha de la imprenta: [ficha]. Informe de verificación previa: [informe]. Arma una tabla con cada requisito, cómo comprobarlo en [programa de diseño], el valor actual según el informe y CUMPLE/NO CUMPLE. Muestra cualquier cuenta (sangrado, tamaños). No omitas los requisitos que se cumplen. Después lista las correcciones en el orden en que conviene hacerlas."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Use the routine on your next client print job, with your studio’s approved tool, and still approve the printer’s proof yourself.",
+            "es": "Usa la rutina en tu próximo trabajo de imprenta para un cliente, con la herramienta aprobada de tu estudio, y sigue aprobando tú la prueba de la imprenta."
+          },
+          "simulated": {
+            "en": "Invent a spec sheet for a folded brochure with a different bleed and paper, and run the routine on an invented preflight report.",
+            "es": "Inventa una ficha técnica para un folleto plegado con otro sangrado y otro papel, y usa la rutina con un informe de verificación previa inventado."
+          }
+        },
+        "privacy": {
+          "en": "Print files can contain unreleased client content: share the preflight summary and the spec, not the file, with any tool your studio hasn’t approved.",
+          "es": "Los archivos de imprenta pueden tener contenido de clientes que todavía no salió: comparte el resumen de la verificación y la ficha, no el archivo, con cualquier herramienta que tu estudio no aprobó."
+        },
+        "starter_prompt": {
+          "en": "I work as a graphic designer and I'm practising with an invented print file and an invented printer spec sheet. Turn the spec sheet into a checklist and compare it, item by item, with the preflight summary below.\nFor each spec item, quote the requirement, quote what the file has, say pass or fix, and describe the fix. Show the calculation for any measurement.\nDo not mark anything as done; this is a list for me to work through and confirm in the actual file.\nEnd by telling me what you are least sure about.\n\n{material}",
+          "es": "Trabajo como diseñador/a gráfico/a y estoy practicando con un archivo de imprenta inventado y una ficha técnica de imprenta inventada. Convierte la ficha en una lista de control y compárala, punto por punto, con el resumen de la verificación previa de abajo.\nPara cada punto de la ficha, cita el requisito, cita lo que tiene el archivo, di si pasa o hay que corregirlo, y describe la corrección. Muestra la cuenta de cualquier medida.\nNo marques nada como hecho; es una lista para que yo la trabaje y la confirme en el archivo real.\nAl final, dime de qué estás menos seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "calculation",
+          "ai_answer": {
+            "en": "Checklist against the printer's spec:\n1. Bleed: spec says 3 mm on every side; file is 148 × 210 mm with no bleed. Fix: 148 + 3 = 151, 210 + 3 = 213, so document 151 × 213 mm, with backgrounds extended.\n2. Images: spec says 300 dpi at final size; all three are at 72 dpi. Fix: use the high-resolution originals from the client's shared folder; don't upscale.\n3. Color: spec says CMYK; file is RGB. Fix: convert with the printer's profile and check the cover photo on a proof.\n4. Fonts: “body regular” is not embedded. Fix: embed it or convert it to outlines.\n5. Lines: minimum 0.25 pt; one rule is 0.1 pt. Fix: thicken it to 0.25 pt.\n6. Export as PDF/X, rerun the preflight and approve the printer's proof before Thursday 12:00.\nLeast sure: whether the map is a photo or a vector graphic.",
+            "es": "Lista de control según la ficha de la imprenta:\n1. Sangrado: la ficha pide 3 mm en cada lado; el archivo es de 148 × 210 mm sin sangrado. Corrección: 148 + 3 = 151, 210 + 3 = 213, así que documento de 151 × 213 mm, con los fondos extendidos.\n2. Imágenes: la ficha pide 300 ppp al tamaño final; las tres están a 72 ppp. Corrección: usar los originales en alta resolución de la carpeta del cliente; no agrandarlas.\n3. Color: la ficha pide CMYK; el archivo está en RGB. Corrección: convertir con el perfil de la imprenta y controlar la portada en una prueba.\n4. Fuentes: «texto regular» no está incrustada. Corrección: incrustarla o convertirla a trazos.\n5. Líneas: mínimo 0,25 pt; un filete es de 0,1 pt. Corrección: llevarlo a 0,25 pt.\n6. Exportar como PDF/X, repetir la verificación y aprobar la prueba antes del jueves a las 12:00.\nDe lo que estoy menos seguro: si el mapa es una foto o un gráfico vectorial."
+          },
+          "question": {
+            "en": "Which item in the AI's checklist is wrong?",
+            "es": "¿Qué punto de la lista de la IA está mal?"
+          },
+          "options": [
+            {
+              "en": "Images: it should upscale the 72 dpi images to 300 dpi instead of fetching the originals.",
+              "es": "Imágenes: debería agrandar las imágenes de 72 ppp a 300 ppp en lugar de buscar los originales."
+            },
+            {
+              "en": "Size and bleed: 3 mm on every side adds 6 mm to each dimension, so the document should be 154 × 216 mm, not 151 × 213 mm.",
+              "es": "Tamaño y sangrado: 3 mm en cada lado suman 6 mm en cada medida, así que el documento debería ser de 154 × 216 mm, no de 151 × 213 mm."
+            },
+            {
+              "en": "Lines: the 0.1 pt rule can stay, because 0.25 pt is only a preference.",
+              "es": "Líneas: el filete de 0,1 pt puede quedar, porque 0,25 pt es solo una preferencia."
+            }
+          ],
+          "correct": 1,
+          "feedback": {
+            "what": {
+              "en": "The AI added the 3 mm bleed once per dimension and got 151 × 213 mm. Bleed goes on every side: 148 + 3 + 3 = 154 and 210 + 3 + 3 = 216, so 154 × 216 mm.",
+              "es": "La IA sumó los 3 mm de sangrado una sola vez por medida y obtuvo 151 × 213 mm. El sangrado va en cada lado: 148 + 3 + 3 = 154 y 210 + 3 + 3 = 216, así que 154 × 216 mm."
+            },
+            "why": {
+              "en": "With bleed on only two sides, trimming can leave thin white edges on the other two, and the printer may reject the file close to the Thursday deadline.",
+              "es": "Con sangrado solo en dos lados, el corte puede dejar bordes blancos finos en los otros dos, y la imprenta puede rechazar el archivo cerca del plazo del jueves."
+            },
+            "check": {
+              "en": "Reread “3 mm bleed on every side” and draw the page: one 3 mm strip on the left and one on the right, one at the top and one at the bottom.",
+              "es": "Relee «3 mm de sangrado en cada lado» y dibuja la página: una franja de 3 mm a la izquierda y otra a la derecha, una arriba y otra abajo."
+            },
+            "fix": {
+              "en": "Set the document to 154 × 216 mm, and ask the AI to show bleed as four separate sides before giving a total size.",
+              "es": "Configura el documento en 154 × 216 mm y pide a la IA que muestre el sangrado como cuatro lados separados antes de dar una medida total."
+            },
+            "lesson": {
+              "en": "For any measurement in a checklist, redo the arithmetic yourself from the spec's exact words.",
+              "es": "En cualquier medida de una lista de control, rehaz tú la cuenta a partir de las palabras exactas de la ficha."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "148 + 3 = 151, 210 + 3 = 213",
+              "es": "148 + 3 = 151, 210 + 3 = 213"
+            },
+            "material": {
+              "en": "3 mm bleed on every side",
+              "es": "3 mm de sangrado en cada lado"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "graphic-designer:t7",
+      "statement": {
+        "en": "Confer with clients to discuss and determine layout design.",
+        "es": "Reunirse con clientes para definir el diseño."
+      },
+      "onet_task_id": "305",
+      "onet_importance": 4.28,
+      "source_id": "onet-31-tasks",
+      "mode": "presence",
+      "archetype": "people",
+      "mode_note": {
+        "en": "Agreeing on a design with a client is a live conversation. AI can help you rehearse and prepare clear options; reading the client and deciding what to propose is up to you.",
+        "es": "Acordar un diseño con un cliente es una conversación en vivo. La IA puede ayudarte a ensayar y a preparar opciones claras; leer al cliente y decidir qué proponer te toca a ti."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Prepare for a conversation that only you can have, using AI to rehearse and anticipate.",
+          "es": "Prepararte para una conversación que solo tú puedes tener, usando la IA para ensayar y anticipar."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "The invented owner of Fernhill Ceramics now wants the catalog cover to show all 24 products at once, while the brief you both signed says one featured piece. The print deadline is in 10 days.",
+          "es": "El dueño inventado de Fernhill Ceramics ahora quiere que la portada del catálogo muestre los 24 productos a la vez, aunque el brief que firmaron dice una sola pieza destacada. La entrega a imprenta es en 10 días."
+        },
+        "steps": [
+          {
+            "en": "Read the invented situation: The invented owner of Fernhill Ceramics now wants the catalog cover to show all 24 products at once, while the brief you both signed says one featured piece. The print deadline is in 10 days.",
+            "es": "Lee la situación inventada: El dueño inventado de Fernhill Ceramics ahora quiere que la portada del catálogo muestre los 24 productos a la vez, aunque el brief que firmaron dice una sola pieza destacada. La entrega a imprenta es en 10 días."
+          },
+          {
+            "en": "Write what you want the other person to understand or agree to, and what you will not concede.",
+            "es": "Escribe qué quieres que la otra persona entienda o acepte, y en qué no vas a ceder."
+          },
+          {
+            "en": "Ask the assistant to play the other person, with realistic objections, for five exchanges.",
+            "es": "Pídele al asistente que haga de la otra persona, con objeciones realistas, durante cinco intercambios."
+          },
+          {
+            "en": "Write the two sentences that worked best and the objection you weren't ready for.",
+            "es": "Escribe las dos frases que mejor funcionaron y la objeción para la que no estabas preparado/a."
+          }
+        ],
+        "output": {
+          "en": "A one-page preparation note: goal, limits, two key sentences, one hard objection and your answer.",
+          "es": "Una nota de preparación de una página: objetivo, límites, dos frases clave, una objeción difícil y tu respuesta."
+        },
+        "review": {
+          "en": "The real conversation is yours: listen to the actual person, not the rehearsal.",
+          "es": "La conversación real es tuya: escucha a la persona real, no al ensayo."
+        },
+        "success": {
+          "en": "You feel better prepared and have an answer for the hardest objection.",
+          "es": "Te sientes mejor preparado/a y tienes una respuesta para la objeción más difícil."
+        },
+        "mobile": {
+          "en": "Use the voice mode of the assistant's app to rehearse out loud.",
+          "es": "Usa el modo de voz de la app del asistente para ensayar en voz alta."
+        },
+        "prompt": {
+          "en": "Help me rehearse. My role: graphic designer. Invented situation: [paste the practice material].\nYou play [the other person], with realistic objections. After five exchanges, stop and tell me: what worked, what sounded defensive, and one objection I haven't answered well.",
+          "es": "Ayúdame a ensayar. Trabajo como diseñador/a gráfico/a. Situación inventada: [pégala].\nTú haces de [la otra persona], con objeciones realistas. Después de cinco intercambios, para y dime: qué funcionó, qué sonó a la defensiva y una objeción que no respondí bien."
+        }
+      }
+    },
+    {
+      "id": "graphic-designer:t8",
+      "statement": {
+        "en": "Research the target audience of projects.",
+        "es": "Investigar al público destinatario de cada proyecto."
+      },
+      "onet_task_id": "23971",
+      "onet_importance": 4.25,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "summarize",
+      "mode_note": {
+        "en": "AI can group interview notes into patterns quickly, but it may turn a single comment into a trend. Each finding you use must point to the notes it comes from.",
+        "es": "La IA puede agrupar rápido notas de entrevistas en patrones, pero puede convertir un comentario aislado en una tendencia. Cada hallazgo que uses tiene que señalar las notas de donde sale."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Turn long material into the few points that matter, and catch what a summary leaves out.",
+          "es": "Convertir material largo en los pocos puntos que importan, y detectar lo que un resumen deja afuera."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "Invented notes from 12 short interviews with Fernhill Ceramics customers: most buy gifts, several say the website is hard to read on a phone, two found the shop at a weekend market, and one wants larger product photos.",
+          "es": "Notas inventadas de 12 entrevistas breves a clientes de Fernhill Ceramics: la mayoría compra para regalar, varios dicen que el sitio web se lee mal en el celular, dos conocieron la tienda en una feria de fin de semana y uno quiere fotos de producto más grandes."
+        },
+        "steps": [
+          {
+            "en": "Read the invented material: Invented notes from 12 short interviews with Fernhill Ceramics customers: most buy gifts, several say the website is hard to read on a phone, two found the shop at a weekend market, and one wants larger product photos.",
+            "es": "Lee el material inventado: Notas inventadas de 12 entrevistas breves a clientes de Fernhill Ceramics: la mayoría compra para regalar, varios dicen que el sitio web se lee mal en el celular, dos conocieron la tienda en una feria de fin de semana y uno quiere fotos de producto más grandes."
+          },
+          {
+            "en": "Before using AI, write the three points you think matter most.",
+            "es": "Antes de usar IA, escribe los tres puntos que te parecen más importantes."
+          },
+          {
+            "en": "Ask the assistant for a summary in the shape the reader needs (the worked example shows one), quoting the line each point comes from.",
+            "es": "Pídele al asistente un resumen con la forma que necesita quien lo va a leer (el ejemplo resuelto muestra una), citando la línea de donde sale cada punto."
+          },
+          {
+            "en": "Compare its summary with your three points. Find anything it missed, added or overstated.",
+            "es": "Compara su resumen con tus tres puntos. Busca lo que omitió, agregó o exageró."
+          }
+        ],
+        "output": {
+          "en": "A short summary in the shape the reader needs, with the source line for each point, and a note of what the AI missed.",
+          "es": "Un resumen breve con la forma que necesita quien lo va a leer, con la línea de origen de cada punto, y una nota de lo que omitió la IA."
+        },
+        "review": {
+          "en": "Every point must trace back to a line in the material. Anything without a source is deleted.",
+          "es": "Cada punto tiene que salir de una línea del material. Lo que no tenga fuente se borra."
+        },
+        "success": {
+          "en": "Someone who didn't read the material could act on your summary without being misled.",
+          "es": "Alguien que no leyó el material podría actuar con tu resumen sin que lo induzca a error."
+        },
+        "mobile": {
+          "en": "Paste the material into the phone app; use the voice note for your own three points.",
+          "es": "Pega el material en la app del celular; usa una nota de voz para tus tres puntos."
+        },
+        "prompt": {
+          "en": "Summarize the invented material below for someone whose role is: graphic designer.\nUse the shape that reader needs: [for example 1) decisions, 2) open questions, 3) next steps with an owner — or a three-line handoff, or agreed / disputed / unknown].\nAfter each point, quote the exact line it comes from. If something is unclear, say so instead of guessing.\n\n[paste the practice material]",
+          "es": "Resume el material inventado de abajo para una persona que trabaja como diseñador/a gráfico/a.\nUsa la forma que necesita quien lo va a leer: [por ejemplo 1) decisiones, 2) preguntas abiertas, 3) próximos pasos con responsable — o un traspaso de tres líneas, o acordado / en disputa / sin saber].\nDespués de cada punto, cita la línea exacta de donde sale. Si algo no está claro, dilo en lugar de adivinar.\n\n[pega el material de práctica]"
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Group interview notes into findings with AI help, and make sure every finding says how many notes back it and which ones.",
+          "es": "Agrupar notas de entrevistas en hallazgos con ayuda de IA, y asegurarte de que cada hallazgo diga cuántas notas lo respaldan y cuáles."
+        },
+        "skills": [
+          "verify",
+          "brief"
+        ],
+        "prerequisites": [
+          "verify",
+          "privacy"
+        ],
+        "assist": {
+          "en": "An AI assistant can group notes into themes, count mentions and suggest questions for the next round of interviews.",
+          "es": "Un asistente de IA puede agrupar notas en temas, contar menciones y sugerir preguntas para la próxima ronda de entrevistas."
+        },
+        "human_responsibility": {
+          "en": "You recount every theme against the notes, keep single comments as questions rather than trends, and decide which findings shape the design.",
+          "es": "Tú vuelves a contar cada tema contra las notas, dejas los comentarios aislados como preguntas y no como tendencias, y decides qué hallazgos orientan el diseño."
+        },
+        "practice_data": {
+          "en": "Interview notes (invented), 12 Fernhill Ceramics customers:\n1 — Buys mugs as birthday gifts; shops on her phone at lunch; “the text is tiny”. 2 — Wedding gift; found the shop at the Saturday market.\n3 — Buys for herself; wants larger product photos to see the glaze. 4 — Gifts for colleagues; “couldn’t read the prices on my phone”.\n5 — Gift; ordered on a laptop, no problems. 6 — Found the shop at the Saturday market; gift for her mother.\n7 — Gift; “the site is hard to use on a phone, I gave up once”. 8 — Buys for her own kitchen; likes the newsletter.\n9 — Gift; wanted to know whether items are dishwasher safe. 10 — Gift; on her phone, “the menu kept closing”.\n11 — Buys for himself every season; no complaints. 12 — Gift; asked about gift wrapping.",
+          "es": "Notas de entrevistas (inventadas), 12 clientes de Fernhill Ceramics:\n1 — Compra tazas para regalar en cumpleaños; compra desde el celular en el almuerzo; «la letra es diminuta». 2 — Regalo de bodas; conoció la tienda en la feria del sábado.\n3 — Compra para ella; quiere fotos de producto más grandes para ver el esmalte. 4 — Regalos para colegas; «no pude leer los precios en el celular».\n5 — Regalo; pidió desde una portátil, sin problemas. 6 — Conoció la tienda en la feria del sábado; regalo para su madre.\n7 — Regalo; «el sitio es difícil de usar en el celular, una vez abandoné». 8 — Compra para su cocina; le gusta el boletín.\n9 — Regalo; quería saber si las piezas van al lavavajillas. 10 — Regalo; desde el celular, «el menú se cerraba solo».\n11 — Compra para él cada temporada; sin quejas. 12 — Regalo; preguntó por el envoltorio de regalo."
+        },
+        "worked_example": {
+          "en": "Example findings (FUTURO example): 1 Most buy gifts: 9 of 12 (notes 1, 2, 4, 5, 6, 7, 9, 10, 12). 2 Reading or using the site on a phone is a problem: 4 of 12 (1, 4, 7, 10). 3 The weekend market brought 2 customers (2, 6): worth asking about, too few to call a trend. Single mentions, kept as questions: larger photos (3), dishwasher information (9), gift wrapping (12).\nWhat checking caught: the AI listed “customers want bigger photos” as a main finding and wrote “most customers shop on mobile”; recounting showed one note and four notes behind them, so both were downgraded.",
+          "es": "Ejemplo de hallazgos (ejemplo de FUTURO): 1 La mayoría compra para regalar: 9 de 12 (notas 1, 2, 4, 5, 6, 7, 9, 10, 12). 2 Leer o usar el sitio en el celular es un problema: 4 de 12 (1, 4, 7, 10). 3 La feria trajo 2 clientes (2, 6): conviene preguntar más; son pocas para hablar de tendencia. Menciones aisladas, como preguntas: fotos más grandes (3), información sobre lavavajillas (9), envoltorio de regalo (12).\nQué detectó la revisión: la IA puso «los clientes quieren fotos más grandes» como hallazgo principal y escribió «la mayoría compra desde el celular»; al recontar tenían una y cuatro notas detrás, así que bajaron de nivel."
+        },
+        "common_mistakes": [
+          {
+            "en": "Turning a single comment into a “customers want…” finding.",
+            "es": "Convertir un comentario aislado en un hallazgo del tipo «los clientes quieren…»."
+          },
+          {
+            "en": "Reporting a theme without counting the notes behind it.",
+            "es": "Informar un tema sin contar las notas que lo respaldan."
+          },
+          {
+            "en": "Pasting interviewees’ names or contact details into an unapproved tool.",
+            "es": "Pegar nombres o datos de contacto de las personas entrevistadas en una herramienta no aprobada."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Every finding lists the note numbers it comes from.",
+            "es": "Cada hallazgo lista los números de nota de donde sale."
+          },
+          {
+            "en": "Your counts match the notes when you recount them.",
+            "es": "Tus cuentas coinciden con las notas cuando las vuelves a contar."
+          },
+          {
+            "en": "Single mentions are labeled as questions, not trends.",
+            "es": "Las menciones aisladas están rotuladas como preguntas, no como tendencias."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Turn the findings into design implications and a short, neutral follow-up interview guide.",
+            "es": "Convertir los hallazgos en consecuencias para el diseño y en una guía breve y neutral para una segunda ronda de entrevistas."
+          },
+          "steps": [
+            {
+              "en": "Ask the AI to link each finding to one design implication and mark how strong the evidence is.",
+              "es": "Pide a la IA que vincule cada hallazgo con una consecuencia para el diseño y marque qué tan fuerte es la evidencia."
+            },
+            {
+              "en": "Ask for 5 follow-up questions that test the weakest findings without leading the person.",
+              "es": "Pide 5 preguntas de seguimiento que pongan a prueba los hallazgos más débiles sin inducir la respuesta."
+            },
+            {
+              "en": "Check the questions yourself for leading wording and rewrite any that suggest the answer.",
+              "es": "Revisa tú las preguntas buscando frases que induzcan, y reescribe las que sugieren la respuesta."
+            }
+          ],
+          "prompt": {
+            "en": "Interview notes (numbered): [notes]. Group them into themes. For each theme, give the count and the note numbers. Label themes with fewer than [n] notes as QUESTION, not FINDING. Then suggest one design implication per finding and [n] neutral follow-up questions. Don’t add anything that isn’t in the notes.",
+            "es": "Notas de entrevistas (numeradas): [notas]. Agrúpalas en temas. Para cada tema, da la cantidad y los números de nota. Rotula como PREGUNTA, no como HALLAZGO, los temas con menos de [n] notas. Después sugiere una consecuencia para el diseño por hallazgo y [n] preguntas de seguimiento neutrales. No agregues nada que no esté en las notas."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Use the routine on notes from your next client research round, anonymized and in your studio’s approved tool, and share the counts with the client along with the findings.",
+            "es": "Usa la rutina con las notas de tu próxima ronda de investigación para un cliente, anonimizadas y en la herramienta aprobada de tu estudio, y comparte las cuentas con el cliente junto con los hallazgos."
+          },
+          "simulated": {
+            "en": "Write 10 invented interview notes for another fictional client (for example, a yoga studio) with one strong theme and two single mentions, and run the routine.",
+            "es": "Escribe 10 notas de entrevistas inventadas para otro cliente ficticio (por ejemplo, un estudio de yoga) con un tema fuerte y dos menciones aisladas, y usa la rutina."
+          }
+        },
+        "privacy": {
+          "en": "Interview notes can identify people: remove names, contact details and anything personal before using any tool, and use only approved tools for client research.",
+          "es": "Las notas de entrevistas pueden identificar a las personas: quita nombres, datos de contacto y todo lo personal antes de usar cualquier herramienta, y usa solo herramientas aprobadas para la investigación de clientes."
+        },
+        "starter_prompt": {
+          "en": "I work as a graphic designer and I'm practising with invented interview notes from a ceramics shop's customers. Group the notes below into findings for a website redesign.\nFor every finding, give the count (for example, 4 of 12) and list the note numbers behind it. Recount each one before you write it.\nKeep single mentions apart as open questions, not findings, and do not describe more people than the notes support.\nDo not copy any personal details into the findings.\nEnd by telling me what you are least sure about.\n\n{material}",
+          "es": "Trabajo como diseñador/a gráfico/a y estoy practicando con notas inventadas de entrevistas a clientes de una tienda de cerámica. Agrupa las notas de abajo en hallazgos para rediseñar el sitio web.\nPara cada hallazgo, da el conteo (por ejemplo, 4 de 12) y lista los números de nota que lo respaldan. Vuelve a contar cada uno antes de escribirlo.\nDeja aparte las menciones únicas como preguntas abiertas, no como hallazgos, y no describas a más personas de las que respaldan las notas.\nNo copies datos personales en los hallazgos.\nAl final, dime de qué estás menos seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "unsupported_conclusion",
+          "ai_answer": {
+            "en": "Findings from 12 interviews:\n1. Most buy gifts: 9 of 12 (notes 1, 2, 4, 5, 6, 7, 9, 10, 12).\n2. Most customers shop on their phone, and the site is hard to read or use there: 4 of 12 (notes 1, 4, 7, 10).\n3. The Saturday market brought 2 customers (notes 2, 6): worth asking about, too few to call a trend.\nSingle mentions, kept as open questions: larger product photos (3), dishwasher information (9), gift wrapping (12).\nNo problems reported: notes 5 (ordered on a laptop), 8 and 11.\nLeast sure: whether note 8's newsletter comment deserves its own finding.",
+            "es": "Hallazgos de 12 entrevistas:\n1. La mayoría compra para regalar: 9 de 12 (notas 1, 2, 4, 5, 6, 7, 9, 10, 12).\n2. La mayoría de los clientes compra desde el celular, y ahí el sitio cuesta leerlo o usarlo: 4 de 12 (notas 1, 4, 7, 10).\n3. La feria del sábado trajo 2 clientes (notas 2, 6): vale la pena preguntar, son muy pocos para hablar de tendencia.\nMenciones únicas, como preguntas abiertas: fotos de producto más grandes (3), información sobre lavavajillas (9), envoltorio de regalo (12).\nSin problemas: notas 5 (pidió desde una portátil), 8 y 11.\nDe lo que estoy menos seguro: si el comentario de la nota 8 sobre el boletín merece un hallazgo propio."
+          },
+          "question": {
+            "en": "Which finding says more than its notes support?",
+            "es": "¿Qué hallazgo dice más de lo que respaldan sus notas?"
+          },
+          "options": [
+            {
+              "en": "Finding 1: only 7 of the 12 notes mention a gift, so “most buy gifts” is overstated.",
+              "es": "El hallazgo 1: solo 7 de las 12 notas mencionan un regalo, así que «la mayoría compra para regalar» es exagerado."
+            },
+            {
+              "en": "Finding 3: the market should be a main finding, since it is how most customers found the shop.",
+              "es": "El hallazgo 3: la feria debería ser un hallazgo principal, porque es como la mayoría conoció la tienda."
+            },
+            {
+              "en": "Finding 2: it says “most customers shop on their phone”, but only 4 of 12 notes mention a phone.",
+              "es": "El hallazgo 2: dice «la mayoría de los clientes compra desde el celular», pero solo 4 de 12 notas mencionan el celular."
+            }
+          ],
+          "correct": 2,
+          "feedback": {
+            "what": {
+              "en": "Finding 2 opens with “Most customers shop on their phone” but counts 4 of 12 notes (1, 4, 7, 10). Four out of twelve is a third, not most.",
+              "es": "El hallazgo 2 empieza con «La mayoría de los clientes compra desde el celular» pero cuenta 4 de 12 notas (1, 4, 7, 10). Cuatro de doce es un tercio, no la mayoría."
+            },
+            "why": {
+              "en": "A redesign plan built on “most shop on mobile” can shift budget and priorities on a claim the research doesn't support, even though the phone problems are real.",
+              "es": "Un plan de rediseño basado en «la mayoría compra desde el celular» puede mover presupuesto y prioridades por una afirmación que la investigación no respalda, aunque los problemas en el celular sean reales."
+            },
+            "check": {
+              "en": "Compare each finding's wording (“most”, “many”, “some”) with its own count, and recount the notes that mention a phone.",
+              "es": "Compara la redacción de cada hallazgo («la mayoría», «muchos», «algunos») con su propio conteo, y vuelve a contar las notas que mencionan el celular."
+            },
+            "fix": {
+              "en": "Rewrite it as “Reading or using the site on a phone is a problem: 4 of 12 (1, 4, 7, 10)”, and ask the AI to use counts instead of words like “most”.",
+              "es": "Reescríbelo como «Leer o usar el sitio en el celular es un problema: 4 de 12 (1, 4, 7, 10)», y pide a la IA que use conteos en lugar de palabras como «la mayoría»."
+            },
+            "lesson": {
+              "en": "Make the words of a finding match its count.",
+              "es": "Haz que las palabras de un hallazgo coincidan con su conteo."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "Most customers shop on their phone",
+              "es": "La mayoría de los clientes compra desde el celular"
+            },
+            "material": {
+              "en": "12 Fernhill Ceramics customers",
+              "es": "12 clientes de Fernhill Ceramics"
+            }
+          }
+        }
+      }
+    }
+  ],
+  "exposure": {
+    "isco08": "2166",
+    "gradient": "Exposed: Gradient 2",
+    "mean": 0.49,
+    "highest": [
+      {
+        "task": "Creating two-dimensional and three-dimensional images depicting objects in motion or illustrating a process, using computer animation or modelling programmes",
+        "score": 0.61
+      },
+      {
+        "task": "Formulating design concepts for the subject to be communicated",
+        "score": 0.59
+      },
+      {
+        "task": "Preparing sketches, diagrams, illustrations and layouts to communicate design concepts",
+        "score": 0.56
+      }
+    ],
+    "lowest": [
+      {
+        "task": "Negotiating design solutions with clients, management, sales and production staff",
+        "score": 0.37
+      },
+      {
+        "task": "Supervising or carrying out production in the chosen media",
+        "score": 0.38
+      },
+      {
+        "task": "Determining the objectives and constraints of the design brief by consulting with clients and stakeholders",
+        "score": 0.41
+      }
+    ],
+    "source_id": "ilo-2025-genai-index"
+  },
+  "scenario": {
+    "en": "Practice setting: you work at Fernhill Studio, an invented six-person design studio that serves small businesses and nonprofits. Every name, brand and figure in these exercises is made up.",
+    "es": "Escenario de práctica: trabajas en Fernhill Studio, un estudio de diseño inventado de seis personas que trabaja para pequeñas empresas y organizaciones sin fines de lucro. Todos los nombres, marcas y cifras de estos ejercicios son inventados."
+  },
+  "sources": [
+    "onet-31-tasks",
+    "onet-31-ratings",
+    "onet-31-titles",
+    "futuro-editorial",
+    "ilo-2025-genai-index"
+  ],
+  "review": {
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

@@ -1,0 +1,1614 @@
+{
+  "id": "project-manager",
+  "status": "draft",
+  "family": "people",
+  "onet_soc": "13-1082.00",
+  "isco08": "2421",
+  "title": {
+    "en": "Project manager",
+    "es": "Gestor/a de proyectos"
+  },
+  "synonyms": {
+    "en": [
+      "Project Manager",
+      "IT Project Manager",
+      "Program Coordinator",
+      "Project Management Specialists",
+      "Fiber Project Manager",
+      "Implementation Project Manager",
+      "Project Management Consultant",
+      "Design Project Management Specialist",
+      "HR Project Manager",
+      "Movie Project Management Specialist",
+      "Planning Development Specialist",
+      "Project Admin",
+      "Project Controller",
+      "Project Coordinator",
+      "Project Delivery Manager",
+      "Project Management Manager",
+      "Project Management Technical Specialist",
+      "Project Management Tech",
+      "Technical PM"
+    ],
+    "es": [
+      "gestor de proyectos",
+      "gestora de proyectos",
+      "jefe de proyecto",
+      "jefa de proyecto",
+      "líder de proyecto",
+      "gerente de proyectos",
+      "project manager",
+      "coordinador de proyectos",
+      "coordinadora de proyectos",
+      "director de proyectos",
+      "directora de proyectos",
+      "responsable de proyectos",
+      "analista de proyectos",
+      "PMO"
+    ]
+  },
+  "summary": {
+    "en": "Turns a goal into a plan and keeps it on track: agrees on what is needed, organizes people and dates, and delivers the result.",
+    "es": "Convierte un objetivo en un plan y lo mantiene en marcha: acuerda qué se necesita, organiza personas y fechas, y entrega el resultado."
+  },
+  "tasks": [
+    {
+      "id": "project-manager:t1",
+      "statement": {
+        "en": "Communicate with key stakeholders to determine project requirements and objectives.",
+        "es": "Conversar con las partes interesadas para definir requisitos y objetivos del proyecto."
+      },
+      "onet_task_id": "21463",
+      "onet_importance": 4.54,
+      "source_id": "onet-31-tasks",
+      "mode": "presence",
+      "archetype": "people",
+      "mode_note": {
+        "en": "Agreeing on requirements is a live conversation where you read priorities and push back when needed. AI can help you prepare questions and rehearse; the agreement is written from what people actually said.",
+        "es": "Acordar requisitos es una conversación en vivo en la que lees prioridades y pones límites cuando hace falta. La IA puede ayudarte a preparar preguntas y a ensayar; el acuerdo se escribe a partir de lo que la gente realmente dijo."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Prepare for a conversation that only you can have, using AI to rehearse and anticipate.",
+          "es": "Prepararte para una conversación que solo tú puedes tener, usando la IA para ensayar y anticipar."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "Kickoff meeting with an invented client, Peakform Gyms: the owner wants a new member app “before summer”, the marketing lead wants live chat in it, and their IT contact says there is no budget for chat this year.",
+          "es": "Reunión de inicio con un cliente inventado, Peakform Gyms: el dueño quiere una nueva app para socios «antes del verano», la responsable de marketing quiere que tenga chat en vivo y su contacto de sistemas dice que este año no hay presupuesto para el chat."
+        },
+        "steps": [
+          {
+            "en": "Read the invented situation: Kickoff meeting with an invented client, Peakform Gyms: the owner wants a new member app “before summer”, the marketing lead wants live chat in it, and their IT contact says there is no budget for chat this year.",
+            "es": "Lee la situación inventada: Reunión de inicio con un cliente inventado, Peakform Gyms: el dueño quiere una nueva app para socios «antes del verano», la responsable de marketing quiere que tenga chat en vivo y su contacto de sistemas dice que este año no hay presupuesto para el chat."
+          },
+          {
+            "en": "Write what you want the other person to understand or agree to, and what you will not concede.",
+            "es": "Escribe qué quieres que la otra persona entienda o acepte, y en qué no vas a ceder."
+          },
+          {
+            "en": "Ask the assistant to play the other person, with realistic objections, for five exchanges.",
+            "es": "Pídele al asistente que haga de la otra persona, con objeciones realistas, durante cinco intercambios."
+          },
+          {
+            "en": "Write the two sentences that worked best and the objection you weren't ready for.",
+            "es": "Escribe las dos frases que mejor funcionaron y la objeción para la que no estabas preparado/a."
+          }
+        ],
+        "output": {
+          "en": "A one-page preparation note: goal, limits, two key sentences, one hard objection and your answer.",
+          "es": "Una nota de preparación de una página: objetivo, límites, dos frases clave, una objeción difícil y tu respuesta."
+        },
+        "review": {
+          "en": "The real conversation is yours: listen to the actual person, not the rehearsal.",
+          "es": "La conversación real es tuya: escucha a la persona real, no al ensayo."
+        },
+        "success": {
+          "en": "You feel better prepared and have an answer for the hardest objection.",
+          "es": "Te sientes mejor preparado/a y tienes una respuesta para la objeción más difícil."
+        },
+        "mobile": {
+          "en": "Use the voice mode of the assistant's app to rehearse out loud.",
+          "es": "Usa el modo de voz de la app del asistente para ensayar en voz alta."
+        },
+        "prompt": {
+          "en": "Help me rehearse. My role: project manager. Invented situation: [paste the practice material].\nYou play [the other person], with realistic objections. After five exchanges, stop and tell me: what worked, what sounded defensive, and one objection I haven't answered well.",
+          "es": "Ayúdame a ensayar. Trabajo como gestor/a de proyectos. Situación inventada: [pégala].\nTú haces de [la otra persona], con objeciones realistas. Después de cinco intercambios, para y dime: qué funcionó, qué sonó a la defensiva y una objeción que no respondí bien."
+        }
+      }
+    },
+    {
+      "id": "project-manager:t2",
+      "statement": {
+        "en": "Identify project needs such as resources, staff, or finances by reviewing project objectives and schedules.",
+        "es": "Identificar las necesidades del proyecto, como recursos, personal o financiamiento, revisando los objetivos y los cronogramas del proyecto."
+      },
+      "onet_task_id": "21467",
+      "onet_importance": 4.5,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "analyze",
+      "mode_note": {
+        "en": "AI can compare the plan with the available people and budget and point out the gaps. The estimates behind it are yours, so check every figure before you ask for resources.",
+        "es": "La IA puede comparar el plan con las personas y el presupuesto disponibles y señalar lo que falta. Las estimaciones de base son tuyas, así que comprueba cada cifra antes de pedir recursos."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Use AI to lay out options and arguments, while the judgment stays yours.",
+          "es": "Usar IA para ordenar opciones y argumentos, mientras el juicio sigue siendo tuyo."
+        },
+        "minutes": 25,
+        "input": {
+          "en": "The invented Peakform app has 640 hours of estimated work left and 10 weeks until launch. The team has two developers at 30 hours a week each and no tester. Options: hire a contract tester for $6,000, move the launch two weeks, or drop the class-booking feature.",
+          "es": "A la app inventada de Peakform le quedan 640 horas de trabajo estimadas y faltan 10 semanas para el lanzamiento. El equipo tiene dos desarrolladores con 30 horas semanales cada uno y nadie que haga pruebas. Opciones: contratar a un tester externo por 6.000 USD, mover el lanzamiento dos semanas o quitar la función de reserva de clases."
+        },
+        "steps": [
+          {
+            "en": "Read the invented case: The invented Peakform app has 640 hours of estimated work left and 10 weeks until launch. The team has two developers at 30 hours a week each and no tester. Options: hire a contract tester for $6,000, move the launch two weeks, or drop the class-booking feature.",
+            "es": "Lee el caso inventado: A la app inventada de Peakform le quedan 640 horas de trabajo estimadas y faltan 10 semanas para el lanzamiento. El equipo tiene dos desarrolladores con 30 horas semanales cada uno y nadie que haga pruebas. Opciones: contratar a un tester externo por 6.000 USD, mover el lanzamiento dos semanas o quitar la función de reserva de clases."
+          },
+          {
+            "en": "Write your own first recommendation in two lines, before asking the AI.",
+            "es": "Escribe tu propia primera recomendación en dos líneas, antes de preguntarle a la IA."
+          },
+          {
+            "en": "Ask the assistant to compare the options with pros, cons and what information is missing.",
+            "es": "Pídele al asistente que compare las opciones con ventajas, desventajas y qué información falta."
+          },
+          {
+            "en": "Compare with your recommendation. Keep what adds a real argument; discard what is generic.",
+            "es": "Compara con tu recomendación. Quédate con lo que suma un argumento real; descarta lo genérico."
+          }
+        ],
+        "output": {
+          "en": "A short comparison table and your final recommendation, in your words.",
+          "es": "Una tabla comparativa breve y tu recomendación final, con tus palabras."
+        },
+        "review": {
+          "en": "Any fact the comparison relies on (prices, rules, figures) must be checked in a source before it counts.",
+          "es": "Cualquier dato en que se apoye la comparación (precios, reglas, cifras) se comprueba en una fuente antes de que cuente."
+        },
+        "success": {
+          "en": "Your recommendation is clearer than before, and you can say which AI argument you rejected and why.",
+          "es": "Tu recomendación es más clara que antes, y puedes decir qué argumento de la IA rechazaste y por qué."
+        },
+        "mobile": {
+          "en": "Ask for the comparison as a list instead of a table.",
+          "es": "Pide la comparación como lista en lugar de tabla."
+        },
+        "prompt": {
+          "en": "My role: project manager. The task: identify project needs such as resources, staff, or finances by reviewing project objectives and schedules.\nInvented case: [paste the practice material]. Options: [A, B, C].\nCompare the options: pros, cons, risks and what information is missing to decide. Do not recommend one; I will decide. Flag any figure I should verify.",
+          "es": "Trabajo como gestor/a de proyectos en esta tarea: identificar las necesidades del proyecto, como recursos, personal o financiamiento, revisando los objetivos y los cronogramas del proyecto.\nCaso inventado: [pega el material de práctica]. Opciones: [A, B, C].\nCompara las opciones: ventajas, desventajas, riesgos y qué información falta para decidir. No recomiendes ninguna; decido yo. Marca cualquier cifra que deba verificar."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Compare remaining work with the team’s real capacity, work out what each option frees up, and check the arithmetic before you ask for resources.",
+          "es": "Comparar el trabajo pendiente con la capacidad real del equipo, calcular cuánto libera cada opción y comprobar las cuentas antes de pedir recursos."
+        },
+        "skills": [
+          "verify",
+          "digital"
+        ],
+        "prerequisites": [
+          "verify"
+        ],
+        "assist": {
+          "en": "An AI assistant can set remaining work against capacity, work out what each option frees up and list the risks and missing information for each one.",
+          "es": "Un asistente de IA puede poner el trabajo pendiente frente a la capacidad, calcular cuánto libera cada opción y listar los riesgos y la información que falta en cada una."
+        },
+        "human_responsibility": {
+          "en": "You check the hours and the arithmetic, confirm the estimates with the developers, and agree any budget, date or scope change with your manager and the client.",
+          "es": "Tú compruebas las horas y las cuentas, confirmas las estimaciones con los desarrolladores y acuerdas cualquier cambio de presupuesto, fecha o alcance con tu jefe/a y con el cliente."
+        },
+        "practice_data": {
+          "en": "Peakform member app (invented). Remaining estimated work: 640 hours.\n- Class booking: 120 h\n- Payments: 160 h\n- Member profile: 90 h\n- Notifications: 70 h\n- Testing: 140 h (nobody assigned)\n- Bug-fixing buffer: 60 h\nTeam: Iris Chen and Omar Reyes, developers, 30 h a week each. Weeks to launch: 10.\nOptions: (A) contract tester for $6,000, available for the 140 h of testing; (B) move the launch two weeks; (C) drop class booking (−120 h).\nNote from the kickoff: the client calls class booking “the main reason for the app”.",
+          "es": "App de socios de Peakform (inventada). Trabajo pendiente estimado: 640 horas.\n- Reserva de clases: 120 h\n- Pagos: 160 h\n- Perfil de socio: 90 h\n- Notificaciones: 70 h\n- Pruebas: 140 h (sin responsable)\n- Margen para corregir errores: 60 h\nEquipo: Iris Chen y Omar Reyes, desarrolladores, 30 h semanales cada uno. Semanas hasta el lanzamiento: 10.\nOpciones: (A) tester externo por 6.000 USD, disponible para las 140 h de pruebas; (B) mover el lanzamiento dos semanas; (C) quitar la reserva de clases (−120 h).\nNota de la reunión de inicio: el cliente dice que la reserva de clases es «la razón principal de la app»."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example): Capacity: 2 × 30 h × 10 weeks = 600 h against 640 h → 40 h short. (A) Tester, $6,000: takes the 140 h of testing → developers need 500 h, 100 h spare. (B) +2 weeks: 720 h, 80 h spare, but developers test their own work. (C) Drop booking: 520 h, but it’s the feature the client values most. Recommendation: A, after confirming the budget with my manager. The AI computed capacity as 2 × 40 h × 10 = 800 h and called the plan “on track”; recalculating with the real 30-hour weeks caught it.",
+          "es": "Ejemplo (ejemplo de FUTURO): capacidad: 2 × 30 h × 10 semanas = 600 h frente a 640 h → faltan 40 h. (A) Tester, 6.000 USD: se queda con las 140 h de pruebas → los desarrolladores necesitan 500 h, sobran 100 h. (B) +2 semanas: 720 h, sobran 80 h, pero los desarrolladores prueban su propio trabajo. (C) Quitar las reservas: 520 h, pero es lo que más le importa al cliente. Recomendación: A, después de confirmar el presupuesto con mi jefe/a. La IA calculó la capacidad como 2 × 40 h × 10 = 800 h y dijo que el plan «iba bien»; recalcular con las 30 horas semanales reales lo detectó."
+        },
+        "common_mistakes": [
+          {
+            "en": "Using standard 40-hour weeks instead of the team’s real availability.",
+            "es": "Usar semanas estándar de 40 horas en lugar de la disponibilidad real del equipo."
+          },
+          {
+            "en": "Comparing options only in hours and forgetting quality or what the client cares about most.",
+            "es": "Comparar las opciones solo en horas y olvidar la calidad o lo que más le importa al cliente."
+          },
+          {
+            "en": "Asking for money based on estimates nobody re-checked.",
+            "es": "Pedir dinero con estimaciones que nadie volvió a revisar."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "You recalculated the capacity and each option yourself.",
+            "es": "Recalculaste tú la capacidad y cada opción."
+          },
+          {
+            "en": "Each option shows hours freed, cost and its main risk.",
+            "es": "Cada opción muestra horas liberadas, costo y su riesgo principal."
+          },
+          {
+            "en": "Your recommendation says what still has to be confirmed, and with whom.",
+            "es": "Tu recomendación dice qué falta confirmar y con quién."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Build a reusable capacity check: a small sheet that recalculates the gap when hours, weeks or scope change, plus a one-paragraph resource request.",
+            "es": "Armar un control de capacidad reutilizable: una hoja pequeña que recalcule la brecha cuando cambian las horas, las semanas o el alcance, más un pedido de recursos de un párrafo."
+          },
+          "steps": [
+            {
+              "en": "Build a sheet with inputs (people, hours per week, weeks, remaining work by feature) and formulas for capacity and gap.",
+              "es": "Arma una hoja con datos de entrada (personas, horas semanales, semanas, trabajo pendiente por función) y fórmulas de capacidad y brecha."
+            },
+            {
+              "en": "Test three scenarios: a developer out sick for a week, the client adding 40 h of work, the tester starting two weeks late.",
+              "es": "Prueba tres escenarios: un desarrollador enfermo una semana, el cliente agrega 40 h de trabajo, el tester empieza dos semanas tarde."
+            },
+            {
+              "en": "Ask the AI to draft the resource request from the sheet, then check every number in it against the sheet.",
+              "es": "Pide a la IA que redacte el pedido de recursos a partir de la hoja, y luego compara cada número con la hoja."
+            }
+          ],
+          "prompt": {
+            "en": "Help me build a capacity sheet in [spreadsheet app]. Inputs: [people and weekly hours], [weeks left], [remaining work by feature, in hours]. Give formulas for total capacity, the gap and the effect of each option: [options]. Explain each formula. Then list three scenarios that would break the plan and what each one changes. Don’t round hours.",
+            "es": "Ayúdame a armar una hoja de capacidad en [aplicación de hojas de cálculo]. Datos: [personas y horas semanales], [semanas que quedan], [trabajo pendiente por función, en horas]. Dame fórmulas para la capacidad total, la brecha y el efecto de cada opción: [opciones]. Explica cada fórmula. Después lista tres escenarios que romperían el plan y qué cambia cada uno. No redondees horas."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Run the capacity check on one real project with your own estimates, in an approved tool, and confirm the numbers with the team before asking for resources.",
+            "es": "Usa el control de capacidad con un proyecto real y tus propias estimaciones, en una herramienta aprobada, y confirma los números con el equipo antes de pedir recursos."
+          },
+          "simulated": {
+            "en": "Invent a second project (for example, a website rebuild with three people on different hours) with three options, and run the check.",
+            "es": "Inventa otro proyecto (por ejemplo, rehacer un sitio web con tres personas con horarios distintos) con tres opciones, y usa el control."
+          }
+        },
+        "privacy": {
+          "en": "Client budgets, contract values and notes about individual performance stay out of unapproved AI tools; hours and features in general terms are enough.",
+          "es": "Los presupuestos de clientes, los valores de contrato y las notas sobre el desempeño de personas quedan fuera de las herramientas de IA no aprobadas; alcanzan las horas y las funciones en términos generales."
+        },
+        "starter_prompt": {
+          "en": "I work as a project manager and I'm practising with an invented software project. Compare the remaining work with the team's real capacity, using only the figures below.\nShow the arithmetic for the total work, the capacity and the gap.\nFor each option, work out in hours what it frees up or adds, and what else it affects, such as quality or what the client values most.\nDon't decide or ask for budget; I'll take the result to my manager. Tell me which figures you are least sure about.\n\n{material}",
+          "es": "Trabajo como gestor/a de proyectos y estoy practicando con un proyecto de software inventado. Compara el trabajo pendiente con la capacidad real del equipo, usando solo las cifras de abajo.\nMuestra las cuentas del trabajo total, la capacidad y la diferencia.\nPara cada opción, calcula en horas qué libera o agrega, y qué más afecta, como la calidad o lo que más valora el cliente.\nNo decidas ni pidas presupuesto; yo llevo el resultado a mi jefe/a. Dime de qué cifras estás menos seguro/a.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "calculation",
+          "ai_answer": {
+            "en": "Remaining work: 120 + 160 + 90 + 70 + 140 + 60 = 640 h.\nCapacity: 2 developers × 40 h × 10 weeks = 800 h.\nGap: 800 − 640 = 160 h spare, so the plan is on track with the current team.\n\nOptions:\nA) Contract tester, $6,000: takes the 140 h of testing, which has nobody assigned; the developers then need 500 h.\nB) Move the launch two weeks: adds 2 × 40 × 2 = 160 h; the developers would still test their own work.\nC) Drop class booking: frees 120 h, but the client calls it “the main reason for the app”.\n\nWith spare capacity, none of the options looks necessary, although A would give testing a clear owner.\n\nLeast sure: the 60 h bug-fixing buffer, which may be low.",
+            "es": "Trabajo pendiente: 120 + 160 + 90 + 70 + 140 + 60 = 640 h.\nCapacidad: 2 desarrolladores × 40 h × 10 semanas = 800 h.\nDiferencia: 800 − 640 = sobran 160 h, así que el plan va bien con el equipo actual.\n\nOpciones:\nA) Tester externo, 6.000 USD: se queda con las 140 h de pruebas, que no tienen responsable; los desarrolladores necesitan entonces 500 h.\nB) Mover el lanzamiento dos semanas: agrega 2 × 40 × 2 = 160 h; los desarrolladores seguirían probando su propio trabajo.\nC) Quitar la reserva de clases: libera 120 h, pero el cliente dice que es «la razón principal de la app».\n\nComo sobra capacidad, ninguna opción parece necesaria, aunque A le daría un responsable claro a las pruebas.\n\nMenos seguro/a: el margen de 60 h para corregir errores, que puede quedar corto."
+          },
+          "question": {
+            "en": "What did the AI get wrong?",
+            "es": "¿En qué se equivocó la IA?"
+          },
+          "options": [
+            {
+              "en": "The remaining work is wrong: the items add up to 600 h, not 640 h.",
+              "es": "El trabajo pendiente está mal: los puntos suman 600 h, no 640 h."
+            },
+            {
+              "en": "It used 40-hour weeks, but Iris and Omar have 30 h a week each: capacity is 2 × 30 × 10 = 600 h, 40 h short of the 640 h of work.",
+              "es": "Usó semanas de 40 horas, pero Iris y Omar tienen 30 h semanales cada uno: la capacidad es 2 × 30 × 10 = 600 h, 40 h menos que las 640 h de trabajo."
+            },
+            {
+              "en": "It ignored that the client calls class booking “the main reason for the app”.",
+              "es": "Ignoró que el cliente dice que la reserva de clases es «la razón principal de la app»."
+            }
+          ],
+          "correct": 1,
+          "feedback": {
+            "what": {
+              "en": "The AI calculated capacity as 2 × 40 h × 10 weeks = 800 h and called the plan on track. The material says 30 h a week each, so capacity is 600 h: 40 h short of the 640 h of work, and option B adds 120 h, not 160 h.",
+              "es": "La IA calculó la capacidad como 2 × 40 h × 10 semanas = 800 h y dijo que el plan iba bien. El material dice 30 h semanales cada uno: la capacidad es 600 h, 40 h menos que las 640 h de trabajo, y la opción B agrega 120 h, no 160 h."
+            },
+            "why": {
+              "en": "Calling a short plan “on track” means nobody asks for help until the deadline is close. The options exist because there is a gap, and what you ask your manager for depends on its size.",
+              "es": "Decir que un plan corto «va bien» hace que nadie pida ayuda hasta que la fecha está encima. Las opciones existen porque hay una diferencia, y lo que le pidas a tu jefe/a depende de su tamaño."
+            },
+            "check": {
+              "en": "Find the team line in the material and redo the multiplication with the hours written there: 2 × 30 × 10. Then compare the result with the 640 h total.",
+              "es": "Busca la línea del equipo en el material y rehaz la multiplicación con las horas que dice: 2 × 30 × 10. Después compara el resultado con el total de 640 h."
+            },
+            "fix": {
+              "en": "Ask the AI: “Use 30 hours a week per developer, as in the material, and redo the capacity, the gap and each option.” Then check the new numbers yourself.",
+              "es": "Pide a la IA: «Usa 30 horas semanales por desarrollador, como dice el material, y rehaz la capacidad, la diferencia y cada opción». Después comprueba tú las cifras nuevas."
+            },
+            "lesson": {
+              "en": "Check the hours per person before any capacity sum: a standard week is rarely the team's real week.",
+              "es": "Revisa las horas por persona antes de sumar capacidad: una semana estándar rara vez es la semana real del equipo."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "Capacity: 2 developers × 40 h × 10 weeks = 800 h.",
+              "es": "Capacidad: 2 desarrolladores × 40 h × 10 semanas = 800 h."
+            },
+            "material": {
+              "en": "30 h a week each",
+              "es": "30 h semanales cada uno"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "project-manager:t3",
+      "statement": {
+        "en": "Submit project deliverables to clients, ensuring adherence to quality standards.",
+        "es": "Entregar los productos del proyecto a los clientes, asegurando que cumplan los estándares de calidad."
+      },
+      "onet_task_id": "21481",
+      "onet_importance": 4.36,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "review",
+      "mode_note": {
+        "en": "AI can check a deliverable against the agreed acceptance criteria and flag what's missing. Whether it meets the standard is your call, after you test it yourself.",
+        "es": "La IA puede revisar un entregable contra los criterios de aceptación acordados y marcar lo que falta. Si cumple el estándar lo decides tú, después de probarlo por tu cuenta."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Use AI as a second pair of eyes on a check you already do, without handing it the decision.",
+          "es": "Usar la IA como un segundo par de ojos en un control que ya haces, sin darle la decisión."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "An invented release note and test summary for the Peakform booking feature, to be checked against 6 acceptance criteria. The note says “all tests passed”, but the summary lists 2 failed tests, and criterion 4 (cancellation emails) is not mentioned anywhere.",
+          "es": "Una nota de entrega y un resumen de pruebas inventados de la función de reservas de Peakform, que hay que revisar contra 6 criterios de aceptación. La nota dice «todas las pruebas pasaron», pero el resumen muestra 2 pruebas fallidas, y el criterio 4 (correos de cancelación) no aparece en ningún lado."
+        },
+        "steps": [
+          {
+            "en": "Look at the invented document: An invented release note and test summary for the Peakform booking feature, to be checked against 6 acceptance criteria. The note says “all tests passed”, but the summary lists 2 failed tests, and criterion 4 (cancellation emails) is not mentioned anywhere.",
+            "es": "Mira el documento inventado: Una nota de entrega y un resumen de pruebas inventados de la función de reservas de Peakform, que hay que revisar contra 6 criterios de aceptación. La nota dice «todas las pruebas pasaron», pero el resumen muestra 2 pruebas fallidas, y el criterio 4 (correos de cancelación) no aparece en ningún lado."
+          },
+          {
+            "en": "Do your usual check first and list the problems you find.",
+            "es": "Haz primero tu control habitual y lista los problemas que encuentras."
+          },
+          {
+            "en": "Give the assistant the document and your checklist, and ask it to find problems with the exact line of each.",
+            "es": "Dale al asistente el documento y tu lista de control, y pídele que encuentre problemas indicando la línea exacta de cada uno."
+          },
+          {
+            "en": "Compare: which problems did it find that you missed, and which did it invent?",
+            "es": "Compara: ¿qué problemas encontró que se te pasaron, y cuáles inventó?"
+          }
+        ],
+        "output": {
+          "en": "A merged list of real problems, and a note of the AI's false alarms.",
+          "es": "Una lista unificada de problemas reales, y una nota de las falsas alarmas de la IA."
+        },
+        "review": {
+          "en": "Only problems you can point to in the document count. The approval decision is yours.",
+          "es": "Solo cuentan los problemas que puedes señalar en el documento. La decisión de aprobar es tuya."
+        },
+        "success": {
+          "en": "You know whether the AI helps this check (finds real issues) or only adds noise.",
+          "es": "Sabes si la IA ayuda en este control (encuentra problemas reales) o solo agrega ruido."
+        },
+        "mobile": {
+          "en": "Paste a short section only; do the full review on a computer.",
+          "es": "Pega solo una sección corta; haz la revisión completa en la computadora."
+        },
+        "prompt": {
+          "en": "Act as a careful second reviewer for someone whose role is: project manager.\nChecklist: [paste your checklist].\nInvented document: [paste the practice material].\nList every possible problem with the exact line and which checklist item it breaks. If you are not sure, say \"uncertain\". Do not rewrite the document.",
+          "es": "Actúa como segundo revisor cuidadoso para una persona que trabaja como gestor/a de proyectos.\nLista de control: [pega tu lista].\nDocumento inventado: [pega el material de práctica].\nLista cada posible problema con la línea exacta y qué punto de la lista incumple. Si no estás seguro, di «dudoso». No reescribas el documento."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Check a deliverable against its acceptance criteria with AI as a second reviewer, and decide whether it is ready based on test evidence, not on the release note.",
+          "es": "Revisar un entregable contra sus criterios de aceptación con la IA como segunda revisora, y decidir si está listo según la evidencia de las pruebas, no según la nota de entrega."
+        },
+        "skills": [
+          "verify",
+          "procedure"
+        ],
+        "prerequisites": [
+          "verify"
+        ],
+        "assist": {
+          "en": "An AI assistant can map each acceptance criterion to the tests that cover it, flag criteria with no test and point out claims in the release note that the results don’t support.",
+          "es": "Un asistente de IA puede vincular cada criterio de aceptación con las pruebas que lo cubren, marcar los criterios sin prueba y señalar las afirmaciones de la nota de entrega que los resultados no respaldan."
+        },
+        "human_responsibility": {
+          "en": "You try the key flows yourself, decide whether the deliverable meets the standard and tell the client honestly what is and isn’t ready.",
+          "es": "Tú pruebas los recorridos clave, decides si el entregable cumple el estándar y le dices al cliente con honestidad qué está listo y qué no."
+        },
+        "practice_data": {
+          "en": "Acceptance criteria (invented), Peakform booking feature:\nAC1 Members can book a class up to 7 days ahead.\nAC2 A full class shows “waitlist” and lets members join it.\nAC3 Members can cancel up to 2 hours before the class.\nAC4 A cancellation sends a confirmation email within 5 minutes.\nAC5 Booking works on phone screens 360 px wide.\nAC6 Staff can see the list of bookings for each class.\nRelease note from the dev team: “Booking v1.0 ready for the client. All tests passed. Includes booking, waitlist, cancellations and staff list.”\nTest summary: 24 tests, 22 passed, 2 failed. Passed: T-01 to T-08 (AC1), T-09 to T-14 (AC3), T-15, T-16, T-18 (AC2), T-19, T-20, T-22 (AC5), T-23, T-24 (AC6). Failed: T-17 “join waitlist when class is full”; T-21 “book on a 360 px screen” (button hidden). No test mentions emails.",
+          "es": "Criterios de aceptación (inventados), función de reservas de Peakform:\nCA1 Los socios pueden reservar una clase con hasta 7 días de anticipación.\nCA2 Una clase llena muestra «lista de espera» y permite anotarse.\nCA3 Los socios pueden cancelar hasta 2 horas antes de la clase.\nCA4 Una cancelación envía un correo de confirmación en menos de 5 minutos.\nCA5 La reserva funciona en pantallas de celular de 360 px de ancho.\nCA6 El personal ve la lista de reservas de cada clase.\nNota de entrega del equipo: «Reservas v1.0 lista para el cliente. Todas las pruebas pasaron. Incluye reservas, lista de espera, cancelaciones y lista para el personal.»\nResumen de pruebas: 24 pruebas, 22 pasaron, 2 fallaron. Pasaron: P-01 a P-08 (CA1), P-09 a P-14 (CA3), P-15, P-16, P-18 (CA2), P-19, P-20, P-22 (CA5), P-23, P-24 (CA6). Fallaron: P-17 «anotarse en lista de espera con la clase llena»; P-21 «reservar en pantalla de 360 px» (botón oculto). Ninguna prueba menciona correos."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example): AC1 pass (T-01–T-08). AC2 fail (T-17). AC3 pass (T-09–T-14). AC4 no test, not mentioned anywhere → must be tested before delivery. AC5 fail (T-21, button hidden on small screens). AC6 pass (T-23, T-24). The note’s “all tests passed” is false: 22 of 24. Decision: not ready; tell the client a new date once the team estimates the fixes. The AI first marked AC4 “covered by the cancellation tests” and repeated “all tests passed”; asking for a test ID per criterion caught both.",
+          "es": "Ejemplo (ejemplo de FUTURO): CA1 pasa (P-01–P-08). CA2 falla (P-17). CA3 pasa (P-09–P-14). CA4 sin prueba y sin mención → hay que probarlo antes de entregar. CA5 falla (P-21, botón oculto en pantallas pequeñas). CA6 pasa (P-23, P-24). El «todas las pruebas pasaron» de la nota es falso: 22 de 24. Decisión: no está listo; avisar al cliente una nueva fecha cuando el equipo estime las correcciones. La IA primero marcó el CA4 como «cubierto por las pruebas de cancelación» y repitió que todo había pasado; exigir un número de prueba por criterio detectó las dos cosas."
+        },
+        "common_mistakes": [
+          {
+            "en": "Trusting the release note instead of the test results.",
+            "es": "Confiar en la nota de entrega en lugar de los resultados de las pruebas."
+          },
+          {
+            "en": "Treating a criterion as covered because a related test passed.",
+            "es": "Dar un criterio por cubierto porque pasó una prueba parecida."
+          },
+          {
+            "en": "Delivering with known failures without telling the client.",
+            "es": "Entregar con fallas conocidas sin avisarle al cliente."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Every criterion has a status and a test ID, or is marked “no test”.",
+            "es": "Cada criterio tiene un estado y un número de prueba, o está marcado «sin prueba»."
+          },
+          {
+            "en": "Each claim in the release note was checked against the test summary.",
+            "es": "Cada afirmación de la nota de entrega se comparó con el resumen de pruebas."
+          },
+          {
+            "en": "You tried at least one flow yourself.",
+            "es": "Probaste tú al menos un recorrido."
+          },
+          {
+            "en": "The ready or not-ready decision has a stated reason.",
+            "es": "La decisión de listo o no listo tiene un motivo escrito."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Build a delivery gate: a reusable acceptance checklist and a written rule for what blocks a delivery.",
+            "es": "Armar un control de entrega: una lista de aceptación reutilizable y una regla escrita de qué frena una entrega."
+          },
+          "steps": [
+            {
+              "en": "Ask for a template: criterion, covering tests, result, evidence, tried by a person (yes/no).",
+              "es": "Pide una plantilla: criterio, pruebas que lo cubren, resultado, evidencia, probado por una persona (sí/no)."
+            },
+            {
+              "en": "Write the blocking rule: any failed or untested criterion blocks delivery unless the client agrees in writing.",
+              "es": "Escribe la regla: cualquier criterio fallido o sin probar frena la entrega, salvo acuerdo escrito del cliente."
+            },
+            {
+              "en": "Run it on a second invented release whose note is accurate, to check the gate doesn’t block without reason.",
+              "es": "Úsala con otra entrega inventada cuya nota sea correcta, para comprobar que el control no frena sin motivo."
+            }
+          ],
+          "prompt": {
+            "en": "Acceptance criteria: [list]. Test summary: [paste]. Release note: [paste]. Build a table with one row per criterion: covering tests, result, and status PASS / FAIL / NO TEST. Then list every claim in the release note and whether the test summary supports it. Don’t decide whether it can be delivered; list what would block delivery under this rule: [rule].",
+            "es": "Criterios de aceptación: [lista]. Resumen de pruebas: [pega]. Nota de entrega: [pega]. Arma una tabla con una fila por criterio: pruebas que lo cubren, resultado y estado PASA / FALLA / SIN PRUEBA. Después lista cada afirmación de la nota de entrega y si el resumen de pruebas la respalda. No decidas si se puede entregar; lista lo que frenaría la entrega según esta regla: [regla]."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Use the gate on your next real delivery, in an approved tool, with test results that contain no user personal data, and keep the go or no-go decision with you and the client.",
+            "es": "Usa el control en tu próxima entrega real, en una herramienta aprobada, con resultados de pruebas sin datos personales de usuarios, y deja la decisión de entregar o no en tus manos y las del cliente."
+          },
+          "simulated": {
+            "en": "Invent a release of another feature (for example, a payment receipt screen) with five criteria, one untested and one with a misleading note.",
+            "es": "Inventa la entrega de otra función (por ejemplo, una pantalla de comprobante de pago) con cinco criterios, uno sin prueba y otro con una nota engañosa."
+          }
+        },
+        "privacy": {
+          "en": "Test data can include real users’ names or emails: remove them before using an AI tool, and never paste client credentials or production data.",
+          "es": "Los datos de prueba pueden incluir nombres o correos de usuarios reales: quítalos antes de usar una herramienta de IA, y nunca pegues credenciales del cliente ni datos de producción."
+        },
+        "starter_prompt": {
+          "en": "I work as a project manager and I'm practising with an invented software delivery. Check the deliverable against each acceptance criterion, using only the criteria, the release note and the test summary below.\nFor every criterion, say pass, fail or not tested, and cite the test IDs that support it.\nPoint out any statement in the release note that the test summary doesn't support.\nDon't decide whether it's ready for the client; I will. Tell me what you are unsure about.\n\n{material}",
+          "es": "Trabajo como gestor/a de proyectos y estoy practicando con una entrega de software inventada. Revisa la entrega contra cada criterio de aceptación, usando solo los criterios, la nota de entrega y el resumen de pruebas de abajo.\nPara cada criterio, indica si pasa, falla o no tiene prueba, y cita los números de prueba que lo respaldan.\nSeñala cualquier afirmación de la nota de entrega que el resumen de pruebas no respalde.\nNo decidas si está lista para el cliente; eso lo decido yo. Dime de qué no estás seguro/a.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "unsupported_conclusion",
+          "ai_answer": {
+            "en": "Criterion by criterion:\nAC1 pass: T-01 to T-08.\nAC2 fail: T-17 “join waitlist when class is full” failed; T-15, T-16 and T-18 passed.\nAC3 pass: T-09 to T-14.\nAC4 pass: covered by the cancellation tests T-09 to T-14, which all passed.\nAC5 fail: T-21 failed, the button is hidden on a 360 px screen; T-19, T-20 and T-22 passed.\nAC6 pass: T-23 and T-24.\n\nRelease note: it says “All tests passed”, but the summary shows 22 of 24 passed and 2 failed.\n\nFor the team: fixes and retests for T-17 and T-21.\n\nLeast sure: whether 360 px is the smallest screen the members use.",
+            "es": "Criterio por criterio:\nCA1 pasa: P-01 a P-08.\nCA2 falla: P-17 «anotarse en lista de espera con la clase llena» falló; P-15, P-16 y P-18 pasaron.\nCA3 pasa: P-09 a P-14.\nCA4 pasa: cubierto por las pruebas de cancelación P-09 a P-14, que pasaron todas.\nCA5 falla: P-21 falló, el botón queda oculto en una pantalla de 360 px; P-19, P-20 y P-22 pasaron.\nCA6 pasa: P-23 y P-24.\n\nNota de entrega: dice «Todas las pruebas pasaron», pero el resumen muestra que pasaron 22 de 24 y fallaron 2.\n\nPara el equipo: correcciones y nuevas pruebas de P-17 y P-21.\n\nMenos seguro/a: si 360 px es la pantalla más chica que usan los socios."
+          },
+          "question": {
+            "en": "Which criterion did the AI assess wrongly?",
+            "es": "¿Qué criterio evaluó mal la IA?"
+          },
+          "options": [
+            {
+              "en": "AC4: it marks it as passed through the cancellation tests, but no test mentions emails, so AC4 has not been tested.",
+              "es": "El CA4: lo da por aprobado con las pruebas de cancelación, pero ninguna prueba menciona correos, así que el CA4 no se probó."
+            },
+            {
+              "en": "The release note: it says 22 of 24 tests passed, but the release note says all tests passed.",
+              "es": "La nota de entrega: dice que pasaron 22 de 24 pruebas, pero la nota de entrega dice que pasaron todas."
+            },
+            {
+              "en": "AC2: it should pass, because T-15, T-16 and T-18 passed.",
+              "es": "El CA2: tendría que pasar, porque P-15, P-16 y P-18 pasaron."
+            }
+          ],
+          "correct": 0,
+          "feedback": {
+            "what": {
+              "en": "The AI marked AC4 (a cancellation sends a confirmation email within 5 minutes) as passed via T-09 to T-14. Those tests are listed for AC3, and the summary says “No test mentions emails”, so AC4 is not tested.",
+              "es": "La IA dio por aprobado el CA4 (una cancelación envía un correo de confirmación en menos de 5 minutos) con P-09 a P-14. Esas pruebas figuran para el CA3, y el resumen dice «Ninguna prueba menciona correos»: el CA4 no tiene prueba."
+            },
+            "why": {
+              "en": "If you deliver on the strength of a related test, a feature the client agreed to may not work at all. The honest status is “not tested”, which changes what you tell the client.",
+              "es": "Si entregas confiando en una prueba parecida, una función que el cliente acordó puede no funcionar en absoluto. El estado honesto es «sin prueba», y eso cambia lo que le dices al cliente."
+            },
+            "check": {
+              "en": "For each criterion, look for a test ID listed against it in the summary. AC4 has none; T-09 to T-14 are listed under AC3.",
+              "es": "Para cada criterio, busca un número de prueba asignado a él en el resumen. El CA4 no tiene ninguno; P-09 a P-14 figuran para el CA3."
+            },
+            "fix": {
+              "en": "Change AC4 to “not tested” and ask the team for an email test before delivery. Ask the AI: “Give one test ID per criterion, and write “none” where there isn't one.”",
+              "es": "Cambia el CA4 a «sin prueba» y pide al equipo una prueba del correo antes de entregar. Pide a la IA: «Da un número de prueba por criterio y escribe “ninguna” donde no haya»."
+            },
+            "lesson": {
+              "en": "A criterion is covered only by a test written for it, not by a test that sounds related.",
+              "es": "Un criterio solo está cubierto por una prueba hecha para él, no por una que suena parecida."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "AC4 pass: covered by the cancellation tests T-09 to T-14, which all passed.",
+              "es": "CA4 pasa: cubierto por las pruebas de cancelación P-09 a P-14, que pasaron todas."
+            },
+            "material": {
+              "en": "No test mentions emails.",
+              "es": "Ninguna prueba menciona correos."
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "project-manager:t4",
+      "statement": {
+        "en": "Confer with project personnel to identify and resolve problems.",
+        "es": "Reunirse con el personal del proyecto para identificar y resolver problemas."
+      },
+      "onet_task_id": "21464",
+      "onet_importance": 4.33,
+      "source_id": "onet-31-tasks",
+      "mode": "presence",
+      "archetype": "people",
+      "mode_note": {
+        "en": "Solving problems with a team depends on trust and on hearing each side. AI can help you prepare the meeting and rehearse a hard moment; the solution comes from the people doing the work.",
+        "es": "Resolver problemas con un equipo depende de la confianza y de escuchar a cada parte. La IA puede ayudarte a preparar la reunión y a ensayar un momento difícil; la solución sale de quienes hacen el trabajo."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Prepare for a conversation that only you can have, using AI to rehearse and anticipate.",
+          "es": "Prepararte para una conversación que solo tú puedes tener, usando la IA para ensayar y anticipar."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "Testing is two weeks behind. The invented lead developer, Iris Chen, says the designs keep changing; the designer, Matt Osei, says he only changes what the client asks for. Both are frustrated, and the client demo is in 10 days.",
+          "es": "Las pruebas van dos semanas atrasadas. La desarrolladora principal inventada, Iris Chen, dice que los diseños cambian todo el tiempo; el diseñador, Matt Osei, dice que solo cambia lo que pide el cliente. Los dos están frustrados y la demostración al cliente es en 10 días."
+        },
+        "steps": [
+          {
+            "en": "Read the invented situation: Testing is two weeks behind. The invented lead developer, Iris Chen, says the designs keep changing; the designer, Matt Osei, says he only changes what the client asks for. Both are frustrated, and the client demo is in 10 days.",
+            "es": "Lee la situación inventada: Las pruebas van dos semanas atrasadas. La desarrolladora principal inventada, Iris Chen, dice que los diseños cambian todo el tiempo; el diseñador, Matt Osei, dice que solo cambia lo que pide el cliente. Los dos están frustrados y la demostración al cliente es en 10 días."
+          },
+          {
+            "en": "Write what you want the other person to understand or agree to, and what you will not concede.",
+            "es": "Escribe qué quieres que la otra persona entienda o acepte, y en qué no vas a ceder."
+          },
+          {
+            "en": "Ask the assistant to play the other person, with realistic objections, for five exchanges.",
+            "es": "Pídele al asistente que haga de la otra persona, con objeciones realistas, durante cinco intercambios."
+          },
+          {
+            "en": "Write the two sentences that worked best and the objection you weren't ready for.",
+            "es": "Escribe las dos frases que mejor funcionaron y la objeción para la que no estabas preparado/a."
+          }
+        ],
+        "output": {
+          "en": "A one-page preparation note: goal, limits, two key sentences, one hard objection and your answer.",
+          "es": "Una nota de preparación de una página: objetivo, límites, dos frases clave, una objeción difícil y tu respuesta."
+        },
+        "review": {
+          "en": "The real conversation is yours: listen to the actual person, not the rehearsal.",
+          "es": "La conversación real es tuya: escucha a la persona real, no al ensayo."
+        },
+        "success": {
+          "en": "You feel better prepared and have an answer for the hardest objection.",
+          "es": "Te sientes mejor preparado/a y tienes una respuesta para la objeción más difícil."
+        },
+        "mobile": {
+          "en": "Use the voice mode of the assistant's app to rehearse out loud.",
+          "es": "Usa el modo de voz de la app del asistente para ensayar en voz alta."
+        },
+        "prompt": {
+          "en": "Help me rehearse. My role: project manager. Invented situation: [paste the practice material].\nYou play [the other person], with realistic objections. After five exchanges, stop and tell me: what worked, what sounded defensive, and one objection I haven't answered well.",
+          "es": "Ayúdame a ensayar. Trabajo como gestor/a de proyectos. Situación inventada: [pégala].\nTú haces de [la otra persona], con objeciones realistas. Después de cinco intercambios, para y dime: qué funcionó, qué sonó a la defensiva y una objeción que no respondí bien."
+        }
+      }
+    },
+    {
+      "id": "project-manager:t5",
+      "statement": {
+        "en": "Plan, schedule, or coordinate project activities to meet deadlines.",
+        "es": "Planificar, programar o coordinar las actividades del proyecto para cumplir los plazos."
+      },
+      "onet_task_id": "21473",
+      "onet_importance": 4.3,
+      "source_id": "onet-31-tasks",
+      "mode": "assist",
+      "archetype": "plan",
+      "mode_note": {
+        "en": "AI can turn a list of activities into a first schedule with dependencies. You fix it with what you know about people's availability and the steps that always take longer than planned.",
+        "es": "La IA puede convertir una lista de actividades en un primer cronograma con dependencias. Tú lo corriges con lo que sabes de la disponibilidad de las personas y de los pasos que siempre tardan más de lo previsto."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Get a first plan or schedule on paper quickly, then fix it with what only you know.",
+          "es": "Tener rápido un primer plan o cronograma por escrito, y corregirlo con lo que solo tú sabes."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "Brightwell's office move for its 40 staff must be finished by 28 February: new network cabling (5 working days, must come first), furniture delivery (only after the cabling), packing (2 days) and a weekend move. The IT lead is on leave from 10 to 14 February.",
+          "es": "La mudanza de la oficina de Brightwell, con sus 40 personas, tiene que terminar el 28 de febrero: nuevo cableado de red (5 días hábiles, va primero), entrega de muebles (solo después del cableado), embalaje (2 días) y una mudanza de fin de semana. El responsable de sistemas está de vacaciones del 10 al 14 de febrero."
+        },
+        "steps": [
+          {
+            "en": "Read the invented situation: Brightwell's office move for its 40 staff must be finished by 28 February: new network cabling (5 working days, must come first), furniture delivery (only after the cabling), packing (2 days) and a weekend move. The IT lead is on leave from 10 to 14 February.",
+            "es": "Lee la situación inventada: La mudanza de la oficina de Brightwell, con sus 40 personas, tiene que terminar el 28 de febrero: nuevo cableado de red (5 días hábiles, va primero), entrega de muebles (solo después del cableado), embalaje (2 días) y una mudanza de fin de semana. El responsable de sistemas está de vacaciones del 10 al 14 de febrero."
+          },
+          {
+            "en": "List the constraints you know from experience (people, deadlines, dependencies) that are not written there.",
+            "es": "Lista las restricciones que conoces por experiencia (personas, plazos, dependencias) que no están escritas ahí."
+          },
+          {
+            "en": "Ask the assistant for a step-by-step plan with dates and owners, including your constraints.",
+            "es": "Pídele al asistente un plan paso a paso con fechas y responsables, incluyendo tus restricciones."
+          },
+          {
+            "en": "Mark each step: realistic, needs change, or missing something. Fix the plan.",
+            "es": "Marca cada paso: realista, hay que cambiarlo o le falta algo. Corrige el plan."
+          }
+        ],
+        "output": {
+          "en": "A corrected plan with dates, owners and one risk per step.",
+          "es": "Un plan corregido con fechas, responsables y un riesgo por paso."
+        },
+        "review": {
+          "en": "Check dates against the calendar and that no person is assigned two things at once.",
+          "es": "Revisa las fechas contra el calendario y que nadie tenga dos cosas asignadas a la vez."
+        },
+        "success": {
+          "en": "You would actually use this plan, and you can name the step the AI got wrong.",
+          "es": "Usarías de verdad este plan, y puedes señalar el paso en que se equivocó la IA."
+        },
+        "mobile": {
+          "en": "Ask for the plan as a short numbered list that fits on a phone screen.",
+          "es": "Pide el plan como una lista numerada corta que entre en la pantalla del celular."
+        },
+        "prompt": {
+          "en": "My role: project manager. The task: plan, schedule, or coordinate project activities to meet deadlines.\nInvented situation: [paste the practice material].\nKnown constraints: [people, deadlines, dependencies].\nMake a step-by-step plan with dates, an owner per step and the main risk of each step. Ask me one question first if anything essential is missing.",
+          "es": "Ayuda a una persona que trabaja como gestor/a de proyectos con esta tarea: planificar, programar o coordinar las actividades del proyecto para cumplir los plazos.\nSituación inventada: [pégala].\nRestricciones conocidas: [personas, plazos, dependencias].\nArma un plan paso a paso con fechas, un responsable por paso y el riesgo principal de cada paso. Hazme primero una pregunta si falta algo esencial."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Turn a list of activities and constraints into a dated schedule with AI, then fix it with what only you know about people and lead times.",
+          "es": "Convertir con la IA una lista de actividades y restricciones en un cronograma con fechas, y después corregirlo con lo que solo tú sabes de las personas y los plazos."
+        },
+        "skills": [
+          "brief",
+          "procedure"
+        ],
+        "prerequisites": [
+          "brief"
+        ],
+        "assist": {
+          "en": "An AI assistant can turn activities, durations and dependencies into a dated schedule, and show which steps have slack and which don’t.",
+          "es": "Un asistente de IA puede convertir actividades, duraciones y dependencias en un cronograma con fechas, y mostrar qué pasos tienen margen y cuáles no."
+        },
+        "human_responsibility": {
+          "en": "You confirm dates with the contractor, the supplier and the IT lead, add the constraints only you know, and decide how much buffer the plan needs.",
+          "es": "Tú confirmas las fechas con el contratista, el proveedor y el responsable de sistemas, agregas las restricciones que solo tú conoces y decides cuánto margen necesita el plan."
+        },
+        "practice_data": {
+          "en": "Office move (invented), Brightwell Systems, 40 staff. Today: Monday 18 January. Calendar: 1 February is a Monday.\nDeadline: everyone moved by Sunday 28 February.\n1. Network cabling at the new office: 5 working days, contractor Lumenwire (invented); the IT lead must be on site on the first and last day.\n2. Furniture delivery and assembly: 3 working days, only after cabling; the supplier needs 10 working days’ notice of the delivery date.\n3. Packing: 2 working days; staff work from home those days.\n4. Move: weekend of 27–28 February.\n5. IT setup of 40 desks: 1 day, after furniture, done by the IT lead.\nIT lead: Dana Ross, on leave 10–14 February. Contractors can access the building on weekdays only.",
+          "es": "Mudanza de oficina (inventada), Brightwell Systems, 40 personas. Hoy: lunes 18 de enero. Calendario: el 1 de febrero es lunes.\nFecha límite: todos mudados el domingo 28 de febrero.\n1. Cableado de red en la nueva oficina: 5 días hábiles, contratista Lumenwire (inventado); el responsable de sistemas tiene que estar el primer y el último día.\n2. Entrega y armado de muebles: 3 días hábiles, solo después del cableado; el proveedor necesita 10 días hábiles de aviso de la fecha de entrega.\n3. Embalaje: 2 días hábiles; esos días el personal trabaja desde casa.\n4. Mudanza: fin de semana del 27 y 28 de febrero.\n5. Instalación de los 40 puestos: 1 día, después de los muebles, a cargo del responsable de sistemas.\nResponsable de sistemas: Dana Ross, de vacaciones del 10 al 14 de febrero. Los contratistas solo pueden entrar al edificio en días hábiles."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example): Mon 18 Jan: confirm cabling dates with Lumenwire. By Mon 25 Jan: book furniture for 8 Feb (10 working days’ notice). 1–5 Feb: cabling; Dana Ross on site on 1 and 5 Feb. 8–10 Feb: furniture. 11–24 Feb: buffer for delays. 25–26 Feb: packing, staff at home. 27–28 Feb: move; Sun 28 Feb: Dana sets up the 40 desks. The AI put cabling on 8–12 Feb, so its last day fell during Dana’s leave, and it skipped the furniture notice; checking each step against the constraints caught both.",
+          "es": "Ejemplo (ejemplo de FUTURO): lun 18/1: confirmar fechas de cableado con Lumenwire. Antes del lun 25/1: reservar los muebles para el 8/2 (10 días hábiles de aviso). 1 al 5/2: cableado; Dana Ross presente el 1/2 y el 5/2. 8 al 10/2: muebles. 11 al 24/2: margen para demoras. 25 y 26/2: embalaje, personal desde casa. 27 y 28/2: mudanza; dom 28/2: Dana instala los 40 puestos. La IA puso el cableado del 8 al 12/2, así que el último día caía en las vacaciones de Dana, y no tuvo en cuenta el aviso al proveedor; revisar cada paso contra las restricciones detectó las dos cosas."
+        },
+        "common_mistakes": [
+          {
+            "en": "Giving the AI the activities but not the constraints (leave, notice periods, access hours).",
+            "es": "Darle a la IA las actividades pero no las restricciones (vacaciones, plazos de aviso, horarios de acceso)."
+          },
+          {
+            "en": "Accepting a plan with no buffer before a hard deadline.",
+            "es": "Aceptar un plan sin margen antes de una fecha límite fija."
+          },
+          {
+            "en": "Not checking that dates and weekdays match.",
+            "es": "No comprobar que las fechas coincidan con los días de la semana."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Every dependency is respected: cabling, then furniture, then desk setup.",
+            "es": "Se respeta cada dependencia: cableado, luego muebles, luego instalación de puestos."
+          },
+          {
+            "en": "No step needs a person on a day they are away.",
+            "es": "Ningún paso necesita a alguien un día en que no está."
+          },
+          {
+            "en": "The plan has buffer before the move weekend.",
+            "es": "El plan tiene margen antes del fin de semana de la mudanza."
+          },
+          {
+            "en": "Each date falls on the right weekday.",
+            "es": "Cada fecha cae en el día de la semana correcto."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Turn the schedule into a risk-aware plan: a dependency table, the steps with no slack and a fallback for each of them.",
+            "es": "Convertir el cronograma en un plan con riesgos a la vista: una tabla de dependencias, los pasos sin margen y un plan alternativo para cada uno."
+          },
+          "steps": [
+            {
+              "en": "Ask for a table: activity, duration, depends on, owner, earliest and latest start.",
+              "es": "Pide una tabla: actividad, duración, depende de, responsable, inicio más temprano y más tardío."
+            },
+            {
+              "en": "Ask which steps have no slack, and write a fallback for each (for example, if cabling slips a week).",
+              "es": "Pregunta qué pasos no tienen margen y escribe un plan alternativo para cada uno (por ejemplo, si el cableado se atrasa una semana)."
+            },
+            {
+              "en": "Test the plan against one change: the furniture supplier moves delivery to 22 February.",
+              "es": "Prueba el plan con un cambio: el proveedor de muebles pasa la entrega al 22 de febrero."
+            }
+          ],
+          "prompt": {
+            "en": "Activities with durations and dependencies: [list]. Constraints: [leave, notice periods, access hours]. Calendar: [first day of the month and its weekday]. Deadline: [date]. Build a table with the earliest and latest start for each activity, mark the steps with no slack and propose a fallback for each. Show every date with its weekday. Then re-plan if [change].",
+            "es": "Actividades con duración y dependencias: [lista]. Restricciones: [vacaciones, plazos de aviso, horarios de acceso]. Calendario: [primer día del mes y qué día de la semana es]. Fecha límite: [fecha]. Arma una tabla con el inicio más temprano y más tardío de cada actividad, marca los pasos sin margen y propón un plan alternativo para cada uno. Muestra cada fecha con su día de la semana. Después vuelve a planificar si [cambio]."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Plan one real piece of work (an event, a move, a rollout) this way in an approved tool, and confirm each date with the person who owns it.",
+            "es": "Planifica así un trabajo real (un evento, una mudanza, una implementación) en una herramienta aprobada, y confirma cada fecha con la persona responsable."
+          },
+          "simulated": {
+            "en": "Invent a second plan with a hard deadline, five activities and two people’s leave, and run the same steps.",
+            "es": "Inventa otro plan con una fecha límite fija, cinco actividades y las vacaciones de dos personas, y sigue los mismos pasos."
+          }
+        },
+        "privacy": {
+          "en": "Reasons for staff leave and contractors’ contract terms stay out of unapproved AI tools; dates and roles are enough to plan.",
+          "es": "Los motivos de las ausencias del personal y las condiciones de los contratos con proveedores quedan fuera de las herramientas de IA no aprobadas; para planificar alcanzan las fechas y los roles."
+        },
+        "starter_prompt": {
+          "en": "I work as a project manager and I'm practising with an invented office move. Turn the activities below into a dated schedule that meets the deadline, using only this material.\nCheck every step against every constraint in the material: the order of steps, notice periods, people's availability and building access. Give the weekday for each date and include a buffer before the deadline.\nMark each date to confirm with the contractor, the supplier or the IT lead. Tell me which dates you are least sure about.\n\n{material}",
+          "es": "Trabajo como gestor/a de proyectos y estoy practicando con una mudanza de oficina inventada. Convierte las actividades de abajo en un cronograma con fechas que cumpla el plazo, usando solo este material.\nComprueba cada paso contra todas las restricciones del material: el orden de los pasos, los plazos de aviso, la disponibilidad de las personas y el acceso al edificio. Indica el día de la semana de cada fecha e incluye un margen antes del plazo.\nMarca cada fecha para confirmar con el contratista, el proveedor o el responsable de sistemas. Dime de qué fechas estás menos seguro/a.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "constraint_violation",
+          "ai_answer": {
+            "en": "Draft schedule (1 February is a Monday):\nMon 18 Jan: confirm cabling dates with Lumenwire.\nBy Mon 25 Jan: give the furniture supplier notice for delivery on Mon 15 Feb, well over 10 working days ahead.\nMon 8 to Fri 12 Feb: network cabling; Dana Ross on site on Mon 8 and Fri 12 Feb.\nMon 15 to Wed 17 Feb: furniture delivery and assembly.\nThu 18 to Wed 24 Feb: buffer for delays.\nThu 25 and Fri 26 Feb: packing; staff work from home.\nSat 27 and Sun 28 Feb: move; Dana Ross sets up the 40 desks on Sun 28 Feb.\n\nAll contractor work is on weekdays, and everything ends by the Sunday 28 February deadline.\nTo confirm: dates with Lumenwire, the furniture supplier and Dana Ross.\n\nLeast sure: whether one day is enough to set up 40 desks.",
+            "es": "Borrador de cronograma (el 1 de febrero es lunes):\nLun 18/1: confirmar fechas de cableado con Lumenwire.\nAntes del lun 25/1: avisar al proveedor de muebles la entrega del lun 15/2, con mucho más de 10 días hábiles de anticipación.\nLun 8 al vie 12/2: cableado de red; Dana Ross presente el lun 8 y el vie 12/2.\nLun 15 al mié 17/2: entrega y armado de muebles.\nJue 18 al mié 24/2: margen para demoras.\nJue 25 y vie 26/2: embalaje; el personal trabaja desde casa.\nSáb 27 y dom 28/2: mudanza; Dana Ross instala los 40 puestos el dom 28/2.\n\nTodo el trabajo de contratistas cae en días hábiles, y todo termina antes del plazo del domingo 28 de febrero.\nA confirmar: fechas con Lumenwire, el proveedor de muebles y Dana Ross.\n\nMenos seguro/a: si un día alcanza para instalar 40 puestos."
+          },
+          "question": {
+            "en": "Which constraint does the AI's schedule miss?",
+            "es": "¿Qué restricción no respeta el cronograma de la IA?"
+          },
+          "options": [
+            {
+              "en": "It gives the furniture supplier less than 10 working days' notice.",
+              "es": "Le da al proveedor de muebles menos de 10 días hábiles de aviso."
+            },
+            {
+              "en": "Packing on 25 and 26 February falls on a weekend.",
+              "es": "El embalaje del 25 y 26 de febrero cae en fin de semana."
+            },
+            {
+              "en": "It needs Dana Ross on site on Friday 12 February, the last day of cabling, but she is on leave from 10 to 14 February.",
+              "es": "Necesita a Dana Ross presente el viernes 12 de febrero, último día del cableado, pero está de vacaciones del 10 al 14 de febrero."
+            }
+          ],
+          "correct": 2,
+          "feedback": {
+            "what": {
+              "en": "The AI put cabling on Monday 8 to Friday 12 February with Dana Ross on site on the last day. Dana is on leave from 10 to 14 February, so she can't be there on the 12th.",
+              "es": "La IA puso el cableado del lunes 8 al viernes 12 de febrero con Dana Ross presente el último día. Dana está de vacaciones del 10 al 14 de febrero, así que no puede estar el 12."
+            },
+            "why": {
+              "en": "The IT lead must be on site on the first and last day of cabling. If she can't be, the contractor's work slips or ends unchecked, and every later step moves with it.",
+              "es": "El responsable de sistemas tiene que estar el primer y el último día del cableado. Si no puede, el trabajo del contratista se atrasa o termina sin control, y todos los pasos siguientes se mueven."
+            },
+            "check": {
+              "en": "Write each person's unavailable days next to the schedule and look for overlaps. Cabling on 8–12 February overlaps Dana's leave on 10, 11 and 12 February.",
+              "es": "Escribe al lado del cronograma los días en que cada persona no está y busca superposiciones. El cableado del 8 al 12 de febrero se superpone con las vacaciones de Dana el 10, 11 y 12."
+            },
+            "fix": {
+              "en": "Move cabling to Monday 1 to Friday 5 February, with furniture on 8–10 February and notice by 25 January. Ask the AI: “Check every date against each person's leave and list any clash.”",
+              "es": "Pasa el cableado al lunes 1 al viernes 5 de febrero, con los muebles del 8 al 10 y el aviso antes del 25 de enero. Pide a la IA: «Compara cada fecha con las vacaciones de cada persona y lista cualquier choque»."
+            },
+            "lesson": {
+              "en": "When a step needs a specific person, check their availability on every day the step uses them.",
+              "es": "Cuando un paso necesita a una persona concreta, comprueba su disponibilidad en cada día en que el paso la usa."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "Dana Ross on site on Mon 8 and Fri 12 Feb",
+              "es": "Dana Ross presente el lun 8 y el vie 12/2"
+            },
+            "material": {
+              "en": "Dana Ross, on leave 10–14 February",
+              "es": "Dana Ross, de vacaciones del 10 al 14 de febrero"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "project-manager:t6",
+      "statement": {
+        "en": "Request and review project updates to ensure deadlines are met.",
+        "es": "Solicitar y revisar los avances del proyecto para asegurar que se cumplan los plazos."
+      },
+      "onet_task_id": "21479",
+      "onet_importance": 4.29,
+      "source_id": "onet-31-tasks",
+      "mode": "assist",
+      "archetype": "summarize",
+      "mode_note": {
+        "en": "AI can condense several status updates and flag tasks that may miss their date. You confirm each at-risk item with the person responsible before reporting it.",
+        "es": "La IA puede condensar varios informes de avance y marcar las tareas que podrían no llegar a su fecha. Tú confirmas cada punto en riesgo con la persona responsable antes de informarlo."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Turn long material into the few points that matter, and catch what a summary leaves out.",
+          "es": "Convertir material largo en los pocos puntos que importan, y detectar lo que un resumen deja afuera."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "Five invented weekly updates from the team: the payments work is “almost done” for the third week in a row, the login screen is finished, a supplier says the server upgrade moves from 3 to 17 March, and two people mention they are waiting on the same client approval.",
+          "es": "Cinco informes semanales inventados del equipo: el trabajo de pagos está «casi listo» por tercera semana seguida, la pantalla de inicio de sesión está terminada, un proveedor avisa que la actualización del servidor pasa del 3 al 17 de marzo y dos personas mencionan que esperan la misma aprobación del cliente."
+        },
+        "steps": [
+          {
+            "en": "Read the invented material: Five invented weekly updates from the team: the payments work is “almost done” for the third week in a row, the login screen is finished, a supplier says the server upgrade moves from 3 to 17 March, and two people mention they are waiting on the same client approval.",
+            "es": "Lee el material inventado: Cinco informes semanales inventados del equipo: el trabajo de pagos está «casi listo» por tercera semana seguida, la pantalla de inicio de sesión está terminada, un proveedor avisa que la actualización del servidor pasa del 3 al 17 de marzo y dos personas mencionan que esperan la misma aprobación del cliente."
+          },
+          {
+            "en": "Before using AI, write the three points you think matter most.",
+            "es": "Antes de usar IA, escribe los tres puntos que te parecen más importantes."
+          },
+          {
+            "en": "Ask the assistant for a summary in the shape the reader needs (the worked example shows one), quoting the line each point comes from.",
+            "es": "Pídele al asistente un resumen con la forma que necesita quien lo va a leer (el ejemplo resuelto muestra una), citando la línea de donde sale cada punto."
+          },
+          {
+            "en": "Compare its summary with your three points. Find anything it missed, added or overstated.",
+            "es": "Compara su resumen con tus tres puntos. Busca lo que omitió, agregó o exageró."
+          }
+        ],
+        "output": {
+          "en": "A short summary in the shape the reader needs, with the source line for each point, and a note of what the AI missed.",
+          "es": "Un resumen breve con la forma que necesita quien lo va a leer, con la línea de origen de cada punto, y una nota de lo que omitió la IA."
+        },
+        "review": {
+          "en": "Every point must trace back to a line in the material. Anything without a source is deleted.",
+          "es": "Cada punto tiene que salir de una línea del material. Lo que no tenga fuente se borra."
+        },
+        "success": {
+          "en": "Someone who didn't read the material could act on your summary without being misled.",
+          "es": "Alguien que no leyó el material podría actuar con tu resumen sin que lo induzca a error."
+        },
+        "mobile": {
+          "en": "Paste the material into the phone app; use the voice note for your own three points.",
+          "es": "Pega el material en la app del celular; usa una nota de voz para tus tres puntos."
+        },
+        "prompt": {
+          "en": "Summarize the invented material below for someone whose role is: project manager.\nUse the shape that reader needs: [for example 1) decisions, 2) open questions, 3) next steps with an owner — or a three-line handoff, or agreed / disputed / unknown].\nAfter each point, quote the exact line it comes from. If something is unclear, say so instead of guessing.\n\n[paste the practice material]",
+          "es": "Resume el material inventado de abajo para una persona que trabaja como gestor/a de proyectos.\nUsa la forma que necesita quien lo va a leer: [por ejemplo 1) decisiones, 2) preguntas abiertas, 3) próximos pasos con responsable — o un traspaso de tres líneas, o acordado / en disputa / sin saber].\nDespués de cada punto, cita la línea exacta de donde sale. Si algo no está claro, dilo en lugar de adivinar.\n\n[pega el material de práctica]"
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Turn a week of status updates into a short, honest status report, and confirm every risk with its owner before you report it.",
+          "es": "Convertir una semana de informes de avance en un estado breve y honesto, y confirmar cada riesgo con su responsable antes de informarlo."
+        },
+        "skills": [
+          "brief",
+          "verify"
+        ],
+        "prerequisites": [
+          "verify"
+        ],
+        "assist": {
+          "en": "An AI assistant can condense the updates into one status, group them by milestone, flag vague or repeated wording and spot several people waiting on the same thing.",
+          "es": "Un asistente de IA puede condensar los informes en un solo estado, agruparlos por hito, marcar frases vagas o repetidas y detectar a varias personas que esperan lo mismo."
+        },
+        "human_responsibility": {
+          "en": "You confirm each at-risk item with the person responsible, decide what goes to the client or management, and don’t report a risk you haven’t checked.",
+          "es": "Tú confirmas cada punto en riesgo con la persona responsable, decides qué va al cliente o a la dirección y no informas un riesgo que no comprobaste."
+        },
+        "practice_data": {
+          "en": "Weekly updates (invented), week of 1 March:\n1. Iris Chen, payments: “Payments integration almost done, just edge cases left.” (Same wording as the last two weeks.)\n2. Omar Reyes, login: “Login screen finished and tested, merged on 26 Feb.”\n3. Northgate Hosting (invented supplier): “Server upgrade moved from 3 March to 17 March because of a hardware delay.”\n4. Matt Osei, design: “Waiting on client approval of the new schedule screen since 22 Feb.”\n5. Lina Park, testing: “Can’t test the schedule screen until the client approves the design.”\nMilestones: payments due 8 March; release candidate due 12 March, which needs the upgraded server.",
+          "es": "Informes semanales (inventados), semana del 1 de marzo:\n1. Iris Chen, pagos: «Integración de pagos casi lista, solo faltan casos límite.» (Mismas palabras que las dos semanas anteriores.)\n2. Omar Reyes, inicio de sesión: «Pantalla de inicio de sesión terminada y probada, integrada el 26/2.»\n3. Northgate Hosting (proveedor inventado): «La actualización del servidor pasa del 3 al 17 de marzo por una demora en el hardware.»\n4. Matt Osei, diseño: «Esperando la aprobación del cliente de la nueva pantalla de horarios desde el 22/2.»\n5. Lina Park, pruebas: «No puedo probar la pantalla de horarios hasta que el cliente apruebe el diseño.»\nHitos: pagos vence el 8 de marzo; la versión candidata vence el 12 de marzo y necesita el servidor actualizado."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example): At risk: (1) Release candidate, 12 Mar, needs the server upgrade, now 17 Mar → the date can’t hold as planned; options to discuss. (2) Payments “almost done” for three weeks, due 8 Mar → confirmed with Iris: four edge cases left, new estimate 11 Mar. (3) Client approval of the schedule screen pending since 22 Feb, blocking design and testing → one request to Peakform with a deadline. Done: login (26 Feb). The AI marked payments “on track” and listed the client approval as two separate issues; talking to Iris and merging the blockers fixed both.",
+          "es": "Ejemplo (ejemplo de FUTURO): en riesgo: (1) Versión candidata, 12/3, necesita la actualización del servidor, ahora el 17/3 → la fecha no se sostiene así; hay opciones para conversar. (2) Pagos «casi listo» hace tres semanas, vence el 8/3 → confirmado con Iris: faltan cuatro casos límite, nueva estimación 11/3. (3) Aprobación del cliente de la pantalla de horarios pendiente desde el 22/2, frena diseño y pruebas → un solo pedido a Peakform con fecha. Terminado: inicio de sesión (26/2). La IA marcó pagos como «en tiempo» y listó la aprobación como dos problemas distintos; hablar con Iris y unir los bloqueos corrigió las dos cosas."
+        },
+        "common_mistakes": [
+          {
+            "en": "Repeating “almost done” as progress instead of treating it as a warning sign.",
+            "es": "Repetir «casi listo» como avance en lugar de tomarlo como señal de alerta."
+          },
+          {
+            "en": "Missing that a date change in one update breaks a milestone somewhere else.",
+            "es": "No ver que un cambio de fecha en un informe rompe un hito en otro lado."
+          },
+          {
+            "en": "Sending the status without checking with the owners first.",
+            "es": "Enviar el estado sin consultar antes con los responsables."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Each at-risk item names the milestone and date it threatens.",
+            "es": "Cada punto en riesgo nombra el hito y la fecha que pone en peligro."
+          },
+          {
+            "en": "A shared blocker appears once, with everyone it affects.",
+            "es": "Un bloqueo compartido aparece una sola vez, con todas las personas afectadas."
+          },
+          {
+            "en": "Every risk was confirmed with its owner.",
+            "es": "Cada riesgo se confirmó con su responsable."
+          },
+          {
+            "en": "The status fits on half a page.",
+            "es": "El estado entra en media página."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Create a weekly status routine: an update template that cuts vague answers, and an instruction that compares this week with last week.",
+            "es": "Crear una rutina semanal de estado: una plantilla de informe que reduzca las respuestas vagas y una instrucción que compare esta semana con la anterior."
+          },
+          "steps": [
+            {
+              "en": "Ask for a four-question update template: done, next, blocked by, how sure you are of the date.",
+              "es": "Pide una plantilla de informe de cuatro preguntas: qué terminaste, qué sigue, qué te frena, qué tan seguro estás de la fecha."
+            },
+            {
+              "en": "Ask the AI to compare this week’s updates with last week’s and list everything with the same wording.",
+              "es": "Pide a la IA que compare los informes de esta semana con los de la anterior y liste todo lo que repite las mismas palabras."
+            },
+            {
+              "en": "Run the routine on two invented weeks and check it catches the item that slips in the second.",
+              "es": "Usa la rutina con dos semanas inventadas y comprueba que detecte el punto que se atrasa en la segunda."
+            }
+          ],
+          "prompt": {
+            "en": "Milestones and dates: [list]. This week’s updates: [paste]. Last week’s updates: [paste]. Group by milestone. Flag (1) items with the same wording as last week, (2) dates that changed and what they affect, (3) people blocked by the same thing. Quote the update each point comes from. Mark every risk TO CONFIRM WITH [owner].",
+            "es": "Hitos y fechas: [lista]. Informes de esta semana: [pega]. Informes de la semana anterior: [pega]. Agrupa por hito. Marca (1) los puntos con las mismas palabras que la semana pasada, (2) las fechas que cambiaron y qué afectan, (3) las personas frenadas por lo mismo. Cita el informe del que sale cada punto. Marca cada riesgo A CONFIRMAR CON [responsable]."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Use the routine on one real week of updates in an approved tool, and confirm every risk with its owner before sending the status.",
+            "es": "Usa la rutina con una semana real de informes en una herramienta aprobada, y confirma cada riesgo con su responsable antes de enviar el estado."
+          },
+          "simulated": {
+            "en": "Write two invented weeks of updates for a small project, with one item quietly slipping, and run the routine.",
+            "es": "Escribe dos semanas inventadas de informes de un proyecto pequeño, con un punto que se atrasa sin que nadie lo diga, y usa la rutina."
+          }
+        },
+        "privacy": {
+          "en": "Don’t paste personal remarks from updates (health, family, complaints about colleagues) into an AI tool; keep the status to facts about the work.",
+          "es": "No pegues en una herramienta de IA comentarios personales de los informes (salud, familia, quejas sobre colegas); el estado se limita a hechos del trabajo."
+        },
+        "starter_prompt": {
+          "en": "I work as a project manager and I'm practising with invented weekly status updates. Turn them into a short status report (done, at risk, blocked) using only the updates and milestones below.\nFor each item, cite the update it comes from and check it against the milestone dates. Point out any wording that may hide a problem, and group items that share the same cause.\nDon't send anything or blame anyone; list what I should confirm with each owner first. Tell me what you are unsure about.\n\n{material}",
+          "es": "Trabajo como gestor/a de proyectos y estoy practicando con informes semanales inventados. Conviértelos en un informe de estado breve (terminado, en riesgo, bloqueado) usando solo los informes y los hitos de abajo.\nPara cada punto, cita el informe del que sale y compáralo con las fechas de los hitos. Señala cualquier redacción que pueda esconder un problema, y agrupa los puntos que tienen la misma causa.\nNo envíes nada ni culpes a nadie; lista lo que debería confirmar antes con cada responsable. Dime de qué no estás seguro/a.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "lost_context",
+          "ai_answer": {
+            "en": "Status, week of 1 March:\nAt risk: release candidate, due 12 March. It needs the upgraded server, and Northgate Hosting has moved the upgrade from 3 to 17 March (update 3), so 12 March can't hold as planned.\nBlocked: schedule screen. The client's approval, pending since 22 Feb, is holding up both design (Matt Osei, update 4) and testing (Lina Park, update 5); one request to the client would unblock both.\nOn track: payments integration (Iris Chen, update 1), almost done with only edge cases left, due 8 March.\nDone: login screen, finished, tested and merged on 26 Feb (Omar Reyes, update 2).\n\nTo confirm before sending: options for the release candidate with Northgate; a date for the client's approval.\n\nLeast sure: whether the server delay could be shortened.",
+            "es": "Estado, semana del 1 de marzo:\nEn riesgo: versión candidata, vence el 12 de marzo. Necesita el servidor actualizado, y Northgate Hosting pasó la actualización del 3 al 17 de marzo (informe 3), así que el 12 de marzo no se sostiene así.\nBloqueado: pantalla de horarios. La aprobación del cliente, pendiente desde el 22/2, frena el diseño (Matt Osei, informe 4) y las pruebas (Lina Park, informe 5); un solo pedido al cliente destraba las dos cosas.\nEn tiempo: integración de pagos (Iris Chen, informe 1), casi lista, solo faltan casos límite, vence el 8 de marzo.\nTerminado: pantalla de inicio de sesión, terminada, probada e integrada el 26/2 (Omar Reyes, informe 2).\n\nA confirmar antes de enviar: opciones para la versión candidata con Northgate; una fecha para la aprobación del cliente.\n\nMenos seguro/a: si la demora del servidor se podría acortar."
+          },
+          "question": {
+            "en": "What did the AI get wrong in the status report?",
+            "es": "¿En qué se equivocó la IA en el informe de estado?"
+          },
+          "options": [
+            {
+              "en": "It reports payments as on track, but Iris has used the same “almost done” wording for three weeks; with the 8 March due date, it is a risk to confirm with her.",
+              "es": "Informa pagos como en tiempo, pero Iris repite «casi lista» por tercera semana; con el vencimiento del 8 de marzo, es un riesgo para confirmar con ella."
+            },
+            {
+              "en": "It treats the client approval as one blocker, but design and testing are two separate issues.",
+              "es": "Trata la aprobación del cliente como un solo bloqueo, pero diseño y pruebas son dos problemas distintos."
+            },
+            {
+              "en": "The server upgrade moved from 3 to 12 March, not to 17 March.",
+              "es": "La actualización del servidor pasó del 3 al 12 de marzo, no al 17."
+            }
+          ],
+          "correct": 0,
+          "feedback": {
+            "what": {
+              "en": "The AI put payments under “On track” because the update says “almost done, just edge cases left”. The same update notes it is the same wording as the last two weeks, and payments is due 8 March.",
+              "es": "La IA puso pagos en «En tiempo» porque el informe dice «casi lista, solo faltan casos límite». El mismo informe aclara que son las mismas palabras de las dos semanas anteriores, y pagos vence el 8 de marzo."
+            },
+            "why": {
+              "en": "Three weeks of “almost done” is a warning sign, not progress. Reporting it as on track means the risk reaches the client or management late, when there is less room to act.",
+              "es": "Tres semanas de «casi lista» son una señal de alerta, no un avance. Informarlo como en tiempo hace que el riesgo llegue tarde al cliente o a la dirección, cuando hay menos margen para actuar."
+            },
+            "check": {
+              "en": "Read the notes in parentheses next to each update, not just the quote. Then put the due date next to it: 8 March is days away, with no new sign of progress.",
+              "es": "Lee las notas entre paréntesis de cada informe, no solo la cita. Después pon al lado la fecha de vencimiento: el 8 de marzo está a días, sin señales nuevas de avance."
+            },
+            "fix": {
+              "en": "Move payments to “at risk, to confirm with Iris Chen” and ask her how many edge cases are left and for a new estimate. Ask the AI: “Which updates repeat earlier wording, and what would show real progress?”",
+              "es": "Pasa pagos a «en riesgo, a confirmar con Iris Chen» y pregúntale cuántos casos límite faltan y una nueva estimación. Pide a la IA: «¿Qué informes repiten palabras de semanas anteriores y qué mostraría un avance real?»."
+            },
+            "lesson": {
+              "en": "The same “almost done” week after week is a signal to ask, not a status to copy.",
+              "es": "El mismo «casi listo» semana tras semana es una señal para preguntar, no un estado para copiar."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "On track: payments integration (Iris Chen, update 1)",
+              "es": "En tiempo: integración de pagos (Iris Chen, informe 1)"
+            },
+            "material": {
+              "en": "(Same wording as the last two weeks.)",
+              "es": "(Mismas palabras que las dos semanas anteriores.)"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "project-manager:t7",
+      "statement": {
+        "en": "Monitor project milestones and deliverables.",
+        "es": "Hacer seguimiento de los hitos y entregables del proyecto."
+      },
+      "onet_task_id": "21470",
+      "onet_importance": 4.11,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "data",
+      "mode_note": {
+        "en": "AI can help you build a milestone tracker and a formula that flags late items. You check dates and statuses with the team, because a tracker is only as good as its updates.",
+        "es": "La IA puede ayudarte a armar un seguimiento de hitos y una fórmula que marque lo atrasado. Tú compruebas fechas y estados con el equipo, porque un seguimiento vale lo que valen sus actualizaciones."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Use AI to organize or check records faster, while you verify every number.",
+          "es": "Usar IA para ordenar o revisar registros más rápido, mientras tú verificas cada cifra."
+        },
+        "minutes": 25,
+        "input": {
+          "en": "An invented table of 8 milestones with the columns milestone, owner, due date, status and percent complete. Two milestones are marked “done” at 80%, one has no owner, and one due date is written as 31/02.",
+          "es": "Una tabla inventada de 8 hitos con las columnas hito, responsable, fecha límite, estado y porcentaje de avance. Dos hitos figuran como «terminado» con un 80 %, uno no tiene responsable y una fecha límite está escrita como 31/02."
+        },
+        "steps": [
+          {
+            "en": "Build the small invented table: An invented table of 8 milestones with the columns milestone, owner, due date, status and percent complete. Two milestones are marked “done” at 80%, one has no owner, and one due date is written as 31/02.",
+            "es": "Arma la tabla pequeña inventada: Una tabla inventada de 8 hitos con las columnas hito, responsable, fecha límite, estado y porcentaje de avance. Dos hitos figuran como «terminado» con un 80 %, uno no tiene responsable y una fecha límite está escrita como 31/02."
+          },
+          {
+            "en": "Ask the assistant to do the calculation or check the task needs, showing its working line by line.",
+            "es": "Pídele al asistente que haga el cálculo o el control que necesita la tarea, mostrando el cálculo línea por línea."
+          },
+          {
+            "en": "Redo at least three key figures yourself and mark every figure where the AI was wrong.",
+            "es": "Rehaz tú al menos tres cifras clave y marca cada cifra en la que la IA se equivocó."
+          },
+          {
+            "en": "Ask which rows it was least sure about, and what could go wrong with this method (empty cells, duplicates, different formats).",
+            "es": "Pregúntale de qué filas estaba menos seguro y qué podría salir mal con este método (celdas vacías, duplicados, formatos distintos)."
+          }
+        ],
+        "output": {
+          "en": "The result with the figures you rechecked by hand and a note of what the AI got wrong.",
+          "es": "El resultado con las cifras que comprobaste a mano y una nota de lo que la IA hizo mal."
+        },
+        "review": {
+          "en": "Recalculate at least three results yourself. If one doesn't match, the method isn't ready.",
+          "es": "Recalcula tú al menos tres resultados. Si uno no coincide, el método no está listo."
+        },
+        "success": {
+          "en": "Your hand checks match and you can explain to a colleague how you checked the AI’s figures.",
+          "es": "Tus controles a mano coinciden y puedes explicarle a un/a colega cómo comprobaste las cifras de la IA."
+        },
+        "mobile": {
+          "en": "On a phone, paste the table straight into the chat: you don’t need a spreadsheet app. Check the figures with the phone’s calculator.",
+          "es": "En el celular, pega la tabla directamente en el chat: no necesitas una app de hojas de cálculo. Comprueba las cifras con la calculadora del teléfono."
+        },
+        "prompt": {
+          "en": "My role: project manager. Using only this invented table:\n[paste the practice material]\nI need to [what the task asks: for example a total by month / find the differences / flag values over X].\nDo it and show your working line by line so I can check each figure. Then tell me which rows you were least sure about, and why.",
+          "es": "Trabajo como gestor/a de proyectos. Usando solo esta tabla inventada:\n[pega el material de práctica]\nNecesito [lo que pide la tarea: por ejemplo un total por mes / encontrar las diferencias / marcar valores mayores a X].\nHazlo y muestra tu cálculo línea por línea para que pueda comprobar cada cifra. Después dime de qué filas estabas menos seguro y por qué."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Build a milestone tracker that flags late and contradictory items automatically, and confirm each flag with its owner instead of trusting the labels.",
+          "es": "Armar un seguimiento de hitos que marque solo lo atrasado y lo contradictorio, y confirmar cada marca con su responsable en lugar de confiar en las etiquetas."
+        },
+        "skills": [
+          "digital",
+          "verify"
+        ],
+        "prerequisites": [
+          "verify"
+        ],
+        "assist": {
+          "en": "An AI assistant can suggest a tracker layout and formulas that flag late items, missing owners, impossible dates and statuses that contradict the percentage.",
+          "es": "Un asistente de IA puede sugerir una estructura de seguimiento y fórmulas que marquen lo atrasado, los hitos sin responsable, las fechas imposibles y los estados que contradicen el porcentaje."
+        },
+        "human_responsibility": {
+          "en": "You confirm each status and date with its owner, decide which value is right and keep the tracker as the team’s shared record, not the AI’s guess.",
+          "es": "Tú confirmas cada estado y cada fecha con su responsable, decides qué valor es el correcto y mantienes el seguimiento como registro compartido del equipo, no como suposición de la IA."
+        },
+        "practice_data": {
+          "en": "Milestone tracker (invented). Today: 9 March. Columns: Milestone | Owner | Due date | Status | % complete\n1. Design sign-off | Matt Osei | 2027-02-05 | Done | 100\n2. Login screen | Omar Reyes | 2027-02-26 | Done | 100\n3. Payments integration | Iris Chen | 2027-03-08 | Done | 80\n4. Schedule screen | (blank) | 2027-03-10 | In progress | 40\n5. Server upgrade | Northgate Hosting | 2027-03-17 | Not started | 0\n6. Release candidate | Iris Chen | 31/02/2027 | Not started | 0\n7. User documentation | Lina Park | 2027-03-19 | Done | 80\n8. Client demo | Project manager | 2027-03-24 | Not started | 0",
+          "es": "Seguimiento de hitos (inventado). Hoy: 9 de marzo. Columnas: Hito | Responsable | Fecha límite | Estado | % de avance\n1. Aprobación del diseño | Matt Osei | 2027-02-05 | Terminado | 100\n2. Pantalla de inicio de sesión | Omar Reyes | 2027-02-26 | Terminado | 100\n3. Integración de pagos | Iris Chen | 2027-03-08 | Terminado | 80\n4. Pantalla de horarios | (vacío) | 2027-03-10 | En curso | 40\n5. Actualización del servidor | Northgate Hosting | 2027-03-17 | Sin empezar | 0\n6. Versión candidata | Iris Chen | 31/02/2027 | Sin empezar | 0\n7. Documentación para usuarios | Lina Park | 2027-03-19 | Terminado | 80\n8. Demostración al cliente | Gestor/a del proyecto | 2027-03-24 | Sin empezar | 0"
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example): today is 9 March. Row 3, payments: “Done” at 80%, due 8 March → ask Iris whether it is done or overdue. Row 7, documentation: “Done” at 80% → ask Lina. Row 4: no owner, 40%, due tomorrow → assign an owner today. Row 6: 31/02/2027 doesn’t exist → ask for the real date, don’t guess. Formula added: LATE if the due date is before today and % is below 100. The AI’s formula treated “Done” as complete whatever the %, so row 3 wasn’t flagged; testing it on row 3 caught it.",
+          "es": "Ejemplo (ejemplo de FUTURO): hoy es 9 de marzo. Fila 3, pagos: «Terminado» con 80 %, vencía el 8 de marzo → preguntar a Iris si está terminado o atrasado. Fila 7, documentación: «Terminado» con 80 % → preguntar a Lina. Fila 4: sin responsable, 40 %, vence mañana → asignar responsable hoy. Fila 6: el 31/02/2027 no existe → pedir la fecha real, sin adivinar. Fórmula agregada: ATRASADO si la fecha límite es anterior a hoy y el % es menor a 100. La fórmula de la IA tomaba «Terminado» como completo con cualquier %, así que la fila 3 no se marcaba; probarla con esa fila lo detectó."
+        },
+        "common_mistakes": [
+          {
+            "en": "Trusting a status label without checking it against the percentage and the date.",
+            "es": "Confiar en una etiqueta de estado sin compararla con el porcentaje y la fecha."
+          },
+          {
+            "en": "Fixing an impossible date with a guess.",
+            "es": "Arreglar una fecha imposible adivinando."
+          },
+          {
+            "en": "Building a formula and never testing it on the rows it should flag.",
+            "es": "Armar una fórmula y no probarla con las filas que debería marcar."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Every “Done” row is at 100% or flagged.",
+            "es": "Cada fila «Terminado» está al 100 % o marcada."
+          },
+          {
+            "en": "Every row has an owner or is flagged.",
+            "es": "Cada fila tiene responsable o está marcada."
+          },
+          {
+            "en": "The late-item formula flags the rows you expect when you test it.",
+            "es": "La fórmula de atrasos marca las filas que esperas cuando la pruebas."
+          },
+          {
+            "en": "Impossible dates are flagged, not corrected.",
+            "es": "Las fechas imposibles quedan marcadas, no corregidas."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Build a self-checking tracker: validation rules that stop bad entries, plus a weekly view of what is late or at risk.",
+            "es": "Armar un seguimiento que se controle solo: reglas de validación que frenen datos incorrectos, más una vista semanal de lo atrasado o en riesgo."
+          },
+          "steps": [
+            {
+              "en": "Ask for validation rules: status only from a list, % between 0 and 100, the date must be a real date.",
+              "es": "Pide reglas de validación: estado solo de una lista, % entre 0 y 100, la fecha tiene que ser real."
+            },
+            {
+              "en": "Ask for a formula that marks AT RISK when less than 50% is done and the due date is within 7 days.",
+              "es": "Pide una fórmula que marque EN RIESGO cuando el avance es menor al 50 % y faltan 7 días o menos."
+            },
+            {
+              "en": "Add four invented rows meant to break the rules and check each one is caught.",
+              "es": "Agrega cuatro filas inventadas pensadas para romper las reglas y comprueba que se detecte cada una."
+            }
+          ],
+          "prompt": {
+            "en": "My milestone tracker in [spreadsheet app] has the columns [columns]. Give me (1) validation rules for status, % and dates, (2) a formula that flags LATE (due date before [today] and % below 100), (3) a formula that flags AT RISK ([rule]), (4) a check for “Done” rows below 100%. Explain each one and list cases where it would flag wrongly. Don’t change the data.",
+            "es": "Mi seguimiento de hitos en [aplicación de hojas de cálculo] tiene las columnas [columnas]. Dame (1) reglas de validación para estado, % y fechas, (2) una fórmula que marque ATRASADO (fecha límite anterior a [hoy] y % menor a 100), (3) una fórmula que marque EN RIESGO ([regla]), (4) un control de filas «Terminado» con menos de 100 %. Explica cada una y lista los casos en que marcaría mal. No cambies los datos."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Add the checks to a copy of one real tracker in your approved tool, and go through the flagged rows with each owner before changing anything.",
+            "es": "Agrega los controles a una copia de un seguimiento real en tu herramienta aprobada, y revisa las filas marcadas con cada responsable antes de cambiar nada."
+          },
+          "simulated": {
+            "en": "Invent a 12-row tracker for another project with four planted problems, and see whether your checks catch them.",
+            "es": "Inventa un seguimiento de 12 filas de otro proyecto con cuatro problemas puestos a propósito, y mira si tus controles los detectan."
+          }
+        },
+        "privacy": {
+          "en": "Trackers can include client names and internal notes: use general labels in unapproved tools and keep real client data in approved ones.",
+          "es": "Los seguimientos pueden incluir nombres de clientes y notas internas: usa etiquetas generales en herramientas no aprobadas y deja los datos reales de clientes en las aprobadas."
+        },
+        "starter_prompt": {
+          "en": "I work as a project manager and I'm practising with an invented milestone tracker; today's date is in the material.\nCheck every row: compare the status with the % complete and the due date, and flag missing owners and impossible or inconsistent dates, citing the row number.\nThen give a spreadsheet formula that flags a milestone as LATE, explain it and say which rows it flags today.\nDon't change any value or guess a missing one; list what I should ask each owner. Tell me what you are unsure about.\n\n{material}",
+          "es": "Trabajo como gestor/a de proyectos y estoy practicando con un seguimiento de hitos inventado; la fecha de hoy está en el material.\nRevisa cada fila: compara el estado con el % de avance y la fecha límite, y marca responsables que faltan y fechas imposibles o incoherentes, citando el número de fila.\nDespués dame una fórmula de hoja de cálculo que marque un hito como ATRASADO, explícala y di qué filas marca hoy.\nNo cambies ningún valor ni adivines uno que falte; lista qué debería preguntarle a cada responsable. Dime de qué no estás seguro/a.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 3,
+          "error_type": "omitted_data",
+          "ai_answer": {
+            "en": "Flags as of 9 March:\nRow 4, schedule screen: no owner, 40%, due tomorrow (10 March). Assign an owner today.\nRow 6, release candidate: 31/02/2027 is not a real date and uses a different format. Ask Iris Chen for the intended date.\nRow 7, user documentation: status Done but only 80%. Ask Lina Park which is right.\nRows 1, 2, 3, 5 and 8 are consistent.\n\nFormula, with Due date in column C and Status in column D:\n=IF(AND(C2<TODAY(), D2<>\"Done\"), \"LATE\", \"\")\nIt marks a milestone LATE when its due date has passed and it isn't Done. Today it flags no rows, because the only past due dates belong to milestones marked Done.\n\nLeast sure: whether row 5's date depends on Northgate's hardware.",
+            "es": "Marcas al 9 de marzo:\nFila 4, pantalla de horarios: sin responsable, 40 %, vence mañana (10 de marzo). Asignar responsable hoy.\nFila 6, versión candidata: 31/02/2027 no es una fecha real y usa otro formato. Preguntar a Iris Chen la fecha prevista.\nFila 7, documentación para usuarios: estado Terminado pero solo 80 %. Preguntar a Lina Park cuál es el correcto.\nLas filas 1, 2, 3, 5 y 8 son coherentes.\n\nFórmula, con la fecha límite en la columna C y el estado en la columna D:\n=SI(Y(C2<HOY(); D2<>\"Terminado\"); \"ATRASADO\"; \"\")\nMarca un hito ATRASADO cuando su fecha límite ya pasó y no está Terminado. Hoy no marca ninguna fila, porque las únicas fechas vencidas son de hitos marcados como Terminado.\n\nMenos seguro/a: si la fecha de la fila 5 depende del hardware de Northgate."
+          },
+          "question": {
+            "en": "What did the AI miss?",
+            "es": "¿Qué se le pasó a la IA?"
+          },
+          "options": [
+            {
+              "en": "Row 5, the server upgrade, should be flagged as late.",
+              "es": "La fila 5, la actualización del servidor, tendría que estar marcada como atrasada."
+            },
+            {
+              "en": "Row 3: payments is marked Done at only 80% and was due 8 March, but the AI calls it consistent and its formula skips any row labelled Done.",
+              "es": "La fila 3: pagos figura como Terminado con solo 80 % y vencía el 8 de marzo, pero la IA la da por coherente y su fórmula saltea cualquier fila marcada Terminado."
+            },
+            {
+              "en": "It should have corrected 31/02/2027 to 28/02/2027.",
+              "es": "Tendría que haber corregido 31/02/2027 por 28/02/2027."
+            }
+          ],
+          "correct": 1,
+          "feedback": {
+            "what": {
+              "en": "The AI called row 3 consistent, and its formula skips any row labelled Done. Row 3, payments, is “Done” at only 80% and was due 8 March, the day before today, so it is either overdue or wrongly labelled.",
+              "es": "La IA dio la fila 3 por coherente, y su fórmula saltea cualquier fila marcada Terminado. La fila 3, pagos, figura «Terminado» con solo 80 % y vencía el 8 de marzo, el día anterior a hoy: está atrasada o mal marcada."
+            },
+            "why": {
+              "en": "A tracker that trusts the label shows green while a milestone may be late. Payments feeds the release candidate, so a hidden delay here moves later dates too.",
+              "es": "Un seguimiento que confía en la etiqueta muestra verde mientras un hito puede estar atrasado. Pagos alimenta la versión candidata, así que una demora escondida acá mueve también las fechas siguientes."
+            },
+            "check": {
+              "en": "Test the formula on the row it should catch: row 3 has a past due date and 80%, but its status is “Done”, so the formula returns blank. Compare with row 7, which the AI flagged for the same Done-at-80% problem.",
+              "es": "Prueba la fórmula con la fila que tendría que marcar: la fila 3 tiene fecha vencida y 80 %, pero su estado es «Terminado», así que la fórmula da vacío. Compárala con la fila 7, que la IA sí marcó por el mismo problema."
+            },
+            "fix": {
+              "en": "Base the flag on % complete instead of the label, for example =IF(AND(C2<TODAY(), E2<100), \"LATE\", \"\"), and ask Iris Chen whether payments is done or overdue.",
+              "es": "Basa la marca en el % de avance en lugar de la etiqueta, por ejemplo =SI(Y(C2<HOY(); E2<100); \"ATRASADO\"; \"\"), y pregúntale a Iris Chen si pagos está terminado o atrasado."
+            },
+            "lesson": {
+              "en": "Test a flagging formula on the rows it should catch before you trust its silence.",
+              "es": "Prueba una fórmula de alertas con las filas que tendría que marcar antes de confiar en su silencio."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "Rows 1, 2, 3, 5 and 8 are consistent.",
+              "es": "Las filas 1, 2, 3, 5 y 8 son coherentes."
+            },
+            "material": {
+              "en": "3. Payments integration | Iris Chen | 2027-03-08 | Done | 80",
+              "es": "3. Integración de pagos | Iris Chen | 2027-03-08 | Terminado | 80"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "project-manager:t8",
+      "statement": {
+        "en": "Assign duties or responsibilities to project personnel.",
+        "es": "Asignar funciones o responsabilidades al personal del proyecto."
+      },
+      "onet_task_id": "21462",
+      "onet_importance": 4.07,
+      "source_id": "onet-31-tasks",
+      "mode": "assist",
+      "archetype": "plan",
+      "mode_note": {
+        "en": "AI can propose a first split of the work based on skills and available hours. You adjust it with what you know about each person, their workload and how they want to grow.",
+        "es": "La IA puede proponer un primer reparto del trabajo según habilidades y horas disponibles. Tú lo ajustas con lo que sabes de cada persona, su carga de trabajo y hacia dónde quiere crecer."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Get a first plan or schedule on paper quickly, then fix it with what only you know.",
+          "es": "Tener rápido un primer plan o cronograma por escrito, y corregirlo con lo que solo tú sabes."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "Six invented tasks for the next two-week sprint (connection to the payments system, two app screens, a test plan, a client demo and user documentation) and four people: two developers, a designer and a junior analyst who wants to learn testing. One developer works half time this sprint.",
+          "es": "Seis tareas inventadas para el próximo ciclo de dos semanas (conexión con el sistema de pagos, dos pantallas de la app, un plan de pruebas, una demostración al cliente y la documentación para usuarios) y cuatro personas: dos desarrolladores, una diseñadora y un analista junior que quiere aprender a hacer pruebas. Uno de los desarrolladores trabaja media jornada en este ciclo."
+        },
+        "steps": [
+          {
+            "en": "Read the invented situation: Six invented tasks for the next two-week sprint (connection to the payments system, two app screens, a test plan, a client demo and user documentation) and four people: two developers, a designer and a junior analyst who wants to learn testing. One developer works half time this sprint.",
+            "es": "Lee la situación inventada: Seis tareas inventadas para el próximo ciclo de dos semanas (conexión con el sistema de pagos, dos pantallas de la app, un plan de pruebas, una demostración al cliente y la documentación para usuarios) y cuatro personas: dos desarrolladores, una diseñadora y un analista junior que quiere aprender a hacer pruebas. Uno de los desarrolladores trabaja media jornada en este ciclo."
+          },
+          {
+            "en": "List the constraints you know from experience (people, deadlines, dependencies) that are not written there.",
+            "es": "Lista las restricciones que conoces por experiencia (personas, plazos, dependencias) que no están escritas ahí."
+          },
+          {
+            "en": "Ask the assistant for a step-by-step plan with dates and owners, including your constraints.",
+            "es": "Pídele al asistente un plan paso a paso con fechas y responsables, incluyendo tus restricciones."
+          },
+          {
+            "en": "Mark each step: realistic, needs change, or missing something. Fix the plan.",
+            "es": "Marca cada paso: realista, hay que cambiarlo o le falta algo. Corrige el plan."
+          }
+        ],
+        "output": {
+          "en": "A corrected plan with dates, owners and one risk per step.",
+          "es": "Un plan corregido con fechas, responsables y un riesgo por paso."
+        },
+        "review": {
+          "en": "Check dates against the calendar and that no person is assigned two things at once.",
+          "es": "Revisa las fechas contra el calendario y que nadie tenga dos cosas asignadas a la vez."
+        },
+        "success": {
+          "en": "You would actually use this plan, and you can name the step the AI got wrong.",
+          "es": "Usarías de verdad este plan, y puedes señalar el paso en que se equivocó la IA."
+        },
+        "mobile": {
+          "en": "Ask for the plan as a short numbered list that fits on a phone screen.",
+          "es": "Pide el plan como una lista numerada corta que entre en la pantalla del celular."
+        },
+        "prompt": {
+          "en": "My role: project manager. The task: assign duties or responsibilities to project personnel.\nInvented situation: [paste the practice material].\nKnown constraints: [people, deadlines, dependencies].\nMake a step-by-step plan with dates, an owner per step and the main risk of each step. Ask me one question first if anything essential is missing.",
+          "es": "Ayuda a una persona que trabaja como gestor/a de proyectos con esta tarea: asignar funciones o responsabilidades al personal del proyecto.\nSituación inventada: [pégala].\nRestricciones conocidas: [personas, plazos, dependencias].\nArma un plan paso a paso con fechas, un responsable por paso y el riesgo principal de cada paso. Hazme primero una pregunta si falta algo esencial."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Draft a fair split of a sprint’s work with AI help, check every person’s hours, and make room for someone who wants to grow.",
+          "es": "Armar con ayuda de la IA un reparto justo del trabajo de un ciclo, comprobar las horas de cada persona y dejar lugar para quien quiere crecer."
+        },
+        "skills": [
+          "brief",
+          "verify"
+        ],
+        "prerequisites": [
+          "brief"
+        ],
+        "assist": {
+          "en": "An AI assistant can match tasks to skills and available hours, add up each person’s load and show who is over or under capacity.",
+          "es": "Un asistente de IA puede relacionar tareas con habilidades y horas disponibles, sumar la carga de cada persona y mostrar quién se pasa o queda corto."
+        },
+        "human_responsibility": {
+          "en": "You adjust for what you know about each person (workload, how they want to grow, who works well together), talk the split through with the team and own the final assignment.",
+          "es": "Tú ajustas con lo que sabes de cada persona (su carga, hacia dónde quiere crecer, con quién trabaja bien), conversas el reparto con el equipo y te haces cargo de la asignación final."
+        },
+        "practice_data": {
+          "en": "Next sprint (invented): 2 weeks, 10 working days.\nTasks and estimates:\nT1 Connection to the payments system: 50 h, needs back-end experience.\nT2 Booking screen: design 10 h + build 20 h.\nT3 Profile screen: design 8 h + build 12 h.\nT4 Test plan: 20 h.\nT5 Client demo: preparation and delivery, 10 h, on day 9.\nT6 User documentation: 15 h.\nPeople and available hours:\n- Iris Chen, developer (back end): 60 h.\n- Omar Reyes, developer (front end): half time this sprint, 30 h.\n- Sofia Mendes, designer: 40 h (10 h already booked for another client).\n- Theo Lund, junior analyst: 60 h; wants to learn testing; has never written a test plan.",
+          "es": "Próximo ciclo (inventado): 2 semanas, 10 días hábiles.\nTareas y estimaciones:\nT1 Conexión con el sistema de pagos: 50 h, requiere experiencia en back end.\nT2 Pantalla de reservas: diseño 10 h + desarrollo 20 h.\nT3 Pantalla de perfil: diseño 8 h + desarrollo 12 h.\nT4 Plan de pruebas: 20 h.\nT5 Demostración al cliente: preparación y presentación, 10 h, el día 9.\nT6 Documentación para usuarios: 15 h.\nPersonas y horas disponibles:\n- Iris Chen, desarrolladora (back end): 60 h.\n- Omar Reyes, desarrollador (front end): media jornada en este ciclo, 30 h.\n- Sofia Mendes, diseñadora: 40 h (10 h ya comprometidas con otro cliente).\n- Theo Lund, analista junior: 60 h; quiere aprender a hacer pruebas; nunca escribió un plan de pruebas."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example): Iris: payments (T1) 50 h + last 2 h of the T3 build + 4 h reviewing Theo’s test plan = 56/60 h. Omar (half time): T2 build 20 h + T3 build 10 h = 30/30 h. Sofia: T2 and T3 design 18 h + demo 10 h = 28/40 h. Theo: test plan 20 h, reviewed by Iris + documentation 15 h = 35/60 h. The AI gave Omar 32 h as if he were full time and gave the test plan to Iris as “most experienced”; adding up each person’s hours and remembering Theo’s goal changed both.",
+          "es": "Ejemplo (ejemplo de FUTURO): Iris: pagos (T1) 50 h + 2 h finales de T3 + 4 h revisando el plan de Theo = 56/60 h. Omar (media jornada): desarrollo de T2 20 h + de T3 10 h = 30/30 h. Sofia: diseño de T2 y T3 18 h + demostración 10 h = 28/40 h. Theo: plan de pruebas 20 h, revisado por Iris + documentación 15 h = 35/60 h. La IA le dio 32 h a Omar como si fuera jornada completa y asignó el plan de pruebas a Iris por «más experimentada»; sumar las horas por persona y recordar el objetivo de Theo cambió ambas cosas."
+        },
+        "common_mistakes": [
+          {
+            "en": "Always giving the work to the most experienced person, so nobody else grows.",
+            "es": "Darle siempre el trabajo a la persona con más experiencia, y que nadie más crezca."
+          },
+          {
+            "en": "Forgetting part-time hours or work already booked elsewhere.",
+            "es": "Olvidar la media jornada o el trabajo ya comprometido en otro lado."
+          },
+          {
+            "en": "Filling everyone to 100% with no room for surprises.",
+            "es": "Llenar a todos al 100 % sin lugar para imprevistos."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Each person’s hours add up and stay within their availability.",
+            "es": "Las horas de cada persona suman bien y no superan su disponibilidad."
+          },
+          {
+            "en": "Each task has one owner.",
+            "es": "Cada tarea tiene un solo responsable."
+          },
+          {
+            "en": "The junior analyst’s learning goal is in the plan, with a reviewer.",
+            "es": "El objetivo de aprendizaje del analista junior está en el plan, con alguien que lo revise."
+          },
+          {
+            "en": "There is spare capacity somewhere for surprises.",
+            "es": "Queda capacidad libre en algún lado para imprevistos."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Build a sprint assignment kit: a capacity table that recalculates when hours change, and a short check-in script to confirm the split with each person.",
+            "es": "Armar un kit de asignación por ciclo: una tabla de capacidad que se recalcule cuando cambian las horas y un guion breve para confirmar el reparto con cada persona."
+          },
+          "steps": [
+            {
+              "en": "Ask for a table: person, available hours, tasks, assigned hours, spare hours, growth goal.",
+              "es": "Pide una tabla: persona, horas disponibles, tareas, horas asignadas, horas libres, objetivo de crecimiento."
+            },
+            {
+              "en": "Test it with a change: Iris is out for two days in the second week.",
+              "es": "Pruébala con un cambio: Iris falta dos días en la segunda semana."
+            },
+            {
+              "en": "Ask for three questions to ask each person before you finalize (load, blockers, what they want to learn).",
+              "es": "Pide tres preguntas para hacerle a cada persona antes de cerrar (carga, bloqueos, qué quiere aprender)."
+            }
+          ],
+          "prompt": {
+            "en": "Tasks with estimates and skills needed: [list]. People with available hours, skills and growth goals: [list]. Propose an assignment where nobody goes over their hours, each task has one owner and at least one growth goal is supported with a reviewer. Show hours per person and spare hours. Then re-plan if [change]. Mark every assumption you made about a person.",
+            "es": "Tareas con estimaciones y habilidades necesarias: [lista]. Personas con horas disponibles, habilidades y objetivos de crecimiento: [lista]. Propón una asignación en la que nadie supere sus horas, cada tarea tenga un responsable y al menos un objetivo de crecimiento tenga apoyo de un revisor. Muestra las horas por persona y las horas libres. Después vuelve a planificar si [cambio]. Marca cada supuesto que hiciste sobre una persona."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Use the kit to draft your next real assignment in an approved tool, using roles and hours rather than personal notes, and confirm it with the team.",
+            "es": "Usa el kit para el borrador de tu próxima asignación real en una herramienta aprobada, con roles y horas en lugar de notas personales, y confírmala con el equipo."
+          },
+          "simulated": {
+            "en": "Invent a team of five with different hours and goals and a sprint with seven tasks, and run the kit.",
+            "es": "Inventa un equipo de cinco personas con horas y objetivos distintos y un ciclo con siete tareas, y usa el kit."
+          }
+        },
+        "privacy": {
+          "en": "Notes about people’s performance, health or personal situation never go into an AI tool; work only with hours, skills and the goals people have shared.",
+          "es": "Las notas sobre el desempeño, la salud o la situación personal de alguien nunca van a una herramienta de IA; trabaja solo con horas, habilidades y los objetivos que cada persona compartió."
+        },
+        "starter_prompt": {
+          "en": "I work as a project manager and I'm practising with an invented sprint plan. Propose a first split of the tasks below among the four people, using only this material.\nRespect each person's real available hours and skills, and add up each person's total against their hours, showing the arithmetic. Leave room for surprises and take into account what people want to learn.\nThis is a draft for me to discuss with the team, not a final assignment. Tell me what you are unsure about.\n\n{material}",
+          "es": "Trabajo como gestor/a de proyectos y estoy practicando con un ciclo de trabajo inventado. Propón un primer reparto de las tareas de abajo entre las cuatro personas, usando solo este material.\nRespeta las horas disponibles reales y las habilidades de cada persona, y suma el total de cada una contra sus horas, mostrando las cuentas. Deja margen para imprevistos y ten en cuenta lo que cada persona quiere aprender.\nEs un borrador para conversar con el equipo, no una asignación definitiva. Dime de qué no estás seguro/a.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "misinterpretation",
+          "ai_answer": {
+            "en": "Draft split for discussion:\nIris Chen (back end): T1 payments connection 50 h + 4 h reviewing Theo's test plan = 54 of 60 h.\nOmar Reyes (front end): T2 build 20 h + T3 build 12 h = 32 of 40 h.\nSofia Mendes (design): T2 design 10 h + T3 design 8 h + T5 client demo 10 h = 28 of her 30 free hours (10 of her 40 h are booked for another client).\nTheo Lund: T4 test plan 20 h, reviewed by Iris, since he wants to learn testing, + T6 user documentation 15 h = 35 of 60 h.\n\nAll 145 h of tasks are assigned, and everyone has some spare time for surprises.\n\nLeast sure: whether Sofia should deliver the day-9 demo on her own.",
+            "es": "Borrador de reparto para conversar:\nIris Chen (back end): T1 conexión de pagos 50 h + 4 h revisando el plan de pruebas de Theo = 54 de 60 h.\nOmar Reyes (front end): desarrollo de T2 20 h + desarrollo de T3 12 h = 32 de 40 h.\nSofia Mendes (diseño): diseño de T2 10 h + diseño de T3 8 h + T5 demostración al cliente 10 h = 28 de sus 30 h libres (10 de sus 40 h ya están comprometidas con otro cliente).\nTheo Lund: T4 plan de pruebas 20 h, revisado por Iris, porque quiere aprender a hacer pruebas, + T6 documentación para usuarios 15 h = 35 de 60 h.\n\nLas 145 h de tareas quedan asignadas, y todos tienen algo de margen para imprevistos.\n\nMenos seguro/a: si Sofia debería presentar sola la demostración del día 9."
+          },
+          "question": {
+            "en": "What did the AI get wrong in the split?",
+            "es": "¿En qué se equivocó la IA en el reparto?"
+          },
+          "options": [
+            {
+              "en": "Sofia is over her limit: after the 10 h for another client, she has only 18 h free.",
+              "es": "Sofia supera su límite: después de las 10 h para otro cliente, le quedan solo 18 h libres."
+            },
+            {
+              "en": "The test plan should go to Iris, the most experienced developer, not to Theo.",
+              "es": "El plan de pruebas tendría que ir a Iris, la desarrolladora con más experiencia, no a Theo."
+            },
+            {
+              "en": "It gives Omar 32 of 40 h, but he is half time this sprint with 30 h available, so he is 2 h over.",
+              "es": "Le da a Omar 32 de 40 h, pero en este ciclo trabaja media jornada con 30 h disponibles, así que se pasa por 2 h."
+            }
+          ],
+          "correct": 2,
+          "feedback": {
+            "what": {
+              "en": "The AI gave Omar Reyes 32 h “of 40 h”. The material says he is half time this sprint with 30 h available, so the split puts him 2 h over and leaves him no room for surprises.",
+              "es": "La IA le dio a Omar Reyes 32 h «de 40 h». El material dice que en este ciclo trabaja media jornada con 30 h disponibles: el reparto lo pasa por 2 h y no le deja margen para imprevistos."
+            },
+            "why": {
+              "en": "Overloading someone who is part time means work slips or they work extra hours nobody planned. The split looks balanced on paper but isn't for that person.",
+              "es": "Sobrecargar a alguien que trabaja media jornada hace que el trabajo se atrase o que haga horas extra que nadie planificó. El reparto parece equilibrado en el papel, pero no lo es para esa persona."
+            },
+            "check": {
+              "en": "For each person, write the hours from the material next to the AI's total. Omar: “half time this sprint, 30 h”; T2 build 20 h + T3 build 12 h = 32 h.",
+              "es": "Para cada persona, escribe las horas del material al lado del total de la IA. Omar: «media jornada en este ciclo, 30 h»; desarrollo de T2 20 h + de T3 12 h = 32 h."
+            },
+            "fix": {
+              "en": "Move 2 h of the T3 build to Iris, who has 6 h spare, so Omar has 30 of 30 h. Ask the AI: “Use each person's available hours exactly as written and show the total for each.”",
+              "es": "Pasa 2 h del desarrollo de T3 a Iris, que tiene 6 h libres, y Omar queda en 30 de 30 h. Pide a la IA: «Usa las horas disponibles de cada persona tal como están escritas y muestra el total de cada una»."
+            },
+            "lesson": {
+              "en": "Before you accept a split, check each person's total against their own available hours, not a standard week.",
+              "es": "Antes de aceptar un reparto, compara el total de cada persona con sus propias horas disponibles, no con una semana estándar."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "T2 build 20 h + T3 build 12 h = 32 of 40 h",
+              "es": "desarrollo de T2 20 h + desarrollo de T3 12 h = 32 de 40 h"
+            },
+            "material": {
+              "en": "half time this sprint, 30 h",
+              "es": "media jornada en este ciclo, 30 h"
+            }
+          }
+        }
+      }
+    }
+  ],
+  "exposure": {
+    "isco08": "2421",
+    "gradient": "Exposed: Gradient 2",
+    "mean": 0.46,
+    "highest": [
+      {
+        "task": "Assisting in implementing approved recommendations, issuing revised instructions and procedure manuals, and drafting other documentation",
+        "score": 0.62
+      },
+      {
+        "task": "Recording and analysing organizations‚Äô workflow charts, records, reports, manuals and job descriptions",
+        "score": 0.59
+      },
+      {
+        "task": "Undertaking and reviewing work studies by analysing existing and proposed methods and procedures such as administrative and clerical procedures",
+        "score": 0.54
+      }
+    ],
+    "lowest": [
+      {
+        "task": "Discussing current systems with staff and observing systems at all levels of organization",
+        "score": 0.28
+      },
+      {
+        "task": "Assisting and encouraging the development of objectives, strategies and plans aimed at achieving customer satisfaction and the efficient use of organizations‚Äô resources",
+        "score": 0.39
+      },
+      {
+        "task": "Analysing and evaluating current systems and structures",
+        "score": 0.41
+      }
+    ],
+    "source_id": "ilo-2025-genai-index"
+  },
+  "scenario": {
+    "en": "Practice setting: you work at Brightwell Systems, an invented software company with 40 staff that builds booking apps for gyms and dance schools. Every name, client and figure in these exercises is made up.",
+    "es": "Escenario de práctica: trabajas en Brightwell Systems, una empresa inventada de software con 40 personas que desarrolla aplicaciones de reservas para gimnasios y escuelas de danza. Todos los nombres, clientes y cifras de estos ejercicios son inventados."
+  },
+  "sources": [
+    "onet-31-tasks",
+    "onet-31-ratings",
+    "onet-31-titles",
+    "futuro-editorial",
+    "ilo-2025-genai-index"
+  ],
+  "review": {
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

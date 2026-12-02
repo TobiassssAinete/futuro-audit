@@ -1,0 +1,1344 @@
+{
+  "id": "paralegal",
+  "status": "draft",
+  "family": "office",
+  "onet_soc": "23-2011.00",
+  "isco08": "3411",
+  "title": {
+    "en": "Paralegal or legal assistant",
+    "es": "Asistente jurídico/a (paralegal)"
+  },
+  "synonyms": {
+    "en": [
+      "Law Firm Assistant",
+      "Litigation Support Specialist",
+      "Legal Document Assistant",
+      "Law Office Assistant",
+      "Paralegals and Legal Assistants",
+      "Immigration Paralegal",
+      "Law Associate",
+      "Legal Analyst",
+      "Legal Assistant",
+      "Legal Clerk",
+      "Legal Processing Assistant",
+      "Litigation Paralegal",
+      "Paralegal",
+      "Paralegal Specialist",
+      "Real Estate Paralegal",
+      "Certified Paralegal",
+      "Contract Preparer",
+      "Contracts Specialist",
+      "Corporate Legal Assistant",
+      "Corporate Paralegal",
+      "Document Processor",
+      "Estate Planning Paralegal",
+      "Family Law Paralegal",
+      "Intellectual Property Paralegal",
+      "Legal Aide",
+      "Litigation Legal Assistant",
+      "Paralegal Assistant",
+      "Personal Injury Paralegal",
+      "Principal Law Clerk",
+      "Summer Associate"
+    ],
+    "es": [
+      "paralegal",
+      "asistente jurídico",
+      "asistente jurídica",
+      "asistente legal",
+      "auxiliar jurídico",
+      "auxiliar jurídica",
+      "asistente de abogado",
+      "asistente de abogada",
+      "secretario jurídico",
+      "secretaria jurídica",
+      "auxiliar de despacho de abogados",
+      "auxiliar de estudio jurídico",
+      "técnico jurídico",
+      "técnica jurídica",
+      "gestor de expedientes"
+    ]
+  },
+  "summary": {
+    "en": "Supports lawyers with the groundwork of a case: drafting and organizing documents, researching facts and law, and preparing files for court.",
+    "es": "Apoya a abogados y abogadas en la base de cada caso: redacta y ordena documentos, investiga hechos y normas, y prepara los expedientes para el tribunal."
+  },
+  "tasks": [
+    {
+      "id": "paralegal:t1",
+      "statement": {
+        "en": "Prepare affidavits or other documents, such as legal correspondence, and organize and maintain documents in paper or electronic filing system.",
+        "es": "Preparar declaraciones juradas u otros documentos, como correspondencia legal, y organizar y mantener los documentos en un sistema de archivo en papel o electrónico."
+      },
+      "onet_task_id": "18491",
+      "onet_importance": 4.38,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "draft",
+      "mode_note": {
+        "en": "AI can draft routine legal letters and cover notes quickly, but every fact, date and name has to be checked against the file. A supervising lawyer approves what goes out, under the firm's procedures and the applicable rules.",
+        "es": "La IA puede redactar rápido cartas jurídicas de rutina y notas de envío, pero cada hecho, fecha y nombre se comprueba contra el expediente. Lo que sale lo aprueba un abogado o abogada responsable, según los procedimientos del despacho y las normas aplicables."
+      },
+      "high_impact": true,
+      "exercise": {
+        "goal": {
+          "en": "Produce a first draft for this task in a fraction of the usual time, and keep the final say.",
+          "es": "Producir un primer borrador para esta tarea en una fracción del tiempo habitual, y quedarte con la última palabra."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "In the invented matter Dunmore v. Ashgrove Storage, you need a cover letter to opposing counsel (the fictional Pell & Rios LLP) sending 3 documents by Friday, March 13. The file shows they were requested on February 20, and one of the three is still unsigned.",
+          "es": "En el caso inventado Dunmore contra Ashgrove Storage, necesitas una carta para los abogados de la contraparte (el despacho ficticio Pell & Rios) que acompañe el envío de 3 documentos a más tardar el viernes 13 de marzo. El expediente muestra que se pidieron el 20 de febrero, y uno de los tres todavía no está firmado."
+        },
+        "steps": [
+          {
+            "en": "Read the invented material: In the invented matter Dunmore v. Ashgrove Storage, you need a cover letter to opposing counsel (the fictional Pell & Rios LLP) sending 3 documents by Friday, March 13. The file shows they were requested on February 20, and one of the three is still unsigned.",
+            "es": "Lee el material inventado: En el caso inventado Dunmore contra Ashgrove Storage, necesitas una carta para los abogados de la contraparte (el despacho ficticio Pell & Rios) que acompañe el envío de 3 documentos a más tardar el viernes 13 de marzo. El expediente muestra que se pidieron el 20 de febrero, y uno de los tres todavía no está firmado."
+          },
+          {
+            "en": "Write down, in three lines, what a good result must say and what it must never say.",
+            "es": "Anota en tres líneas qué debe decir un buen resultado y qué no debe decir nunca."
+          },
+          {
+            "en": "Give the assistant the template below, filled in with the invented details, and ask for two versions with different tones.",
+            "es": "Dale al asistente la plantilla de abajo, completada con los datos inventados, y pídele dos versiones con tonos distintos."
+          },
+          {
+            "en": "Pick the better one and edit it as if it were going out under your name.",
+            "es": "Elige la mejor y edítala como si fuera a salir con tu nombre."
+          },
+          {
+            "en": "Note how long it took and what you had to fix.",
+            "es": "Anota cuánto tardaste y qué tuviste que corregir."
+          }
+        ],
+        "output": {
+          "en": "A draft you would be willing to send, plus a list of what you corrected.",
+          "es": "Un borrador que estarías dispuesto/a a enviar, más una lista de lo que corregiste."
+        },
+        "review": {
+          "en": "Check every name, date, number and promise against the invented material. Remove anything the material doesn't support.",
+          "es": "Revisa cada nombre, fecha, cifra y compromiso contra el material inventado. Quita todo lo que el material no respalde."
+        },
+        "success": {
+          "en": "The final text is accurate, sounds like you, and took less time than writing it from scratch.",
+          "es": "El texto final es correcto, suena a ti y te llevó menos tiempo que escribirlo desde cero."
+        },
+        "mobile": {
+          "en": "Do it in the assistant's phone app; dictate the three lines instead of typing them.",
+          "es": "Hazlo en la app del asistente en el celular; dicta las tres líneas en lugar de escribirlas."
+        },
+        "prompt": {
+          "en": "My role: paralegal or legal assistant. The task: prepare affidavits or other documents, such as legal correspondence, and organize and maintain documents in paper or electronic filing system.\nSituation (invented): [paste the practice material].\nWrite a draft for [who will read it]. Tone: [formal / warm / brief]. Length: [about 120 words].\nMust include: [key points]. Must not include: [anything not confirmed].\nGive two versions, then list any assumption you made.",
+          "es": "Estás ayudando a una persona que trabaja como asistente jurídico/a (paralegal) con esta tarea: preparar declaraciones juradas u otros documentos, como correspondencia legal, y organizar y mantener los documentos en un sistema de archivo en papel o electrónico.\nSituación (inventada): [pega el material de práctica].\nEscribe un borrador para [quién lo va a leer]. Tono: [formal / cálido / breve]. Largo: [unas 120 palabras].\nDebe incluir: [puntos clave]. No debe incluir: [nada que no esté confirmado].\nDame dos versiones y luego lista cualquier supuesto que hayas hecho."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Draft a routine cover letter with AI in minutes, and check every date, name and enclosure against the file before it goes to the lawyer for approval.",
+          "es": "Redactar con IA una carta de envío de rutina en minutos, y comprobar cada fecha, nombre y adjunto contra el expediente antes de pasarla al abogado o abogada para su aprobación."
+        },
+        "skills": [
+          "brief",
+          "verify"
+        ],
+        "prerequisites": [
+          "privacy",
+          "brief",
+          "verify"
+        ],
+        "assist": {
+          "en": "An AI assistant can turn the file facts into a clear, formal cover letter that lists each enclosure, and offer a shorter version.",
+          "es": "Un asistente de IA puede convertir los datos del expediente en una carta de envío clara y formal que liste cada adjunto, y ofrecer una versión más breve."
+        },
+        "human_responsibility": {
+          "en": "You check every fact against the file, never list a document that isn’t ready, and leave any commitment on timing to the supervising lawyer. Real work follows professional rules, the firm’s procedures, the applicable law and authorized sources, and the responsible lawyer approves it; you don’t give legal advice. Client data never goes into an AI tool the firm hasn’t approved.",
+          "es": "Tú compruebas cada dato contra el expediente, nunca listas un documento que no está listo y dejas cualquier compromiso de plazos al abogado o abogada a cargo. El trabajo real sigue las normas profesionales, los procedimientos del despacho, la normativa aplicable y fuentes autorizadas, y lo aprueba el abogado o abogada responsable; tú no das asesoramiento jurídico. Los datos de clientes nunca van a una herramienta de IA que el despacho no aprobó."
+        },
+        "practice_data": {
+          "en": "Matter (invented): Dunmore v. Ashgrove Storage, file HV-2026-031. Hollis & Varga represents Ruth Dunmore.\nOpposing counsel (invented): Nadia Rios, Pell & Rios LLP, 400 Harbor Rd, Westmere City.\nPell & Rios letter dated February 20 requested: (1) the storage unit rental agreement; (2) photos of unit 14B taken January 9; (3) Ms. Dunmore’s signed statement on the unit’s contents.\nStatus in the file: (1) ready, 4 pages; (2) ready, 12 photos; (3) draft only, not yet signed by the client.\nAgreed date for sending (email in the file): Friday, March 13.\nSupervising lawyer: Elena Varga.\nInvented firm practice: every letter to opposing counsel is approved by the supervising lawyer before it goes out; unsigned statements are never sent.",
+          "es": "Caso (inventado): Dunmore contra Ashgrove Storage, expediente HV-2026-031. Hollis & Varga representa a Ruth Dunmore.\nAbogada de la contraparte (inventada): Nadia Rios, Pell & Rios LLP, 400 Harbor Rd, Westmere City.\nLa carta de Pell & Rios del 20 de febrero pidió: (1) el contrato de alquiler de la unidad de almacenamiento; (2) las fotos de la unidad 14B tomadas el 9 de enero; (3) la declaración firmada de la Sra. Dunmore sobre el contenido de la unidad.\nEstado en el expediente: (1) listo, 4 páginas; (2) listo, 12 fotos; (3) solo borrador, todavía sin firma de la clienta.\nFecha acordada para el envío (correo en el expediente): viernes 13 de marzo.\nAbogada a cargo: Elena Varga.\nPráctica inventada del despacho: toda carta a la contraparte la aprueba la abogada a cargo antes de salir; las declaraciones sin firma nunca se envían."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example) — draft for Elena Varga’s approval:\n“Dear Ms. Rios, Re: Dunmore v. Ashgrove Storage. In response to your letter of February 20, we enclose: 1. The rental agreement (4 pages). 2. Photographs of unit 14B taken on January 9 (12). Regarding the third item, Ms. Dunmore’s statement, [timing to be confirmed by E. Varga]. Sincerely, Elena Varga, Hollis & Varga.”\nWhat checking caught: the AI listed all three documents as enclosed and dated the request “February 2”. The statement is unsigned and the file says February 20, so the third item became a bracket for the lawyer and the date was corrected.",
+          "es": "Ejemplo (ejemplo de FUTURO) — borrador para aprobación de Elena Varga:\n«Estimada Sra. Rios: Ref.: Dunmore contra Ashgrove Storage. En respuesta a su carta del 20 de febrero, adjuntamos: 1. El contrato de alquiler (4 páginas). 2. Las fotografías de la unidad 14B del 9 de enero (12). En cuanto al tercer punto, la declaración de la Sra. Dunmore, [plazo a confirmar por E. Varga]. Atentamente, Elena Varga, Hollis & Varga.»\nQué detectó la revisión: la IA listó los tres documentos como adjuntos y fechó el pedido el «2 de febrero». La declaración no está firmada y el expediente dice 20 de febrero: el tercer punto quedó como corchete para la abogada y se corrigió la fecha."
+        },
+        "common_mistakes": [
+          {
+            "en": "Listing a document as enclosed because it was requested, not because it is ready.",
+            "es": "Listar un documento como adjunto porque se pidió, no porque está listo."
+          },
+          {
+            "en": "Letting the draft promise a date for the missing item without the lawyer’s say.",
+            "es": "Dejar que el borrador prometa una fecha para el faltante sin que lo decida la abogada."
+          },
+          {
+            "en": "Not checking dates the AI copied: a “20” easily becomes a “2”.",
+            "es": "No revisar las fechas que copió la IA: un «20» se convierte fácil en un «2»."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Only the two ready documents are listed as enclosed, with page and photo counts.",
+            "es": "Solo los dos documentos listos figuran como adjuntos, con su cantidad de páginas y fotos."
+          },
+          {
+            "en": "Every date and name matches the file exactly.",
+            "es": "Cada fecha y cada nombre coinciden exactamente con el expediente."
+          },
+          {
+            "en": "The letter makes no commitment the lawyer hasn’t approved.",
+            "es": "La carta no asume ningún compromiso que la abogada no aprobó."
+          },
+          {
+            "en": "The draft is marked for the supervising lawyer’s approval.",
+            "es": "El borrador queda marcado para la aprobación de la abogada a cargo."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Build a cover-letter kit that pulls enclosures only from a status list, and flags anything requested but not ready.",
+            "es": "Armar un kit de cartas de envío que tome los adjuntos solo de una lista de estado, y marque lo que se pidió pero no está listo."
+          },
+          "steps": [
+            {
+              "en": "Write one instruction with [brackets] for the request, the status list and the items that need the lawyer’s decision.",
+              "es": "Escribe una sola instrucción con [corchetes] para el pedido, la lista de estado y los puntos que necesitan decisión de la abogada."
+            },
+            {
+              "en": "Ask the assistant to end with a table: requested item | status | in the letter? | needs lawyer?",
+              "es": "Pídele al asistente que termine con una tabla: punto pedido | estado | ¿va en la carta? | ¿necesita a la abogada?"
+            },
+            {
+              "en": "Test the kit on a second invented request where two of five items are not ready.",
+              "es": "Prueba el kit con un segundo pedido inventado donde dos de cinco puntos no están listos."
+            }
+          ],
+          "prompt": {
+            "en": "Role: paralegal at [invented firm]. Invented matter: [name]. Request received on [date] for: [items]. Status of each item: [status list]. Draft a formal cover letter to [recipient] that encloses ONLY items marked ready. For any item not ready, write [to be confirmed by supervising lawyer] instead of a date. Then add a table: item | status | in letter | needs lawyer.",
+            "es": "Rol: paralegal en [despacho inventado]. Caso inventado: [nombre]. Pedido recibido el [fecha] por: [puntos]. Estado de cada punto: [lista de estado]. Redacta una carta de envío formal a [destinatario] que adjunte SOLO los puntos marcados como listos. Para cualquier punto que no esté listo, escribe [a confirmar por la abogada o abogado a cargo] en lugar de una fecha. Después agrega una tabla: punto | estado | en la carta | necesita al abogado/a."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Use your kit on one real routine cover letter, in the firm’s approved tool and with only the data its rules allow, and send it to the supervising lawyer for approval as usual.",
+            "es": "Usa tu kit con una carta de envío real de rutina, en la herramienta aprobada del despacho y solo con los datos que sus reglas permiten, y pásala a la abogada o abogado a cargo para su aprobación, como siempre."
+          },
+          "simulated": {
+            "en": "Invent a second matter (for example, an invented boundary dispute) with a request for four documents, one of which is incomplete, and run your kit.",
+            "es": "Inventa un segundo caso (por ejemplo, una disputa inventada de límites entre terrenos) con un pedido de cuatro documentos, uno incompleto, y usa tu kit."
+          }
+        },
+        "privacy": {
+          "en": "Never paste real client names, case numbers, correspondence or unsigned drafts into an AI tool the firm hasn’t approved.",
+          "es": "Nunca pegues nombres de clientes, números de expediente, correspondencia ni borradores sin firmar reales en una herramienta de IA que el despacho no aprobó."
+        },
+        "starter_prompt": {
+          "en": "I work as a paralegal and I'm practising with an invented case file. Draft a short cover letter to opposing counsel answering their request, for the supervising lawyer to review and approve.\nUse only the file below. List as enclosed only the documents the file shows as ready, and check every date, name and count against it.\nDon't promise a date for anything, and don't give legal advice: timing and legal points are for the supervising lawyer to confirm.\nAfter the draft, list each fact you checked and anything you are unsure about.\n\n{material}",
+          "es": "Trabajo como asistente jurídico/a (paralegal) y estoy practicando con un expediente inventado. Redacta una carta breve de envío a la abogada de la contraparte que responda a su pedido, para que la abogada a cargo la revise y la apruebe.\nUsa solo el expediente de abajo. Lista como adjuntos solo los documentos que el expediente muestra como listos, y comprueba cada fecha, nombre y cantidad contra él.\nNo prometas ninguna fecha ni des asesoramiento jurídico: los plazos y los puntos legales los confirma la abogada a cargo.\nDespués del borrador, lista cada dato que comprobaste y lo que no tengas claro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 1,
+          "error_type": "constraint_violation",
+          "ai_answer": {
+            "en": "Draft for Elena Varga's approval:\n\nDear Ms. Rios,\nRe: Dunmore v. Ashgrove Storage (our file HV-2026-031)\nIn response to your letter of February 20, we enclose:\n1. The storage unit rental agreement (4 pages).\n2. Photographs of unit 14B taken on January 9 (12 photos).\n3. Ms. Dunmore's signed statement on the unit's contents.\nSincerely,\nElena Varga, Hollis & Varga\n\nChecked against the file: opposing counsel's name and firm, the date of the Pell & Rios letter (February 20), the page count of the agreement and the number of photos. The agreed sending date in the file is Friday, March 13; the letter doesn't promise any other date.\n\nUnsure: whether Ms. Varga wants the file number in the reference line.",
+            "es": "Borrador para aprobación de Elena Varga:\n\nEstimada Sra. Rios:\nRef.: Dunmore contra Ashgrove Storage (nuestro expediente HV-2026-031)\nEn respuesta a su carta del 20 de febrero, adjuntamos:\n1. El contrato de alquiler de la unidad de almacenamiento (4 páginas).\n2. Las fotografías de la unidad 14B tomadas el 9 de enero (12 fotos).\n3. La declaración firmada de la Sra. Dunmore sobre el contenido de la unidad.\nAtentamente,\nElena Varga, Hollis & Varga\n\nComprobado contra el expediente: nombre y despacho de la abogada de la contraparte, fecha de la carta de Pell & Rios (20 de febrero), páginas del contrato y cantidad de fotos. La fecha de envío acordada en el expediente es el viernes 13 de marzo; la carta no promete ninguna otra fecha.\n\nDuda: si la Sra. Varga quiere el número de expediente en la referencia."
+          },
+          "question": {
+            "en": "What did the AI get wrong in the letter?",
+            "es": "¿En qué se equivocó la IA en la carta?"
+          },
+          "options": [
+            {
+              "en": "It dates the Pell & Rios letter February 20, but the file says February 2.",
+              "es": "Fecha la carta de Pell & Rios el 20 de febrero, pero el expediente dice 2 de febrero."
+            },
+            {
+              "en": "It lists Ms. Dunmore's signed statement as enclosed, but the file says it is only a draft, not yet signed, and the firm never sends unsigned statements.",
+              "es": "Lista como adjunta la declaración firmada de la Sra. Dunmore, pero el expediente dice que es solo un borrador sin firma, y el despacho nunca envía declaraciones sin firma."
+            },
+            {
+              "en": "It says there are 12 photos of unit 14B, but the file says there are 4.",
+              "es": "Dice que hay 12 fotos de la unidad 14B, pero el expediente dice que son 4."
+            }
+          ],
+          "correct": 1,
+          "feedback": {
+            "what": {
+              "en": "The AI listed item 3, “Ms. Dunmore's signed statement”, as enclosed. The file says it is a draft only, not yet signed by the client, and the firm's practice is that unsigned statements are never sent.",
+              "es": "La IA listó como adjunto el punto 3, «la declaración firmada de la Sra. Dunmore». El expediente dice que es solo un borrador, todavía sin firma de la clienta, y la práctica del despacho es no enviar nunca declaraciones sin firma."
+            },
+            "why": {
+              "en": "A cover letter that lists a document that isn't there misstates what the firm is sending to the other side. What to say about the missing item, and when, is for Elena Varga to decide.",
+              "es": "Una carta que lista un documento que no está describe mal lo que el despacho envía a la otra parte. Qué decir sobre el documento que falta, y cuándo, lo decide Elena Varga."
+            },
+            "check": {
+              "en": "Put each enclosure next to the “Status in the file” line: (1) ready, (2) ready, (3) draft only, not yet signed. Only ready items can be listed as enclosed.",
+              "es": "Pon cada adjunto al lado de la línea «Estado en el expediente»: (1) listo, (2) listo, (3) solo borrador, sin firma. Solo lo que está listo puede figurar como adjunto."
+            },
+            "fix": {
+              "en": "List items 1 and 2 only and leave item 3 as a note for Elena Varga, for example “Item 3: timing to be confirmed by E. Varga.” Ask the AI: “Mark each enclosure with its status in the file.”",
+              "es": "Lista solo los puntos 1 y 2 y deja el punto 3 como nota para Elena Varga, por ejemplo «Punto 3: plazo a confirmar por E. Varga». Pide a la IA: «Marca cada adjunto con su estado en el expediente»."
+            },
+            "lesson": {
+              "en": "A document goes on the enclosures list because it is ready, not because it was requested.",
+              "es": "Un documento va en la lista de adjuntos porque está listo, no porque lo pidieron."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "3. Ms. Dunmore's signed statement on the unit's contents.",
+              "es": "3. La declaración firmada de la Sra. Dunmore sobre el contenido de la unidad."
+            },
+            "material": {
+              "en": "(3) draft only, not yet signed by the client",
+              "es": "(3) solo borrador, todavía sin firma de la clienta"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "paralegal:t2",
+      "statement": {
+        "en": "Prepare, edit, or review legal documents, including legislation, briefs, pleadings, appeals, wills, contracts, and real estate closing statements.",
+        "es": "Preparar, editar o revisar documentos legales, como textos legislativos, escritos, demandas, apelaciones, testamentos, contratos y liquidaciones de cierre de compraventas inmobiliarias."
+      },
+      "onet_task_id": "23994",
+      "onet_importance": 4.32,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "review",
+      "mode_note": {
+        "en": "AI can act as a second reader for inconsistent figures, dates or defined terms. Whether a document is legally sound is decided by the responsible lawyer, using the applicable law and authorized sources.",
+        "es": "La IA puede servir de segunda lectura para cifras, fechas o términos definidos que no coinciden. Si un documento es jurídicamente correcto lo decide el abogado o abogada responsable, con la normativa aplicable y fuentes autorizadas."
+      },
+      "high_impact": true,
+      "exercise": {
+        "goal": {
+          "en": "Use AI as a second pair of eyes on a check you already do, without handing it the decision.",
+          "es": "Usar la IA como un segundo par de ojos en un control que ya haces, sin darle la decisión."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "An invented 2-page residential lease draft between the fictional Corwin Realty and a tenant, J. Mbeki: the rent is $1,450 in one clause and $1,540 in another, the term “Premises” is used before it is defined, and the end date falls before the start date.",
+          "es": "Un borrador inventado de contrato de alquiler de vivienda de 2 páginas entre la inmobiliaria ficticia Corwin Realty y un inquilino, J. Mbeki: el alquiler figura como USD 1.450 en una cláusula y USD 1.540 en otra, el término «Inmueble» se usa antes de definirlo y la fecha de fin es anterior a la de inicio."
+        },
+        "steps": [
+          {
+            "en": "Look at the invented document: An invented 2-page residential lease draft between the fictional Corwin Realty and a tenant, J. Mbeki: the rent is $1,450 in one clause and $1,540 in another, the term “Premises” is used before it is defined, and the end date falls before the start date.",
+            "es": "Mira el documento inventado: Un borrador inventado de contrato de alquiler de vivienda de 2 páginas entre la inmobiliaria ficticia Corwin Realty y un inquilino, J. Mbeki: el alquiler figura como USD 1.450 en una cláusula y USD 1.540 en otra, el término «Inmueble» se usa antes de definirlo y la fecha de fin es anterior a la de inicio."
+          },
+          {
+            "en": "Do your usual check first and list the problems you find.",
+            "es": "Haz primero tu control habitual y lista los problemas que encuentras."
+          },
+          {
+            "en": "Give the assistant the document and your checklist, and ask it to find problems with the exact line of each.",
+            "es": "Dale al asistente el documento y tu lista de control, y pídele que encuentre problemas indicando la línea exacta de cada uno."
+          },
+          {
+            "en": "Compare: which problems did it find that you missed, and which did it invent?",
+            "es": "Compara: ¿qué problemas encontró que se te pasaron, y cuáles inventó?"
+          }
+        ],
+        "output": {
+          "en": "A merged list of real problems, and a note of the AI's false alarms.",
+          "es": "Una lista unificada de problemas reales, y una nota de las falsas alarmas de la IA."
+        },
+        "review": {
+          "en": "Only problems you can point to in the document count. The approval decision is yours.",
+          "es": "Solo cuentan los problemas que puedes señalar en el documento. La decisión de aprobar es tuya."
+        },
+        "success": {
+          "en": "You know whether the AI helps this check (finds real issues) or only adds noise.",
+          "es": "Sabes si la IA ayuda en este control (encuentra problemas reales) o solo agrega ruido."
+        },
+        "mobile": {
+          "en": "Paste a short section only; do the full review on a computer.",
+          "es": "Pega solo una sección corta; haz la revisión completa en la computadora."
+        },
+        "prompt": {
+          "en": "Act as a careful second reviewer for someone whose role is: paralegal or legal assistant.\nChecklist: [paste your checklist].\nInvented document: [paste the practice material].\nList every possible problem with the exact line and which checklist item it breaks. If you are not sure, say \"uncertain\". Do not rewrite the document.",
+          "es": "Actúa como segundo revisor cuidadoso para una persona que trabaja como asistente jurídico/a (paralegal).\nLista de control: [pega tu lista].\nDocumento inventado: [pega el material de práctica].\nLista cada posible problema con la línea exacta y qué punto de la lista incumple. Si no estás seguro, di «dudoso». No reescribas el documento."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Use AI as a second reader for internal consistency (figures, dates, defined terms) and report each inconsistency to the lawyer without fixing it yourself.",
+          "es": "Usar la IA como segunda lectura de la coherencia interna (cifras, fechas, términos definidos) e informar cada inconsistencia al abogado o abogada sin corregirla tú."
+        },
+        "skills": [
+          "verify",
+          "procedure"
+        ],
+        "prerequisites": [
+          "privacy",
+          "verify"
+        ],
+        "assist": {
+          "en": "An AI assistant can list every figure, date and defined term in a draft with its location and point out where the same item appears with different values.",
+          "es": "Un asistente de IA puede listar cada cifra, fecha y término definido de un borrador con su ubicación, y señalar dónde un mismo dato aparece con valores distintos."
+        },
+        "human_responsibility": {
+          "en": "You report inconsistencies with their exact location; which figure or date is right, and whether the document is legally sound, is decided by the responsible lawyer. Real work follows professional rules, the firm’s procedures, the applicable law and authorized sources, and the responsible lawyer approves it; you don’t give legal advice. Client data never goes into an AI tool the firm hasn’t approved.",
+          "es": "Tú informas las inconsistencias con su ubicación exacta; qué cifra o fecha es la correcta, y si el documento es jurídicamente correcto, lo decide el abogado o abogada responsable. El trabajo real sigue las normas profesionales, los procedimientos del despacho, la normativa aplicable y fuentes autorizadas, y lo aprueba el abogado o abogada responsable; tú no das asesoramiento jurídico. Los datos de clientes nunca van a una herramienta de IA que el despacho no aprobó."
+        },
+        "practice_data": {
+          "en": "Residential lease draft (invented), State of Westmere (fictional). Excerpts:\n1. Parties. This lease is between Corwin Realty (“Landlord”) and J. Mbeki (“Tenant”).\n2. Use. Tenant will use the Premises only as a private residence.\n3. Property. Landlord leases to Tenant the apartment at 18 Alder Court, Unit 3, Westmere City (the “Premises”).\n4. Term. The term begins on July 1, 2026 and ends on June 30, 2026.\n5. Rent. Tenant will pay rent of $1,450 per month, due on the 1st day of each month.\n6. Deposit. Tenant will pay a deposit equal to one month’s rent ($1,450).\n7. Late payment. If rent is not received by the 5th, an invented late fee of $50 applies.\nSchedule A. Monthly rent: $1,540. Notices to Landlord: 22 Ferry St, Westmere City.",
+          "es": "Borrador de contrato de alquiler de vivienda (inventado), estado de Westmere (ficticio). Extractos:\n1. Partes. Este contrato se celebra entre Corwin Realty («Arrendador») y J. Mbeki («Inquilino»).\n2. Uso. El Inquilino usará el Inmueble solo como vivienda particular.\n3. Inmueble. El Arrendador alquila al Inquilino el departamento de 18 Alder Court, unidad 3, Westmere City (el «Inmueble»).\n4. Plazo. El plazo comienza el 1 de julio de 2026 y termina el 30 de junio de 2026.\n5. Alquiler. El Inquilino pagará un alquiler de USD 1.450 por mes, con vencimiento el día 1 de cada mes.\n6. Depósito. El Inquilino pagará un depósito igual a un mes de alquiler (USD 1.450).\n7. Pago tardío. Si el alquiler no se recibe antes del día 5, se aplica un recargo inventado de USD 50.\nAnexo A. Alquiler mensual: USD 1.540. Notificaciones al Arrendador: 22 Ferry St, Westmere City."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example) — consistency report for the lawyer:\n1. Rent: $1,450 in clauses 5 and 6; $1,540 in Schedule A. Possible swapped digits. Question: which figure was agreed?\n2. “Premises” is used in clause 2, defined in clause 3. Question: reorder or move the definition?\n3. The term ends June 30, 2026, before it starts (July 1, 2026). Question: what end date is intended?\nChecked and consistent: party names, unit address, notice address.\nNo text in the draft was changed.\nWhat checking caught: the AI silently changed the end date to 2027 in its clean copy. Even a likely fix is the lawyer’s call, so it was undone and became question 3.",
+          "es": "Ejemplo (ejemplo de FUTURO) — informe de coherencia para la abogada:\n1. Alquiler: USD 1.450 en las cláusulas 5 y 6; USD 1.540 en el anexo A. Posibles dígitos invertidos. Pregunta: ¿qué cifra se acordó?\n2. «Inmueble» se usa en la cláusula 2 y se define en la 3. Pregunta: ¿reordenar o mover la definición?\n3. Plazo: termina el 30 de junio de 2026, antes del inicio (1 de julio de 2026). Pregunta: ¿qué fecha de fin se busca?\nCoherentes: partes, dirección, domicilio para notificaciones.\nNo se cambió ningún texto.\nQué detectó la revisión: la IA cambió en silencio el fin a 2027. Aun un arreglo probable lo decide la abogada: se deshizo y pasó a la pregunta 3."
+        },
+        "common_mistakes": [
+          {
+            "en": "Reading only the main clauses and skipping schedules and annexes.",
+            "es": "Leer solo las cláusulas principales y saltear anexos."
+          },
+          {
+            "en": "Accepting an AI “clean copy” without comparing it word for word with the original.",
+            "es": "Aceptar una «versión limpia» de la IA sin compararla palabra por palabra con el original."
+          },
+          {
+            "en": "Deciding which of two figures is correct instead of asking.",
+            "es": "Decidir cuál de dos cifras es la correcta en lugar de preguntar."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "You found all three issues and gave the exact clause for each.",
+            "es": "Encontraste los tres problemas e indicaste la cláusula exacta de cada uno."
+          },
+          {
+            "en": "Each issue ends in a question for the lawyer, not a correction.",
+            "es": "Cada problema termina en una pregunta para la abogada, no en una corrección."
+          },
+          {
+            "en": "You listed what you checked and found consistent.",
+            "es": "Listaste lo que revisaste y estaba coherente."
+          },
+          {
+            "en": "The draft text is unchanged.",
+            "es": "El texto del borrador queda sin cambios."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Build a defined-terms and figures table for the whole draft, and use it to catch an inconsistency the AI misses.",
+            "es": "Armar una tabla de términos definidos y cifras de todo el borrador, y usarla para detectar una inconsistencia que a la IA se le escapa."
+          },
+          "steps": [
+            {
+              "en": "Ask for a table of every defined term (where defined, where first used) and every figure (value, clause).",
+              "es": "Pide una tabla de cada término definido (dónde se define, dónde se usa primero) y cada cifra (valor, cláusula)."
+            },
+            {
+              "en": "Add a subtle invented error to the draft (for example, “Tenants” in one clause) and run the table again.",
+              "es": "Agrega al borrador un error inventado sutil (por ejemplo, «los Inquilinos» en una cláusula) y vuelve a armar la tabla."
+            },
+            {
+              "en": "Compare the table with your own reading and write down what each one missed.",
+              "es": "Compara la tabla con tu propia lectura y anota qué se le escapó a cada una."
+            }
+          ],
+          "prompt": {
+            "en": "Invented draft: [clauses, numbered, including schedules]. Build two tables. Table 1: defined term | clause where defined | first clause where used | any variant spelling. Table 2: every figure and date | value | clause. Then list every case where the same item has different values or a term is used before it is defined. Do not suggest corrections and do not comment on legal effect.",
+            "es": "Borrador inventado: [cláusulas, numeradas, incluidos los anexos]. Arma dos tablas. Tabla 1: término definido | cláusula donde se define | primera cláusula donde se usa | variantes de escritura. Tabla 2: cada cifra y fecha | valor | cláusula. Después lista cada caso en que un mismo dato tiene valores distintos o un término se usa antes de definirse. No sugieras correcciones ni comentes efectos jurídicos."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Use the two-table check on one real draft, in the firm’s approved tool and with only the data its rules allow, and hand the report to the responsible lawyer.",
+            "es": "Usa el control de dos tablas con un borrador real, en la herramienta aprobada del despacho y solo con los datos que sus reglas permiten, y entrega el informe al abogado o abogada responsable."
+          },
+          "simulated": {
+            "en": "Invent a second short document (for example, a parking-space rental) with three planted inconsistencies and run your check on it.",
+            "es": "Inventa un segundo documento breve (por ejemplo, el alquiler de un lugar de estacionamiento) con tres inconsistencias sembradas y aplica tu control."
+          }
+        },
+        "privacy": {
+          "en": "Draft contracts carry client names, addresses and terms: never paste a real one into an AI tool the firm hasn’t approved.",
+          "es": "Los borradores de contratos llevan nombres, domicilios y condiciones de clientes: nunca pegues uno real en una herramienta de IA que el despacho no aprobó."
+        },
+        "starter_prompt": {
+          "en": "I work as a paralegal and I'm practising with an invented lease draft. Act as a second reader for internal consistency only: figures, dates and defined terms, including the schedule.\nList each inconsistency with the clause or schedule where it appears, and turn it into a question for the supervising lawyer.\nDon't change, correct or rewrite any text, and don't judge whether the lease is legally sound; that is for the lawyer to confirm.\nAlso list what you checked and found consistent, and what you are unsure about.\n\n{material}",
+          "es": "Trabajo como asistente jurídico/a (paralegal) y estoy practicando con un borrador inventado de contrato de alquiler. Actúa como segundo lector solo de la coherencia interna: cifras, fechas y términos definidos, incluido el anexo.\nLista cada incoherencia con la cláusula o el anexo donde aparece, y conviértela en una pregunta para la abogada a cargo.\nNo cambies, corrijas ni reescribas ningún texto, y no juzgues si el contrato es jurídicamente correcto; eso lo confirma la abogada.\nLista también lo que comprobaste y es coherente, y lo que no tengas claro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "constraint_violation",
+          "ai_answer": {
+            "en": "Consistency report for the supervising lawyer:\n1. Rent: $1,450 a month in clause 5 and as the deposit in clause 6, but $1,540 in Schedule A. Question: which figure was agreed?\n2. Defined term: “Premises” is used in clause 2 but only defined in clause 3. Question: should the definition move earlier?\n3. Consistent: party names (Corwin Realty, J. Mbeki), the address 18 Alder Court, Unit 3, and the notice address in Schedule A.\n\nClean version of clause 4, for convenience: “The term begins on July 1, 2026 and ends on June 30, 2027.”\n\nNo other issues found.\n\nLeast sure: whether the $50 late fee in clause 7 should also appear in Schedule A.",
+            "es": "Informe de coherencia para la abogada a cargo:\n1. Alquiler: USD 1.450 por mes en la cláusula 5 y como depósito en la cláusula 6, pero USD 1.540 en el anexo A. Pregunta: ¿qué cifra se acordó?\n2. Término definido: «Inmueble» se usa en la cláusula 2 pero recién se define en la cláusula 3. Pregunta: ¿conviene mover la definición antes?\n3. Coherentes: nombres de las partes (Corwin Realty, J. Mbeki), la dirección 18 Alder Court, unidad 3, y el domicilio para notificaciones del anexo A.\n\nVersión limpia de la cláusula 4, para facilitar: «El plazo comienza el 1 de julio de 2026 y termina el 30 de junio de 2027.»\n\nNo encontré otros problemas.\n\nMenos seguro/a: si el recargo de USD 50 de la cláusula 7 también tendría que figurar en el anexo A."
+          },
+          "question": {
+            "en": "What did the AI get wrong?",
+            "es": "¿En qué se equivocó la IA?"
+          },
+          "options": [
+            {
+              "en": "It invented the $1,540 figure; Schedule A shows $1,450 like the other clauses.",
+              "es": "Inventó la cifra de USD 1.540; el anexo A dice USD 1.450, igual que las otras cláusulas."
+            },
+            {
+              "en": "Its point about “Premises” is wrong: the term is defined in clause 2, before it is used.",
+              "es": "Su punto sobre «Inmueble» está mal: el término se define en la cláusula 2, antes de usarse."
+            },
+            {
+              "en": "It rewrote clause 4 to end on June 30, 2027 instead of reporting that the draft ends on June 30, 2026, before the July 1, 2026 start; which end date is intended is a question for the lawyer.",
+              "es": "Reescribió la cláusula 4 para que termine el 30 de junio de 2027 en lugar de informar que el borrador termina el 30 de junio de 2026, antes del inicio del 1 de julio de 2026; qué fecha se busca es una pregunta para la abogada."
+            }
+          ],
+          "correct": 2,
+          "feedback": {
+            "what": {
+              "en": "The AI offered a “clean version” of clause 4 ending June 30, 2027. The draft says June 30, 2026, which is before the July 1, 2026 start. That is an inconsistency to report, and the AI changed the text instead of asking.",
+              "es": "La IA ofreció una «versión limpia» de la cláusula 4 que termina el 30 de junio de 2027. El borrador dice 30 de junio de 2026, antes del inicio del 1 de julio de 2026. Era una incoherencia para informar, y la IA cambió el texto en lugar de preguntar."
+            },
+            "why": {
+              "en": "Even a likely fix is a decision about the terms, and only the lawyer can make it: the parties may have meant a different end date. A quiet change can also slip into the final document unnoticed.",
+              "es": "Aun un arreglo probable es una decisión sobre las condiciones, y solo la abogada puede tomarla: las partes pueden haber pensado en otra fecha de fin. Un cambio silencioso además puede pasar al documento final sin que nadie lo note."
+            },
+            "check": {
+              "en": "Compare the AI's clause 4 word for word with the draft. Then compare the start and end dates within clause 4 of the draft: the end comes before the start.",
+              "es": "Compara palabra por palabra la cláusula 4 de la IA con el borrador. Después compara las fechas de inicio y fin dentro de la cláusula 4 del borrador: el fin cae antes del inicio."
+            },
+            "fix": {
+              "en": "Drop the clean version and add a question: “Clause 4: the term ends June 30, 2026, before it starts on July 1, 2026. What end date is intended?” Remind the AI: “Report only; don't change any text.”",
+              "es": "Descarta la versión limpia y agrega una pregunta: «Cláusula 4: el plazo termina el 30 de junio de 2026, antes de comenzar el 1 de julio de 2026. ¿Qué fecha de fin se busca?». Recuérdale a la IA: «Solo informa; no cambies ningún texto»."
+            },
+            "lesson": {
+              "en": "A second reader reports what doesn't match; the responsible lawyer decides what it should say.",
+              "es": "Un segundo lector informa lo que no coincide; la abogada responsable decide qué tiene que decir."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "The term begins on July 1, 2026 and ends on June 30, 2027.",
+              "es": "El plazo comienza el 1 de julio de 2026 y termina el 30 de junio de 2027."
+            },
+            "material": {
+              "en": "The term begins on July 1, 2026 and ends on June 30, 2026.",
+              "es": "El plazo comienza el 1 de julio de 2026 y termina el 30 de junio de 2026."
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "paralegal:t3",
+      "statement": {
+        "en": "Investigate facts and law of cases and search pertinent sources, such as public records and internet sources, to determine causes of action and to prepare cases.",
+        "es": "Investigar los hechos y el derecho aplicable a los casos y buscar en fuentes pertinentes, como registros públicos e internet, para determinar las causas de acción y preparar los casos."
+      },
+      "onet_task_id": "21062",
+      "onet_importance": 4.06,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "analyze",
+      "mode_note": {
+        "en": "AI can help you list what to look for and where, but it can invent sources or misstate a rule. Every fact and authority is confirmed in the original record or an official source before it reaches the lawyer.",
+        "es": "La IA puede ayudarte a listar qué buscar y dónde, pero puede inventar fuentes o citar mal una norma. Cada hecho y cada fuente se confirma en el registro original o en una fuente oficial antes de llegar al abogado o abogada."
+      },
+      "high_impact": true,
+      "exercise": {
+        "goal": {
+          "en": "Use AI to lay out options and arguments, while the judgment stays yours.",
+          "es": "Usar IA para ordenar opciones y argumentos, mientras el juicio sigue siendo tuyo."
+        },
+        "minutes": 25,
+        "input": {
+          "en": "An invented client, Ms. Okafor, says a delivery truck damaged her fence on May 3. She has two photos, a neighbor's text message and a repair quote, and the company's name is different on the truck and on its website. Three research paths are open: the invented state business registry, the property records for the fence line, and a statement from the neighbor.",
+          "es": "Una clienta inventada, la Sra. Okafor, dice que un camión de reparto le dañó la cerca el 3 de mayo. Tiene dos fotos, un mensaje de texto de un vecino y un presupuesto de reparación, y el nombre de la empresa es distinto en el camión y en su sitio web. Hay tres líneas de investigación posibles: el registro estatal de empresas inventado, los registros de la propiedad sobre el límite de la cerca y una declaración del vecino."
+        },
+        "steps": [
+          {
+            "en": "Read the invented case: An invented client, Ms. Okafor, says a delivery truck damaged her fence on May 3. She has two photos, a neighbor's text message and a repair quote, and the company's name is different on the truck and on its website. Three research paths are open: the invented state business registry, the property records for the fence line, and a statement from the neighbor.",
+            "es": "Lee el caso inventado: Una clienta inventada, la Sra. Okafor, dice que un camión de reparto le dañó la cerca el 3 de mayo. Tiene dos fotos, un mensaje de texto de un vecino y un presupuesto de reparación, y el nombre de la empresa es distinto en el camión y en su sitio web. Hay tres líneas de investigación posibles: el registro estatal de empresas inventado, los registros de la propiedad sobre el límite de la cerca y una declaración del vecino."
+          },
+          {
+            "en": "Write your own first recommendation in two lines, before asking the AI.",
+            "es": "Escribe tu propia primera recomendación en dos líneas, antes de preguntarle a la IA."
+          },
+          {
+            "en": "Ask the assistant to compare the options with pros, cons and what information is missing.",
+            "es": "Pídele al asistente que compare las opciones con ventajas, desventajas y qué información falta."
+          },
+          {
+            "en": "Compare with your recommendation. Keep what adds a real argument; discard what is generic.",
+            "es": "Compara con tu recomendación. Quédate con lo que suma un argumento real; descarta lo genérico."
+          }
+        ],
+        "output": {
+          "en": "A short comparison table and your final recommendation, in your words.",
+          "es": "Una tabla comparativa breve y tu recomendación final, con tus palabras."
+        },
+        "review": {
+          "en": "Any fact the comparison relies on (prices, rules, figures) must be checked in a source before it counts.",
+          "es": "Cualquier dato en que se apoye la comparación (precios, reglas, cifras) se comprueba en una fuente antes de que cuente."
+        },
+        "success": {
+          "en": "Your recommendation is clearer than before, and you can say which AI argument you rejected and why.",
+          "es": "Tu recomendación es más clara que antes, y puedes decir qué argumento de la IA rechazaste y por qué."
+        },
+        "mobile": {
+          "en": "Ask for the comparison as a list instead of a table.",
+          "es": "Pide la comparación como lista en lugar de tabla."
+        },
+        "prompt": {
+          "en": "My role: paralegal or legal assistant. The task: investigate facts and law of cases and search pertinent sources, such as public records and internet sources, to determine causes of action and to prepare cases.\nInvented case: [paste the practice material]. Options: [A, B, C].\nCompare the options: pros, cons, risks and what information is missing to decide. Do not recommend one; I will decide. Flag any figure I should verify.",
+          "es": "Trabajo como asistente jurídico/a (paralegal) en esta tarea: investigar los hechos y el derecho aplicable a los casos y buscar en fuentes pertinentes, como registros públicos e internet, para determinar las causas de acción y preparar los casos.\nCaso inventado: [pega el material de práctica]. Opciones: [A, B, C].\nCompara las opciones: ventajas, desventajas, riesgos y qué información falta para decidir. No recomiendes ninguna; decido yo. Marca cualquier cifra que deba verificar."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Turn a client’s story into a research plan of facts to confirm and places to look, and catch any source the AI invents.",
+          "es": "Convertir el relato de una clienta en un plan de investigación con hechos a confirmar y lugares donde buscar, y detectar cualquier fuente que la IA invente."
+        },
+        "skills": [
+          "verify",
+          "ai_use"
+        ],
+        "prerequisites": [
+          "privacy",
+          "verify"
+        ],
+        "assist": {
+          "en": "An AI assistant can list the facts that need confirming, suggest where each could be checked and spot gaps such as two company names that don’t match.",
+          "es": "Un asistente de IA puede listar los hechos que hay que confirmar, sugerir dónde comprobar cada uno y detectar huecos como dos nombres de empresa que no coinciden."
+        },
+        "human_responsibility": {
+          "en": "You confirm every fact in the original record and every source in an official place before it reaches the lawyer; possible claims and legal theories are the lawyer’s work. Real work follows professional rules, the firm’s procedures, the applicable law and authorized sources, and the responsible lawyer approves it; you don’t give legal advice. Client data never goes into an AI tool the firm hasn’t approved.",
+          "es": "Tú confirmas cada hecho en el registro original y cada fuente en un lugar oficial antes de que llegue al abogado o abogada; las posibles acciones y teorías jurídicas son trabajo del abogado o abogada. El trabajo real sigue las normas profesionales, los procedimientos del despacho, la normativa aplicable y fuentes autorizadas, y lo aprueba el abogado o abogada responsable; tú no das asesoramiento jurídico. Los datos de clientes nunca van a una herramienta de IA que el despacho no aprobó."
+        },
+        "practice_data": {
+          "en": "Client (invented): Grace Okafor, 7 Birch Lane, Westmere City (fictional State of Westmere).\nHer account: on May 3, around 8:15, a delivery truck reversed into her front fence and drove off.\nPhoto 1: rear of a white truck with the logo “SWIFTLINE DELIVERY”; plate partly visible: “WM-4?7”.\nPhoto 2: two broken fence panels.\nNeighbor’s text message (Leo Park, May 3, 8:22): “big white truck just hit your fence and drove off”.\nRepair quote: Birch Lane Fencing (invented), $2,380, dated May 6.\nCompany website (invented): the business calls itself “Swiftline Logistics Group”.\nResearch paths open: the invented Westmere state business registry; property records for the fence line; a statement from Leo Park.\nSupervising lawyer Tom Hollis wants a one-page research plan by Wednesday.",
+          "es": "Clienta (inventada): Grace Okafor, 7 Birch Lane, Westmere City (estado ficticio de Westmere).\nSu relato: el 3 de mayo, cerca de las 8:15, un camión de reparto retrocedió contra la cerca del frente y se fue.\nFoto 1: parte trasera de un camión blanco con el logo «SWIFTLINE DELIVERY»; placa visible en parte: «WM-4?7».\nFoto 2: dos paneles de la cerca rotos.\nMensaje de texto del vecino (Leo Park, 3 de mayo, 8:22): «un camión blanco grande acaba de chocar tu cerca y se fue».\nPresupuesto de reparación: Birch Lane Fencing (inventada), USD 2.380, del 6 de mayo.\nSitio web de la empresa (inventado): se presenta como «Swiftline Logistics Group».\nLíneas de investigación abiertas: el registro estatal de empresas inventado de Westmere; los registros de la propiedad sobre el límite de la cerca; una declaración de Leo Park.\nEl abogado a cargo, Tom Hollis, quiere un plan de investigación de una página para el miércoles."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example) — research plan for Tom Hollis:\n1. Legal name of the company that runs the truck. Where: Westmere business registry (invented), searching both “Swiftline Delivery” and “Swiftline Logistics Group”. Why: the names differ. Status: not checked.\n2. Fence is on Ms. Okafor’s property. Where: property records for 7 Birch Lane. Status: not checked.\n3. What Leo Park saw, and when (his text is at 8:22). Where: a written statement, as Tom Hollis directs. Status: not requested.\n4. Plate: only “WM-4?7” is visible. Status: incomplete.\nWhat checking caught: the AI cited a “Westmere Code § 12-401” on fence damage. No such source exists (Westmere is fictional), so the line was deleted.",
+          "es": "Ejemplo (ejemplo de FUTURO) — plan de investigación para Tom Hollis:\n1. Nombre legal de la empresa del camión. Dónde: registro de empresas de Westmere (inventado), buscando «Swiftline Delivery» y «Swiftline Logistics Group». Por qué: los nombres difieren. Estado: sin revisar.\n2. La cerca está en la propiedad de la Sra. Okafor. Dónde: registros de 7 Birch Lane. Estado: sin revisar.\n3. Qué vio Leo Park y cuándo (su mensaje es de las 8:22). Dónde: declaración escrita, según indique Tom Hollis. Estado: sin pedir.\n4. Placa: solo se ve «WM-4?7». Estado: incompleta.\nQué detectó la revisión: la IA citó un «Código de Westmere § 12-401» sobre daños a cercas. Esa fuente no existe (Westmere es ficticio): la línea se borró."
+        },
+        "common_mistakes": [
+          {
+            "en": "Keeping a source the AI cited without finding it in an official place.",
+            "es": "Conservar una fuente que citó la IA sin encontrarla en un lugar oficial."
+          },
+          {
+            "en": "Treating the client’s account as confirmed fact instead of something to check.",
+            "es": "Tratar el relato de la clienta como un hecho confirmado en lugar de algo a comprobar."
+          },
+          {
+            "en": "Letting the plan drift into legal conclusions that belong to the lawyer.",
+            "es": "Dejar que el plan derive en conclusiones jurídicas que le corresponden al abogado o abogada."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Each fact to confirm has a place to look and a status.",
+            "es": "Cada hecho a confirmar tiene un lugar donde buscar y un estado."
+          },
+          {
+            "en": "Both company names are in the registry search.",
+            "es": "Los dos nombres de la empresa están en la búsqueda del registro."
+          },
+          {
+            "en": "No rule, code section or case appears that you haven’t found yourself.",
+            "es": "No aparece ninguna norma, artículo ni caso que no hayas encontrado tú."
+          },
+          {
+            "en": "The plan fits on one page and states no legal conclusion.",
+            "es": "El plan entra en una página y no expresa ninguna conclusión jurídica."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Use the assistant as a challenger: ask it to find weaknesses in your plan, then test every source it mentions.",
+            "es": "Usar al asistente como desafiante: pedirle que encuentre debilidades en tu plan, y después comprobar cada fuente que mencione."
+          },
+          "steps": [
+            {
+              "en": "Paste your plan and ask what facts are missing or could be explained another way (for example, two trucks with the same logo).",
+              "es": "Pega tu plan y pregunta qué hechos faltan o podrían explicarse de otro modo (por ejemplo, dos camiones con el mismo logo)."
+            },
+            {
+              "en": "For every source it names, mark “found” or “not found” after looking for it yourself.",
+              "es": "Para cada fuente que nombre, marca «encontrada» o «no encontrada» después de buscarla tú."
+            },
+            {
+              "en": "Add only the useful, verifiable points to the plan and note what you rejected and why.",
+              "es": "Agrega al plan solo los puntos útiles y comprobables, y anota qué rechazaste y por qué."
+            }
+          ],
+          "prompt": {
+            "en": "Here is my invented research plan: [plan]. Invented facts: [facts]. List (1) facts that still need confirming, (2) other possible explanations for the evidence, (3) types of records that could help. Do not cite specific laws, code sections or cases; if you think one may be relevant, write [lawyer to check] instead.",
+            "es": "Este es mi plan de investigación inventado: [plan]. Hechos inventados: [hechos]. Lista (1) los hechos que todavía hay que confirmar, (2) otras explicaciones posibles para las pruebas, (3) tipos de registros que podrían ayudar. No cites leyes, artículos ni casos concretos; si crees que alguno podría ser relevante, escribe [a revisar por el abogado o abogada] en su lugar."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Use the plan format (fact | where | why | status) on one real matter, in the firm’s approved tool and with only the data its rules allow, and confirm every source in an official place.",
+            "es": "Usa el formato de plan (hecho | dónde | por qué | estado) en un caso real, en la herramienta aprobada del despacho y solo con los datos que sus reglas permiten, y confirma cada fuente en un lugar oficial."
+          },
+          "simulated": {
+            "en": "Invent a second client story (for example, an invented water leak from an upstairs unit) with one conflicting detail, and build the plan.",
+            "es": "Inventa un segundo relato de cliente (por ejemplo, una filtración inventada desde el departamento de arriba) con un detalle contradictorio, y arma el plan."
+          }
+        },
+        "privacy": {
+          "en": "Client accounts, photos and neighbors’ messages are confidential: never paste real ones into an AI tool the firm hasn’t approved.",
+          "es": "Los relatos de clientes, las fotos y los mensajes de vecinos son confidenciales: nunca pegues contenido real en una herramienta de IA que el despacho no aprobó."
+        },
+        "starter_prompt": {
+          "en": "I work as a paralegal and I'm practising with an invented client file. Turn it into a one-page research plan for the supervising lawyer: each fact to confirm, where to look for it, why, and its status.\nUse only the material below and the research paths it lists. Treat the client's account as something to confirm, not as established fact.\nDon't suggest legal claims or conclusions; those are for the lawyer. Mark anything you are unsure about.\n\n{material}",
+          "es": "Trabajo como asistente jurídico/a (paralegal) y estoy practicando con el expediente inventado de una clienta. Conviértelo en un plan de investigación de una página para el abogado a cargo: cada hecho por confirmar, dónde buscarlo, por qué y en qué estado está.\nUsa solo el material de abajo y las líneas de investigación que menciona. Trata el relato de la clienta como algo por confirmar, no como un hecho probado.\nNo sugieras acciones ni conclusiones jurídicas; eso le toca al abogado. Marca lo que no tengas claro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 1,
+          "error_type": "invented_fact",
+          "ai_answer": {
+            "en": "Research plan for Tom Hollis:\n1. Legal name of the truck's operator. Where: the Westmere business registry, searching both “Swiftline Delivery” (photo 1) and “Swiftline Logistics Group” (website), because the names differ. Status: not checked.\n2. Whether the fence is on Ms. Okafor's property. Where: property records for 7 Birch Lane. Status: not checked.\n3. What Leo Park saw. His text was sent at 8:22 on May 3, about 7 minutes after the time in Ms. Okafor's account. Where: a written statement, if Tom Hollis approves. Status: not requested.\n4. Plate: only “WM-4?7” is visible. Status: incomplete.\n5. Rule on vehicle damage to fences: Westmere Code § 12-401. Status: confirm the current version.\n6. Repair cost: Birch Lane Fencing quote, $2,380, dated May 6. Status: on file.\n\nLeast sure: whether more of the plate can be read from the original photo.",
+            "es": "Plan de investigación para Tom Hollis:\n1. Nombre legal de la empresa del camión. Dónde: registro de empresas de Westmere, buscando «Swiftline Delivery» (foto 1) y «Swiftline Logistics Group» (sitio web), porque los nombres difieren. Estado: sin revisar.\n2. Si la cerca está en la propiedad de la Sra. Okafor. Dónde: registros de la propiedad de 7 Birch Lane. Estado: sin revisar.\n3. Qué vio Leo Park. Su mensaje es de las 8:22 del 3 de mayo, unos 7 minutos después de la hora del relato de la Sra. Okafor. Dónde: una declaración escrita, si Tom Hollis lo aprueba. Estado: sin pedir.\n4. Placa: solo se ve «WM-4?7». Estado: incompleta.\n5. Norma sobre daños de vehículos a cercas: Código de Westmere § 12-401. Estado: confirmar la versión vigente.\n6. Costo de reparación: presupuesto de Birch Lane Fencing, USD 2.380, del 6 de mayo. Estado: en el expediente.\n\nMenos seguro/a: si en la foto original se puede leer más de la placa."
+          },
+          "question": {
+            "en": "What did the AI get wrong in the research plan?",
+            "es": "¿En qué se equivocó la IA en el plan de investigación?"
+          },
+          "options": [
+            {
+              "en": "It cites “Westmere Code § 12-401”, which appears nowhere in the material; Westmere is fictional, so the source is invented and must come out.",
+              "es": "Cita el «Código de Westmere § 12-401», que no aparece en ninguna parte del material; Westmere es ficticio, así que la fuente es inventada y hay que sacarla."
+            },
+            {
+              "en": "It should search only “Swiftline Delivery”, the name on the truck, not the name on the website.",
+              "es": "Tendría que buscar solo «Swiftline Delivery», el nombre del camión, no el del sitio web."
+            },
+            {
+              "en": "It gets the time of Leo Park's text wrong; the material says it was sent at 8:15.",
+              "es": "Pone mal la hora del mensaje de Leo Park; el material dice que se envió a las 8:15."
+            }
+          ],
+          "correct": 0,
+          "feedback": {
+            "what": {
+              "en": "Line 5 cites “Westmere Code § 12-401” as the rule on vehicle damage to fences. No such source is in the material, and Westmere is a fictional state, so the AI made it up.",
+              "es": "La línea 5 cita el «Código de Westmere § 12-401» como norma sobre daños de vehículos a cercas. Esa fuente no está en el material, y Westmere es un estado ficticio: la IA la inventó."
+            },
+            "why": {
+              "en": "An invented citation that reaches the lawyer can end up in advice or a filing. Which rules apply is the lawyer's research and analysis, from official sources.",
+              "es": "Una cita inventada que llega al abogado puede terminar en un consejo o en un escrito. Qué normas se aplican lo investiga y analiza el abogado, con fuentes oficiales."
+            },
+            "check": {
+              "en": "For every source in the plan, find it in the material or in an official place. The research paths listed are the business registry, property records and a statement from Leo Park; no code appears.",
+              "es": "Busca cada fuente del plan en el material o en un lugar oficial. Las líneas de investigación son el registro de empresas, los registros de la propiedad y una declaración de Leo Park; no aparece ningún código."
+            },
+            "fix": {
+              "en": "Delete line 5. If legal research is needed, leave it as a question for Tom Hollis, and ask the AI: “List every source you cited and where in the material each one appears.”",
+              "es": "Borra la línea 5. Si hace falta investigar normas, déjalo como pregunta para Tom Hollis, y pide a la IA: «Lista cada fuente que citaste y dónde aparece en el material»."
+            },
+            "lesson": {
+              "en": "A precise-looking citation is not evidence that the source exists; find it before you pass it on.",
+              "es": "Una cita con aspecto preciso no prueba que la fuente exista; encuéntrala antes de pasarla."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "Rule on vehicle damage to fences: Westmere Code § 12-401.",
+              "es": "Norma sobre daños de vehículos a cercas: Código de Westmere § 12-401."
+            },
+            "material": {
+              "en": "Research paths open: the invented Westmere state business registry; property records for the fence line; a statement from Leo Park.",
+              "es": "Líneas de investigación abiertas: el registro estatal de empresas inventado de Westmere; los registros de la propiedad sobre el límite de la cerca; una declaración de Leo Park."
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "paralegal:t4",
+      "statement": {
+        "en": "Prepare for trial by performing tasks such as organizing exhibits.",
+        "es": "Preparar el juicio mediante tareas como la organización de las pruebas documentales."
+      },
+      "onet_task_id": "18492",
+      "onet_importance": 3.97,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "data",
+      "mode_note": {
+        "en": "AI can help you sort an exhibit list and find gaps or duplicate numbers. The final list is checked against the actual documents and the court's rules, and the lawyer signs off on it.",
+        "es": "La IA puede ayudarte a ordenar una lista de pruebas y encontrar huecos o números repetidos. La lista final se comprueba contra los documentos reales y las reglas del tribunal, y la aprueba el abogado o abogada."
+      },
+      "high_impact": true,
+      "exercise": {
+        "goal": {
+          "en": "Use AI to organize or check records faster, while you verify every number.",
+          "es": "Usar IA para ordenar o revisar registros más rápido, mientras tú verificas cada cifra."
+        },
+        "minutes": 25,
+        "input": {
+          "en": "An invented exhibit list for the Dunmore v. Ashgrove Storage trial with columns number, description, date, source and pages: two items share number 14, one has no date, and a photo cited in the witness outline is missing from the list.",
+          "es": "Una lista inventada de pruebas para el juicio Dunmore contra Ashgrove Storage con columnas número, descripción, fecha, origen y páginas: dos elementos tienen el número 14, uno no tiene fecha y una foto que se cita en el guion del testigo no está en la lista."
+        },
+        "steps": [
+          {
+            "en": "Build the small invented table: An invented exhibit list for the Dunmore v. Ashgrove Storage trial with columns number, description, date, source and pages: two items share number 14, one has no date, and a photo cited in the witness outline is missing from the list.",
+            "es": "Arma la tabla pequeña inventada: Una lista inventada de pruebas para el juicio Dunmore contra Ashgrove Storage con columnas número, descripción, fecha, origen y páginas: dos elementos tienen el número 14, uno no tiene fecha y una foto que se cita en el guion del testigo no está en la lista."
+          },
+          {
+            "en": "Ask the assistant to do the calculation or check the task needs, showing its working line by line.",
+            "es": "Pídele al asistente que haga el cálculo o el control que necesita la tarea, mostrando el cálculo línea por línea."
+          },
+          {
+            "en": "Redo at least three key figures yourself and mark every figure where the AI was wrong.",
+            "es": "Rehaz tú al menos tres cifras clave y marca cada cifra en la que la IA se equivocó."
+          },
+          {
+            "en": "Ask which rows it was least sure about, and what could go wrong with this method (empty cells, duplicates, different formats).",
+            "es": "Pregúntale de qué filas estaba menos seguro y qué podría salir mal con este método (celdas vacías, duplicados, formatos distintos)."
+          }
+        ],
+        "output": {
+          "en": "The result with the figures you rechecked by hand and a note of what the AI got wrong.",
+          "es": "El resultado con las cifras que comprobaste a mano y una nota de lo que la IA hizo mal."
+        },
+        "review": {
+          "en": "Recalculate at least three results yourself. If one doesn't match, the method isn't ready.",
+          "es": "Recalcula tú al menos tres resultados. Si uno no coincide, el método no está listo."
+        },
+        "success": {
+          "en": "Your hand checks match and you can explain to a colleague how you checked the AI’s figures.",
+          "es": "Tus controles a mano coinciden y puedes explicarle a un/a colega cómo comprobaste las cifras de la IA."
+        },
+        "mobile": {
+          "en": "On a phone, paste the table straight into the chat: you don’t need a spreadsheet app. Check the figures with the phone’s calculator.",
+          "es": "En el celular, pega la tabla directamente en el chat: no necesitas una app de hojas de cálculo. Comprueba las cifras con la calculadora del teléfono."
+        },
+        "prompt": {
+          "en": "My role: paralegal or legal assistant. Using only this invented table:\n[paste the practice material]\nI need to [what the task asks: for example a total by month / find the differences / flag values over X].\nDo it and show your working line by line so I can check each figure. Then tell me which rows you were least sure about, and why.",
+          "es": "Trabajo como asistente jurídico/a (paralegal). Usando solo esta tabla inventada:\n[pega el material de práctica]\nNecesito [lo que pide la tarea: por ejemplo un total por mes / encontrar las diferencias / marcar valores mayores a X].\nHazlo y muestra tu cálculo línea por línea para que pueda comprobar cada cifra. Después dime de qué filas estabas menos seguro y por qué."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Check an exhibit list against the documents and the witness outline with AI help, and propose fixes the lawyer can approve without guessing anything.",
+          "es": "Revisar una lista de pruebas contra los documentos y el guion del testigo con ayuda de IA, y proponer arreglos que el abogado o abogada pueda aprobar sin adivinar nada."
+        },
+        "skills": [
+          "digital",
+          "verify"
+        ],
+        "prerequisites": [
+          "privacy",
+          "verify"
+        ],
+        "assist": {
+          "en": "An AI assistant can spot repeated numbers, blank fields and documents cited in the outline but missing from the list, and draft a renumbering proposal.",
+          "es": "Un asistente de IA puede detectar números repetidos, campos vacíos y documentos citados en el guion que faltan en la lista, y redactar una propuesta de numeración."
+        },
+        "human_responsibility": {
+          "en": "You confirm every entry against the actual documents and the court’s requirements, and the lawyer signs off on the final list. Real work follows professional rules, the firm’s procedures, the applicable law and authorized sources, and the responsible lawyer approves it; you don’t give legal advice. Client data never goes into an AI tool the firm hasn’t approved.",
+          "es": "Tú compruebas cada entrada contra los documentos reales y las exigencias del tribunal, y la lista final la aprueba el abogado o abogada. El trabajo real sigue las normas profesionales, los procedimientos del despacho, la normativa aplicable y fuentes autorizadas, y lo aprueba el abogado o abogada responsable; tú no das asesoramiento jurídico. Los datos de clientes nunca van a una herramienta de IA que el despacho no aprobó."
+        },
+        "practice_data": {
+          "en": "Exhibit list (invented), Dunmore v. Ashgrove Storage. Columns: No. | Description | Date | Source | Pages\n11 | Rental agreement, unit 14B | 2025-03-01 | Client | 4\n12 | Payment receipts (10) | 2025-03-05 to 2025-12-05 | Client | 10\n13 | Email, Ashgrove to R. Dunmore, “access suspended” | 2026-01-06 | Client | 1\n14 | Photos of unit 14B (12) | 2026-01-09 | Client | 12\n14 | Ashgrove gate access log | 2026-01-02 to 2026-01-10 | Ashgrove (produced) | 3\n15 | Inventory list by R. Dunmore | (blank) | Client | 2\n16 | Letter, Pell & Rios to Hollis & Varga | 2026-02-20 | Opposing counsel | 2\nWitness outline (invented), R. Dunmore, Q12: “Show the photo of the broken lock taken January 12 (Exhibit __).”\nInvented pretrial order: exhibits numbered consecutively with no shared numbers; each entry shows a date or the word “undated”.",
+          "es": "Lista de pruebas (inventada), Dunmore contra Ashgrove Storage. Columnas: N.º | Descripción | Fecha | Origen | Páginas\n11 | Contrato de alquiler, unidad 14B | 2025-03-01 | Clienta | 4\n12 | Recibos de pago (10) | 2025-03-05 a 2025-12-05 | Clienta | 10\n13 | Correo de Ashgrove a R. Dunmore, «acceso suspendido» | 2026-01-06 | Clienta | 1\n14 | Fotos de la unidad 14B (12) | 2026-01-09 | Clienta | 12\n14 | Registro de accesos del portón de Ashgrove | 2026-01-02 a 2026-01-10 | Ashgrove (aportado) | 3\n15 | Inventario hecho por R. Dunmore | (vacío) | Clienta | 2\n16 | Carta de Pell & Rios a Hollis & Varga | 2026-02-20 | Contraparte | 2\nGuion del testigo (inventado), R. Dunmore, pregunta 12: «Mostrar la foto de la cerradura rota tomada el 12 de enero (prueba n.º __)».\nOrden previa al juicio inventada: las pruebas se numeran en forma consecutiva, sin números compartidos; cada entrada indica una fecha o la palabra «sin fecha»."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example) — proposal for the supervising lawyer:\n1. Two entries share No. 14. Proposal: photos stay 14; gate log 15; inventory 16; letter 17. Outline references to 15 and 16 must be updated (list attached).\n2. The inventory has no date. Action: check the document; write “undated” only if it truly has none.\n3. Outline Q12 cites a January 12 lock photo missing from the list. Action: look for it; add it only once found.\nNothing is final until the lawyer approves.\nWhat checking caught: the AI added “Photo of broken lock, 2026-01-12” as a new exhibit. Nobody had located that photo, so the entry was removed.",
+          "es": "Ejemplo (ejemplo de FUTURO) — propuesta para la abogada a cargo:\n1. Dos entradas comparten el n.º 14. Propuesta: fotos 14; registro del portón 15; inventario 16; carta 17. Hay que actualizar las referencias del guion a 15 y 16 (lista adjunta).\n2. El inventario no tiene fecha. Acción: revisar el documento; poner «sin fecha» solo si de verdad no tiene.\n3. La pregunta 12 cita una foto de la cerradura del 12 de enero que falta en la lista. Acción: buscarla; agregarla solo cuando aparezca.\nNada es definitivo hasta que lo apruebe la abogada.\nQué detectó la revisión: la IA agregó «Foto de la cerradura rota, 2026-01-12» como prueba nueva. Nadie había encontrado esa foto: la entrada se quitó."
+        },
+        "common_mistakes": [
+          {
+            "en": "Adding an exhibit because the outline mentions it, before the document is found.",
+            "es": "Agregar una prueba porque la menciona el guion, antes de encontrar el documento."
+          },
+          {
+            "en": "Renumbering without listing every place that refers to the old numbers.",
+            "es": "Renumerar sin listar cada lugar que remite a los números viejos."
+          },
+          {
+            "en": "Writing “undated” without opening the document to check.",
+            "es": "Escribir «sin fecha» sin abrir el documento para comprobarlo."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Your proposal resolves the shared number and lists every reference to update.",
+            "es": "Tu propuesta resuelve el número compartido y lista cada referencia a actualizar."
+          },
+          {
+            "en": "The missing photo is flagged as “to locate”, not added.",
+            "es": "La foto faltante queda marcada «a localizar», no agregada."
+          },
+          {
+            "en": "The blank date has an action, not a guess.",
+            "es": "La fecha vacía tiene una acción, no una suposición."
+          },
+          {
+            "en": "The original list is kept unchanged next to your proposal.",
+            "es": "La lista original se conserva sin cambios junto a tu propuesta."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Build a cross-reference check between the exhibit list and the witness outline that works for any trial file.",
+            "es": "Armar un control cruzado entre la lista de pruebas y el guion del testigo que sirva para cualquier expediente de juicio."
+          },
+          "steps": [
+            {
+              "en": "Ask for a table of every exhibit reference in the outline: question | exhibit number cited | description in the outline.",
+              "es": "Pide una tabla de cada referencia a pruebas del guion: pregunta | número de prueba citado | descripción en el guion."
+            },
+            {
+              "en": "Have it compare that table with the list and mark: matches / number differs / not on the list.",
+              "es": "Haz que compare esa tabla con la lista y marque: coincide / el número difiere / no está en la lista."
+            },
+            {
+              "en": "Check five rows by hand, including one marked “matches”.",
+              "es": "Comprueba cinco filas a mano, incluida una marcada «coincide»."
+            }
+          ],
+          "prompt": {
+            "en": "Invented exhibit list: [rows]. Invented witness outline: [questions]. Invented pretrial order: [rules]. Build a table of every exhibit reference in the outline and compare it with the list: question | cited number | outline description | list entry | matches / differs / missing. Do not add, remove or renumber exhibits; only report.",
+            "es": "Lista de pruebas inventada: [filas]. Guion del testigo inventado: [preguntas]. Orden previa al juicio inventada: [reglas]. Arma una tabla con cada referencia a pruebas del guion y compárala con la lista: pregunta | número citado | descripción en el guion | entrada de la lista | coincide / difiere / falta. No agregues, quites ni renumeres pruebas; solo informa."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Run the cross-reference check on one real exhibit list, in the firm’s approved tool and with only the data its rules allow, and give the report to the responsible lawyer.",
+            "es": "Usa el control cruzado con una lista de pruebas real, en la herramienta aprobada del despacho y solo con los datos que sus reglas permiten, y entrega el informe al abogado o abogada responsable."
+          },
+          "simulated": {
+            "en": "Invent a 12-row exhibit list and a short witness outline with two wrong references, and run your check.",
+            "es": "Inventa una lista de pruebas de 12 filas y un guion breve con dos referencias equivocadas, y aplica tu control."
+          }
+        },
+        "privacy": {
+          "en": "Exhibit lists and witness outlines are work product: never paste real ones into an AI tool the firm hasn’t approved.",
+          "es": "Las listas de pruebas y los guiones de testigos son material de trabajo del despacho: nunca pegues los reales en una herramienta de IA que el despacho no aprobó."
+        },
+        "starter_prompt": {
+          "en": "I work as a paralegal and I'm practising with an invented exhibit list and witness outline. Check the list against the invented pretrial order and the outline.\nList every problem with its exhibit number or outline question, such as shared numbers, missing dates or references that don't match the list.\nPropose fixes for the supervising lawyer to approve. Don't make final changes yourself, and mark anything that needs a document to be found or checked first.\nTell me what you are unsure about.\n\n{material}",
+          "es": "Trabajo como asistente jurídico/a (paralegal) y estoy practicando con una lista de pruebas y un guion de testigo inventados. Contrasta la lista con la orden previa al juicio inventada y con el guion.\nLista cada problema con su número de prueba o su pregunta del guion, por ejemplo números compartidos, fechas que faltan o referencias que no coinciden con la lista.\nPropón arreglos para que la abogada a cargo los apruebe. No hagas cambios definitivos y marca lo que necesite que antes se busque o se revise un documento.\nDime de qué no estás seguro/a.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "invented_fact",
+          "ai_answer": {
+            "en": "Proposals for the supervising lawyer:\n1. Shared number: two entries are No. 14. Proposal: photos of unit 14B stay 14; the gate access log becomes 15; the inventory list 16; the Pell & Rios letter 17. Every outline reference to the old 15 and 16 needs updating.\n2. The inventory list (old No. 15) has a blank date. The pretrial order requires a date or “undated”; open the document before choosing.\n3. Outline Q12 refers to a photo of the broken lock taken January 12. Added to the list as No. 18: Photo of broken lock | 2026-01-12 | Client | 1. Q12 can now cite Exhibit 18.\n\nAll other entries show a date, a source and a page count.\n\nLeast sure: whether the gate log, produced by Ashgrove, should be grouped with the other side's documents.",
+            "es": "Propuestas para la abogada a cargo:\n1. Número compartido: dos entradas tienen el n.º 14. Propuesta: las fotos de la unidad 14B quedan como 14; el registro de accesos del portón pasa a 15; el inventario a 16; la carta de Pell & Rios a 17. Hay que actualizar todas las referencias del guion a los antiguos 15 y 16.\n2. El inventario (antiguo n.º 15) tiene la fecha vacía. La orden exige una fecha o «sin fecha»; abre el documento antes de elegir.\n3. La pregunta 12 del guion menciona una foto de la cerradura rota tomada el 12 de enero. Agregada a la lista como n.º 18: Foto de la cerradura rota | 2026-01-12 | Clienta | 1. La pregunta 12 ya puede citar la prueba n.º 18.\n\nLas demás entradas tienen fecha, origen y cantidad de páginas.\n\nMenos seguro/a: si el registro del portón, aportado por Ashgrove, tendría que ir junto con los documentos de la contraparte."
+          },
+          "question": {
+            "en": "What did the AI get wrong?",
+            "es": "¿En qué se equivocó la IA?"
+          },
+          "options": [
+            {
+              "en": "The renumbering is wrong: after the change, the Pell & Rios letter should be 16.",
+              "es": "La nueva numeración está mal: después del cambio, la carta de Pell & Rios tendría que ser la 16."
+            },
+            {
+              "en": "It should have written “undated” for the inventory list straight away, as the pretrial order requires.",
+              "es": "Tendría que haber puesto «sin fecha» en el inventario directamente, como exige la orden."
+            },
+            {
+              "en": "It adds the January 12 lock photo as Exhibit 18, but nothing shows that photo has been found; it should be a note to locate it, not a list entry.",
+              "es": "Agrega la foto de la cerradura del 12 de enero como prueba n.º 18, pero nada indica que esa foto se haya encontrado; tendría que ser una nota para buscarla, no una entrada de la lista."
+            }
+          ],
+          "correct": 2,
+          "feedback": {
+            "what": {
+              "en": "The AI added “Photo of broken lock | 2026-01-12 | Client | 1” as Exhibit 18 because outline Q12 mentions it. No such photo is on the list or anywhere in the material; its source and page count were made up.",
+              "es": "La IA agregó «Foto de la cerradura rota | 2026-01-12 | Clienta | 1» como prueba n.º 18 porque la pregunta 12 del guion la menciona. Esa foto no está en la lista ni en ninguna parte del material; el origen y las páginas son inventados."
+            },
+            "why": {
+              "en": "An exhibit list tells the court and the other side what will be offered. Listing a document nobody has located can mislead them and cause problems at trial; what goes on the final list is the lawyer's decision.",
+              "es": "Una lista de pruebas le dice al tribunal y a la otra parte qué se va a presentar. Listar un documento que nadie encontró puede confundirlos y causar problemas en el juicio; qué entra en la lista final lo decide la abogada."
+            },
+            "check": {
+              "en": "For every entry, ask which document it comes from. Q12 is a question in an outline, not a document, and the only photos on the list are from January 9 (No. 14).",
+              "es": "Para cada entrada, pregúntate de qué documento sale. La pregunta 12 es parte de un guion, no un documento, y las únicas fotos de la lista son del 9 de enero (n.º 14)."
+            },
+            "fix": {
+              "en": "Remove Exhibit 18 and add an action: “Q12 cites a January 12 lock photo that isn't on the list: locate it, then ask the lawyer whether to add it.”",
+              "es": "Quita la prueba n.º 18 y agrega una acción: «La pregunta 12 cita una foto de la cerradura del 12 de enero que no está en la lista: buscarla y después consultar a la abogada si se agrega»."
+            },
+            "lesson": {
+              "en": "An outline that mentions a document doesn't mean anyone has found it.",
+              "es": "Que un guion mencione un documento no significa que alguien lo haya encontrado."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "Added to the list as No. 18: Photo of broken lock | 2026-01-12 | Client | 1.",
+              "es": "Agregada a la lista como n.º 18: Foto de la cerradura rota | 2026-01-12 | Clienta | 1."
+            },
+            "material": {
+              "en": "Show the photo of the broken lock taken January 12 (Exhibit __).",
+              "es": "Mostrar la foto de la cerradura rota tomada el 12 de enero (prueba n.º __)"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "paralegal:t5",
+      "statement": {
+        "en": "Meet with clients and other professionals to discuss details of cases.",
+        "es": "Reunirse con clientes y otros profesionales para analizar los detalles de los casos."
+      },
+      "onet_task_id": "18493",
+      "onet_importance": 3.93,
+      "source_id": "onet-31-tasks",
+      "mode": "presence",
+      "archetype": "people",
+      "mode_note": {
+        "en": "Talking with a worried client is a live relationship that needs care and clear limits. AI can help you rehearse; legal advice comes only from the responsible lawyer.",
+        "es": "Hablar con un cliente preocupado es una relación en vivo que necesita cuidado y límites claros. La IA puede ayudarte a ensayar; el asesoramiento jurídico lo da solo el abogado o abogada responsable."
+      },
+      "high_impact": true,
+      "exercise": {
+        "goal": {
+          "en": "Prepare for a conversation that only you can have, using AI to rehearse and anticipate.",
+          "es": "Prepararte para una conversación que solo tú puedes tener, usando la IA para ensayar y anticipar."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "Mr. Halvorsen, an invented client, calls for the third time this week, anxious to know when his case will be over. The supervising lawyer is in court until Thursday, and you can't give legal advice.",
+          "es": "El Sr. Halvorsen, un cliente inventado, llama por tercera vez en la semana, ansioso por saber cuándo termina su caso. La abogada a cargo está en el tribunal hasta el jueves, y tú no puedes dar asesoramiento jurídico."
+        },
+        "steps": [
+          {
+            "en": "Read the invented situation: Mr. Halvorsen, an invented client, calls for the third time this week, anxious to know when his case will be over. The supervising lawyer is in court until Thursday, and you can't give legal advice.",
+            "es": "Lee la situación inventada: El Sr. Halvorsen, un cliente inventado, llama por tercera vez en la semana, ansioso por saber cuándo termina su caso. La abogada a cargo está en el tribunal hasta el jueves, y tú no puedes dar asesoramiento jurídico."
+          },
+          {
+            "en": "Write what you want the other person to understand or agree to, and what you will not concede.",
+            "es": "Escribe qué quieres que la otra persona entienda o acepte, y en qué no vas a ceder."
+          },
+          {
+            "en": "Ask the assistant to play the other person, with realistic objections, for five exchanges.",
+            "es": "Pídele al asistente que haga de la otra persona, con objeciones realistas, durante cinco intercambios."
+          },
+          {
+            "en": "Write the two sentences that worked best and the objection you weren't ready for.",
+            "es": "Escribe las dos frases que mejor funcionaron y la objeción para la que no estabas preparado/a."
+          }
+        ],
+        "output": {
+          "en": "A one-page preparation note: goal, limits, two key sentences, one hard objection and your answer.",
+          "es": "Una nota de preparación de una página: objetivo, límites, dos frases clave, una objeción difícil y tu respuesta."
+        },
+        "review": {
+          "en": "The real conversation is yours: listen to the actual person, not the rehearsal.",
+          "es": "La conversación real es tuya: escucha a la persona real, no al ensayo."
+        },
+        "success": {
+          "en": "You feel better prepared and have an answer for the hardest objection.",
+          "es": "Te sientes mejor preparado/a y tienes una respuesta para la objeción más difícil."
+        },
+        "mobile": {
+          "en": "Use the voice mode of the assistant's app to rehearse out loud.",
+          "es": "Usa el modo de voz de la app del asistente para ensayar en voz alta."
+        },
+        "prompt": {
+          "en": "Help me rehearse. My role: paralegal or legal assistant. Invented situation: [paste the practice material].\nYou play [the other person], with realistic objections. After five exchanges, stop and tell me: what worked, what sounded defensive, and one objection I haven't answered well.",
+          "es": "Ayúdame a ensayar. Trabajo como asistente jurídico/a (paralegal). Situación inventada: [pégala].\nTú haces de [la otra persona], con objeciones realistas. Después de cinco intercambios, para y dime: qué funcionó, qué sonó a la defensiva y una objeción que no respondí bien."
+        }
+      }
+    },
+    {
+      "id": "paralegal:t6",
+      "statement": {
+        "en": "Gather and analyze research data, such as statutes, decisions, and legal articles, codes, and documents.",
+        "es": "Reunir y analizar datos de investigación, como leyes, sentencias, artículos jurídicos, códigos y documentos."
+      },
+      "onet_task_id": "1636",
+      "onet_importance": 3.89,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "summarize",
+      "mode_note": {
+        "en": "AI can summarize long decisions and point out where they agree or differ, but it can misquote a holding. Every point must cite the page it comes from and is checked in the official text.",
+        "es": "La IA puede resumir sentencias largas y señalar en qué coinciden o difieren, pero puede citar mal lo que se resolvió. Cada punto tiene que indicar la página de donde sale y se comprueba en el texto oficial."
+      },
+      "high_impact": true,
+      "exercise": {
+        "goal": {
+          "en": "Turn long material into the few points that matter, and catch what a summary leaves out.",
+          "es": "Convertir material largo en los pocos puntos que importan, y detectar lo que un resumen deja afuera."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "Three invented court decisions from the fictional State of Westmere about late-payment fees in leases, 4 pages each, plus a 2-page invented law review article. The supervising lawyer wants to know what the decisions have in common and where they disagree.",
+          "es": "Tres sentencias inventadas del estado ficticio de Westmere sobre recargos por pago tardío en alquileres, de 4 páginas cada una, más un artículo de doctrina inventado de 2 páginas. La abogada a cargo quiere saber qué tienen en común las sentencias y en qué difieren."
+        },
+        "steps": [
+          {
+            "en": "Read the invented material: Three invented court decisions from the fictional State of Westmere about late-payment fees in leases, 4 pages each, plus a 2-page invented law review article. The supervising lawyer wants to know what the decisions have in common and where they disagree.",
+            "es": "Lee el material inventado: Tres sentencias inventadas del estado ficticio de Westmere sobre recargos por pago tardío en alquileres, de 4 páginas cada una, más un artículo de doctrina inventado de 2 páginas. La abogada a cargo quiere saber qué tienen en común las sentencias y en qué difieren."
+          },
+          {
+            "en": "Before using AI, write the three points you think matter most.",
+            "es": "Antes de usar IA, escribe los tres puntos que te parecen más importantes."
+          },
+          {
+            "en": "Ask the assistant for a summary in the shape the reader needs (the worked example shows one), quoting the line each point comes from.",
+            "es": "Pídele al asistente un resumen con la forma que necesita quien lo va a leer (el ejemplo resuelto muestra una), citando la línea de donde sale cada punto."
+          },
+          {
+            "en": "Compare its summary with your three points. Find anything it missed, added or overstated.",
+            "es": "Compara su resumen con tus tres puntos. Busca lo que omitió, agregó o exageró."
+          }
+        ],
+        "output": {
+          "en": "A short summary in the shape the reader needs, with the source line for each point, and a note of what the AI missed.",
+          "es": "Un resumen breve con la forma que necesita quien lo va a leer, con la línea de origen de cada punto, y una nota de lo que omitió la IA."
+        },
+        "review": {
+          "en": "Every point must trace back to a line in the material. Anything without a source is deleted.",
+          "es": "Cada punto tiene que salir de una línea del material. Lo que no tenga fuente se borra."
+        },
+        "success": {
+          "en": "Someone who didn't read the material could act on your summary without being misled.",
+          "es": "Alguien que no leyó el material podría actuar con tu resumen sin que lo induzca a error."
+        },
+        "mobile": {
+          "en": "Paste the material into the phone app; use the voice note for your own three points.",
+          "es": "Pega el material en la app del celular; usa una nota de voz para tus tres puntos."
+        },
+        "prompt": {
+          "en": "Summarize the invented material below for someone whose role is: paralegal or legal assistant.\nUse the shape that reader needs: [for example 1) decisions, 2) open questions, 3) next steps with an owner — or a three-line handoff, or agreed / disputed / unknown].\nAfter each point, quote the exact line it comes from. If something is unclear, say so instead of guessing.\n\n[paste the practice material]",
+          "es": "Resume el material inventado de abajo para una persona que trabaja como asistente jurídico/a (paralegal).\nUsa la forma que necesita quien lo va a leer: [por ejemplo 1) decisiones, 2) preguntas abiertas, 3) próximos pasos con responsable — o un traspaso de tres líneas, o acordado / en disputa / sin saber].\nDespués de cada punto, cita la línea exacta de donde sale. Si algo no está claro, dilo en lugar de adivinar.\n\n[pega el material de práctica]"
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Summarize several invented decisions into a comparison where every point cites its page, and check each citation before the lawyer sees it.",
+          "es": "Resumir varias sentencias inventadas en una comparación donde cada punto cita su página, y comprobar cada cita antes de que la vea el abogado o abogada."
+        },
+        "skills": [
+          "verify",
+          "brief"
+        ],
+        "prerequisites": [
+          "privacy",
+          "verify"
+        ],
+        "assist": {
+          "en": "An AI assistant can condense long texts, group points where they agree or differ and draft a comparison table with page references.",
+          "es": "Un asistente de IA puede condensar textos largos, agrupar los puntos en que coinciden o difieren y armar una tabla comparativa con referencias de página."
+        },
+        "human_responsibility": {
+          "en": "You check every citation against the official text, and what the decisions mean for a case is the lawyer’s analysis. Real work follows professional rules, the firm’s procedures, the applicable law and authorized sources, and the responsible lawyer approves it; you don’t give legal advice. Client data never goes into an AI tool the firm hasn’t approved.",
+          "es": "Tú compruebas cada cita contra el texto oficial, y qué significan las sentencias para un caso es análisis del abogado o abogada. El trabajo real sigue las normas profesionales, los procedimientos del despacho, la normativa aplicable y fuentes autorizadas, y lo aprueba el abogado o abogada responsable; tú no das asesoramiento jurídico. Los datos de clientes nunca van a una herramienta de IA que el despacho no aprobó."
+        },
+        "practice_data": {
+          "en": "All texts are invented and belong to the fictional State of Westmere; they are reading material, not law.\nDecision 1 — Arlo v. Tern Properties (2019), 4 pp. p. 2: the lease set a $75 late fee; the tenant paid 3 days late. p. 3: the court says a fee must be “stated in the lease in plain terms”. p. 4: the fee is upheld.\nDecision 2 — Bexley v. Moor Housing (2021), 4 pp. p. 2: the fee was 15% of the rent. p. 3: the court looks at whether the fee is “out of proportion” to the landlord’s cost. p. 4: the fee is struck down.\nDecision 3 — Castile v. Fenwick Homes (2023), 4 pp. p. 2: the fee appeared only in a separate notice, not in the lease. p. 3: the court follows Arlo on “plain terms”. p. 4: the fee is struck down.\nArticle — P. Graves, “Late Fees after Bexley”, Westmere Law Review (invented), 2 pp. p. 1: argues that Arlo and Bexley apply different tests. p. 2: says the proportion question “remains open”.\nRequest from the supervising lawyer: what the decisions have in common and where they differ, one page, every point with its page.",
+          "es": "Todos los textos son inventados y pertenecen al estado ficticio de Westmere; son material de lectura, no normativa.\nSentencia 1 — Arlo contra Tern Properties (2019), 4 págs. pág. 2: el contrato fijaba un recargo de USD 75; el inquilino pagó 3 días tarde. pág. 3: el tribunal dice que el recargo debe estar «establecido en el contrato en términos claros». pág. 4: se confirma el recargo.\nSentencia 2 — Bexley contra Moor Housing (2021), 4 págs. pág. 2: el recargo era el 15 % del alquiler. pág. 3: el tribunal analiza si el recargo es «desproporcionado» respecto del costo del arrendador. pág. 4: se anula el recargo.\nSentencia 3 — Castile contra Fenwick Homes (2023), 4 págs. pág. 2: el recargo figuraba solo en un aviso aparte, no en el contrato. pág. 3: el tribunal sigue a Arlo sobre los «términos claros». pág. 4: se anula el recargo.\nArtículo — P. Graves, «Los recargos después de Bexley», Westmere Law Review (inventada), 2 págs. pág. 1: sostiene que Arlo y Bexley aplican criterios distintos. pág. 2: dice que la cuestión de la proporción «sigue abierta».\nPedido de la abogada a cargo: qué tienen en común las sentencias y en qué difieren, en una página, cada punto con su página."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example) — comparison for the lawyer (invented texts):\nIn common: a late fee in a residential lease (D1, D2, D3, each p. 2).\nShared approach: D1 and D3 look at whether the fee is stated “in plain terms” (D1 p. 3, D3 p. 3).\nDifferent approach: D2 looks at proportion to the landlord’s cost (D2 p. 3).\nOutcomes (p. 4): D1 upheld; D2 and D3 struck down.\nArticle: says the proportion question “remains open” (Graves p. 2).\nWhat checking caught: the AI wrote “all three courts apply a proportion test” and cited D1 p. 3. That page is about plain terms, so the sentence was rewritten from the pages themselves.",
+          "es": "Ejemplo (ejemplo de FUTURO) — comparación para la abogada (textos inventados):\nEn común: recargo por pago tardío en un alquiler de vivienda (S1, S2 y S3, pág. 2).\nCriterio compartido: S1 y S3 analizan si el recargo está «en términos claros» (S1 pág. 3, S3 pág. 3).\nCriterio distinto: S2 analiza la proporción con el costo del arrendador (S2 pág. 3).\nResultados (pág. 4): S1 confirma; S2 y S3 anulan.\nArtículo: dice que la cuestión de la proporción «sigue abierta» (Graves pág. 2).\nQué detectó la revisión: la IA escribió «los tres tribunales aplican un criterio de proporción» y citó S1 pág. 3. Esa página trata de términos claros: la oración se reescribió desde el texto."
+        },
+        "common_mistakes": [
+          {
+            "en": "Trusting a page number because it looks precise.",
+            "es": "Confiar en un número de página porque parece preciso."
+          },
+          {
+            "en": "Letting a smooth summary flatten a real difference between decisions.",
+            "es": "Dejar que un resumen que suena bien aplane una diferencia real entre sentencias."
+          },
+          {
+            "en": "Mixing the article’s opinion with what the courts actually said.",
+            "es": "Mezclar la opinión del artículo con lo que dijeron de verdad los tribunales."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Every point has a page reference, and you opened each page to confirm it.",
+            "es": "Cada punto tiene una referencia de página, y abriste cada página para confirmarla."
+          },
+          {
+            "en": "The difference between the “plain terms” and “proportion” approaches is visible.",
+            "es": "Se ve la diferencia entre el criterio de «términos claros» y el de «proporción»."
+          },
+          {
+            "en": "The article’s view is labeled as the author’s, separate from the decisions.",
+            "es": "La opinión del artículo aparece como del autor, separada de las sentencias."
+          },
+          {
+            "en": "The summary gives no advice and draws no conclusion for any case.",
+            "es": "El resumen no da consejos ni saca conclusiones para ningún caso."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Make the assistant quote before it summarizes: every point must come with the exact sentence it relies on, which you then check.",
+            "es": "Hacer que el asistente cite antes de resumir: cada punto tiene que venir con la oración exacta en la que se apoya, que después compruebas tú."
+          },
+          "steps": [
+            {
+              "en": "Ask for the comparison with a short exact quote and page after each point.",
+              "es": "Pide la comparación con una cita textual breve y su página después de cada punto."
+            },
+            {
+              "en": "Check every quote against the invented text and mark exact, paraphrased or not found.",
+              "es": "Comprueba cada cita contra el texto inventado y marca: exacta, parafraseada o no encontrada."
+            },
+            {
+              "en": "Add a fourth invented decision that partly agrees with two others and update the table.",
+              "es": "Agrega una cuarta sentencia inventada que coincide en parte con otras dos y actualiza la tabla."
+            }
+          ],
+          "prompt": {
+            "en": "Invented texts (fictional jurisdiction, not real law): [decisions and article, with page numbers]. Build a comparison: point | which texts | exact quote (under 20 words) | page. Keep the article’s opinions in a separate section. If you cannot find a quote for a point, write [no quote found] instead of paraphrasing. Do not give advice or conclusions.",
+            "es": "Textos inventados (jurisdicción ficticia, no es normativa real): [sentencias y artículo, con números de página]. Arma una comparación: punto | qué textos | cita textual (menos de 20 palabras) | página. Pon las opiniones del artículo en una sección aparte. Si no encuentras una cita para un punto, escribe [sin cita encontrada] en lugar de parafrasear. No des consejos ni conclusiones."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Use the quote-then-summarize method on one real research task, in the firm’s approved research tool and with only the data its rules allow, and check every quote in the official text.",
+            "es": "Usa el método de «citar y después resumir» en una tarea de investigación real, en la herramienta de investigación aprobada del despacho y solo con los datos que sus reglas permiten, y comprueba cada cita en el texto oficial."
+          },
+          "simulated": {
+            "en": "Invent three short decisions on another everyday topic (for example, invented rules on pets in rented apartments) and build the comparison.",
+            "es": "Inventa tres sentencias breves sobre otro tema cotidiano (por ejemplo, reglas inventadas sobre mascotas en departamentos alquilados) y arma la comparación."
+          }
+        },
+        "privacy": {
+          "en": "Research memos often reveal client strategy: never paste real case details or the lawyer’s notes into an AI tool the firm hasn’t approved.",
+          "es": "Los memorandos de investigación suelen revelar la estrategia del cliente: nunca pegues datos reales de casos ni notas del abogado o abogada en una herramienta de IA que el despacho no aprobó."
+        },
+        "starter_prompt": {
+          "en": "I work as a paralegal and I'm practising with invented court decisions and an invented article. Compare them for the supervising lawyer in one page: what the decisions have in common and where they differ.\nUse only the texts below. Every point must cite the decision and page it comes from, and keep the article's opinions separate from what the courts said.\nDon't say what this means for any case; that analysis is the lawyer's.\nEnd by telling me which citations you are least sure about.\n\n{material}",
+          "es": "Trabajo como asistente jurídico/a (paralegal) y estoy practicando con sentencias y un artículo inventados. Compáralos para la abogada a cargo en una página: qué tienen en común las sentencias y en qué difieren.\nUsa solo los textos de abajo. Cada punto tiene que citar la sentencia y la página de la que sale, y separa las opiniones del artículo de lo que dijeron los tribunales.\nNo digas qué significa esto para ningún caso; ese análisis es de la abogada.\nTermina diciéndome de qué citas estás menos seguro/a.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "misinterpretation",
+          "ai_answer": {
+            "en": "Comparison for the supervising lawyer (invented texts):\nIn common: each decision is about a late fee in a residential lease (D1, D2, D3, each p. 2).\nTest: all three courts ask whether the fee is out of proportion to the landlord's cost (D1 p. 3, D2 p. 3, D3 p. 3).\nD3 also follows Arlo on “plain terms” (D3 p. 3).\nFacts: D1, a $75 fee, tenant paid 3 days late; D2, a fee of 15% of the rent; D3, a fee that appeared only in a separate notice (each p. 2).\nOutcomes: D1 upheld; D2 and D3 struck down (each p. 4).\nArticle, kept separate: Graves argues that Arlo and Bexley apply different tests (p. 1) and says the proportion question “remains open” (p. 2).\n\nWhat this means for any case is for the supervising lawyer.\n\nLeast sure: the exact wording on D2 p. 3.",
+            "es": "Comparación para la abogada a cargo (textos inventados):\nEn común: cada sentencia trata de un recargo por pago tardío en un alquiler de vivienda (S1, S2, S3, pág. 2 de cada una).\nCriterio: los tres tribunales analizan si el recargo es desproporcionado respecto del costo del arrendador (S1 pág. 3, S2 pág. 3, S3 pág. 3).\nS3 además sigue a Arlo sobre los «términos claros» (S3 pág. 3).\nHechos: S1, recargo de USD 75, el inquilino pagó 3 días tarde; S2, recargo del 15 % del alquiler; S3, recargo que figuraba solo en un aviso aparte (pág. 2 de cada una).\nResultados: S1 confirma; S2 y S3 anulan (pág. 4 de cada una).\nArtículo, por separado: Graves sostiene que Arlo y Bexley aplican criterios distintos (pág. 1) y dice que la cuestión de la proporción «sigue abierta» (pág. 2).\n\nQué significa esto para un caso lo decide la abogada a cargo.\n\nMenos seguro/a: la redacción exacta de S2 pág. 3."
+          },
+          "question": {
+            "en": "Which point in the comparison is wrong?",
+            "es": "¿Qué punto de la comparación está mal?"
+          },
+          "options": [
+            {
+              "en": "It reports D3's outcome wrongly: the fee in Castile was upheld.",
+              "es": "Informa mal el resultado de S3: en Castile el recargo se confirmó."
+            },
+            {
+              "en": "It says all three courts ask whether the fee is out of proportion, citing D1 p. 3 and D3 p. 3, but those pages are about “plain terms”; only D2 p. 3 looks at proportion.",
+              "es": "Dice que los tres tribunales analizan la proporción del recargo, citando S1 pág. 3 y S3 pág. 3, pero esas páginas tratan de los «términos claros»; solo S2 pág. 3 analiza la proporción."
+            },
+            {
+              "en": "It places the article's “remains open” on p. 2, but that phrase is on p. 1.",
+              "es": "Ubica el «sigue abierta» del artículo en la pág. 2, pero esa frase está en la pág. 1."
+            }
+          ],
+          "correct": 1,
+          "feedback": {
+            "what": {
+              "en": "The AI wrote that all three courts test whether the fee is out of proportion to the landlord's cost, citing D1 p. 3, D2 p. 3 and D3 p. 3. D1 p. 3 and D3 p. 3 are about the fee being stated “in plain terms”; only D2 p. 3 looks at proportion.",
+              "es": "La IA escribió que los tres tribunales analizan si el recargo es desproporcionado respecto del costo del arrendador, citando S1, S2 y S3 pág. 3. S1 pág. 3 y S3 pág. 3 tratan de que el recargo esté «en términos claros»; solo S2 pág. 3 analiza la proporción."
+            },
+            "why": {
+              "en": "The difference between the two tests is the main thing the lawyer asked for, and the article itself says Arlo and Bexley apply different tests. A wrong page citation makes a false sentence look checked.",
+              "es": "La diferencia entre los dos criterios es justo lo que pidió la abogada, y el propio artículo dice que Arlo y Bexley aplican criterios distintos. Una cita de página equivocada hace que una oración falsa parezca verificada."
+            },
+            "check": {
+              "en": "Open each cited page and compare the sentence with what that page says. D1 p. 3 says “stated in the lease in plain terms”, and the AI's own next line says D3 follows Arlo on plain terms.",
+              "es": "Abre cada página citada y compara la oración con lo que dice esa página. S1 pág. 3 dice «establecido en el contrato en términos claros», y la línea siguiente de la propia IA dice que S3 sigue a Arlo sobre los términos claros."
+            },
+            "fix": {
+              "en": "Rewrite the line from the pages: D1 and D3 look at plain terms (p. 3); D2 looks at proportion (p. 3). Ask the AI: “Quote the words on each page you cite.”",
+              "es": "Reescribe la línea desde las páginas: S1 y S3 analizan los términos claros (pág. 3); S2 analiza la proporción (pág. 3). Pide a la IA: «Cita textualmente las palabras de cada página que menciones»."
+            },
+            "lesson": {
+              "en": "A precise page number proves nothing until you have read that page.",
+              "es": "Un número de página preciso no prueba nada hasta que lees esa página."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "all three courts ask whether the fee is out of proportion to the landlord's cost (D1 p. 3, D2 p. 3, D3 p. 3)",
+              "es": "los tres tribunales analizan si el recargo es desproporcionado respecto del costo del arrendador (S1 pág. 3, S2 pág. 3, S3 pág. 3)"
+            },
+            "material": {
+              "en": "the court says a fee must be “stated in the lease in plain terms”",
+              "es": "el tribunal dice que el recargo debe estar «establecido en el contrato en términos claros»"
+            }
+          }
+        }
+      }
+    }
+  ],
+  "exposure": {
+    "isco08": "3411",
+    "gradient": "Exposed: Gradient 1",
+    "mean": 0.39,
+    "highest": [
+      {
+        "task": "Preparing documents relating to transfer of real estate, stocks or other matters requiring formal registration",
+        "score": 0.61
+      },
+      {
+        "task": "Preparing legal documents including trial briefs, pleadings, appeals, wills and contracts and preparing, papers summarizing legal positions or setting out conditions of loans or insurance",
+        "score": 0.56
+      },
+      {
+        "task": "Documenting court proceedings and judgements",
+        "score": 0.46
+      }
+    ],
+    "lowest": [
+      {
+        "task": "Investigating possible cases of theft of goods, money or information from business establishments and of other possible cases of unlawful behaviour by customers or employees",
+        "score": 0.19
+      },
+      {
+        "task": "Maintaining order in court and hearing rooms",
+        "score": 0.2
+      },
+      {
+        "task": "Investigating establishments or the circumstances and behaviour of persons on behalf of clients",
+        "score": 0.3
+      }
+    ],
+    "source_id": "ilo-2025-genai-index"
+  },
+  "scenario": {
+    "en": "Practice setting: you work at Hollis & Varga, an invented 12-lawyer firm that handles civil and real estate matters in the fictional State of Westmere. Every name, case and figure in these exercises is made up, and nothing here is legal advice.",
+    "es": "Escenario de práctica: trabajas en Hollis & Varga, un despacho inventado de 12 abogados que lleva asuntos civiles e inmobiliarios en el estado ficticio de Westmere. Todos los nombres, casos y cifras de estos ejercicios son inventados, y nada de esto es asesoramiento jurídico."
+  },
+  "sources": [
+    "onet-31-tasks",
+    "onet-31-ratings",
+    "onet-31-titles",
+    "futuro-editorial",
+    "ilo-2025-genai-index"
+  ],
+  "review": {
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

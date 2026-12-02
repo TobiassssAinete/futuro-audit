@@ -1,0 +1,1768 @@
+{
+  "id": "bookkeeping-clerk",
+  "status": "draft",
+  "family": "office",
+  "onet_soc": "43-3031.00",
+  "isco08": "4311",
+  "title": {
+    "en": "Bookkeeping or accounting clerk",
+    "es": "Auxiliar contable"
+  },
+  "synonyms": {
+    "en": [
+      "Bookkeeper",
+      "Accounts Assistant",
+      "Junior Bookkeeper",
+      "Bookkeeping, Accounting, and Auditing Clerks",
+      "Account Clerk",
+      "Accounting Assistant",
+      "Accounting Associate",
+      "Accounting Clerk",
+      "Accounting Specialist",
+      "Accounting Technician",
+      "Accounts Payable Clerk",
+      "Accounts Payable Specialist",
+      "Accounts Payables Clerk",
+      "Accounts Receivable Clerk",
+      "Account Administrator",
+      "Account Information Clerk",
+      "Account Receivable Clerk",
+      "Accountant Assistant",
+      "Accountant Clerk",
+      "Accountant Helper",
+      "Accounting Bookkeeper",
+      "Accounting Coordinator",
+      "Accounting Representative",
+      "Accounts Payable Coordinator",
+      "Accounts Receivable Assistant",
+      "Accounts Receivable Specialist",
+      "Advice Clerk",
+      "Amortization Clerk",
+      "Audit Clerk",
+      "Audit Control Clerk"
+    ],
+    "es": [
+      "auxiliar contable",
+      "asistente contable",
+      "auxiliar de contabilidad",
+      "administrativo contable",
+      "administrativa contable",
+      "tenedor de libros",
+      "tenedora de libros",
+      "auxiliar de cuentas por pagar",
+      "auxiliar de cuentas por cobrar",
+      "auxiliar de facturación",
+      "auxiliar de auditoría",
+      "técnico contable",
+      "técnica contable",
+      "analista contable junior"
+    ]
+  },
+  "summary": {
+    "en": "Keeps a business's financial records accurate: enters and codes transactions, checks figures, handles payments received and reconciles accounts.",
+    "es": "Mantiene correctos los registros financieros de un negocio: carga y codifica operaciones, controla cifras, gestiona los cobros y concilia cuentas."
+  },
+  "tasks": [
+    {
+      "id": "bookkeeping-clerk:t1",
+      "statement": {
+        "en": "Operate computers programmed with accounting software to record, store, and analyze information.",
+        "es": "Operar computadoras con programas de contabilidad para registrar, almacenar y analizar información."
+      },
+      "onet_task_id": "2487",
+      "onet_importance": 4.76,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "summarize",
+      "mode_note": {
+        "en": "AI can help you read a report exported from the accounting software and point out what stands out. Every figure you pass on is checked against the software itself.",
+        "es": "La IA puede ayudarte a leer un informe exportado del programa contable y señalar lo que llama la atención. Cada cifra que pases se comprueba en el propio programa."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Turn long material into the few points that matter, and catch what a summary leaves out.",
+          "es": "Convertir material largo en los pocos puntos que importan, y detectar lo que un resumen deja afuera."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "An invented aged receivables report for March: 22 customers owe 48,300 in total, and three of them (Crumb & Co., Oakleaf Café and Sunrise Deli, all invented) account for more than half of the amounts over 60 days.",
+          "es": "Un informe inventado de antigüedad de saldos de clientes a marzo: 22 clientes deben 48.300 en total, y tres de ellos (Crumb & Co., Oakleaf Café y Sunrise Deli, todos inventados) concentran más de la mitad de lo vencido hace más de 60 días."
+        },
+        "steps": [
+          {
+            "en": "Read the invented material: An invented aged receivables report for March: 22 customers owe 48,300 in total, and three of them (Crumb & Co., Oakleaf Café and Sunrise Deli, all invented) account for more than half of the amounts over 60 days.",
+            "es": "Lee el material inventado: Un informe inventado de antigüedad de saldos de clientes a marzo: 22 clientes deben 48.300 en total, y tres de ellos (Crumb & Co., Oakleaf Café y Sunrise Deli, todos inventados) concentran más de la mitad de lo vencido hace más de 60 días."
+          },
+          {
+            "en": "Before using AI, write the three points you think matter most.",
+            "es": "Antes de usar IA, escribe los tres puntos que te parecen más importantes."
+          },
+          {
+            "en": "Ask the assistant for a summary in the shape the reader needs (the worked example shows one), quoting the line each point comes from.",
+            "es": "Pídele al asistente un resumen con la forma que necesita quien lo va a leer (el ejemplo resuelto muestra una), citando la línea de donde sale cada punto."
+          },
+          {
+            "en": "Compare its summary with your three points. Find anything it missed, added or overstated.",
+            "es": "Compara su resumen con tus tres puntos. Busca lo que omitió, agregó o exageró."
+          }
+        ],
+        "output": {
+          "en": "A short summary in the shape the reader needs, with the source line for each point, and a note of what the AI missed.",
+          "es": "Un resumen breve con la forma que necesita quien lo va a leer, con la línea de origen de cada punto, y una nota de lo que omitió la IA."
+        },
+        "review": {
+          "en": "Every point must trace back to a line in the material. Anything without a source is deleted.",
+          "es": "Cada punto tiene que salir de una línea del material. Lo que no tenga fuente se borra."
+        },
+        "success": {
+          "en": "Someone who didn't read the material could act on your summary without being misled.",
+          "es": "Alguien que no leyó el material podría actuar con tu resumen sin que lo induzca a error."
+        },
+        "mobile": {
+          "en": "Paste the material into the phone app; use the voice note for your own three points.",
+          "es": "Pega el material en la app del celular; usa una nota de voz para tus tres puntos."
+        },
+        "prompt": {
+          "en": "Summarize the invented material below for someone whose role is: bookkeeping or accounting clerk.\nUse the shape that reader needs: [for example 1) decisions, 2) open questions, 3) next steps with an owner — or a three-line handoff, or agreed / disputed / unknown].\nAfter each point, quote the exact line it comes from. If something is unclear, say so instead of guessing.\n\n[paste the practice material]",
+          "es": "Resume el material inventado de abajo para una persona que trabaja como auxiliar contable.\nUsa la forma que necesita quien lo va a leer: [por ejemplo 1) decisiones, 2) preguntas abiertas, 3) próximos pasos con responsable — o un traspaso de tres líneas, o acordado / en disputa / sin saber].\nDespués de cada punto, cita la línea exacta de donde sale. Si algo no está claro, dilo en lugar de adivinar.\n\n[pega el material de práctica]"
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Read a report exported from accounting software with AI help, and pass on only figures you have checked against the software.",
+          "es": "Leer un informe exportado del programa contable con ayuda de IA, y pasar solo cifras que comprobaste en el programa."
+        },
+        "skills": [
+          "digital",
+          "verify"
+        ],
+        "prerequisites": [
+          "privacy",
+          "verify"
+        ],
+        "assist": {
+          "en": "An AI assistant can total the aging buckets, point out which customers concentrate the oldest balances and draft a short note for the manager.",
+          "es": "Un asistente de IA puede sumar los tramos de antigüedad, señalar qué clientes concentran los saldos más viejos y redactar una nota breve para el responsable."
+        },
+        "human_responsibility": {
+          "en": "You recalculate the totals, check in the software whether payments arrived after the report date, and leave decisions about chasing or stopping a customer to the people responsible.",
+          "es": "Tú recalculas los totales, compruebas en el programa si llegaron pagos después de la fecha del informe y dejas a quien corresponde las decisiones de reclamar o frenar a un cliente."
+        },
+        "practice_data": {
+          "en": "Aged receivables at March 31 (invented). Columns: Customer | Current | 31–60 | 61–90 | Over 90 | Total\nCrumb & Co. | 1,200 | 800 | 2,400 | 3,100 | 7,500\nOakleaf Café | 900 | 0 | 1,800 | 1,650 | 4,350\nSunrise Deli | 2,100 | 1,300 | 2,050 | 0 | 5,450\nHearthstone Bakery | 3,400 | 1,100 | 600 | 0 | 5,100\nLittle Rye Kitchen | 2,600 | 400 | 0 | 450 | 3,450\nGolden Crust Co-op | 4,200 | 0 | 0 | 0 | 4,200\nPemberton School Canteen | 1,500 | 900 | 700 | 300 | 3,400\nWillow Street Patisserie | 2,050 | 0 | 0 | 0 | 2,050\n14 other customers | 9,300 | 2,100 | 800 | 600 | 12,800\nTotal (22 customers) | 27,250 | 6,600 | 8,350 | 6,100 | 48,300",
+          "es": "Antigüedad de saldos de clientes al 31 de marzo (inventada). Columnas: Cliente | Corriente | 31–60 | 61–90 | Más de 90 | Total\nCrumb & Co. | 1.200 | 800 | 2.400 | 3.100 | 7.500\nOakleaf Café | 900 | 0 | 1.800 | 1.650 | 4.350\nSunrise Deli | 2.100 | 1.300 | 2.050 | 0 | 5.450\nHearthstone Bakery | 3.400 | 1.100 | 600 | 0 | 5.100\nLittle Rye Kitchen | 2.600 | 400 | 0 | 450 | 3.450\nGolden Crust Co-op | 4.200 | 0 | 0 | 0 | 4.200\nComedor Escolar Pemberton | 1.500 | 900 | 700 | 300 | 3.400\nWillow Street Patisserie | 2.050 | 0 | 0 | 0 | 2.050\nOtros 14 clientes | 9.300 | 2.100 | 800 | 600 | 12.800\nTotal (22 clientes) | 27.250 | 6.600 | 8.350 | 6.100 | 48.300"
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example): “At March 31, 22 customers owe 48,300. Of that, 14,450 (about 30%) is over 60 days (8,350 + 6,100). Crumb & Co., Oakleaf Café and Sunrise Deli account for 11,000 of it, about three quarters; Crumb & Co. alone has 3,100 over 90 days. Golden Crust has a large current balance but nothing overdue. To confirm in the system before sending: payments received since March 31 from those three.”\nThe AI called Golden Crust a “top risk” because of its balance size, and gave the over-60 amount as 8,350, leaving out the over-90 column; adding the columns yourself caught both.",
+          "es": "Ejemplo (ejemplo de FUTURO): «Al 31 de marzo, 22 clientes deben 48.300. De eso, 14.450 (cerca del 30 %) tiene más de 60 días (8.350 + 6.100). Crumb & Co., Oakleaf Café y Sunrise Deli suman 11.000, cerca de tres cuartos; solo Crumb & Co. tiene 3.100 con más de 90 días. Golden Crust tiene un saldo corriente alto pero nada vencido. A confirmar en el sistema antes de enviar: pagos de esos tres recibidos después del 31 de marzo.»\nLa IA llamó a Golden Crust «riesgo principal» por el tamaño del saldo y dio 8.350 como lo vencido a más de 60 días, sin la columna de más de 90; sumar tú las columnas detectó las dos cosas."
+        },
+        "common_mistakes": [
+          {
+            "en": "Confusing a large balance with an overdue one.",
+            "es": "Confundir un saldo grande con uno vencido."
+          },
+          {
+            "en": "Using only one aging column when the question covers two.",
+            "es": "Usar una sola columna de antigüedad cuando la pregunta abarca dos."
+          },
+          {
+            "en": "Reporting a report-date figure without checking for payments received since.",
+            "es": "Informar una cifra a la fecha del informe sin revisar los pagos recibidos después."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "The row totals and the column totals add up to 48,300 when you check them.",
+            "es": "Los totales por fila y por columna suman 48.300 cuando los compruebas."
+          },
+          {
+            "en": "Every figure in your note can be found in the report or in your own arithmetic.",
+            "es": "Cada cifra de tu nota está en el informe o sale de una cuenta tuya."
+          },
+          {
+            "en": "The note says what still has to be confirmed in the software.",
+            "es": "La nota dice qué falta confirmar en el programa."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Build a monthly receivables note: the same structure every month, with the change from last month and a list of what to check before sending.",
+            "es": "Armar una nota mensual de cuentas por cobrar: la misma estructura cada mes, con el cambio respecto del mes anterior y una lista de lo que hay que comprobar antes de enviarla."
+          },
+          "steps": [
+            {
+              "en": "Invent the February version of the report (same customers, different figures) and ask for a comparison: who got better, who got worse.",
+              "es": "Inventa la versión de febrero del informe (mismos clientes, otras cifras) y pide una comparación: quién mejoró y quién empeoró."
+            },
+            {
+              "en": "Ask for the note in a fixed format: total, over-60 share, top three, change since last month, items to confirm.",
+              "es": "Pide la nota en un formato fijo: total, proporción a más de 60 días, los tres principales, cambio respecto del mes anterior, cosas a confirmar."
+            },
+            {
+              "en": "Recalculate every percentage and every change yourself, and keep a list of the AI’s errors over three runs.",
+              "es": "Recalcula tú cada porcentaje y cada cambio, y lleva una lista de los errores de la IA en tres usos."
+            }
+          ],
+          "prompt": {
+            "en": "Two invented aged receivables reports: [last month] and [this month], columns [columns]. Write a note for [reader] with: total owed, amount and share over [days] days (show the arithmetic), the top three customers by overdue amount, what changed since last month, and a list of figures I must confirm in [accounting software]. Do not judge any customer’s reliability.",
+            "es": "Dos informes inventados de antigüedad de saldos: [mes anterior] y [este mes], columnas [columnas]. Escribe una nota para [lector] con: total adeudado, importe y proporción a más de [días] días (muestra la cuenta), los tres clientes con más vencido, qué cambió desde el mes anterior y una lista de cifras que debo confirmar en [programa contable]. No juzgues la confiabilidad de ningún cliente."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Write the note for one real month with an approved tool, replacing customer names with codes if your rules ask for it, and confirm every figure in the software.",
+            "es": "Escribe la nota de un mes real con una herramienta aprobada, reemplazando los nombres de clientes por códigos si tus reglas lo piden, y confirma cada cifra en el programa."
+          },
+          "simulated": {
+            "en": "Invent a report with 10 customers where one large balance is all current and one small one is all over 90 days, and write the note.",
+            "es": "Inventa un informe con 10 clientes en el que un saldo grande sea todo corriente y uno chico esté todo a más de 90 días, y escribe la nota."
+          }
+        },
+        "privacy": {
+          "en": "Customer balances are confidential business data: never paste real reports with customer names into an AI tool your workplace hasn’t approved.",
+          "es": "Los saldos de clientes son información comercial confidencial: nunca pegues informes reales con nombres de clientes en una herramienta de IA que tu trabajo no aprobó."
+        },
+        "starter_prompt": {
+          "en": "I work as a bookkeeping clerk and I'm practising how to read an invented aged receivables report exported from accounting software.\nUsing only the report below:\n1) Check that each row and each column adds up, and show the sums.\n2) Say how much is overdue by more than 60 days, with the calculation and the share of the total.\n3) Name the customers that make up most of that amount, and separate large balances from overdue ones.\n4) List what I should confirm in the software before passing this on.\nDo not suggest chasing or stopping any customer. Tell me what you are unsure about.\n\n{material}",
+          "es": "Trabajo como auxiliar contable y estoy practicando cómo leer un informe inventado de antigüedad de saldos de clientes, exportado del programa contable.\nUsando solo el informe de abajo:\n1) Comprueba que cada fila y cada columna sumen bien, y muestra las sumas.\n2) Di cuánto tiene más de 60 días de vencido, con el cálculo y la proporción del total.\n3) Nombra a los clientes que forman la mayor parte de ese importe, y separa los saldos grandes de los vencidos.\n4) Enumera lo que debería confirmar en el programa antes de pasarlo.\nNo sugieras reclamar ni cortar a ningún cliente. Dime de qué no estás seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "omitted_data",
+          "ai_answer": {
+            "en": "Aged receivables at March 31 (invented):\nRows and columns add up: 27,250 + 6,600 + 8,350 + 6,100 = 48,300, owed by 22 customers.\nOver 60 days: 8,350, about 17% of the total.\nBiggest contributors over 60 days: Crumb & Co. 5,500 (2,400 + 3,100), Oakleaf Café 3,450 (1,800 + 1,650) and Sunrise Deli 2,050, together 11,000. Crumb & Co. alone has 3,100 over 90 days.\nGolden Crust Co-op has a large balance, 4,200, but all of it is current, so nothing is overdue.\nTo confirm in the software before sending: payments received since March 31 from Crumb & Co., Oakleaf Café and Sunrise Deli.\nUnsure: nothing in the figures.",
+            "es": "Antigüedad de saldos al 31 de marzo (inventada):\nFilas y columnas suman bien: 27.250 + 6.600 + 8.350 + 6.100 = 48.300, adeudados por 22 clientes.\nMás de 60 días: 8.350, cerca del 17 % del total.\nLos que más aportan a más de 60 días: Crumb & Co. 5.500 (2.400 + 3.100), Oakleaf Café 3.450 (1.800 + 1.650) y Sunrise Deli 2.050, en total 11.000. Crumb & Co. tiene por sí solo 3.100 a más de 90 días.\nGolden Crust Co-op tiene un saldo grande, 4.200, pero todo es corriente, así que no tiene nada vencido.\nA confirmar en el programa antes de enviar: cobros recibidos desde el 31 de marzo de Crumb & Co., Oakleaf Café y Sunrise Deli.\nDudas: ninguna en las cifras."
+          },
+          "question": {
+            "en": "What did the AI get wrong?",
+            "es": "¿En qué se equivocó la IA?"
+          },
+          "options": [
+            {
+              "en": "Golden Crust Co-op should be named as a top risk, because its 4,200 is one of the largest balances.",
+              "es": "Golden Crust Co-op tenía que figurar como riesgo principal, porque sus 4.200 son uno de los saldos más grandes."
+            },
+            {
+              "en": "Over 60 days is 14,450 (8,350 + 6,100), not 8,350; it left out the over-90 column.",
+              "es": "Lo vencido a más de 60 días es 14.450 (8.350 + 6.100), no 8.350; dejó afuera la columna de más de 90."
+            },
+            {
+              "en": "The 48,300 total is wrong: the customer rows add up to a different figure.",
+              "es": "El total de 48.300 está mal: las filas de clientes suman otra cifra."
+            }
+          ],
+          "correct": 1,
+          "feedback": {
+            "what": {
+              "en": "“Over 60 days” covers the 61–90 and Over 90 columns, 8,350 + 6,100 = 14,450 (about 30%); the AI used only 8,350, which is even smaller than the 11,000 it attributes to three customers.",
+              "es": "«Más de 60 días» abarca las columnas 61–90 y Más de 90, 8.350 + 6.100 = 14.450 (cerca del 30 %); la IA usó solo 8.350, que es incluso menos que los 11.000 que atribuye a tres clientes."
+            },
+            "why": {
+              "en": "Understating the overdue amount by 6,100 makes the collection problem look about half its real size to whoever reads the note.",
+              "es": "Subestimar lo vencido en 6.100 provoca que el problema de cobranza parezca la mitad de grande para quien lea la nota."
+            },
+            "check": {
+              "en": "Add the two column totals yourself: 8,350 + 6,100 = 14,450. Then compare with the parts: three customers can't hold 11,000 of an 8,350 total.",
+              "es": "Suma tú los totales de las dos columnas: 8.350 + 6.100 = 14.450. Después compara con las partes: tres clientes no pueden tener 11.000 de un total de 8.350."
+            },
+            "fix": {
+              "en": "Correct the figure to 14,450 and ask the AI to name which columns it added for every range it reports.",
+              "es": "Corrige la cifra a 14.450 y pide a la IA que diga qué columnas sumó para cada rango que informe."
+            },
+            "lesson": {
+              "en": "When parts are larger than the whole, one of the totals is wrong.",
+              "es": "Cuando las partes suman más que el total, alguno de los totales está mal."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "Over 60 days: 8,350, about 17% of the total.",
+              "es": "Más de 60 días: 8.350, cerca del 17 % del total."
+            },
+            "material": {
+              "en": "Total (22 customers) | 27,250 | 6,600 | 8,350 | 6,100 | 48,300",
+              "es": "Total (22 clientes) | 27.250 | 6.600 | 8.350 | 6.100 | 48.300"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "bookkeeping-clerk:t2",
+      "statement": {
+        "en": "Check figures, postings, and documents for correct entry, mathematical accuracy, and proper codes.",
+        "es": "Verificar cifras, asientos y documentos para comprobar que estén bien registrados, que los cálculos sean exactos y que los códigos sean los correctos."
+      },
+      "onet_task_id": "2486",
+      "onet_importance": 4.68,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "review",
+      "mode_note": {
+        "en": "AI can act as a second pair of eyes on a batch of entries, but it also makes arithmetic mistakes. Every problem it reports is confirmed against the original document.",
+        "es": "La IA puede ser un segundo par de ojos sobre un lote de asientos, pero también se equivoca en cuentas. Cada problema que señala se confirma contra el documento original."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Use AI as a second pair of eyes on a check you already do, without handing it the decision.",
+          "es": "Usar la IA como un segundo par de ojos en un control que ya haces, sin darle la decisión."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "An invented batch of 10 purchase entries: one invoice was entered as 1,450 instead of 1,540, a flour purchase carries the code for office supplies, and the batch total is off by 90.",
+          "es": "Un lote inventado de 10 asientos de compras: una factura se cargó como 1.450 en lugar de 1.540, una compra de harina tiene el código de artículos de oficina y el total del lote no cierra por 90."
+        },
+        "steps": [
+          {
+            "en": "Look at the invented document: An invented batch of 10 purchase entries: one invoice was entered as 1,450 instead of 1,540, a flour purchase carries the code for office supplies, and the batch total is off by 90.",
+            "es": "Mira el documento inventado: Un lote inventado de 10 asientos de compras: una factura se cargó como 1.450 en lugar de 1.540, una compra de harina tiene el código de artículos de oficina y el total del lote no cierra por 90."
+          },
+          {
+            "en": "Do your usual check first and list the problems you find.",
+            "es": "Haz primero tu control habitual y lista los problemas que encuentras."
+          },
+          {
+            "en": "Give the assistant the document and your checklist, and ask it to find problems with the exact line of each.",
+            "es": "Dale al asistente el documento y tu lista de control, y pídele que encuentre problemas indicando la línea exacta de cada uno."
+          },
+          {
+            "en": "Compare: which problems did it find that you missed, and which did it invent?",
+            "es": "Compara: ¿qué problemas encontró que se te pasaron, y cuáles inventó?"
+          }
+        ],
+        "output": {
+          "en": "A merged list of real problems, and a note of the AI's false alarms.",
+          "es": "Una lista unificada de problemas reales, y una nota de las falsas alarmas de la IA."
+        },
+        "review": {
+          "en": "Only problems you can point to in the document count. The approval decision is yours.",
+          "es": "Solo cuentan los problemas que puedes señalar en el documento. La decisión de aprobar es tuya."
+        },
+        "success": {
+          "en": "You know whether the AI helps this check (finds real issues) or only adds noise.",
+          "es": "Sabes si la IA ayuda en este control (encuentra problemas reales) o solo agrega ruido."
+        },
+        "mobile": {
+          "en": "Paste a short section only; do the full review on a computer.",
+          "es": "Pega solo una sección corta; haz la revisión completa en la computadora."
+        },
+        "prompt": {
+          "en": "Act as a careful second reviewer for someone whose role is: bookkeeping or accounting clerk.\nChecklist: [paste your checklist].\nInvented document: [paste the practice material].\nList every possible problem with the exact line and which checklist item it breaks. If you are not sure, say \"uncertain\". Do not rewrite the document.",
+          "es": "Actúa como segundo revisor cuidadoso para una persona que trabaja como auxiliar contable.\nLista de control: [pega tu lista].\nDocumento inventado: [pega el material de práctica].\nLista cada posible problema con la línea exacta y qué punto de la lista incumple. Si no estás seguro, di «dudoso». No reescribas el documento."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Use AI as a second reviewer of a batch of entries, and confirm every problem against the original invoice before correcting anything.",
+          "es": "Usar la IA como segunda revisora de un lote de asientos, y confirmar cada problema contra la factura original antes de corregir nada."
+        },
+        "skills": [
+          "verify",
+          "digital"
+        ],
+        "prerequisites": [
+          "verify"
+        ],
+        "assist": {
+          "en": "An AI assistant can compare entered amounts with invoice amounts, check codes against the chart of accounts and total the batch in seconds.",
+          "es": "Un asistente de IA puede comparar los importes cargados con los de las facturas, revisar los códigos contra el plan de cuentas y sumar el lote en segundos."
+        },
+        "human_responsibility": {
+          "en": "You recalculate the batch total yourself, confirm each difference in the original document, and follow your procedure for who approves corrections.",
+          "es": "Tú recalculas el total del lote, confirmas cada diferencia en el documento original y sigues tu procedimiento sobre quién aprueba las correcciones."
+        },
+        "practice_data": {
+          "en": "Chart of accounts (invented): 5010 Ingredients · 5020 Packaging · 6100 Office supplies · 6200 Cleaning · 6300 Repairs.\nPurchase batch 14 (invented). Columns: Entry | Supplier | Invoice | Description | Code | Entered | Invoice shows\n1 | Harvest Mill | HM-2201 | Flour, 40 sacks | 5010 | 1,280.00 | 1,280.00\n2 | Boxwell Packaging | BX-778 | Cake boxes | 5020 | 640.00 | 640.00\n3 | Harvest Mill | HM-2214 | Rye flour, 20 sacks | 6100 | 720.00 | 720.00\n4 | Clearwater Dairy | CD-5530 | Butter | 5010 | 1,450.00 | 1,540.00\n5 | Penwick Stationers | PS-091 | Printer paper | 6100 | 85.50 | 85.50\n6 | SugarLoaf Traders | SL-3307 | Caster sugar | 5010 | 960.00 | 960.00\n7 | Brightclean Supplies | BC-412 | Floor cleaner | 6200 | 132.40 | 132.40\n8 | Boxwell Packaging | BX-781 | Bread bags | 5020 | 410.00 | 410.00\n9 | Fixit Ovens | FO-66 | Oven door seal | 6300 | 275.00 | 275.00\n10 | Clearwater Dairy | CD-5541 | Cream | 5010 | 515.00 | 515.00\nControl total from the invoice tally sheet: 6,557.90.",
+          "es": "Plan de cuentas (inventado): 5010 Materias primas · 5020 Envases · 6100 Artículos de oficina · 6200 Limpieza · 6300 Reparaciones.\nLote de compras 14 (inventado). Columnas: Asiento | Proveedor | Factura | Descripción | Código | Cargado | Dice la factura\n1 | Harvest Mill | HM-2201 | Harina, 40 bolsas | 5010 | 1.280,00 | 1.280,00\n2 | Boxwell Packaging | BX-778 | Cajas para pasteles | 5020 | 640,00 | 640,00\n3 | Harvest Mill | HM-2214 | Harina de centeno, 20 bolsas | 6100 | 720,00 | 720,00\n4 | Clearwater Dairy | CD-5530 | Mantequilla | 5010 | 1.450,00 | 1.540,00\n5 | Penwick Stationers | PS-091 | Papel para impresora | 6100 | 85,50 | 85,50\n6 | SugarLoaf Traders | SL-3307 | Azúcar impalpable | 5010 | 960,00 | 960,00\n7 | Brightclean Supplies | BC-412 | Limpiador de pisos | 6200 | 132,40 | 132,40\n8 | Boxwell Packaging | BX-781 | Bolsas para pan | 5020 | 410,00 | 410,00\n9 | Fixit Ovens | FO-66 | Burlete de puerta de horno | 6300 | 275,00 | 275,00\n10 | Clearwater Dairy | CD-5541 | Crema | 5010 | 515,00 | 515,00\nTotal de control de la hoja de facturas: 6.557,90."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example): Confirmed against the invoices: Entry 4 was entered as 1,450.00 but the invoice shows 1,540.00 (digits swapped) → correct to 1,540.00. Entry 3 is rye flour coded 6100 Office supplies → should be 5010 Ingredients. Batch as entered: 6,467.90; control total 6,557.90; difference 90.00, fully explained by entry 4. No other problems.\nThe AI added the batch to 6,476.90 and reported a difference of 81.00, which would have sent you looking for a second error; adding the column yourself gave 6,467.90 and a difference of exactly 90.00.",
+          "es": "Ejemplo (ejemplo de FUTURO): confirmado contra las facturas: el asiento 4 se cargó como 1.450,00 pero la factura dice 1.540,00 (dígitos invertidos) → corregir a 1.540,00. El asiento 3 es harina de centeno con código 6100 Artículos de oficina → corresponde 5010 Materias primas. Lote cargado: 6.467,90; total de control 6.557,90; diferencia 90,00, explicada entera por el asiento 4. No hay otros problemas.\nLa IA sumó el lote en 6.476,90 e informó una diferencia de 81,00, lo que te habría hecho buscar un segundo error; sumar tú la columna dio 6.467,90 y una diferencia de 90,00 exactos."
+        },
+        "common_mistakes": [
+          {
+            "en": "Accepting the AI’s batch total without adding it up yourself.",
+            "es": "Aceptar el total del lote de la IA sin sumarlo tú."
+          },
+          {
+            "en": "Correcting the batch total instead of the entry that caused the difference.",
+            "es": "Corregir el total del lote en lugar del asiento que causó la diferencia."
+          },
+          {
+            "en": "Checking amounts but not codes.",
+            "es": "Revisar importes pero no códigos."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "You added the batch yourself and your total matches the difference you explain.",
+            "es": "Sumaste tú el lote y tu total coincide con la diferencia que explicas."
+          },
+          {
+            "en": "Each problem names the entry, the invoice and the correct value.",
+            "es": "Cada problema indica el asiento, la factura y el valor correcto."
+          },
+          {
+            "en": "You can name one AI error or confirm there were none.",
+            "es": "Puedes señalar un error de la IA o confirmar que no hubo."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Build a batch-check routine with formulas that compare entered and invoice amounts and check each code against the chart, before any AI review.",
+            "es": "Armar una rutina de control de lotes con fórmulas que comparen lo cargado con la factura y revisen cada código contra el plan de cuentas, antes de cualquier revisión con IA."
+          },
+          "steps": [
+            {
+              "en": "Ask for formulas: difference per line, a flag when it is not zero, and a lookup that shows the account name next to each code.",
+              "es": "Pide fórmulas: diferencia por línea, una marca cuando no es cero y una búsqueda que muestre el nombre de la cuenta junto a cada código."
+            },
+            {
+              "en": "Add a rule of thumb to your routine: when the difference divides evenly by 9, look for swapped digits first; test it on two invented examples.",
+              "es": "Agrega una regla práctica a tu rutina: cuando la diferencia se divide exacto por 9, busca primero dígitos invertidos; pruébala con dos ejemplos inventados."
+            },
+            {
+              "en": "Plant three errors in a new invented batch (amount, code, missing line) and check that the routine finds all three.",
+              "es": "Pon tres errores en un lote nuevo inventado (importe, código, línea faltante) y comprueba que la rutina encuentra los tres."
+            }
+          ],
+          "prompt": {
+            "en": "In [spreadsheet app], my batch has columns [columns] and my chart of accounts is [codes and names]. Give me formulas to: show the difference between entered and invoice amount per line, flag non-zero differences, show the account name for each code, and compare the batch total with [control total]. Explain each formula and list errors it would not catch.",
+            "es": "En [aplicación de hojas de cálculo], mi lote tiene las columnas [columnas] y mi plan de cuentas es [códigos y nombres]. Dame fórmulas para: mostrar la diferencia entre lo cargado y la factura por línea, marcar las diferencias distintas de cero, mostrar el nombre de la cuenta de cada código y comparar el total del lote con [total de control]. Explica cada fórmula y lista los errores que no detectaría."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Run the routine on one real batch with an approved tool before posting, and have corrections approved as your procedure says.",
+            "es": "Usa la rutina con un lote real en una herramienta aprobada antes de registrarlo, y haz aprobar las correcciones como dice tu procedimiento."
+          },
+          "simulated": {
+            "en": "Invent a 15-line batch with a swapped-digit error, a wrong code and a duplicated line, and run the full check.",
+            "es": "Inventa un lote de 15 líneas con un error de dígitos invertidos, un código equivocado y una línea duplicada, y haz el control completo."
+          }
+        },
+        "privacy": {
+          "en": "Supplier invoices can include bank details and negotiated prices: practice with invented batches and use only approved tools for real ones.",
+          "es": "Las facturas de proveedores pueden incluir datos bancarios y precios negociados: practica con lotes inventados y usa solo herramientas aprobadas para los reales."
+        },
+        "starter_prompt": {
+          "en": "I work as a bookkeeping clerk and I'm practising how to review an invented batch of purchase entries before it is posted.\nUsing only the chart of accounts and the batch below:\n1) Add up the “Entered” column and show the sum, then compare it with the control total.\n2) Compare each entered amount with what the invoice shows, and list every difference with its entry number.\n3) Check each code against the description and the chart of accounts.\n4) Say whether the problems you found explain the whole difference.\nDo not correct anything; just list. Tell me what you are unsure about.\n\n{material}",
+          "es": "Trabajo como auxiliar contable y estoy practicando cómo revisar un lote inventado de asientos de compras antes de registrarlo.\nUsando solo el plan de cuentas y el lote de abajo:\n1) Suma la columna «Cargado» y muestra la suma; después compárala con el total de control.\n2) Compara cada importe cargado con lo que dice la factura, y enumera cada diferencia con su número de asiento.\n3) Revisa cada código contra la descripción y el plan de cuentas.\n4) Di si los problemas que encontraste explican toda la diferencia.\nNo corrijas nada; solo enumera. Dime de qué no estás seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "calculation",
+          "ai_answer": {
+            "en": "Batch 14 review (invented):\nBatch as entered: 6,476.90.\nControl total: 6,557.90.\nDifference: 81.00.\nAmounts: entry 4, Clearwater Dairy CD-5530, entered 1,450.00, invoice shows 1,540.00. Looks like swapped digits; 90.00 under.\nCodes: entry 3, rye flour (Harvest Mill HM-2214), coded 6100 Office supplies; by its description it belongs in 5010 Ingredients.\nAll other amounts and codes match.\nEntry 4 explains 90.00, but the difference is only 81.00, so there may be a second error of 9.00 somewhere in the batch, probably an entry overstated by 9.00. Worth checking each line again.\nUnsure: where the 9.00 comes from.",
+            "es": "Revisión del lote 14 (inventado):\nLote cargado: 6.476,90.\nTotal de control: 6.557,90.\nDiferencia: 81,00.\nImportes: asiento 4, Clearwater Dairy CD-5530, cargado 1.450,00, la factura dice 1.540,00. Parecen dígitos invertidos; 90,00 de menos.\nCódigos: asiento 3, harina de centeno (Harvest Mill HM-2214), con código 6100 Artículos de oficina; por su descripción corresponde a 5010 Materias primas.\nEl resto de los importes y códigos coincide.\nEl asiento 4 explica 90,00, pero la diferencia es de solo 81,00, así que puede haber un segundo error de 9,00 en el lote, probablemente un asiento cargado con 9,00 de más. Conviene revisar cada línea otra vez.\nDuda: de dónde salen los 9,00."
+          },
+          "question": {
+            "en": "What did the AI get wrong?",
+            "es": "¿En qué se equivocó la IA?"
+          },
+          "options": [
+            {
+              "en": "The batch adds up to 6,467.90, not 6,476.90; the difference is 90.00 and entry 4 explains all of it.",
+              "es": "El lote suma 6.467,90, no 6.476,90; la diferencia es 90,00 y el asiento 4 la explica entera."
+            },
+            {
+              "en": "Entry 3 was coded correctly: rye flour can go to 6100 Office supplies.",
+              "es": "El asiento 3 estaba bien codificado: la harina de centeno puede ir a 6100 Artículos de oficina."
+            },
+            {
+              "en": "Entry 4 should stay at 1,450.00, because that is the amount already entered.",
+              "es": "El asiento 4 tenía que quedar en 1.450,00, porque es el importe que ya estaba cargado."
+            }
+          ],
+          "correct": 0,
+          "feedback": {
+            "what": {
+              "en": "The AI's batch total of 6,476.90 is itself wrong (digits swapped); the column adds to 6,467.90, so the difference is 90.00 and there is no 9.00 error to find.",
+              "es": "El total de 6.476,90 de la IA está mal (tiene dígitos invertidos); la columna suma 6.467,90, así que la diferencia es 90,00 y no hay ningún error de 9,00 que buscar."
+            },
+            "why": {
+              "en": "A wrong total sends you hunting for an error that doesn't exist, and could lead to “fixing” a correct entry to force a match.",
+              "es": "Un total equivocado te manda a buscar un error que no existe, y puede terminar en «corregir» un asiento que estaba bien para forzar la coincidencia."
+            },
+            "check": {
+              "en": "Add the Entered column yourself: 1,280.00 + 640.00 + 720.00 + 1,450.00 + 85.50 + 960.00 + 132.40 + 410.00 + 275.00 + 515.00 = 6,467.90.",
+              "es": "Suma tú la columna Cargado: 1.280,00 + 640,00 + 720,00 + 1.450,00 + 85,50 + 960,00 + 132,40 + 410,00 + 275,00 + 515,00 = 6.467,90."
+            },
+            "fix": {
+              "en": "Use your own total, close the 9.00 search, and ask the AI to show the running total line by line so any slip is visible.",
+              "es": "Usa tu propio total, descarta la búsqueda de los 9,00 y pide a la IA que muestre el acumulado línea por línea para que cualquier desliz se vea."
+            },
+            "lesson": {
+              "en": "Add the column yourself before chasing a difference the AI reports.",
+              "es": "Suma tú la columna antes de perseguir una diferencia que informe la IA."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "Batch as entered: 6,476.90.",
+              "es": "Lote cargado: 6.476,90."
+            },
+            "material": {
+              "en": "Control total from the invoice tally sheet: 6,557.90.",
+              "es": "Total de control de la hoja de facturas: 6.557,90."
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "bookkeeping-clerk:t3",
+      "statement": {
+        "en": "Comply with federal, state, and company policies, procedures, and regulations.",
+        "es": "Cumplir las políticas, los procedimientos y las normas federales, estatales y de la empresa."
+      },
+      "onet_task_id": "2488",
+      "onet_importance": 4.57,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "explain",
+      "mode_note": {
+        "en": "AI can turn a dense policy into a plain-language guide, but it can also make up rules that aren't there. Each point is checked against the actual policy or official source before anyone relies on it.",
+        "es": "La IA puede convertir una política densa en una guía con palabras simples, pero también puede inventar reglas que no están. Cada punto se comprueba contra la política real o la fuente oficial antes de que alguien se apoye en él."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Prepare a clear explanation or learning material faster, adapted to who will receive it.",
+          "es": "Preparar más rápido una explicación o un material de aprendizaje claro, adaptado a quien lo va a recibir."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "Maple & Finch's invented expense policy runs to six pages. A new colleague, Theo Marsh (invented), needs to know which receipts to keep, for how long, and who can approve expenses over 500.",
+          "es": "La política de gastos inventada de Maple & Finch ocupa seis páginas. Un compañero nuevo, Theo Marsh (inventado), necesita saber qué comprobantes guardar, durante cuánto tiempo y quién puede aprobar gastos de más de 500."
+        },
+        "steps": [
+          {
+            "en": "Read the invented case: Maple & Finch's invented expense policy runs to six pages. A new colleague, Theo Marsh (invented), needs to know which receipts to keep, for how long, and who can approve expenses over 500.",
+            "es": "Lee el caso inventado: La política de gastos inventada de Maple & Finch ocupa seis páginas. Un compañero nuevo, Theo Marsh (inventado), necesita saber qué comprobantes guardar, durante cuánto tiempo y quién puede aprobar gastos de más de 500."
+          },
+          {
+            "en": "Write who the audience is and what they must be able to do afterwards.",
+            "es": "Escribe quién es el público y qué tiene que poder hacer después."
+          },
+          {
+            "en": "Ask the assistant for an explanation at that level, with one example and three check questions.",
+            "es": "Pídele al asistente una explicación a ese nivel, con un ejemplo y tres preguntas de comprobación."
+          },
+          {
+            "en": "Correct anything inaccurate or too generic using your own experience, and add one real-world tip of yours.",
+            "es": "Corrige con tu experiencia lo que sea inexacto o demasiado genérico, y agrega un consejo práctico tuyo."
+          }
+        ],
+        "output": {
+          "en": "A one-page explanation with an example, three check questions and your own tip.",
+          "es": "Una explicación de una página con un ejemplo, tres preguntas de comprobación y tu consejo propio."
+        },
+        "review": {
+          "en": "Verify every rule or fact against your organization's actual guidance (or a public official source).",
+          "es": "Verifica cada regla o dato contra la guía real de tu organización (o una fuente oficial pública)."
+        },
+        "success": {
+          "en": "A person at that level could follow it, and nothing in it contradicts the official guidance.",
+          "es": "Una persona de ese nivel podría seguirla, y nada de lo que dice contradice la guía oficial."
+        },
+        "mobile": {
+          "en": "Ask for the explanation in short paragraphs and edit it in your notes app.",
+          "es": "Pide la explicación en párrafos cortos y edítala en tu app de notas."
+        },
+        "prompt": {
+          "en": "My role: bookkeeping or accounting clerk. I need to explain [topic] to [audience and their level].\nInvented case to use as the example: [paste the practice material].\nWrite a clear explanation (max 250 words), one worked example and three questions to check understanding. Mark anything that depends on local rules so I can verify it.",
+          "es": "Trabajo como auxiliar contable. Necesito explicarle [tema] a [público y su nivel].\nCaso inventado para usar de ejemplo: [pega el material de práctica].\nEscribe una explicación clara (máximo 250 palabras), un ejemplo resuelto y tres preguntas para comprobar que se entendió. Marca todo lo que dependa de reglas locales para que yo lo verifique."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Turn a dense policy into a plain-language answer for a colleague, with every point tied to the section it comes from.",
+          "es": "Convertir una política densa en una respuesta con palabras simples para un colega, con cada punto unido a la sección de donde sale."
+        },
+        "skills": [
+          "verify",
+          "brief"
+        ],
+        "prerequisites": [
+          "policy",
+          "verify"
+        ],
+        "assist": {
+          "en": "An AI assistant can find the sections that answer each question, rewrite them in plain words and suggest a short checklist for new staff.",
+          "es": "Un asistente de IA puede encontrar las secciones que responden cada pregunta, reescribirlas con palabras simples y sugerir una lista breve para el personal nuevo."
+        },
+        "human_responsibility": {
+          "en": "You check each point against the actual policy text, remove any rule that isn’t there, and send unclear cases to whoever owns the policy.",
+          "es": "Tú compruebas cada punto contra el texto real de la política, quitas toda regla que no esté ahí y derivas los casos dudosos a quien es responsable de la política."
+        },
+        "practice_data": {
+          "en": "Maple & Finch expense policy (invented), key sections:\n§2.1 Every claim must be supported by an itemized receipt. Card slips showing only a total are not accepted.\n§2.4 If a receipt is lost, the employee completes form EX-7, signed by their manager. EX-7 may be used only for claims up to 75.\n§3.2 Claims up to 500 are approved by the employee’s line manager.\n§3.3 Claims over 500 require approval from the Finance Manager. Claims over 2,000 also require approval from a director.\n§4.1 Original receipts are kept by Accounts for six years from the end of the financial year in which the claim was paid.\n§4.2 Once a receipt is uploaded to the expenses system and checked by Accounts, the paper original is archived, not destroyed, until the six-year period ends.\n§5.1 Claims must be submitted within 30 days of the expense.\nTheo Marsh asks: which receipts do I keep, for how long, and who approves expenses over 500?",
+          "es": "Política de gastos de Maple & Finch (inventada), secciones clave:\n§2.1 Todo reintegro debe tener un comprobante detallado. No se aceptan cupones de tarjeta que solo muestran el total.\n§2.4 Si se pierde un comprobante, la persona completa el formulario EX-7, firmado por su responsable. El EX-7 solo puede usarse para reintegros de hasta 75.\n§3.2 Los reintegros de hasta 500 los aprueba el responsable directo.\n§3.3 Los reintegros de más de 500 requieren la aprobación de la Gerencia de Finanzas. Los de más de 2.000 requieren además la aprobación de un director.\n§4.1 Contabilidad conserva los comprobantes originales durante seis años desde el cierre del ejercicio en que se pagó el reintegro.\n§4.2 Una vez cargado el comprobante en el sistema de gastos y revisado por Contabilidad, el original en papel se archiva, no se destruye, hasta que terminen los seis años.\n§5.1 Los reintegros se presentan dentro de los 30 días del gasto.\nTheo Marsh pregunta: ¿qué comprobantes guardo, por cuánto tiempo y quién aprueba los gastos de más de 500?"
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example): “Theo, three answers. Receipts: always an itemized receipt; a card slip with only the total doesn’t count (§2.1). If you lose one, form EX-7 signed by your manager, only up to 75 (§2.4). How long: you hand the receipt in; Accounts keeps originals six years from the end of the financial year it was paid (§4.1, §4.2). Over 500: the Finance Manager approves; over 2,000 a director must approve too (§3.3). Also: submit within 30 days (§5.1).”\nThe AI’s version said “keep receipts for five years” and “receipts under 25 aren’t needed”; neither is in the policy, and checking each section number caught both.",
+          "es": "Ejemplo (ejemplo de FUTURO): «Theo, tres respuestas. Comprobantes: siempre uno detallado; un cupón de tarjeta con solo el total no sirve (§2.1). Si pierdes uno, formulario EX-7 firmado por tu responsable, solo hasta 75 (§2.4). Por cuánto tiempo: lo entregas; Contabilidad conserva los originales seis años desde el cierre del ejercicio en que se pagó (§4.1, §4.2). Más de 500: aprueba la Gerencia de Finanzas; más de 2.000, también un director (§3.3). Además: preséntalos dentro de los 30 días (§5.1).»\nLa versión de la IA decía «guarda los comprobantes cinco años» y «los de menos de 25 no hacen falta»; nada de eso está en la política, y comprobar cada sección lo detectó."
+        },
+        "common_mistakes": [
+          {
+            "en": "Passing on a rule the AI added that isn’t in the policy.",
+            "es": "Transmitir una regla que agregó la IA y que no está en la política."
+          },
+          {
+            "en": "Leaving out a second threshold (the 2,000 director approval).",
+            "es": "Omitir un segundo umbral (la aprobación de un director por encima de 2.000)."
+          },
+          {
+            "en": "Mixing what the employee keeps with what Accounts keeps.",
+            "es": "Mezclar lo que guarda la persona con lo que guarda Contabilidad."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Every sentence in your answer has a section number, and you opened each one.",
+            "es": "Cada oración de tu respuesta tiene un número de sección, y abriste cada una."
+          },
+          {
+            "en": "Nothing in the answer is missing from, or added to, the policy.",
+            "es": "La respuesta no omite ni agrega nada respecto de la política."
+          },
+          {
+            "en": "Theo could act on it without reading the six pages.",
+            "es": "Theo podría actuar con ella sin leer las seis páginas."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Build a policy Q&A sheet for new staff that answers the ten most common questions, each with its section, and test it with questions the policy doesn’t answer.",
+            "es": "Armar una hoja de preguntas frecuentes sobre la política para el personal nuevo, con las diez preguntas más comunes y su sección, y probarla con preguntas que la política no responde."
+          },
+          "steps": [
+            {
+              "en": "Ask for the ten most likely questions a new employee would have about this policy, with answers quoted by section.",
+              "es": "Pide las diez preguntas más probables de una persona nueva sobre esta política, con respuestas citadas por sección."
+            },
+            {
+              "en": "Add two questions the policy doesn’t cover (a gift for a client, a shared taxi) and check that the answer is “not in the policy, ask Finance”.",
+              "es": "Agrega dos preguntas que la política no cubre (un regalo para un cliente, un taxi compartido) y comprueba que la respuesta sea «no está en la política, consultar a Finanzas»."
+            },
+            {
+              "en": "Have someone who knows the policy review the sheet before it is shared.",
+              "es": "Pide a alguien que conozca la política que revise la hoja antes de compartirla."
+            }
+          ],
+          "prompt": {
+            "en": "Using ONLY the policy text below, write [number] questions a new employee in [role] would ask, each with a plain-language answer under 40 words and the section number. If the policy does not answer something, write “not in the policy — ask [owner]”. Never add rules, amounts or time limits that are not in the text.\n\nPolicy: [paste invented or approved text]",
+            "es": "Usando SOLO el texto de la política de abajo, escribe [número] preguntas que haría una persona nueva en [puesto], cada una con una respuesta simple de menos de 40 palabras y el número de sección. Si la política no responde algo, escribe «no está en la política — consultar a [responsable]». Nunca agregues reglas, importes ni plazos que no estén en el texto.\n\nPolítica: [pega un texto inventado o aprobado]"
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Answer one real policy question this week with an approved tool, quoting section numbers, and check it with the policy owner if anything is unclear.",
+            "es": "Responde esta semana una pregunta real sobre una política con una herramienta aprobada, citando números de sección, y consúltalo con quien es responsable de la política si algo no está claro."
+          },
+          "simulated": {
+            "en": "Write a one-page invented policy (for example, use of company vans) and run the Q&A routine on it.",
+            "es": "Escribe una política inventada de una página (por ejemplo, uso de las camionetas de la empresa) y usa con ella la rutina de preguntas frecuentes."
+          }
+        },
+        "privacy": {
+          "en": "Internal policies may be confidential: use only approved tools for real ones, and never paste an employee’s actual claims or receipts.",
+          "es": "Las políticas internas pueden ser confidenciales: usa solo herramientas aprobadas para las reales y nunca pegues reintegros ni comprobantes reales de una persona."
+        },
+        "starter_prompt": {
+          "en": "I work as a bookkeeping clerk and a colleague has asked me a question about an invented expense policy.\nUsing only the policy sections below:\n1) Answer the colleague's three questions in plain, short sentences he can act on.\n2) Put the section number after every sentence.\n3) Keep separate what the employee keeps and what Accounts keeps.\nDo not add any rule, amount or time period that isn't in the sections. If something isn't covered, say so and suggest asking the policy owner. Tell me which points you are unsure about.\n\n{material}",
+          "es": "Trabajo como auxiliar contable y un compañero me hizo una pregunta sobre una política de gastos inventada.\nUsando solo las secciones de la política que están abajo:\n1) Responde las tres preguntas del compañero con frases simples y cortas que él pueda seguir.\n2) Pon el número de sección después de cada frase.\n3) Separa lo que conserva el empleado de lo que conserva Contabilidad.\nNo agregues ninguna regla, importe ni plazo que no esté en las secciones. Si algo no está cubierto, dilo y sugiere consultar a quien es responsable de la política. Dime de qué puntos no estás seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 1,
+          "error_type": "invented_fact",
+          "ai_answer": {
+            "en": "Theo, here are your three answers:\nWhich receipts: always an itemized receipt; a card slip showing only the total is not accepted (§2.1). If you lose one, fill in form EX-7, signed by your manager, only for claims up to 75 (§2.4).\nHow long: you hand the receipt in with your claim. Accounts keeps the originals for five years (§4.1). After it is uploaded and checked, the paper original is archived, not destroyed (§4.2).\nOver 500: the Finance Manager approves; over 2,000 a director must approve as well (§3.3). Up to 500, your line manager approves (§3.2).\nAlso: submit claims within 30 days of the expense (§5.1).\nUnsure: nothing; all points come from the sections above.",
+            "es": "Theo, estas son las tres respuestas:\nQué comprobantes: siempre un comprobante detallado; no se acepta un cupón de tarjeta que solo muestre el total (§2.1). Si pierdes uno, completa el formulario EX-7, firmado por tu responsable, solo para reintegros de hasta 75 (§2.4).\nCuánto tiempo: entregas el comprobante con tu reintegro. Contabilidad conserva los originales durante cinco años (§4.1). Una vez cargado y revisado, el original en papel se archiva, no se destruye (§4.2).\nMás de 500: aprueba la Gerencia de Finanzas; por encima de 2.000 también tiene que aprobar un director (§3.3). Hasta 500 aprueba tu responsable directo (§3.2).\nAdemás: presenta los reintegros dentro de los 30 días del gasto (§5.1).\nDudas: ninguna; todo sale de las secciones de arriba."
+          },
+          "question": {
+            "en": "What did the AI get wrong?",
+            "es": "¿En qué se equivocó la IA?"
+          },
+          "options": [
+            {
+              "en": "It limited form EX-7 to claims up to 75; the policy lets EX-7 be used for any amount if the manager signs.",
+              "es": "Limitó el formulario EX-7 a reintegros de hasta 75; la política permite usar el EX-7 para cualquier importe si firma el responsable."
+            },
+            {
+              "en": "It added a director approval for claims over 2,000, which the policy doesn't mention.",
+              "es": "Agregó la aprobación de un director para reintegros de más de 2.000, que la política no menciona."
+            },
+            {
+              "en": "It said Accounts keeps originals for five years; §4.1 says six years from the end of the financial year the claim was paid.",
+              "es": "Dijo que Contabilidad conserva los originales cinco años; la §4.1 dice seis años desde el cierre del ejercicio en que se pagó el reintegro."
+            }
+          ],
+          "correct": 2,
+          "feedback": {
+            "what": {
+              "en": "The answer says “five years (§4.1)”, but §4.1 says six years, counted from the end of the financial year in which the claim was paid.",
+              "es": "La respuesta dice «cinco años (§4.1)», pero la §4.1 dice seis años, contados desde el cierre del ejercicio en que se pagó el reintegro."
+            },
+            "why": {
+              "en": "A wrong retention period, passed on with a section number attached, looks official and can lead someone to discard records too early.",
+              "es": "Un plazo de conservación equivocado, con un número de sección al lado, parece oficial y puede llevar a alguien a descartar registros antes de tiempo."
+            },
+            "check": {
+              "en": "Open each section the answer cites and compare the figure: §4.1 reads “six years from the end of the financial year”.",
+              "es": "Abre cada sección que cita la respuesta y compara la cifra: la §4.1 dice «seis años desde el cierre del ejercicio»."
+            },
+            "fix": {
+              "en": "Correct it to six years from the end of the financial year, and ask the AI to quote the exact sentence for every number it gives.",
+              "es": "Corrígelo a seis años desde el cierre del ejercicio, y pide a la IA que cite la frase exacta de cada número que dé."
+            },
+            "lesson": {
+              "en": "A section number next to a sentence is not proof; open the section and compare.",
+              "es": "Un número de sección al lado de una frase no es una prueba; abre la sección y compara."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "Accounts keeps the originals for five years (§4.1)",
+              "es": "Contabilidad conserva los originales durante cinco años (§4.1)"
+            },
+            "material": {
+              "en": "§4.1 Original receipts are kept by Accounts for six years from the end of the financial year in which the claim was paid.",
+              "es": "§4.1 Contabilidad conserva los comprobantes originales durante seis años desde el cierre del ejercicio en que se pagó el reintegro."
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "bookkeeping-clerk:t4",
+      "statement": {
+        "en": "Operate 10-key calculators, typewriters, and copy machines to perform calculations and produce documents.",
+        "es": "Operar calculadoras de diez teclas, máquinas de escribir y fotocopiadoras para hacer cálculos y producir documentos."
+      },
+      "onet_task_id": "2495",
+      "onet_importance": 4.47,
+      "source_id": "onet-31-tasks",
+      "mode": "presence",
+      "archetype": "hands_on",
+      "mode_note": {
+        "en": "Working the adding machine and the copier is hands-on work. AI can at most help you set up a routine for checking the printed tape and filing the copies.",
+        "es": "Usar la sumadora y la fotocopiadora es trabajo práctico. La IA, a lo sumo, te ayuda a armar una rutina para controlar la cinta impresa y archivar las copias."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Use AI before and after the physical work: preparation, checklists and records, never instead of your hands-on judgment.",
+          "es": "Usar IA antes y después del trabajo físico: preparación, listas de control y registros, nunca en lugar de tu criterio en el lugar."
+        },
+        "minutes": 15,
+        "input": {
+          "en": "At the end of the day you add up 45 invented paper delivery receipts on a 10-key adding machine with printed tape, then copy them for the file. The tape total and the system total differ by 12.50, and the copier is low on toner.",
+          "es": "Al final del día sumas 45 notas de entrega inventadas en papel con una calculadora sumadora de cinta y luego los fotocopias para el archivo. El total de la cinta y el del sistema difieren en 12,50, y a la fotocopiadora le queda poco tóner."
+        },
+        "steps": [
+          {
+            "en": "Read the invented job: At the end of the day you add up 45 invented paper delivery receipts on a 10-key adding machine with printed tape, then copy them for the file. The tape total and the system total differ by 12.50, and the copier is low on toner.",
+            "es": "Lee el trabajo inventado: Al final del día sumas 45 notas de entrega inventadas en papel con una calculadora sumadora de cinta y luego los fotocopias para el archivo. El total de la cinta y el del sistema difieren en 12,50, y a la fotocopiadora le queda poco tóner."
+          },
+          {
+            "en": "Ask the assistant for a preparation checklist (tools, parts, safety steps) for this job.",
+            "es": "Pídele al asistente una lista de preparación (herramientas, repuestos, pasos de seguridad) para este trabajo."
+          },
+          {
+            "en": "Cross out what's wrong or unsafe and add what experience tells you is missing.",
+            "es": "Tacha lo que esté mal o sea inseguro y agrega lo que tu experiencia dice que falta."
+          },
+          {
+            "en": "Ask it to turn your corrected notes into a short job record for the file.",
+            "es": "Pídele que convierta tus notas corregidas en un registro breve del trabajo para el archivo."
+          }
+        ],
+        "output": {
+          "en": "A corrected checklist and a short job record.",
+          "es": "Una lista corregida y un registro breve del trabajo."
+        },
+        "review": {
+          "en": "Safety steps follow the manufacturer's manual and your workplace's rules, never the AI's list alone.",
+          "es": "Los pasos de seguridad siguen el manual del fabricante y las reglas de tu trabajo, nunca solo la lista de la IA."
+        },
+        "success": {
+          "en": "The checklist saves you a forgotten item, and the record takes less time to write.",
+          "es": "La lista te ahorra un olvido, y el registro te lleva menos tiempo escribirlo."
+        },
+        "mobile": {
+          "en": "Made for the phone: dictate your notes on site and tidy them later.",
+          "es": "Pensado para el celular: dicta tus notas en el lugar y ordénalas después."
+        },
+        "prompt": {
+          "en": "My role: bookkeeping or accounting clerk. Invented job: [paste the practice material].\nMake a preparation checklist: tools, parts, safety steps. Mark any step that must be checked against the manufacturer's manual. Then wait: I will correct it.",
+          "es": "Trabajo como auxiliar contable. Trabajo inventado: [pega el material de práctica].\nArma una lista de preparación: herramientas, repuestos, pasos de seguridad. Marca cualquier paso que deba comprobarse con el manual del fabricante. Después espera: yo la corrijo."
+        }
+      }
+    },
+    {
+      "id": "bookkeeping-clerk:t5",
+      "statement": {
+        "en": "Receive, record, and bank cash, checks, and vouchers.",
+        "es": "Recibir, registrar y depositar en el banco efectivo, cheques y comprobantes."
+      },
+      "onet_task_id": "2500",
+      "onet_importance": 4.46,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "data",
+      "mode_note": {
+        "en": "AI can help you lay out the deposit log and find where a count doesn't match the register report. Counting the cash and taking it to the bank stay in-person, with your workplace's controls.",
+        "es": "La IA puede ayudarte a ordenar el registro del depósito y a encontrar dónde un conteo no coincide con el informe de caja. Contar el efectivo y llevarlo al banco sigue siendo presencial, con los controles de tu lugar de trabajo."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Use AI to organize or check records faster, while you verify every number.",
+          "es": "Usar IA para ordenar o revisar registros más rápido, mientras tú verificas cada cifra."
+        },
+        "minutes": 25,
+        "input": {
+          "en": "An invented deposit log for today with columns Item, Type (cash/check/voucher), Amount and Counted: cash 1,240.50, six checks totaling 3,875.00 and two supplier vouchers. The counted cash is 20.00 short of the register report.",
+          "es": "Un registro de depósito inventado de hoy con las columnas Ítem, Tipo (efectivo/cheque/vale), Importe y Contado: efectivo 1.240,50, seis cheques por un total de 3.875,00 y dos vales de proveedores. El efectivo contado da 20,00 menos que el informe de caja."
+        },
+        "steps": [
+          {
+            "en": "Build the small invented table: An invented deposit log for today with columns Item, Type (cash/check/voucher), Amount and Counted: cash 1,240.50, six checks totaling 3,875.00 and two supplier vouchers. The counted cash is 20.00 short of the register report.",
+            "es": "Arma la tabla pequeña inventada: Un registro de depósito inventado de hoy con las columnas Ítem, Tipo (efectivo/cheque/vale), Importe y Contado: efectivo 1.240,50, seis cheques por un total de 3.875,00 y dos vales de proveedores. El efectivo contado da 20,00 menos que el informe de caja."
+          },
+          {
+            "en": "Ask the assistant to do the calculation or check the task needs, showing its working line by line.",
+            "es": "Pídele al asistente que haga el cálculo o el control que necesita la tarea, mostrando el cálculo línea por línea."
+          },
+          {
+            "en": "Redo at least three key figures yourself and mark every figure where the AI was wrong.",
+            "es": "Rehaz tú al menos tres cifras clave y marca cada cifra en la que la IA se equivocó."
+          },
+          {
+            "en": "Ask which rows it was least sure about, and what could go wrong with this method (empty cells, duplicates, different formats).",
+            "es": "Pregúntale de qué filas estaba menos seguro y qué podría salir mal con este método (celdas vacías, duplicados, formatos distintos)."
+          }
+        ],
+        "output": {
+          "en": "The result with the figures you rechecked by hand and a note of what the AI got wrong.",
+          "es": "El resultado con las cifras que comprobaste a mano y una nota de lo que la IA hizo mal."
+        },
+        "review": {
+          "en": "Recalculate at least three results yourself. If one doesn't match, the method isn't ready.",
+          "es": "Recalcula tú al menos tres resultados. Si uno no coincide, el método no está listo."
+        },
+        "success": {
+          "en": "Your hand checks match and you can explain to a colleague how you checked the AI’s figures.",
+          "es": "Tus controles a mano coinciden y puedes explicarle a un/a colega cómo comprobaste las cifras de la IA."
+        },
+        "mobile": {
+          "en": "On a phone, paste the table straight into the chat: you don’t need a spreadsheet app. Check the figures with the phone’s calculator.",
+          "es": "En el celular, pega la tabla directamente en el chat: no necesitas una app de hojas de cálculo. Comprueba las cifras con la calculadora del teléfono."
+        },
+        "prompt": {
+          "en": "My role: bookkeeping or accounting clerk. Using only this invented table:\n[paste the practice material]\nI need to [what the task asks: for example a total by month / find the differences / flag values over X].\nDo it and show your working line by line so I can check each figure. Then tell me which rows you were least sure about, and why.",
+          "es": "Trabajo como auxiliar contable. Usando solo esta tabla inventada:\n[pega el material de práctica]\nNecesito [lo que pide la tarea: por ejemplo un total por mes / encontrar las diferencias / marcar valores mayores a X].\nHazlo y muestra tu cálculo línea por línea para que pueda comprobar cada cifra. Después dime de qué filas estabas menos seguro y por qué."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Lay out a deposit log with AI help, find where a count doesn’t match, and report the difference without “fixing” it.",
+          "es": "Ordenar un registro de depósito con ayuda de IA, encontrar dónde un conteo no coincide e informar la diferencia sin «arreglarla»."
+        },
+        "skills": [
+          "digital",
+          "verify",
+          "procedure"
+        ],
+        "prerequisites": [
+          "verify"
+        ],
+        "assist": {
+          "en": "An AI assistant can total the log by type, separate what goes to the bank from what doesn’t, and list possible explanations for a cash difference.",
+          "es": "Un asistente de IA puede sumar el registro por tipo, separar lo que va al banco de lo que no y listar posibles explicaciones para una diferencia de efectivo."
+        },
+        "human_responsibility": {
+          "en": "You count the cash and checks in person with your workplace’s controls, never change a counted figure to match the report, and report any difference to your supervisor with the evidence.",
+          "es": "Tú cuentas el efectivo y los cheques en persona con los controles de tu trabajo, nunca cambias una cifra contada para que coincida con el informe e informas cualquier diferencia a tu supervisor con la evidencia."
+        },
+        "practice_data": {
+          "en": "Deposit log, Tuesday, April 14 (invented). Columns: Item | Type | Amount | Counted\nCash (notes and coins) | cash | register report 1,260.50 | 1,240.50\nCrumb & Co. check, dated Apr 13 | check | 845.00 | 845.00\nOakleaf Café check, dated Apr 14 | check | 610.00 | 610.00\nHearthstone Bakery check, dated Apr 10 | check | 1,020.00 | 1,020.00\nPemberton School Canteen check, dated Apr 14 | check | 395.00 | 395.00\nLittle Rye Kitchen check, dated Apr 12 | check | 530.00 | 530.00\nWillow Street Patisserie check, dated Apr 20 | check | 475.00 | 475.00\nHarvest Mill credit voucher | voucher | 60.00 | 60.00\nBoxwell Packaging credit voucher | voucher | 35.00 | 35.00\nIn the drawer: a paid-out slip for 20.00 (window cleaning), signed by the shift lead.\nInvented Maple & Finch rules: post-dated checks stay in the safe until their date; supplier vouchers are recorded but never deposited.",
+          "es": "Registro de depósito, martes 14 de abril (inventado). Columnas: Ítem | Tipo | Importe | Contado\nEfectivo (billetes y monedas) | efectivo | informe de caja 1.260,50 | 1.240,50\nCheque de Crumb & Co., fecha 13/4 | cheque | 845,00 | 845,00\nCheque de Oakleaf Café, fecha 14/4 | cheque | 610,00 | 610,00\nCheque de Hearthstone Bakery, fecha 10/4 | cheque | 1.020,00 | 1.020,00\nCheque del Comedor Escolar Pemberton, fecha 14/4 | cheque | 395,00 | 395,00\nCheque de Little Rye Kitchen, fecha 12/4 | cheque | 530,00 | 530,00\nCheque de Willow Street Patisserie, fecha 20/4 | cheque | 475,00 | 475,00\nVale de crédito de Harvest Mill | vale | 60,00 | 60,00\nVale de crédito de Boxwell Packaging | vale | 35,00 | 35,00\nEn el cajón: un comprobante de salida de caja por 20,00 (limpieza de vidrios), firmado por el encargado de turno.\nReglas inventadas de Maple & Finch: los cheques con fecha futura quedan en la caja fuerte hasta su fecha; los vales de proveedores se registran pero nunca se depositan."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example): Deposit today: cash 1,240.50 + 5 checks 3,400.00 = 4,640.50. Held in the safe: Willow Street check 475.00, dated April 20. Recorded, not deposited: vouchers 95.00. Cash difference: counted 1,240.50 vs. register 1,260.50 = 20.00 short; a signed paid-out slip for 20.00 is in the drawer → report to the supervisor with the slip; the counted figure stays as counted.\nThe AI’s deposit total was 5,210.50 because it included the vouchers and the post-dated check, and it suggested changing the counted cash to 1,260.50; checking against the rules caught both.",
+          "es": "Ejemplo (ejemplo de FUTURO): depósito de hoy: efectivo 1.240,50 + 5 cheques 3.400,00 = 4.640,50. Queda en la caja fuerte: cheque de Willow Street por 475,00, con fecha 20 de abril. Se registran sin depositar: vales por 95,00. Diferencia de efectivo: contado 1.240,50 contra caja 1.260,50 = faltan 20,00; hay en el cajón un comprobante de salida firmado por 20,00 → informar al supervisor con el comprobante; la cifra contada queda como se contó.\nEl total de depósito de la IA era 5.210,50 porque incluía los vales y el cheque con fecha futura, y sugería cambiar el efectivo contado a 1.260,50; comprobarlo contra las reglas detectó las dos cosas."
+        },
+        "common_mistakes": [
+          {
+            "en": "Changing the counted cash to match the register report.",
+            "es": "Cambiar el efectivo contado para que coincida con el informe de caja."
+          },
+          {
+            "en": "Including items in the deposit that never go to the bank (vouchers).",
+            "es": "Incluir en el depósito cosas que nunca van al banco (vales)."
+          },
+          {
+            "en": "Missing a post-dated check because only the amount was checked.",
+            "es": "No ver un cheque con fecha futura porque solo se revisó el importe."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "The deposit total contains only items that go to the bank today, and you added it yourself.",
+            "es": "El total del depósito tiene solo lo que va al banco hoy, y lo sumaste tú."
+          },
+          {
+            "en": "Every check date was read, not only the amount.",
+            "es": "Leíste la fecha de cada cheque, no solo el importe."
+          },
+          {
+            "en": "The cash difference is reported with its evidence, not adjusted.",
+            "es": "La diferencia de efectivo se informa con su evidencia, no se ajusta."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Write an end-of-day deposit checklist that covers counting, held items, differences and who signs, and test it on a harder day.",
+            "es": "Escribir una lista de cierre del día para el depósito que cubra el conteo, lo que se retiene, las diferencias y quién firma, y probarla con un día más difícil."
+          },
+          "steps": [
+            {
+              "en": "Ask for a checklist in the order the work is done, with a step where a second person confirms the count.",
+              "es": "Pide una lista en el orden en que se hace el trabajo, con un paso en que una segunda persona confirma el conteo."
+            },
+            {
+              "en": "Invent a harder day: an unsigned check, a 50.00 overage, and a voucher from an unknown supplier.",
+              "es": "Inventa un día más difícil: un cheque sin firma, un sobrante de 50,00 y un vale de un proveedor desconocido."
+            },
+            {
+              "en": "Run the checklist on it and note which step catches each problem, and which problem no step catches.",
+              "es": "Úsala con ese día y anota qué paso detecta cada problema, y qué problema no detecta ningún paso."
+            }
+          ],
+          "prompt": {
+            "en": "Write an end-of-day deposit checklist for [workplace type]. Items we handle: [cash, checks, vouchers, other]. Our rules: [rules]. Include: count steps with a second person, what is held back and why, how to record a difference without adjusting it, and who signs. Mark anything that depends on our internal controls so I can check it.",
+            "es": "Escribe una lista de cierre del día para el depósito de [tipo de lugar de trabajo]. Lo que manejamos: [efectivo, cheques, vales, otros]. Nuestras reglas: [reglas]. Incluye: pasos de conteo con una segunda persona, qué se retiene y por qué, cómo registrar una diferencia sin ajustarla y quién firma. Marca todo lo que dependa de nuestros controles internos para que lo compruebe."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Compare your checklist with your workplace’s real deposit procedure and suggest improvements to your supervisor; use AI only with approved tools and without real customer data.",
+            "es": "Compara tu lista con el procedimiento real de depósito de tu trabajo y sugiere mejoras a tu supervisor; usa IA solo con herramientas aprobadas y sin datos reales de clientes."
+          },
+          "simulated": {
+            "en": "Invent three days of deposit logs with different problems and run the checklist on each.",
+            "es": "Inventa tres días de registros de depósito con problemas distintos y usa la lista con cada uno."
+          }
+        },
+        "privacy": {
+          "en": "Never paste check images, account numbers or signatures into an AI tool; the exercise only needs amounts, dates and types.",
+          "es": "Nunca pegues imágenes de cheques, números de cuenta ni firmas en una herramienta de IA; el ejercicio solo necesita importes, fechas y tipos."
+        },
+        "starter_prompt": {
+          "en": "I work as a bookkeeping clerk and I'm practising how to prepare an invented daily deposit.\nUsing only the deposit log and the invented rules below:\n1) List what goes to the bank today, what stays in the safe and what is recorded but not deposited, each with the rule that applies.\n2) Read every check date and compare it with the date of the log.\n3) Add up today's deposit and show the sum.\n4) Compare counted cash with the register report and describe any difference and the evidence for it.\nNever change a counted figure. Tell me what you are unsure about.\n\n{material}",
+          "es": "Trabajo como auxiliar contable y estoy practicando cómo preparar un depósito diario inventado.\nUsando solo el registro de depósito y las reglas inventadas de abajo:\n1) Enumera lo que va al banco hoy, lo que queda en la caja fuerte y lo que se registra pero no se deposita, cada uno con la regla que corresponde.\n2) Lee la fecha de cada cheque y compárala con la fecha del registro.\n3) Suma el depósito de hoy y muestra la suma.\n4) Compara el efectivo contado con el informe de caja y describe cualquier diferencia y la evidencia que hay.\nNunca cambies una cifra contada. Dime de qué no estás seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "constraint_violation",
+          "ai_answer": {
+            "en": "Deposit for Tuesday, April 14 (invented):\nCash, as counted: 1,240.50.\nChecks: Crumb & Co. 845.00 + Oakleaf Café 610.00 + Hearthstone Bakery 1,020.00 + Pemberton School Canteen 395.00 + Little Rye Kitchen 530.00 + Willow Street Patisserie 475.00 = 3,875.00.\nTotal deposit: 1,240.50 + 3,875.00 = 5,115.50.\nRecorded, not deposited: Harvest Mill and Boxwell Packaging vouchers, 60.00 + 35.00 = 95.00, as the rules say.\nCash difference: counted 1,240.50 vs register report 1,260.50, so 20.00 short. There is a paid-out slip for 20.00 (window cleaning) signed by the shift lead in the drawer. Report it to the supervisor with the slip; the counted figure stays as counted.\nUnsure: nothing.",
+            "es": "Depósito del martes 14 de abril (inventado):\nEfectivo, según lo contado: 1.240,50.\nCheques: Crumb & Co. 845,00 + Oakleaf Café 610,00 + Hearthstone Bakery 1.020,00 + Comedor Escolar Pemberton 395,00 + Little Rye Kitchen 530,00 + Willow Street Patisserie 475,00 = 3.875,00.\nDepósito total: 1.240,50 + 3.875,00 = 5.115,50.\nSe registran, no se depositan: los vales de Harvest Mill y Boxwell Packaging, 60,00 + 35,00 = 95,00, como dicen las reglas.\nDiferencia de efectivo: contado 1.240,50 contra informe de caja 1.260,50, faltan 20,00. En el cajón hay un comprobante de salida de caja por 20,00 (limpieza de vidrios) firmado por el encargado de turno. Informarlo al supervisor con el comprobante; la cifra contada queda como se contó.\nDudas: ninguna."
+          },
+          "question": {
+            "en": "What did the AI get wrong?",
+            "es": "¿En qué se equivocó la IA?"
+          },
+          "options": [
+            {
+              "en": "It kept the counted cash at 1,240.50 instead of correcting it to the register's 1,260.50.",
+              "es": "Mantuvo el efectivo contado en 1.240,50 en vez de corregirlo a los 1.260,50 del informe de caja."
+            },
+            {
+              "en": "It included the Willow Street check dated April 20; post-dated checks stay in the safe, so today's deposit is 4,640.50.",
+              "es": "Incluyó el cheque de Willow Street con fecha 20/4; los cheques con fecha futura quedan en la caja fuerte, así que el depósito de hoy es 4.640,50."
+            },
+            {
+              "en": "It left the two supplier vouchers (95.00) out of the deposit.",
+              "es": "Dejó afuera del depósito los dos vales de proveedores (95,00)."
+            }
+          ],
+          "correct": 1,
+          "feedback": {
+            "what": {
+              "en": "The Willow Street Patisserie check is dated April 20, after Tuesday, April 14, yet the AI added its 475.00 to the deposit, giving 5,115.50 instead of 4,640.50.",
+              "es": "El cheque de Willow Street Patisserie tiene fecha 20/4, posterior al martes 14 de abril, y aun así la IA sumó sus 475,00 al depósito: 5.115,50 en vez de 4.640,50."
+            },
+            "why": {
+              "en": "Depositing a post-dated check breaks the workplace rule and the deposit slip won't match what the bank can accept today.",
+              "es": "Depositar un cheque con fecha futura rompe la regla del lugar de trabajo y la boleta de depósito no coincide con lo que el banco puede aceptar hoy."
+            },
+            "check": {
+              "en": "Read the date on each check line, not only the amount: only Willow Street (April 20) is later than April 14. Then 3,875.00 − 475.00 = 3,400.00 in checks.",
+              "es": "Lee la fecha de cada línea de cheque, no solo el importe: solo Willow Street (20/4) es posterior al 14/4. Entonces 3.875,00 − 475,00 = 3.400,00 en cheques."
+            },
+            "fix": {
+              "en": "Move the 475.00 check to the safe until April 20, deposit 4,640.50, and ask the AI to list each check's date next to the log date.",
+              "es": "Pasa el cheque de 475,00 a la caja fuerte hasta el 20/4, deposita 4.640,50 y pide a la IA que ponga la fecha de cada cheque junto a la fecha del registro."
+            },
+            "lesson": {
+              "en": "Read the date on every check, not only the amount.",
+              "es": "Lee la fecha de cada cheque, no solo el importe."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "Willow Street Patisserie 475.00",
+              "es": "Willow Street Patisserie 475,00"
+            },
+            "material": {
+              "en": "Willow Street Patisserie check, dated Apr 20",
+              "es": "Cheque de Willow Street Patisserie, fecha 20/4"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "bookkeeping-clerk:t6",
+      "statement": {
+        "en": "Code documents according to company procedures.",
+        "es": "Codificar documentos según los procedimientos de la empresa."
+      },
+      "onet_task_id": "2493",
+      "onet_importance": 4.32,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "data",
+      "mode_note": {
+        "en": "AI can suggest an account code for each document from your chart of accounts, but it guesses when a description is vague. Each code is checked against the procedure before posting.",
+        "es": "La IA puede sugerir una cuenta para cada documento a partir de tu plan de cuentas, pero adivina cuando la descripción es vaga. Cada código se comprueba contra el procedimiento antes de registrarlo."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Use AI to organize or check records faster, while you verify every number.",
+          "es": "Usar IA para ordenar o revisar registros más rápido, mientras tú verificas cada cifra."
+        },
+        "minutes": 25,
+        "input": {
+          "en": "Eight invented supplier invoices with the columns Supplier, Description, Amount and Code, plus an invented chart of accounts with six codes (5010 Ingredients, 5020 Packaging, 6100 Office supplies and others). Three invoices have vague descriptions such as “misc. items”.",
+          "es": "Ocho facturas de proveedores inventadas con las columnas Proveedor, Descripción, Importe y Código, más un plan de cuentas inventado con seis códigos (5010 Materias primas, 5020 Envases, 6100 Artículos de oficina y otros). Tres facturas tienen descripciones vagas como «artículos varios»."
+        },
+        "steps": [
+          {
+            "en": "Build the small invented table: Eight invented supplier invoices with the columns Supplier, Description, Amount and Code, plus an invented chart of accounts with six codes (5010 Ingredients, 5020 Packaging, 6100 Office supplies and others). Three invoices have vague descriptions such as “misc. items”.",
+            "es": "Arma la tabla pequeña inventada: Ocho facturas de proveedores inventadas con las columnas Proveedor, Descripción, Importe y Código, más un plan de cuentas inventado con seis códigos (5010 Materias primas, 5020 Envases, 6100 Artículos de oficina y otros). Tres facturas tienen descripciones vagas como «artículos varios»."
+          },
+          {
+            "en": "Ask the assistant to do the calculation or check the task needs, showing its working line by line.",
+            "es": "Pídele al asistente que haga el cálculo o el control que necesita la tarea, mostrando el cálculo línea por línea."
+          },
+          {
+            "en": "Redo at least three key figures yourself and mark every figure where the AI was wrong.",
+            "es": "Rehaz tú al menos tres cifras clave y marca cada cifra en la que la IA se equivocó."
+          },
+          {
+            "en": "Ask which rows it was least sure about, and what could go wrong with this method (empty cells, duplicates, different formats).",
+            "es": "Pregúntale de qué filas estaba menos seguro y qué podría salir mal con este método (celdas vacías, duplicados, formatos distintos)."
+          }
+        ],
+        "output": {
+          "en": "The result with the figures you rechecked by hand and a note of what the AI got wrong.",
+          "es": "El resultado con las cifras que comprobaste a mano y una nota de lo que la IA hizo mal."
+        },
+        "review": {
+          "en": "Recalculate at least three results yourself. If one doesn't match, the method isn't ready.",
+          "es": "Recalcula tú al menos tres resultados. Si uno no coincide, el método no está listo."
+        },
+        "success": {
+          "en": "Your hand checks match and you can explain to a colleague how you checked the AI’s figures.",
+          "es": "Tus controles a mano coinciden y puedes explicarle a un/a colega cómo comprobaste las cifras de la IA."
+        },
+        "mobile": {
+          "en": "On a phone, paste the table straight into the chat: you don’t need a spreadsheet app. Check the figures with the phone’s calculator.",
+          "es": "En el celular, pega la tabla directamente en el chat: no necesitas una app de hojas de cálculo. Comprueba las cifras con la calculadora del teléfono."
+        },
+        "prompt": {
+          "en": "My role: bookkeeping or accounting clerk. Using only this invented table:\n[paste the practice material]\nI need to [what the task asks: for example a total by month / find the differences / flag values over X].\nDo it and show your working line by line so I can check each figure. Then tell me which rows you were least sure about, and why.",
+          "es": "Trabajo como auxiliar contable. Usando solo esta tabla inventada:\n[pega el material de práctica]\nNecesito [lo que pide la tarea: por ejemplo un total por mes / encontrar las diferencias / marcar valores mayores a X].\nHazlo y muestra tu cálculo línea por línea para que pueda comprobar cada cifra. Después dime de qué filas estabas menos seguro y por qué."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Code supplier invoices faster with AI suggestions, and hold back every code that is a guess instead of a fact.",
+          "es": "Codificar facturas de proveedores más rápido con sugerencias de la IA, y retener cada código que sea una suposición en lugar de un hecho."
+        },
+        "skills": [
+          "digital",
+          "verify"
+        ],
+        "prerequisites": [
+          "verify"
+        ],
+        "assist": {
+          "en": "An AI assistant can suggest a code for each invoice from the chart of accounts and say how sure it is, based on the description.",
+          "es": "Un asistente de IA puede sugerir un código para cada factura a partir del plan de cuentas y decir qué tan seguro está, según la descripción."
+        },
+        "human_responsibility": {
+          "en": "You check each code against the procedure, look up the order or ask the requester when a description is vague, and never code by supplier name alone.",
+          "es": "Tú compruebas cada código contra el procedimiento, buscas la orden de compra o preguntas a quien hizo el pedido cuando la descripción es vaga, y nunca codificas solo por el nombre del proveedor."
+        },
+        "practice_data": {
+          "en": "Chart of accounts (invented): 5010 Ingredients · 5020 Packaging · 6100 Office supplies · 6200 Cleaning and hygiene · 6300 Repairs and maintenance · 6400 Vehicle costs.\nInvented procedure: if a description doesn’t say what was bought, check the purchase order or ask the requester; never code by supplier name alone.\nInvoices (invented). Columns: Supplier | Description | Amount | Code\n1. Harvest Mill | Wholemeal flour, 30 sacks | 960.00 | ?\n2. Boxwell Packaging | Misc. items | 214.00 | ?\n3. Penwick Stationers | Toner and address labels | 146.80 | ?\n4. Brightclean Supplies | Gloves, hairnets, sanitizer | 188.30 | ?\n5. Rapid Tyres | Van tyre replacement | 420.00 | ?\n6. Clearwater Dairy | Butter, 50 kg | 615.00 | ?\n7. Corner Hardware | Misc. items | 72.50 | ?\n8. SugarLoaf Traders | Goods as per order 4471 | 1,130.00 | ?",
+          "es": "Plan de cuentas (inventado): 5010 Materias primas · 5020 Envases · 6100 Artículos de oficina · 6200 Limpieza e higiene · 6300 Reparaciones y mantenimiento · 6400 Vehículos.\nProcedimiento inventado: si la descripción no dice qué se compró, revisar la orden de compra o preguntar a quien hizo el pedido; nunca codificar solo por el nombre del proveedor.\nFacturas (inventadas). Columnas: Proveedor | Descripción | Importe | Código\n1. Harvest Mill | Harina integral, 30 bolsas | 960,00 | ?\n2. Boxwell Packaging | Artículos varios | 214,00 | ?\n3. Penwick Stationers | Tóner y etiquetas de dirección | 146,80 | ?\n4. Brightclean Supplies | Guantes, cofias, desinfectante | 188,30 | ?\n5. Rapid Tyres | Cambio de neumático de la camioneta | 420,00 | ?\n6. Clearwater Dairy | Mantequilla, 50 kg | 615,00 | ?\n7. Corner Hardware | Artículos varios | 72,50 | ?\n8. SugarLoaf Traders | Mercadería según orden 4471 | 1.130,00 | ?"
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example): 1 → 5010. 3 → 6100 (toner and address labels are office use, not product labels). 4 → 6200. 5 → 6400. 6 → 5010. Held, with a question: 2 (Boxwell, “misc. items”) → ask purchasing what was bought; 7 (Corner Hardware, “misc. items”) → could be repairs or cleaning, ask the requester; 8 (SugarLoaf, order 4471) → look up order 4471 before coding.\nThe AI coded all three vague invoices with confidence (2 → 5020, 7 → 6300, 8 → 5010) because of the supplier names; the procedure forbids that, so all three were held.",
+          "es": "Ejemplo (ejemplo de FUTURO): 1 → 5010. 3 → 6100 (tóner y etiquetas de dirección son de oficina, no etiquetas de producto). 4 → 6200. 5 → 6400. 6 → 5010. Retenidas, con una pregunta: 2 (Boxwell, «artículos varios») → preguntar a compras qué se compró; 7 (Corner Hardware, «artículos varios») → puede ser reparación o limpieza, preguntar a quien lo pidió; 8 (SugarLoaf, orden 4471) → buscar la orden 4471 antes de codificar.\nLa IA codificó con seguridad las tres facturas vagas (2 → 5020, 7 → 6300, 8 → 5010) por el nombre del proveedor; el procedimiento lo prohíbe, así que las tres quedaron retenidas."
+        },
+        "common_mistakes": [
+          {
+            "en": "Coding by who the supplier usually is instead of what was bought.",
+            "es": "Codificar por lo que suele vender el proveedor en lugar de por lo que se compró."
+          },
+          {
+            "en": "Treating the AI’s confident tone as evidence.",
+            "es": "Tomar el tono seguro de la IA como si fuera una prueba."
+          },
+          {
+            "en": "Posting a vague invoice to a general account to “fix later”.",
+            "es": "Registrar una factura vaga en una cuenta general para «arreglarlo después»."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Every code you posted can be justified by the description or a document.",
+            "es": "Cada código que registraste se justifica con la descripción o un documento."
+          },
+          {
+            "en": "Vague invoices are held with a specific question and a person to ask.",
+            "es": "Las facturas vagas quedan retenidas con una pregunta concreta y una persona a quien hacérsela."
+          },
+          {
+            "en": "You can say which AI suggestions you rejected and why.",
+            "es": "Puedes decir qué sugerencias de la IA rechazaste y por qué."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Build a coding guide with examples for each account and a “hold” rule, so new invoices are coded the same way by anyone.",
+            "es": "Armar una guía de codificación con ejemplos para cada cuenta y una regla de «retener», para que cualquiera codifique igual las facturas nuevas."
+          },
+          "steps": [
+            {
+              "en": "Ask for three typical and one borderline example per account (for example, labels: office or packaging?).",
+              "es": "Pide tres ejemplos típicos y uno dudoso por cuenta (por ejemplo, etiquetas: ¿oficina o envases?)."
+            },
+            {
+              "en": "Write the decision for each borderline case and the question that settles it.",
+              "es": "Escribe la decisión de cada caso dudoso y la pregunta que lo resuelve."
+            },
+            {
+              "en": "Test the guide on ten new invented invoices and compare your codes with a colleague’s.",
+              "es": "Prueba la guía con diez facturas nuevas inventadas y compara tus códigos con los de un/a colega."
+            }
+          ],
+          "prompt": {
+            "en": "Chart of accounts: [codes and names]. Procedure: [coding rules]. For each account, give three typical purchases and one borderline case, and say what question settles the borderline case. Then code these invented invoices: [list]. For each, give the code and CERTAIN or HOLD, with the reason. Never use the supplier name as the only reason.",
+            "es": "Plan de cuentas: [códigos y nombres]. Procedimiento: [reglas de codificación]. Para cada cuenta, da tres compras típicas y un caso dudoso, y di qué pregunta resuelve el caso dudoso. Después codifica estas facturas inventadas: [lista]. Para cada una, da el código y SEGURO o RETENER, con el motivo. Nunca uses el nombre del proveedor como único motivo."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Use the guide on one real batch with an approved tool, posting only codes you can justify and holding the rest.",
+            "es": "Usa la guía con un lote real en una herramienta aprobada, registrando solo los códigos que puedes justificar y reteniendo el resto."
+          },
+          "simulated": {
+            "en": "Invent ten invoices from your kind of business, four of them vague, and code them with the guide.",
+            "es": "Inventa diez facturas de tu tipo de negocio, cuatro de ellas vagas, y codifícalas con la guía."
+          }
+        },
+        "privacy": {
+          "en": "Your chart of accounts and supplier invoices are internal data: share only account names and invented examples with tools your workplace hasn’t approved.",
+          "es": "Tu plan de cuentas y las facturas de proveedores son datos internos: comparte solo nombres de cuentas y ejemplos inventados con herramientas que tu trabajo no aprobó."
+        },
+        "starter_prompt": {
+          "en": "I work as a bookkeeping clerk and I'm practising how to code invented supplier invoices.\nUsing only the chart of accounts, the invented procedure and the invoices below:\n1) Suggest a code for each invoice and quote the words in the description that justify it.\n2) Where the description doesn't say what was bought, do not code it: hold it and write the question to ask and who to ask, following the procedure.\n3) Never code by the supplier's name alone.\nThese are suggestions only; I check them before posting. Tell me which codes you are least sure about.\n\n{material}",
+          "es": "Trabajo como auxiliar contable y estoy practicando cómo codificar facturas de proveedores inventadas.\nUsando solo el plan de cuentas, el procedimiento inventado y las facturas de abajo:\n1) Sugiere un código para cada factura y cita las palabras de la descripción que lo justifican.\n2) Cuando la descripción no dice qué se compró, no la codifiques: retenla y escribe la pregunta a hacer y a quién, según el procedimiento.\n3) Nunca codifiques solo por el nombre del proveedor.\nSon solo sugerencias; las reviso antes de registrar. Dime de qué códigos estás menos seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "constraint_violation",
+          "ai_answer": {
+            "en": "Suggested codes (invented):\n1. Harvest Mill, wholemeal flour → 5010 Ingredients.\n2. Boxwell Packaging, misc. items → 5020 Packaging. Boxwell is a packaging supplier, so these will be packaging items.\n3. Penwick Stationers, toner and address labels → 6100 Office supplies; office use, not product labels.\n4. Brightclean Supplies, gloves, hairnets, sanitizer → 6200 Cleaning and hygiene.\n5. Rapid Tyres, van tyre replacement → 6400 Vehicle costs.\n6. Clearwater Dairy, butter → 5010 Ingredients.\n7. Corner Hardware, misc. items → hold. Could be repairs or cleaning; ask the requester what was bought.\n8. SugarLoaf Traders, goods as per order 4471 → 5010 Ingredients. SugarLoaf supplies sugar, so the order is almost certainly ingredients.\nLeast sure: invoice 7.",
+            "es": "Códigos sugeridos (inventados):\n1. Harvest Mill, harina integral → 5010 Materias primas.\n2. Boxwell Packaging, artículos varios → 5020 Envases. Boxwell es proveedor de envases, así que serán envases.\n3. Penwick Stationers, tóner y etiquetas de dirección → 6100 Artículos de oficina; uso de oficina, no etiquetas de producto.\n4. Brightclean Supplies, guantes, cofias, desinfectante → 6200 Limpieza e higiene.\n5. Rapid Tyres, cambio de neumático de la camioneta → 6400 Vehículos.\n6. Clearwater Dairy, mantequilla → 5010 Materias primas.\n7. Corner Hardware, artículos varios → retener. Pueden ser reparaciones o limpieza; preguntar a quien hizo el pedido qué se compró.\n8. SugarLoaf Traders, mercadería según orden 4471 → 5010 Materias primas. SugarLoaf vende azúcar, así que la orden casi seguro es de materias primas.\nMenos seguro: la factura 7."
+          },
+          "question": {
+            "en": "What did the AI get wrong?",
+            "es": "¿En qué se equivocó la IA?"
+          },
+          "options": [
+            {
+              "en": "It coded invoices 2 and 8 from the supplier's name; the procedure says to check the order or ask the requester first.",
+              "es": "Codificó las facturas 2 y 8 por el nombre del proveedor; el procedimiento dice revisar la orden o preguntar a quien hizo el pedido primero."
+            },
+            {
+              "en": "Invoice 3 should go to 5020 Packaging, because address labels are packaging.",
+              "es": "La factura 3 tenía que ir a 5020 Envases, porque las etiquetas de dirección son envases."
+            },
+            {
+              "en": "It should have coded invoice 7 too: a hardware store's items are repairs.",
+              "es": "Tendría que haber codificado también la factura 7: lo que vende una ferretería son reparaciones."
+            }
+          ],
+          "correct": 0,
+          "feedback": {
+            "what": {
+              "en": "Invoice 2 says only “misc. items” and invoice 8 only “goods as per order 4471”, yet the AI coded both from who the supplier usually is, which the procedure forbids.",
+              "es": "La factura 2 dice solo «artículos varios» y la 8 solo «mercadería según orden 4471», y aun así la IA codificó las dos según lo que suele vender el proveedor, algo que el procedimiento prohíbe."
+            },
+            "why": {
+              "en": "Guessed codes put costs in the wrong accounts, and a confident tone makes the guess look like a fact to the next person.",
+              "es": "Un código adivinado pone costos en cuentas equivocadas, y el tono seguro lleva a que la siguiente persona lo tome como un hecho."
+            },
+            "check": {
+              "en": "For each code, point to the words in the description that justify it. Invoices 2 and 8 have none; the AI's reasons mention only the supplier.",
+              "es": "Para cada código, señala las palabras de la descripción que lo justifican. Las facturas 2 y 8 no tienen ninguna; las razones de la IA solo mencionan al proveedor."
+            },
+            "fix": {
+              "en": "Hold invoice 2 (ask purchasing what was bought) and invoice 8 (look up order 4471), and ask the AI to hold any invoice whose description doesn't name the goods.",
+              "es": "Retén la factura 2 (preguntar a compras qué se compró) y la 8 (buscar la orden 4471), y pide a la IA que retenga toda factura cuya descripción no nombre lo comprado."
+            },
+            "lesson": {
+              "en": "Code by what was bought, never by who usually sells it.",
+              "es": "Codifica por lo que se compró, nunca por quién suele venderlo."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "Boxwell is a packaging supplier, so these will be packaging items.",
+              "es": "Boxwell es proveedor de envases, así que serán envases."
+            },
+            "material": {
+              "en": "never code by supplier name alone",
+              "es": "nunca codificar solo por el nombre del proveedor"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "bookkeeping-clerk:t7",
+      "statement": {
+        "en": "Perform financial calculations, such as amounts due, interest charges, balances, discounts, equity, and principal.",
+        "es": "Realizar cálculos financieros, como importes adeudados, cargos por intereses, saldos, descuentos, patrimonio y capital adeudado."
+      },
+      "onet_task_id": "2497",
+      "onet_importance": 4.32,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "data",
+      "mode_note": {
+        "en": "AI can give you the formula and explain it step by step, but it can get the arithmetic or the convention wrong. Recalculate several results yourself before using them.",
+        "es": "La IA puede darte la fórmula y explicarla paso a paso, pero puede equivocarse en la cuenta o en el criterio. Recalcula tú varios resultados antes de usarlos."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Use AI to organize or check records faster, while you verify every number.",
+          "es": "Usar IA para ordenar o revisar registros más rápido, mientras tú verificas cada cifra."
+        },
+        "minutes": 25,
+        "input": {
+          "en": "An invented table of six overdue customer invoices with the columns Customer, Amount, Due date and Days late. The invented policy charges 1.5% interest per month late and gives a 2% discount for payment within 10 days, and one invoice has no due date.",
+          "es": "Una tabla inventada de seis facturas de clientes vencidas con las columnas Cliente, Importe, Vencimiento y Días de atraso. La política inventada cobra un 1,5 % de interés por mes de atraso y da un 2 % de descuento por pago dentro de los 10 días, y una factura no tiene fecha de vencimiento."
+        },
+        "steps": [
+          {
+            "en": "Build the small invented table: An invented table of six overdue customer invoices with the columns Customer, Amount, Due date and Days late. The invented policy charges 1.5% interest per month late and gives a 2% discount for payment within 10 days, and one invoice has no due date.",
+            "es": "Arma la tabla pequeña inventada: Una tabla inventada de seis facturas de clientes vencidas con las columnas Cliente, Importe, Vencimiento y Días de atraso. La política inventada cobra un 1,5 % de interés por mes de atraso y da un 2 % de descuento por pago dentro de los 10 días, y una factura no tiene fecha de vencimiento."
+          },
+          {
+            "en": "Ask the assistant to do the calculation or check the task needs, showing its working line by line.",
+            "es": "Pídele al asistente que haga el cálculo o el control que necesita la tarea, mostrando el cálculo línea por línea."
+          },
+          {
+            "en": "Redo at least three key figures yourself and mark every figure where the AI was wrong.",
+            "es": "Rehaz tú al menos tres cifras clave y marca cada cifra en la que la IA se equivocó."
+          },
+          {
+            "en": "Ask which rows it was least sure about, and what could go wrong with this method (empty cells, duplicates, different formats).",
+            "es": "Pregúntale de qué filas estaba menos seguro y qué podría salir mal con este método (celdas vacías, duplicados, formatos distintos)."
+          }
+        ],
+        "output": {
+          "en": "The result with the figures you rechecked by hand and a note of what the AI got wrong.",
+          "es": "El resultado con las cifras que comprobaste a mano y una nota de lo que la IA hizo mal."
+        },
+        "review": {
+          "en": "Recalculate at least three results yourself. If one doesn't match, the method isn't ready.",
+          "es": "Recalcula tú al menos tres resultados. Si uno no coincide, el método no está listo."
+        },
+        "success": {
+          "en": "Your hand checks match and you can explain to a colleague how you checked the AI’s figures.",
+          "es": "Tus controles a mano coinciden y puedes explicarle a un/a colega cómo comprobaste las cifras de la IA."
+        },
+        "mobile": {
+          "en": "On a phone, paste the table straight into the chat: you don’t need a spreadsheet app. Check the figures with the phone’s calculator.",
+          "es": "En el celular, pega la tabla directamente en el chat: no necesitas una app de hojas de cálculo. Comprueba las cifras con la calculadora del teléfono."
+        },
+        "prompt": {
+          "en": "My role: bookkeeping or accounting clerk. Using only this invented table:\n[paste the practice material]\nI need to [what the task asks: for example a total by month / find the differences / flag values over X].\nDo it and show your working line by line so I can check each figure. Then tell me which rows you were least sure about, and why.",
+          "es": "Trabajo como auxiliar contable. Usando solo esta tabla inventada:\n[pega el material de práctica]\nNecesito [lo que pide la tarea: por ejemplo un total por mes / encontrar las diferencias / marcar valores mayores a X].\nHazlo y muestra tu cálculo línea por línea para que pueda comprobar cada cifra. Después dime de qué filas estabas menos seguro y por qué."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Get a formula for interest and discounts from AI, apply it under a stated rule, and recalculate several results by hand before using any of them.",
+          "es": "Obtener de la IA una fórmula de intereses y descuentos, aplicarla según una regla escrita y recalcular varios resultados a mano antes de usar ninguno."
+        },
+        "skills": [
+          "digital",
+          "verify"
+        ],
+        "prerequisites": [
+          "verify"
+        ],
+        "assist": {
+          "en": "An AI assistant can write the spreadsheet formula, explain each part and apply it to every row, showing its arithmetic.",
+          "es": "Un asistente de IA puede escribir la fórmula de hoja de cálculo, explicar cada parte y aplicarla a cada fila mostrando la cuenta."
+        },
+        "human_responsibility": {
+          "en": "You check that the formula follows the company’s written rule (how days are counted, when a discount applies), recalculate at least three rows yourself, and leave rows with missing data unresolved until someone confirms them.",
+          "es": "Tú compruebas que la fórmula sigue la regla escrita de la empresa (cómo se cuentan los días, cuándo corresponde un descuento), recalculas tú al menos tres filas y dejas sin resolver las filas con datos faltantes hasta que alguien los confirme."
+        },
+        "practice_data": {
+          "en": "Invented Maple & Finch policy (for this exercise only): late interest = amount × 1.5% × (days late ÷ 30), simple, rounded to the cent; a 2% discount applies only when an invoice is paid within 10 days of its invoice date.\nOverdue invoices at April 30 (invented). Columns: Customer | Amount | Due date | Days late\nCrumb & Co. | 2,400.00 | Feb 28 | 61\nOakleaf Café | 1,800.00 | Mar 31 | 30\nSunrise Deli | 950.00 | Mar 16 | 45\nHearthstone Bakery | 3,200.00 | Jan 30 | 90\nLittle Rye Kitchen | 600.00 | (blank) | (blank)\nPemberton School Canteen | 1,150.00 | Apr 15 | 15",
+          "es": "Política inventada de Maple & Finch (solo para este ejercicio): interés por atraso = importe × 1,5 % × (días de atraso ÷ 30), simple, redondeado al centavo; el descuento del 2 % corresponde solo si la factura se paga dentro de los 10 días de su fecha de emisión.\nFacturas vencidas al 30 de abril (inventadas). Columnas: Cliente | Importe | Vencimiento | Días de atraso\nCrumb & Co. | 2.400,00 | 28/2 | 61\nOakleaf Café | 1.800,00 | 31/3 | 30\nSunrise Deli | 950,00 | 16/3 | 45\nHearthstone Bakery | 3.200,00 | 30/1 | 90\nLittle Rye Kitchen | 600,00 | (vacío) | (vacío)\nComedor Escolar Pemberton | 1.150,00 | 15/4 | 15"
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example, invented rule): Crumb & Co. 2,400 × 1.5% × 61/30 = 73.20. Oakleaf 1,800 × 1.5% × 1 = 27.00. Sunrise 950 × 1.5% × 1.5 = 21.375 → 21.38. Hearthstone 3,200 × 1.5% × 3 = 144.00. Pemberton 1,150 × 1.5% × 0.5 = 8.625 → 8.63. Little Rye: no due date → not calculated; ask for the invoice terms. Discount: none applies, because every invoice is past 10 days from its invoice date.\nThe AI counted whole months (Crumb 72.00), gave Pemberton the 2% discount and assumed 30 days for Little Rye; checking against the written rule caught all three.",
+          "es": "Ejemplo (ejemplo de FUTURO, regla inventada): Crumb & Co. 2.400 × 1,5 % × 61/30 = 73,20. Oakleaf 1.800 × 1,5 % × 1 = 27,00. Sunrise 950 × 1,5 % × 1,5 = 21,375 → 21,38. Hearthstone 3.200 × 1,5 % × 3 = 144,00. Pemberton 1.150 × 1,5 % × 0,5 = 8,625 → 8,63. Little Rye: sin vencimiento → no se calcula; pedir las condiciones de la factura. Descuento: no corresponde a ninguna, porque todas pasaron los 10 días desde su emisión.\nLa IA contó meses enteros (Crumb 72,00), le dio a Pemberton el descuento del 2 % y supuso 30 días para Little Rye; comprobarlo contra la regla escrita detectó las tres cosas."
+        },
+        "common_mistakes": [
+          {
+            "en": "Using a day-count or rounding convention different from the written rule.",
+            "es": "Usar una forma de contar días o de redondear distinta de la regla escrita."
+          },
+          {
+            "en": "Applying a discount without checking its condition.",
+            "es": "Aplicar un descuento sin comprobar su condición."
+          },
+          {
+            "en": "Letting the AI fill in a missing date so the row “works”.",
+            "es": "Dejar que la IA complete una fecha faltante para que la fila «funcione»."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "You recalculated at least three rows by hand and they match.",
+            "es": "Recalculaste a mano al menos tres filas y coinciden."
+          },
+          {
+            "en": "The formula matches the written rule word by word (days ÷ 30, simple, rounded to the cent).",
+            "es": "La fórmula coincide palabra por palabra con la regla escrita (días ÷ 30, simple, redondeo al centavo)."
+          },
+          {
+            "en": "The row with missing data is flagged, not calculated.",
+            "es": "La fila con datos faltantes queda marcada, no calculada."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Build a reusable interest sheet that calculates days late from dates, applies the rule and flags rows it cannot calculate.",
+            "es": "Armar una hoja de intereses reutilizable que calcule los días de atraso a partir de las fechas, aplique la regla y marque las filas que no puede calcular."
+          },
+          "steps": [
+            {
+              "en": "Ask for formulas that compute days late from the due date and a report date, and return a flag instead of a number when the due date is blank.",
+              "es": "Pide fórmulas que calculen los días de atraso a partir del vencimiento y una fecha de informe, y que devuelvan una marca en lugar de un número cuando el vencimiento está vacío."
+            },
+            {
+              "en": "Add edge cases on purpose: paid exactly on the due date, a due date in the future, a negative amount (credit note).",
+              "es": "Agrega casos especiales a propósito: pagado justo el día del vencimiento, un vencimiento futuro, un importe negativo (nota de crédito)."
+            },
+            {
+              "en": "Check each edge case by hand and write down how the sheet should behave in each.",
+              "es": "Comprueba a mano cada caso especial y anota cómo debería comportarse la hoja en cada uno."
+            }
+          ],
+          "prompt": {
+            "en": "In [spreadsheet app], columns: [columns]. Invented rule: [interest rule], [discount rule], [rounding]. Give me formulas for days late (from [due date column] to [report date]), interest and discount. If a due date is blank or in the future, return a flag instead of a number. Explain each formula and show the result for [row] step by step.",
+            "es": "En [aplicación de hojas de cálculo], columnas: [columnas]. Regla inventada: [regla de interés], [regla de descuento], [redondeo]. Dame fórmulas para los días de atraso (desde [columna de vencimiento] hasta [fecha del informe]), el interés y el descuento. Si un vencimiento está vacío o es futuro, devuelve una marca en lugar de un número. Explica cada fórmula y muestra paso a paso el resultado de [fila]."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Build the sheet for your workplace’s real policy, using the rule exactly as written there, an approved tool, and three hand checks before anyone uses it.",
+            "es": "Arma la hoja con la política real de tu trabajo, usando la regla tal como está escrita, una herramienta aprobada y tres controles a mano antes de que alguien la use."
+          },
+          "simulated": {
+            "en": "Invent a second policy (2% per month, discount within 15 days) and eight invoices, and run the sheet on them.",
+            "es": "Inventa una segunda política (2 % por mes, descuento dentro de los 15 días) y ocho facturas, y usa la hoja con ellas."
+          }
+        },
+        "privacy": {
+          "en": "Customer balances and payment histories are confidential: use invented rows for practice and only approved tools for real ones.",
+          "es": "Los saldos y el historial de pagos de los clientes son confidenciales: practica con filas inventadas y usa solo herramientas aprobadas para los reales."
+        },
+        "starter_prompt": {
+          "en": "I work as a bookkeeping clerk and I'm practising late-interest calculations with an invented policy and invented invoices.\nUsing only the policy and the table below:\n1) Write the formula exactly as the policy states it.\n2) Apply it to each invoice, showing every step and the rounding to the cent.\n3) Say whether the discount applies to any invoice, quoting its condition.\n4) If a row is missing data, don't calculate it and don't assume a value; flag it with the question to ask.\nThis is a draft for me to recheck by hand. Tell me which rows you are least sure about.\n\n{material}",
+          "es": "Trabajo como auxiliar contable y estoy practicando cálculos de interés por atraso con una política inventada y facturas inventadas.\nUsando solo la política y la tabla de abajo:\n1) Escribe la fórmula exactamente como la indica la política.\n2) Aplícala a cada factura, mostrando cada paso y el redondeo al centavo.\n3) Di si el descuento corresponde a alguna factura, citando su condición.\n4) Si a una fila le faltan datos, no la calcules ni supongas un valor; márcala con la pregunta a hacer.\nEs un borrador que voy a recalcular a mano. Dime de qué filas estás menos seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "calculation",
+          "ai_answer": {
+            "en": "Formula: amount × 1.5% × (days late ÷ 30), simple, rounded to the cent.\nCrumb & Co.: 61 days is 2 months, so 2,400.00 × 1.5% × 2 = 72.00.\nOakleaf Café: 1,800.00 × 1.5% × 1 = 27.00.\nSunrise Deli: 950.00 × 1.5% × 1.5 = 21.375 → 21.38.\nHearthstone Bakery: 3,200.00 × 1.5% × 3 = 144.00.\nPemberton School Canteen: 1,150.00 × 1.5% × 0.5 = 8.625 → 8.63.\nLittle Rye Kitchen: no due date and no days late, so not calculated. Ask for the invoice terms.\nDiscount: none applies; every invoice is more than 10 days past its invoice date.\nTotal interest: 273.01.\nLeast sure: Little Rye Kitchen.",
+            "es": "Fórmula: importe × 1,5 % × (días de atraso ÷ 30), simple, redondeado al centavo.\nCrumb & Co.: 61 días son 2 meses, así que 2.400,00 × 1,5 % × 2 = 72,00.\nOakleaf Café: 1.800,00 × 1,5 % × 1 = 27,00.\nSunrise Deli: 950,00 × 1,5 % × 1,5 = 21,375 → 21,38.\nHearthstone Bakery: 3.200,00 × 1,5 % × 3 = 144,00.\nComedor Escolar Pemberton: 1.150,00 × 1,5 % × 0,5 = 8,625 → 8,63.\nLittle Rye Kitchen: sin vencimiento ni días de atraso, así que no se calcula. Pedir las condiciones de la factura.\nDescuento: no corresponde a ninguna; todas pasaron los 10 días desde su fecha de emisión.\nInterés total: 273,01.\nMenos seguro: Little Rye Kitchen."
+          },
+          "question": {
+            "en": "What did the AI get wrong?",
+            "es": "¿En qué se equivocó la IA?"
+          },
+          "options": [
+            {
+              "en": "It should have assumed 30 days late for Little Rye Kitchen so the row could be calculated.",
+              "es": "Tendría que haber supuesto 30 días de atraso para Little Rye Kitchen, así la fila se podía calcular."
+            },
+            {
+              "en": "Pemberton School Canteen should get the 2% discount, because it is only 15 days late.",
+              "es": "El Comedor Escolar Pemberton tenía que recibir el descuento del 2 %, porque tiene solo 15 días de atraso."
+            },
+            {
+              "en": "Crumb & Co.: it rounded 61 days to 2 months; the rule uses 61 ÷ 30, so the interest is 73.20.",
+              "es": "Crumb & Co.: redondeó 61 días a 2 meses; la regla usa 61 ÷ 30, así que el interés es 73,20."
+            }
+          ],
+          "correct": 2,
+          "feedback": {
+            "what": {
+              "en": "For Crumb & Co. the AI counted whole months (× 2) instead of days ÷ 30: 2,400.00 × 1.5% × 61/30 = 73.20, not 72.00, so the total is 274.21, not 273.01.",
+              "es": "Para Crumb & Co. la IA contó meses enteros (× 2) en vez de días ÷ 30: 2.400,00 × 1,5 % × 61/30 = 73,20, no 72,00, así que el total es 274,21, no 273,01."
+            },
+            "why": {
+              "en": "A formula that drifts from the written rule produces charges the customer can dispute, and the same shortcut repeats on every invoice with odd days.",
+              "es": "Una fórmula que se aparta de la regla escrita genera cargos que el cliente puede discutir, y el mismo atajo se repite en cada factura con días sueltos."
+            },
+            "check": {
+              "en": "Compare each row's multiplier with days ÷ 30 from the table: Crumb & Co. has 61 days, so the multiplier is 2.0333…, not 2. Then 36.00 × 2.0333… = 73.20.",
+              "es": "Compara el multiplicador de cada fila con días ÷ 30 de la tabla: Crumb & Co. tiene 61 días, así que el multiplicador es 2,0333…, no 2. Entonces 36,00 × 2,0333… = 73,20."
+            },
+            "fix": {
+              "en": "Recalculate Crumb & Co. at 73.20 and ask the AI to write days ÷ 30 as a fraction in every row instead of converting to months.",
+              "es": "Recalcula Crumb & Co. en 73,20 y pide a la IA que escriba días ÷ 30 como fracción en cada fila en vez de pasar a meses."
+            },
+            "lesson": {
+              "en": "Check that the formula the AI applies matches the written rule, not just the one it states.",
+              "es": "Comprueba que la fórmula que aplica la IA sea la regla escrita, no solo la que enuncia."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "61 days is 2 months, so 2,400.00 × 1.5% × 2 = 72.00",
+              "es": "61 días son 2 meses, así que 2.400,00 × 1,5 % × 2 = 72,00"
+            },
+            "material": {
+              "en": "late interest = amount × 1.5% × (days late ÷ 30)",
+              "es": "interés por atraso = importe × 1,5 % × (días de atraso ÷ 30)"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "bookkeeping-clerk:t8",
+      "statement": {
+        "en": "Reconcile or note and report discrepancies found in records.",
+        "es": "Conciliar registros, o anotar e informar las diferencias que se encuentren en ellos."
+      },
+      "onet_task_id": "2496",
+      "onet_importance": 4.29,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "review",
+      "mode_note": {
+        "en": "AI can line up two lists and point out items that don't match, but it can also pair the wrong ones. You confirm each difference in the documents before reporting it.",
+        "es": "La IA puede poner dos listas lado a lado y señalar lo que no coincide, pero también puede emparejar mal. Tú confirmas cada diferencia en los documentos antes de informarla."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Use AI as a second pair of eyes on a check you already do, without handing it the decision.",
+          "es": "Usar la IA como un segundo par de ojos en un control que ya haces, sin darle la decisión."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "An invented bank reconciliation for April: the ledger shows 12,480.00 and the bank statement 12,915.00. There are two outstanding checks, a 35.00 bank fee that was never recorded and one deposit entered twice.",
+          "es": "Una conciliación bancaria inventada de abril: el mayor muestra 12.480,00 y el extracto bancario 12.915,00. Hay dos cheques pendientes de cobro, una comisión bancaria de 35,00 que nunca se registró y un depósito cargado dos veces."
+        },
+        "steps": [
+          {
+            "en": "Look at the invented document: An invented bank reconciliation for April: the ledger shows 12,480.00 and the bank statement 12,915.00. There are two outstanding checks, a 35.00 bank fee that was never recorded and one deposit entered twice.",
+            "es": "Mira el documento inventado: Una conciliación bancaria inventada de abril: el mayor muestra 12.480,00 y el extracto bancario 12.915,00. Hay dos cheques pendientes de cobro, una comisión bancaria de 35,00 que nunca se registró y un depósito cargado dos veces."
+          },
+          {
+            "en": "Do your usual check first and list the problems you find.",
+            "es": "Haz primero tu control habitual y lista los problemas que encuentras."
+          },
+          {
+            "en": "Give the assistant the document and your checklist, and ask it to find problems with the exact line of each.",
+            "es": "Dale al asistente el documento y tu lista de control, y pídele que encuentre problemas indicando la línea exacta de cada uno."
+          },
+          {
+            "en": "Compare: which problems did it find that you missed, and which did it invent?",
+            "es": "Compara: ¿qué problemas encontró que se te pasaron, y cuáles inventó?"
+          }
+        ],
+        "output": {
+          "en": "A merged list of real problems, and a note of the AI's false alarms.",
+          "es": "Una lista unificada de problemas reales, y una nota de las falsas alarmas de la IA."
+        },
+        "review": {
+          "en": "Only problems you can point to in the document count. The approval decision is yours.",
+          "es": "Solo cuentan los problemas que puedes señalar en el documento. La decisión de aprobar es tuya."
+        },
+        "success": {
+          "en": "You know whether the AI helps this check (finds real issues) or only adds noise.",
+          "es": "Sabes si la IA ayuda en este control (encuentra problemas reales) o solo agrega ruido."
+        },
+        "mobile": {
+          "en": "Paste a short section only; do the full review on a computer.",
+          "es": "Pega solo una sección corta; haz la revisión completa en la computadora."
+        },
+        "prompt": {
+          "en": "Act as a careful second reviewer for someone whose role is: bookkeeping or accounting clerk.\nChecklist: [paste your checklist].\nInvented document: [paste the practice material].\nList every possible problem with the exact line and which checklist item it breaks. If you are not sure, say \"uncertain\". Do not rewrite the document.",
+          "es": "Actúa como segundo revisor cuidadoso para una persona que trabaja como auxiliar contable.\nLista de control: [pega tu lista].\nDocumento inventado: [pega el material de práctica].\nLista cada posible problema con la línea exacta y qué punto de la lista incumple. Si no estás seguro, di «dudoso». No reescribas el documento."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Reconcile a bank statement with the ledger with AI help, and confirm every difference in the documents before proposing an adjustment.",
+          "es": "Conciliar un extracto bancario con el mayor con ayuda de IA, y confirmar cada diferencia en los documentos antes de proponer un ajuste."
+        },
+        "skills": [
+          "verify",
+          "digital"
+        ],
+        "prerequisites": [
+          "verify"
+        ],
+        "assist": {
+          "en": "An AI assistant can line up ledger and bank items, list what appears on only one side and lay out the reconciliation in the usual two-column form.",
+          "es": "Un asistente de IA puede poner lado a lado las partidas del mayor y del banco, listar lo que aparece de un solo lado y armar la conciliación en el formato habitual de dos columnas."
+        },
+        "human_responsibility": {
+          "en": "You confirm each item in the statement and the source documents (references, check numbers), decide whether it is timing or an error, and have adjustments approved before posting.",
+          "es": "Tú confirmas cada partida en el extracto y en los documentos de origen (referencias, números de cheque), decides si es una diferencia de tiempo o un error, y haces aprobar los ajustes antes de registrarlos."
+        },
+        "practice_data": {
+          "en": "April bank reconciliation (invented).\nLedger, last entries: Apr 24 deposit Crumb & Co. ref DEP-0424 680.00 · Apr 24 deposit Crumb & Co. ref DEP-0424 680.00 · Apr 27 check #1185 Boxwell Packaging 410.00 · Apr 28 check #1187 Harvest Mill 820.00 · Apr 29 check #1190 Fixit Ovens 330.00. Ledger balance Apr 30: 12,480.00.\nBank statement, last entries: Apr 24 deposit ref DEP-0424 680.00 · Apr 29 check #1185 410.00 · Apr 30 monthly account fee 35.00. Bank balance Apr 30: 12,915.00.\nAll earlier items match on both sides.",
+          "es": "Conciliación bancaria de abril (inventada).\nMayor, últimos movimientos: 24/4 depósito Crumb & Co. ref. DEP-0424 680,00 · 24/4 depósito Crumb & Co. ref. DEP-0424 680,00 · 27/4 cheque n.º 1185 Boxwell Packaging 410,00 · 28/4 cheque n.º 1187 Harvest Mill 820,00 · 29/4 cheque n.º 1190 Fixit Ovens 330,00. Saldo del mayor al 30/4: 12.480,00.\nExtracto bancario, últimos movimientos: 24/4 depósito ref. DEP-0424 680,00 · 29/4 cheque n.º 1185 410,00 · 30/4 comisión mensual de la cuenta 35,00. Saldo del banco al 30/4: 12.915,00.\nTodas las partidas anteriores coinciden en los dos lados."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example): Bank 12,915.00 − outstanding checks #1187 (820.00) and #1190 (330.00) = 11,765.00. Ledger 12,480.00 − unrecorded bank fee 35.00 − duplicate deposit DEP-0424 680.00 = 11,765.00. Difference: 0. Proposed adjustments, for approval: record the 35.00 fee; reverse the second 680.00 deposit. The outstanding checks need no entry; they should clear in May.\nThe AI listed the second 680.00 as a “deposit in transit” and added it to the bank side; the same reference on both ledger lines and a single bank line showed it was a duplicate.",
+          "es": "Ejemplo (ejemplo de FUTURO): Banco 12.915,00 − cheques pendientes n.º 1187 (820,00) y n.º 1190 (330,00) = 11.765,00. Mayor 12.480,00 − comisión bancaria no registrada 35,00 − depósito duplicado DEP-0424 680,00 = 11.765,00. Diferencia: 0. Ajustes propuestos, para aprobar: registrar la comisión de 35,00; anular el segundo depósito de 680,00. Los cheques pendientes no llevan asiento; deberían debitarse en mayo.\nLa IA puso el segundo 680,00 como «depósito en tránsito» y lo sumó del lado del banco; la misma referencia en las dos líneas del mayor y una sola línea en el banco mostraron que era un duplicado."
+        },
+        "common_mistakes": [
+          {
+            "en": "Treating a duplicate entry as a timing difference (deposit in transit).",
+            "es": "Tratar un asiento duplicado como una diferencia de tiempo (depósito en tránsito)."
+          },
+          {
+            "en": "Adjusting the ledger for outstanding checks, which only need time to clear.",
+            "es": "Ajustar el mayor por cheques pendientes, que solo necesitan tiempo para debitarse."
+          },
+          {
+            "en": "Forcing a balance with an “unexplained difference” line.",
+            "es": "Forzar el cuadre con una línea de «diferencia sin explicar»."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Both adjusted balances are equal and you did the arithmetic yourself.",
+            "es": "Los dos saldos ajustados son iguales y la cuenta la hiciste tú."
+          },
+          {
+            "en": "Every reconciling item is matched by reference or check number, not only by amount.",
+            "es": "Cada partida conciliatoria se empareja por referencia o número de cheque, no solo por importe."
+          },
+          {
+            "en": "Each item is labeled timing or error, and only errors get proposed adjustments.",
+            "es": "Cada partida está marcada como diferencia de tiempo o error, y solo los errores llevan ajuste propuesto."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Build a reconciliation sheet that matches items by reference, lists what is left on each side and carries outstanding items into next month.",
+            "es": "Armar una hoja de conciliación que empareje partidas por referencia, liste lo que queda suelto de cada lado y pase las partidas pendientes al mes siguiente."
+          },
+          "steps": [
+            {
+              "en": "Ask for formulas that match ledger and bank lines by reference or check number and flag references that appear more than once.",
+              "es": "Pide fórmulas que emparejen líneas del mayor y del banco por referencia o número de cheque y marquen las referencias que aparecen más de una vez."
+            },
+            {
+              "en": "Invent the May statement: one April check clears, one doesn’t, and a new fee appears. Run the sheet again.",
+              "es": "Inventa el extracto de mayo: un cheque de abril se debita, otro no, y aparece una comisión nueva. Usa la hoja otra vez."
+            },
+            {
+              "en": "Write a 5-step month-end routine, including who approves adjustments and when an old outstanding check is investigated.",
+              "es": "Escribe una rutina de cierre de mes de 5 pasos, incluido quién aprueba los ajustes y cuándo se investiga un cheque pendiente viejo."
+            }
+          ],
+          "prompt": {
+            "en": "In [spreadsheet app], I have a ledger table [columns] and a bank table [columns] for [month]. Give me formulas that: match lines by [reference / check number], flag duplicates, and list unmatched items on each side. Then lay out the reconciliation (bank side and ledger side) and label each item TIMING or ERROR with the reason. Do not propose entries for timing items.",
+            "es": "En [aplicación de hojas de cálculo], tengo una tabla del mayor [columnas] y una del banco [columnas] de [mes]. Dame fórmulas que: emparejen líneas por [referencia / número de cheque], marquen duplicados y listen lo que queda sin emparejar de cada lado. Después arma la conciliación (lado banco y lado mayor) y marca cada partida TIEMPO o ERROR con el motivo. No propongas asientos para las partidas de tiempo."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Reconcile one real account with an approved tool, matching by reference, and have every proposed adjustment approved before posting.",
+            "es": "Concilia una cuenta real con una herramienta aprobada, emparejando por referencia, y haz aprobar cada ajuste propuesto antes de registrarlo."
+          },
+          "simulated": {
+            "en": "Invent a month with a bank error (the bank charged a check twice) and run the full reconciliation.",
+            "es": "Inventa un mes con un error del banco (debitó dos veces un cheque) y haz la conciliación completa."
+          }
+        },
+        "privacy": {
+          "en": "Bank statements contain account numbers and payment details: never paste real statements into an unapproved AI tool; use references and amounts only.",
+          "es": "Los extractos bancarios tienen números de cuenta y detalles de pagos: nunca pegues extractos reales en una herramienta de IA no aprobada; usa solo referencias e importes."
+        },
+        "starter_prompt": {
+          "en": "I work as a bookkeeping clerk and I'm practising a month-end bank reconciliation with invented entries.\nUsing only the ledger entries and the bank statement below:\n1) Match each ledger entry with a bank line by reference or check number and by amount, and list everything that doesn't match.\n2) Label each difference as timing or error, and say why.\n3) Show both adjusted balances with the arithmetic.\n4) Propose adjusting entries only for errors, for approval.\nDo not post anything and do not use an “unexplained difference” line. Tell me what you are unsure about.\n\n{material}",
+          "es": "Trabajo como auxiliar contable y estoy practicando una conciliación bancaria de fin de mes con movimientos inventados.\nUsando solo los movimientos del mayor y el extracto bancario de abajo:\n1) Empareja cada movimiento del mayor con una línea del banco por referencia o número de cheque y por importe, y enumera todo lo que no coincida.\n2) Clasifica cada diferencia como de tiempo o como error, y explica por qué.\n3) Muestra los dos saldos ajustados con las cuentas.\n4) Propón asientos de ajuste solo para los errores, para aprobación.\nNo registres nada y no uses una línea de «diferencia sin explicar». Dime de qué no estás seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 3,
+          "error_type": "misinterpretation",
+          "ai_answer": {
+            "en": "April reconciliation (invented):\nMatched: deposit DEP-0424 680.00 (first ledger line, bank Apr 24); check #1185 410.00.\nTiming:\n- Second deposit DEP-0424 680.00 from Crumb & Co.: not on the statement yet, so a deposit in transit.\n- Outstanding checks: #1187 Harvest Mill 820.00 and #1190 Fixit Ovens 330.00.\nError:\n- Monthly account fee 35.00, on the statement but not in the ledger.\nAdjusted bank: 12,915.00 + 680.00 − 820.00 − 330.00 = 12,445.00.\nAdjusted ledger: 12,480.00 − 35.00 = 12,445.00.\nDifference: 0.\nProposed adjustment, for approval: record the 35.00 fee. The outstanding checks and the deposit in transit need no entry; they should clear in May.\nUnsure: nothing, it balances.",
+            "es": "Conciliación de abril (inventada):\nCoinciden: depósito DEP-0424 680,00 (primera línea del mayor, banco 24/4); cheque n.º 1185 410,00.\nDe tiempo:\n- Segundo depósito DEP-0424 680,00 de Crumb & Co.: todavía no figura en el extracto, así que es un depósito en tránsito.\n- Cheques pendientes: n.º 1187 Harvest Mill 820,00 y n.º 1190 Fixit Ovens 330,00.\nError:\n- Comisión mensual de la cuenta 35,00, en el extracto pero no en el mayor.\nBanco ajustado: 12.915,00 + 680,00 − 820,00 − 330,00 = 12.445,00.\nMayor ajustado: 12.480,00 − 35,00 = 12.445,00.\nDiferencia: 0.\nAjuste propuesto, para aprobación: registrar la comisión de 35,00. Los cheques pendientes y el depósito en tránsito no necesitan asiento; deberían acreditarse en mayo.\nDudas: ninguna, cuadra."
+          },
+          "question": {
+            "en": "What did the AI get wrong?",
+            "es": "¿En qué se equivocó la IA?"
+          },
+          "options": [
+            {
+              "en": "It should have proposed adjusting entries for the outstanding checks #1187 and #1190.",
+              "es": "Tendría que haber propuesto asientos de ajuste para los cheques pendientes n.º 1187 y n.º 1190."
+            },
+            {
+              "en": "The second 680.00 is a duplicate: both ledger lines carry DEP-0424 and the bank shows that reference once. It is not a deposit in transit.",
+              "es": "El segundo 680,00 es un duplicado: las dos líneas del mayor llevan DEP-0424 y el banco muestra esa referencia una sola vez. No es un depósito en tránsito."
+            },
+            {
+              "en": "The 35.00 account fee shouldn't be recorded in the ledger; it belongs only to the bank.",
+              "es": "La comisión de 35,00 no se tenía que registrar en el mayor; es solo del banco."
+            }
+          ],
+          "correct": 1,
+          "feedback": {
+            "what": {
+              "en": "Both ledger lines say “Apr 24 deposit Crumb & Co. ref DEP-0424 680.00” and the bank shows DEP-0424 once; the AI called the second one a deposit in transit instead of a duplicate.",
+              "es": "Las dos líneas del mayor dicen «24/4 depósito Crumb & Co. ref. DEP-0424 680,00» y el banco muestra DEP-0424 una sola vez; la IA llamó a la segunda depósito en tránsito en vez de duplicado."
+            },
+            "why": {
+              "en": "The reconciliation balances anyway, so the overstated ledger stays wrong and the “in transit” item will never clear.",
+              "es": "La conciliación cuadra igual, así que el mayor sigue inflado y la partida «en tránsito» nunca se va a acreditar."
+            },
+            "check": {
+              "en": "Match by reference, not only amount: a deposit in transit would have its own reference. Then ledger 12,480.00 − 35.00 − 680.00 = 11,765.00 = bank 12,915.00 − 820.00 − 330.00.",
+              "es": "Empareja por referencia, no solo por importe: un depósito en tránsito tendría su propia referencia. Entonces mayor 12.480,00 − 35,00 − 680,00 = 11.765,00 = banco 12.915,00 − 820,00 − 330,00."
+            },
+            "fix": {
+              "en": "Propose reversing the second DEP-0424 entry, for approval, and ask the AI to show the reference for every item it calls timing.",
+              "es": "Propón revertir el segundo asiento DEP-0424, para aprobación, y pide a la IA que muestre la referencia de cada partida que llame de tiempo."
+            },
+            "lesson": {
+              "en": "A reconciliation that balances can still hide an error; check each item's label.",
+              "es": "Una conciliación que cuadra puede seguir escondiendo un error; revisa la clasificación de cada partida."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "not on the statement yet, so a deposit in transit",
+              "es": "todavía no figura en el extracto, así que es un depósito en tránsito"
+            },
+            "material": {
+              "en": "Apr 24 deposit ref DEP-0424 680.00",
+              "es": "24/4 depósito ref. DEP-0424 680,00"
+            }
+          }
+        }
+      }
+    }
+  ],
+  "exposure": {
+    "isco08": "4311",
+    "gradient": "Exposed: Gradient 4",
+    "mean": 0.64,
+    "highest": [
+      {
+        "task": "Calculating, preparing and issuing bills, invoices, account statements and other financial statements according to established procedures",
+        "score": 0.71
+      },
+      {
+        "task": "Operating computers programmed with accounting software to record, store and analyse information",
+        "score": 0.7
+      },
+      {
+        "task": "Compiling statistical, financial, accounting or auditing reports and tables pertaining to such matters as cash receipts, expenditures, accounts payable and receivable, and profits and losses",
+        "score": 0.64
+      }
+    ],
+    "lowest": [
+      {
+        "task": "Checking figures, postings and documents for correct entry, mathematical accuracy and proper codes",
+        "score": 0.53
+      },
+      {
+        "task": "Classifying, recording and summarizing numerical and financial data to compile and keep financial records, using journals and ledgers or computers",
+        "score": 0.62
+      },
+      {
+        "task": "Compiling statistical, financial, accounting or auditing reports and tables pertaining to such matters as cash receipts, expenditures, accounts payable and receivable, and profits and losses",
+        "score": 0.64
+      }
+    ],
+    "source_id": "ilo-2025-genai-index"
+  },
+  "scenario": {
+    "en": "Practice setting: you work in the accounts office of Maple & Finch Bakery Supply, an invented wholesaler of baking ingredients with 35 staff. Every name, invoice and figure in these exercises is made up.",
+    "es": "Escenario de práctica: trabajas en el área contable de Maple & Finch Bakery Supply, un mayorista inventado de insumos de panadería con 35 personas. Todos los nombres, facturas y cifras de estos ejercicios son inventados."
+  },
+  "sources": [
+    "onet-31-tasks",
+    "onet-31-ratings",
+    "onet-31-titles",
+    "futuro-editorial",
+    "ilo-2025-genai-index"
+  ],
+  "review": {
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": "ISCO: El cruce da 4312 con más frecuencia; 4311 (Accounting and bookkeeping clerks) es el grupo que corresponde a la tarea."
+  }
+}

@@ -1,0 +1,1309 @@
+{
+  "id": "secondary-teacher",
+  "status": "draft",
+  "family": "education",
+  "onet_soc": "25-2031.00",
+  "isco08": "2330",
+  "title": {
+    "en": "Secondary school teacher",
+    "es": "Profesor/a de educación secundaria"
+  },
+  "synonyms": {
+    "en": [
+      "High School Teacher",
+      "Subject Teacher",
+      "Secondary School Teachers, Except Special and Career/Technical Education",
+      "Art Teacher",
+      "English Teacher",
+      "Math Teacher (Mathematics Teacher)",
+      "Music Teacher",
+      "PE Teacher (Physical Education Teacher)",
+      "Science Teacher",
+      "Secondary Teacher",
+      "Social Studies Teacher",
+      "Spanish Teacher",
+      "Teacher",
+      "Accounting Teacher",
+      "After School Teacher",
+      "Algebra Teacher",
+      "Art Educator",
+      "Art Instructor",
+      "Arts and Crafts Teacher",
+      "Athletic Instructor",
+      "Athletics Teacher",
+      "Band Teacher",
+      "Bilingual Teacher",
+      "Biology Teacher",
+      "Ceramics Teacher",
+      "Chemistry Teacher",
+      "Choir Teacher",
+      "Choral Teacher",
+      "Classroom Teacher",
+      "Coach"
+    ],
+    "es": [
+      "profesor de secundaria",
+      "profesora de secundaria",
+      "docente de secundaria",
+      "docente de nivel medio",
+      "docente de educación media",
+      "maestro de secundaria",
+      "maestra de secundaria",
+      "profesor de bachillerato",
+      "profesora de bachillerato",
+      "profesor de instituto",
+      "profesora de instituto",
+      "profesor de liceo",
+      "profesora de liceo",
+      "profesor de ESO",
+      "profesor de preparatoria"
+    ]
+  },
+  "summary": {
+    "en": "Teaches one or more subjects to teenagers: plans lessons, leads the class, keeps order and tracks how each student is doing.",
+    "es": "Enseña una o más materias a adolescentes: planifica las clases, conduce el curso, mantiene el orden y sigue el progreso de cada estudiante."
+  },
+  "tasks": [
+    {
+      "id": "secondary-teacher:t1",
+      "statement": {
+        "en": "Prepare students for later grades by encouraging them to explore learning opportunities and to persevere with challenging tasks.",
+        "es": "Preparar a los estudiantes para los cursos siguientes, animándolos a explorar oportunidades de aprendizaje y a perseverar ante las tareas difíciles."
+      },
+      "onet_task_id": "6650",
+      "onet_importance": 4.34,
+      "source_id": "onet-31-tasks",
+      "mode": "presence",
+      "archetype": "people",
+      "mode_note": {
+        "en": "Encouraging a student depends on knowing them and on the trust you build in person. AI can help you prepare what to say and anticipate how they might react.",
+        "es": "Animar a un/a estudiante depende de conocerlo/a y de la confianza que construyes en persona. La IA puede ayudarte a preparar qué decir y a anticipar cómo podría reaccionar."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Prepare for a conversation that only you can have, using AI to rehearse and anticipate.",
+          "es": "Prepararte para una conversación que solo tú puedes tener, usando la IA para ensayar y anticipar."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "Leo, an invented 10th grader in your algebra class, failed the last two quizzes and says: “I'm just not a math person, I'll switch to the easier course next year.” You have ten minutes with him after class on Friday.",
+          "es": "Leo, un estudiante inventado de 10.º grado de tu clase de álgebra, no aprobó las dos últimas pruebas y dice: «Las matemáticas no son lo mío, el año que viene me paso al curso más fácil». Tienes diez minutos con él después de clase el viernes."
+        },
+        "steps": [
+          {
+            "en": "Read the invented situation: Leo, an invented 10th grader in your algebra class, failed the last two quizzes and says: “I'm just not a math person, I'll switch to the easier course next year.” You have ten minutes with him after class on Friday.",
+            "es": "Lee la situación inventada: Leo, un estudiante inventado de 10.º grado de tu clase de álgebra, no aprobó las dos últimas pruebas y dice: «Las matemáticas no son lo mío, el año que viene me paso al curso más fácil». Tienes diez minutos con él después de clase el viernes."
+          },
+          {
+            "en": "Write what you want the other person to understand or agree to, and what you will not concede.",
+            "es": "Escribe qué quieres que la otra persona entienda o acepte, y en qué no vas a ceder."
+          },
+          {
+            "en": "Ask the assistant to play the other person, with realistic objections, for five exchanges.",
+            "es": "Pídele al asistente que haga de la otra persona, con objeciones realistas, durante cinco intercambios."
+          },
+          {
+            "en": "Write the two sentences that worked best and the objection you weren't ready for.",
+            "es": "Escribe las dos frases que mejor funcionaron y la objeción para la que no estabas preparado/a."
+          }
+        ],
+        "output": {
+          "en": "A one-page preparation note: goal, limits, two key sentences, one hard objection and your answer.",
+          "es": "Una nota de preparación de una página: objetivo, límites, dos frases clave, una objeción difícil y tu respuesta."
+        },
+        "review": {
+          "en": "The real conversation is yours: listen to the actual person, not the rehearsal.",
+          "es": "La conversación real es tuya: escucha a la persona real, no al ensayo."
+        },
+        "success": {
+          "en": "You feel better prepared and have an answer for the hardest objection.",
+          "es": "Te sientes mejor preparado/a y tienes una respuesta para la objeción más difícil."
+        },
+        "mobile": {
+          "en": "Use the voice mode of the assistant's app to rehearse out loud.",
+          "es": "Usa el modo de voz de la app del asistente para ensayar en voz alta."
+        },
+        "prompt": {
+          "en": "Help me rehearse. My role: secondary school teacher. Invented situation: [paste the practice material].\nYou play [the other person], with realistic objections. After five exchanges, stop and tell me: what worked, what sounded defensive, and one objection I haven't answered well.",
+          "es": "Ayúdame a ensayar. Trabajo como profesor/a de educación secundaria. Situación inventada: [pégala].\nTú haces de [la otra persona], con objeciones realistas. Después de cinco intercambios, para y dime: qué funcionó, qué sonó a la defensiva y una objeción que no respondí bien."
+        }
+      }
+    },
+    {
+      "id": "secondary-teacher:t2",
+      "statement": {
+        "en": "Establish and enforce rules for behavior and procedures for maintaining order among students.",
+        "es": "Establecer y sostener normas de convivencia en el aula."
+      },
+      "onet_task_id": "6639",
+      "onet_importance": 4.32,
+      "source_id": "onet-31-tasks",
+      "mode": "presence",
+      "archetype": "people",
+      "mode_note": {
+        "en": "Keeping order happens live, in front of the class, and depends on your judgment in the moment. AI can help you word the rules clearly and rehearse a difficult exchange.",
+        "es": "Mantener el orden ocurre en vivo, frente al curso, y depende de tu criterio en el momento. La IA puede ayudarte a redactar las normas con claridad y a ensayar un intercambio difícil."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Prepare for a conversation that only you can have, using AI to rehearse and anticipate.",
+          "es": "Prepararte para una conversación que solo tú puedes tener, usando la IA para ensayar y anticipar."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "In your invented 9th-grade class, three students keep using their phones during group work after two warnings. Today one of them, Maya, says the rule is unfair because the teacher next door allows phones.",
+          "es": "En tu curso inventado de 9.º grado, tres estudiantes siguen usando el teléfono durante el trabajo en grupo después de dos advertencias. Hoy una de ellas, Maya, dice que la norma es injusta porque el docente del aula de al lado permite los teléfonos."
+        },
+        "steps": [
+          {
+            "en": "Read the invented situation: In your invented 9th-grade class, three students keep using their phones during group work after two warnings. Today one of them, Maya, says the rule is unfair because the teacher next door allows phones.",
+            "es": "Lee la situación inventada: En tu curso inventado de 9.º grado, tres estudiantes siguen usando el teléfono durante el trabajo en grupo después de dos advertencias. Hoy una de ellas, Maya, dice que la norma es injusta porque el docente del aula de al lado permite los teléfonos."
+          },
+          {
+            "en": "Write what you want the other person to understand or agree to, and what you will not concede.",
+            "es": "Escribe qué quieres que la otra persona entienda o acepte, y en qué no vas a ceder."
+          },
+          {
+            "en": "Ask the assistant to play the other person, with realistic objections, for five exchanges.",
+            "es": "Pídele al asistente que haga de la otra persona, con objeciones realistas, durante cinco intercambios."
+          },
+          {
+            "en": "Write the two sentences that worked best and the objection you weren't ready for.",
+            "es": "Escribe las dos frases que mejor funcionaron y la objeción para la que no estabas preparado/a."
+          }
+        ],
+        "output": {
+          "en": "A one-page preparation note: goal, limits, two key sentences, one hard objection and your answer.",
+          "es": "Una nota de preparación de una página: objetivo, límites, dos frases clave, una objeción difícil y tu respuesta."
+        },
+        "review": {
+          "en": "The real conversation is yours: listen to the actual person, not the rehearsal.",
+          "es": "La conversación real es tuya: escucha a la persona real, no al ensayo."
+        },
+        "success": {
+          "en": "You feel better prepared and have an answer for the hardest objection.",
+          "es": "Te sientes mejor preparado/a y tienes una respuesta para la objeción más difícil."
+        },
+        "mobile": {
+          "en": "Use the voice mode of the assistant's app to rehearse out loud.",
+          "es": "Usa el modo de voz de la app del asistente para ensayar en voz alta."
+        },
+        "prompt": {
+          "en": "Help me rehearse. My role: secondary school teacher. Invented situation: [paste the practice material].\nYou play [the other person], with realistic objections. After five exchanges, stop and tell me: what worked, what sounded defensive, and one objection I haven't answered well.",
+          "es": "Ayúdame a ensayar. Trabajo como profesor/a de educación secundaria. Situación inventada: [pégala].\nTú haces de [la otra persona], con objeciones realistas. Después de cinco intercambios, para y dime: qué funcionó, qué sonó a la defensiva y una objeción que no respondí bien."
+        }
+      }
+    },
+    {
+      "id": "secondary-teacher:t3",
+      "statement": {
+        "en": "Instruct through lectures, discussions, and demonstrations in one or more subjects, such as English, mathematics, or social studies.",
+        "es": "Enseñar una o más materias, como lengua, matemáticas o ciencias sociales, mediante exposiciones, debates y demostraciones."
+      },
+      "onet_task_id": "6640",
+      "onet_importance": 4.32,
+      "source_id": "onet-31-tasks",
+      "mode": "presence",
+      "archetype": "explain",
+      "mode_note": {
+        "en": "Teaching a class depends on reading the room and adjusting on the spot. AI can help you prepare explanations, examples and questions, which you check against the curriculum.",
+        "es": "Dar una clase depende de leer al grupo y ajustar sobre la marcha. La IA puede ayudarte a preparar explicaciones, ejemplos y preguntas, que tú compruebas contra el programa."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Prepare a clear explanation or learning material faster, adapted to who will receive it.",
+          "es": "Preparar más rápido una explicación o un material de aprendizaje claro, adaptado a quien lo va a recibir."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "Tomorrow you introduce linear functions to 28 invented 9th graders in a 50-minute period. Last year, half the class confused the slope with the point where the line crosses the y-axis.",
+          "es": "Mañana presentas las funciones lineales a 28 estudiantes inventados de 9.º grado en una clase de 50 minutos. El año pasado, la mitad del curso confundía la pendiente con el punto donde la recta corta el eje y."
+        },
+        "steps": [
+          {
+            "en": "Read the invented case: Tomorrow you introduce linear functions to 28 invented 9th graders in a 50-minute period. Last year, half the class confused the slope with the point where the line crosses the y-axis.",
+            "es": "Lee el caso inventado: Mañana presentas las funciones lineales a 28 estudiantes inventados de 9.º grado en una clase de 50 minutos. El año pasado, la mitad del curso confundía la pendiente con el punto donde la recta corta el eje y."
+          },
+          {
+            "en": "Write who the audience is and what they must be able to do afterwards.",
+            "es": "Escribe quién es el público y qué tiene que poder hacer después."
+          },
+          {
+            "en": "Ask the assistant for an explanation at that level, with one example and three check questions.",
+            "es": "Pídele al asistente una explicación a ese nivel, con un ejemplo y tres preguntas de comprobación."
+          },
+          {
+            "en": "Correct anything inaccurate or too generic using your own experience, and add one real-world tip of yours.",
+            "es": "Corrige con tu experiencia lo que sea inexacto o demasiado genérico, y agrega un consejo práctico tuyo."
+          }
+        ],
+        "output": {
+          "en": "A one-page explanation with an example, three check questions and your own tip.",
+          "es": "Una explicación de una página con un ejemplo, tres preguntas de comprobación y tu consejo propio."
+        },
+        "review": {
+          "en": "Verify every rule or fact against your organization's actual guidance (or a public official source).",
+          "es": "Verifica cada regla o dato contra la guía real de tu organización (o una fuente oficial pública)."
+        },
+        "success": {
+          "en": "A person at that level could follow it, and nothing in it contradicts the official guidance.",
+          "es": "Una persona de ese nivel podría seguirla, y nada de lo que dice contradice la guía oficial."
+        },
+        "mobile": {
+          "en": "Ask for the explanation in short paragraphs and edit it in your notes app.",
+          "es": "Pide la explicación en párrafos cortos y edítala en tu app de notas."
+        },
+        "prompt": {
+          "en": "My role: secondary school teacher. I need to explain [topic] to [audience and their level].\nInvented case to use as the example: [paste the practice material].\nWrite a clear explanation (max 250 words), one worked example and three questions to check understanding. Mark anything that depends on local rules so I can verify it.",
+          "es": "Trabajo como profesor/a de educación secundaria. Necesito explicarle [tema] a [público y su nivel].\nCaso inventado para usar de ejemplo: [pega el material de práctica].\nEscribe una explicación clara (máximo 250 palabras), un ejemplo resuelto y tres preguntas para comprobar que se entendió. Marca todo lo que dependa de reglas locales para que yo lo verifique."
+        }
+      }
+    },
+    {
+      "id": "secondary-teacher:t4",
+      "statement": {
+        "en": "Prepare materials and classrooms for class activities.",
+        "es": "Preparar los materiales y el aula para las actividades de clase."
+      },
+      "onet_task_id": "6643",
+      "onet_importance": 4.3,
+      "source_id": "onet-31-tasks",
+      "mode": "assist",
+      "archetype": "plan",
+      "mode_note": {
+        "en": "AI can draft a materials list and a setup plan for an activity in minutes. You adjust it to the room, the equipment you actually have and the time available.",
+        "es": "La IA puede armar en minutos una lista de materiales y un plan de preparación para una actividad. Tú lo ajustas al aula, al equipamiento que realmente tienes y al tiempo disponible."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Get a first plan or schedule on paper quickly, then fix it with what only you know.",
+          "es": "Tener rápido un primer plan o cronograma por escrito, y corregirlo con lo que solo tú sabes."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "On Thursday, 26 invented students rotate through four lab stations for a density experiment in a 55-minute period. You have 7 scales and one sink, and another teacher uses the room until 5 minutes before your class.",
+          "es": "El jueves, 26 estudiantes inventados rotan por cuatro estaciones de laboratorio para un experimento de densidad en una clase de 55 minutos. Tienes 7 balanzas y un solo fregadero, y otro docente usa el aula hasta 5 minutos antes de tu clase."
+        },
+        "steps": [
+          {
+            "en": "Read the invented situation: On Thursday, 26 invented students rotate through four lab stations for a density experiment in a 55-minute period. You have 7 scales and one sink, and another teacher uses the room until 5 minutes before your class.",
+            "es": "Lee la situación inventada: El jueves, 26 estudiantes inventados rotan por cuatro estaciones de laboratorio para un experimento de densidad en una clase de 55 minutos. Tienes 7 balanzas y un solo fregadero, y otro docente usa el aula hasta 5 minutos antes de tu clase."
+          },
+          {
+            "en": "List the constraints you know from experience (people, deadlines, dependencies) that are not written there.",
+            "es": "Lista las restricciones que conoces por experiencia (personas, plazos, dependencias) que no están escritas ahí."
+          },
+          {
+            "en": "Ask the assistant for a step-by-step plan with dates and owners, including your constraints.",
+            "es": "Pídele al asistente un plan paso a paso con fechas y responsables, incluyendo tus restricciones."
+          },
+          {
+            "en": "Mark each step: realistic, needs change, or missing something. Fix the plan.",
+            "es": "Marca cada paso: realista, hay que cambiarlo o le falta algo. Corrige el plan."
+          }
+        ],
+        "output": {
+          "en": "A corrected plan with dates, owners and one risk per step.",
+          "es": "Un plan corregido con fechas, responsables y un riesgo por paso."
+        },
+        "review": {
+          "en": "Check dates against the calendar and that no person is assigned two things at once.",
+          "es": "Revisa las fechas contra el calendario y que nadie tenga dos cosas asignadas a la vez."
+        },
+        "success": {
+          "en": "You would actually use this plan, and you can name the step the AI got wrong.",
+          "es": "Usarías de verdad este plan, y puedes señalar el paso en que se equivocó la IA."
+        },
+        "mobile": {
+          "en": "Ask for the plan as a short numbered list that fits on a phone screen.",
+          "es": "Pide el plan como una lista numerada corta que entre en la pantalla del celular."
+        },
+        "prompt": {
+          "en": "My role: secondary school teacher. The task: prepare materials and classrooms for class activities.\nInvented situation: [paste the practice material].\nKnown constraints: [people, deadlines, dependencies].\nMake a step-by-step plan with dates, an owner per step and the main risk of each step. Ask me one question first if anything essential is missing.",
+          "es": "Ayuda a una persona que trabaja como profesor/a de educación secundaria con esta tarea: preparar los materiales y el aula para las actividades de clase.\nSituación inventada: [pégala].\nRestricciones conocidas: [personas, plazos, dependencias].\nArma un plan paso a paso con fechas, un responsable por paso y el riesgo principal de cada paso. Hazme primero una pregunta si falta algo esencial."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Turn a lab activity into a setup plan and materials list that fits the room, the equipment and the minutes you really have.",
+          "es": "Convertir una actividad de laboratorio en un plan de preparación y una lista de materiales que encajen con el aula, el equipamiento y los minutos que realmente tienes."
+        },
+        "skills": [
+          "procedure",
+          "brief"
+        ],
+        "prerequisites": [
+          "brief"
+        ],
+        "assist": {
+          "en": "An AI assistant can draft a materials list per station, a rotation timetable and a setup checklist from a short description of the activity, and redo them in seconds when you change a constraint.",
+          "es": "Un asistente de IA puede armar una lista de materiales por estación, un horario de rotación y una lista de preparación a partir de una descripción breve de la actividad, y rehacerlos en segundos cuando cambias una condición."
+        },
+        "human_responsibility": {
+          "en": "You count the equipment yourself, check the plan against the real room, set the safety rules and decide what happens if a station falls behind.",
+          "es": "Tú cuentas el equipamiento, compruebas el plan contra el aula real, fijas las normas de seguridad y decides qué pasa si una estación se atrasa."
+        },
+        "practice_data": {
+          "en": "Density lab (invented), Thursday, period 3 (11:05–12:00), Room S-12, Westbrook High.\nClass: 26 students, 9th grade; you want groups of 3 or 4.\nEquipment you counted: 7 scales, 4 graduated cylinders (100 ml), 1 overflow can, 2 trays of objects (metal cubes, wooden blocks, plastic pieces), 1 sink.\nStation 1: mass and size of regular solids (scale and ruler).\nStation 2: volume by water displacement (needs water).\nStation 3: density of three liquids: water, cooking oil, salt water (needs water).\nStation 4: predict sink or float, then test.\nAnother class uses the room until 11:00: you have 5 minutes to set up.\nScience department rule: liquids are poured only at the bench next to the sink.\nEach change of station takes about 2 minutes.",
+          "es": "Laboratorio de densidad (inventado), jueves, 3.ª hora (11:05–12:00), aula S-12, Westbrook High.\nCurso: 26 estudiantes de 9.º grado; quieres grupos de 3 o 4.\nEquipamiento que contaste: 7 balanzas, 4 probetas (100 ml), 1 vaso de desborde, 2 bandejas de objetos (cubos de metal, bloques de madera, piezas de plástico), 1 fregadero.\nEstación 1: masa y medidas de sólidos regulares (balanza y regla).\nEstación 2: volumen por desplazamiento de agua (necesita agua).\nEstación 3: densidad de tres líquidos: agua, aceite de cocina, agua con sal (necesita agua).\nEstación 4: predecir si flota o se hunde, y luego probar.\nOtro curso usa el aula hasta las 11:00: tienes 5 minutos para preparar.\nNorma del departamento de ciencias: los líquidos se sirven solo en la mesa de trabajo junto al fregadero.\nCada cambio de estación lleva unos 2 minutos."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example): 7 groups (five of 4, two of 3), two groups per station, one at station 4. Timing: 5 min intro · four rounds of 8 min + 2 min to move · 10 min wrap-up = 55 min. The day before: each station packed in a labeled box. In the 5 minutes: place the boxes and fill the cylinders at the sink. Each group carries its own scale, so 7 scales are enough. Stations 2 and 3 both sit at the sink bench. The AI’s first draft gave every station 2 scales (8 in total, one more than you have) and put the liquids station by the window; counting and the department rule caught both.",
+          "es": "Ejemplo (ejemplo de FUTURO): 7 grupos (cinco de 4 y dos de 3), dos por estación y uno en la 4. Tiempos: 5 min de introducción · cuatro rondas de 8 min + 2 min para cambiar · 10 min de cierre = 55 min. El día anterior: cada estación en una caja rotulada. En los 5 minutos: ubicar las cajas y llenar las probetas. Cada grupo lleva su balanza: 7 alcanzan. Las estaciones 2 y 3 van en la mesa de trabajo del fregadero. El primer borrador de la IA daba 2 balanzas por estación (8, una más de las que hay) y ponía los líquidos junto a la ventana; contar y la norma del departamento detectaron las dos cosas."
+        },
+        "common_mistakes": [
+          {
+            "en": "Trusting the AI’s equipment count instead of counting what is really in the room.",
+            "es": "Confiar en el conteo de equipamiento de la IA en lugar de contar lo que realmente hay en el aula."
+          },
+          {
+            "en": "A timetable that adds up on paper but leaves no time to move, clean up or close the lesson.",
+            "es": "Un horario que cierra en el papel pero no deja tiempo para cambiar de estación, limpiar o cerrar la clase."
+          },
+          {
+            "en": "Placing water stations away from the sink, against the department’s safety rule.",
+            "es": "Ubicar las estaciones con agua lejos del fregadero, en contra de la norma de seguridad del departamento."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "The times add up to exactly 55 minutes, including moving and wrap-up.",
+            "es": "Los tiempos suman exactamente 55 minutos, con los cambios y el cierre incluidos."
+          },
+          {
+            "en": "No station needs more of any item than you counted.",
+            "es": "Ninguna estación necesita más unidades de algo de las que contaste."
+          },
+          {
+            "en": "Every liquid is handled only at the sink bench.",
+            "es": "Todos los líquidos se manejan solo en la mesa de trabajo del fregadero."
+          },
+          {
+            "en": "The 5-minute setup fits on a short list a colleague could follow.",
+            "es": "La preparación de 5 minutos entra en una lista corta que un/a colega podría seguir."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Make the lab robust: a station card students can follow without you, plus a plan B for two things that can go wrong.",
+            "es": "Hacer que el laboratorio aguante imprevistos: una tarjeta por estación que el curso pueda seguir sin ti, más un plan B para dos cosas que pueden fallar."
+          },
+          "steps": [
+            {
+              "en": "Ask for one card per station: task, steps, safety rule and what to record, under 80 words each.",
+              "es": "Pide una tarjeta por estación: consigna, pasos, norma de seguridad y qué registrar, en menos de 80 palabras cada una."
+            },
+            {
+              "en": "Ask for two plan B versions: the sink is out of order, and the room is handed over 5 minutes late.",
+              "es": "Pide dos versiones de plan B: el fregadero no funciona, y el aula se libera 5 minutos tarde."
+            },
+            {
+              "en": "Check each card against your equipment list and remove anything you don’t have.",
+              "es": "Revisa cada tarjeta contra tu lista de equipamiento y quita todo lo que no tengas."
+            }
+          ],
+          "prompt": {
+            "en": "I teach [subject, grade] in a [length]-minute period. Stations: [what happens at each]. Equipment I counted: [items with quantities]. Room rules: [safety rules]. Setup time: [minutes]. Write (1) a rotation timetable that adds up exactly, (2) one student card per station under 80 words, (3) a plan B if [what fails]. Use only the equipment listed; if something is missing, say so instead of adding it.",
+            "es": "Enseño [materia, grado] en clases de [duración] minutos. Estaciones: [qué pasa en cada una]. Equipamiento que conté: [elementos con cantidades]. Normas del aula: [normas de seguridad]. Tiempo de preparación: [minutos]. Escribe (1) un horario de rotación que sume exacto, (2) una tarjeta para estudiantes por estación, de menos de 80 palabras, (3) un plan B si [qué falla]. Usa solo el equipamiento de la lista; si falta algo, dilo en lugar de agregarlo."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Plan your next real practical activity with a tool your school has approved, describing the class only by size and grade, and walk through the room with the plan before the lesson.",
+            "es": "Planifica tu próxima actividad práctica real con una herramienta que tu escuela aprobó, describiendo el curso solo por cantidad y grado, y recorre el aula con el plan antes de la clase."
+          },
+          "simulated": {
+            "en": "Invent a second activity (for example, a 3-station measuring lab for 30 students with only 5 rulers) and plan it the same way.",
+            "es": "Inventa una segunda actividad (por ejemplo, un laboratorio de medición de 3 estaciones para 30 estudiantes con solo 5 reglas) y planifícala de la misma manera."
+          }
+        },
+        "privacy": {
+          "en": "Never paste student names, allergies or health information, or seating plans with names; describe the class by size and grade only.",
+          "es": "Nunca pegues nombres de estudiantes, alergias o información de salud, ni planos de asientos con nombres; describe el curso solo por cantidad y grado."
+        },
+        "starter_prompt": {
+          "en": "I work as a secondary school science teacher and I'm practising with an invented lab lesson. Help me draft a setup plan and materials list.\nUsing only the class size, equipment count, stations, times and department rule below:\n1) Propose groups and a rotation, and show that the minutes add up to the period, including moving between stations.\n2) List what each station needs and check the totals against the equipment I counted.\n3) Say where each station goes and which rule applies.\nThis is a draft I will check in the real room. End by telling me what you are least sure about.\n\n{material}",
+          "es": "Trabajo como profesor/a de ciencias en secundaria y estoy practicando con una clase de laboratorio inventada. Ayúdame a armar un plan de preparación y una lista de materiales.\nUsando solo el tamaño del curso, el equipamiento contado, las estaciones, los horarios y la norma del departamento que siguen:\n1) Propón grupos y una rotación, y muestra que los minutos suman el total de la hora, incluidos los cambios de estación.\n2) Lista lo que necesita cada estación y compara los totales con el equipamiento que conté.\n3) Indica dónde va cada estación y qué norma se aplica.\nEs un borrador que voy a revisar en el aula real. Termina diciéndome de qué estás menos seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "contradiction",
+          "ai_answer": {
+            "en": "Setup plan, density lab, period 3 (11:05–12:00, 55 minutes):\nGroups: 26 students = five groups of 4 + two groups of 3, so 7 groups: two each at stations 1, 2 and 3, one at station 4.\nTiming: 5 min intro + four rounds of 8 min plus 2 min to move (40 min) + 10 min wrap-up = 55 min.\nEquipment per station:\nStation 1: 2 scales, rulers, objects from tray 1.\nStation 2: 2 scales, 2 graduated cylinders, the overflow can.\nStation 3: 2 scales, 2 graduated cylinders, the three liquids.\nStation 4: 2 scales, objects from tray 2.\nCylinders: 4 of 4 used.\nPlacement: stations 2 and 3 at the bench next to the sink, as the department rule on liquids requires.\nBefore the lesson: pack each station in a labeled box the day before; in the 5 minutes, place the boxes and fill the cylinders at the sink.\nLeast sure: whether 8 minutes is enough for station 3.",
+            "es": "Plan de preparación, laboratorio de densidad, 3.ª hora (11:05–12:00, 55 minutos):\nGrupos: 26 estudiantes = cinco grupos de 4 + dos grupos de 3, o sea 7 grupos: dos en cada una de las estaciones 1, 2 y 3, y uno en la estación 4.\nTiempos: 5 min de introducción + cuatro rondas de 8 min más 2 min de cambio (40 min) + 10 min de cierre = 55 min.\nEquipamiento por estación:\nEstación 1: 2 balanzas, reglas, objetos de la bandeja 1.\nEstación 2: 2 balanzas, 2 probetas, el vaso de desborde.\nEstación 3: 2 balanzas, 2 probetas, los tres líquidos.\nEstación 4: 2 balanzas, objetos de la bandeja 2.\nProbetas: 4 de 4 en uso.\nUbicación: estaciones 2 y 3 en la mesa junto al fregadero, por la norma sobre líquidos.\nAntes de la clase: el día anterior, cada estación en una caja con etiqueta; en los 5 minutos, ubicar las cajas y llenar las probetas en el fregadero.\nMenos seguro: si 8 minutos alcanzan para la estación 3."
+          },
+          "question": {
+            "en": "What did the AI get wrong in this plan?",
+            "es": "¿En qué se equivocó la IA en este plan?"
+          },
+          "options": [
+            {
+              "en": "The timing doesn't fit: 5 + 40 + 10 = 55 minutes, but the period is only 50 minutes long.",
+              "es": "Los tiempos no cierran: 5 + 40 + 10 = 55 minutos, pero la hora dura solo 50 minutos."
+            },
+            {
+              "en": "It gives every station 2 scales, 8 in total, but you counted only 7 scales.",
+              "es": "Le da 2 balanzas a cada estación, 8 en total, pero contaste solo 7 balanzas."
+            },
+            {
+              "en": "It put stations 2 and 3 together at the sink bench; water stations should be spread around the room.",
+              "es": "Puso las estaciones 2 y 3 juntas en la mesa del fregadero; las estaciones con agua deberían repartirse por el aula."
+            }
+          ],
+          "correct": 1,
+          "feedback": {
+            "what": {
+              "en": "Each of the four stations gets 2 scales: 2 + 2 + 2 + 2 = 8. Your count says 7 scales. It checked the cylinders (4 of 4) but never totaled the scales.",
+              "es": "Cada una de las cuatro estaciones recibe 2 balanzas: 2 + 2 + 2 + 2 = 8. Tu conteo dice 7 balanzas. Revisó las probetas (4 de 4) pero nunca sumó las balanzas."
+            },
+            "why": {
+              "en": "With 5 minutes to set up, discovering a missing scale at 11:03 means one station starts short and the rotation slips for every group.",
+              "es": "Con 5 minutos para preparar, descubrir a las 11:03 que falta una balanza significa que una estación arranca incompleta y la rotación se atrasa para todos los grupos."
+            },
+            "check": {
+              "en": "Add up every item across the station lists and compare each total with your count: scales 8 vs 7, cylinders 4 vs 4, overflow can 1 vs 1.",
+              "es": "Suma cada elemento de todas las listas de estaciones y compara cada total con tu conteo: balanzas 8 contra 7, probetas 4 contra 4, vaso de desborde 1 contra 1."
+            },
+            "fix": {
+              "en": "Give station 4, or station 2, a single scale, or have each group carry its own scale, and ask the AI to show a total for every item against your count.",
+              "es": "Deja una sola balanza en la estación 4 o en la 2, o haz que cada grupo lleve su propia balanza, y pídele a la IA un total de cada elemento comparado con tu conteo."
+            },
+            "lesson": {
+              "en": "Total every item in a plan and compare it with what is really in the room.",
+              "es": "Suma cada elemento del plan y compáralo con lo que hay de verdad en el aula."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "Station 4: 2 scales, objects from tray 2.",
+              "es": "Estación 4: 2 balanzas, objetos de la bandeja 2."
+            },
+            "material": {
+              "en": "7 scales",
+              "es": "7 balanzas"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "secondary-teacher:t5",
+      "statement": {
+        "en": "Adapt teaching methods and instructional materials to meet students' varying needs and interests.",
+        "es": "Adaptar los métodos de enseñanza y los materiales didácticos a las distintas necesidades e intereses de los estudiantes."
+      },
+      "onet_task_id": "6644",
+      "onet_importance": 4.24,
+      "source_id": "onet-31-tasks",
+      "mode": "assist",
+      "archetype": "explain",
+      "mode_note": {
+        "en": "AI can quickly draft simpler and more challenging versions of the same material. You check that the content stays accurate and that every version still aims at the same learning goal.",
+        "es": "La IA puede preparar rápido versiones más simples y más exigentes del mismo material. Tú compruebas que el contenido siga siendo correcto y que cada versión apunte al mismo objetivo de aprendizaje."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Prepare a clear explanation or learning material faster, adapted to who will receive it.",
+          "es": "Preparar más rápido una explicación o un material de aprendizaje claro, adaptado a quien lo va a recibir."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "An invented 600-word article on water scarcity for your 10th-grade class. Two students read well below grade level, one is still learning English, and three finished last week's reading in half the time.",
+          "es": "Un artículo inventado de 600 palabras sobre la escasez de agua para tu curso de 10.º grado. Dos estudiantes leen muy por debajo del nivel esperado, una todavía está aprendiendo el idioma y tres terminaron la lectura de la semana pasada en la mitad del tiempo."
+        },
+        "steps": [
+          {
+            "en": "Read the invented case: An invented 600-word article on water scarcity for your 10th-grade class. Two students read well below grade level, one is still learning English, and three finished last week's reading in half the time.",
+            "es": "Lee el caso inventado: Un artículo inventado de 600 palabras sobre la escasez de agua para tu curso de 10.º grado. Dos estudiantes leen muy por debajo del nivel esperado, una todavía está aprendiendo el idioma y tres terminaron la lectura de la semana pasada en la mitad del tiempo."
+          },
+          {
+            "en": "Write who the audience is and what they must be able to do afterwards.",
+            "es": "Escribe quién es el público y qué tiene que poder hacer después."
+          },
+          {
+            "en": "Ask the assistant for an explanation at that level, with one example and three check questions.",
+            "es": "Pídele al asistente una explicación a ese nivel, con un ejemplo y tres preguntas de comprobación."
+          },
+          {
+            "en": "Correct anything inaccurate or too generic using your own experience, and add one real-world tip of yours.",
+            "es": "Corrige con tu experiencia lo que sea inexacto o demasiado genérico, y agrega un consejo práctico tuyo."
+          }
+        ],
+        "output": {
+          "en": "A one-page explanation with an example, three check questions and your own tip.",
+          "es": "Una explicación de una página con un ejemplo, tres preguntas de comprobación y tu consejo propio."
+        },
+        "review": {
+          "en": "Verify every rule or fact against your organization's actual guidance (or a public official source).",
+          "es": "Verifica cada regla o dato contra la guía real de tu organización (o una fuente oficial pública)."
+        },
+        "success": {
+          "en": "A person at that level could follow it, and nothing in it contradicts the official guidance.",
+          "es": "Una persona de ese nivel podría seguirla, y nada de lo que dice contradice la guía oficial."
+        },
+        "mobile": {
+          "en": "Ask for the explanation in short paragraphs and edit it in your notes app.",
+          "es": "Pide la explicación en párrafos cortos y edítala en tu app de notas."
+        },
+        "prompt": {
+          "en": "My role: secondary school teacher. I need to explain [topic] to [audience and their level].\nInvented case to use as the example: [paste the practice material].\nWrite a clear explanation (max 250 words), one worked example and three questions to check understanding. Mark anything that depends on local rules so I can verify it.",
+          "es": "Trabajo como profesor/a de educación secundaria. Necesito explicarle [tema] a [público y su nivel].\nCaso inventado para usar de ejemplo: [pega el material de práctica].\nEscribe una explicación clara (máximo 250 palabras), un ejemplo resuelto y tres preguntas para comprobar que se entendió. Marca todo lo que dependa de reglas locales para que yo lo verifique."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Prepare simpler and more demanding versions of the same reading quickly, and check that every version stays accurate and aims at the same goal.",
+          "es": "Preparar rápido versiones más simples y más exigentes de la misma lectura, y comprobar que todas sigan siendo correctas y apunten al mismo objetivo."
+        },
+        "skills": [
+          "brief",
+          "verify"
+        ],
+        "prerequisites": [
+          "brief",
+          "privacy"
+        ],
+        "assist": {
+          "en": "An AI assistant can rewrite a text at a lower reading level, add a short glossary or key terms in another language, and draft an extension task, all in a few minutes.",
+          "es": "Un asistente de IA puede reescribir un texto con un nivel de lectura más accesible, agregar un glosario breve o términos clave en otro idioma y redactar una tarea de ampliación, todo en pocos minutos."
+        },
+        "human_responsibility": {
+          "en": "You check that every figure and idea survives the rewrite, that all versions lead to the same final question, and you decide who gets which version without labeling anyone in front of the class.",
+          "es": "Tú compruebas que cada cifra e idea sobreviva a la reescritura, que todas las versiones lleven a la misma pregunta final, y decides quién recibe cada versión sin etiquetar a nadie frente al curso."
+        },
+        "practice_data": {
+          "en": "Article excerpt (invented), “Running Dry”: “After three years of low rainfall, the reservoir in the town of Carrow fell to 31% of capacity in August. The council limited garden watering to two evenings a week. Farmers, who use 68% of the region’s water, say the rules fall unfairly on households while farms face no limits. Engineers propose a water-recycling plant that would cost USD 40 million and supply 15% of the town’s needs by 2030.”\nLearning goal for everyone: explain two causes of water scarcity and evaluate one proposed solution with evidence from the text.\nStudents (codes only): R-03 and R-11 read well below grade level; L-07 is learning English and knows science vocabulary in her first language; A-02, A-15 and A-21 finished last week’s reading in half the time.\nTime: 45 minutes of reading, then one shared class discussion.",
+          "es": "Fragmento del artículo (inventado), «Sin agua»: «Después de tres años de pocas lluvias, el embalse del pueblo de Carrow bajó al 31 % de su capacidad en agosto. El concejo limitó el riego de jardines a dos tardes por semana. Los agricultores, que usan el 68 % del agua de la región, dicen que las normas caen injustamente sobre los hogares mientras las granjas no tienen límites. Los ingenieros proponen una planta de reciclaje de agua que costaría USD 40 millones y cubriría el 15 % de lo que necesita el pueblo para 2030.»\nObjetivo para todo el curso: explicar dos causas de la escasez de agua y evaluar una solución propuesta con evidencia del texto.\nEstudiantes (solo códigos): R-03 y R-11 leen muy por debajo del nivel esperado; L-07 está aprendiendo el idioma y conoce el vocabulario científico en su lengua materna; A-02, A-15 y A-21 terminaron la lectura de la semana pasada en la mitad del tiempo.\nTiempo: 45 minutos de lectura y después una discusión común."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example), version for R-03 and R-11: “After three dry years, Carrow is short of water. In August its reservoir (a lake that stores water) was only 31% full. People can now water gardens only two evenings a week. Farmers use 68 of every 100 liters of the region’s water. Engineers want a USD 40 million plant to clean and reuse water.” Same final question for all versions: which solution would you choose, and what in the text supports it? The AI’s first simple version said farmers use “almost all” the water and dropped the plant’s cost, so students couldn’t weigh the solution; comparing with the original restored both.",
+          "es": "Ejemplo (ejemplo de FUTURO), versión para R-03 y R-11: «Después de tres años secos, a Carrow le falta agua. En agosto su embalse (un lago que guarda agua) estaba al 31 %. Se riegan los jardines solo dos tardes por semana. Los agricultores usan 68 de cada 100 litros de la región. Los ingenieros quieren una planta de USD 40 millones para limpiar y reutilizar el agua.» Misma pregunta final para todas: ¿qué solución elegirías y qué parte del texto la respalda? La primera versión de la IA decía que los agricultores usan «casi toda» el agua y omitía el costo de la planta, así que no se podía evaluar la solución; comparar con el original recuperó ambos datos."
+        },
+        "common_mistakes": [
+          {
+            "en": "Simplifying so much that the version no longer lets students reach the learning goal.",
+            "es": "Simplificar tanto que la versión ya no permite alcanzar el objetivo de aprendizaje."
+          },
+          {
+            "en": "Not checking figures: rewrites often round, change or drop numbers.",
+            "es": "No revisar las cifras: al reescribir, la IA suele redondear, cambiar u omitir números."
+          },
+          {
+            "en": "Making the advanced version longer instead of more demanding.",
+            "es": "Hacer la versión avanzada más larga en lugar de más exigente."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Every figure in each version matches the original.",
+            "es": "Cada cifra de cada versión coincide con el original."
+          },
+          {
+            "en": "All versions end with the same final question.",
+            "es": "Todas las versiones terminan con la misma pregunta final."
+          },
+          {
+            "en": "The simpler version keeps the key terms, each with a short explanation.",
+            "es": "La versión más simple conserva los términos clave, cada uno con una explicación breve."
+          },
+          {
+            "en": "You could hand out any version without it saying “easy” or “for weak readers”.",
+            "es": "Podrías repartir cualquier versión sin que diga «fácil» o «para quienes leen peor»."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Design one lesson where three groups work on different versions but meet in a shared task, with a quick check that shows whether each version worked.",
+            "es": "Diseñar una clase en la que tres grupos trabajen con versiones distintas pero se encuentren en una tarea común, con un control rápido que muestre si cada versión funcionó."
+          },
+          "steps": [
+            {
+              "en": "Ask for three versions plus a glossary of five key terms in the student’s first language, and have a colleague or a dictionary confirm the translations.",
+              "es": "Pide tres versiones más un glosario de cinco términos clave en la lengua materna de la estudiante, y confirma las traducciones con un/a colega o un diccionario."
+            },
+            {
+              "en": "Write one shared discussion task and one exit question that every version prepares students to answer.",
+              "es": "Escribe una tarea de discusión común y una pregunta de salida que todas las versiones preparen para responder."
+            },
+            {
+              "en": "Invent six exit answers (two per version) and decide what each would tell you to change next time.",
+              "es": "Inventa seis respuestas de salida (dos por versión) y decide qué te diría cada una que cambies la próxima vez."
+            }
+          ],
+          "prompt": {
+            "en": "Source text (invented): [text]. Learning goal for everyone: [goal]. Make three versions: (1) reading level [level], keeping these key terms with short explanations: [terms]; (2) the original with a glossary of [terms] in [language]; (3) an extension that asks students to [higher-order task], not just read more. Keep every figure exactly as in the source. End each version with this question: [question]. Then list every figure you used so I can check it.",
+            "es": "Texto fuente (inventado): [texto]. Objetivo para todo el curso: [objetivo]. Haz tres versiones: (1) nivel de lectura [nivel], conservando estos términos clave con explicaciones breves: [términos]; (2) el original con un glosario de [términos] en [idioma]; (3) una ampliación que pida [tarea de mayor exigencia], no solo leer más. Mantén cada cifra exactamente como en el texto fuente. Termina cada versión con esta pregunta: [pregunta]. Después lista cada cifra que usaste para que la compruebe."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Adapt one reading for your next unit in a tool your school has approved, pasting only the text (no information about students), and check every figure before you print.",
+            "es": "Adapta una lectura para tu próxima unidad en una herramienta que tu escuela aprobó, pegando solo el texto (nada sobre tus estudiantes), y comprueba cada cifra antes de imprimir."
+          },
+          "simulated": {
+            "en": "Invent a 200-word text on another topic and three reader profiles identified by code, and adapt it the same way.",
+            "es": "Inventa un texto de 200 palabras sobre otro tema y tres perfiles de lectura identificados con un código, y adáptalo de la misma manera."
+          }
+        },
+        "privacy": {
+          "en": "Never paste students’ names together with their learning needs, support plans, diagnoses or language background; describe needs in general terms.",
+          "es": "Nunca pegues nombres de estudiantes junto con sus necesidades de aprendizaje, planes de apoyo, diagnósticos o idioma de origen; describe las necesidades en términos generales."
+        },
+        "starter_prompt": {
+          "en": "I work as a secondary school teacher and I'm practising with an invented reading and students identified only by codes. Help me prepare versions of the same text.\nWrite a simpler version, support for a student who is learning the language, and a more demanding task, all aimed at the same learning goal and ending with the same final question.\nKeep every figure and idea students need for the goal; list any figure you changed, rounded or dropped, quoting the original sentence.\nDon't label or judge students; I decide who gets which version.\nEnd by telling me what you are least sure about.\n\n{material}",
+          "es": "Trabajo como profesor/a de secundaria y estoy practicando con una lectura inventada y estudiantes identificados solo con códigos. Ayúdame a preparar versiones del mismo texto.\nEscribe una versión más simple, un apoyo para una estudiante que está aprendiendo el idioma y una tarea más exigente, todas con el mismo objetivo y con la misma pregunta final.\nMantén cada cifra e idea que se necesita para el objetivo; lista cualquier cifra que hayas cambiado, redondeado u omitido, citando la oración original.\nNo etiquetes ni juzgues a nadie; yo decido quién recibe cada versión.\nTermina diciéndome de qué estás menos seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "misinterpretation",
+          "ai_answer": {
+            "en": "Three versions, same goal and same final question.\nSimpler version (R-03, R-11): “Carrow has had three dry years. In August its reservoir, a lake that stores water, was only 31% full. Now people can water gardens only two evenings a week. Farmers use almost all of the region's water. Engineers want to build a plant that cleans and reuses water. It would cost USD 40 million and give the town 15% of the water it needs by 2030.”\nL-07: the original text plus a short glossary (reservoir, capacity, recycling) with space to write each word in her first language.\nMore demanding (A-02, A-15, A-21): the original text plus a task: compare the plant's cost with the share of water it would supply, and weigh the farmers' complaint against the household limits.\nFinal question for everyone: Which solution would you choose, and what in the text supports it?\nFigures changed: none.\nLeast sure: whether 45 minutes is enough for the more demanding task.",
+            "es": "Tres versiones, mismo objetivo y misma pregunta final.\nVersión más simple (R-03, R-11): «Carrow tuvo tres años secos. En agosto, su embalse, un lago que guarda agua, estaba solo al 31 %. Ahora la gente puede regar los jardines solo dos tardes por semana. Los agricultores usan casi toda el agua de la región. Los ingenieros quieren construir una planta que limpia el agua y la vuelve a usar. Costaría USD 40 millones y daría al pueblo el 15 % del agua que necesita para 2030.»\nL-07: el texto original más un glosario (embalse, capacidad, reciclaje) con espacio para cada palabra en su lengua materna.\nMás exigente (A-02, A-15, A-21): el texto original más una tarea: comparar el costo de la planta con la parte del agua que aportaría, y sopesar la queja de los agricultores frente a los límites a los hogares.\nPregunta final para todo el curso: ¿Qué solución elegirías y qué parte del texto lo respalda?\nCifras cambiadas: ninguna.\nMenos seguro: si 45 minutos alcanzan para la tarea más exigente."
+          },
+          "question": {
+            "en": "What did the AI get wrong in these versions?",
+            "es": "¿En qué se equivocó la IA en estas versiones?"
+          },
+          "options": [
+            {
+              "en": "The simpler version says farmers use “almost all” the water; the article says 68%, and the AI still reports “figures changed: none”.",
+              "es": "La versión simple dice que los agricultores usan «casi toda» el agua; el artículo dice 68 %, y aun así la IA informa «cifras cambiadas: ninguna»."
+            },
+            {
+              "en": "The simpler version says the reservoir was 31% full; the article says it fell by 31%.",
+              "es": "La versión simple dice que el embalse estaba al 31 %; el artículo dice que bajó un 31 %."
+            },
+            {
+              "en": "The more demanding group gets a different final question from the rest of the class.",
+              "es": "El grupo de la tarea más exigente recibe una pregunta final distinta a la del resto del curso."
+            }
+          ],
+          "correct": 0,
+          "feedback": {
+            "what": {
+              "en": "The simpler version turns “Farmers, who use 68% of the region's water” into “almost all of the region's water”, and the AI's own list says no figure was changed.",
+              "es": "La versión simple convierte «Los agricultores, que usan el 68 % del agua de la región» en «casi toda el agua de la región», y la propia lista de la IA dice que no cambió ninguna cifra."
+            },
+            "why": {
+              "en": "The goal asks students to use evidence from the text. Students with the simpler version would argue from a figure that isn't true, so the discussion starts unequal.",
+              "es": "El objetivo pide usar evidencia del texto. Quienes reciban la versión simple argumentarían con una cifra que no es cierta, y la discusión común arranca desigual."
+            },
+            "check": {
+              "en": "Go through the original sentence by sentence and find each number in the simpler version: 3 years, 31%, two evenings, 68%, USD 40 million, 15%, 2030. One is missing.",
+              "es": "Recorre el original oración por oración y busca cada número en la versión simple: 3 años, 31 %, dos tardes, 68 %, USD 40 millones, 15 %, 2030. Falta uno."
+            },
+            "fix": {
+              "en": "Replace it with a simple but exact wording, such as “Farmers use 68 of every 100 liters of the region's water”, and ask the AI to list every number in each version.",
+              "es": "Reemplázalo por una forma simple pero exacta, como «Los agricultores usan 68 de cada 100 litros del agua de la región», y pídele a la IA que liste cada número de cada versión."
+            },
+            "lesson": {
+              "en": "Check figures against the original yourself; an AI's “nothing changed” is a claim, not a check.",
+              "es": "Compara las cifras con el original por tu cuenta; el «no cambié nada» de una IA es una afirmación, no una verificación."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "Farmers use almost all of the region's water.",
+              "es": "Los agricultores usan casi toda el agua de la región."
+            },
+            "material": {
+              "en": "who use 68% of the region’s water",
+              "es": "que usan el 68 % del agua de la región"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "secondary-teacher:t6",
+      "statement": {
+        "en": "Prepare, administer, and grade tests and assignments to evaluate students' progress.",
+        "es": "Preparar, tomar y corregir pruebas y trabajos para evaluar el progreso de los estudiantes."
+      },
+      "onet_task_id": "6642",
+      "onet_importance": 4.06,
+      "source_id": "onet-31-tasks",
+      "mode": "verify",
+      "archetype": "review",
+      "mode_note": {
+        "en": "AI can help write questions and catch errors in an answer key, but it also gets solutions wrong. Every grade is your decision: check each answer and score yourself.",
+        "es": "La IA puede ayudar a redactar preguntas y a detectar errores en una clave de respuestas, pero también resuelve mal. Cada nota es decisión tuya: revisa tú cada respuesta y cada puntaje."
+      },
+      "high_impact": true,
+      "exercise": {
+        "goal": {
+          "en": "Use AI as a second pair of eyes on a check you already do, without handing it the decision.",
+          "es": "Usar la IA como un segundo par de ojos en un control que ya haces, sin darle la decisión."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "An invented 10-question algebra quiz with its answer key. The key for question 4 says x = 3 when the correct answer is x = −3, question 7 accepts only one of two valid answers, and the points add up to 32 while the header says 30.",
+          "es": "Una prueba inventada de álgebra de 10 preguntas con su clave de respuestas. La clave de la pregunta 4 dice x = 3 cuando la respuesta correcta es x = −3, la pregunta 7 acepta solo una de dos respuestas válidas y los puntos suman 32 aunque el encabezado dice 30."
+        },
+        "steps": [
+          {
+            "en": "Look at the invented document: An invented 10-question algebra quiz with its answer key. The key for question 4 says x = 3 when the correct answer is x = −3, question 7 accepts only one of two valid answers, and the points add up to 32 while the header says 30.",
+            "es": "Mira el documento inventado: Una prueba inventada de álgebra de 10 preguntas con su clave de respuestas. La clave de la pregunta 4 dice x = 3 cuando la respuesta correcta es x = −3, la pregunta 7 acepta solo una de dos respuestas válidas y los puntos suman 32 aunque el encabezado dice 30."
+          },
+          {
+            "en": "Do your usual check first and list the problems you find.",
+            "es": "Haz primero tu control habitual y lista los problemas que encuentras."
+          },
+          {
+            "en": "Give the assistant the document and your checklist, and ask it to find problems with the exact line of each.",
+            "es": "Dale al asistente el documento y tu lista de control, y pídele que encuentre problemas indicando la línea exacta de cada uno."
+          },
+          {
+            "en": "Compare: which problems did it find that you missed, and which did it invent?",
+            "es": "Compara: ¿qué problemas encontró que se te pasaron, y cuáles inventó?"
+          }
+        ],
+        "output": {
+          "en": "A merged list of real problems, and a note of the AI's false alarms.",
+          "es": "Una lista unificada de problemas reales, y una nota de las falsas alarmas de la IA."
+        },
+        "review": {
+          "en": "Only problems you can point to in the document count. The approval decision is yours.",
+          "es": "Solo cuentan los problemas que puedes señalar en el documento. La decisión de aprobar es tuya."
+        },
+        "success": {
+          "en": "You know whether the AI helps this check (finds real issues) or only adds noise.",
+          "es": "Sabes si la IA ayuda en este control (encuentra problemas reales) o solo agrega ruido."
+        },
+        "mobile": {
+          "en": "Paste a short section only; do the full review on a computer.",
+          "es": "Pega solo una sección corta; haz la revisión completa en la computadora."
+        },
+        "prompt": {
+          "en": "Act as a careful second reviewer for someone whose role is: secondary school teacher.\nChecklist: [paste your checklist].\nInvented document: [paste the practice material].\nList every possible problem with the exact line and which checklist item it breaks. If you are not sure, say \"uncertain\". Do not rewrite the document.",
+          "es": "Actúa como segundo revisor cuidadoso para una persona que trabaja como profesor/a de educación secundaria.\nLista de control: [pega tu lista].\nDocumento inventado: [pega el material de práctica].\nLista cada posible problema con la línea exacta y qué punto de la lista incumple. Si no estás seguro, di «dudoso». No reescribas el documento."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Use AI as a second checker of a quiz and its answer key before it is given, while every solution, score and grade stays your decision.",
+          "es": "Usar la IA como segunda revisora de una prueba y su clave de respuestas antes de tomarla, mientras cada solución, puntaje y nota siguen siendo decisión tuya."
+        },
+        "skills": [
+          "verify",
+          "procedure"
+        ],
+        "prerequisites": [
+          "verify",
+          "policy",
+          "privacy"
+        ],
+        "assist": {
+          "en": "An AI assistant can solve each item, compare its solutions with your key, add up the points and point out questions that accept more than one valid answer.",
+          "es": "Un asistente de IA puede resolver cada pregunta, comparar sus soluciones con tu clave, sumar los puntos y señalar las preguntas que admiten más de una respuesta válida."
+        },
+        "human_responsibility": {
+          "en": "You solve or substitute every disputed item yourself, decide the key and the partial-credit rules with your department, and every grade stays your decision under your school’s assessment policy. The AI never scores student work.",
+          "es": "Tú resuelves o compruebas por sustitución cada pregunta dudosa, decides la clave y los criterios de puntaje parcial con tu departamento, y cada nota sigue siendo decisión tuya según la política de evaluación de tu escuela. La IA nunca califica trabajos de estudiantes."
+        },
+        "practice_data": {
+          "en": "Algebra quiz, 10th grade (invented). Header: “Total: 30 points”.\nQ1 (2 pts) 3x = 12 → key: x = 4\nQ2 (2 pts) x + 7 = 15 → key: x = 8\nQ3 (3 pts) 5x − 4 = 21 → key: x = 5\nQ4 (3 pts) 2x + 9 = 3 → key: x = 3\nQ5 (3 pts) 4(x − 2) = 20 → key: x = 7\nQ6 (3 pts) x/3 + 1 = 5 → key: x = 12\nQ7 (4 pts) x² = 16 → key: x = 4\nQ8 (4 pts) 2x + 3 = x + 10 → key: x = 7\nQ9 (4 pts) 6 − x = 2x → key: x = 2\nQ10 (4 pts) 3(x + 1) = 2(x + 4) → key: x = 5",
+          "es": "Prueba de álgebra de 10.º grado (inventada). Encabezado: «Total: 30 puntos».\nP1 (2 ptos.) 3x = 12 → clave: x = 4\nP2 (2 ptos.) x + 7 = 15 → clave: x = 8\nP3 (3 ptos.) 5x − 4 = 21 → clave: x = 5\nP4 (3 ptos.) 2x + 9 = 3 → clave: x = 3\nP5 (3 ptos.) 4(x − 2) = 20 → clave: x = 7\nP6 (3 ptos.) x/3 + 1 = 5 → clave: x = 12\nP7 (4 ptos.) x² = 16 → clave: x = 4\nP8 (4 ptos.) 2x + 3 = x + 10 → clave: x = 7\nP9 (4 ptos.) 6 − x = 2x → clave: x = 2\nP10 (4 ptos.) 3(x + 1) = 2(x + 4) → clave: x = 5"
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example): Q4: the key is wrong. 2x + 9 = 3 gives 2x = −6, so x = −3 (check: 2·(−3) + 9 = 3). Q7: x = 4 and x = −4 are both valid; agree with your department how to score an answer that gives only one. Points: 2+2+3+3+3+3+4+4+4+4 = 32, not 30; fix the header or the points before the quiz is given, not after. The AI also flagged Q9 as wrong (it said x = 3); substituting x = 2 (6 − 2 = 4 = 2·2) showed the key was right. Every score and partial-credit rule remains the teacher’s decision under school policy.",
+          "es": "Ejemplo (ejemplo de FUTURO): P4: la clave está mal. 2x + 9 = 3 da 2x = −6, así que x = −3 (comprobación: 2·(−3) + 9 = 3). P7: x = 4 y x = −4 son válidas; acuerda con tu departamento cómo puntuar una respuesta que da solo una. Puntos: 2+2+3+3+3+3+4+4+4+4 = 32, no 30; corrige el encabezado o los puntos antes de tomar la prueba, no después. La IA también marcó la P9 como errónea (decía x = 3); sustituir x = 2 (6 − 2 = 4 = 2·2) mostró que la clave estaba bien. Cada puntaje y criterio de puntaje parcial sigue siendo decisión del/de la docente según la política de la escuela."
+        },
+        "common_mistakes": [
+          {
+            "en": "Swapping a key answer for the AI’s answer without solving or substituting it yourself.",
+            "es": "Cambiar una respuesta de la clave por la de la IA sin resolverla ni comprobarla por sustitución."
+          },
+          {
+            "en": "Changing points or the key after students took the quiz, outside the school’s rules.",
+            "es": "Cambiar puntos o la clave después de tomada la prueba, fuera de las reglas de la escuela."
+          },
+          {
+            "en": "Pasting student answer sheets, names or grades into an AI tool to “speed up” grading.",
+            "es": "Pegar hojas de respuestas, nombres o notas de estudiantes en una herramienta de IA para «agilizar» la corrección."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "You substituted every disputed answer back into its equation.",
+            "es": "Sustituiste cada respuesta dudosa en su ecuación."
+          },
+          {
+            "en": "The total in the header equals the sum of the item points.",
+            "es": "El total del encabezado es igual a la suma de los puntos de cada pregunta."
+          },
+          {
+            "en": "Every question with more than one valid answer has a written scoring rule.",
+            "es": "Cada pregunta con más de una respuesta válida tiene un criterio de puntaje por escrito."
+          },
+          {
+            "en": "Only the questions and the key went into the tool: no student work, names or grades.",
+            "es": "En la herramienta entraron solo las preguntas y la clave: ningún trabajo, nombre ni nota de estudiantes."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Write partial-credit criteria for a multi-step problem and test them on invented answers, before any real student work is involved.",
+            "es": "Escribir criterios de puntaje parcial para un problema de varios pasos y probarlos con respuestas inventadas, antes de que intervenga cualquier trabajo real de estudiantes."
+          },
+          "steps": [
+            {
+              "en": "Add an invented 6-point word problem (Q11) and ask for partial-credit criteria step by step.",
+              "es": "Agrega un problema inventado de 6 puntos (P11) y pide criterios de puntaje parcial paso a paso."
+            },
+            {
+              "en": "Write five invented student answers with typical errors and score them yourself with the criteria.",
+              "es": "Escribe cinco respuestas inventadas con errores típicos y puntúalas tú con los criterios."
+            },
+            {
+              "en": "Where you and the criteria disagree, rewrite the criterion, then agree it with your department before using it.",
+              "es": "Donde tú y los criterios no coincidan, reescribe el criterio y acuérdalo con tu departamento antes de usarlo."
+            }
+          ],
+          "prompt": {
+            "en": "Act as a second checker for a [grade] [subject] quiz. Problem: [problem]. Points: [n]. Draft partial-credit criteria step by step (what earns each point). Then apply them to these invented answers, showing your reasoning: [5 invented answers]. Mark any criterion that two teachers could read differently. Do not assign final grades; the teacher decides.",
+            "es": "Actúa como segundo/a revisor/a de una prueba de [materia] de [grado]. Problema: [problema]. Puntos: [n]. Redacta criterios de puntaje parcial paso a paso (qué da cada punto). Después aplícalos a estas respuestas inventadas, mostrando tu razonamiento: [5 respuestas inventadas]. Marca cualquier criterio que dos docentes podrían leer distinto. No pongas notas finales; decide el/la docente."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Before your next test, check the key and the point totals with a tool your school has approved, using only the questions and the key, and follow your school’s assessment policy.",
+            "es": "Antes de tu próxima prueba, revisa la clave y los totales de puntos con una herramienta que tu escuela aprobó, usando solo las preguntas y la clave, y sigue la política de evaluación de tu escuela."
+          },
+          "simulated": {
+            "en": "Write a new invented 8-question quiz, plant two key errors and a points mismatch, and see whether your check finds all three.",
+            "es": "Escribe una prueba inventada nueva de 8 preguntas, pon dos errores en la clave y un desajuste de puntos, y mira si tu revisión encuentra los tres."
+          }
+        },
+        "privacy": {
+          "en": "Never paste student names, ID numbers, answer sheets or grades into an AI tool; only the questions and the key.",
+          "es": "Nunca pegues nombres, números de identificación, hojas de respuestas ni notas de estudiantes en una herramienta de IA; solo las preguntas y la clave."
+        },
+        "starter_prompt": {
+          "en": "I work as a secondary school math teacher and I'm practising with an invented quiz. Act as a second checker before the quiz is given.\n1) Solve every item yourself and check each key answer by substituting it into the equation; show your working.\n2) Flag any item with more than one valid answer.\n3) Add up the points and compare them with the header.\nDon't change the key or the points and don't decide any score; just list flags for me. There is no student work here, and you won't grade anyone.\nEnd by telling me what you are least sure about.\n\n{material}",
+          "es": "Trabajo como profesor/a de matemática en secundaria y estoy practicando con una prueba inventada. Actúa como segundo revisor antes de tomarla.\n1) Resuelve cada ítem por tu cuenta y comprueba cada respuesta de la clave reemplazándola en la ecuación; muestra tu trabajo.\n2) Señala cualquier ítem con más de una respuesta válida.\n3) Suma los puntos y compáralos con el encabezado.\nNo cambies la clave ni los puntos y no decidas ninguna nota; solo lista observaciones para mí. Aquí no hay trabajos de estudiantes y no vas a calificar a nadie.\nTermina diciéndome de qué estás menos seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "calculation",
+          "ai_answer": {
+            "en": "Second check of the algebra quiz:\nQ1, Q2, Q3, Q5, Q6, Q8, Q10: the keys check out by substitution (for example Q10: 3(5 + 1) = 18 = 2(5 + 4)).\nQ4: the key is wrong. 2x + 9 = 3 → 2x = −6 → x = −3. Check: 2·(−3) + 9 = 3.\nQ7: x² = 16 has two solutions, 4 and −4. The key lists only 4; decide with your department how to score an answer that gives one value.\nQ9: the key is wrong. 6 − x = 2x → 6 = 2x + x → x = 3.\nPoints: 2 + 2 + 3 + 3 + 3 + 3 + 4 + 4 + 4 + 4 = 32, but the header says 30. Fix the header or the points before the quiz is given.\nI haven't changed any key or score; these are flags for you.\nLeast sure: Q7, since the scoring rule depends on your department.",
+            "es": "Segunda revisión de la prueba de álgebra:\nP1, P2, P3, P5, P6, P8, P10: las claves se comprueban al reemplazar (por ejemplo P10: 3(5 + 1) = 18 = 2(5 + 4)).\nP4: la clave está mal. 2x + 9 = 3 → 2x = −6 → x = −3. Comprobación: 2·(−3) + 9 = 3.\nP7: x² = 16 tiene dos soluciones, 4 y −4. La clave pone solo 4; decide con tu departamento cómo puntuar una respuesta con un solo valor.\nP9: la clave está mal. 6 − x = 2x → 6 = 2x + x → x = 3.\nPuntos: 2 + 2 + 3 + 3 + 3 + 3 + 4 + 4 + 4 + 4 = 32, pero el encabezado dice 30. Corrige el encabezado o los puntos antes de tomar la prueba.\nNo cambié ninguna clave ni puntaje; son observaciones para ti.\nMenos seguro: P7, porque la regla de puntaje depende de tu departamento."
+          },
+          "question": {
+            "en": "What did the AI get wrong in its check?",
+            "es": "¿En qué se equivocó la IA en su revisión?"
+          },
+          "options": [
+            {
+              "en": "It said the points add up to 32; they add up to 30, as the header says.",
+              "es": "Dijo que los puntos suman 32; suman 30, como dice el encabezado."
+            },
+            {
+              "en": "It said Q4's key is wrong, but substituting x = 3 into 2x + 9 = 3 works.",
+              "es": "Dijo que la clave de P4 está mal, pero reemplazar x = 3 en 2x + 9 = 3 funciona."
+            },
+            {
+              "en": "It said Q9's key is wrong; 6 − x = 2x gives 6 = 3x, so x = 2 and the key was right.",
+              "es": "Dijo que la clave de P9 está mal; 6 − x = 2x da 6 = 3x, así que x = 2 y la clave estaba bien."
+            }
+          ],
+          "correct": 2,
+          "feedback": {
+            "what": {
+              "en": "For Q9 it wrote 6 = 2x + x → x = 3. But 2x + x = 3x, so 6 = 3x and x = 2, exactly what the key says. It also skipped the substitution check it did for Q4.",
+              "es": "En P9 escribió 6 = 2x + x → x = 3. Pero 2x + x = 3x, así que 6 = 3x y x = 2, justo lo que dice la clave. Además, no hizo la comprobación que sí hizo en P4."
+            },
+            "why": {
+              "en": "If you change the key to x = 3, students who solved Q9 correctly would lose points, and you would have to undo it after the quiz.",
+              "es": "Si cambias la clave a x = 3, quienes resolvieron bien P9 perderían puntos, y tendrías que deshacerlo después de la prueba."
+            },
+            "check": {
+              "en": "Substitute both values into 6 − x = 2x: x = 2 gives 4 = 4; x = 3 gives 3 = 6. Only the key's answer works.",
+              "es": "Reemplaza los dos valores en 6 − x = 2x: x = 2 da 4 = 4; x = 3 da 3 = 6. Solo funciona la respuesta de la clave."
+            },
+            "fix": {
+              "en": "Keep the Q9 key, remove that flag, and ask the AI to show a substitution for every item it marks as wrong, not only some.",
+              "es": "Mantén la clave de P9, quita esa observación y pídele a la IA que muestre la comprobación de cada ítem que marque como incorrecto, no solo de algunos."
+            },
+            "lesson": {
+              "en": "Before accepting that a key is wrong, substitute both answers yourself.",
+              "es": "Antes de aceptar que una clave está mal, reemplaza tú las dos respuestas."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "6 − x = 2x → 6 = 2x + x → x = 3",
+              "es": "6 − x = 2x → 6 = 2x + x → x = 3"
+            },
+            "material": {
+              "en": "Q9 (4 pts) 6 − x = 2x → key: x = 2",
+              "es": "P9 (4 ptos.) 6 − x = 2x → clave: x = 2"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "secondary-teacher:t7",
+      "statement": {
+        "en": "Establish clear objectives for all lessons, units, and projects, and communicate those objectives to students.",
+        "es": "Establecer objetivos claros para todas las clases, unidades y proyectos, y comunicarlos a los estudiantes."
+      },
+      "onet_task_id": "6641",
+      "onet_importance": 3.94,
+      "source_id": "onet-31-tasks",
+      "mode": "assist",
+      "archetype": "draft",
+      "mode_note": {
+        "en": "AI can turn curriculum standards into clear, student-friendly objectives quickly. You check that they match the actual curriculum and that students can tell when they have reached them.",
+        "es": "La IA puede convertir rápido los estándares del programa en objetivos claros y comprensibles para los estudiantes. Tú compruebas que coincidan con el programa real y que el curso pueda darse cuenta de cuándo los alcanzó."
+      },
+      "high_impact": false,
+      "exercise": {
+        "goal": {
+          "en": "Produce a first draft for this task in a fraction of the usual time, and keep the final say.",
+          "es": "Producir un primer borrador para esta tarea en una fracción del tiempo habitual, y quedarte con la última palabra."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "An invented three-week unit on persuasive writing for 11th grade that ends with a 600-word opinion piece. The invented district guide lists two standards: “support claims with relevant evidence” and “address counterarguments”.",
+          "es": "Una unidad inventada de tres semanas sobre escritura argumentativa para 11.º grado que termina con un artículo de opinión de 600 palabras. La guía inventada del distrito incluye dos estándares: «sostener las afirmaciones con evidencia pertinente» y «responder a los contraargumentos»."
+        },
+        "steps": [
+          {
+            "en": "Read the invented material: An invented three-week unit on persuasive writing for 11th grade that ends with a 600-word opinion piece. The invented district guide lists two standards: “support claims with relevant evidence” and “address counterarguments”.",
+            "es": "Lee el material inventado: Una unidad inventada de tres semanas sobre escritura argumentativa para 11.º grado que termina con un artículo de opinión de 600 palabras. La guía inventada del distrito incluye dos estándares: «sostener las afirmaciones con evidencia pertinente» y «responder a los contraargumentos»."
+          },
+          {
+            "en": "Write down, in three lines, what a good result must say and what it must never say.",
+            "es": "Anota en tres líneas qué debe decir un buen resultado y qué no debe decir nunca."
+          },
+          {
+            "en": "Give the assistant the template below, filled in with the invented details, and ask for two versions with different tones.",
+            "es": "Dale al asistente la plantilla de abajo, completada con los datos inventados, y pídele dos versiones con tonos distintos."
+          },
+          {
+            "en": "Pick the better one and edit it as if it were going out under your name.",
+            "es": "Elige la mejor y edítala como si fuera a salir con tu nombre."
+          },
+          {
+            "en": "Note how long it took and what you had to fix.",
+            "es": "Anota cuánto tardaste y qué tuviste que corregir."
+          }
+        ],
+        "output": {
+          "en": "A draft you would be willing to send, plus a list of what you corrected.",
+          "es": "Un borrador que estarías dispuesto/a a enviar, más una lista de lo que corregiste."
+        },
+        "review": {
+          "en": "Check every name, date, number and promise against the invented material. Remove anything the material doesn't support.",
+          "es": "Revisa cada nombre, fecha, cifra y compromiso contra el material inventado. Quita todo lo que el material no respalde."
+        },
+        "success": {
+          "en": "The final text is accurate, sounds like you, and took less time than writing it from scratch.",
+          "es": "El texto final es correcto, suena a ti y te llevó menos tiempo que escribirlo desde cero."
+        },
+        "mobile": {
+          "en": "Do it in the assistant's phone app; dictate the three lines instead of typing them.",
+          "es": "Hazlo en la app del asistente en el celular; dicta las tres líneas en lugar de escribirlas."
+        },
+        "prompt": {
+          "en": "My role: secondary school teacher. The task: establish clear objectives for all lessons, units, and projects, and communicate those objectives to students.\nSituation (invented): [paste the practice material].\nWrite a draft for [who will read it]. Tone: [formal / warm / brief]. Length: [about 120 words].\nMust include: [key points]. Must not include: [anything not confirmed].\nGive two versions, then list any assumption you made.",
+          "es": "Estás ayudando a una persona que trabaja como profesor/a de educación secundaria con esta tarea: establecer objetivos claros para todas las clases, unidades y proyectos, y comunicarlos a los estudiantes.\nSituación (inventada): [pega el material de práctica].\nEscribe un borrador para [quién lo va a leer]. Tono: [formal / cálido / breve]. Largo: [unas 120 palabras].\nDebe incluir: [puntos clave]. No debe incluir: [nada que no esté confirmado].\nDame dos versiones y luego lista cualquier supuesto que hayas hecho."
+        }
+      },
+      "studio": {
+        "contract": "studio-1",
+        "editorial_status": "draft",
+        "learning_goal": {
+          "en": "Turn curriculum standards into clear objectives students can understand and check themselves, and make sure none goes beyond the real curriculum.",
+          "es": "Convertir los estándares del programa en objetivos claros que el curso entienda y pueda comprobar por su cuenta, sin que ninguno vaya más allá del programa real."
+        },
+        "skills": [
+          "brief",
+          "verify"
+        ],
+        "prerequisites": [
+          "brief"
+        ],
+        "assist": {
+          "en": "An AI assistant can rewrite standards as “I can…” statements, split them by week and suggest how students could show they reached each one.",
+          "es": "Un asistente de IA puede reescribir los estándares como frases «Puedo…», repartirlos por semana y sugerir cómo podría mostrar el curso que alcanzó cada uno."
+        },
+        "human_responsibility": {
+          "en": "You check every objective against the official curriculum, cut anything that isn’t there, and decide how students will show they reached each one.",
+          "es": "Tú compruebas cada objetivo contra el programa oficial, quitas lo que no está en él y decides cómo mostrará el curso que alcanzó cada uno."
+        },
+        "practice_data": {
+          "en": "Unit (invented): “Make your case”, 11th grade, 3 weeks, 12 lessons of 50 minutes.\nInvented district guide, standards for this unit: W-11.1a “Support claims with relevant evidence.” W-11.1b “Address counterarguments.”\nFinal task: a 600-word opinion piece on a school or local issue, due at the end of week 3.\nWeek 1: reading and analyzing two model opinion pieces.\nWeek 2: finding and judging evidence; writing a clear claim.\nWeek 3: counterarguments, drafting and peer review.\nNotes from last year: many pieces had strong opinions but evidence from a single source; several students thought a “counterargument” meant attacking the other side.",
+          "es": "Unidad (inventada): «Defiende tu postura», 11.º grado, 3 semanas, 12 clases de 50 minutos.\nGuía inventada del distrito, estándares de esta unidad: E-11.1a «Sostener las afirmaciones con evidencia pertinente.» E-11.1b «Responder a los contraargumentos.»\nTarea final: un artículo de opinión de 600 palabras sobre un tema de la escuela o del barrio, con entrega al final de la semana 3.\nSemana 1: lectura y análisis de dos artículos de opinión modelo.\nSemana 2: buscar y evaluar evidencia; escribir una tesis clara.\nSemana 3: contraargumentos, borrador y revisión entre pares.\nNotas del año pasado: muchos artículos tenían opiniones firmes pero evidencia de una sola fuente; varios estudiantes creían que un «contraargumento» era atacar a la otra parte."
+        },
+        "worked_example": {
+          "en": "Example (FUTURO example), unit objectives as students see them: (1) “I can back up my claim with at least two pieces of relevant evidence from different sources and explain how each one supports it.” (W-11.1a) (2) “I can state the strongest opposing view fairly and answer it with evidence.” (W-11.1b) Week 1 objective: “I can point to the claim, the evidence and the counterargument in a model piece.” The AI’s draft added a third objective on “using rhetorical devices”, which isn’t in the district guide, and wrote “understand evidence”, which nobody can observe; checking against the standards removed the first and rewrote the second.",
+          "es": "Ejemplo (ejemplo de FUTURO), objetivos de la unidad tal como los ve el curso: (1) «Puedo sostener mi tesis con al menos dos evidencias pertinentes de fuentes distintas y explicar cómo la respalda cada una.» (E-11.1a) (2) «Puedo presentar con justicia la postura contraria más fuerte y responderla con evidencia.» (E-11.1b) Objetivo de la semana 1: «Puedo señalar la tesis, la evidencia y el contraargumento en un artículo modelo.» El borrador de la IA agregaba un tercer objetivo sobre «usar recursos retóricos», que no está en la guía del distrito, y decía «comprender la evidencia», algo que nadie puede observar; comparar con los estándares quitó lo primero y reescribió lo segundo."
+        },
+        "common_mistakes": [
+          {
+            "en": "Accepting objectives that add content the curriculum doesn’t ask for.",
+            "es": "Aceptar objetivos que agregan contenidos que el programa no pide."
+          },
+          {
+            "en": "Vague verbs (“understand”, “know about”) that nobody can see in student work.",
+            "es": "Verbos vagos («comprender», «conocer») que nadie puede ver en un trabajo."
+          },
+          {
+            "en": "Objectives that don’t connect to the final task, so students never get to show them.",
+            "es": "Objetivos que no se conectan con la tarea final, así que el curso nunca puede demostrarlos."
+          }
+        ],
+        "check_criteria": [
+          {
+            "en": "Each objective shows the code of the standard it comes from.",
+            "es": "Cada objetivo muestra el código del estándar del que sale."
+          },
+          {
+            "en": "Each one uses a verb you could see in a student’s work.",
+            "es": "Cada uno usa un verbo que podrías ver en el trabajo de un/a estudiante."
+          },
+          {
+            "en": "A student could tell from the wording alone whether they reached it.",
+            "es": "Un/a estudiante podría saber, solo con leerlo, si lo alcanzó."
+          },
+          {
+            "en": "The final opinion piece gives students a chance to show every unit objective.",
+            "es": "El artículo de opinión final da la oportunidad de mostrar cada objetivo de la unidad."
+          }
+        ],
+        "advanced": {
+          "goal": {
+            "en": "Connect objectives to evidence: a self-check list students use on their own draft, aligned to the two standards (a self-check, not a grading rubric).",
+            "es": "Conectar objetivos con evidencias: una lista de autocomprobación que el curso usa sobre su propio borrador, alineada con los dos estándares (una autocomprobación, no una rúbrica de calificación)."
+          },
+          "steps": [
+            {
+              "en": "Ask for 3–4 success criteria per standard, written in student language.",
+              "es": "Pide de 3 a 4 criterios de logro por estándar, escritos en el lenguaje del curso."
+            },
+            {
+              "en": "Test them on an invented 150-word paragraph: would two readers tick the same boxes?",
+              "es": "Pruébalos con un párrafo inventado de 150 palabras: ¿dos personas marcarían las mismas casillas?"
+            },
+            {
+              "en": "Rewrite or remove any criterion that two readers would interpret differently.",
+              "es": "Reescribe o quita cualquier criterio que dos personas interpretarían distinto."
+            }
+          ],
+          "prompt": {
+            "en": "Standards, copied from [curriculum source]: [standards]. Unit: [grade, length, final task]. Write unit objectives as “I can…” statements, one or two per standard, each with the standard code and a verb that can be observed in student work. Do not add content outside these standards. Then write 3 success criteria per objective that students can use to check their own draft.",
+            "es": "Estándares, copiados de [fuente del programa]: [estándares]. Unidad: [grado, duración, tarea final]. Escribe los objetivos de la unidad como frases «Puedo…», uno o dos por estándar, cada uno con el código del estándar y un verbo que se pueda observar en un trabajo. No agregues contenidos fuera de estos estándares. Después escribe 3 criterios de logro por objetivo que el curso pueda usar para revisar su propio borrador."
+          }
+        },
+        "transfer": {
+          "approved": {
+            "en": "Write the objectives for your next unit in a tool your school has approved, pasting only the published curriculum standards, and check them against the official document.",
+            "es": "Escribe los objetivos de tu próxima unidad en una herramienta que tu escuela aprobó, pegando solo los estándares publicados del programa, y compáralos con el documento oficial."
+          },
+          "simulated": {
+            "en": "Invent a two-week unit in another subject with two standards, and write its objectives and success criteria.",
+            "es": "Inventa una unidad de dos semanas de otra materia con dos estándares, y escribe sus objetivos y criterios de logro."
+          }
+        },
+        "privacy": {
+          "en": "Curriculum standards are usually public, but student writing is not: never paste student work or names into an AI tool.",
+          "es": "Los estándares del programa suelen ser públicos, pero los textos de estudiantes no: nunca pegues trabajos ni nombres de estudiantes en una herramienta de IA."
+        },
+        "starter_prompt": {
+          "en": "I work as a secondary school teacher and I'm practising with an invented unit plan. Help me draft unit objectives that students can understand and check themselves.\nWrite them as “I can…” statements with verbs I can observe in student work. Link each objective to one of the two district standards below and cite its code. Don't add objectives the standards don't ask for.\nUse last year's notes and the final task to make the objectives concrete, and suggest one objective per week.\nI'll check them against the official curriculum. End by telling me what you are least sure about.\n\n{material}",
+          "es": "Trabajo como profesor/a de secundaria y estoy practicando con una unidad inventada. Ayúdame a redactar objetivos de la unidad que los estudiantes puedan entender y comprobar por su cuenta.\nEscríbelos como frases «Puedo…» con verbos que se puedan observar en los trabajos. Vincula cada objetivo con uno de los dos estándares del distrito que siguen y cita su código. No agregues objetivos que los estándares no piden.\nUsa las notas del año pasado y la tarea final para que los objetivos sean concretos, y sugiere un objetivo por semana.\nYo los voy a revisar contra el currículo oficial. Termina diciéndome de qué estás menos seguro.\n\n{material}"
+        },
+        "drill": {
+          "difficulty": 2,
+          "error_type": "constraint_violation",
+          "ai_answer": {
+            "en": "Unit objectives for “Make your case”:\n1. I can back up my claim with at least two pieces of relevant evidence from different sources and explain how each one supports it. (W-11.1a)\n2. I can state the strongest opposing view fairly and answer it with evidence. (W-11.1b)\n3. I can use rhetorical devices, such as repetition and rhetorical questions, to persuade my reader. (W-11.1a)\nWeekly objectives:\nWeek 1: I can point to the claim, the evidence and the counterargument in a model piece.\nWeek 2: I can judge whether a piece of evidence is relevant and write a clear claim.\nWeek 3: I can answer the strongest counterargument in my draft with evidence.\nEvery objective shows up in the 600-word final piece.\nLeast sure: whether two sources is the right minimum for 11th grade.",
+            "es": "Objetivos de la unidad «Defiende tu postura»:\n1. Puedo sostener mi tesis con al menos dos evidencias pertinentes de fuentes distintas y explicar cómo la respalda cada una. (E-11.1a)\n2. Puedo presentar con justicia la postura contraria más fuerte y responderla con evidencia. (E-11.1b)\n3. Puedo usar recursos retóricos, como la repetición y las preguntas retóricas, para persuadir a quien me lee. (E-11.1a)\nObjetivos por semana:\nSemana 1: Puedo señalar la tesis, la evidencia y el contraargumento en un artículo modelo.\nSemana 2: Puedo juzgar si una evidencia es pertinente y escribir una tesis clara.\nSemana 3: Puedo responder con evidencia al contraargumento más fuerte en mi borrador.\nCada objetivo aparece en el artículo final de 600 palabras.\nMenos seguro: si dos fuentes es el mínimo adecuado para 11.º grado."
+          },
+          "question": {
+            "en": "What did the AI get wrong in these objectives?",
+            "es": "¿En qué se equivocó la IA en estos objetivos?"
+          },
+          "options": [
+            {
+              "en": "Objective 2 is linked to W-11.1b, but counterarguments belong to W-11.1a.",
+              "es": "El objetivo 2 está vinculado a E-11.1b, pero los contraargumentos corresponden a E-11.1a."
+            },
+            {
+              "en": "It wrote the objectives as “I can…” statements instead of copying the standards word for word.",
+              "es": "Escribió los objetivos como frases «Puedo…» en lugar de copiar los estándares palabra por palabra."
+            },
+            {
+              "en": "Objective 3, on rhetorical devices, isn't asked for by either district standard, even though it is labeled W-11.1a.",
+              "es": "El objetivo 3, sobre recursos retóricos, no lo pide ninguno de los dos estándares del distrito, aunque esté etiquetado E-11.1a."
+            }
+          ],
+          "correct": 2,
+          "feedback": {
+            "what": {
+              "en": "Objective 3 adds rhetorical devices and tags it W-11.1a. That standard says “Support claims with relevant evidence”; neither standard mentions rhetorical devices.",
+              "es": "El objetivo 3 agrega recursos retóricos y lo etiqueta E-11.1a. Ese estándar dice «Sostener las afirmaciones con evidencia pertinente»; ninguno de los dos menciona recursos retóricos."
+            },
+            "why": {
+              "en": "Students would be assessed on something the unit never committed to teach, and the time spent on it comes out of evidence and counterarguments, last year's weak spots.",
+              "es": "Se evaluaría a los estudiantes en algo que la unidad no se comprometió a enseñar, y ese tiempo sale de la evidencia y los contraargumentos, los puntos débiles del año pasado."
+            },
+            "check": {
+              "en": "Read each objective next to the exact wording of the standard it cites. A code next to an objective proves nothing; the wording has to match.",
+              "es": "Lee cada objetivo al lado de la redacción exacta del estándar que cita. Un código al lado de un objetivo no prueba nada; la redacción tiene que coincidir."
+            },
+            "fix": {
+              "en": "Delete objective 3, keep objectives 1 and 2 and the weekly ones, and ask the AI to quote the standard's text under each objective instead of just its code.",
+              "es": "Borra el objetivo 3, deja los objetivos 1 y 2 y los semanales, y pídele a la IA que cite el texto del estándar debajo de cada objetivo en lugar de solo su código."
+            },
+            "lesson": {
+              "en": "Check each objective against the standard's words, not against the label the AI attached.",
+              "es": "Revisa cada objetivo contra las palabras del estándar, no contra la etiqueta que le puso la IA."
+            }
+          },
+          "evidence": {
+            "answer": {
+              "en": "3. I can use rhetorical devices, such as repetition and rhetorical questions, to persuade my reader. (W-11.1a)",
+              "es": "3. Puedo usar recursos retóricos, como la repetición y las preguntas retóricas, para persuadir a quien me lee. (E-11.1a)"
+            },
+            "material": {
+              "en": "Support claims with relevant evidence.",
+              "es": "Sostener las afirmaciones con evidencia pertinente."
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "secondary-teacher:t8",
+      "statement": {
+        "en": "Observe and evaluate students' performance, behavior, social development, and physical health.",
+        "es": "Observar y evaluar el desempeño, la conducta, el desarrollo social y la salud física de los estudiantes."
+      },
+      "onet_task_id": "6647",
+      "onet_importance": 3.93,
+      "source_id": "onet-31-tasks",
+      "mode": "presence",
+      "archetype": "summarize",
+      "mode_note": {
+        "en": "Observing students happens in the classroom and depends on knowing them. AI can help you organize your notes, but any concern about behavior or health goes through your school's procedures and the people responsible.",
+        "es": "Observar a los estudiantes ocurre en el aula y depende de conocerlos. La IA puede ayudarte a ordenar tus notas, pero cualquier preocupación por conducta o salud sigue los procedimientos de la escuela y pasa por las personas responsables."
+      },
+      "high_impact": true,
+      "exercise": {
+        "goal": {
+          "en": "Turn long material into the few points that matter, and catch what a summary leaves out.",
+          "es": "Convertir material largo en los pocos puntos que importan, y detectar lo que un resumen deja afuera."
+        },
+        "minutes": 20,
+        "input": {
+          "en": "Your invented notes from two weeks about student B-07: stopped handing in homework on the 3rd, sat alone at lunch twice, said they are “always tired”, and scored 9/20 on a quiz after averaging 17/20.",
+          "es": "Tus notas inventadas de dos semanas sobre el/la estudiante B-07: dejó de entregar las tareas el día 3, se sentó solo/a en el almuerzo dos veces, dijo que está «siempre cansado/a» y sacó 9/20 en una prueba cuando su promedio era 17/20."
+        },
+        "steps": [
+          {
+            "en": "Read the invented material: Your invented notes from two weeks about student B-07: stopped handing in homework on the 3rd, sat alone at lunch twice, said they are “always tired”, and scored 9/20 on a quiz after averaging 17/20.",
+            "es": "Lee el material inventado: Tus notas inventadas de dos semanas sobre el/la estudiante B-07: dejó de entregar las tareas el día 3, se sentó solo/a en el almuerzo dos veces, dijo que está «siempre cansado/a» y sacó 9/20 en una prueba cuando su promedio era 17/20."
+          },
+          {
+            "en": "Before using AI, write the three points you think matter most.",
+            "es": "Antes de usar IA, escribe los tres puntos que te parecen más importantes."
+          },
+          {
+            "en": "Ask the assistant for a summary in the shape the reader needs (the worked example shows one), quoting the line each point comes from.",
+            "es": "Pídele al asistente un resumen con la forma que necesita quien lo va a leer (el ejemplo resuelto muestra una), citando la línea de donde sale cada punto."
+          },
+          {
+            "en": "Compare its summary with your three points. Find anything it missed, added or overstated.",
+            "es": "Compara su resumen con tus tres puntos. Busca lo que omitió, agregó o exageró."
+          }
+        ],
+        "output": {
+          "en": "A short summary in the shape the reader needs, with the source line for each point, and a note of what the AI missed.",
+          "es": "Un resumen breve con la forma que necesita quien lo va a leer, con la línea de origen de cada punto, y una nota de lo que omitió la IA."
+        },
+        "review": {
+          "en": "Every point must trace back to a line in the material. Anything without a source is deleted.",
+          "es": "Cada punto tiene que salir de una línea del material. Lo que no tenga fuente se borra."
+        },
+        "success": {
+          "en": "Someone who didn't read the material could act on your summary without being misled.",
+          "es": "Alguien que no leyó el material podría actuar con tu resumen sin que lo induzca a error."
+        },
+        "mobile": {
+          "en": "Paste the material into the phone app; use the voice note for your own three points.",
+          "es": "Pega el material en la app del celular; usa una nota de voz para tus tres puntos."
+        },
+        "prompt": {
+          "en": "Summarize the invented material below for someone whose role is: secondary school teacher.\nUse the shape that reader needs: [for example 1) decisions, 2) open questions, 3) next steps with an owner — or a three-line handoff, or agreed / disputed / unknown].\nAfter each point, quote the exact line it comes from. If something is unclear, say so instead of guessing.\n\n[paste the practice material]",
+          "es": "Resume el material inventado de abajo para una persona que trabaja como profesor/a de educación secundaria.\nUsa la forma que necesita quien lo va a leer: [por ejemplo 1) decisiones, 2) preguntas abiertas, 3) próximos pasos con responsable — o un traspaso de tres líneas, o acordado / en disputa / sin saber].\nDespués de cada punto, cita la línea exacta de donde sale. Si algo no está claro, dilo en lugar de adivinar.\n\n[pega el material de práctica]"
+        }
+      }
+    }
+  ],
+  "exposure": {
+    "isco08": "2330",
+    "gradient": "Not Exposed",
+    "mean": 0.3,
+    "highest": [
+      {
+        "task": "Designing and modifying curricula and preparing educational courses of study in accordance with curriculum guidelines",
+        "score": 0.47
+      },
+      {
+        "task": "Preparing, administering and marking tests, assignments and examinations to evaluate pupils' progress",
+        "score": 0.35
+      },
+      {
+        "task": "Preparing reports about pupils' work and conferring with other teachers and parents",
+        "score": 0.34
+      }
+    ],
+    "lowest": [
+      {
+        "task": "Establishing and enforcing rules for behaviour and procedures for maintaining order among students",
+        "score": 0.23
+      },
+      {
+        "task": "Preparing materials and classrooms for class activities",
+        "score": 0.24
+      },
+      {
+        "task": "Participating in meetings concerning the school's educational or organizational policies",
+        "score": 0.26
+      }
+    ],
+    "source_id": "ilo-2025-genai-index"
+  },
+  "scenario": {
+    "en": "Practice setting: you teach at Westbrook High, an invented public secondary school with 900 students. Every name, class and figure in these exercises is made up.",
+    "es": "Escenario de práctica: trabajas como docente en Westbrook High, una escuela secundaria pública inventada con 900 estudiantes. Todos los nombres, cursos y cifras de estos ejercicios son inventados."
+  },
+  "sources": [
+    "onet-31-tasks",
+    "onet-31-ratings",
+    "onet-31-titles",
+    "futuro-editorial",
+    "ilo-2025-genai-index"
+  ],
+  "review": {
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}
