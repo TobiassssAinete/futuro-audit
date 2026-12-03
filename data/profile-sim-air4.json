@@ -1,0 +1,26 @@
+{
+  "n": 20000,
+  "instrument": "air-4",
+  "seed": "20261202",
+  "date": "2026-12-03",
+  "note": "Simulación con respuestas inventadas. Mide propiedades del motor, no validez psicométrica.",
+  "profiles-2 (air-4)": {
+    "random.claro": 19,
+    "random.mezcla": 0.5,
+    "random.abierto": 80.5,
+    "random.una_respuesta_al_azar_lleva_a_otro_perfil": 0.8,
+    "random.algun_cambio_de_una_lleva_a_otro_claro": 2.5,
+    "marked.claro": 71.8,
+    "marked.mezcla": 2,
+    "marked.abierto": 26.2,
+    "marked.acierto_entre_claros": 98.4,
+    "marked.una_respuesta_al_azar_lleva_a_otro_perfil": 0.6,
+    "marked.algun_cambio_de_una_lleva_a_otro_claro": 3.9,
+    "double.claro": 44.7,
+    "double.mezcla": 18.8,
+    "double.abierto": 36.5,
+    "double.acierto_entre_claros": 99.5,
+    "double.una_respuesta_al_azar_lleva_a_otro_perfil": 6.1,
+    "double.algun_cambio_de_una_lleva_a_otro_claro": 3.9
+  }
+}

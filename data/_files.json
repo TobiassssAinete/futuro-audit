@@ -1,13 +1,38 @@
 [
   {
     "path": "data/instrument.json",
-    "title": "Cuestionario completo (instrumento air-3)",
+    "title": "Cuestionario completo (instrumento air-4)",
     "description": "Todas las preguntas, opciones, escalas, textos de ayuda y reglas de omisión adaptativa, en español e inglés. Las preguntas de tareas se generan por ocupación (ver exercises/)."
   },
   {
     "path": "data/profiles.json",
     "title": "Perfiles: definición, matriz de ponderación y reglas",
     "description": "Los ocho perfiles con sus textos, qué respuesta de cada situación suma a qué perfil (1 punto cada una) y las reglas del motor."
+  },
+  {
+    "path": "data/checks.json",
+    "title": "Actividades breves de habilidad demostrada (air-4)",
+    "description": "Seis actividades de un intento con su respuesta correcta, explicación y límite. Solo la verificación se da por demostrada, y solo con las tres de comprobar correctas."
+  },
+  {
+    "path": "data/persona-matrix.json",
+    "title": "Matriz de 15 personas ficticias × 2 idiomas",
+    "description": "Respuestas inventadas y resultado de las invariantes del producto (presupuesto semanal, orden, primera sesión, diferidas con motivo, textos prohibidos). Nadie real respondió esto."
+  },
+  {
+    "path": "data/profile-sim-air3.json",
+    "title": "Simulación de perfiles, regla anterior (air-3)",
+    "description": "Propiedades del motor con respuestas inventadas (20.000 casos por escenario). No es validez psicométrica."
+  },
+  {
+    "path": "data/profile-sim-air4.json",
+    "title": "Simulación de perfiles, regla nueva (air-4)",
+    "description": "Ídem con profiles-2 y situaciones adaptativas."
+  },
+  {
+    "path": "data/exercise-audit.json",
+    "title": "Auditoría automática de los 144 ejercicios",
+    "description": "Cuentas, totales, fechas, paridad de idiomas, material, seguridad; lo corregido, lo aceptado con motivo y lo que espera revisión profesional."
   },
   {
     "path": "data/possibilities.json",
@@ -52,7 +77,7 @@
   {
     "path": "data/samples/general.en.json",
     "title": "Persona de ejemplo «general» (en): respuestas y resultados",
-    "description": "Someone whose job is not in the catalogue yet (general result). Respuestas inventadas (con la pregunta y la opción elegida), informe gratis calculado (public) y programa completo calculado (premium)."
+    "description": "Someone whose job is not in the catalog yet (general result). Respuestas inventadas (con la pregunta y la opción elegida), informe gratis calculado (public) y programa completo calculado (premium)."
   },
   {
     "path": "data/exercises/accountant.json",

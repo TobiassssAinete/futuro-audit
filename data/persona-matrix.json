@@ -1,0 +1,1590 @@
+[
+  {
+    "id": "P01",
+    "why": "Administrativa que nunca usó IA, 15 min/semana, solo celular, IA no permitida; elige su estilo cuando aparece y «No sé» en el resto (caso límite del umbral)",
+    "occupation": "administrative-assistant",
+    "answers": {
+      "years": "y10_20",
+      "situation": "employed",
+      "work_country": "us",
+      "dg_docs": "2",
+      "dg_sheets": "2",
+      "dg_check": "2",
+      "dg_learn": "2",
+      "ai_brief": "1",
+      "ai_verify": "1",
+      "ai_privacy": "1",
+      "ai_routine": "0",
+      "st_context": "2",
+      "st_people": "2",
+      "st_quality": "2",
+      "st_process": "2",
+      "st_practical": "2",
+      "style": "doing",
+      "budget": "free",
+      "goal": "current",
+      "win": "time",
+      "ws_problem": "connector",
+      "ws_afternoon": null,
+      "ws_explain": "connector",
+      "ws_tool": null,
+      "ws_enjoy": null,
+      "ws_team": "connector",
+      "ws_setback": null,
+      "ws_add": "connector",
+      "ws_x1": "connector",
+      "ws_x2": null,
+      "ws_x3": "connector",
+      "ws_x4": null,
+      "ck_invented": null,
+      "ck_math": null,
+      "ck_source": null,
+      "ck_privacy": "a",
+      "ck_brief": null,
+      "ck_human": null,
+      "ai_use": "never",
+      "minutes": "m15",
+      "device": "phone",
+      "permission": "not_allowed"
+    },
+    "tasks": [
+      "3",
+      "2",
+      "1"
+    ],
+    "es": {
+      "id": "P01",
+      "locale": "es",
+      "profile": "clear:connector",
+      "checks": {
+        "demonstrated": [],
+        "reinforce": [
+          "privacy"
+        ]
+      },
+      "budget": 15,
+      "perWeek": [
+        15,
+        15,
+        10,
+        15,
+        10,
+        10,
+        15,
+        15,
+        10,
+        10,
+        15,
+        15
+      ],
+      "steps": 13,
+      "deferred": 13,
+      "problems": []
+    },
+    "en": {
+      "id": "P01",
+      "locale": "en",
+      "profile": "clear:connector",
+      "checks": {
+        "demonstrated": [],
+        "reinforce": [
+          "privacy"
+        ]
+      },
+      "budget": 15,
+      "perWeek": [
+        15,
+        15,
+        10,
+        15,
+        10,
+        10,
+        15,
+        15,
+        10,
+        10,
+        15,
+        15
+      ],
+      "steps": 13,
+      "deferred": 13,
+      "problems": []
+    }
+  },
+  {
+    "id": "P02",
+    "why": "Contadora con uso diario, 60 min, computadora, todas las actividades breves bien (verificación demostrada)",
+    "occupation": "accountant",
+    "answers": {
+      "years": "y10_20",
+      "situation": "employed",
+      "work_country": "us",
+      "dg_docs": "2",
+      "dg_sheets": "2",
+      "dg_check": "2",
+      "dg_learn": "2",
+      "ai_brief": "3",
+      "ai_verify": "3",
+      "ai_privacy": "1",
+      "ai_routine": "2",
+      "st_context": "2",
+      "st_people": "2",
+      "st_quality": "2",
+      "st_process": "2",
+      "st_practical": "2",
+      "style": "doing",
+      "budget": "free",
+      "goal": "current",
+      "win": "time",
+      "ws_problem": "analyst",
+      "ws_afternoon": "optimizer",
+      "ws_explain": "analyst",
+      "ws_tool": "explorer",
+      "ws_enjoy": "analyst",
+      "ws_team": "connector",
+      "ws_setback": "analyst",
+      "ws_add": "explorer",
+      "ws_x1": "analyst",
+      "ws_x2": "explorer",
+      "ws_x3": "analyst",
+      "ws_x4": "explorer",
+      "ck_invented": "c",
+      "ck_math": "b",
+      "ck_source": "c",
+      "ck_privacy": "d",
+      "ck_brief": "a",
+      "ck_human": "d",
+      "ai_use": "daily",
+      "minutes": "m60",
+      "device": "computer",
+      "permission": "approved"
+    },
+    "tasks": [
+      "3",
+      "3",
+      "2"
+    ],
+    "es": {
+      "id": "P02",
+      "locale": "es",
+      "profile": "clear:analyst",
+      "checks": {
+        "demonstrated": [
+          "verify"
+        ],
+        "reinforce": []
+      },
+      "budget": 60,
+      "perWeek": [
+        60,
+        60,
+        60,
+        45,
+        55,
+        55,
+        55,
+        60,
+        40
+      ],
+      "steps": 20,
+      "deferred": 0,
+      "problems": []
+    },
+    "en": {
+      "id": "P02",
+      "locale": "en",
+      "profile": "clear:analyst",
+      "checks": {
+        "demonstrated": [
+          "verify"
+        ],
+        "reinforce": []
+      },
+      "budget": 60,
+      "perWeek": [
+        60,
+        60,
+        60,
+        45,
+        55,
+        55,
+        55,
+        60,
+        40
+      ],
+      "steps": 20,
+      "deferred": 0,
+      "problems": []
+    }
+  },
+  {
+    "id": "P03",
+    "why": "Vendedor que probó la IA, 30 min, ambos dispositivos, perfil práctico",
+    "occupation": "sales-rep",
+    "answers": {
+      "years": "y10_20",
+      "situation": "employed",
+      "work_country": "us",
+      "dg_docs": "2",
+      "dg_sheets": "2",
+      "dg_check": "2",
+      "dg_learn": "2",
+      "ai_brief": "1",
+      "ai_verify": "1",
+      "ai_privacy": "1",
+      "ai_routine": "0",
+      "st_context": "2",
+      "st_people": "2",
+      "st_quality": "2",
+      "st_process": "2",
+      "st_practical": "2",
+      "style": "doing",
+      "budget": "free",
+      "goal": "current",
+      "win": "time",
+      "ws_problem": "analyst",
+      "ws_afternoon": "optimizer",
+      "ws_explain": "connector",
+      "ws_tool": "optimizer",
+      "ws_enjoy": "analyst",
+      "ws_team": "optimizer",
+      "ws_setback": "optimizer",
+      "ws_add": "explorer",
+      "ws_x1": "analyst",
+      "ws_x2": "optimizer",
+      "ws_x3": "optimizer",
+      "ws_x4": "explorer",
+      "ck_invented": "c",
+      "ck_math": "a",
+      "ck_source": "c",
+      "ck_privacy": "d",
+      "ck_brief": "a",
+      "ck_human": "d",
+      "ai_use": "tried",
+      "minutes": "m30",
+      "device": "both",
+      "permission": "unclear"
+    },
+    "tasks": [
+      "2",
+      "3",
+      "1"
+    ],
+    "es": {
+      "id": "P03",
+      "locale": "es",
+      "profile": "clear:optimizer",
+      "checks": {
+        "demonstrated": [],
+        "reinforce": [
+          "verify"
+        ]
+      },
+      "budget": 30,
+      "perWeek": [
+        30,
+        30,
+        20,
+        30,
+        15,
+        25,
+        30,
+        30,
+        25,
+        25,
+        20,
+        30
+      ],
+      "steps": 16,
+      "deferred": 11,
+      "problems": []
+    },
+    "en": {
+      "id": "P03",
+      "locale": "en",
+      "profile": "clear:optimizer",
+      "checks": {
+        "demonstrated": [],
+        "reinforce": [
+          "verify"
+        ]
+      },
+      "budget": 30,
+      "perWeek": [
+        30,
+        30,
+        20,
+        30,
+        15,
+        25,
+        30,
+        30,
+        25,
+        25,
+        20,
+        30
+      ],
+      "steps": 16,
+      "deferred": 11,
+      "problems": []
+    }
+  },
+  {
+    "id": "P04",
+    "why": "Enfermera principiante, 15 min, celular (caso E02/E03/E05 de la auditoría)",
+    "occupation": "registered-nurse",
+    "answers": {
+      "years": "y10_20",
+      "situation": "employed",
+      "work_country": "us",
+      "dg_docs": "2",
+      "dg_sheets": "2",
+      "dg_check": "2",
+      "dg_learn": "2",
+      "ai_brief": "1",
+      "ai_verify": "1",
+      "ai_privacy": "1",
+      "ai_routine": "0",
+      "st_context": "2",
+      "st_people": "2",
+      "st_quality": "2",
+      "st_process": "2",
+      "st_practical": "2",
+      "style": "doing",
+      "budget": "free",
+      "goal": "current",
+      "win": "time",
+      "ws_problem": "connector",
+      "ws_afternoon": "optimizer",
+      "ws_explain": "connector",
+      "ws_tool": "explorer",
+      "ws_enjoy": "analyst",
+      "ws_team": "connector",
+      "ws_setback": "creator",
+      "ws_add": "connector",
+      "ws_x1": "connector",
+      "ws_x2": "explorer",
+      "ws_x3": "connector",
+      "ws_x4": "explorer",
+      "ck_invented": null,
+      "ck_math": null,
+      "ck_source": null,
+      "ck_privacy": null,
+      "ck_brief": null,
+      "ck_human": null,
+      "ai_use": "never",
+      "minutes": "m15",
+      "device": "phone",
+      "permission": "not_allowed"
+    },
+    "tasks": [
+      "3",
+      "3",
+      "2"
+    ],
+    "es": {
+      "id": "P04",
+      "locale": "es",
+      "profile": "clear:connector",
+      "checks": {
+        "demonstrated": [],
+        "reinforce": []
+      },
+      "budget": 15,
+      "perWeek": [
+        15,
+        15,
+        10,
+        15,
+        15,
+        10,
+        15,
+        10,
+        10,
+        15,
+        10,
+        10
+      ],
+      "steps": 13,
+      "deferred": 10,
+      "problems": []
+    },
+    "en": {
+      "id": "P04",
+      "locale": "en",
+      "profile": "clear:connector",
+      "checks": {
+        "demonstrated": [],
+        "reinforce": []
+      },
+      "budget": 15,
+      "perWeek": [
+        15,
+        15,
+        10,
+        15,
+        15,
+        10,
+        15,
+        10,
+        10,
+        15,
+        10,
+        10
+      ],
+      "steps": 13,
+      "deferred": 10,
+      "problems": []
+    }
+  },
+  {
+    "id": "P05",
+    "why": "Todo «No sé» posible: perfil abierto sin tendencias, sin actividades observadas",
+    "occupation": "office-clerk",
+    "answers": {
+      "years": "y10_20",
+      "situation": "employed",
+      "work_country": "us",
+      "dg_docs": "2",
+      "dg_sheets": "2",
+      "dg_check": "2",
+      "dg_learn": "2",
+      "ai_brief": null,
+      "ai_verify": null,
+      "ai_privacy": null,
+      "ai_routine": null,
+      "st_context": "2",
+      "st_people": "2",
+      "st_quality": "2",
+      "st_process": "2",
+      "st_practical": "2",
+      "style": "doing",
+      "budget": "free",
+      "goal": "current",
+      "win": "time",
+      "ws_problem": null,
+      "ws_afternoon": null,
+      "ws_explain": null,
+      "ws_tool": null,
+      "ws_enjoy": null,
+      "ws_team": null,
+      "ws_setback": null,
+      "ws_add": null,
+      "ws_x1": null,
+      "ws_x2": null,
+      "ws_x3": null,
+      "ws_x4": null,
+      "ck_invented": null,
+      "ck_math": null,
+      "ck_source": null,
+      "ck_privacy": null,
+      "ck_brief": null,
+      "ck_human": null,
+      "ai_use": "never",
+      "minutes": "m30",
+      "device": "both",
+      "permission": "unclear"
+    },
+    "tasks": [
+      null,
+      null,
+      null
+    ],
+    "es": {
+      "id": "P05",
+      "locale": "es",
+      "profile": "open",
+      "checks": {
+        "demonstrated": [],
+        "reinforce": []
+      },
+      "budget": 30,
+      "perWeek": [
+        30,
+        30,
+        20,
+        30
+      ],
+      "steps": 7,
+      "deferred": 0,
+      "problems": []
+    },
+    "en": {
+      "id": "P05",
+      "locale": "en",
+      "profile": "open",
+      "checks": {
+        "demonstrated": [],
+        "reinforce": []
+      },
+      "budget": 30,
+      "perWeek": [
+        30,
+        30,
+        20,
+        30
+      ],
+      "steps": 7,
+      "deferred": 0,
+      "problems": []
+    }
+  },
+  {
+    "id": "P06",
+    "why": "Respuestas repartidas: debe pedir las 4 adaptativas y quedar abierta o mezcla",
+    "occupation": "customer-service-rep",
+    "answers": {
+      "years": "y10_20",
+      "situation": "employed",
+      "work_country": "us",
+      "dg_docs": "2",
+      "dg_sheets": "2",
+      "dg_check": "2",
+      "dg_learn": "2",
+      "ai_brief": "1",
+      "ai_verify": "1",
+      "ai_privacy": "1",
+      "ai_routine": "0",
+      "st_context": "2",
+      "st_people": "2",
+      "st_quality": "2",
+      "st_process": "2",
+      "st_practical": "2",
+      "style": "doing",
+      "budget": "free",
+      "goal": "current",
+      "win": "time",
+      "ws_problem": "analyst",
+      "ws_afternoon": "optimizer",
+      "ws_explain": "connector",
+      "ws_tool": "explorer",
+      "ws_enjoy": "analyst",
+      "ws_team": "connector",
+      "ws_setback": "creator",
+      "ws_add": "explorer",
+      "ws_x1": "analyst",
+      "ws_x2": "explorer",
+      "ws_x3": "connector",
+      "ws_x4": "explorer",
+      "ck_invented": "c",
+      "ck_math": "b",
+      "ck_source": "c",
+      "ck_privacy": "d",
+      "ck_brief": "a",
+      "ck_human": "d",
+      "ai_use": "monthly",
+      "minutes": "m30",
+      "device": "computer",
+      "permission": "own"
+    },
+    "tasks": [
+      "3",
+      "1",
+      "2"
+    ],
+    "es": {
+      "id": "P06",
+      "locale": "es",
+      "profile": "open",
+      "checks": {
+        "demonstrated": [
+          "verify"
+        ],
+        "reinforce": []
+      },
+      "budget": 30,
+      "perWeek": [
+        30,
+        20,
+        20,
+        30,
+        30,
+        30,
+        20,
+        20,
+        30,
+        20,
+        25,
+        30
+      ],
+      "steps": 14,
+      "deferred": 8,
+      "problems": []
+    },
+    "en": {
+      "id": "P06",
+      "locale": "en",
+      "profile": "open",
+      "checks": {
+        "demonstrated": [
+          "verify"
+        ],
+        "reinforce": []
+      },
+      "budget": 30,
+      "perWeek": [
+        30,
+        20,
+        20,
+        30,
+        30,
+        30,
+        20,
+        20,
+        30,
+        20,
+        25,
+        30
+      ],
+      "steps": 14,
+      "deferred": 8,
+      "problems": []
+    }
+  },
+  {
+    "id": "P07",
+    "why": "Mezcla de dos estilos (constructor y explorador)",
+    "occupation": "graphic-designer",
+    "answers": {
+      "years": "y10_20",
+      "situation": "employed",
+      "work_country": "us",
+      "dg_docs": "2",
+      "dg_sheets": "2",
+      "dg_check": "2",
+      "dg_learn": "2",
+      "ai_brief": "1",
+      "ai_verify": "1",
+      "ai_privacy": "1",
+      "ai_routine": "0",
+      "st_context": "2",
+      "st_people": "2",
+      "st_quality": "2",
+      "st_process": "2",
+      "st_practical": "2",
+      "style": "doing",
+      "budget": "free",
+      "goal": "current",
+      "win": "time",
+      "ws_problem": "builder",
+      "ws_afternoon": "explorer",
+      "ws_explain": "connector",
+      "ws_tool": "explorer",
+      "ws_enjoy": "explorer",
+      "ws_team": "builder",
+      "ws_setback": "builder",
+      "ws_add": "explorer",
+      "ws_x1": "builder",
+      "ws_x2": "explorer",
+      "ws_x3": "analyst",
+      "ws_x4": "explorer",
+      "ck_invented": "c",
+      "ck_math": "b",
+      "ck_source": "c",
+      "ck_privacy": "d",
+      "ck_brief": "a",
+      "ck_human": "d",
+      "ai_use": "weekly",
+      "minutes": "m60",
+      "device": "computer",
+      "permission": "own"
+    },
+    "tasks": [
+      "3",
+      "2",
+      "2"
+    ],
+    "es": {
+      "id": "P07",
+      "locale": "es",
+      "profile": "clear:explorer+builder",
+      "checks": {
+        "demonstrated": [
+          "verify"
+        ],
+        "reinforce": []
+      },
+      "budget": 60,
+      "perWeek": [
+        55,
+        60,
+        50,
+        60,
+        55,
+        45,
+        50,
+        55,
+        60,
+        60,
+        60
+      ],
+      "steps": 27,
+      "deferred": 0,
+      "problems": []
+    },
+    "en": {
+      "id": "P07",
+      "locale": "en",
+      "profile": "clear:explorer+builder",
+      "checks": {
+        "demonstrated": [
+          "verify"
+        ],
+        "reinforce": []
+      },
+      "budget": 60,
+      "perWeek": [
+        55,
+        60,
+        50,
+        60,
+        55,
+        45,
+        50,
+        55,
+        60,
+        60,
+        60
+      ],
+      "steps": 27,
+      "deferred": 0,
+      "problems": []
+    }
+  },
+  {
+    "id": "P08",
+    "why": "Experto declarado que falla las actividades de comprobar (autopercepción alta, no demostrada)",
+    "occupation": "paralegal",
+    "answers": {
+      "years": "y10_20",
+      "situation": "employed",
+      "work_country": "us",
+      "dg_docs": "2",
+      "dg_sheets": "2",
+      "dg_check": "2",
+      "dg_learn": "2",
+      "ai_brief": "3",
+      "ai_verify": "3",
+      "ai_privacy": "3",
+      "ai_routine": "3",
+      "st_context": "2",
+      "st_people": "2",
+      "st_quality": "2",
+      "st_process": "2",
+      "st_practical": "2",
+      "style": "doing",
+      "budget": "free",
+      "goal": "current",
+      "win": "time",
+      "ws_problem": "analyst",
+      "ws_afternoon": "specialist",
+      "ws_explain": "specialist",
+      "ws_tool": "explorer",
+      "ws_enjoy": "analyst",
+      "ws_team": "specialist",
+      "ws_setback": "creator",
+      "ws_add": "specialist",
+      "ws_x1": "specialist",
+      "ws_x2": "explorer",
+      "ws_x3": "connector",
+      "ws_x4": "specialist",
+      "ck_invented": "a",
+      "ck_math": "b",
+      "ck_source": "b",
+      "ck_privacy": "d",
+      "ck_brief": "a",
+      "ck_human": "d",
+      "ai_use": "daily",
+      "minutes": "m60",
+      "device": "computer",
+      "permission": "approved"
+    },
+    "tasks": [
+      "3",
+      "3",
+      "3"
+    ],
+    "es": {
+      "id": "P08",
+      "locale": "es",
+      "profile": "clear:specialist",
+      "checks": {
+        "demonstrated": [],
+        "reinforce": [
+          "verify"
+        ]
+      },
+      "budget": 60,
+      "perWeek": [
+        50,
+        60,
+        55,
+        45,
+        50,
+        60
+      ],
+      "steps": 14,
+      "deferred": 0,
+      "problems": []
+    },
+    "en": {
+      "id": "P08",
+      "locale": "en",
+      "profile": "clear:specialist",
+      "checks": {
+        "demonstrated": [],
+        "reinforce": [
+          "verify"
+        ]
+      },
+      "budget": 60,
+      "perWeek": [
+        50,
+        60,
+        55,
+        45,
+        50,
+        60
+      ],
+      "steps": 14,
+      "deferred": 0,
+      "problems": []
+    }
+  },
+  {
+    "id": "P09",
+    "why": "120 min por semana: el plan no debe inflarse para llenar el tiempo",
+    "occupation": "project-manager",
+    "answers": {
+      "years": "y10_20",
+      "situation": "employed",
+      "work_country": "us",
+      "dg_docs": "2",
+      "dg_sheets": "2",
+      "dg_check": "2",
+      "dg_learn": "2",
+      "ai_brief": "1",
+      "ai_verify": "1",
+      "ai_privacy": "1",
+      "ai_routine": "0",
+      "st_context": "2",
+      "st_people": "2",
+      "st_quality": "2",
+      "st_process": "2",
+      "st_practical": "2",
+      "style": "doing",
+      "budget": "free",
+      "goal": "grow",
+      "win": "time",
+      "ws_problem": "strategist",
+      "ws_afternoon": "optimizer",
+      "ws_explain": "connector",
+      "ws_tool": "strategist",
+      "ws_enjoy": "strategist",
+      "ws_team": "connector",
+      "ws_setback": "creator",
+      "ws_add": "strategist",
+      "ws_x1": "analyst",
+      "ws_x2": "strategist",
+      "ws_x3": "connector",
+      "ws_x4": "strategist",
+      "ck_invented": "c",
+      "ck_math": "b",
+      "ck_source": "c",
+      "ck_privacy": "d",
+      "ck_brief": "a",
+      "ck_human": "d",
+      "ai_use": "weekly",
+      "minutes": "m120",
+      "device": "both",
+      "permission": "approved"
+    },
+    "tasks": [
+      "3",
+      "2",
+      "3"
+    ],
+    "es": {
+      "id": "P09",
+      "locale": "es",
+      "profile": "clear:strategist",
+      "checks": {
+        "demonstrated": [
+          "verify"
+        ],
+        "reinforce": []
+      },
+      "budget": 120,
+      "perWeek": [
+        115,
+        120,
+        115,
+        105,
+        60
+      ],
+      "steps": 23,
+      "deferred": 0,
+      "problems": []
+    },
+    "en": {
+      "id": "P09",
+      "locale": "en",
+      "profile": "clear:strategist",
+      "checks": {
+        "demonstrated": [
+          "verify"
+        ],
+        "reinforce": []
+      },
+      "budget": 120,
+      "perWeek": [
+        115,
+        120,
+        115,
+        105,
+        60
+      ],
+      "steps": 23,
+      "deferred": 0,
+      "problems": []
+    }
+  },
+  {
+    "id": "P10",
+    "why": "Entre trabajos, quiere cambiar de ocupación, 30 min",
+    "occupation": "bookkeeping-clerk",
+    "answers": {
+      "years": "y10_20",
+      "situation": "between",
+      "work_country": "us",
+      "dg_docs": "2",
+      "dg_sheets": "2",
+      "dg_check": "2",
+      "dg_learn": "2",
+      "ai_brief": "1",
+      "ai_verify": "1",
+      "ai_privacy": "1",
+      "ai_routine": "0",
+      "st_context": "2",
+      "st_people": "2",
+      "st_quality": "2",
+      "st_process": "2",
+      "st_practical": "2",
+      "style": "doing",
+      "budget": "free",
+      "goal": "change",
+      "win": "time",
+      "ws_problem": "analyst",
+      "ws_afternoon": "explorer",
+      "ws_explain": "connector",
+      "ws_tool": "explorer",
+      "ws_enjoy": "explorer",
+      "ws_team": "connector",
+      "ws_setback": "creator",
+      "ws_add": "explorer",
+      "ws_x1": "analyst",
+      "ws_x2": "explorer",
+      "ws_x3": "connector",
+      "ws_x4": "explorer",
+      "ck_invented": "c",
+      "ck_math": "b",
+      "ck_source": "c",
+      "ck_privacy": "d",
+      "ck_brief": "a",
+      "ck_human": "a",
+      "ai_use": "tried",
+      "minutes": "m30",
+      "device": "phone",
+      "permission": "own"
+    },
+    "tasks": [
+      "2",
+      "1",
+      "1"
+    ],
+    "es": {
+      "id": "P10",
+      "locale": "es",
+      "profile": "clear:explorer",
+      "checks": {
+        "demonstrated": [
+          "verify"
+        ],
+        "reinforce": [
+          "judgment"
+        ]
+      },
+      "budget": 30,
+      "perWeek": [
+        30,
+        20,
+        30,
+        30,
+        30,
+        20,
+        30,
+        20,
+        20,
+        30,
+        25,
+        25
+      ],
+      "steps": 15,
+      "deferred": 12,
+      "problems": []
+    },
+    "en": {
+      "id": "P10",
+      "locale": "en",
+      "profile": "clear:explorer",
+      "checks": {
+        "demonstrated": [
+          "verify"
+        ],
+        "reinforce": [
+          "judgment"
+        ]
+      },
+      "budget": 30,
+      "perWeek": [
+        30,
+        20,
+        30,
+        30,
+        30,
+        20,
+        30,
+        20,
+        20,
+        30,
+        25,
+        25
+      ],
+      "steps": 15,
+      "deferred": 12,
+      "problems": []
+    }
+  },
+  {
+    "id": "P11",
+    "why": "Ocupación fuera del catálogo («otra»): informe general sin ejercicios de ocupación",
+    "occupation": null,
+    "answers": {
+      "years": "y10_20",
+      "situation": "employed",
+      "work_country": "us",
+      "dg_docs": "2",
+      "dg_sheets": "2",
+      "dg_check": "2",
+      "dg_learn": "2",
+      "ai_brief": "1",
+      "ai_verify": "1",
+      "ai_privacy": "1",
+      "ai_routine": "0",
+      "st_context": "2",
+      "st_people": "2",
+      "st_quality": "2",
+      "st_process": "2",
+      "st_practical": "2",
+      "style": "doing",
+      "budget": "free",
+      "goal": "current",
+      "win": "time",
+      "ws_problem": "analyst",
+      "ws_afternoon": "optimizer",
+      "ws_explain": "analyst",
+      "ws_tool": "explorer",
+      "ws_enjoy": "analyst",
+      "ws_team": "connector",
+      "ws_setback": "analyst",
+      "ws_add": "explorer",
+      "ws_x1": "analyst",
+      "ws_x2": "explorer",
+      "ws_x3": "analyst",
+      "ws_x4": "explorer",
+      "ck_invented": "c",
+      "ck_math": "b",
+      "ck_source": "c",
+      "ck_privacy": "d",
+      "ck_brief": "a",
+      "ck_human": "d",
+      "ai_use": "monthly",
+      "minutes": "m30",
+      "device": "both",
+      "permission": "unclear"
+    },
+    "tasks": [],
+    "es": {
+      "id": "P11",
+      "locale": "es",
+      "profile": "clear:analyst",
+      "checks": {
+        "demonstrated": [
+          "verify"
+        ],
+        "reinforce": []
+      },
+      "budget": 30,
+      "perWeek": [
+        30,
+        30,
+        20,
+        30
+      ],
+      "steps": 7,
+      "deferred": 0,
+      "problems": []
+    },
+    "en": {
+      "id": "P11",
+      "locale": "en",
+      "profile": "clear:analyst",
+      "checks": {
+        "demonstrated": [
+          "verify"
+        ],
+        "reinforce": []
+      },
+      "budget": 30,
+      "perWeek": [
+        30,
+        30,
+        20,
+        30
+      ],
+      "steps": 7,
+      "deferred": 0,
+      "problems": []
+    }
+  },
+  {
+    "id": "P12",
+    "why": "Docente con uso mensual y privacidad mal respondida",
+    "occupation": "secondary-teacher",
+    "answers": {
+      "years": "y10_20",
+      "situation": "employed",
+      "work_country": "us",
+      "dg_docs": "2",
+      "dg_sheets": "2",
+      "dg_check": "2",
+      "dg_learn": "2",
+      "ai_brief": "1",
+      "ai_verify": "1",
+      "ai_privacy": "1",
+      "ai_routine": "0",
+      "st_context": "2",
+      "st_people": "2",
+      "st_quality": "2",
+      "st_process": "2",
+      "st_practical": "2",
+      "style": "doing",
+      "budget": "free",
+      "goal": "current",
+      "win": "time",
+      "ws_problem": "connector",
+      "ws_afternoon": "optimizer",
+      "ws_explain": "connector",
+      "ws_tool": "explorer",
+      "ws_enjoy": "analyst",
+      "ws_team": "connector",
+      "ws_setback": "creator",
+      "ws_add": "connector",
+      "ws_x1": "connector",
+      "ws_x2": "explorer",
+      "ws_x3": "connector",
+      "ws_x4": "explorer",
+      "ck_invented": "c",
+      "ck_math": "b",
+      "ck_source": "c",
+      "ck_privacy": "b",
+      "ck_brief": "a",
+      "ck_human": "d",
+      "ai_use": "monthly",
+      "minutes": "m30",
+      "device": "both",
+      "permission": "unclear"
+    },
+    "tasks": [
+      "3",
+      "2",
+      "2"
+    ],
+    "es": {
+      "id": "P12",
+      "locale": "es",
+      "profile": "clear:connector",
+      "checks": {
+        "demonstrated": [
+          "verify"
+        ],
+        "reinforce": [
+          "privacy"
+        ]
+      },
+      "budget": 30,
+      "perWeek": [
+        30,
+        30,
+        20,
+        30,
+        30,
+        20,
+        30,
+        20,
+        20,
+        30,
+        30,
+        20
+      ],
+      "steps": 15,
+      "deferred": 3,
+      "problems": []
+    },
+    "en": {
+      "id": "P12",
+      "locale": "en",
+      "profile": "clear:connector",
+      "checks": {
+        "demonstrated": [
+          "verify"
+        ],
+        "reinforce": [
+          "privacy"
+        ]
+      },
+      "budget": 30,
+      "perWeek": [
+        30,
+        30,
+        20,
+        30,
+        30,
+        20,
+        30,
+        20,
+        20,
+        30,
+        30,
+        20
+      ],
+      "steps": 15,
+      "deferred": 3,
+      "problems": []
+    }
+  },
+  {
+    "id": "P13",
+    "why": "Soporte técnico, uso diario, ninguna tarea frecuente (todas «nunca»)",
+    "occupation": "it-support",
+    "answers": {
+      "years": "y10_20",
+      "situation": "employed",
+      "work_country": "us",
+      "dg_docs": "2",
+      "dg_sheets": "2",
+      "dg_check": "2",
+      "dg_learn": "2",
+      "ai_brief": "1",
+      "ai_verify": "1",
+      "ai_privacy": "1",
+      "ai_routine": "0",
+      "st_context": "2",
+      "st_people": "2",
+      "st_quality": "2",
+      "st_process": "2",
+      "st_practical": "2",
+      "style": "doing",
+      "budget": "free",
+      "goal": "current",
+      "win": "time",
+      "ws_problem": "analyst",
+      "ws_afternoon": "optimizer",
+      "ws_explain": "connector",
+      "ws_tool": "optimizer",
+      "ws_enjoy": "analyst",
+      "ws_team": "optimizer",
+      "ws_setback": "optimizer",
+      "ws_add": "explorer",
+      "ws_x1": "analyst",
+      "ws_x2": "optimizer",
+      "ws_x3": "optimizer",
+      "ws_x4": "explorer",
+      "ck_invented": "c",
+      "ck_math": "b",
+      "ck_source": "c",
+      "ck_privacy": "d",
+      "ck_brief": "a",
+      "ck_human": "d",
+      "ai_use": "daily",
+      "minutes": "m30",
+      "device": "computer",
+      "permission": "approved"
+    },
+    "tasks": [
+      "0",
+      "0",
+      "0"
+    ],
+    "es": {
+      "id": "P13",
+      "locale": "es",
+      "profile": "clear:optimizer",
+      "checks": {
+        "demonstrated": [
+          "verify"
+        ],
+        "reinforce": []
+      },
+      "budget": 30,
+      "perWeek": [
+        30,
+        15,
+        20,
+        30
+      ],
+      "steps": 6,
+      "deferred": 0,
+      "problems": []
+    },
+    "en": {
+      "id": "P13",
+      "locale": "en",
+      "profile": "clear:optimizer",
+      "checks": {
+        "demonstrated": [
+          "verify"
+        ],
+        "reinforce": []
+      },
+      "budget": 30,
+      "perWeek": [
+        30,
+        15,
+        20,
+        30
+      ],
+      "steps": 6,
+      "deferred": 0,
+      "problems": []
+    }
+  },
+  {
+    "id": "P14",
+    "why": "Agente inmobiliaria, solo celular, 60 min (tareas de computadora deben quedar fuera o señaladas)",
+    "occupation": "real-estate-agent",
+    "answers": {
+      "years": "y10_20",
+      "situation": "employed",
+      "work_country": "us",
+      "dg_docs": "2",
+      "dg_sheets": "2",
+      "dg_check": "2",
+      "dg_learn": "2",
+      "ai_brief": "1",
+      "ai_verify": "1",
+      "ai_privacy": "1",
+      "ai_routine": "0",
+      "st_context": "2",
+      "st_people": "2",
+      "st_quality": "2",
+      "st_process": "2",
+      "st_practical": "2",
+      "style": "doing",
+      "budget": "free",
+      "goal": "current",
+      "win": "time",
+      "ws_problem": "connector",
+      "ws_afternoon": "optimizer",
+      "ws_explain": "connector",
+      "ws_tool": "explorer",
+      "ws_enjoy": "analyst",
+      "ws_team": "connector",
+      "ws_setback": "creator",
+      "ws_add": "connector",
+      "ws_x1": "connector",
+      "ws_x2": "explorer",
+      "ws_x3": "connector",
+      "ws_x4": "explorer",
+      "ck_invented": "c",
+      "ck_math": "b",
+      "ck_source": "c",
+      "ck_privacy": "d",
+      "ck_brief": "a",
+      "ck_human": "d",
+      "ai_use": "tried",
+      "minutes": "m60",
+      "device": "phone",
+      "permission": "own"
+    },
+    "tasks": [
+      "3",
+      "3",
+      "2"
+    ],
+    "es": {
+      "id": "P14",
+      "locale": "es",
+      "profile": "clear:connector",
+      "checks": {
+        "demonstrated": [
+          "verify"
+        ],
+        "reinforce": []
+      },
+      "budget": 60,
+      "perWeek": [
+        60,
+        60,
+        60,
+        50,
+        55,
+        55,
+        55,
+        60,
+        40
+      ],
+      "steps": 23,
+      "deferred": 1,
+      "problems": []
+    },
+    "en": {
+      "id": "P14",
+      "locale": "en",
+      "profile": "clear:connector",
+      "checks": {
+        "demonstrated": [
+          "verify"
+        ],
+        "reinforce": []
+      },
+      "budget": 60,
+      "perWeek": [
+        60,
+        60,
+        60,
+        50,
+        55,
+        55,
+        55,
+        60,
+        40
+      ],
+      "steps": 23,
+      "deferred": 1,
+      "problems": []
+    }
+  },
+  {
+    "id": "P15",
+    "why": "Más de 20 años de experiencia, lectura como estilo, 15 min, IA no permitida",
+    "occupation": "office-supervisor",
+    "answers": {
+      "years": "y20",
+      "situation": "employed",
+      "work_country": "us",
+      "dg_docs": "2",
+      "dg_sheets": "2",
+      "dg_check": "2",
+      "dg_learn": "2",
+      "ai_brief": "1",
+      "ai_verify": "1",
+      "ai_privacy": "1",
+      "ai_routine": "0",
+      "st_context": "2",
+      "st_people": "2",
+      "st_quality": "2",
+      "st_process": "2",
+      "st_practical": "2",
+      "style": "reading",
+      "budget": "free",
+      "goal": "current",
+      "win": "time",
+      "ws_problem": "analyst",
+      "ws_afternoon": "specialist",
+      "ws_explain": "specialist",
+      "ws_tool": "explorer",
+      "ws_enjoy": "analyst",
+      "ws_team": "specialist",
+      "ws_setback": "creator",
+      "ws_add": "specialist",
+      "ws_x1": "specialist",
+      "ws_x2": "explorer",
+      "ws_x3": "connector",
+      "ws_x4": "specialist",
+      "ck_invented": "c",
+      "ck_math": "b",
+      "ck_source": "c",
+      "ck_privacy": "d",
+      "ck_brief": "a",
+      "ck_human": "d",
+      "ai_use": "never",
+      "minutes": "m15",
+      "device": "both",
+      "permission": "not_allowed"
+    },
+    "tasks": [
+      "2",
+      "3",
+      "1"
+    ],
+    "es": {
+      "id": "P15",
+      "locale": "es",
+      "profile": "clear:specialist",
+      "checks": {
+        "demonstrated": [
+          "verify"
+        ],
+        "reinforce": []
+      },
+      "budget": 15,
+      "perWeek": [
+        15,
+        15,
+        10,
+        15,
+        15,
+        15,
+        10,
+        10,
+        15,
+        15,
+        10,
+        10
+      ],
+      "steps": 13,
+      "deferred": 15,
+      "problems": []
+    },
+    "en": {
+      "id": "P15",
+      "locale": "en",
+      "profile": "clear:specialist",
+      "checks": {
+        "demonstrated": [
+          "verify"
+        ],
+        "reinforce": []
+      },
+      "budget": 15,
+      "perWeek": [
+        15,
+        15,
+        10,
+        15,
+        15,
+        15,
+        10,
+        10,
+        15,
+        15,
+        10,
+        10
+      ],
+      "steps": 13,
+      "deferred": 15,
+      "problems": []
+    }
+  }
+]

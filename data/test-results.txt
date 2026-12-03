@@ -1,12 +1,12 @@
-FUTURO · resultados de pruebas automáticas · commit 533bf6f · 2026-12-02T21:31Z
+FUTURO · resultados de pruebas automáticas · commit 0a9dc5d · 2026-12-03T07:16Z · rama road-to-10
 
 == npx vitest run
- Test Files  25 passed (25)
-      Tests  355 passed (355)
-   Duration  75.09s (transform 239.78s, setup 0ms, import 416.02s, tests 120.69s, environment 56ms)
+ Test Files  33 passed (33)
+      Tests  446 passed (446)
+   Duration  63.94s (transform 45.16s, setup 0ms, import 157.33s, tests 58.39s, environment 26ms)
 
 == npm run lint
-lint: 658 archivos, 0 problemas
+lint: 711 archivos, 0 problemas
 
 == npm run typecheck (errores)
 0
@@ -15,29 +15,51 @@ lint: 658 archivos, 0 problemas
 OK: 144 tareas en 24 ocupaciones (144 con evidencia)
 
 == build-possibilities --check
-OK poss-2026-12-02.c2dccc10: 15 capacidades, 47 herramientas (3 sin verificar)
+OK poss-2026-12-02.5b49bade: 15 capacidades, 47 herramientas (3 sin verificar)
 
 == readiness:check
 {"occupations":24,"written":0,"unchanged":24,"problems":0}
 
+== audit-exercises
+{"occupations":24,"tasks":144,"checks":26449,"errors":0,"warnings":0,"accepted":7,"info":61,"review":88,"fixed":8}
+
 == release-check --ci
 CI OK: venta cerrada en producción y compuerta sana. Bloqueos registrados: 17 fallas, 23 pendientes humanos.
 
-== profiles-sim (equilibrio y estabilidad de perfiles)
+== matriz de 15 personas (es/en)
+30/30 sin problemas
+
+== profiles-sim (modelo de la auditoría externa)
+instrumento air-3 · 8 situaciones
 
 ## Respuestas al azar (peor caso: sin ninguna preferencia) (N=20000)
 principal: analyst 12.6% · builder 12.6% · creator 12.6% · optimizer 12.5% · connector 12.3% · strategist 12.7% · specialist 12.2% · explorer 12.5%
 estado: clear 46.7% · blend 53.3% · con secundario 81.7%
-al cambiar una respuesta: mismo principal 52.7% · el anterior sigue entre los dos primeros 77.2%
+al cambiar una respuesta: mismo principal 52.7% · el anterior sigue entre los dos primeros 77.2% · pasa a OTRO perfil nombrado 47.3% · pasa a abierto 0.0%
 
 ## Azar con 20 % de «No sé» (N=20000)
 principal: analyst 11.8% · builder 11.3% · creator 11.6% · optimizer 12.0% · connector 11.9% · strategist 11.9% · specialist 11.7% · explorer 12.1%
 estado: blend 35.2% · clear 59.2% · open 5.6% · con secundario 46.0%
-al cambiar una respuesta: mismo principal 54.2% · el anterior sigue entre los dos primeros 74.5%
+al cambiar una respuesta: mismo principal 54.2% · el anterior sigue entre los dos primeros 74.5% · pasa a OTRO perfil nombrado 43.5% · pasa a abierto 0.0%
 
 ## Preferencia marcada (70 % por un perfil, rotando entre los ocho) (N=20000)
 principal: analyst 12.5% · builder 12.4% · creator 12.7% · optimizer 12.4% · connector 12.5% · strategist 12.5% · specialist 12.6% · explorer 12.4%
 estado: clear 80.3% · blend 19.7% · con secundario 76.2%
-al cambiar una respuesta: mismo principal 76.1% · el anterior sigue entre los dos primeros 91.4%
+al cambiar una respuesta: mismo principal 76.1% · el anterior sigue entre los dos primeros 91.4% · pasa a OTRO perfil nombrado 23.9% · pasa a abierto 0.0%
 
-No ejecutado al generar este portal: suite Playwright tests/e2e completa, mediciones de rendimiento. Ver docs/VISUAL_QA y docs/PERFORMANCE_BUDGET para las últimas corridas registradas.
+instrumento air-4 · 12 situaciones
+
+## Respuestas al azar (peor caso: sin ninguna preferencia) (N=20000)
+principal: analyst 2.8% · builder 2.9% · creator 2.9% · optimizer 2.9% · connector 3.0% · strategist 2.7% · specialist 2.6% · explorer 2.7%
+estado: clear 21.5% · open 77.7% · blend 0.9% · con secundario 1.6%
+al cambiar una respuesta: mismo principal 81.5% · el anterior sigue entre los dos primeros 89.7% · pasa a OTRO perfil nombrado 0.2% · pasa a abierto 9.3%
+
+## Azar con 20 % de «No sé» (N=20000)
+principal: analyst 2.0% · builder 1.9% · creator 2.1% · optimizer 2.0% · connector 1.8% · strategist 1.8% · specialist 2.0% · explorer 2.1%
+estado: open 84.2% · clear 15.6% · blend 0.2% · con secundario 0.3%
+al cambiar una respuesta: mismo principal 88.2% · el anterior sigue entre los dos primeros 94.2% · pasa a OTRO perfil nombrado 0.1% · pasa a abierto 5.5%
+
+## Preferencia marcada (70 % por un perfil, rotando entre los ocho) (N=20000)
+principal: analyst 9.9% · builder 9.7% · creator 9.7% · optimizer 9.9% · connector 9.6% · strategist 9.4% · specialist 9.5% · explorer 9.2%
+estado: clear 73.4% · open 23.2% · blend 3.5% · con secundario 12.5%
+al cambiar una respuesta: mismo principal 80.1% · el anterior sigue entre los dos primeros 84.5% · pasa a OTRO perfil nombrado 0.9% · pasa a abierto 14.3%

@@ -1,0 +1,296 @@
+[
+  {
+    "id": "ck_invented",
+    "prompt": {
+      "en": "An AI summarized an invented invoice. The invoice says: “Southside Paper. Invoice 0042. 4 boxes of A4 paper. Total: $18,400. Due: March 15”. The summary says: “Invoice 0042 from Southside Paper for 4 boxes of paper, total $18,400 with a 10% early-payment discount, due March 15”. What needs fixing?",
+      "es": "Una IA resumió una factura inventada. La factura dice: «Papelera Sur. Factura 0042. 4 cajas de papel A4. Total: $ 18.400. Vence: 15 de marzo». El resumen dice: «Factura 0042 de Papelera Sur por 4 cajas de papel, total $ 18.400 con 10 % de descuento por pronto pago, vence el 15 de marzo». ¿Qué hay que corregir?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "label": {
+          "en": "Nothing: the summary matches the invoice.",
+          "es": "Nada: el resumen coincide con la factura."
+        }
+      },
+      {
+        "id": "b",
+        "label": {
+          "en": "The total: it should be lower because of the discount.",
+          "es": "El total: debería ser menor por el descuento."
+        }
+      },
+      {
+        "id": "c",
+        "label": {
+          "en": "The 10% discount: the invoice does not mention it.",
+          "es": "El descuento del 10 %: la factura no lo menciona."
+        }
+      },
+      {
+        "id": "d",
+        "label": {
+          "en": "The due date.",
+          "es": "La fecha de vencimiento."
+        }
+      }
+    ],
+    "check": {
+      "skill": "verify",
+      "correct": "c",
+      "explanation": {
+        "en": "The invoice says nothing about a discount: the AI added it. It is the most common summary error: a plausible detail that is not in the original.",
+        "es": "La factura no dice nada de un descuento: la IA lo agregó. Es el error más común de un resumen: un dato que suena razonable y no está en el original."
+      },
+      "limitation": {
+        "en": "One answer shows you caught this case, not that you always catch invented details.",
+        "es": "Una sola respuesta muestra que viste este caso, no que detectes siempre datos inventados."
+      }
+    }
+  },
+  {
+    "id": "ck_math",
+    "prompt": {
+      "en": "An AI added three expenses and wrote: “1,250 + 3,400 + 980 = 5,730”. Is it right?",
+      "es": "Una IA sumó tres gastos y escribió: «1.250 + 3.400 + 980 = 5.730». ¿Está bien?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "label": {
+          "en": "Yes, it is right.",
+          "es": "Sí, está bien."
+        }
+      },
+      {
+        "id": "b",
+        "label": {
+          "en": "No: it comes to 5,630.",
+          "es": "No: da 5.630."
+        }
+      },
+      {
+        "id": "c",
+        "label": {
+          "en": "No: it comes to 5,830.",
+          "es": "No: da 5.830."
+        }
+      },
+      {
+        "id": "d",
+        "label": {
+          "en": "You cannot tell without a special calculator.",
+          "es": "No se puede saber sin una calculadora especial."
+        }
+      }
+    ],
+    "check": {
+      "skill": "verify",
+      "correct": "b",
+      "explanation": {
+        "en": "1,250 + 3,400 = 4,650, and 4,650 + 980 = 5,630. AI tools that generate text can get simple sums wrong: every figure gets checked.",
+        "es": "1.250 + 3.400 = 4.650, y 4.650 + 980 = 5.630. Las herramientas de IA que generan texto pueden equivocarse en cuentas simples: toda cifra se comprueba."
+      },
+      "limitation": {
+        "en": "It shows you checked this sum; it says nothing about longer calculations.",
+        "es": "Muestra que comprobaste esta suma; no dice nada de cálculos más largos."
+      }
+    }
+  },
+  {
+    "id": "ck_privacy",
+    "prompt": {
+      "en": "Which of these should you NOT paste into a free AI assistant?",
+      "es": "¿Cuál de estos textos NO conviene pegar en un asistente de IA gratuito?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "label": {
+          "en": "The steps you follow to organize a file.",
+          "es": "Los pasos que sigues para ordenar un archivo."
+        }
+      },
+      {
+        "id": "b",
+        "label": {
+          "en": "A public text from your company’s website.",
+          "es": "Un texto público de la web de tu empresa."
+        }
+      },
+      {
+        "id": "c",
+        "label": {
+          "en": "An empty report template.",
+          "es": "Una plantilla de informe vacía."
+        }
+      },
+      {
+        "id": "d",
+        "label": {
+          "en": "A customer’s email with their name, ID number and what they owe.",
+          "es": "El correo de un cliente con su nombre, su número de documento y lo que debe."
+        }
+      }
+    ],
+    "check": {
+      "skill": "privacy",
+      "correct": "d",
+      "explanation": {
+        "en": "Another person’s personal data (name, ID, debt) does not go into a free tool without authorisation: you do not know where it ends up or who sees it.",
+        "es": "Los datos personales de otra persona (nombre, documento, deuda) no van a una herramienta gratuita sin autorización: no sabes dónde terminan ni quién los ve."
+      },
+      "limitation": {
+        "en": "Spotting the obvious case does not guarantee spotting subtler ones (for example, a detail that identifies someone without naming them).",
+        "es": "Reconocer el caso obvio no garantiza reconocer los menos evidentes (por ejemplo, un dato que identifica a alguien sin nombrarlo)."
+      }
+    }
+  },
+  {
+    "id": "ck_source",
+    "prompt": {
+      "en": "An AI tells you: “73% of small businesses already use AI every day”. It gives no source. What do you do?",
+      "es": "Una IA te responde: «El 73 % de las pequeñas empresas ya usa IA todos los días». No da ninguna fuente. ¿Qué haces?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "label": {
+          "en": "I use it: it sounds reasonable.",
+          "es": "Lo uso: suena razonable."
+        }
+      },
+      {
+        "id": "b",
+        "label": {
+          "en": "I ask the same AI whether it is sure, and if it says yes, I use it.",
+          "es": "Le pregunto a la misma IA si está segura, y si dice que sí, lo uso."
+        }
+      },
+      {
+        "id": "c",
+        "label": {
+          "en": "I look for a source that publishes it; if I cannot find one, I do not use it.",
+          "es": "Busco una fuente que lo publique; si no la encuentro, no lo uso."
+        }
+      },
+      {
+        "id": "d",
+        "label": {
+          "en": "I round it to 70% to be safe.",
+          "es": "Lo redondeo a 70 % para ir a lo seguro."
+        }
+      }
+    ],
+    "check": {
+      "skill": "verify",
+      "correct": "c",
+      "explanation": {
+        "en": "A figure without a source is not used. Asking the same AI does not check it: it may confirm what it made up.",
+        "es": "Una cifra sin fuente no se usa. Preguntarle a la misma IA no la comprueba: puede confirmar lo que inventó."
+      },
+      "limitation": {
+        "en": "It shows the judgment, not that you can find and assess sources: that is practiced in the program.",
+        "es": "Muestra el criterio, no que sepas encontrar y evaluar fuentes: eso se practica en el programa."
+      }
+    }
+  },
+  {
+    "id": "ck_brief",
+    "prompt": {
+      "en": "Which instruction is most likely to get you a useful email?",
+      "es": "¿Qué instrucción tiene más chances de darte un correo útil?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "label": {
+          "en": "Write a short email to a supplier asking to move Thursday’s delivery to Monday. Friendly tone, five lines at most, ending with a request to confirm.",
+          "es": "Escribe un correo breve a un proveedor para pedirle que pase la entrega del jueves al lunes. Tono cordial, cinco líneas como máximo, y que termine pidiendo confirmación."
+        }
+      },
+      {
+        "id": "b",
+        "label": {
+          "en": "Write me an email.",
+          "es": "Hazme un correo."
+        }
+      },
+      {
+        "id": "c",
+        "label": {
+          "en": "Write the best possible email to a supplier.",
+          "es": "Escribe el mejor correo posible para un proveedor."
+        }
+      },
+      {
+        "id": "d",
+        "label": {
+          "en": "Email supplier delivery Monday.",
+          "es": "Correo proveedor entrega lunes."
+        }
+      }
+    ],
+    "check": {
+      "skill": "brief",
+      "correct": "a",
+      "explanation": {
+        "en": "The first one states the goal, the reader, the context, the tone and the format. The others make the AI guess.",
+        "es": "La primera dice el objetivo, a quién va, el contexto, el tono y el formato. Las otras obligan a la IA a adivinar."
+      },
+      "limitation": {
+        "en": "Choosing the best instruction is easier than writing one: writing them is practiced in the program.",
+        "es": "Elegir la mejor instrucción es más fácil que escribirla: escribirlas se practica en el programa."
+      }
+    }
+  },
+  {
+    "id": "ck_human",
+    "prompt": {
+      "en": "Which of these decisions should NOT be left to an AI?",
+      "es": "¿Cuál de estas decisiones NO conviene dejar en manos de una IA?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "label": {
+          "en": "Sorting a list of names alphabetically.",
+          "es": "Ordenar una lista de nombres por orden alfabético."
+        }
+      },
+      {
+        "id": "b",
+        "label": {
+          "en": "Suggesting three possible titles for a report.",
+          "es": "Proponer tres títulos posibles para un informe."
+        }
+      },
+      {
+        "id": "c",
+        "label": {
+          "en": "Summarizing a meeting that you review afterwards.",
+          "es": "Resumir una reunión que después revisas tú."
+        }
+      },
+      {
+        "id": "d",
+        "label": {
+          "en": "Deciding whether to refund a customer who complains.",
+          "es": "Decidir si se le devuelve el dinero a un cliente que reclama."
+        }
+      }
+    ],
+    "check": {
+      "skill": "judgment",
+      "correct": "d",
+      "explanation": {
+        "en": "A decision that affects a person and has consequences (money, health, jobs, rights) is made by a responsible person. AI can help prepare the information.",
+        "es": "Una decisión que afecta a una persona y tiene consecuencias (dinero, salud, empleo, derechos) la toma una persona responsable. La IA puede ayudar a preparar la información."
+      },
+      "limitation": {
+        "en": "It shows the general principle; in your job, who decides what is set by your rules and your organization.",
+        "es": "Muestra el criterio general; en tu trabajo, quién decide qué lo fijan tus reglas y tu organización."
+      }
+    }
+  }
+]

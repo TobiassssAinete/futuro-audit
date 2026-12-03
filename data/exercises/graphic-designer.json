@@ -121,8 +121,8 @@
           "es": "Tus controles a mano coinciden y puedes explicarle a un/a colega cómo comprobaste las cifras de la IA."
         },
         "mobile": {
-          "en": "On a phone, paste the table straight into the chat: you don’t need a spreadsheet app. Check the figures with the phone’s calculator.",
-          "es": "En el celular, pega la tabla directamente en el chat: no necesitas una app de hojas de cálculo. Comprueba las cifras con la calculadora del teléfono."
+          "en": "On a phone, paste the table straight into the chat: you don’t need a spreadsheet app. Check each figure with the phone’s calculator and each text field against the material, line by line.",
+          "es": "En el celular, pega la tabla directamente en el chat: no necesitas una app de hojas de cálculo. Comprueba cada cifra con la calculadora del teléfono y cada dato de texto contra el material, línea por línea."
         },
         "prompt": {
           "en": "My role: graphic designer. Using only this invented table:\n[paste the practice material]\nI need to [what the task asks: for example a total by month / find the differences / flag values over X].\nDo it and show your working line by line so I can check each figure. Then tell me which rows you were least sure about, and why.",
@@ -1301,7 +1301,7 @@
         },
         "worked_example": {
           "en": "Example checklist result (FUTURO example): 1 Size: add 3 mm bleed on every side → document 154 × 216 mm, background images extended. 2 Images: all three at 72 dpi → replace with the high-resolution originals; upscaling is not a fix. 3 Color: convert to CMYK with the printer’s profile and check the cover photo on a proof. 4 Fonts: embed “body regular”. 5 Line: 0.1 pt rule → 0.25 pt. 6 Export as PDF/X, rerun the preflight, approve the printer’s proof.\nWhat checking caught: the AI’s checklist skipped the 0.1 pt line and gave 151 × 213 mm, adding 3 mm once instead of on each side; comparing it with the spec line by line caught both.",
-          "es": "Ejemplo de resultado de la lista (ejemplo de FUTURO): 1 Tamaño: 3 mm de sangrado por lado → documento de 154 × 216 mm, fondos extendidos. 2 Imágenes a 72 ppp → reemplazar por los originales en alta; agrandarlas no sirve. 3 Color: CMYK con el perfil de la imprenta; revisar la portada en una prueba. 4 Fuentes: incrustar «texto regular». 5 Línea: filete de 0,1 pt → 0,25 pt. 6 PDF/X, nueva verificación previa, aprobar la prueba.\nQué detectó la revisión: la lista de la IA omitía el filete y daba 151 × 213 mm (3 mm una sola vez, no por lado); compararla línea por línea con la ficha detectó las dos cosas."
+          "es": "Ejemplo de resultado de la lista (ejemplo de FUTURO): 1 Tamaño: 3 mm de sangrado por lado → documento de 154 × 216 mm, fondos extendidos. 2 Imágenes a 72 ppp → reemplazar por los originales en alta; agrandarlas no sirve. 3 Color: CMYK con el perfil de la imprenta; revisar la portada en una prueba. 4 Fuentes: incrustar «texto regular». 5 Línea: filete de 0,1 pt → 0,25 pt. 6 PDF/X, nueva verificación previa, aprobar la prueba.\nQué detectó la revisión: la lista de la IA omitía el filete de 0,1 pt y daba 151 × 213 mm (3 mm una sola vez, no por lado); compararla línea por línea con la ficha detectó las dos cosas."
         },
         "common_mistakes": [
           {

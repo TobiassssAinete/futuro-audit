@@ -1,7 +1,7 @@
 {
   "fictitious": true,
   "id": "general",
-  "label": "Someone whose job is not in the catalogue yet (general result)",
+  "label": "Someone whose job is not in the catalog yet (general result)",
   "occupation": null,
   "answers": [
     {
@@ -24,13 +24,13 @@
     },
     {
       "item": "ws_problem",
-      "question": "A problem lands that nobody quite knows how to solve. What do you do first?",
+      "question": "When a new problem lands and nobody quite knows how to solve it, what do you usually do first? Think of what you normally do, not the ideal.",
       "value": "strategist",
       "answer": "I ask myself what really matters here and what we can leave aside."
     },
     {
       "item": "ws_afternoon",
-      "question": "You have a free afternoon to improve something about your work. What do you use it for?",
+      "question": "When you get some free time to improve something in your work, what do you usually spend it on?",
       "value": "creator",
       "answer": "Making something that did not exist: a piece of material, an idea, a new way of presenting something."
     },
@@ -54,9 +54,9 @@
     },
     {
       "item": "ws_team",
-      "question": "In a team, why do people usually come to you?",
+      "question": "In a team, which part of the work do you usually take on without being asked?",
       "value": "connector",
-      "answer": "Because I get people to understand each other and move forward together."
+      "answer": "Getting people to understand each other and move together."
     },
     {
       "item": "ws_setback",
@@ -66,9 +66,9 @@
     },
     {
       "item": "ws_add",
-      "question": "If you could add just one thing to your work next year, what would it be?",
+      "question": "When you can choose how to spend your work time, what kind of task do you usually pick?",
       "value": "strategist",
-      "answer": "More say in decisions about where we are heading."
+      "answer": "Deciding priorities or where to go next."
     },
     {
       "item": "dg_docs",
@@ -205,9 +205,9 @@
     "locale": "en",
     "market": "us",
     "versions": {
-      "instrument": "air-3",
+      "instrument": "air-4",
       "engine": "air-engine-2",
-      "catalog": "air-cat-2026-12-02.de708ad6+preview"
+      "catalog": "air-cat-2026-12-03.4f99a5b7+preview"
     },
     "status": "limited",
     "limits": [
@@ -221,7 +221,7 @@
       "situation": "self",
       "years": "y3_10"
     },
-    "headline": "With 3 to 10 years of experience, people at work count on you for communicating with people and solving practical problems on the spot. That is where this plan starts.",
+    "headline": "With 3 to 10 years of experience, you said people at work count on you for communicating with people and solving practical problems on the spot. That is where this plan starts.",
     "strengths": [
       {
         "id": "st_people",
@@ -295,15 +295,15 @@
     "reading": {
       "profile": {
         "key": "fast_user",
-        "name": "Fast user",
-        "line": "You already use it with ease. What is missing is the habit of checking."
+        "name": "Regular user",
+        "line": "You said you use AI regularly, and that checking its answers against a source is not something you do on your own yet. That is the step to add first."
       },
       "open": [
         {
           "id": "overtrust",
           "topic": "Your relationship with AI",
-          "title": "You use AI more than you check it",
-          "body": "You use an assistant often and, by your own answer, checking what it says against a source is not yet a habit of yours. The risk in that combination is not falling behind. It is a mistake going out under your name because the answer sounded sure. You do not need to use it more; you need one short, fixed way of checking it.",
+          "title": "You use AI often; checking it on your own, not yet",
+          "body": "You said you use an assistant every week or more, and that checking its answers against a source is not something you do on your own yet. With that combination, an AI mistake can end up in your work without anyone noticing, because the answer sounded sure. The fix is not using it less: it is adding one short, fixed check before you use an answer.",
           "from": [
             {
               "q": "How often you use an AI assistant",
@@ -319,7 +319,7 @@
           "id": "privacy_first",
           "topic": "Your rule number one",
           "title": "Before speed, one rule",
-          "body": "You said that recognising what should not be pasted into an AI tool is not yet something you do on your own. It is the one thing in this report worth settling before practising with anything real. Everything else can be corrected along the way; a client’s data pasted where it should not be cannot.",
+          "body": "You said you have used an AI assistant, and that recognizing what should not be pasted into one is not something you do on your own yet. That is worth settling before you practice with anything real. A clumsy instruction can be fixed later; a client’s data pasted into a tool that should not have it is hard to take back.",
           "from": [
             {
               "q": "How often you use an AI assistant",
@@ -333,10 +333,14 @@
         },
         {
           "id": "no_routine",
-          "topic": "What already works for you, and gets lost",
-          "title": "You know how to ask, but you start from zero each time",
-          "body": "You said you give clear instructions on your own, and that turning what worked into something reusable is not there yet. That is the difference between using AI and saving time with it: what comes out well today, you write again tomorrow.",
+          "topic": "What already works for you, and how to keep it",
+          "title": "Clear instructions, yes; turning them into a routine, not on your own yet",
+          "body": "You said you give an AI clear instructions on your own, and that turning something that worked into a reusable routine (a saved instruction, a checklist or a template) is not something you do on your own yet. That does not say how much you repeat today. It does point to one concrete step: keeping an instruction that worked, so you can reuse and improve it.",
           "from": [
+            {
+              "q": "How often you use an AI assistant",
+              "a": "Every week"
+            },
             {
               "q": "Giving an AI clear instructions",
               "a": "On my own"
@@ -350,14 +354,14 @@
       ],
       "locked": [
         {
-          "topic": "What your way of learning asks for",
+          "topic": "How you said you prefer to learn",
           "from": [
             "How you prefer to learn",
             "Time you have each week"
           ]
         },
         {
-          "topic": "What you are really after",
+          "topic": "What you said you are after",
           "from": [
             "What you want from the next three months",
             "What would make next month worth it"
@@ -372,9 +376,6 @@
       ]
     },
     "profile": {
-      "status": "clear",
-      "primary": "creator",
-      "secondary": "strategist",
       "answered": 8,
       "counts": {
         "analyst": 0,
@@ -386,15 +387,22 @@
         "specialist": 0,
         "explorer": 0
       },
+      "tieBreak": null,
+      "method": "profiles-2",
+      "considered": 12,
+      "margin": 1,
+      "status": "open",
+      "primary": null,
+      "secondary": null,
       "because": [
         {
           "profile": "strategist",
-          "q": "A problem lands that nobody quite knows how to solve. What do you do first?",
+          "q": "When a new problem lands and nobody quite knows how to solve it, what do you usually do first? Think of what you normally do, not the ideal.",
           "a": "I ask myself what really matters here and what we can leave aside."
         },
         {
           "profile": "creator",
-          "q": "You have a free afternoon to improve something about your work. What do you use it for?",
+          "q": "When you get some free time to improve something in your work, what do you usually spend it on?",
           "a": "Making something that did not exist: a piece of material, an idea, a new way of presenting something."
         },
         {
@@ -419,11 +427,14 @@
         },
         {
           "profile": "strategist",
-          "q": "If you could add just one thing to your work next year, what would it be?",
-          "a": "More say in decisions about where we are heading."
+          "q": "When you can choose how to spend your work time, what kind of task do you usually pick?",
+          "a": "Deciding priorities or where to go next."
         }
       ],
-      "tieBreak": null
+      "tendencies": [
+        "creator",
+        "strategist"
+      ]
     },
     "field": [],
     "foundation": {
@@ -460,7 +471,8 @@
       "next": []
     },
     "eligibleForSale": false,
-    "disclaimer": "Self-reported, descriptive and educational. It is not a validated test, does not measure ability and does not predict whether you will keep or lose a job."
+    "checks": null,
+    "disclaimer": "Self-reported, descriptive and educational. It is not a validated test, does not measure ability and makes no prediction about your job."
   },
   "fullProgramme": {
     "assessment": "ai_readiness",
@@ -469,9 +481,9 @@
     "locale": "en",
     "market": "us",
     "versions": {
-      "instrument": "air-3",
+      "instrument": "air-4",
       "engine": "air-engine-2",
-      "catalog": "air-cat-2026-12-02.de708ad6+preview"
+      "catalog": "air-cat-2026-12-03.4f99a5b7+preview"
     },
     "public": {
       "assessment": "ai_readiness",
@@ -480,9 +492,9 @@
       "locale": "en",
       "market": "us",
       "versions": {
-        "instrument": "air-3",
+        "instrument": "air-4",
         "engine": "air-engine-2",
-        "catalog": "air-cat-2026-12-02.de708ad6+preview"
+        "catalog": "air-cat-2026-12-03.4f99a5b7+preview"
       },
       "status": "limited",
       "limits": [
@@ -496,7 +508,7 @@
         "situation": "self",
         "years": "y3_10"
       },
-      "headline": "With 3 to 10 years of experience, people at work count on you for communicating with people and solving practical problems on the spot. That is where this plan starts.",
+      "headline": "With 3 to 10 years of experience, you said people at work count on you for communicating with people and solving practical problems on the spot. That is where this plan starts.",
       "strengths": [
         {
           "id": "st_people",
@@ -570,15 +582,15 @@
       "reading": {
         "profile": {
           "key": "fast_user",
-          "name": "Fast user",
-          "line": "You already use it with ease. What is missing is the habit of checking."
+          "name": "Regular user",
+          "line": "You said you use AI regularly, and that checking its answers against a source is not something you do on your own yet. That is the step to add first."
         },
         "open": [
           {
             "id": "overtrust",
             "topic": "Your relationship with AI",
-            "title": "You use AI more than you check it",
-            "body": "You use an assistant often and, by your own answer, checking what it says against a source is not yet a habit of yours. The risk in that combination is not falling behind. It is a mistake going out under your name because the answer sounded sure. You do not need to use it more; you need one short, fixed way of checking it.",
+            "title": "You use AI often; checking it on your own, not yet",
+            "body": "You said you use an assistant every week or more, and that checking its answers against a source is not something you do on your own yet. With that combination, an AI mistake can end up in your work without anyone noticing, because the answer sounded sure. The fix is not using it less: it is adding one short, fixed check before you use an answer.",
             "from": [
               {
                 "q": "How often you use an AI assistant",
@@ -594,7 +606,7 @@
             "id": "privacy_first",
             "topic": "Your rule number one",
             "title": "Before speed, one rule",
-            "body": "You said that recognising what should not be pasted into an AI tool is not yet something you do on your own. It is the one thing in this report worth settling before practising with anything real. Everything else can be corrected along the way; a client’s data pasted where it should not be cannot.",
+            "body": "You said you have used an AI assistant, and that recognizing what should not be pasted into one is not something you do on your own yet. That is worth settling before you practice with anything real. A clumsy instruction can be fixed later; a client’s data pasted into a tool that should not have it is hard to take back.",
             "from": [
               {
                 "q": "How often you use an AI assistant",
@@ -608,10 +620,14 @@
           },
           {
             "id": "no_routine",
-            "topic": "What already works for you, and gets lost",
-            "title": "You know how to ask, but you start from zero each time",
-            "body": "You said you give clear instructions on your own, and that turning what worked into something reusable is not there yet. That is the difference between using AI and saving time with it: what comes out well today, you write again tomorrow.",
+            "topic": "What already works for you, and how to keep it",
+            "title": "Clear instructions, yes; turning them into a routine, not on your own yet",
+            "body": "You said you give an AI clear instructions on your own, and that turning something that worked into a reusable routine (a saved instruction, a checklist or a template) is not something you do on your own yet. That does not say how much you repeat today. It does point to one concrete step: keeping an instruction that worked, so you can reuse and improve it.",
             "from": [
+              {
+                "q": "How often you use an AI assistant",
+                "a": "Every week"
+              },
               {
                 "q": "Giving an AI clear instructions",
                 "a": "On my own"
@@ -625,14 +641,14 @@
         ],
         "locked": [
           {
-            "topic": "What your way of learning asks for",
+            "topic": "How you said you prefer to learn",
             "from": [
               "How you prefer to learn",
               "Time you have each week"
             ]
           },
           {
-            "topic": "What you are really after",
+            "topic": "What you said you are after",
             "from": [
               "What you want from the next three months",
               "What would make next month worth it"
@@ -647,9 +663,6 @@
         ]
       },
       "profile": {
-        "status": "clear",
-        "primary": "creator",
-        "secondary": "strategist",
         "answered": 8,
         "counts": {
           "analyst": 0,
@@ -661,15 +674,22 @@
           "specialist": 0,
           "explorer": 0
         },
+        "tieBreak": null,
+        "method": "profiles-2",
+        "considered": 12,
+        "margin": 1,
+        "status": "open",
+        "primary": null,
+        "secondary": null,
         "because": [
           {
             "profile": "strategist",
-            "q": "A problem lands that nobody quite knows how to solve. What do you do first?",
+            "q": "When a new problem lands and nobody quite knows how to solve it, what do you usually do first? Think of what you normally do, not the ideal.",
             "a": "I ask myself what really matters here and what we can leave aside."
           },
           {
             "profile": "creator",
-            "q": "You have a free afternoon to improve something about your work. What do you use it for?",
+            "q": "When you get some free time to improve something in your work, what do you usually spend it on?",
             "a": "Making something that did not exist: a piece of material, an idea, a new way of presenting something."
           },
           {
@@ -694,11 +714,14 @@
           },
           {
             "profile": "strategist",
-            "q": "If you could add just one thing to your work next year, what would it be?",
-            "a": "More say in decisions about where we are heading."
+            "q": "When you can choose how to spend your work time, what kind of task do you usually pick?",
+            "a": "Deciding priorities or where to go next."
           }
         ],
-        "tieBreak": null
+        "tendencies": [
+          "creator",
+          "strategist"
+        ]
       },
       "field": [],
       "foundation": {
@@ -735,20 +758,21 @@
         "next": []
       },
       "eligibleForSale": false,
-      "disclaimer": "Self-reported, descriptive and educational. It is not a validated test, does not measure ability and does not predict whether you will keep or lose a job."
+      "checks": null,
+      "disclaimer": "Self-reported, descriptive and educational. It is not a validated test, does not measure ability and makes no prediction about your job."
     },
     "reading": {
       "profile": {
         "key": "fast_user",
-        "name": "Fast user",
-        "line": "You already use it with ease. What is missing is the habit of checking."
+        "name": "Regular user",
+        "line": "You said you use AI regularly, and that checking its answers against a source is not something you do on your own yet. That is the step to add first."
       },
       "insights": [
         {
           "id": "overtrust",
           "topic": "Your relationship with AI",
-          "title": "You use AI more than you check it",
-          "body": "You use an assistant often and, by your own answer, checking what it says against a source is not yet a habit of yours. The risk in that combination is not falling behind. It is a mistake going out under your name because the answer sounded sure. You do not need to use it more; you need one short, fixed way of checking it.",
+          "title": "You use AI often; checking it on your own, not yet",
+          "body": "You said you use an assistant every week or more, and that checking its answers against a source is not something you do on your own yet. With that combination, an AI mistake can end up in your work without anyone noticing, because the answer sounded sure. The fix is not using it less: it is adding one short, fixed check before you use an answer.",
           "from": [
             {
               "q": "How often you use an AI assistant",
@@ -759,13 +783,13 @@
               "a": "Not yet"
             }
           ],
-          "action": "Start with the “Find the AI mistake” challenges: they train exactly that step, on cases from your own job."
+          "action": "Start with the checking exercises in your plan (including “Find the AI mistake”, where your occupation has them): they practice exactly that step."
         },
         {
           "id": "privacy_first",
           "topic": "Your rule number one",
           "title": "Before speed, one rule",
-          "body": "You said that recognising what should not be pasted into an AI tool is not yet something you do on your own. It is the one thing in this report worth settling before practising with anything real. Everything else can be corrected along the way; a client’s data pasted where it should not be cannot.",
+          "body": "You said you have used an AI assistant, and that recognizing what should not be pasted into one is not something you do on your own yet. That is worth settling before you practice with anything real. A clumsy instruction can be fixed later; a client’s data pasted into a tool that should not have it is hard to take back.",
           "from": [
             {
               "q": "How often you use an AI assistant",
@@ -776,14 +800,18 @@
               "a": "With some help"
             }
           ],
-          "action": "The plan opens with your own “never paste” list. It takes 15 minutes."
+          "action": "Your plan opens with your own “never paste” list, an exercise of about 15 minutes."
         },
         {
           "id": "no_routine",
-          "topic": "What already works for you, and gets lost",
-          "title": "You know how to ask, but you start from zero each time",
-          "body": "You said you give clear instructions on your own, and that turning what worked into something reusable is not there yet. That is the difference between using AI and saving time with it: what comes out well today, you write again tomorrow.",
+          "topic": "What already works for you, and how to keep it",
+          "title": "Clear instructions, yes; turning them into a routine, not on your own yet",
+          "body": "You said you give an AI clear instructions on your own, and that turning something that worked into a reusable routine (a saved instruction, a checklist or a template) is not something you do on your own yet. That does not say how much you repeat today. It does point to one concrete step: keeping an instruction that worked, so you can reuse and improve it.",
           "from": [
+            {
+              "q": "How often you use an AI assistant",
+              "a": "Every week"
+            },
             {
               "q": "Giving an AI clear instructions",
               "a": "On my own"
@@ -793,13 +821,13 @@
               "a": "Not yet"
             }
           ],
-          "action": "The kits in your programme are exactly that: your best instructions, kept so you can use them again."
+          "action": "Your program includes instruction kits to save, adapt and reuse; start by saving one that already worked for you."
         },
         {
           "id": "learning_fit",
-          "topic": "What your way of learning asks for",
-          "title": "Seeing a solved case first works for you",
-          "body": "You prefer to see how it is done before trying, and you have this much time: “About 30 minutes a week”. That is why in your exercises the worked example comes first and the practice after.",
+          "topic": "How you said you prefer to learn",
+          "title": "You prefer to see a worked case first",
+          "body": "You said you prefer to see how it is done before trying, and that you have this much time: “About 30 minutes a week”. That is why your exercises suggest reading the worked example first and practicing after.",
           "from": [
             {
               "q": "How you prefer to learn",
@@ -810,13 +838,13 @@
               "a": "About 30 minutes a week"
             }
           ],
-          "action": "Your 4-week plan is cut to that size, and you can change it whenever you want."
+          "action": "Your 4-week plan is sized to that time, and you can change it whenever you want."
         },
         {
           "id": "motive",
-          "topic": "What you are really after",
-          "title": "What you are after is time",
-          "body": "For the next three months you chose “Do my current work better”, and for next month, “Saving time on routine work”. Time is saved in the tasks you repeat, not in the rare ones. That is why the plan starts with what you do most often.",
+          "topic": "What you said you are after",
+          "title": "What you chose for next month: saving time",
+          "body": "For the next three months you chose “Do my current work better”, and for next month, “Saving time on routine work”. Saved time usually shows more in tasks you repeat than in occasional ones. That is why the plan starts with the tasks you marked as most frequent.",
           "from": [
             {
               "q": "What you want from the next three months",
@@ -827,20 +855,20 @@
               "a": "Saving time on routine work"
             }
           ],
-          "action": "Your 90-day route ends in a review against that goal."
+          "action": "The week-4 review in your plan comes back to that goal, so you can check it against what happened."
         },
         {
           "id": "not_delegated",
           "topic": "What is not delegated",
-          "title": "What people rely on you for stays yours",
-          "body": "Of everything we asked, what people rely on you for most is this: explaining, calming or persuading. That work happens between people: an assistant can help you prepare what to say, but you are the one in the conversation.",
+          "title": "Your highest-rated strength, and the part you do not hand off",
+          "body": "Of the strengths we asked about, the one you rated highest (people rely on you for it often or more) is this: explaining, calming or persuading. That work happens between people: an assistant can help you prepare what to say, but you are the one in the conversation.",
           "from": [
             {
               "q": "Explaining, calming or persuading",
               "a": "It's a big part of my role"
             }
           ],
-          "action": "Every task card in your programme marks which part stays yours."
+          "action": "Every task card in your program marks which part stays with you."
         }
       ]
     },
@@ -857,7 +885,7 @@
           "minutes": 15
         },
         {
-          "title": "Explore: Chat assistants",
+          "title": "Goal, context, format: a clear instruction",
           "minutes": 15
         }
       ],
@@ -958,75 +986,73 @@
       },
       "steps": [
         {
+          "ref": "privacy",
           "kind": "foundation",
           "title": "Your “never paste” list",
           "minutes": 15,
           "deliverable": "A one-page list you keep next to you while practicing.",
           "reason": "Your first step is your “never paste” list.",
-          "ref": "privacy",
-          "id": "w1-a",
-          "week": 1
+          "week": 1,
+          "free": false,
+          "id": "w1-a"
         },
         {
-          "kind": "explore",
-          "title": "Explore: Chat assistants",
-          "minutes": 15,
-          "deliverable": "Open one free assistant on your phone. Type: \"Write a 4-sentence message telling an invented team that Friday's meeting moves to Monday at 10.\" Read it. Then reply: \"Make it friendlier and shorter.\" Compare both versions and note one thing you would still change yourself.",
-          "reason": "Chosen for The Creator. It suits people who write to others a lot, like to try ideas quickly, or want routine messages done faster.",
-          "ref": "explore:conversation",
-          "id": "w1-b",
-          "week": 1
-        },
-        {
-          "kind": "foundation",
-          "title": "Check an answer against a source",
-          "minutes": 20,
-          "deliverable": "A three-column table: claim, what the source says, verdict.",
-          "reason": "Checking comes before any task practice.",
-          "ref": "verify",
-          "id": "w2-a",
-          "week": 2
-        },
-        {
-          "kind": "explore",
-          "title": "Explore: Research with sources",
-          "minutes": 15,
-          "deliverable": "On your phone, open a free tool that shows sources. Ask: \"How often should office workers take screen breaks? Show sources.\" Open two of the links. For each, write down who published it, the date, and whether it really says what the summary claims. Decide which source you trust more and why.",
-          "reason": "Chosen for The Strategist. It suits people who compare options, need evidence before deciding, or go deep into one subject.",
-          "ref": "explore:research",
-          "id": "w3-a",
-          "week": 3
-        },
-        {
+          "ref": "brief",
           "kind": "foundation",
           "title": "Goal, context, format: a clear instruction",
           "minutes": 15,
           "deliverable": "Two versions side by side and one saved instruction.",
           "reason": "Each exercise gives you a ready instruction and shows why each part matters.",
-          "ref": "brief",
-          "id": "w3-b",
-          "week": 3
+          "week": 1,
+          "free": false,
+          "id": "w1-b"
         },
         {
+          "ref": "verify",
+          "kind": "foundation",
+          "title": "Check an answer against a source",
+          "minutes": 20,
+          "deliverable": "A three-column table: claim, what the source says, verdict.",
+          "reason": "Checking comes before any task practice.",
+          "week": 2,
+          "free": false,
+          "id": "w2-a"
+        },
+        {
+          "ref": "routine",
           "kind": "routine",
           "title": "Turn what worked into a routine",
           "minutes": 20,
           "deliverable": "A saved template, a checklist and two time notes.",
           "reason": "In week 4 you save one thing that worked as a template.",
-          "ref": "routine",
-          "id": "w4-a",
-          "week": 4
+          "week": 3,
+          "free": false,
+          "id": "w3-a"
         },
         {
+          "ref": "review",
           "kind": "review",
           "title": "Week-4 review: keep, change or drop",
           "minutes": 10,
           "deliverable": "A short note: what you practiced, times before and after, which checks caught problems, and the one routine you keep.",
           "reason": "You said a worthwhile month means: saving time on routine work. This is where you check it.",
-          "ref": "review",
-          "id": "w4-b",
-          "week": 4
+          "week": 4,
+          "id": "w4-a"
         }
+      ],
+      "planner": "plan-3",
+      "perWeek": [
+        30,
+        20,
+        20,
+        10
+      ],
+      "deferred": [],
+      "notes": [],
+      "satisfied": [
+        "brief",
+        "first_session",
+        "policy"
       ]
     },
     "route": [

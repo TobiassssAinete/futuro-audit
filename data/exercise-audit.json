@@ -1,0 +1,1264 @@
+{
+  "generated": "2026-12-03",
+  "totals": {
+    "occupations": 24,
+    "tasks": 144,
+    "checks": 26449,
+    "errors": 0,
+    "warnings": 0,
+    "accepted": 7,
+    "info": 61,
+    "review": 88,
+    "fixed": 8
+  },
+  "checks": {
+    "arithmetic": 416,
+    "totals": 18,
+    "dates": 1577,
+    "units": 144,
+    "drill": 432,
+    "parity": 4852,
+    "placeholders": 8552,
+    "solution_leak": 576,
+    "real_refs": 8840,
+    "contradictions": 288,
+    "mobile": 288,
+    "fiction_label": 288,
+    "status": 168,
+    "materials": 10
+  },
+  "findings": [
+    {
+      "occupation": "accountant",
+      "task": "accountant:t1",
+      "check": "arithmetic",
+      "severity": "info",
+      "lang": "en",
+      "field": "drill.ai_answer",
+      "message": "cuenta equivocada en la respuesta simulada (puede ser el error sembrado): da 161000, el texto dice 171,000",
+      "excerpt": "412,000 − 251,000 = 171,000"
+    },
+    {
+      "occupation": "accountant",
+      "task": "accountant:t1",
+      "check": "arithmetic",
+      "severity": "info",
+      "lang": "en",
+      "field": "drill.feedback.what",
+      "message": "cita una cuenta equivocada de la respuesta o del material: da 161000, el texto dice 171,000",
+      "excerpt": "The AI wrote 412,000 − 251,000 = 171,000"
+    },
+    {
+      "occupation": "accountant",
+      "task": "accountant:t1",
+      "check": "arithmetic",
+      "severity": "info",
+      "lang": "es",
+      "field": "drill.ai_answer",
+      "message": "cuenta equivocada en la respuesta simulada (puede ser el error sembrado): da 161000, el texto dice 171.000",
+      "excerpt": "412.000 − 251.000 = 171.000"
+    },
+    {
+      "occupation": "accountant",
+      "task": "accountant:t1",
+      "check": "arithmetic",
+      "severity": "info",
+      "lang": "es",
+      "field": "drill.feedback.what",
+      "message": "cita una cuenta equivocada de la respuesta o del material: da 161000, el texto dice 171.000",
+      "excerpt": "La IA escribió 412.000 − 251.000 = 171.000"
+    },
+    {
+      "occupation": "administrative-assistant",
+      "task": "administrative-assistant:t3",
+      "check": "placeholders",
+      "severity": "accepted",
+      "lang": "en",
+      "field": "practice_data",
+      "message": "marcador sin completar «[Title]»",
+      "excerpt": "[Title]",
+      "reason": "Los marcadores [Tratamiento] [Apellido] son los campos de combinación de la carta: el ejercicio trata de reemplazarlos."
+    },
+    {
+      "occupation": "administrative-assistant",
+      "task": "administrative-assistant:t3",
+      "check": "mobile",
+      "severity": "accepted",
+      "lang": "en",
+      "field": "practice_data",
+      "message": "material largo para el celular: 4492 caracteres, 65 líneas; instrucción completa 5271 caracteres",
+      "reason": "El ejercicio pide las 60 filas completas (hallazgo externo E10); en el celular se copian de una vez con el botón de copiar."
+    },
+    {
+      "occupation": "administrative-assistant",
+      "task": "administrative-assistant:t3",
+      "check": "placeholders",
+      "severity": "accepted",
+      "lang": "es",
+      "field": "practice_data",
+      "message": "marcador sin completar «[Tratamiento]»",
+      "excerpt": "[Tratamiento]",
+      "reason": "Los marcadores [Tratamiento] [Apellido] son los campos de combinación de la carta: el ejercicio trata de reemplazarlos."
+    },
+    {
+      "occupation": "administrative-assistant",
+      "task": "administrative-assistant:t3",
+      "check": "mobile",
+      "severity": "accepted",
+      "lang": "es",
+      "field": "practice_data",
+      "message": "material largo para el celular: 4666 caracteres, 65 líneas; instrucción completa 5474 caracteres",
+      "reason": "El ejercicio pide las 60 filas completas (hallazgo externo E10); en el celular se copian de una vez con el botón de copiar."
+    },
+    {
+      "occupation": "administrative-assistant",
+      "task": "administrative-assistant:t4",
+      "check": "dates",
+      "severity": "info",
+      "lang": "es",
+      "field": "practice_data",
+      "message": "fecha imposible o en otro formato, sembrada y explicada (03/18/2026)",
+      "excerpt": "03/18/2026"
+    },
+    {
+      "occupation": "administrative-assistant",
+      "task": "administrative-assistant:t4",
+      "check": "dates",
+      "severity": "info",
+      "lang": "es",
+      "field": "practice_data",
+      "message": "fecha imposible o en otro formato, sembrada y explicada (03/25/2026)",
+      "excerpt": "03/25/2026"
+    },
+    {
+      "occupation": "administrative-assistant",
+      "task": "administrative-assistant:t4",
+      "check": "dates",
+      "severity": "info",
+      "lang": "es",
+      "field": "practice_data",
+      "message": "fecha imposible o en otro formato, sembrada y explicada (03/27/2026)",
+      "excerpt": "03/27/2026"
+    },
+    {
+      "occupation": "administrative-assistant",
+      "task": "administrative-assistant:t4",
+      "check": "dates",
+      "severity": "info",
+      "lang": "es",
+      "field": "practice_data",
+      "message": "fecha imposible o en otro formato, sembrada y explicada (03/31/2026)",
+      "excerpt": "03/31/2026"
+    },
+    {
+      "occupation": "claims-adjuster",
+      "task": "claims-adjuster:t8",
+      "check": "placeholders",
+      "severity": "info",
+      "lang": "en",
+      "field": "worked_example",
+      "message": "hueco de firma o cargo en un borrador: «[your name]»",
+      "excerpt": "[your name]"
+    },
+    {
+      "occupation": "claims-adjuster",
+      "task": "claims-adjuster:t8",
+      "check": "placeholders",
+      "severity": "info",
+      "lang": "es",
+      "field": "worked_example",
+      "message": "hueco de firma o cargo en un borrador: «[tu nombre]»",
+      "excerpt": "[tu nombre]"
+    },
+    {
+      "occupation": "customer-service-rep",
+      "task": "customer-service-rep:t2",
+      "check": "placeholders",
+      "severity": "info",
+      "lang": "en",
+      "field": "worked_example",
+      "message": "hueco de firma o cargo en un borrador: «[your name]»",
+      "excerpt": "[your name]"
+    },
+    {
+      "occupation": "customer-service-rep",
+      "task": "customer-service-rep:t2",
+      "check": "placeholders",
+      "severity": "info",
+      "lang": "es",
+      "field": "worked_example",
+      "message": "hueco de firma o cargo en un borrador: «[tu nombre]»",
+      "excerpt": "[tu nombre]"
+    },
+    {
+      "occupation": "customer-service-rep",
+      "task": "customer-service-rep:t4",
+      "check": "placeholders",
+      "severity": "info",
+      "lang": "en",
+      "field": "worked_example",
+      "message": "hueco de firma o cargo en un borrador: «[your name]»",
+      "excerpt": "[your name]"
+    },
+    {
+      "occupation": "customer-service-rep",
+      "task": "customer-service-rep:t4",
+      "check": "placeholders",
+      "severity": "info",
+      "lang": "es",
+      "field": "worked_example",
+      "message": "hueco de firma o cargo en un borrador: «[tu nombre]»",
+      "excerpt": "[tu nombre]"
+    },
+    {
+      "occupation": "executive-assistant",
+      "task": "executive-assistant:t4",
+      "check": "totals",
+      "severity": "info",
+      "lang": "en",
+      "field": "practice_data",
+      "message": "total sembrado y explicado: suma 13440, dice 11040",
+      "excerpt": "Total | 48,600 | 37,760 | 11,040"
+    },
+    {
+      "occupation": "executive-assistant",
+      "task": "executive-assistant:t4",
+      "check": "totals",
+      "severity": "info",
+      "lang": "es",
+      "field": "practice_data",
+      "message": "total sembrado y explicado: suma 13440, dice 11040",
+      "excerpt": "Total | 48.600 | 37.760 | 11.040"
+    },
+    {
+      "occupation": "executive-assistant",
+      "task": "executive-assistant:t6",
+      "check": "placeholders",
+      "severity": "info",
+      "lang": "en",
+      "field": "worked_example",
+      "message": "hueco de firma o cargo en un borrador: «[CEO]»",
+      "excerpt": "[CEO]"
+    },
+    {
+      "occupation": "executive-assistant",
+      "task": "executive-assistant:t6",
+      "check": "placeholders",
+      "severity": "info",
+      "lang": "es",
+      "field": "worked_example",
+      "message": "hueco de firma o cargo en un borrador: «[directora general]»",
+      "excerpt": "[directora general]"
+    },
+    {
+      "occupation": "graphic-designer",
+      "task": "graphic-designer:t1",
+      "check": "parity",
+      "severity": "accepted",
+      "lang": "both",
+      "field": "worked_example",
+      "message": "números distintos entre inglés y español: 19 (solo en); 25 (solo es)",
+      "reason": "Conteo de palabras de la descripción en cada idioma («19 words» / «25 palabras»): la cifra cambia con la traducción."
+    },
+    {
+      "occupation": "graphic-designer",
+      "task": "graphic-designer:t1",
+      "check": "parity",
+      "severity": "accepted",
+      "lang": "both",
+      "field": "drill.ai_answer",
+      "message": "números distintos entre inglés y español: 19 (solo en); 23 (solo es)",
+      "reason": "Conteo de palabras de la descripción en cada idioma («19 words» / «25 palabras»): la cifra cambia con la traducción."
+    },
+    {
+      "occupation": "hr-specialist",
+      "task": "hr-specialist:t6",
+      "check": "placeholders",
+      "severity": "info",
+      "lang": "en",
+      "field": "worked_example",
+      "message": "hueco de firma o cargo en un borrador: «[your name]»",
+      "excerpt": "[your name]"
+    },
+    {
+      "occupation": "hr-specialist",
+      "task": "hr-specialist:t6",
+      "check": "placeholders",
+      "severity": "info",
+      "lang": "es",
+      "field": "worked_example",
+      "message": "hueco de firma o cargo en un borrador: «[tu nombre]»",
+      "excerpt": "[tu nombre]"
+    },
+    {
+      "occupation": "marketing-specialist",
+      "task": "marketing-specialist:t1",
+      "check": "placeholders",
+      "severity": "info",
+      "lang": "en",
+      "field": "advanced.steps[1]",
+      "message": "parámetro del nivel avanzado: «[N]»",
+      "excerpt": "[N]"
+    },
+    {
+      "occupation": "marketing-specialist",
+      "task": "marketing-specialist:t1",
+      "check": "placeholders",
+      "severity": "info",
+      "lang": "es",
+      "field": "advanced.steps[1]",
+      "message": "parámetro del nivel avanzado: «[N]»",
+      "excerpt": "[N]"
+    },
+    {
+      "occupation": "marketing-specialist",
+      "task": "marketing-specialist:t7",
+      "check": "parity",
+      "severity": "accepted",
+      "lang": "both",
+      "field": "practice_data",
+      "message": "números distintos entre inglés y español: 4.2 (solo es)",
+      "reason": "Error sembrado: una puntuación escrita con otro separador decimal («4.2» frente a «4,1»); el ejercicio es detectarlo."
+    },
+    {
+      "occupation": "medical-secretary",
+      "task": "medical-secretary:t5",
+      "check": "placeholders",
+      "severity": "info",
+      "lang": "en",
+      "field": "worked_example",
+      "message": "hueco de firma o cargo en un borrador: «[your name]»",
+      "excerpt": "[your name]"
+    },
+    {
+      "occupation": "medical-secretary",
+      "task": "medical-secretary:t5",
+      "check": "placeholders",
+      "severity": "info",
+      "lang": "es",
+      "field": "worked_example",
+      "message": "hueco de firma o cargo en un borrador: «[tu nombre]»",
+      "excerpt": "[tu nombre]"
+    },
+    {
+      "occupation": "medical-secretary",
+      "task": "medical-secretary:t7",
+      "check": "dates",
+      "severity": "info",
+      "lang": "es",
+      "field": "practice_data",
+      "message": "fecha imposible o en otro formato, sembrada y explicada (23/03/1990)",
+      "excerpt": "23/03/1990"
+    },
+    {
+      "occupation": "medical-secretary",
+      "task": "medical-secretary:t7",
+      "check": "dates",
+      "severity": "info",
+      "lang": "es",
+      "field": "drill.ai_answer",
+      "message": "fecha imposible o en otro formato, sembrada y explicada (23/03/1990)",
+      "excerpt": "23/03/1990"
+    },
+    {
+      "occupation": "office-clerk",
+      "task": "office-clerk:t3",
+      "check": "placeholders",
+      "severity": "info",
+      "lang": "en",
+      "field": "worked_example",
+      "message": "hueco de firma o cargo en un borrador: «[your name]»",
+      "excerpt": "[your name]"
+    },
+    {
+      "occupation": "office-clerk",
+      "task": "office-clerk:t3",
+      "check": "placeholders",
+      "severity": "info",
+      "lang": "es",
+      "field": "worked_example",
+      "message": "hueco de firma o cargo en un borrador: «[tu nombre]»",
+      "excerpt": "[tu nombre]"
+    },
+    {
+      "occupation": "office-clerk",
+      "task": "office-clerk:t8",
+      "check": "arithmetic",
+      "severity": "info",
+      "lang": "en",
+      "field": "drill.ai_answer",
+      "message": "cuenta equivocada en la respuesta simulada (puede ser el error sembrado): da 888.5, el texto dice 878.50",
+      "excerpt": "412.50 + 96.00 + 380.00 = 878.50"
+    },
+    {
+      "occupation": "office-clerk",
+      "task": "office-clerk:t8",
+      "check": "dates",
+      "severity": "info",
+      "lang": "en",
+      "field": "practice_data",
+      "message": "fecha imposible o en otro formato, sembrada y explicada (31 April)",
+      "excerpt": "31 April"
+    },
+    {
+      "occupation": "office-clerk",
+      "task": "office-clerk:t8",
+      "check": "dates",
+      "severity": "info",
+      "lang": "en",
+      "field": "worked_example",
+      "message": "fecha imposible o en otro formato, sembrada y explicada (31 April)",
+      "excerpt": "31 April"
+    },
+    {
+      "occupation": "office-clerk",
+      "task": "office-clerk:t8",
+      "check": "dates",
+      "severity": "info",
+      "lang": "en",
+      "field": "drill.ai_answer",
+      "message": "fecha imposible o en otro formato, sembrada y explicada (31 April)",
+      "excerpt": "31 April"
+    },
+    {
+      "occupation": "office-clerk",
+      "task": "office-clerk:t8",
+      "check": "arithmetic",
+      "severity": "info",
+      "lang": "es",
+      "field": "drill.ai_answer",
+      "message": "cuenta equivocada en la respuesta simulada (puede ser el error sembrado): da 888.5, el texto dice 878,50",
+      "excerpt": "412,50 + 96,00 + 380,00 = 878,50"
+    },
+    {
+      "occupation": "office-clerk",
+      "task": "office-clerk:t8",
+      "check": "dates",
+      "severity": "info",
+      "lang": "es",
+      "field": "practice_data",
+      "message": "fecha imposible o en otro formato, sembrada y explicada (31 de abril)",
+      "excerpt": "31 de abril"
+    },
+    {
+      "occupation": "office-clerk",
+      "task": "office-clerk:t8",
+      "check": "dates",
+      "severity": "info",
+      "lang": "es",
+      "field": "worked_example",
+      "message": "fecha imposible o en otro formato, sembrada y explicada (31 de abril)",
+      "excerpt": "31 de abril"
+    },
+    {
+      "occupation": "office-clerk",
+      "task": "office-clerk:t8",
+      "check": "dates",
+      "severity": "info",
+      "lang": "es",
+      "field": "drill.ai_answer",
+      "message": "fecha imposible o en otro formato, sembrada y explicada (31 de abril)",
+      "excerpt": "31 de abril"
+    },
+    {
+      "occupation": "office-supervisor",
+      "task": "office-supervisor:t2",
+      "check": "placeholders",
+      "severity": "info",
+      "lang": "en",
+      "field": "worked_example",
+      "message": "hueco de firma o cargo en un borrador: «[name]»",
+      "excerpt": "[name]"
+    },
+    {
+      "occupation": "office-supervisor",
+      "task": "office-supervisor:t2",
+      "check": "placeholders",
+      "severity": "info",
+      "lang": "es",
+      "field": "worked_example",
+      "message": "hueco de firma o cargo en un borrador: «[nombre]»",
+      "excerpt": "[nombre]"
+    },
+    {
+      "occupation": "operations-manager",
+      "task": "operations-manager:t8",
+      "check": "placeholders",
+      "severity": "info",
+      "lang": "en",
+      "field": "worked_example",
+      "message": "marca de algo a confirmar (práctica que el ejemplo enseña): «[TO DECIDE: who pays return postage.]»",
+      "excerpt": "[TO DECIDE: who pays return postage.]"
+    },
+    {
+      "occupation": "operations-manager",
+      "task": "operations-manager:t8",
+      "check": "placeholders",
+      "severity": "info",
+      "lang": "es",
+      "field": "worked_example",
+      "message": "marca de algo a confirmar (práctica que el ejemplo enseña): «[A DECIDIR: quién paga el envío de la devolución.]»",
+      "excerpt": "[A DECIDIR: quién paga el envío de la devolución.]"
+    },
+    {
+      "occupation": "paralegal",
+      "task": "paralegal:t1",
+      "check": "placeholders",
+      "severity": "info",
+      "lang": "en",
+      "field": "worked_example",
+      "message": "marca de algo a confirmar (práctica que el ejemplo enseña): «[timing to be confirmed by E. Varga]»",
+      "excerpt": "[timing to be confirmed by E. Varga]"
+    },
+    {
+      "occupation": "paralegal",
+      "task": "paralegal:t1",
+      "check": "placeholders",
+      "severity": "info",
+      "lang": "es",
+      "field": "worked_example",
+      "message": "marca de algo a confirmar (práctica que el ejemplo enseña): «[plazo a confirmar por E. Varga]»",
+      "excerpt": "[plazo a confirmar por E. Varga]"
+    },
+    {
+      "occupation": "project-manager",
+      "task": "project-manager:t7",
+      "check": "dates",
+      "severity": "info",
+      "lang": "en",
+      "field": "practice_data",
+      "message": "fecha imposible o en otro formato, sembrada y explicada (31/02/2027)",
+      "excerpt": "31/02/2027"
+    },
+    {
+      "occupation": "project-manager",
+      "task": "project-manager:t7",
+      "check": "dates",
+      "severity": "info",
+      "lang": "en",
+      "field": "worked_example",
+      "message": "fecha imposible o en otro formato, sembrada y explicada (31/02/2027)",
+      "excerpt": "31/02/2027"
+    },
+    {
+      "occupation": "project-manager",
+      "task": "project-manager:t7",
+      "check": "dates",
+      "severity": "info",
+      "lang": "en",
+      "field": "drill.ai_answer",
+      "message": "fecha imposible o en otro formato, sembrada y explicada (31/02/2027)",
+      "excerpt": "31/02/2027"
+    },
+    {
+      "occupation": "project-manager",
+      "task": "project-manager:t7",
+      "check": "dates",
+      "severity": "info",
+      "lang": "en",
+      "field": "drill.options[2]",
+      "message": "fecha imposible o en otro formato, sembrada y explicada (31/02/2027)",
+      "excerpt": "31/02/2027"
+    },
+    {
+      "occupation": "project-manager",
+      "task": "project-manager:t7",
+      "check": "dates",
+      "severity": "info",
+      "lang": "es",
+      "field": "practice_data",
+      "message": "fecha imposible o en otro formato, sembrada y explicada (31/02/2027)",
+      "excerpt": "31/02/2027"
+    },
+    {
+      "occupation": "project-manager",
+      "task": "project-manager:t7",
+      "check": "dates",
+      "severity": "info",
+      "lang": "es",
+      "field": "worked_example",
+      "message": "fecha imposible o en otro formato, sembrada y explicada (31/02/2027)",
+      "excerpt": "31/02/2027"
+    },
+    {
+      "occupation": "project-manager",
+      "task": "project-manager:t7",
+      "check": "dates",
+      "severity": "info",
+      "lang": "es",
+      "field": "drill.ai_answer",
+      "message": "fecha imposible o en otro formato, sembrada y explicada (31/02/2027)",
+      "excerpt": "31/02/2027"
+    },
+    {
+      "occupation": "project-manager",
+      "task": "project-manager:t7",
+      "check": "dates",
+      "severity": "info",
+      "lang": "es",
+      "field": "drill.options[2]",
+      "message": "fecha imposible o en otro formato, sembrada y explicada (31/02/2027)",
+      "excerpt": "31/02/2027"
+    },
+    {
+      "occupation": "real-estate-agent",
+      "task": "real-estate-agent:t4",
+      "check": "placeholders",
+      "severity": "info",
+      "lang": "en",
+      "field": "worked_example",
+      "message": "marca de algo a confirmar (práctica que el ejemplo enseña): «[Confirm current rates with the lender.]»",
+      "excerpt": "[Confirm current rates with the lender.]"
+    },
+    {
+      "occupation": "real-estate-agent",
+      "task": "real-estate-agent:t4",
+      "check": "placeholders",
+      "severity": "info",
+      "lang": "es",
+      "field": "worked_example",
+      "message": "marca de algo a confirmar (práctica que el ejemplo enseña): «[Confirmar tasas vigentes con la entidad.]»",
+      "excerpt": "[Confirmar tasas vigentes con la entidad.]"
+    },
+    {
+      "occupation": "real-estate-agent",
+      "task": "real-estate-agent:t6",
+      "check": "placeholders",
+      "severity": "info",
+      "lang": "en",
+      "field": "advanced.steps[0]",
+      "message": "parámetro del nivel avanzado: «[months]»",
+      "excerpt": "[months]"
+    },
+    {
+      "occupation": "real-estate-agent",
+      "task": "real-estate-agent:t6",
+      "check": "placeholders",
+      "severity": "info",
+      "lang": "es",
+      "field": "advanced.steps[0]",
+      "message": "parámetro del nivel avanzado: «[meses]»",
+      "excerpt": "[meses]"
+    },
+    {
+      "occupation": "registered-nurse",
+      "task": "registered-nurse:t1",
+      "check": "units",
+      "severity": "info",
+      "lang": "both",
+      "field": "practice_data",
+      "message": "°C y °F en el mismo ejercicio (comprobar que es el error sembrado)"
+    },
+    {
+      "occupation": "sales-rep",
+      "task": "sales-rep:t1",
+      "check": "placeholders",
+      "severity": "info",
+      "lang": "en",
+      "field": "worked_example",
+      "message": "hueco de firma o cargo en un borrador: «[your name]»",
+      "excerpt": "[your name]"
+    },
+    {
+      "occupation": "sales-rep",
+      "task": "sales-rep:t1",
+      "check": "placeholders",
+      "severity": "info",
+      "lang": "es",
+      "field": "worked_example",
+      "message": "hueco de firma o cargo en un borrador: «[tu nombre]»",
+      "excerpt": "[tu nombre]"
+    },
+    {
+      "occupation": "sales-rep",
+      "task": "sales-rep:t5",
+      "check": "arithmetic",
+      "severity": "info",
+      "lang": "en",
+      "field": "drill.options[0]",
+      "message": "cuenta equivocada en una opción incorrecta (distractor): da 4320, el texto dice 4,230.00",
+      "excerpt": "12,000 × 0.36 = 4,230.00"
+    },
+    {
+      "occupation": "sales-rep",
+      "task": "sales-rep:t5",
+      "check": "placeholders",
+      "severity": "info",
+      "lang": "en",
+      "field": "worked_example",
+      "message": "marca de algo a confirmar (práctica que el ejemplo enseña): «[contract date or first delivery? ASK]»",
+      "excerpt": "[contract date or first delivery? ASK]"
+    },
+    {
+      "occupation": "sales-rep",
+      "task": "sales-rep:t5",
+      "check": "arithmetic",
+      "severity": "info",
+      "lang": "es",
+      "field": "drill.options[0]",
+      "message": "cuenta equivocada en una opción incorrecta (distractor): da 4320, el texto dice 4.230,00",
+      "excerpt": "12.000 × 0,36 = 4.230,00"
+    },
+    {
+      "occupation": "sales-rep",
+      "task": "sales-rep:t5",
+      "check": "placeholders",
+      "severity": "info",
+      "lang": "es",
+      "field": "worked_example",
+      "message": "marca de algo a confirmar (práctica que el ejemplo enseña): «[¿firma o primera entrega? PREGUNTAR]»",
+      "excerpt": "[¿firma o primera entrega? PREGUNTAR]"
+    }
+  ],
+  "review": {
+    "accountant": [
+      {
+        "task": "accountant:t1",
+        "topic": "Tarea de alto impacto",
+        "why": "Salud, legal, finanzas de terceros o seguridad: la regla inventada, el ejemplo y la respuesta correcta necesitan a alguien del oficio."
+      },
+      {
+        "task": "accountant:t2",
+        "topic": "Dificultad 3",
+        "why": "Error sutil: confirmar que la opción correcta es la única defendible y que las incorrectas no lo son."
+      },
+      {
+        "task": "accountant:t5",
+        "topic": "Tarea de alto impacto",
+        "why": "Salud, legal, finanzas de terceros o seguridad: la regla inventada, el ejemplo y la respuesta correcta necesitan a alguien del oficio."
+      },
+      {
+        "task": "accountant:t6",
+        "topic": "Tarea de alto impacto",
+        "why": "Salud, legal, finanzas de terceros o seguridad: la regla inventada, el ejemplo y la respuesta correcta necesitan a alguien del oficio."
+      },
+      {
+        "task": "accountant:t7",
+        "topic": "Tarea de alto impacto",
+        "why": "Salud, legal, finanzas de terceros o seguridad: la regla inventada, el ejemplo y la respuesta correcta necesitan a alguien del oficio."
+      },
+      {
+        "task": "accountant:t7",
+        "topic": "Respuesta discutible",
+        "why": "Los redactores marcaron «Encuentra el error» como discutible (PRODUCT_EXCELLENCE_5 §6): puede haber otra opción defendible."
+      },
+      {
+        "task": "accountant:t8",
+        "topic": "Tarea de alto impacto",
+        "why": "Salud, legal, finanzas de terceros o seguridad: la regla inventada, el ejemplo y la respuesta correcta necesitan a alguien del oficio."
+      },
+      {
+        "task": "accountant:t1",
+        "topic": "Formato del estado corregido",
+        "why": "El estado corregido, la ubicación de «Otros ingresos» y la plantilla usan un formato inventado de práctica; un contador habilitado debe confirmar que no induce a error sobre cómo se presenta un estado real."
+      }
+    ],
+    "administrative-assistant": [
+      {
+        "task": "administrative-assistant:t3",
+        "topic": "Respuesta discutible",
+        "why": "Los redactores marcaron «Encuentra el error» como discutible (PRODUCT_EXCELLENCE_5 §6): puede haber otra opción defendible."
+      },
+      {
+        "task": "administrative-assistant:t4",
+        "topic": "Respuesta discutible",
+        "why": "Los redactores marcaron «Encuentra el error» como discutible (PRODUCT_EXCELLENCE_5 §6): puede haber otra opción defendible."
+      },
+      {
+        "task": "administrative-assistant:t4",
+        "topic": "Dificultad 3",
+        "why": "Error sutil: confirmar que la opción correcta es la única defendible y que las incorrectas no lo son."
+      },
+      {
+        "task": "administrative-assistant:t3",
+        "topic": "Regla de la oficina inventada",
+        "why": "Qué hace cada aplicación con un campo de combinación vacío se dejó a la vista previa a propósito; confirmar con alguien del oficio que la regla (retener sin dirección o ciudad, saludo con nombre y apellido sin tratamiento) es la práctica habitual."
+      },
+      {
+        "task": "administrative-assistant:t4",
+        "topic": "Fechas MM/DD en el material en español",
+        "why": "El error sembrado son formatos de fecha mezclados; en español «03/18/2026» se lee como imposible. Confirmar con un traductor que la consigna se entiende igual."
+      }
+    ],
+    "bookkeeping-clerk": [
+      {
+        "task": "bookkeeping-clerk:t7",
+        "topic": "Respuesta discutible",
+        "why": "Los redactores marcaron «Encuentra el error» como discutible (PRODUCT_EXCELLENCE_5 §6): puede haber otra opción defendible."
+      },
+      {
+        "task": "bookkeeping-clerk:t8",
+        "topic": "Dificultad 3",
+        "why": "Error sutil: confirmar que la opción correcta es la única defendible y que las incorrectas no lo son."
+      }
+    ],
+    "claims-adjuster": [
+      {
+        "task": "claims-adjuster:t1",
+        "topic": "Tarea de alto impacto",
+        "why": "Salud, legal, finanzas de terceros o seguridad: la regla inventada, el ejemplo y la respuesta correcta necesitan a alguien del oficio."
+      },
+      {
+        "task": "claims-adjuster:t2",
+        "topic": "Tarea de alto impacto",
+        "why": "Salud, legal, finanzas de terceros o seguridad: la regla inventada, el ejemplo y la respuesta correcta necesitan a alguien del oficio."
+      },
+      {
+        "task": "claims-adjuster:t3",
+        "topic": "Tarea de alto impacto",
+        "why": "Salud, legal, finanzas de terceros o seguridad: la regla inventada, el ejemplo y la respuesta correcta necesitan a alguien del oficio."
+      },
+      {
+        "task": "claims-adjuster:t3",
+        "topic": "Dificultad 3",
+        "why": "Error sutil: confirmar que la opción correcta es la única defendible y que las incorrectas no lo son."
+      },
+      {
+        "task": "claims-adjuster:t5",
+        "topic": "Tarea de alto impacto",
+        "why": "Salud, legal, finanzas de terceros o seguridad: la regla inventada, el ejemplo y la respuesta correcta necesitan a alguien del oficio."
+      },
+      {
+        "task": "claims-adjuster:t6",
+        "topic": "Tarea de alto impacto",
+        "why": "Salud, legal, finanzas de terceros o seguridad: la regla inventada, el ejemplo y la respuesta correcta necesitan a alguien del oficio."
+      },
+      {
+        "task": "claims-adjuster:t8",
+        "topic": "Tarea de alto impacto",
+        "why": "Salud, legal, finanzas de terceros o seguridad: la regla inventada, el ejemplo y la respuesta correcta necesitan a alguien del oficio."
+      }
+    ],
+    "customer-service-rep": [
+      {
+        "task": "customer-service-rep:t4",
+        "topic": "Tarea de alto impacto",
+        "why": "Salud, legal, finanzas de terceros o seguridad: la regla inventada, el ejemplo y la respuesta correcta necesitan a alguien del oficio."
+      },
+      {
+        "task": "customer-service-rep:t7",
+        "topic": "Dificultad 3",
+        "why": "Error sutil: confirmar que la opción correcta es la única defendible y que las incorrectas no lo son."
+      }
+    ],
+    "executive-assistant": [
+      {
+        "task": "executive-assistant:t1",
+        "topic": "Respuesta discutible",
+        "why": "Los redactores marcaron «Encuentra el error» como discutible (PRODUCT_EXCELLENCE_5 §6): puede haber otra opción defendible."
+      }
+    ],
+    "graphic-designer": [
+      {
+        "task": "graphic-designer:t2",
+        "topic": "Respuesta discutible",
+        "why": "Los redactores marcaron «Encuentra el error» como discutible (PRODUCT_EXCELLENCE_5 §6): puede haber otra opción defendible."
+      },
+      {
+        "task": "graphic-designer:t3",
+        "topic": "Respuesta discutible",
+        "why": "Los redactores marcaron «Encuentra el error» como discutible (PRODUCT_EXCELLENCE_5 §6): puede haber otra opción defendible."
+      },
+      {
+        "task": "graphic-designer:t3",
+        "topic": "Dificultad 3",
+        "why": "Error sutil: confirmar que la opción correcta es la única defendible y que las incorrectas no lo son."
+      },
+      {
+        "task": "graphic-designer:t1",
+        "topic": "Separador decimal en la versión en español",
+        "why": "La lista de precios en español usa punto decimal («4.20») como formato de la casa y el error sembrado es «3,10», que es el formato correcto en español. Un traductor debería decidir si se invierte en la versión en español."
+      }
+    ],
+    "hr-specialist": [
+      {
+        "task": "hr-specialist:t1",
+        "topic": "Tarea de alto impacto",
+        "why": "Salud, legal, finanzas de terceros o seguridad: la regla inventada, el ejemplo y la respuesta correcta necesitan a alguien del oficio."
+      },
+      {
+        "task": "hr-specialist:t1",
+        "topic": "Respuesta discutible",
+        "why": "Los redactores marcaron «Encuentra el error» como discutible (PRODUCT_EXCELLENCE_5 §6): puede haber otra opción defendible."
+      },
+      {
+        "task": "hr-specialist:t2",
+        "topic": "Tarea de alto impacto",
+        "why": "Salud, legal, finanzas de terceros o seguridad: la regla inventada, el ejemplo y la respuesta correcta necesitan a alguien del oficio."
+      },
+      {
+        "task": "hr-specialist:t3",
+        "topic": "Tarea de alto impacto",
+        "why": "Salud, legal, finanzas de terceros o seguridad: la regla inventada, el ejemplo y la respuesta correcta necesitan a alguien del oficio."
+      },
+      {
+        "task": "hr-specialist:t4",
+        "topic": "Tarea de alto impacto",
+        "why": "Salud, legal, finanzas de terceros o seguridad: la regla inventada, el ejemplo y la respuesta correcta necesitan a alguien del oficio."
+      },
+      {
+        "task": "hr-specialist:t7",
+        "topic": "Tarea de alto impacto",
+        "why": "Salud, legal, finanzas de terceros o seguridad: la regla inventada, el ejemplo y la respuesta correcta necesitan a alguien del oficio."
+      },
+      {
+        "task": "hr-specialist:t8",
+        "topic": "Tarea de alto impacto",
+        "why": "Salud, legal, finanzas de terceros o seguridad: la regla inventada, el ejemplo y la respuesta correcta necesitan a alguien del oficio."
+      }
+    ],
+    "it-support": [
+      {
+        "task": "it-support:t3",
+        "topic": "Dificultad 3",
+        "why": "Error sutil: confirmar que la opción correcta es la única defendible y que las incorrectas no lo son."
+      },
+      {
+        "task": "it-support:t4",
+        "topic": "Respuesta discutible",
+        "why": "Los redactores marcaron «Encuentra el error» como discutible (PRODUCT_EXCELLENCE_5 §6): puede haber otra opción defendible."
+      }
+    ],
+    "logistician": [
+      {
+        "task": "logistician:t3",
+        "topic": "Dificultad 3",
+        "why": "Error sutil: confirmar que la opción correcta es la única defendible y que las incorrectas no lo son."
+      },
+      {
+        "task": "logistician:t5",
+        "topic": "Respuesta discutible",
+        "why": "Los redactores marcaron «Encuentra el error» como discutible (PRODUCT_EXCELLENCE_5 §6): puede haber otra opción defendible."
+      }
+    ],
+    "maintenance-worker": [
+      {
+        "task": "maintenance-worker:t6",
+        "topic": "Tarea de alto impacto",
+        "why": "Salud, legal, finanzas de terceros o seguridad: la regla inventada, el ejemplo y la respuesta correcta necesitan a alguien del oficio."
+      },
+      {
+        "task": "maintenance-worker:t6",
+        "topic": "Dificultad 3",
+        "why": "Error sutil: confirmar que la opción correcta es la única defendible y que las incorrectas no lo son."
+      },
+      {
+        "task": "maintenance-worker:t7",
+        "topic": "Tarea de alto impacto",
+        "why": "Salud, legal, finanzas de terceros o seguridad: la regla inventada, el ejemplo y la respuesta correcta necesitan a alguien del oficio."
+      }
+    ],
+    "marketing-specialist": [
+      {
+        "task": "marketing-specialist:t5",
+        "topic": "Respuesta discutible",
+        "why": "Los redactores marcaron «Encuentra el error» como discutible (PRODUCT_EXCELLENCE_5 §6): puede haber otra opción defendible."
+      },
+      {
+        "task": "marketing-specialist:t5",
+        "topic": "Dificultad 3",
+        "why": "Error sutil: confirmar que la opción correcta es la única defendible y que las incorrectas no lo son."
+      },
+      {
+        "task": "marketing-specialist:t7",
+        "topic": "Respuesta discutible",
+        "why": "Los redactores marcaron «Encuentra el error» como discutible (PRODUCT_EXCELLENCE_5 §6): puede haber otra opción defendible."
+      }
+    ],
+    "medical-secretary": [
+      {
+        "task": "medical-secretary:t2",
+        "topic": "Tarea de alto impacto",
+        "why": "Salud, legal, finanzas de terceros o seguridad: la regla inventada, el ejemplo y la respuesta correcta necesitan a alguien del oficio."
+      },
+      {
+        "task": "medical-secretary:t2",
+        "topic": "Dificultad 3",
+        "why": "Error sutil: confirmar que la opción correcta es la única defendible y que las incorrectas no lo son."
+      },
+      {
+        "task": "medical-secretary:t3",
+        "topic": "Tarea de alto impacto",
+        "why": "Salud, legal, finanzas de terceros o seguridad: la regla inventada, el ejemplo y la respuesta correcta necesitan a alguien del oficio."
+      },
+      {
+        "task": "medical-secretary:t5",
+        "topic": "Tarea de alto impacto",
+        "why": "Salud, legal, finanzas de terceros o seguridad: la regla inventada, el ejemplo y la respuesta correcta necesitan a alguien del oficio."
+      },
+      {
+        "task": "medical-secretary:t6",
+        "topic": "Tarea de alto impacto",
+        "why": "Salud, legal, finanzas de terceros o seguridad: la regla inventada, el ejemplo y la respuesta correcta necesitan a alguien del oficio."
+      },
+      {
+        "task": "medical-secretary:t7",
+        "topic": "Tarea de alto impacto",
+        "why": "Salud, legal, finanzas de terceros o seguridad: la regla inventada, el ejemplo y la respuesta correcta necesitan a alguien del oficio."
+      },
+      {
+        "task": "medical-secretary:t7",
+        "topic": "Fechas MM/DD en el material en español",
+        "why": "La columna declara MM/DD/AAAA y el error sembrado es una fecha en DD/MM; para lectores en español conviene confirmarlo con un traductor."
+      }
+    ],
+    "office-clerk": [
+      {
+        "task": "office-clerk:t3",
+        "topic": "Respuesta discutible",
+        "why": "Los redactores marcaron «Encuentra el error» como discutible (PRODUCT_EXCELLENCE_5 §6): puede haber otra opción defendible."
+      },
+      {
+        "task": "office-clerk:t4",
+        "topic": "Respuesta discutible",
+        "why": "Los redactores marcaron «Encuentra el error» como discutible (PRODUCT_EXCELLENCE_5 §6): puede haber otra opción defendible."
+      }
+    ],
+    "office-supervisor": [
+      {
+        "task": "office-supervisor:t4",
+        "topic": "Dificultad 3",
+        "why": "Error sutil: confirmar que la opción correcta es la única defendible y que las incorrectas no lo son."
+      },
+      {
+        "task": "office-supervisor:t7",
+        "topic": "Tarea de alto impacto",
+        "why": "Salud, legal, finanzas de terceros o seguridad: la regla inventada, el ejemplo y la respuesta correcta necesitan a alguien del oficio."
+      },
+      {
+        "task": "office-supervisor:t8",
+        "topic": "Respuesta discutible",
+        "why": "Los redactores marcaron «Encuentra el error» como discutible (PRODUCT_EXCELLENCE_5 §6): puede haber otra opción defendible."
+      }
+    ],
+    "operations-manager": [
+      {
+        "task": "operations-manager:t5",
+        "topic": "Tarea de alto impacto",
+        "why": "Salud, legal, finanzas de terceros o seguridad: la regla inventada, el ejemplo y la respuesta correcta necesitan a alguien del oficio."
+      },
+      {
+        "task": "operations-manager:t5",
+        "topic": "Respuesta discutible",
+        "why": "Los redactores marcaron «Encuentra el error» como discutible (PRODUCT_EXCELLENCE_5 §6): puede haber otra opción defendible."
+      },
+      {
+        "task": "operations-manager:t5",
+        "topic": "Dificultad 3",
+        "why": "Error sutil: confirmar que la opción correcta es la única defendible y que las incorrectas no lo son."
+      }
+    ],
+    "paralegal": [
+      {
+        "task": "paralegal:t1",
+        "topic": "Tarea de alto impacto",
+        "why": "Salud, legal, finanzas de terceros o seguridad: la regla inventada, el ejemplo y la respuesta correcta necesitan a alguien del oficio."
+      },
+      {
+        "task": "paralegal:t2",
+        "topic": "Tarea de alto impacto",
+        "why": "Salud, legal, finanzas de terceros o seguridad: la regla inventada, el ejemplo y la respuesta correcta necesitan a alguien del oficio."
+      },
+      {
+        "task": "paralegal:t3",
+        "topic": "Tarea de alto impacto",
+        "why": "Salud, legal, finanzas de terceros o seguridad: la regla inventada, el ejemplo y la respuesta correcta necesitan a alguien del oficio."
+      },
+      {
+        "task": "paralegal:t4",
+        "topic": "Tarea de alto impacto",
+        "why": "Salud, legal, finanzas de terceros o seguridad: la regla inventada, el ejemplo y la respuesta correcta necesitan a alguien del oficio."
+      },
+      {
+        "task": "paralegal:t4",
+        "topic": "Respuesta discutible",
+        "why": "Los redactores marcaron «Encuentra el error» como discutible (PRODUCT_EXCELLENCE_5 §6): puede haber otra opción defendible."
+      },
+      {
+        "task": "paralegal:t6",
+        "topic": "Tarea de alto impacto",
+        "why": "Salud, legal, finanzas de terceros o seguridad: la regla inventada, el ejemplo y la respuesta correcta necesitan a alguien del oficio."
+      }
+    ],
+    "project-manager": [
+      {
+        "task": "project-manager:t7",
+        "topic": "Dificultad 3",
+        "why": "Error sutil: confirmar que la opción correcta es la única defendible y que las incorrectas no lo son."
+      },
+      {
+        "task": "project-manager:t8",
+        "topic": "Respuesta discutible",
+        "why": "Los redactores marcaron «Encuentra el error» como discutible (PRODUCT_EXCELLENCE_5 §6): puede haber otra opción defendible."
+      }
+    ],
+    "purchasing-agent": [
+      {
+        "task": "purchasing-agent:t5",
+        "topic": "Respuesta discutible",
+        "why": "Los redactores marcaron «Encuentra el error» como discutible (PRODUCT_EXCELLENCE_5 §6): puede haber otra opción defendible."
+      },
+      {
+        "task": "purchasing-agent:t5",
+        "topic": "Dificultad 3",
+        "why": "Error sutil: confirmar que la opción correcta es la única defendible y que las incorrectas no lo son."
+      }
+    ],
+    "real-estate-agent": [
+      {
+        "task": "real-estate-agent:t2",
+        "topic": "Tarea de alto impacto",
+        "why": "Salud, legal, finanzas de terceros o seguridad: la regla inventada, el ejemplo y la respuesta correcta necesitan a alguien del oficio."
+      },
+      {
+        "task": "real-estate-agent:t4",
+        "topic": "Tarea de alto impacto",
+        "why": "Salud, legal, finanzas de terceros o seguridad: la regla inventada, el ejemplo y la respuesta correcta necesitan a alguien del oficio."
+      },
+      {
+        "task": "real-estate-agent:t5",
+        "topic": "Tarea de alto impacto",
+        "why": "Salud, legal, finanzas de terceros o seguridad: la regla inventada, el ejemplo y la respuesta correcta necesitan a alguien del oficio."
+      },
+      {
+        "task": "real-estate-agent:t6",
+        "topic": "Tarea de alto impacto",
+        "why": "Salud, legal, finanzas de terceros o seguridad: la regla inventada, el ejemplo y la respuesta correcta necesitan a alguien del oficio."
+      }
+    ],
+    "registered-nurse": [
+      {
+        "task": "registered-nurse:t1",
+        "topic": "Tarea de alto impacto",
+        "why": "Salud, legal, finanzas de terceros o seguridad: la regla inventada, el ejemplo y la respuesta correcta necesitan a alguien del oficio."
+      },
+      {
+        "task": "registered-nurse:t3",
+        "topic": "Tarea de alto impacto",
+        "why": "Salud, legal, finanzas de terceros o seguridad: la regla inventada, el ejemplo y la respuesta correcta necesitan a alguien del oficio."
+      },
+      {
+        "task": "registered-nurse:t4",
+        "topic": "Tarea de alto impacto",
+        "why": "Salud, legal, finanzas de terceros o seguridad: la regla inventada, el ejemplo y la respuesta correcta necesitan a alguien del oficio."
+      },
+      {
+        "task": "registered-nurse:t6",
+        "topic": "Tarea de alto impacto",
+        "why": "Salud, legal, finanzas de terceros o seguridad: la regla inventada, el ejemplo y la respuesta correcta necesitan a alguien del oficio."
+      },
+      {
+        "task": "registered-nurse:t1",
+        "topic": "Regla de seguridad",
+        "why": "Confirmar con enfermería que la regla (solo señalar, nunca completar ni interpretar) y la frase «para el/la enfermero/a a cargo» son adecuadas para la práctica."
+      }
+    ],
+    "sales-rep": [
+      {
+        "task": "sales-rep:t8",
+        "topic": "Respuesta discutible",
+        "why": "Los redactores marcaron «Encuentra el error» como discutible (PRODUCT_EXCELLENCE_5 §6): puede haber otra opción defendible."
+      }
+    ],
+    "secondary-teacher": [
+      {
+        "task": "secondary-teacher:t4",
+        "topic": "Respuesta discutible",
+        "why": "Los redactores marcaron «Encuentra el error» como discutible (PRODUCT_EXCELLENCE_5 §6): puede haber otra opción defendible."
+      },
+      {
+        "task": "secondary-teacher:t5",
+        "topic": "Respuesta discutible",
+        "why": "Los redactores marcaron «Encuentra el error» como discutible (PRODUCT_EXCELLENCE_5 §6): puede haber otra opción defendible."
+      },
+      {
+        "task": "secondary-teacher:t6",
+        "topic": "Tarea de alto impacto",
+        "why": "Salud, legal, finanzas de terceros o seguridad: la regla inventada, el ejemplo y la respuesta correcta necesitan a alguien del oficio."
+      }
+    ],
+    "training-specialist": [
+      {
+        "task": "training-specialist:t3",
+        "topic": "Respuesta discutible",
+        "why": "Los redactores marcaron «Encuentra el error» como discutible (PRODUCT_EXCELLENCE_5 §6): puede haber otra opción defendible."
+      },
+      {
+        "task": "training-specialist:t3",
+        "topic": "Dificultad 3",
+        "why": "Error sutil: confirmar que la opción correcta es la única defendible y que las incorrectas no lo son."
+      },
+      {
+        "task": "training-specialist:t6",
+        "topic": "Dificultad 3",
+        "why": "Error sutil: confirmar que la opción correcta es la única defendible y que las incorrectas no lo son."
+      },
+      {
+        "task": "training-specialist:t8",
+        "topic": "Dificultad 3",
+        "why": "Error sutil: confirmar que la opción correcta es la única defendible y que las incorrectas no lo son."
+      }
+    ]
+  },
+  "fixed": [
+    {
+      "task": "administrative-assistant:t3",
+      "problem": "Contradicción: «imprime las 60» junto con «retén la carta sin dirección» (hallazgos externos E09/E10).",
+      "before": "Paso 5: «Imprime una prueba de 3 cartas y después las 60»; responsabilidad: «revisas varias cartas antes de imprimir las 60».",
+      "after": "Regla de la oficina en el material: sin dirección o ciudad la carta se retiene y va a una lista; se imprimen solo las 57 que pueden salir y se listan las 3 retenidas (filas 4, 23 y 38)."
+    },
+    {
+      "task": "administrative-assistant:t3",
+      "problem": "El comportamiento de un campo vacío depende de la aplicación y el ejercicio lo daba por sabido.",
+      "before": "«La primera guía de la IA … iba a imprimir “Estimado/a  Rautio” con doble espacio» sin decir en qué aplicación.",
+      "after": "Ejercicio independiente de la aplicación: el material dice que lo que imprime un campo vacío varía según la aplicación y la versión, y que se mira en la vista previa; la instrucción pide a la IA que diga si no sabe qué hace la aplicación."
+    },
+    {
+      "task": "administrative-assistant:t3",
+      "problem": "La actividad hablaba de 60 registros pero el material traía 6 filas.",
+      "before": "«Primeras 6 de las 60 filas de clientes».",
+      "after": "Las 60 filas inventadas en CSV dentro del material (una sola copia para pegar) y como archivo: public/materials/administrative-assistant-t3-clients-{es,en}.csv; 8 filas con campos vacíos."
+    },
+    {
+      "task": "accountant:t1",
+      "problem": "Faltaban el estado corregido, la distinción entre resultado bruto, operativo y total, la explicación de cada ajuste, una plantilla y una hoja con controles.",
+      "before": "Ejemplo de 3 pasos que terminaba en «Ganancia total … = 101.500, no 93.500».",
+      "after": "Ejemplo con los 3 ajustes explicados, tabla original → corregido (bruta 151.200, operativa 91.700, total 101.500), variante si el alquiler queda en gastos, puente 93.500 → 101.500, plantilla reutilizable y dos CSV con filas de control (public/materials/accountant-t1-statement-*.csv y -template-*.csv). Lista inventada: «Otros ingresos» va después de la ganancia operativa."
+    },
+    {
+      "task": "registered-nurse:t1",
+      "problem": "Regla de seguridad implícita; sin actividad de comprobación; material pensado para escritorio.",
+      "before": "Responsabilidad sin regla explícita sobre lo que la IA nunca hace; 4 criterios; instrucción sin pedir respuesta corta.",
+      "after": "Regla de seguridad explícita en el material y en la responsabilidad (la IA nunca completa, cambia, convierte, borra, interpreta ni sugiere acciones clínicas); la instrucción pide lista corta para el celular y «para el/la enfermero/a a cargo» ante cualquier decisión clínica; comprobación de un minuto en el ejemplo y criterio nuevo de comprobación."
+    },
+    {
+      "task": "office-clerk:t3",
+      "problem": "Encontrado por esta auditoría (fiction_label): el material que se pega en el chat no decía que los correos son inventados.",
+      "before": "«Email 1 — From: Dana Ruiz. …» / «Correo 1 — De: Dana Ruiz. …»",
+      "after": "«Three invented emails (practice only):» / «Tres correos inventados (solo práctica):» como primera línea del material."
+    },
+    {
+      "task": "graphic-designer:t6",
+      "problem": "Encontrado por esta auditoría (parity): el ejemplo en español no decía el grosor del filete que la IA omitió (en inglés, «0.1 pt»).",
+      "before": "«la lista de la IA omitía el filete y daba 151 × 213 mm»",
+      "after": "«la lista de la IA omitía el filete de 0,1 pt y daba 151 × 213 mm»"
+    },
+    {
+      "task": "customer-service-rep:t6",
+      "problem": "Encontrado por esta auditoría (parity): en la respuesta simulada en español, la cita de la dirección nueva no incluía el número de calle que sí cita la versión en inglés.",
+      "before": "Dirección nueva: Harbor Street 220, unidad de planta baja, portero B («el portero eléctrico dice B»)",
+      "after": "Dirección nueva: Harbor Street 220, unidad de planta baja, portero B («a Harbor Street 220. Es la unidad de planta baja, el portero eléctrico dice B»)"
+    }
+  ],
+  "not_checkable": [
+    "Realismo profesional de cada caso, cifras plausibles para el oficio y si la respuesta «correcta» es la única defendible: requiere a alguien del oficio.",
+    "Corrección clínica, legal, contable, fiscal o de seguridad laboral: el contenido usa reglas inventadas y no se contrasta con normas reales.",
+    "Cuentas escritas en palabras («tres de cada cinco») o repartidas en varias oraciones sin «=»: solo se recalculan expresiones con «=» y totales de tablas con «|» o listas con «·».",
+    "Tablas en formatos libres (sin «|» ni «·») y totales que no se llaman «Total»: no se suman.",
+    "Fechas sin año: el día de la semana se contrasta con los años 2024–2030; si ninguno cuadra es un error, si alguno cuadra no se sabe cuál quiso el autor.",
+    "Fechas numéricas sin año (3/11): no se interpretan como fecha salvo para la paridad es/en (pueden ser puntajes o proporciones).",
+    "Personas y marcas reales: se buscan contra una lista fija; un nombre real que no esté en la lista no se detecta.",
+    "Contradicciones: solo los pares de patrones conocidos (imprimir/enviar todo frente a retener; hacer frente a «no hagas» con los mismos verbos de edición). Una contradicción redactada de otra forma no se detecta.",
+    "Traducción: la paridad compara cantidades de pasos, opciones, criterios, números y fechas; no juzga si la traducción es fiel o natural."
+  ]
+}

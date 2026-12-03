@@ -1,5 +1,7 @@
 # Living Intelligence — dirección creativa y estado
 
+> Nota (03/12/2026): varias frases citadas en este documento como ejemplo fueron retiradas en Road to 10 por exceder la evidencia. Ver `docs/INTERPRETATION_AUDIT.md`.
+
 Fecha: 01/12/2026 · Rama `ai-readiness` · Producto: FUTURO AI Career Readiness · Identidad: The Next Horizon.
 
 Este documento es la entrada a la capa de interacción «Living Intelligence». Los detalles viven en:

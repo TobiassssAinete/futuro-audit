@@ -28,13 +28,13 @@
     },
     {
       "item": "ws_problem",
-      "question": "A problem lands that nobody quite knows how to solve. What do you do first?",
+      "question": "When a new problem lands and nobody quite knows how to solve it, what do you usually do first? Think of what you normally do, not the ideal.",
       "value": "analyst",
       "answer": "I gather the data there is and look at what it says before giving an opinion."
     },
     {
       "item": "ws_afternoon",
-      "question": "You have a free afternoon to improve something about your work. What do you use it for?",
+      "question": "When you get some free time to improve something in your work, what do you usually spend it on?",
       "value": "optimizer",
       "answer": "Tidying up a process that takes more steps today than it should."
     },
@@ -58,9 +58,9 @@
     },
     {
       "item": "ws_team",
-      "question": "In a team, why do people usually come to you?",
+      "question": "In a team, which part of the work do you usually take on without being asked?",
       "value": "specialist",
-      "answer": "Because I know a lot about one subject and they can trust what I say."
+      "answer": "Answering the questions about my subject."
     },
     {
       "item": "ws_setback",
@@ -70,9 +70,9 @@
     },
     {
       "item": "ws_add",
-      "question": "If you could add just one thing to your work next year, what would it be?",
+      "question": "When you can choose how to spend your work time, what kind of task do you usually pick?",
       "value": "strategist",
-      "answer": "More say in decisions about where we are heading."
+      "answer": "Deciding priorities or where to go next."
     },
     {
       "item": "dg_docs",
@@ -258,9 +258,9 @@
     "locale": "en",
     "market": "us",
     "versions": {
-      "instrument": "air-3",
+      "instrument": "air-4",
       "engine": "air-engine-2",
-      "catalog": "air-cat-2026-12-02.de708ad6+preview"
+      "catalog": "air-cat-2026-12-03.4f99a5b7+preview"
     },
     "status": "complete",
     "limits": [],
@@ -272,7 +272,7 @@
       "situation": "employed",
       "years": "y10_20"
     },
-    "headline": "With 10 to 20 years of experience, people at work count on you for reading the real context of a problem and catching errors and judging quality. That is where this plan starts.",
+    "headline": "With 10 to 20 years of experience, you said people at work count on you for reading the real context of a problem and catching errors and judging quality. That is where this plan starts.",
     "strengths": [
       {
         "id": "st_context",
@@ -357,7 +357,7 @@
         "modeLabel": "AI can help, if you verify",
         "assist": "An AI assistant can recompute subtotals, spot items that appear twice and list lines that may be in the wrong place, citing the line each finding comes from.",
         "human": "You recalculate every figure, trace each item to the ledger, and decide classifications yourself. This practice uses an invented checklist; real conclusions follow the applicable professional standards and authorized sources, and are signed by a qualified professional.",
-        "advantage": "You already catch errors and judge quality: the checking step is where you add the most.",
+        "advantage": "You said people rely on you to catch errors and judge quality: in this task, that applies to the checking step.",
         "skills": [
           {
             "skill": "verify",
@@ -397,7 +397,7 @@
             "title": "Find out the rules before using AI at work"
           }
         ],
-        "practiceData": "Lindqvist Joinery, income statement, Q3 (invented):\nRevenue (sales) 412,000\nCost of sales 251,000 (includes workshop rent 18,000)\nGross profit 171,000\nExpenses: Rent 18,000 · Admin wages 42,000 · Utilities 6,500 · Insurance 3,200 · Depreciation 7,800 · Total expenses 77,500\nOperating profit 93,500\nLedger notes: one lease only, rent paid for the quarter 18,000. Revenue includes a 9,800 grant from the invented Ridgeline Skills Fund.\nInvented Ashcombe & Tull checklist (for this exercise only): each cost appears once; grants are shown as “Other income”, not as sales; every subtotal must recompute.",
+        "practiceData": "Lindqvist Joinery, income statement, Q3 (invented):\nRevenue (sales) 412,000\nCost of sales 251,000 (includes workshop rent 18,000)\nGross profit 171,000\nExpenses: Rent 18,000 · Admin wages 42,000 · Utilities 6,500 · Insurance 3,200 · Depreciation 7,800 · Total expenses 77,500\nOperating profit 93,500\nLedger notes: one lease only, rent paid for the quarter 18,000. Revenue includes a 9,800 grant from the invented Ridgeline Skills Fund.\nInvented Ashcombe & Tull checklist (for this exercise only): each cost appears once; grants are shown as “Other income”, not as sales; every subtotal must recompute; “Other income” goes after operating profit, and total profit = operating profit + other income.",
         "steps": [
           "Read the invented document in the practice material. Don’t look at the worked example yet.",
           "Open an AI assistant you’re allowed to use and start a new chat.",
@@ -406,19 +406,21 @@
           "Write down one thing the AI got wrong or wasn’t sure about. Then compare with the worked example and “Check your work”."
         ],
         "order": "try_first",
-        "prompt": "I work as an accountant and I'm practising with an invented income statement. Act as a careful second reviewer.\nUsing only the statement, the ledger notes and the invented checklist below:\n1) Recompute every subtotal and total and show each calculation.\n2) List any cost that appears more than once and any item classified against the checklist, citing the exact line.\n3) Do not decide final classifications; mark them as questions for a qualified reviewer.\nEnd by telling me which findings you are least sure about.\n\nLindqvist Joinery, income statement, Q3 (invented):\nRevenue (sales) 412,000\nCost of sales 251,000 (includes workshop rent 18,000)\nGross profit 171,000\nExpenses: Rent 18,000 · Admin wages 42,000 · Utilities 6,500 · Insurance 3,200 · Depreciation 7,800 · Total expenses 77,500\nOperating profit 93,500\nLedger notes: one lease only, rent paid for the quarter 18,000. Revenue includes a 9,800 grant from the invented Ridgeline Skills Fund.\nInvented Ashcombe & Tull checklist (for this exercise only): each cost appears once; grants are shown as “Other income”, not as sales; every subtotal must recompute.",
-        "workedExample": "Example (FUTURO example, invented checklist): 1) Arithmetic: 412,000 − 251,000 = 161,000, not 171,000. 2) Rent 18,000 appears in cost of sales and in expenses, but there is one lease → costs are overstated by 18,000. Which line keeps it is a classification decision. 3) The 9,800 grant moves from sales to Other income (sales 402,200). Total profit: 412,000 − (251,000 + 77,500 − 18,000) = 101,500, not 93,500.\nThe AI accepted the 171,000 gross profit as shown and suggested removing rent from both lines; recomputing the subtotal and reading the ledger note caught both.",
+        "prompt": "I work as an accountant and I'm practising with an invented income statement. Act as a careful second reviewer.\nUsing only the statement, the ledger notes and the invented checklist below:\n1) Recompute every subtotal and total and show each calculation.\n2) List any cost that appears more than once and any item classified against the checklist, citing the exact line.\n3) Do not decide final classifications; mark them as questions for a qualified reviewer.\nEnd by telling me which findings you are least sure about.\n\nLindqvist Joinery, income statement, Q3 (invented):\nRevenue (sales) 412,000\nCost of sales 251,000 (includes workshop rent 18,000)\nGross profit 171,000\nExpenses: Rent 18,000 · Admin wages 42,000 · Utilities 6,500 · Insurance 3,200 · Depreciation 7,800 · Total expenses 77,500\nOperating profit 93,500\nLedger notes: one lease only, rent paid for the quarter 18,000. Revenue includes a 9,800 grant from the invented Ridgeline Skills Fund.\nInvented Ashcombe & Tull checklist (for this exercise only): each cost appears once; grants are shown as “Other income”, not as sales; every subtotal must recompute; “Other income” goes after operating profit, and total profit = operating profit + other income.",
+        "workedExample": "Example (FUTURO example, invented checklist).\nAdjustments:\n1) Arithmetic: 412,000 − 251,000 = 161,000, not 171,000. Every result below it was 10,000 too high.\n2) Rent 18,000 is in cost of sales and in expenses, but there is one lease: it is counted once. Here it stays in cost of sales (workshop rent) and leaves expenses; which line keeps it is a classification decision for a qualified reviewer.\n3) The 9,800 grant moves from sales to Other income (checklist rule). It changes gross and operating profit, not the total.\nLine | Original | Corrected\nSales | 412,000 | 402,200\nCost of sales | 251,000 | 251,000\nGross profit | 171,000 | 151,200\nTotal expenses | 77,500 | 59,500\nOperating profit | 93,500 | 91,700\nOther income (grant) | 0 | 9,800\nTotal profit | 93,500 | 101,500\nThree results: gross = sales − cost of sales; operating = gross − expenses; total = operating + other income. If the rent stayed in expenses instead: gross 169,200, operating and total unchanged.\nBridge: 93,500 − 10,000 + 18,000 + 0 = 101,500. Cross-check: 412,000 − (251,000 + 77,500 − 18,000) = 101,500.\nReusable template: type the printed figures, recompute each subtotal from its lines, and every control (printed − recomputed) must be 0. Files: /materials/accountant-t1-statement-en.csv (this case with control rows) and /materials/accountant-t1-template-en.csv.\nThe AI accepted the 171,000 gross profit as shown and suggested removing rent from both lines; recomputing the subtotal and reading the ledger note caught both.",
         "expected": "The AI’s answer, checked by you line by line against the practice material, with a note of anything it got wrong or wasn’t sure about.",
         "commonMistakes": [
           "Checking classifications but not recomputing the subtotals.",
           "Accepting an AI statement about what a standard requires without reading the standard.",
-          "Fixing a double-counted item by removing it from both places."
+          "Fixing a double-counted item by removing it from both places.",
+          "Mixing up the three results: comparing a corrected operating profit with a total profit, or a gross profit with either."
         ],
         "checkCriteria": [
           "Every subtotal and total was recomputed by you.",
           "Each finding cites the statement line, the ledger note and the checklist rule.",
           "Classification questions are marked as decisions for a qualified reviewer, not settled by the AI.",
-          "You can name one AI error and how you caught it."
+          "You can name one AI error and how you caught it.",
+          "Your corrected statement keeps gross (151,200, or 169,200 if the rent stays in expenses), operating (91,700) and total profit (101,500) apart, and every control row gives 0."
         ],
         "humanResponsibility": "You recalculate every figure, trace each item to the ledger, and decide classifications yourself. This practice uses an invented checklist; real conclusions follow the applicable professional standards and authorized sources, and are signed by a qualified professional.",
         "privacy": "Client financial statements are confidential: never paste real client figures or names into an AI tool your firm hasn’t approved.",
@@ -461,15 +463,15 @@
     "reading": {
       "profile": {
         "key": "fast_user",
-        "name": "Fast user",
-        "line": "You already use it with ease. What is missing is the habit of checking."
+        "name": "Regular user",
+        "line": "You said you use AI regularly, and that checking its answers against a source is not something you do on your own yet. That is the step to add first."
       },
       "open": [
         {
           "id": "overtrust",
           "topic": "Your relationship with AI",
-          "title": "You use AI more than you check it",
-          "body": "You use an assistant often and, by your own answer, checking what it says against a source is not yet a habit of yours. The risk in that combination is not falling behind. It is a mistake going out under your name because the answer sounded sure. You do not need to use it more; you need one short, fixed way of checking it.",
+          "title": "You use AI often; checking it on your own, not yet",
+          "body": "You said you use an assistant every week or more, and that checking its answers against a source is not something you do on your own yet. With that combination, an AI mistake can end up in your work without anyone noticing, because the answer sounded sure. The fix is not using it less: it is adding one short, fixed check before you use an answer.",
           "from": [
             {
               "q": "How often you use an AI assistant",
@@ -484,8 +486,8 @@
         {
           "id": "work_mix",
           "topic": "Your work, from the inside",
-          "title": "Your work is, above all, checking",
-          "body": "Of the 7 tasks you do every week or more, in all of them it could help if someone verifies. In that kind of task, speed is only worth having if the checking step stays yours. That classification is FUTURO’s editorial proposal, in review.",
+          "title": "In your frequent tasks, AI would help mostly if someone verifies",
+          "body": "Of the 7 tasks you marked as weekly or daily, in all of them it could help if someone verifies. In that kind of task, saving time is only worth it if the checking step stays in your hands. How each task is classified is FUTURO’s editorial proposal, still under review; what you said is only how often you do it.",
           "from": [
             {
               "q": "Your tasks",
@@ -496,21 +498,22 @@
       ],
       "locked": [
         {
-          "topic": "What already works for you, and gets lost",
+          "topic": "What already works for you, and how to keep it",
           "from": [
+            "How often you use an AI assistant",
             "Giving an AI clear instructions",
             "Turning what worked into a routine"
           ]
         },
         {
-          "topic": "What your way of learning asks for",
+          "topic": "How you said you prefer to learn",
           "from": [
             "How you prefer to learn",
             "Time you have each week"
           ]
         },
         {
-          "topic": "What you are really after",
+          "topic": "What you said you are after",
           "from": [
             "What you want from the next three months",
             "What would make next month worth it"
@@ -525,9 +528,6 @@
       ]
     },
     "profile": {
-      "status": "clear",
-      "primary": "analyst",
-      "secondary": "optimizer",
       "answered": 8,
       "counts": {
         "analyst": 4,
@@ -539,26 +539,23 @@
         "specialist": 1,
         "explorer": 0
       },
+      "tieBreak": null,
+      "method": "profiles-2",
+      "considered": 8,
+      "margin": 2,
+      "status": "clear",
+      "primary": "analyst",
+      "secondary": null,
       "because": [
         {
           "profile": "analyst",
-          "q": "A problem lands that nobody quite knows how to solve. What do you do first?",
+          "q": "When a new problem lands and nobody quite knows how to solve it, what do you usually do first? Think of what you normally do, not the ideal.",
           "a": "I gather the data there is and look at what it says before giving an opinion."
-        },
-        {
-          "profile": "optimizer",
-          "q": "You have a free afternoon to improve something about your work. What do you use it for?",
-          "a": "Tidying up a process that takes more steps today than it should."
         },
         {
           "profile": "analyst",
           "q": "You are asked to explain something complicated to someone who does not know the subject. How do you go about it?",
           "a": "I look for the fact or the concrete example that proves it."
-        },
-        {
-          "profile": "optimizer",
-          "q": "You are given a new tool at work. What is the first thing you do?",
-          "a": "I look at which repeated task it could save me."
         },
         {
           "profile": "analyst",
@@ -570,8 +567,7 @@
           "q": "Something did not turn out as you expected. What is your instinct?",
           "a": "Review exactly what happened before changing anything."
         }
-      ],
-      "tieBreak": null
+      ]
     },
     "field": [
       {
@@ -698,7 +694,8 @@
       ]
     },
     "eligibleForSale": true,
-    "disclaimer": "Self-reported, descriptive and educational. It is not a validated test, does not measure ability and does not predict whether you will keep or lose a job."
+    "checks": null,
+    "disclaimer": "Self-reported, descriptive and educational. It is not a validated test, does not measure ability and makes no prediction about your job."
   },
   "fullProgramme": {
     "assessment": "ai_readiness",
@@ -707,9 +704,9 @@
     "locale": "en",
     "market": "us",
     "versions": {
-      "instrument": "air-3",
+      "instrument": "air-4",
       "engine": "air-engine-2",
-      "catalog": "air-cat-2026-12-02.de708ad6+preview"
+      "catalog": "air-cat-2026-12-03.4f99a5b7+preview"
     },
     "public": {
       "assessment": "ai_readiness",
@@ -718,9 +715,9 @@
       "locale": "en",
       "market": "us",
       "versions": {
-        "instrument": "air-3",
+        "instrument": "air-4",
         "engine": "air-engine-2",
-        "catalog": "air-cat-2026-12-02.de708ad6+preview"
+        "catalog": "air-cat-2026-12-03.4f99a5b7+preview"
       },
       "status": "complete",
       "limits": [],
@@ -732,7 +729,7 @@
         "situation": "employed",
         "years": "y10_20"
       },
-      "headline": "With 10 to 20 years of experience, people at work count on you for reading the real context of a problem and catching errors and judging quality. That is where this plan starts.",
+      "headline": "With 10 to 20 years of experience, you said people at work count on you for reading the real context of a problem and catching errors and judging quality. That is where this plan starts.",
       "strengths": [
         {
           "id": "st_context",
@@ -817,7 +814,7 @@
           "modeLabel": "AI can help, if you verify",
           "assist": "An AI assistant can recompute subtotals, spot items that appear twice and list lines that may be in the wrong place, citing the line each finding comes from.",
           "human": "You recalculate every figure, trace each item to the ledger, and decide classifications yourself. This practice uses an invented checklist; real conclusions follow the applicable professional standards and authorized sources, and are signed by a qualified professional.",
-          "advantage": "You already catch errors and judge quality: the checking step is where you add the most.",
+          "advantage": "You said people rely on you to catch errors and judge quality: in this task, that applies to the checking step.",
           "skills": [
             {
               "skill": "verify",
@@ -857,7 +854,7 @@
               "title": "Find out the rules before using AI at work"
             }
           ],
-          "practiceData": "Lindqvist Joinery, income statement, Q3 (invented):\nRevenue (sales) 412,000\nCost of sales 251,000 (includes workshop rent 18,000)\nGross profit 171,000\nExpenses: Rent 18,000 · Admin wages 42,000 · Utilities 6,500 · Insurance 3,200 · Depreciation 7,800 · Total expenses 77,500\nOperating profit 93,500\nLedger notes: one lease only, rent paid for the quarter 18,000. Revenue includes a 9,800 grant from the invented Ridgeline Skills Fund.\nInvented Ashcombe & Tull checklist (for this exercise only): each cost appears once; grants are shown as “Other income”, not as sales; every subtotal must recompute.",
+          "practiceData": "Lindqvist Joinery, income statement, Q3 (invented):\nRevenue (sales) 412,000\nCost of sales 251,000 (includes workshop rent 18,000)\nGross profit 171,000\nExpenses: Rent 18,000 · Admin wages 42,000 · Utilities 6,500 · Insurance 3,200 · Depreciation 7,800 · Total expenses 77,500\nOperating profit 93,500\nLedger notes: one lease only, rent paid for the quarter 18,000. Revenue includes a 9,800 grant from the invented Ridgeline Skills Fund.\nInvented Ashcombe & Tull checklist (for this exercise only): each cost appears once; grants are shown as “Other income”, not as sales; every subtotal must recompute; “Other income” goes after operating profit, and total profit = operating profit + other income.",
           "steps": [
             "Read the invented document in the practice material. Don’t look at the worked example yet.",
             "Open an AI assistant you’re allowed to use and start a new chat.",
@@ -866,19 +863,21 @@
             "Write down one thing the AI got wrong or wasn’t sure about. Then compare with the worked example and “Check your work”."
           ],
           "order": "try_first",
-          "prompt": "I work as an accountant and I'm practising with an invented income statement. Act as a careful second reviewer.\nUsing only the statement, the ledger notes and the invented checklist below:\n1) Recompute every subtotal and total and show each calculation.\n2) List any cost that appears more than once and any item classified against the checklist, citing the exact line.\n3) Do not decide final classifications; mark them as questions for a qualified reviewer.\nEnd by telling me which findings you are least sure about.\n\nLindqvist Joinery, income statement, Q3 (invented):\nRevenue (sales) 412,000\nCost of sales 251,000 (includes workshop rent 18,000)\nGross profit 171,000\nExpenses: Rent 18,000 · Admin wages 42,000 · Utilities 6,500 · Insurance 3,200 · Depreciation 7,800 · Total expenses 77,500\nOperating profit 93,500\nLedger notes: one lease only, rent paid for the quarter 18,000. Revenue includes a 9,800 grant from the invented Ridgeline Skills Fund.\nInvented Ashcombe & Tull checklist (for this exercise only): each cost appears once; grants are shown as “Other income”, not as sales; every subtotal must recompute.",
-          "workedExample": "Example (FUTURO example, invented checklist): 1) Arithmetic: 412,000 − 251,000 = 161,000, not 171,000. 2) Rent 18,000 appears in cost of sales and in expenses, but there is one lease → costs are overstated by 18,000. Which line keeps it is a classification decision. 3) The 9,800 grant moves from sales to Other income (sales 402,200). Total profit: 412,000 − (251,000 + 77,500 − 18,000) = 101,500, not 93,500.\nThe AI accepted the 171,000 gross profit as shown and suggested removing rent from both lines; recomputing the subtotal and reading the ledger note caught both.",
+          "prompt": "I work as an accountant and I'm practising with an invented income statement. Act as a careful second reviewer.\nUsing only the statement, the ledger notes and the invented checklist below:\n1) Recompute every subtotal and total and show each calculation.\n2) List any cost that appears more than once and any item classified against the checklist, citing the exact line.\n3) Do not decide final classifications; mark them as questions for a qualified reviewer.\nEnd by telling me which findings you are least sure about.\n\nLindqvist Joinery, income statement, Q3 (invented):\nRevenue (sales) 412,000\nCost of sales 251,000 (includes workshop rent 18,000)\nGross profit 171,000\nExpenses: Rent 18,000 · Admin wages 42,000 · Utilities 6,500 · Insurance 3,200 · Depreciation 7,800 · Total expenses 77,500\nOperating profit 93,500\nLedger notes: one lease only, rent paid for the quarter 18,000. Revenue includes a 9,800 grant from the invented Ridgeline Skills Fund.\nInvented Ashcombe & Tull checklist (for this exercise only): each cost appears once; grants are shown as “Other income”, not as sales; every subtotal must recompute; “Other income” goes after operating profit, and total profit = operating profit + other income.",
+          "workedExample": "Example (FUTURO example, invented checklist).\nAdjustments:\n1) Arithmetic: 412,000 − 251,000 = 161,000, not 171,000. Every result below it was 10,000 too high.\n2) Rent 18,000 is in cost of sales and in expenses, but there is one lease: it is counted once. Here it stays in cost of sales (workshop rent) and leaves expenses; which line keeps it is a classification decision for a qualified reviewer.\n3) The 9,800 grant moves from sales to Other income (checklist rule). It changes gross and operating profit, not the total.\nLine | Original | Corrected\nSales | 412,000 | 402,200\nCost of sales | 251,000 | 251,000\nGross profit | 171,000 | 151,200\nTotal expenses | 77,500 | 59,500\nOperating profit | 93,500 | 91,700\nOther income (grant) | 0 | 9,800\nTotal profit | 93,500 | 101,500\nThree results: gross = sales − cost of sales; operating = gross − expenses; total = operating + other income. If the rent stayed in expenses instead: gross 169,200, operating and total unchanged.\nBridge: 93,500 − 10,000 + 18,000 + 0 = 101,500. Cross-check: 412,000 − (251,000 + 77,500 − 18,000) = 101,500.\nReusable template: type the printed figures, recompute each subtotal from its lines, and every control (printed − recomputed) must be 0. Files: /materials/accountant-t1-statement-en.csv (this case with control rows) and /materials/accountant-t1-template-en.csv.\nThe AI accepted the 171,000 gross profit as shown and suggested removing rent from both lines; recomputing the subtotal and reading the ledger note caught both.",
           "expected": "The AI’s answer, checked by you line by line against the practice material, with a note of anything it got wrong or wasn’t sure about.",
           "commonMistakes": [
             "Checking classifications but not recomputing the subtotals.",
             "Accepting an AI statement about what a standard requires without reading the standard.",
-            "Fixing a double-counted item by removing it from both places."
+            "Fixing a double-counted item by removing it from both places.",
+            "Mixing up the three results: comparing a corrected operating profit with a total profit, or a gross profit with either."
           ],
           "checkCriteria": [
             "Every subtotal and total was recomputed by you.",
             "Each finding cites the statement line, the ledger note and the checklist rule.",
             "Classification questions are marked as decisions for a qualified reviewer, not settled by the AI.",
-            "You can name one AI error and how you caught it."
+            "You can name one AI error and how you caught it.",
+            "Your corrected statement keeps gross (151,200, or 169,200 if the rent stays in expenses), operating (91,700) and total profit (101,500) apart, and every control row gives 0."
           ],
           "humanResponsibility": "You recalculate every figure, trace each item to the ledger, and decide classifications yourself. This practice uses an invented checklist; real conclusions follow the applicable professional standards and authorized sources, and are signed by a qualified professional.",
           "privacy": "Client financial statements are confidential: never paste real client figures or names into an AI tool your firm hasn’t approved.",
@@ -921,15 +920,15 @@
       "reading": {
         "profile": {
           "key": "fast_user",
-          "name": "Fast user",
-          "line": "You already use it with ease. What is missing is the habit of checking."
+          "name": "Regular user",
+          "line": "You said you use AI regularly, and that checking its answers against a source is not something you do on your own yet. That is the step to add first."
         },
         "open": [
           {
             "id": "overtrust",
             "topic": "Your relationship with AI",
-            "title": "You use AI more than you check it",
-            "body": "You use an assistant often and, by your own answer, checking what it says against a source is not yet a habit of yours. The risk in that combination is not falling behind. It is a mistake going out under your name because the answer sounded sure. You do not need to use it more; you need one short, fixed way of checking it.",
+            "title": "You use AI often; checking it on your own, not yet",
+            "body": "You said you use an assistant every week or more, and that checking its answers against a source is not something you do on your own yet. With that combination, an AI mistake can end up in your work without anyone noticing, because the answer sounded sure. The fix is not using it less: it is adding one short, fixed check before you use an answer.",
             "from": [
               {
                 "q": "How often you use an AI assistant",
@@ -944,8 +943,8 @@
           {
             "id": "work_mix",
             "topic": "Your work, from the inside",
-            "title": "Your work is, above all, checking",
-            "body": "Of the 7 tasks you do every week or more, in all of them it could help if someone verifies. In that kind of task, speed is only worth having if the checking step stays yours. That classification is FUTURO’s editorial proposal, in review.",
+            "title": "In your frequent tasks, AI would help mostly if someone verifies",
+            "body": "Of the 7 tasks you marked as weekly or daily, in all of them it could help if someone verifies. In that kind of task, saving time is only worth it if the checking step stays in your hands. How each task is classified is FUTURO’s editorial proposal, still under review; what you said is only how often you do it.",
             "from": [
               {
                 "q": "Your tasks",
@@ -956,21 +955,22 @@
         ],
         "locked": [
           {
-            "topic": "What already works for you, and gets lost",
+            "topic": "What already works for you, and how to keep it",
             "from": [
+              "How often you use an AI assistant",
               "Giving an AI clear instructions",
               "Turning what worked into a routine"
             ]
           },
           {
-            "topic": "What your way of learning asks for",
+            "topic": "How you said you prefer to learn",
             "from": [
               "How you prefer to learn",
               "Time you have each week"
             ]
           },
           {
-            "topic": "What you are really after",
+            "topic": "What you said you are after",
             "from": [
               "What you want from the next three months",
               "What would make next month worth it"
@@ -985,9 +985,6 @@
         ]
       },
       "profile": {
-        "status": "clear",
-        "primary": "analyst",
-        "secondary": "optimizer",
         "answered": 8,
         "counts": {
           "analyst": 4,
@@ -999,26 +996,23 @@
           "specialist": 1,
           "explorer": 0
         },
+        "tieBreak": null,
+        "method": "profiles-2",
+        "considered": 8,
+        "margin": 2,
+        "status": "clear",
+        "primary": "analyst",
+        "secondary": null,
         "because": [
           {
             "profile": "analyst",
-            "q": "A problem lands that nobody quite knows how to solve. What do you do first?",
+            "q": "When a new problem lands and nobody quite knows how to solve it, what do you usually do first? Think of what you normally do, not the ideal.",
             "a": "I gather the data there is and look at what it says before giving an opinion."
-          },
-          {
-            "profile": "optimizer",
-            "q": "You have a free afternoon to improve something about your work. What do you use it for?",
-            "a": "Tidying up a process that takes more steps today than it should."
           },
           {
             "profile": "analyst",
             "q": "You are asked to explain something complicated to someone who does not know the subject. How do you go about it?",
             "a": "I look for the fact or the concrete example that proves it."
-          },
-          {
-            "profile": "optimizer",
-            "q": "You are given a new tool at work. What is the first thing you do?",
-            "a": "I look at which repeated task it could save me."
           },
           {
             "profile": "analyst",
@@ -1030,8 +1024,7 @@
             "q": "Something did not turn out as you expected. What is your instinct?",
             "a": "Review exactly what happened before changing anything."
           }
-        ],
-        "tieBreak": null
+        ]
       },
       "field": [
         {
@@ -1158,20 +1151,21 @@
         ]
       },
       "eligibleForSale": true,
-      "disclaimer": "Self-reported, descriptive and educational. It is not a validated test, does not measure ability and does not predict whether you will keep or lose a job."
+      "checks": null,
+      "disclaimer": "Self-reported, descriptive and educational. It is not a validated test, does not measure ability and makes no prediction about your job."
     },
     "reading": {
       "profile": {
         "key": "fast_user",
-        "name": "Fast user",
-        "line": "You already use it with ease. What is missing is the habit of checking."
+        "name": "Regular user",
+        "line": "You said you use AI regularly, and that checking its answers against a source is not something you do on your own yet. That is the step to add first."
       },
       "insights": [
         {
           "id": "overtrust",
           "topic": "Your relationship with AI",
-          "title": "You use AI more than you check it",
-          "body": "You use an assistant often and, by your own answer, checking what it says against a source is not yet a habit of yours. The risk in that combination is not falling behind. It is a mistake going out under your name because the answer sounded sure. You do not need to use it more; you need one short, fixed way of checking it.",
+          "title": "You use AI often; checking it on your own, not yet",
+          "body": "You said you use an assistant every week or more, and that checking its answers against a source is not something you do on your own yet. With that combination, an AI mistake can end up in your work without anyone noticing, because the answer sounded sure. The fix is not using it less: it is adding one short, fixed check before you use an answer.",
           "from": [
             {
               "q": "How often you use an AI assistant",
@@ -1182,27 +1176,31 @@
               "a": "With some help"
             }
           ],
-          "action": "Start with the “Find the AI mistake” challenges: they train exactly that step, on cases from your own job."
+          "action": "Start with the checking exercises in your plan (including “Find the AI mistake”, where your occupation has them): they practice exactly that step."
         },
         {
           "id": "work_mix",
           "topic": "Your work, from the inside",
-          "title": "Your work is, above all, checking",
-          "body": "Of the 7 tasks you do every week or more, in all of them it could help if someone verifies. In that kind of task, speed is only worth having if the checking step stays yours. That classification is FUTURO’s editorial proposal, in review.",
+          "title": "In your frequent tasks, AI would help mostly if someone verifies",
+          "body": "Of the 7 tasks you marked as weekly or daily, in all of them it could help if someone verifies. In that kind of task, saving time is only worth it if the checking step stays in your hands. How each task is classified is FUTURO’s editorial proposal, still under review; what you said is only how often you do it.",
           "from": [
             {
               "q": "Your tasks",
               "a": "7 done weekly or more"
             }
           ],
-          "action": "The task comparison in your programme orders them by where it pays to start."
+          "action": "The task comparison in your program orders them by where it pays to start."
         },
         {
           "id": "no_routine",
-          "topic": "What already works for you, and gets lost",
-          "title": "You know how to ask, but you start from zero each time",
-          "body": "You said you give clear instructions on your own, and that turning what worked into something reusable is not there yet. That is the difference between using AI and saving time with it: what comes out well today, you write again tomorrow.",
+          "topic": "What already works for you, and how to keep it",
+          "title": "Clear instructions, yes; turning them into a routine, not on your own yet",
+          "body": "You said you give an AI clear instructions on your own, and that turning something that worked into a reusable routine (a saved instruction, a checklist or a template) is not something you do on your own yet. That does not say how much you repeat today. It does point to one concrete step: keeping an instruction that worked, so you can reuse and improve it.",
           "from": [
+            {
+              "q": "How often you use an AI assistant",
+              "a": "Almost every day"
+            },
             {
               "q": "Giving an AI clear instructions",
               "a": "I could show others"
@@ -1212,13 +1210,13 @@
               "a": "With some help"
             }
           ],
-          "action": "The kits in your programme are exactly that: your best instructions, kept so you can use them again."
+          "action": "Your program includes instruction kits to save, adapt and reuse; start by saving one that already worked for you."
         },
         {
           "id": "learning_fit",
-          "topic": "What your way of learning asks for",
-          "title": "You learn by doing",
-          "body": "You prefer trying things yourself, and you have this much time: “About 1 hour a week”. What fits that is practice that starts and ends in one sitting, with the worked example for comparing at the end, not before.",
+          "topic": "How you said you prefer to learn",
+          "title": "You prefer learning by trying",
+          "body": "You said you prefer trying things yourself, and that you have this much time: “About 1 hour a week”. With that, it makes sense for each practice to start and end in one sitting, and to leave the worked example for comparing at the end, not before.",
           "from": [
             {
               "q": "How you prefer to learn",
@@ -1229,13 +1227,13 @@
               "a": "About 1 hour a week"
             }
           ],
-          "action": "Your 4-week plan is cut to that size, and you can change it whenever you want."
+          "action": "Your 4-week plan is sized to that time, and you can change it whenever you want."
         },
         {
           "id": "motive",
-          "topic": "What you are really after",
-          "title": "What you are after is better work",
-          "body": "For the next three months you chose “Take on new responsibilities”, and for next month, “Better quality in what I deliver”. Quality goes up when AI is a second look, not a first version nobody reviews.",
+          "topic": "What you said you are after",
+          "title": "What you chose for next month: better work",
+          "body": "For the next three months you chose “Take on new responsibilities”, and for next month, “Better quality in what I deliver”. For that, it helps to use AI as a second look at your work, not as a first version that goes out unchecked.",
           "from": [
             {
               "q": "What you want from the next three months",
@@ -1246,20 +1244,20 @@
               "a": "Better quality in what I deliver"
             }
           ],
-          "action": "Your 90-day route ends in a review against that goal."
+          "action": "The week-4 review in your plan comes back to that goal, so you can check it against what happened."
         },
         {
           "id": "not_delegated",
           "topic": "What is not delegated",
-          "title": "What people rely on you for stays yours",
-          "body": "Of everything we asked, what people rely on you for most is this: understanding the real situation behind a problem. An assistant only knows what someone writes to it. What is not written down, you know.",
+          "title": "Your highest-rated strength, and the part you do not hand off",
+          "body": "Of the strengths we asked about, the one you rated highest (people rely on you for it often or more) is this: understanding the real situation behind a problem. An assistant only knows what someone writes to it. The context that is not written down has to come from someone who knows the situation.",
           "from": [
             {
               "q": "Understanding the real situation behind a problem",
               "a": "It's a big part of my role"
             }
           ],
-          "action": "Every task card in your programme marks which part stays yours."
+          "action": "Every task card in your program marks which part stays with you."
         }
       ]
     },
@@ -1279,16 +1277,12 @@
           "minutes": 15
         },
         {
-          "title": "Process invoices for payment.",
-          "minutes": 20
-        },
-        {
           "title": "Check an answer against a source",
           "minutes": 20
         },
         {
-          "title": "Explore: Research with sources",
-          "minutes": 15
+          "title": "Prepare, examine, or analyze accounting records, financial statements, or other financial reports to assess accuracy, completeness, and conformance to reporting and procedural standards.",
+          "minutes": 20
         }
       ],
       "ninetyDays": "In 90 days: Evidence of growth"
@@ -1306,7 +1300,7 @@
         "modeLabel": "AI can help, if you verify",
         "assist": "An AI assistant can recompute subtotals, spot items that appear twice and list lines that may be in the wrong place, citing the line each finding comes from.",
         "human": "You recalculate every figure, trace each item to the ledger, and decide classifications yourself. This practice uses an invented checklist; real conclusions follow the applicable professional standards and authorized sources, and are signed by a qualified professional.",
-        "advantage": "You already catch errors and judge quality: the checking step is where you add the most.",
+        "advantage": "You said people rely on you to catch errors and judge quality: in this task, that applies to the checking step.",
         "skills": [
           {
             "skill": "verify",
@@ -1342,7 +1336,7 @@
         "modeLabel": "AI can help, if you verify",
         "assist": "An AI assistant can line up each invoice with its order, delivery note and payment history, and flag quantity mismatches, possible duplicates and changes to supplier details.",
         "human": "You confirm each flag in the documents, verify any bank-detail change through a contact already on file, and only the authorized person approves the payment run.",
-        "advantage": "You already catch errors and judge quality: the checking step is where you add the most.",
+        "advantage": "You said people rely on you to catch errors and judge quality: in this task, that applies to the checking step.",
         "skills": [
           {
             "skill": "verify",
@@ -1376,7 +1370,7 @@
         "modeLabel": "AI can help, if you verify",
         "assist": "An AI assistant can suggest matching formulas, list what is left on each side and draft the reconciliation with each item labeled.",
         "human": "You compare amounts, not only references, confirm each difference in the check stubs, deposit slips and statement, and have adjustments approved before posting.",
-        "advantage": "You already catch errors and judge quality: the checking step is where you add the most.",
+        "advantage": "You said people rely on you to catch errors and judge quality: in this task, that applies to the checking step.",
         "skills": [
           {
             "skill": "digital",
@@ -1410,7 +1404,7 @@
         "modeLabel": "AI can help, if you verify",
         "assist": "An AI assistant can compare the three options on risk covered, cost, effort and what the business needs to make each one work, and list missing information.",
         "human": "You test the facts (who does what, how often), judge what fits this business and write the recommendation. This practice uses an invented checklist; real assessments follow the applicable professional standards and your firm’s methodology.",
-        "advantage": "You read the real context behind a problem: that is exactly what an AI summary misses.",
+        "advantage": "You said people rely on you to read the real context behind a problem: that is what an AI summary can miss.",
         "skills": [
           {
             "skill": "verify",
@@ -1445,7 +1439,7 @@
         "modeLabel": "AI can help, if you verify",
         "assist": "An AI assistant can propose each adjusting entry with accounts and amounts, explain why it is needed and set up a schedule for the coming months.",
         "human": "You confirm the facts (dates, terms, what is unpaid), recalculate every amount for the month being closed, and follow your firm’s policies and the client’s accounting framework for the accounts used.",
-        "advantage": "You already catch errors and judge quality: the checking step is where you add the most.",
+        "advantage": "You said people rely on you to catch errors and judge quality: in this task, that applies to the checking step.",
         "skills": [
           {
             "skill": "verify",
@@ -1479,7 +1473,7 @@
         "modeLabel": "AI can help, if you verify",
         "assist": "An AI assistant can sort the worksheet into income and expenses, set up the calculation step by step and list items that lack support.",
         "human": "This exercise is educational only and uses an invented flat rate. Real rates, deductions and deadlines come only from the official tax authority and current professional guidance, and a real return is the responsibility of a qualified professional.",
-        "advantage": "You already catch errors and judge quality: the checking step is where you add the most.",
+        "advantage": "You said people rely on you to catch errors and judge quality: in this task, that applies to the checking step.",
         "skills": [
           {
             "skill": "verify",
@@ -1514,7 +1508,7 @@
         "modeLabel": "AI can help, if you verify",
         "assist": "An AI assistant can suggest formulas for duplicate invoice numbers, weekend payments and bank accounts shared between suppliers and employees, and summarize what each flag might mean.",
         "human": "You check each flag against documents, look for innocent explanations, record facts without accusing anyone, and escalate under your firm’s procedure. Real investigations follow the applicable professional standards, the law and your firm’s rules.",
-        "advantage": "You already catch errors and judge quality: the checking step is where you add the most.",
+        "advantage": "You said people rely on you to catch errors and judge quality: in this task, that applies to the checking step.",
         "skills": [
           {
             "skill": "digital",
@@ -1598,7 +1592,7 @@
               "title": "Find out the rules before using AI at work"
             }
           ],
-          "practiceData": "Lindqvist Joinery, income statement, Q3 (invented):\nRevenue (sales) 412,000\nCost of sales 251,000 (includes workshop rent 18,000)\nGross profit 171,000\nExpenses: Rent 18,000 · Admin wages 42,000 · Utilities 6,500 · Insurance 3,200 · Depreciation 7,800 · Total expenses 77,500\nOperating profit 93,500\nLedger notes: one lease only, rent paid for the quarter 18,000. Revenue includes a 9,800 grant from the invented Ridgeline Skills Fund.\nInvented Ashcombe & Tull checklist (for this exercise only): each cost appears once; grants are shown as “Other income”, not as sales; every subtotal must recompute.",
+          "practiceData": "Lindqvist Joinery, income statement, Q3 (invented):\nRevenue (sales) 412,000\nCost of sales 251,000 (includes workshop rent 18,000)\nGross profit 171,000\nExpenses: Rent 18,000 · Admin wages 42,000 · Utilities 6,500 · Insurance 3,200 · Depreciation 7,800 · Total expenses 77,500\nOperating profit 93,500\nLedger notes: one lease only, rent paid for the quarter 18,000. Revenue includes a 9,800 grant from the invented Ridgeline Skills Fund.\nInvented Ashcombe & Tull checklist (for this exercise only): each cost appears once; grants are shown as “Other income”, not as sales; every subtotal must recompute; “Other income” goes after operating profit, and total profit = operating profit + other income.",
           "steps": [
             "Read the invented document in the practice material. Don’t look at the worked example yet.",
             "Open an AI assistant you’re allowed to use and start a new chat.",
@@ -1607,19 +1601,21 @@
             "Write down one thing the AI got wrong or wasn’t sure about. Then compare with the worked example and “Check your work”."
           ],
           "order": "try_first",
-          "prompt": "I work as an accountant and I'm practising with an invented income statement. Act as a careful second reviewer.\nUsing only the statement, the ledger notes and the invented checklist below:\n1) Recompute every subtotal and total and show each calculation.\n2) List any cost that appears more than once and any item classified against the checklist, citing the exact line.\n3) Do not decide final classifications; mark them as questions for a qualified reviewer.\nEnd by telling me which findings you are least sure about.\n\nLindqvist Joinery, income statement, Q3 (invented):\nRevenue (sales) 412,000\nCost of sales 251,000 (includes workshop rent 18,000)\nGross profit 171,000\nExpenses: Rent 18,000 · Admin wages 42,000 · Utilities 6,500 · Insurance 3,200 · Depreciation 7,800 · Total expenses 77,500\nOperating profit 93,500\nLedger notes: one lease only, rent paid for the quarter 18,000. Revenue includes a 9,800 grant from the invented Ridgeline Skills Fund.\nInvented Ashcombe & Tull checklist (for this exercise only): each cost appears once; grants are shown as “Other income”, not as sales; every subtotal must recompute.",
-          "workedExample": "Example (FUTURO example, invented checklist): 1) Arithmetic: 412,000 − 251,000 = 161,000, not 171,000. 2) Rent 18,000 appears in cost of sales and in expenses, but there is one lease → costs are overstated by 18,000. Which line keeps it is a classification decision. 3) The 9,800 grant moves from sales to Other income (sales 402,200). Total profit: 412,000 − (251,000 + 77,500 − 18,000) = 101,500, not 93,500.\nThe AI accepted the 171,000 gross profit as shown and suggested removing rent from both lines; recomputing the subtotal and reading the ledger note caught both.",
+          "prompt": "I work as an accountant and I'm practising with an invented income statement. Act as a careful second reviewer.\nUsing only the statement, the ledger notes and the invented checklist below:\n1) Recompute every subtotal and total and show each calculation.\n2) List any cost that appears more than once and any item classified against the checklist, citing the exact line.\n3) Do not decide final classifications; mark them as questions for a qualified reviewer.\nEnd by telling me which findings you are least sure about.\n\nLindqvist Joinery, income statement, Q3 (invented):\nRevenue (sales) 412,000\nCost of sales 251,000 (includes workshop rent 18,000)\nGross profit 171,000\nExpenses: Rent 18,000 · Admin wages 42,000 · Utilities 6,500 · Insurance 3,200 · Depreciation 7,800 · Total expenses 77,500\nOperating profit 93,500\nLedger notes: one lease only, rent paid for the quarter 18,000. Revenue includes a 9,800 grant from the invented Ridgeline Skills Fund.\nInvented Ashcombe & Tull checklist (for this exercise only): each cost appears once; grants are shown as “Other income”, not as sales; every subtotal must recompute; “Other income” goes after operating profit, and total profit = operating profit + other income.",
+          "workedExample": "Example (FUTURO example, invented checklist).\nAdjustments:\n1) Arithmetic: 412,000 − 251,000 = 161,000, not 171,000. Every result below it was 10,000 too high.\n2) Rent 18,000 is in cost of sales and in expenses, but there is one lease: it is counted once. Here it stays in cost of sales (workshop rent) and leaves expenses; which line keeps it is a classification decision for a qualified reviewer.\n3) The 9,800 grant moves from sales to Other income (checklist rule). It changes gross and operating profit, not the total.\nLine | Original | Corrected\nSales | 412,000 | 402,200\nCost of sales | 251,000 | 251,000\nGross profit | 171,000 | 151,200\nTotal expenses | 77,500 | 59,500\nOperating profit | 93,500 | 91,700\nOther income (grant) | 0 | 9,800\nTotal profit | 93,500 | 101,500\nThree results: gross = sales − cost of sales; operating = gross − expenses; total = operating + other income. If the rent stayed in expenses instead: gross 169,200, operating and total unchanged.\nBridge: 93,500 − 10,000 + 18,000 + 0 = 101,500. Cross-check: 412,000 − (251,000 + 77,500 − 18,000) = 101,500.\nReusable template: type the printed figures, recompute each subtotal from its lines, and every control (printed − recomputed) must be 0. Files: /materials/accountant-t1-statement-en.csv (this case with control rows) and /materials/accountant-t1-template-en.csv.\nThe AI accepted the 171,000 gross profit as shown and suggested removing rent from both lines; recomputing the subtotal and reading the ledger note caught both.",
           "expected": "The AI’s answer, checked by you line by line against the practice material, with a note of anything it got wrong or wasn’t sure about.",
           "commonMistakes": [
             "Checking classifications but not recomputing the subtotals.",
             "Accepting an AI statement about what a standard requires without reading the standard.",
-            "Fixing a double-counted item by removing it from both places."
+            "Fixing a double-counted item by removing it from both places.",
+            "Mixing up the three results: comparing a corrected operating profit with a total profit, or a gross profit with either."
           ],
           "checkCriteria": [
             "Every subtotal and total was recomputed by you.",
             "Each finding cites the statement line, the ledger note and the checklist rule.",
             "Classification questions are marked as decisions for a qualified reviewer, not settled by the AI.",
-            "You can name one AI error and how you caught it."
+            "You can name one AI error and how you caught it.",
+            "Your corrected statement keeps gross (151,200, or 169,200 if the rent stays in expenses), operating (91,700) and total profit (101,500) apart, and every control row gives 0."
           ],
           "humanResponsibility": "You recalculate every figure, trace each item to the ledger, and decide classifications yourself. This practice uses an invented checklist; real conclusions follow the applicable professional standards and authorized sources, and are signed by a qualified professional.",
           "privacy": "Client financial statements are confidential: never paste real client figures or names into an AI tool your firm hasn’t approved.",
@@ -1672,7 +1668,7 @@
               "title": "Find out the rules before using AI at work"
             }
           ],
-          "practiceData": "Lindqvist Joinery, income statement, Q3 (invented):\nRevenue (sales) 412,000\nCost of sales 251,000 (includes workshop rent 18,000)\nGross profit 171,000\nExpenses: Rent 18,000 · Admin wages 42,000 · Utilities 6,500 · Insurance 3,200 · Depreciation 7,800 · Total expenses 77,500\nOperating profit 93,500\nLedger notes: one lease only, rent paid for the quarter 18,000. Revenue includes a 9,800 grant from the invented Ridgeline Skills Fund.\nInvented Ashcombe & Tull checklist (for this exercise only): each cost appears once; grants are shown as “Other income”, not as sales; every subtotal must recompute.",
+          "practiceData": "Lindqvist Joinery, income statement, Q3 (invented):\nRevenue (sales) 412,000\nCost of sales 251,000 (includes workshop rent 18,000)\nGross profit 171,000\nExpenses: Rent 18,000 · Admin wages 42,000 · Utilities 6,500 · Insurance 3,200 · Depreciation 7,800 · Total expenses 77,500\nOperating profit 93,500\nLedger notes: one lease only, rent paid for the quarter 18,000. Revenue includes a 9,800 grant from the invented Ridgeline Skills Fund.\nInvented Ashcombe & Tull checklist (for this exercise only): each cost appears once; grants are shown as “Other income”, not as sales; every subtotal must recompute; “Other income” goes after operating profit, and total profit = operating profit + other income.",
           "steps": [
             "Ask for spreadsheet checks: every subtotal recomputes, no account name appears twice, totals match the control totals you computed by hand.",
             "Invent a second statement with four planted errors (arithmetic, double count, misclassification, sign error).",
@@ -1680,12 +1676,13 @@
           ],
           "order": "try_first",
           "prompt": "Act as a second reviewer. Invented statement: [paste]. Ledger notes: [paste]. Checklist: [invented rules]. List every possible problem with the exact line, the arithmetic and the checklist rule it breaks. Mark each CERTAIN or CHECK. Do not state what any real accounting standard requires; write “needs a qualified reviewer” instead.",
-          "workedExample": "This worked example solves the starting material. Use it as the reference for your own, harder case.\n\nExample (FUTURO example, invented checklist): 1) Arithmetic: 412,000 − 251,000 = 161,000, not 171,000. 2) Rent 18,000 appears in cost of sales and in expenses, but there is one lease → costs are overstated by 18,000. Which line keeps it is a classification decision. 3) The 9,800 grant moves from sales to Other income (sales 402,200). Total profit: 412,000 − (251,000 + 77,500 − 18,000) = 101,500, not 93,500.\nThe AI accepted the 171,000 gross profit as shown and suggested removing rent from both lines; recomputing the subtotal and reading the ledger note caught both.",
+          "workedExample": "This worked example solves the starting material. Use it as the reference for your own, harder case.\n\nExample (FUTURO example, invented checklist).\nAdjustments:\n1) Arithmetic: 412,000 − 251,000 = 161,000, not 171,000. Every result below it was 10,000 too high.\n2) Rent 18,000 is in cost of sales and in expenses, but there is one lease: it is counted once. Here it stays in cost of sales (workshop rent) and leaves expenses; which line keeps it is a classification decision for a qualified reviewer.\n3) The 9,800 grant moves from sales to Other income (checklist rule). It changes gross and operating profit, not the total.\nLine | Original | Corrected\nSales | 412,000 | 402,200\nCost of sales | 251,000 | 251,000\nGross profit | 171,000 | 151,200\nTotal expenses | 77,500 | 59,500\nOperating profit | 93,500 | 91,700\nOther income (grant) | 0 | 9,800\nTotal profit | 93,500 | 101,500\nThree results: gross = sales − cost of sales; operating = gross − expenses; total = operating + other income. If the rent stayed in expenses instead: gross 169,200, operating and total unchanged.\nBridge: 93,500 − 10,000 + 18,000 + 0 = 101,500. Cross-check: 412,000 − (251,000 + 77,500 − 18,000) = 101,500.\nReusable template: type the printed figures, recompute each subtotal from its lines, and every control (printed − recomputed) must be 0. Files: /materials/accountant-t1-statement-en.csv (this case with control rows) and /materials/accountant-t1-template-en.csv.\nThe AI accepted the 171,000 gross profit as shown and suggested removing rent from both lines; recomputing the subtotal and reading the ledger note caught both.",
           "expected": "What the advanced goal describes, tested on a case you invented, with an answer key you wrote before asking the AI.",
           "commonMistakes": [
             "Checking classifications but not recomputing the subtotals.",
             "Accepting an AI statement about what a standard requires without reading the standard.",
-            "Fixing a double-counted item by removing it from both places."
+            "Fixing a double-counted item by removing it from both places.",
+            "Mixing up the three results: comparing a corrected operating profit with a total profit, or a gross profit with either."
           ],
           "checkCriteria": [
             "You wrote the answer key for your invented case before asking the AI.",
@@ -1915,7 +1912,7 @@
             "kind": "real_with_approved_tool",
             "text": "Reconcile one real account with your firm’s approved tools, matching on reference and amount, and have adjustments approved before posting."
           },
-          "mobile": "On a phone, paste the table straight into the chat: you don’t need a spreadsheet app. Check the figures with the phone’s calculator.",
+          "mobile": "On a phone, paste the table straight into the chat: you don’t need a spreadsheet app. Check each figure with the phone’s calculator and each text field against the material, line by line.",
           "editorialStatus": "draft",
           "promptChoice": {
             "weak": "Help me with this: review accounts for discrepancies and reconcile differences."
@@ -1983,7 +1980,7 @@
             "kind": "real_with_approved_tool",
             "text": "Reconcile one real account with your firm’s approved tools, matching on reference and amount, and have adjustments approved before posting."
           },
-          "mobile": "On a phone, paste the table straight into the chat: you don’t need a spreadsheet app. Check the figures with the phone’s calculator.",
+          "mobile": "On a phone, paste the table straight into the chat: you don’t need a spreadsheet app. Check each figure with the phone’s calculator and each text field against the material, line by line.",
           "editorialStatus": "draft",
           "promptChoice": null,
           "drill": {
@@ -2200,7 +2197,7 @@
             "kind": "real_with_approved_tool",
             "text": "Prepare one real month-end’s adjusting entries with your firm’s approved tools, recalculate each one and have a senior colleague review them before posting."
           },
-          "mobile": "On a phone, paste the table straight into the chat: you don’t need a spreadsheet app. Check the figures with the phone’s calculator.",
+          "mobile": "On a phone, paste the table straight into the chat: you don’t need a spreadsheet app. Check each figure with the phone’s calculator and each text field against the material, line by line.",
           "editorialStatus": "draft",
           "promptChoice": {
             "weak": "Help me with this: prepare adjusting journal entries."
@@ -2268,7 +2265,7 @@
             "kind": "real_with_approved_tool",
             "text": "Prepare one real month-end’s adjusting entries with your firm’s approved tools, recalculate each one and have a senior colleague review them before posting."
           },
-          "mobile": "On a phone, paste the table straight into the chat: you don’t need a spreadsheet app. Check the figures with the phone’s calculator.",
+          "mobile": "On a phone, paste the table straight into the chat: you don’t need a spreadsheet app. Check each figure with the phone’s calculator and each text field against the material, line by line.",
           "editorialStatus": "draft",
           "promptChoice": null,
           "drill": {
@@ -2347,7 +2344,7 @@
             "kind": "real_with_approved_tool",
             "text": "Use the sheet structure (not the invented rules) for organizing a real file only with your firm’s approved tools, with every rate and deduction taken from the official source and reviewed by a qualified professional."
           },
-          "mobile": "On a phone, paste the table straight into the chat: you don’t need a spreadsheet app. Check the figures with the phone’s calculator.",
+          "mobile": "On a phone, paste the table straight into the chat: you don’t need a spreadsheet app. Check each figure with the phone’s calculator and each text field against the material, line by line.",
           "editorialStatus": "draft",
           "promptChoice": {
             "weak": "Help me with this: compute taxes owed and prepare tax returns, ensuring compliance with payment, reporting, or other tax requirements."
@@ -2423,7 +2420,7 @@
             "kind": "real_with_approved_tool",
             "text": "Use the sheet structure (not the invented rules) for organizing a real file only with your firm’s approved tools, with every rate and deduction taken from the official source and reviewed by a qualified professional."
           },
-          "mobile": "On a phone, paste the table straight into the chat: you don’t need a spreadsheet app. Check the figures with the phone’s calculator.",
+          "mobile": "On a phone, paste the table straight into the chat: you don’t need a spreadsheet app. Check each figure with the phone’s calculator and each text field against the material, line by line.",
           "editorialStatus": "draft",
           "promptChoice": null,
           "drill": {
@@ -2502,7 +2499,7 @@
             "kind": "real_with_approved_tool",
             "text": "Run the analytics on real client data only with your firm’s approved tools and data rules, and handle every flag through your firm’s escalation procedure."
           },
-          "mobile": "On a phone, paste the table straight into the chat: you don’t need a spreadsheet app. Check the figures with the phone’s calculator.",
+          "mobile": "On a phone, paste the table straight into the chat: you don’t need a spreadsheet app. Check each figure with the phone’s calculator and each text field against the material, line by line.",
           "editorialStatus": "draft",
           "promptChoice": {
             "weak": "Help me with this: collect and analyze data to detect deficient controls, duplicated effort, extravagance, fraud, or non-compliance with laws, regulations, and management policies."
@@ -2578,7 +2575,7 @@
             "kind": "real_with_approved_tool",
             "text": "Run the analytics on real client data only with your firm’s approved tools and data rules, and handle every flag through your firm’s escalation procedure."
           },
-          "mobile": "On a phone, paste the table straight into the chat: you don’t need a spreadsheet app. Check the figures with the phone’s calculator.",
+          "mobile": "On a phone, paste the table straight into the chat: you don’t need a spreadsheet app. Check each figure with the phone’s calculator and each text field against the material, line by line.",
           "editorialStatus": "draft",
           "promptChoice": null,
           "drill": {
@@ -2915,125 +2912,429 @@
       },
       "steps": [
         {
+          "ref": "privacy",
           "kind": "foundation",
           "title": "Your “never paste” list",
           "minutes": 15,
           "deliverable": "A one-page list you keep next to you while practicing.",
           "reason": "Your first step is your “never paste” list.",
-          "ref": "privacy",
-          "id": "w1-a",
-          "week": 1
+          "week": 1,
+          "free": false,
+          "id": "w1-a"
         },
         {
-          "kind": "exercise",
-          "title": "Process invoices for payment.",
-          "minutes": 20,
-          "deliverable": "The AI’s answer, checked by you line by line against the practice material, with a note of anything it got wrong or wasn’t sure about.",
-          "reason": "You said this is part of your work most working days. Starting version: it includes a worked example and a ready instruction.",
-          "ref": "accountant:t2:starter",
-          "id": "w1-b",
-          "week": 1
-        },
-        {
+          "ref": "verify",
           "kind": "foundation",
           "title": "Check an answer against a source",
           "minutes": 20,
           "deliverable": "A three-column table: claim, what the source says, verdict.",
           "reason": "Checking comes before any task practice.",
-          "ref": "verify",
-          "id": "w1-c",
-          "week": 1
+          "week": 1,
+          "free": false,
+          "id": "w1-b"
         },
         {
+          "ref": "accountant:t1:starter",
+          "kind": "exercise",
+          "title": "Prepare, examine, or analyze accounting records, financial statements, or other financial reports to assess accuracy, completeness, and conformance to reporting and procedural standards.",
+          "minutes": 20,
+          "deliverable": "The AI’s answer, checked by you line by line against the practice material, with a note of anything it got wrong or wasn’t sure about.",
+          "reason": "You said this is part of your work most working days. Starting version: it includes a worked example and a ready instruction.",
+          "week": 1,
+          "free": true,
+          "requires": [
+            "privacy",
+            "verify",
+            "verify"
+          ],
+          "id": "w1-c"
+        },
+        {
+          "ref": "explore:research",
           "kind": "explore",
           "title": "Explore: Research with sources",
           "minutes": 15,
           "deliverable": "On your phone, open a free tool that shows sources. Ask: \"How often should office workers take screen breaks? Show sources.\" Open two of the links. For each, write down who published it, the date, and whether it really says what the summary claims. Decide which source you trust more and why.",
           "reason": "Chosen for The Analyst. It suits people who compare options, need evidence before deciding, or go deep into one subject.",
-          "ref": "explore:research",
-          "id": "w1-d",
-          "week": 1
+          "week": 2,
+          "optional": true,
+          "requires": [
+            "privacy"
+          ],
+          "id": "w2-a"
         },
         {
-          "kind": "advanced",
-          "title": "Advanced: Prepare, examine, or analyze accounting records, financial statements, or other financial reports to assess accuracy, completeness, and conformance to reporting and procedural standards.",
-          "minutes": 30,
-          "deliverable": "Build a statement review checklist with automatic cross-checks, and test it on a statement with planted errors.",
-          "reason": "You did the starting version: now the harder one, on a case you build yourself.",
-          "ref": "accountant:t1:advanced",
-          "id": "w2-a",
-          "week": 2
+          "ref": "accountant:t2:starter",
+          "kind": "exercise",
+          "title": "Process invoices for payment.",
+          "minutes": 20,
+          "deliverable": "The AI’s answer, checked by you line by line against the practice material, with a note of anything it got wrong or wasn’t sure about.",
+          "reason": "You said this is part of your work most working days. Starting version: it includes a worked example and a ready instruction.",
+          "week": 2,
+          "free": false,
+          "requires": [
+            "privacy",
+            "verify",
+            "verify"
+          ],
+          "id": "w2-b"
         },
         {
+          "ref": "accountant:t3:starter",
           "kind": "exercise",
           "title": "Review accounts for discrepancies and reconcile differences.",
           "minutes": 25,
           "deliverable": "The AI’s answer, checked by you line by line against the practice material, with a note of anything it got wrong or wasn’t sure about.",
           "reason": "You said this is part of your work most working days. Starting version: it includes a worked example and a ready instruction.",
-          "ref": "accountant:t3:starter",
-          "id": "w2-b",
-          "week": 2
+          "week": 2,
+          "free": false,
+          "requires": [
+            "privacy",
+            "verify",
+            "verify"
+          ],
+          "id": "w2-c"
         },
         {
-          "kind": "explore",
-          "title": "Explore: Chat assistants",
-          "minutes": 15,
-          "deliverable": "Open one free assistant on your phone. Type: \"Write a 4-sentence message telling an invented team that Friday's meeting moves to Monday at 10.\" Read it. Then reply: \"Make it friendlier and shorter.\" Compare both versions and note one thing you would still change yourself.",
-          "reason": "Chosen for The Optimizer. It suits people who write to others a lot, like to try ideas quickly, or want routine messages done faster.",
-          "ref": "explore:conversation",
-          "id": "w2-c",
-          "week": 2
+          "ref": "accountant:t1:advanced",
+          "kind": "advanced",
+          "title": "Advanced: Prepare, examine, or analyze accounting records, financial statements, or other financial reports to assess accuracy, completeness, and conformance to reporting and procedural standards.",
+          "minutes": 30,
+          "deliverable": "Build a statement review checklist with automatic cross-checks, and test it on a statement with planted errors.",
+          "reason": "You did the starting version: now the harder one, on a case you build yourself.",
+          "week": 3,
+          "requires": [
+            "ex:accountant:t1:starter"
+          ],
+          "id": "w3-a"
         },
         {
+          "ref": "accountant:t2:advanced",
           "kind": "advanced",
           "title": "Advanced: Process invoices for payment.",
           "minutes": 30,
           "deliverable": "Build a three-way match sheet and a pre-payment checklist that catches duplicates, quantity gaps and bank-detail changes every run.",
           "reason": "You did the starting version: now the harder one, on a case you build yourself.",
-          "ref": "accountant:t2:advanced",
-          "id": "w3-a",
-          "week": 3
+          "week": 3,
+          "optional": true,
+          "requires": [
+            "ex:accountant:t2:starter"
+          ],
+          "id": "w3-b"
         },
         {
+          "ref": "accountant:t6:starter",
           "kind": "exercise",
           "title": "Inspect account books and accounting systems for efficiency, effectiveness, and use of accepted accounting procedures to record transactions.",
           "minutes": 25,
           "deliverable": "The AI’s answer, checked by you line by line against the practice material, with a note of anything it got wrong or wasn’t sure about.",
           "reason": "You said this is part of your work most working days. Starting version: it includes a worked example and a ready instruction.",
-          "ref": "accountant:t6:starter",
-          "id": "w3-b",
-          "week": 3
+          "week": 4,
+          "free": false,
+          "optional": true,
+          "requires": [
+            "privacy",
+            "verify",
+            "verify"
+          ],
+          "id": "w4-a"
         },
         {
+          "ref": "routine",
           "kind": "routine",
           "title": "Turn what worked into a routine",
           "minutes": 20,
           "deliverable": "A saved template, a checklist and two time notes.",
           "reason": "In week 4 you save one thing that worked as a template.",
-          "ref": "routine",
-          "id": "w4-a",
-          "week": 4
+          "week": 4,
+          "free": false,
+          "requires": [
+            "ex:accountant:t1:starter",
+            "ex:accountant:t2:starter"
+          ],
+          "id": "w4-b"
         },
         {
-          "kind": "advanced",
-          "title": "Advanced: Review accounts for discrepancies and reconcile differences.",
-          "minutes": 35,
-          "deliverable": "Build a reusable reconciliation sheet that matches by reference AND amount, and carries open items to the next month.",
-          "reason": "You did the starting version: now the harder one, on a case you build yourself.",
-          "ref": "accountant:t3:advanced",
-          "id": "w4-b",
-          "week": 4
-        },
-        {
+          "ref": "review",
           "kind": "review",
           "title": "Week-4 review: keep, change or drop",
           "minutes": 10,
           "deliverable": "A short note: what you practiced, times before and after, which checks caught problems, and the one routine you keep.",
           "reason": "You said a worthwhile month means: better quality in what i deliver. This is where you check it.",
-          "ref": "review",
-          "id": "w4-c",
-          "week": 4
+          "week": 4,
+          "id": "w4-c"
+        },
+        {
+          "ref": "accountant:t3:advanced",
+          "kind": "advanced",
+          "title": "Advanced: Review accounts for discrepancies and reconcile differences.",
+          "minutes": 35,
+          "deliverable": "Build a reusable reconciliation sheet that matches by reference AND amount, and carries open items to the next month.",
+          "reason": "You did the starting version: now the harder one, on a case you build yourself.",
+          "week": 5,
+          "optional": true,
+          "requires": [
+            "ex:accountant:t3:starter"
+          ],
+          "id": "w5-a"
+        },
+        {
+          "ref": "accountant:t4:starter",
+          "kind": "exercise",
+          "title": "Prepare adjusting journal entries.",
+          "minutes": 25,
+          "deliverable": "The AI’s answer, checked by you line by line against the practice material, with a note of anything it got wrong or wasn’t sure about.",
+          "reason": "You said this is part of your work every week. Starting version: it includes a worked example and a ready instruction.",
+          "week": 5,
+          "free": false,
+          "optional": true,
+          "requires": [
+            "privacy",
+            "verify",
+            "verify"
+          ],
+          "id": "w5-b"
+        },
+        {
+          "ref": "accountant:t5:starter",
+          "kind": "exercise",
+          "title": "Compute taxes owed and prepare tax returns, ensuring compliance with payment, reporting, or other tax requirements.",
+          "minutes": 25,
+          "deliverable": "The AI’s answer, checked by you line by line against the practice material, with a note of anything it got wrong or wasn’t sure about.",
+          "reason": "You said this is part of your work every week. Starting version: it includes a worked example and a ready instruction.",
+          "week": 6,
+          "free": false,
+          "optional": true,
+          "requires": [
+            "privacy",
+            "verify",
+            "verify"
+          ],
+          "id": "w6-a"
+        },
+        {
+          "ref": "accountant:t8:starter",
+          "kind": "exercise",
+          "title": "Collect and analyze data to detect deficient controls, duplicated effort, extravagance, fraud, or non-compliance with laws, regulations, and management policies.",
+          "minutes": 25,
+          "deliverable": "The AI’s answer, checked by you line by line against the practice material, with a note of anything it got wrong or wasn’t sure about.",
+          "reason": "You said this is part of your work every week. Starting version: it includes a worked example and a ready instruction.",
+          "week": 6,
+          "free": false,
+          "optional": true,
+          "requires": [
+            "privacy",
+            "verify",
+            "verify"
+          ],
+          "id": "w6-b"
+        },
+        {
+          "ref": "accountant:t7:starter",
+          "kind": "exercise",
+          "title": "Prepare detailed reports on audit findings.",
+          "minutes": 20,
+          "deliverable": "The AI’s answer, checked by you line by line against the practice material, with a note of anything it got wrong or wasn’t sure about.",
+          "reason": "You said this is part of your work occasionally. Starting version: it includes a worked example and a ready instruction.",
+          "week": 7,
+          "free": false,
+          "optional": true,
+          "requires": [
+            "privacy",
+            "verify",
+            "verify"
+          ],
+          "id": "w7-a"
+        },
+        {
+          "ref": "accountant:t6:advanced",
+          "kind": "advanced",
+          "title": "Advanced: Inspect account books and accounting systems for efficiency, effectiveness, and use of accepted accounting procedures to record transactions.",
+          "minutes": 35,
+          "deliverable": "Design how you would test the control after the change: what evidence, how much, and what result counts as working.",
+          "reason": "You did the starting version: now the harder one, on a case you build yourself.",
+          "week": 7,
+          "optional": true,
+          "requires": [
+            "ex:accountant:t6:starter"
+          ],
+          "id": "w7-b"
+        },
+        {
+          "ref": "accountant:t4:advanced",
+          "kind": "advanced",
+          "title": "Advanced: Prepare adjusting journal entries.",
+          "minutes": 35,
+          "deliverable": "Build a month-end adjustments schedule that runs for the whole year and checks itself, including the edge cases.",
+          "reason": "You did the starting version: now the harder one, on a case you build yourself.",
+          "week": 8,
+          "optional": true,
+          "requires": [
+            "ex:accountant:t4:starter"
+          ],
+          "id": "w8-a"
+        },
+        {
+          "ref": "accountant:t5:advanced",
+          "kind": "advanced",
+          "title": "Advanced: Compute taxes owed and prepare tax returns, ensuring compliance with payment, reporting, or other tax requirements.",
+          "minutes": 35,
+          "deliverable": "Build a client-document checklist and a calculation sheet that separates facts, invented rules and items waiting for support, so nothing unsupported reaches the result.",
+          "reason": "You did the starting version: now the harder one, on a case you build yourself.",
+          "week": 9,
+          "optional": true,
+          "requires": [
+            "ex:accountant:t5:starter"
+          ],
+          "id": "w9-a"
+        },
+        {
+          "ref": "accountant:t1:transfer",
+          "kind": "transfer",
+          "title": "Apply it: Prepare, examine, or analyze accounting records, financial statements, or other financial reports to assess accuracy, completeness, and conformance to reporting and procedural standards.",
+          "minutes": 20,
+          "deliverable": "Use the checklist on a real statement only with your firm’s approved tools and data rules, as preparation for the review a qualified professional signs.",
+          "reason": "Your workplace has approved tools: you can try one real case within its rules.",
+          "week": 9,
+          "optional": true,
+          "requires": [
+            "ex:accountant:t1:starter"
+          ],
+          "id": "w9-b"
+        },
+        {
+          "ref": "accountant:t8:advanced",
+          "kind": "advanced",
+          "title": "Advanced: Collect and analyze data to detect deficient controls, duplicated effort, extravagance, fraud, or non-compliance with laws, regulations, and management policies.",
+          "minutes": 35,
+          "deliverable": "Build a reusable set of payment analytics with a false-positive log, so each month’s flags get faster to clear without lowering the bar.",
+          "reason": "You did the starting version: now the harder one, on a case you build yourself.",
+          "week": 10,
+          "optional": true,
+          "requires": [
+            "ex:accountant:t8:starter"
+          ],
+          "id": "w10-a"
+        },
+        {
+          "ref": "accountant:t2:transfer",
+          "kind": "transfer",
+          "title": "Apply it: Process invoices for payment.",
+          "minutes": 20,
+          "deliverable": "Run the checklist on a real payment run with your firm’s approved tools, and keep the final approval with the authorized person.",
+          "reason": "Your workplace has approved tools: you can try one real case within its rules.",
+          "week": 10,
+          "optional": true,
+          "requires": [
+            "ex:accountant:t2:starter"
+          ],
+          "id": "w10-b"
+        },
+        {
+          "ref": "accountant:t7:advanced",
+          "kind": "advanced",
+          "title": "Advanced: Prepare detailed reports on audit findings.",
+          "minutes": 30,
+          "deliverable": "Build a findings-drafting kit: one instruction, a fixed format and a “claim check” that lists every statement with its evidence.",
+          "reason": "You did the starting version: now the harder one, on a case you build yourself.",
+          "week": 11,
+          "optional": true,
+          "requires": [
+            "ex:accountant:t7:starter"
+          ],
+          "id": "w11-a"
+        },
+        {
+          "ref": "accountant:t3:transfer",
+          "kind": "transfer",
+          "title": "Apply it: Review accounts for discrepancies and reconcile differences.",
+          "minutes": 20,
+          "deliverable": "Reconcile one real account with your firm’s approved tools, matching on reference and amount, and have adjustments approved before posting.",
+          "reason": "Your workplace has approved tools: you can try one real case within its rules.",
+          "week": 11,
+          "optional": true,
+          "requires": [
+            "ex:accountant:t3:starter"
+          ],
+          "id": "w11-b"
+        },
+        {
+          "ref": "accountant:t6:transfer",
+          "kind": "transfer",
+          "title": "Apply it: Inspect account books and accounting systems for efficiency, effectiveness, and use of accepted accounting procedures to record transactions.",
+          "minutes": 20,
+          "deliverable": "Use the comparison format to prepare a real control assessment only with your firm’s approved tools, describing the client without names, and following your firm’s methodology and review.",
+          "reason": "Your workplace has approved tools: you can try one real case within its rules.",
+          "week": 12,
+          "optional": true,
+          "requires": [
+            "ex:accountant:t6:starter"
+          ],
+          "id": "w12-a"
+        },
+        {
+          "ref": "accountant:t4:transfer",
+          "kind": "transfer",
+          "title": "Apply it: Prepare adjusting journal entries.",
+          "minutes": 20,
+          "deliverable": "Prepare one real month-end’s adjusting entries with your firm’s approved tools, recalculate each one and have a senior colleague review them before posting.",
+          "reason": "Your workplace has approved tools: you can try one real case within its rules.",
+          "week": 12,
+          "optional": true,
+          "requires": [
+            "ex:accountant:t4:starter"
+          ],
+          "id": "w12-b"
+        },
+        {
+          "ref": "accountant:t5:transfer",
+          "kind": "transfer",
+          "title": "Apply it: Compute taxes owed and prepare tax returns, ensuring compliance with payment, reporting, or other tax requirements.",
+          "minutes": 20,
+          "deliverable": "Use the sheet structure (not the invented rules) for organizing a real file only with your firm’s approved tools, with every rate and deduction taken from the official source and reviewed by a qualified professional.",
+          "reason": "Your workplace has approved tools: you can try one real case within its rules.",
+          "week": 12,
+          "optional": true,
+          "requires": [
+            "ex:accountant:t5:starter"
+          ],
+          "id": "w12-c"
         }
+      ],
+      "planner": "plan-3",
+      "perWeek": [
+        55,
+        60,
+        60,
+        55,
+        60,
+        50,
+        55,
+        35,
+        55,
+        55,
+        50,
+        60
+      ],
+      "deferred": [
+        {
+          "ref": "accountant:t8:transfer",
+          "title": "Apply it: Collect and analyze data to detect deficient controls, duplicated effort, extravagance, fraud, or non-compliance with laws, regulations, and management policies.",
+          "minutes": 20,
+          "reason": "time"
+        },
+        {
+          "ref": "accountant:t7:transfer",
+          "title": "Apply it: Prepare detailed reports on audit findings.",
+          "minutes": 20,
+          "reason": "time"
+        }
+      ],
+      "notes": [],
+      "satisfied": [
+        "brief",
+        "first_session",
+        "policy"
       ]
     },
     "route": [

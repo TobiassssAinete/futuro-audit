@@ -1157,8 +1157,8 @@
           "es": "Tus controles a mano coinciden y puedes explicarle a un/a colega cómo comprobaste las cifras de la IA."
         },
         "mobile": {
-          "en": "On a phone, paste the table straight into the chat: you don’t need a spreadsheet app. Check the figures with the phone’s calculator.",
-          "es": "En el celular, pega la tabla directamente en el chat: no necesitas una app de hojas de cálculo. Comprueba las cifras con la calculadora del teléfono."
+          "en": "On a phone, paste the table straight into the chat: you don’t need a spreadsheet app. Check each figure with the phone’s calculator and each text field against the material, line by line.",
+          "es": "En el celular, pega la tabla directamente en el chat: no necesitas una app de hojas de cálculo. Comprueba cada cifra con la calculadora del teléfono y cada dato de texto contra el material, línea por línea."
         },
         "prompt": {
           "en": "My role: project manager. Using only this invented table:\n[paste the practice material]\nI need to [what the task asks: for example a total by month / find the differences / flag values over X].\nDo it and show your working line by line so I can check each figure. Then tell me which rows you were least sure about, and why.",

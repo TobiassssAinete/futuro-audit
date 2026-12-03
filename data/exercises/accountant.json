@@ -153,12 +153,12 @@
           "es": "Tú recalculas cada cifra, rastreas cada partida hasta el mayor y decides tú las clasificaciones. Esta práctica usa una lista inventada; las conclusiones reales siguen las normas profesionales aplicables y fuentes autorizadas, y las firma un profesional habilitado."
         },
         "practice_data": {
-          "en": "Lindqvist Joinery, income statement, Q3 (invented):\nRevenue (sales) 412,000\nCost of sales 251,000 (includes workshop rent 18,000)\nGross profit 171,000\nExpenses: Rent 18,000 · Admin wages 42,000 · Utilities 6,500 · Insurance 3,200 · Depreciation 7,800 · Total expenses 77,500\nOperating profit 93,500\nLedger notes: one lease only, rent paid for the quarter 18,000. Revenue includes a 9,800 grant from the invented Ridgeline Skills Fund.\nInvented Ashcombe & Tull checklist (for this exercise only): each cost appears once; grants are shown as “Other income”, not as sales; every subtotal must recompute.",
-          "es": "Lindqvist Joinery, estado de resultados, 3.er trimestre (inventado):\nVentas 412.000\nCosto de ventas 251.000 (incluye alquiler del taller 18.000)\nGanancia bruta 171.000\nGastos: Alquiler 18.000 · Sueldos administrativos 42.000 · Servicios 6.500 · Seguros 3.200 · Amortizaciones 7.800 · Total gastos 77.500\nGanancia operativa 93.500\nNotas del mayor: un solo contrato de alquiler, alquiler pagado en el trimestre 18.000. Las ventas incluyen un subsidio de 9.800 del programa inventado Ridgeline Skills Fund.\nLista inventada de Ashcombe & Tull (solo para este ejercicio): cada costo aparece una sola vez; los subsidios van como «Otros ingresos», no como ventas; cada subtotal tiene que poder recalcularse."
+          "en": "Lindqvist Joinery, income statement, Q3 (invented):\nRevenue (sales) 412,000\nCost of sales 251,000 (includes workshop rent 18,000)\nGross profit 171,000\nExpenses: Rent 18,000 · Admin wages 42,000 · Utilities 6,500 · Insurance 3,200 · Depreciation 7,800 · Total expenses 77,500\nOperating profit 93,500\nLedger notes: one lease only, rent paid for the quarter 18,000. Revenue includes a 9,800 grant from the invented Ridgeline Skills Fund.\nInvented Ashcombe & Tull checklist (for this exercise only): each cost appears once; grants are shown as “Other income”, not as sales; every subtotal must recompute; “Other income” goes after operating profit, and total profit = operating profit + other income.",
+          "es": "Lindqvist Joinery, estado de resultados, 3.er trimestre (inventado):\nVentas 412.000\nCosto de ventas 251.000 (incluye alquiler del taller 18.000)\nGanancia bruta 171.000\nGastos: Alquiler 18.000 · Sueldos administrativos 42.000 · Servicios 6.500 · Seguros 3.200 · Amortizaciones 7.800 · Total gastos 77.500\nGanancia operativa 93.500\nNotas del mayor: un solo contrato de alquiler, alquiler pagado en el trimestre 18.000. Las ventas incluyen un subsidio de 9.800 del programa inventado Ridgeline Skills Fund.\nLista inventada de Ashcombe & Tull (solo para este ejercicio): cada costo aparece una sola vez; los subsidios van como «Otros ingresos», no como ventas; cada subtotal tiene que poder recalcularse; «Otros ingresos» va después de la ganancia operativa, y ganancia total = ganancia operativa + otros ingresos."
         },
         "worked_example": {
-          "en": "Example (FUTURO example, invented checklist): 1) Arithmetic: 412,000 − 251,000 = 161,000, not 171,000. 2) Rent 18,000 appears in cost of sales and in expenses, but there is one lease → costs are overstated by 18,000. Which line keeps it is a classification decision. 3) The 9,800 grant moves from sales to Other income (sales 402,200). Total profit: 412,000 − (251,000 + 77,500 − 18,000) = 101,500, not 93,500.\nThe AI accepted the 171,000 gross profit as shown and suggested removing rent from both lines; recomputing the subtotal and reading the ledger note caught both.",
-          "es": "Ejemplo (ejemplo de FUTURO, lista inventada): 1) Cuenta: 412.000 − 251.000 = 161.000, no 171.000. 2) El alquiler de 18.000 aparece en el costo de ventas y en los gastos, pero hay un solo contrato → los costos están inflados en 18.000. En qué línea queda es una decisión de clasificación. 3) El subsidio de 9.800 pasa de ventas a Otros ingresos (ventas 402.200). Ganancia total: 412.000 − (251.000 + 77.500 − 18.000) = 101.500, no 93.500.\nLa IA aceptó la ganancia bruta de 171.000 tal como figuraba y sugirió quitar el alquiler de las dos líneas; recalcular el subtotal y leer la nota del mayor detectó las dos cosas."
+          "en": "Example (FUTURO example, invented checklist).\nAdjustments:\n1) Arithmetic: 412,000 − 251,000 = 161,000, not 171,000. Every result below it was 10,000 too high.\n2) Rent 18,000 is in cost of sales and in expenses, but there is one lease: it is counted once. Here it stays in cost of sales (workshop rent) and leaves expenses; which line keeps it is a classification decision for a qualified reviewer.\n3) The 9,800 grant moves from sales to Other income (checklist rule). It changes gross and operating profit, not the total.\nLine | Original | Corrected\nSales | 412,000 | 402,200\nCost of sales | 251,000 | 251,000\nGross profit | 171,000 | 151,200\nTotal expenses | 77,500 | 59,500\nOperating profit | 93,500 | 91,700\nOther income (grant) | 0 | 9,800\nTotal profit | 93,500 | 101,500\nThree results: gross = sales − cost of sales; operating = gross − expenses; total = operating + other income. If the rent stayed in expenses instead: gross 169,200, operating and total unchanged.\nBridge: 93,500 − 10,000 + 18,000 + 0 = 101,500. Cross-check: 412,000 − (251,000 + 77,500 − 18,000) = 101,500.\nReusable template: type the printed figures, recompute each subtotal from its lines, and every control (printed − recomputed) must be 0. Files: /materials/accountant-t1-statement-en.csv (this case with control rows) and /materials/accountant-t1-template-en.csv.\nThe AI accepted the 171,000 gross profit as shown and suggested removing rent from both lines; recomputing the subtotal and reading the ledger note caught both.",
+          "es": "Ejemplo (ejemplo de FUTURO, lista inventada).\nAjustes:\n1) Cuenta: 412.000 − 251.000 = 161.000, no 171.000. Cada resultado de abajo quedaba 10.000 más alto.\n2) El alquiler de 18.000 está en el costo de ventas y en los gastos, pero hay un solo contrato: se cuenta una vez. Aquí queda en el costo de ventas (alquiler del taller) y sale de los gastos; en qué línea queda es una decisión de clasificación de un revisor habilitado.\n3) El subsidio de 9.800 pasa de ventas a Otros ingresos (regla de la lista). Cambia la ganancia bruta y la operativa, no la total.\nLínea | Original | Corregido\nVentas | 412.000 | 402.200\nCosto de ventas | 251.000 | 251.000\nGanancia bruta | 171.000 | 151.200\nTotal gastos | 77.500 | 59.500\nGanancia operativa | 93.500 | 91.700\nOtros ingresos (subsidio) | 0 | 9.800\nGanancia total | 93.500 | 101.500\nTres resultados: bruta = ventas − costo de ventas; operativa = bruta − gastos; total = operativa + otros ingresos. Si el alquiler quedara en gastos: bruta 169.200, operativa y total sin cambios.\nPuente: 93.500 − 10.000 + 18.000 + 0 = 101.500. Comprobación cruzada: 412.000 − (251.000 + 77.500 − 18.000) = 101.500.\nPlantilla reutilizable: escribe las cifras impresas, recalcula cada subtotal desde sus líneas, y cada control (impreso − recalculado) tiene que dar 0. Archivos: /materials/accountant-t1-statement-es.csv (este caso con filas de control) y /materials/accountant-t1-template-es.csv.\nLa IA aceptó la ganancia bruta de 171.000 tal como figuraba y sugirió quitar el alquiler de las dos líneas; recalcular el subtotal y leer la nota del mayor detectó las dos cosas."
         },
         "common_mistakes": [
           {
@@ -172,6 +172,10 @@
           {
             "en": "Fixing a double-counted item by removing it from both places.",
             "es": "Corregir una partida contada dos veces quitándola de los dos lugares."
+          },
+          {
+            "en": "Mixing up the three results: comparing a corrected operating profit with a total profit, or a gross profit with either.",
+            "es": "Mezclar los tres resultados: comparar una ganancia operativa corregida con una ganancia total, o una ganancia bruta con cualquiera de las dos."
           }
         ],
         "check_criteria": [
@@ -190,6 +194,10 @@
           {
             "en": "You can name one AI error and how you caught it.",
             "es": "Puedes señalar un error de la IA y cómo lo detectaste."
+          },
+          {
+            "en": "Your corrected statement keeps gross (151,200, or 169,200 if the rent stays in expenses), operating (91,700) and total profit (101,500) apart, and every control row gives 0.",
+            "es": "Tu estado corregido separa la ganancia bruta (151.200, o 169.200 si el alquiler queda en gastos), la operativa (91.700) y la total (101.500), y cada fila de control da 0."
           }
         ],
         "advanced": {
@@ -579,8 +587,8 @@
           "es": "Tus controles a mano coinciden y puedes explicarle a un/a colega cómo comprobaste las cifras de la IA."
         },
         "mobile": {
-          "en": "On a phone, paste the table straight into the chat: you don’t need a spreadsheet app. Check the figures with the phone’s calculator.",
-          "es": "En el celular, pega la tabla directamente en el chat: no necesitas una app de hojas de cálculo. Comprueba las cifras con la calculadora del teléfono."
+          "en": "On a phone, paste the table straight into the chat: you don’t need a spreadsheet app. Check each figure with the phone’s calculator and each text field against the material, line by line.",
+          "es": "En el celular, pega la tabla directamente en el chat: no necesitas una app de hojas de cálculo. Comprueba cada cifra con la calculadora del teléfono y cada dato de texto contra el material, línea por línea."
         },
         "prompt": {
           "en": "My role: accountant or auditor. Using only this invented table:\n[paste the practice material]\nI need to [what the task asks: for example a total by month / find the differences / flag values over X].\nDo it and show your working line by line so I can check each figure. Then tell me which rows you were least sure about, and why.",
@@ -805,8 +813,8 @@
           "es": "Tus controles a mano coinciden y puedes explicarle a un/a colega cómo comprobaste las cifras de la IA."
         },
         "mobile": {
-          "en": "On a phone, paste the table straight into the chat: you don’t need a spreadsheet app. Check the figures with the phone’s calculator.",
-          "es": "En el celular, pega la tabla directamente en el chat: no necesitas una app de hojas de cálculo. Comprueba las cifras con la calculadora del teléfono."
+          "en": "On a phone, paste the table straight into the chat: you don’t need a spreadsheet app. Check each figure with the phone’s calculator and each text field against the material, line by line.",
+          "es": "En el celular, pega la tabla directamente en el chat: no necesitas una app de hojas de cálculo. Comprueba cada cifra con la calculadora del teléfono y cada dato de texto contra el material, línea por línea."
         },
         "prompt": {
           "en": "My role: accountant or auditor. Using only this invented table:\n[paste the practice material]\nI need to [what the task asks: for example a total by month / find the differences / flag values over X].\nDo it and show your working line by line so I can check each figure. Then tell me which rows you were least sure about, and why.",
@@ -1031,8 +1039,8 @@
           "es": "Tus controles a mano coinciden y puedes explicarle a un/a colega cómo comprobaste las cifras de la IA."
         },
         "mobile": {
-          "en": "On a phone, paste the table straight into the chat: you don’t need a spreadsheet app. Check the figures with the phone’s calculator.",
-          "es": "En el celular, pega la tabla directamente en el chat: no necesitas una app de hojas de cálculo. Comprueba las cifras con la calculadora del teléfono."
+          "en": "On a phone, paste the table straight into the chat: you don’t need a spreadsheet app. Check each figure with the phone’s calculator and each text field against the material, line by line.",
+          "es": "En el celular, pega la tabla directamente en el chat: no necesitas una app de hojas de cálculo. Comprueba cada cifra con la calculadora del teléfono y cada dato de texto contra el material, línea por línea."
         },
         "prompt": {
           "en": "My role: accountant or auditor. Using only this invented table:\n[paste the practice material]\nI need to [what the task asks: for example a total by month / find the differences / flag values over X].\nDo it and show your working line by line so I can check each figure. Then tell me which rows you were least sure about, and why.",
@@ -1726,8 +1734,8 @@
           "es": "Tus controles a mano coinciden y puedes explicarle a un/a colega cómo comprobaste las cifras de la IA."
         },
         "mobile": {
-          "en": "On a phone, paste the table straight into the chat: you don’t need a spreadsheet app. Check the figures with the phone’s calculator.",
-          "es": "En el celular, pega la tabla directamente en el chat: no necesitas una app de hojas de cálculo. Comprueba las cifras con la calculadora del teléfono."
+          "en": "On a phone, paste the table straight into the chat: you don’t need a spreadsheet app. Check each figure with the phone’s calculator and each text field against the material, line by line.",
+          "es": "En el celular, pega la tabla directamente en el chat: no necesitas una app de hojas de cálculo. Comprueba cada cifra con la calculadora del teléfono y cada dato de texto contra el material, línea por línea."
         },
         "prompt": {
           "en": "My role: accountant or auditor. Using only this invented table:\n[paste the practice material]\nI need to [what the task asks: for example a total by month / find the differences / flag values over X].\nDo it and show your working line by line so I can check each figure. Then tell me which rows you were least sure about, and why.",

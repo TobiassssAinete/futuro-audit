@@ -7,12 +7,12 @@
         "es": "Perfil Analista"
       },
       "tagline": {
-        "en": "You start from what the evidence says.",
-        "es": "Empiezas por lo que dice la evidencia."
+        "en": "You tend to start from what the evidence says.",
+        "es": "Sueles empezar por lo que dice la evidencia."
       },
       "about": {
-        "en": "Faced with something unclear, your first move is to look: gather what there is, compare, and only then give an opinion.",
-        "es": "Ante algo poco claro, tu primer movimiento es mirar: juntar lo que hay, comparar, y recién después opinar."
+        "en": "In the situations we asked about, faced with something unclear, you tended to look first: gather what there is, compare, and only then give an opinion.",
+        "es": "En las situaciones que te planteamos, ante algo poco claro, solías empezar por mirar: juntar lo que hay, comparar y solo después opinar."
       },
       "strengths": [
         {
@@ -29,8 +29,8 @@
         }
       ],
       "withAi": {
-        "en": "AI can read, sort and summarise more material than you have time for. Your habit of checking is exactly what makes its answers usable.",
-        "es": "La IA puede leer, ordenar y resumir más material del que tienes tiempo de mirar. Tu costumbre de comprobar es justo lo que vuelve utilizables sus respuestas."
+        "en": "AI can read, sort and summarize more material than you have time to look at. Its answers become usable when someone checks them against the source, and this style tends to start right there.",
+        "es": "La IA puede leer, ordenar y resumir más material del que tienes tiempo de mirar. Sus respuestas se vuelven utilizables cuando alguien las comprueba contra la fuente, y este estilo suele empezar justo por ahí."
       },
       "watch": {
         "en": "Deciding with incomplete information when waiting costs more than being slightly wrong.",
@@ -43,12 +43,12 @@
         "es": "Perfil Constructor"
       },
       "tagline": {
-        "en": "You understand things by making them work.",
-        "es": "Entiendes las cosas haciéndolas funcionar."
+        "en": "You tend to understand things by making them work.",
+        "es": "Sueles entender las cosas haciéndolas funcionar."
       },
       "about": {
-        "en": "You would rather have a rough first version today than a perfect plan next week. Trying is how you think.",
-        "es": "Prefieres una primera versión imperfecta hoy antes que un plan perfecto la semana que viene. Probar es tu forma de pensar."
+        "en": "In the situations we asked about, you tended to choose a rough first version today over a perfect plan next week. For this style, trying is a way of thinking.",
+        "es": "En las situaciones que te planteamos, solías elegir una primera versión imperfecta hoy antes que un plan perfecto la semana que viene. Para este estilo, probar es una forma de pensar."
       },
       "strengths": [
         {
@@ -60,13 +60,13 @@
           "es": "Aprender una herramienta usándola en algo real"
         },
         {
-          "en": "Recovering fast when a version fails",
-          "es": "Recuperarte rápido cuando una versión falla"
+          "en": "Trying again when a version fails",
+          "es": "Volver a intentar cuando una versión falla"
         }
       ],
       "withAi": {
-        "en": "AI shortens the distance between an idea and a first version: a draft, a template, a small tool. You get to try more things in the same time.",
-        "es": "La IA acorta la distancia entre una idea y una primera versión: un borrador, una plantilla, una herramienta pequeña. Te deja probar más cosas en el mismo tiempo."
+        "en": "AI shortens the distance between an idea and a first version: a draft, a template, a small tool. It can let you try more versions in the same time.",
+        "es": "La IA acorta la distancia entre una idea y una primera versión: un borrador, una plantilla, una herramienta pequeña. Puede dejarte probar más versiones en el mismo tiempo."
       },
       "watch": {
         "en": "Checking the result with the same energy you put into producing it.",
@@ -79,12 +79,12 @@
         "es": "Perfil Creador"
       },
       "tagline": {
-        "en": "You look for the version that did not exist yet.",
-        "es": "Buscas la versión que todavía no existía."
+        "en": "You tend to look for the version that did not exist yet.",
+        "es": "Sueles buscar la versión que todavía no existía."
       },
       "about": {
-        "en": "You care about how something is told and shown. When a thing can be done the usual way, you look for another.",
-        "es": "Te importa cómo se cuenta y cómo se muestra algo. Cuando una cosa se puede hacer de la forma habitual, buscas otra."
+        "en": "In the situations we asked about, you tended to care about how something is told and shown, and to look for another way even when the usual one would do.",
+        "es": "En las situaciones que te planteamos, solías fijarte en cómo se cuenta y cómo se muestra algo, y buscar otra forma aunque la habitual sirviera."
       },
       "strengths": [
         {
@@ -96,13 +96,13 @@
           "es": "Replantear un problema desde otro ángulo"
         },
         {
-          "en": "Giving work a recognisable voice",
+          "en": "Giving work a recognizable voice",
           "es": "Darle al trabajo una voz reconocible"
         }
       ],
       "withAi": {
-        "en": "AI gives you many starting points quickly: drafts, variations, images, formats. Choosing and shaping them is still your job, and it is the part that shows.",
-        "es": "La IA te da muchos puntos de partida en poco tiempo: borradores, variantes, imágenes, formatos. Elegir y darles forma sigue siendo lo tuyo, y es la parte que se nota."
+        "en": "AI gives you many starting points quickly: drafts, variations, images, formats. Choosing among them and shaping them is still your job.",
+        "es": "La IA te da muchos puntos de partida en poco tiempo: borradores, variantes, imágenes, formatos. Elegir entre ellos y darles forma sigue siendo tu tarea."
       },
       "watch": {
         "en": "Finishing and delivering when a new idea is more attractive than the one in progress.",
@@ -115,12 +115,12 @@
         "es": "Perfil Optimizador"
       },
       "tagline": {
-        "en": "You see the step that is one too many.",
-        "es": "Ves el paso que sobra."
+        "en": "You tend to spot the step that is one too many.",
+        "es": "Sueles ver el paso que sobra."
       },
       "about": {
-        "en": "You notice repetition, waiting and rework, and it bothers you until it is fixed. Things should take the effort they deserve and no more.",
-        "es": "Notas lo repetido, las esperas y el retrabajo, y te molesta hasta que queda resuelto. Las cosas deberían llevar el esfuerzo que merecen y no más."
+        "en": "In the situations we asked about, you tended to notice repetition, waiting and rework, and to look for ways to reduce them. For this style, things should take the effort they deserve and no more.",
+        "es": "En las situaciones que te planteamos, solías notar lo repetido, las esperas y el retrabajo, y buscar cómo reducirlos. Para este estilo, las cosas deberían llevar el esfuerzo que merecen y no más."
       },
       "strengths": [
         {
@@ -137,8 +137,8 @@
         }
       ],
       "withAi": {
-        "en": "AI is good at the repeated part of a task: the first pass, the format, the reminder. You are the one who knows which repetition is worth removing.",
-        "es": "La IA es buena en la parte repetida de una tarea: la primera pasada, el formato, el recordatorio. Tú sabes qué repetición vale la pena quitar."
+        "en": "AI is useful for the repeated part of a task: the first pass, the format, the reminder. Deciding which repetition is worth removing is still your part.",
+        "es": "La IA sirve para la parte repetida de una tarea: la primera pasada, el formato, el recordatorio. Decidir qué repetición vale la pena quitar sigue siendo tu parte."
       },
       "watch": {
         "en": "Asking whether a step should exist at all before making it faster.",
@@ -151,12 +151,12 @@
         "es": "Perfil Conector"
       },
       "tagline": {
-        "en": "You work through people.",
-        "es": "Trabajas a través de las personas."
+        "en": "You tend to get things done through people.",
+        "es": "Sueles lograr las cosas apoyándote en otras personas."
       },
       "about": {
-        "en": "You start by understanding who is involved and what each person needs. For you, a solution nobody adopts is not a solution.",
-        "es": "Empiezas por entender quién está involucrado y qué necesita cada uno. Para ti, una solución que nadie adopta no es una solución."
+        "en": "In the situations we asked about, you tended to start by understanding who is involved and what each person needs. For this style, a solution nobody adopts is not yet a solution.",
+        "es": "En las situaciones que te planteamos, solías empezar por entender quién está involucrado y qué necesita cada uno. Para este estilo, una solución que nadie adopta todavía no es una solución."
       },
       "strengths": [
         {
@@ -173,8 +173,8 @@
         }
       ],
       "withAi": {
-        "en": "AI can help you prepare: put a message in order, try a tone, anticipate questions. The conversation itself stays between people, and that is where you are strong.",
-        "es": "La IA puede ayudarte a preparar: ordenar un mensaje, probar un tono, anticipar preguntas. La conversación sigue siendo entre personas, y ahí es donde eres fuerte."
+        "en": "AI can help you prepare: put a message in order, try a tone, anticipate questions. The conversation itself stays between people, which is where this style tends to put its attention.",
+        "es": "La IA puede ayudarte a preparar: ordenar un mensaje, probar un tono, anticipar preguntas. La conversación sigue siendo entre personas, que es donde este estilo suele poner la atención."
       },
       "watch": {
         "en": "Protecting what people tell you: what a colleague or client shared is not material for a tool.",
@@ -187,12 +187,12 @@
         "es": "Perfil Estratega"
       },
       "tagline": {
-        "en": "You ask where this is heading before moving.",
-        "es": "Preguntas hacia dónde va esto antes de moverte."
+        "en": "You tend to ask where this is heading before moving.",
+        "es": "Sueles preguntar hacia dónde va esto antes de moverte."
       },
       "about": {
-        "en": "You separate what matters from what is merely urgent. Before adopting anything, you want to know what it is for and what it costs.",
-        "es": "Separas lo que importa de lo que solo es urgente. Antes de adoptar algo, quieres saber para qué sirve y qué cuesta."
+        "en": "In the situations we asked about, you tended to separate what matters from what is merely urgent, and to ask what something is for and what it costs before adopting it.",
+        "es": "En las situaciones que te planteamos, solías separar lo que importa de lo que solo es urgente, y preguntar para qué sirve algo y qué cuesta antes de adoptarlo."
       },
       "strengths": [
         {
@@ -204,8 +204,8 @@
           "es": "Decir que no a lo que no ayuda al objetivo"
         },
         {
-          "en": "Seeing the consequence two steps ahead",
-          "es": "Ver la consecuencia dos pasos más adelante"
+          "en": "Thinking about the consequence two steps ahead",
+          "es": "Pensar en la consecuencia dos pasos más adelante"
         }
       ],
       "withAi": {
@@ -213,8 +213,8 @@
         "es": "La IA puede desplegar opciones, argumentos y escenarios más rápido que una hoja en blanco. Decidir cuál encaja con tu situación es criterio, y sigue siendo tuyo."
       },
       "watch": {
-        "en": "Getting your hands on the tool: direction is clearer after trying it once.",
-        "es": "Poner las manos en la herramienta: el rumbo se ve más claro después de probarla una vez."
+        "en": "Getting your hands on the tool: trying it once can make the direction clearer.",
+        "es": "Poner las manos en la herramienta: probarla una vez puede aclarar el rumbo."
       }
     },
     "specialist": {
@@ -223,30 +223,30 @@
         "es": "Perfil Especialista"
       },
       "tagline": {
-        "en": "You go deep, and people trust what you say.",
-        "es": "Vas a fondo, y confían en lo que dices."
+        "en": "You tend to go deep into one subject.",
+        "es": "Sueles ir a fondo en un tema."
       },
       "about": {
-        "en": "You know one field well and care about getting it right. Precision is not a detail for you: it is the work.",
-        "es": "Conoces bien un campo y te importa hacerlo bien. La precisión no es un detalle para ti: es el trabajo."
+        "en": "In the situations we asked about, you tended to lean on what you know of your field and to care about getting it exactly right. For this style, precision is part of the work, not a detail.",
+        "es": "En las situaciones que te planteamos, solías apoyarte en lo que sabes de tu campo y cuidar que quede exacto. Para este estilo, la precisión es parte del trabajo, no un detalle."
       },
       "strengths": [
         {
-          "en": "Spotting an error that others would miss",
-          "es": "Detectar un error que otros pasarían por alto"
+          "en": "Paying attention to detail in your subject",
+          "es": "Prestar atención al detalle en tu tema"
         },
         {
           "en": "Knowing the rules of your field and when they apply",
           "es": "Conocer las reglas de tu campo y cuándo se aplican"
         },
         {
-          "en": "Being the person others check with",
-          "es": "Ser la persona a la que otros consultan"
+          "en": "Answering questions about your subject",
+          "es": "Responder consultas sobre tu tema"
         }
       ],
       "withAi": {
-        "en": "AI speaks confidently about every field, including yours. You are one of the few who can tell when it is wrong, which makes you the right person to use it in your subject.",
-        "es": "La IA habla con seguridad de todos los campos, también del tuyo. Eres de las pocas personas que pueden notar cuándo se equivoca, y eso te vuelve la indicada para usarla en tu tema."
+        "en": "AI speaks confidently about every field, yours included, and it can be wrong. Knowing your subject helps you notice some of those mistakes, as long as you check against a source and not against what sounds right.",
+        "es": "La IA habla con seguridad de todos los campos, también del tuyo, y puede equivocarse. Conocer tu tema te ayuda a notar algunos de esos errores, siempre que compruebes contra una fuente y no contra lo que suena bien."
       },
       "watch": {
         "en": "Letting a first draft be imperfect: the tool is for preparing, the standard is still yours.",
@@ -259,12 +259,12 @@
         "es": "Perfil Explorador"
       },
       "tagline": {
-        "en": "You learn by going to see what is there.",
-        "es": "Aprendes yendo a ver qué hay."
+        "en": "You tend to learn by exploring.",
+        "es": "Sueles aprender explorando."
       },
       "about": {
-        "en": "New tools and new subjects attract you. You would rather try ten things and keep two than wait to be told which two.",
-        "es": "Te atraen las herramientas y los temas nuevos. Prefieres probar diez cosas y quedarte con dos antes que esperar a que te digan cuáles dos."
+        "en": "In the situations we asked about, you tended to be drawn to new tools and subjects, and to prefer trying ten things and keeping two over waiting to be told which two.",
+        "es": "En las situaciones que te planteamos, solían atraerte las herramientas y los temas nuevos, y preferir probar diez cosas y quedarte con dos antes que esperar a que te digan cuáles dos."
       },
       "strengths": [
         {
@@ -281,8 +281,8 @@
         }
       ],
       "withAi": {
-        "en": "This is a good moment for the way you learn: there is a lot to try and most of it is free to start. A map helps you choose where to go deeper.",
-        "es": "Es un buen momento para tu forma de aprender: hay mucho para probar y casi todo se puede empezar gratis. Un mapa te ayuda a elegir dónde profundizar."
+        "en": "There are many AI tools to try, and many have a free version to start with. A map helps you choose where to go deeper instead of spreading out.",
+        "es": "Hay muchas herramientas de IA para probar, y muchas tienen una versión gratuita para empezar. Un mapa te ayuda a elegir dónde profundizar en vez de dispersarte."
       },
       "watch": {
         "en": "Staying with one tool long enough to turn it into a habit.",
@@ -293,9 +293,10 @@
   "matrix": [
     {
       "item": "ws_problem",
+      "adaptive": false,
       "prompt": {
-        "en": "A problem lands that nobody quite knows how to solve. What do you do first?",
-        "es": "Llega un problema que nadie sabe bien cómo resolver. ¿Qué haces primero?"
+        "en": "When a new problem lands and nobody quite knows how to solve it, what do you usually do first? Think of what you normally do, not the ideal.",
+        "es": "Cuando llega un problema nuevo que nadie sabe bien cómo resolver, ¿qué sueles hacer primero? Piensa en lo que haces normalmente, no en lo ideal."
       },
       "options": [
         {
@@ -334,9 +335,10 @@
     },
     {
       "item": "ws_afternoon",
+      "adaptive": false,
       "prompt": {
-        "en": "You have a free afternoon to improve something about your work. What do you use it for?",
-        "es": "Tienes una tarde libre para mejorar algo de tu trabajo. ¿En qué la usas?"
+        "en": "When you get some free time to improve something in your work, what do you usually spend it on?",
+        "es": "Cuando tienes un rato libre para mejorar algo de tu trabajo, ¿en qué lo sueles usar?"
       },
       "options": [
         {
@@ -375,6 +377,7 @@
     },
     {
       "item": "ws_explain",
+      "adaptive": false,
       "prompt": {
         "en": "You are asked to explain something complicated to someone who does not know the subject. How do you go about it?",
         "es": "Te piden explicar algo complicado a alguien que no sabe del tema. ¿Cómo lo encaras?"
@@ -408,14 +411,15 @@
           "value": "specialist",
           "addsOnePointTo": "specialist",
           "label": {
-            "en": "I explain it precisely, taking care that nothing is said wrongly.",
-            "es": "Lo explico con precisión, cuidando que no quede nada mal dicho."
+            "en": "I watch every term, even if the explanation gets longer.",
+            "es": "Cuido cada término, aunque la explicación quede más larga."
           }
         }
       ]
     },
     {
       "item": "ws_tool",
+      "adaptive": false,
       "prompt": {
         "en": "You are given a new tool at work. What is the first thing you do?",
         "es": "Te dan una herramienta nueva en el trabajo. ¿Qué es lo primero que haces?"
@@ -457,6 +461,7 @@
     },
     {
       "item": "ws_enjoy",
+      "adaptive": false,
       "prompt": {
         "en": "Think of a project that went well. Which part did you enjoy most?",
         "es": "Piensa en un proyecto que salió bien. ¿Qué parte disfrutaste más?"
@@ -498,47 +503,49 @@
     },
     {
       "item": "ws_team",
+      "adaptive": false,
       "prompt": {
-        "en": "In a team, why do people usually come to you?",
-        "es": "En un equipo, ¿por qué te suelen buscar?"
+        "en": "In a team, which part of the work do you usually take on without being asked?",
+        "es": "En un equipo, ¿qué parte del trabajo sueles tomar sin que te la pidan?"
       },
       "options": [
         {
           "value": "builder",
           "addsOnePointTo": "builder",
           "label": {
-            "en": "Because I make things exist: I get them started.",
-            "es": "Porque hago que las cosas existan: las pongo en marcha."
+            "en": "Getting pending things started.",
+            "es": "Poner en marcha lo que está pendiente."
           }
         },
         {
           "value": "connector",
           "addsOnePointTo": "connector",
           "label": {
-            "en": "Because I get people to understand each other and move forward together.",
-            "es": "Porque consigo que la gente se entienda y avance junta."
+            "en": "Getting people to understand each other and move together.",
+            "es": "Que la gente se entienda y avance junta."
           }
         },
         {
           "value": "optimizer",
           "addsOnePointTo": "optimizer",
           "label": {
-            "en": "Because I find the way to do it with less effort.",
-            "es": "Porque encuentro la forma de hacerlo con menos esfuerzo."
+            "en": "Finding a way to do it in fewer steps.",
+            "es": "Encontrar la forma de hacerlo con menos pasos."
           }
         },
         {
           "value": "specialist",
           "addsOnePointTo": "specialist",
           "label": {
-            "en": "Because I know a lot about one subject and they can trust what I say.",
-            "es": "Porque sé mucho de un tema y pueden confiar en lo que digo."
+            "en": "Answering the questions about my subject.",
+            "es": "Responder las dudas de mi tema."
           }
         }
       ]
     },
     {
       "item": "ws_setback",
+      "adaptive": false,
       "prompt": {
         "en": "Something did not turn out as you expected. What is your instinct?",
         "es": "Algo no salió como esperabas. ¿Qué te sale hacer?"
@@ -580,63 +587,224 @@
     },
     {
       "item": "ws_add",
+      "adaptive": false,
       "prompt": {
-        "en": "If you could add just one thing to your work next year, what would it be?",
-        "es": "Si pudieras sumar una sola cosa a tu trabajo el año que viene, ¿cuál sería?"
+        "en": "When you can choose how to spend your work time, what kind of task do you usually pick?",
+        "es": "Cuando puedes elegir en qué ocupar tu tiempo de trabajo, ¿qué tipo de tarea sueles elegir?"
       },
       "options": [
         {
           "value": "connector",
           "addsOnePointTo": "connector",
           "label": {
-            "en": "More work with people: teaching, coordinating or supporting.",
-            "es": "Más trabajo con personas: enseñar, coordinar o acompañar."
+            "en": "Work with people: teaching, coordinating or supporting.",
+            "es": "Tareas con personas: enseñar, coordinar o acompañar."
           }
         },
         {
           "value": "strategist",
           "addsOnePointTo": "strategist",
           "label": {
-            "en": "More say in decisions about where we are heading.",
-            "es": "Más participación en las decisiones de hacia dónde vamos."
+            "en": "Deciding priorities or where to go next.",
+            "es": "Decidir prioridades o hacia dónde ir."
           }
         },
         {
           "value": "specialist",
           "addsOnePointTo": "specialist",
           "label": {
-            "en": "More depth in my speciality.",
-            "es": "Más profundidad en mi especialidad."
+            "en": "Going deeper into my specialty.",
+            "es": "Profundizar en mi especialidad."
           }
         },
         {
           "value": "explorer",
           "addsOnePointTo": "explorer",
           "label": {
-            "en": "More variety: new subjects and new tools.",
-            "es": "Más variedad: temas y herramientas nuevas."
+            "en": "Something new: a topic or a tool I don’t know yet.",
+            "es": "Algo nuevo: un tema o una herramienta que no conozco."
+          }
+        }
+      ]
+    },
+    {
+      "item": "ws_x1",
+      "adaptive": true,
+      "prompt": {
+        "en": "You have to review someone else’s work. What do you look at first?",
+        "es": "Te toca revisar un trabajo de otra persona. ¿En qué te fijas primero?"
+      },
+      "options": [
+        {
+          "value": "analyst",
+          "addsOnePointTo": "analyst",
+          "label": {
+            "en": "Whether the numbers and data add up.",
+            "es": "En si los números y los datos cierran."
+          }
+        },
+        {
+          "value": "specialist",
+          "addsOnePointTo": "specialist",
+          "label": {
+            "en": "Whether it is technically correct.",
+            "es": "En si está bien dicho técnicamente."
+          }
+        },
+        {
+          "value": "builder",
+          "addsOnePointTo": "builder",
+          "label": {
+            "en": "Whether it works in practice.",
+            "es": "En si funciona en la práctica."
+          }
+        },
+        {
+          "value": "connector",
+          "addsOnePointTo": "connector",
+          "label": {
+            "en": "How the reader is going to take it.",
+            "es": "En cómo lo va a recibir quien lo lea."
+          }
+        }
+      ]
+    },
+    {
+      "item": "ws_x2",
+      "adaptive": true,
+      "prompt": {
+        "en": "Something has to be prepared every month. What do you usually do?",
+        "es": "Hay que preparar algo que se repite todos los meses. ¿Qué sueles hacer?"
+      },
+      "options": [
+        {
+          "value": "optimizer",
+          "addsOnePointTo": "optimizer",
+          "label": {
+            "en": "I build a template so it takes less time.",
+            "es": "Armo una plantilla para que lleve menos tiempo."
+          }
+        },
+        {
+          "value": "explorer",
+          "addsOnePointTo": "explorer",
+          "label": {
+            "en": "I try a different tool to do it.",
+            "es": "Pruebo otra herramienta para hacerlo."
+          }
+        },
+        {
+          "value": "creator",
+          "addsOnePointTo": "creator",
+          "label": {
+            "en": "I change its format so it reads better.",
+            "es": "Le cambio la forma para que se lea mejor."
+          }
+        },
+        {
+          "value": "strategist",
+          "addsOnePointTo": "strategist",
+          "label": {
+            "en": "I ask whether it is really needed and what it is used for.",
+            "es": "Pregunto si de verdad hace falta y para qué se usa."
+          }
+        }
+      ]
+    },
+    {
+      "item": "ws_x3",
+      "adaptive": true,
+      "prompt": {
+        "en": "You are asked to improve a report that hardly anyone reads. Where do you start?",
+        "es": "Te piden mejorar un informe que casi nadie lee. ¿Por dónde empiezas?"
+      },
+      "options": [
+        {
+          "value": "analyst",
+          "addsOnePointTo": "analyst",
+          "label": {
+            "en": "I look at what data it has and what is missing.",
+            "es": "Miro qué datos tiene y cuáles faltan."
+          }
+        },
+        {
+          "value": "optimizer",
+          "addsOnePointTo": "optimizer",
+          "label": {
+            "en": "I cut what is not needed and make it shorter.",
+            "es": "Saco lo que sobra y lo hago más corto."
+          }
+        },
+        {
+          "value": "connector",
+          "addsOnePointTo": "connector",
+          "label": {
+            "en": "I ask the people who receive it what they need.",
+            "es": "Pregunto a quienes lo reciben qué necesitan."
+          }
+        },
+        {
+          "value": "creator",
+          "addsOnePointTo": "creator",
+          "label": {
+            "en": "I redesign it so it can be understood at a glance.",
+            "es": "Lo rediseño para que se entienda de un vistazo."
+          }
+        }
+      ]
+    },
+    {
+      "item": "ws_x4",
+      "adaptive": true,
+      "prompt": {
+        "en": "A new topic comes up in your field. What do you usually do?",
+        "es": "Aparece un tema nuevo en tu área de trabajo. ¿Qué sueles hacer?"
+      },
+      "options": [
+        {
+          "value": "specialist",
+          "addsOnePointTo": "specialist",
+          "label": {
+            "en": "I study it in depth before using it.",
+            "es": "Lo estudio a fondo antes de usarlo."
+          }
+        },
+        {
+          "value": "builder",
+          "addsOnePointTo": "builder",
+          "label": {
+            "en": "I try it on something concrete in my work.",
+            "es": "Lo pruebo en algo concreto de mi trabajo."
+          }
+        },
+        {
+          "value": "strategist",
+          "addsOnePointTo": "strategist",
+          "label": {
+            "en": "I weigh whether it suits us and what it would change.",
+            "es": "Evalúo si nos conviene y qué cambiaría."
+          }
+        },
+        {
+          "value": "explorer",
+          "addsOnePointTo": "explorer",
+          "label": {
+            "en": "I look at what else surrounds that topic.",
+            "es": "Busco qué más hay alrededor de ese tema."
           }
         }
       ]
     }
   ],
   "rules": {
+    "method": "profiles-2 (air-4, Road to 10). air-3 conserva profiles-1 para sesiones anteriores.",
     "pointsPerAnswer": 1,
     "notSureAddsTo": null,
     "minimumAnsweredToNameAProfile": 5,
-    "primary": "El perfil con más puntos.",
-    "secondary": "El segundo, solo si tiene al menos 2 puntos y al menos la mitad que el principal.",
-    "blend": "Si los dos primeros empatan y ninguna fortaleza declarada los separa, se presentan los dos.",
-    "tieBreak": {
-      "st_quality": "analyst",
-      "st_practical": "builder",
-      "st_process": "optimizer",
-      "st_people": "connector",
-      "st_context": "strategist",
-      "dg_learn": "explorer",
-      "note": "Solo ordena empates (respuesta >= 2). Nunca agrega puntos."
-    },
-    "lastResort": "Clave determinista derivada de todas las respuestas (neutral respecto del orden de las preguntas).",
+    "core": "Ocho situaciones. Perfil claro si responde al menos 5, el primero suma >= 3 y le saca >= 2 al segundo.",
+    "adaptive": "Si las ocho no alcanzan, se piden cuatro situaciones más (cada perfil aparece dos veces). Con las doce: claro si el primero suma >= 4 y le saca >= 2; mezcla si los dos primeros suman >= 4 y le sacan >= 2 al tercero.",
+    "open": "Si no, perfil abierto: se nombran como tendencias los que suman >= 3 y están por encima del resto. No se inventa un perfil.",
+    "tieBreak": "Ninguno: las fortalezas declaradas ya no desempatan (son otra dimensión).",
     "optionOrder": "Las cuatro respuestas de cada situación rotan por sesión y por pregunta; «No sé» queda última."
   },
   "freeVersusPaid": {

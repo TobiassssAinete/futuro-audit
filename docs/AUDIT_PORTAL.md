@@ -102,3 +102,29 @@ node scripts/audit/build.mjs --base=<URL> --stage=shots --lang=es --width=390   
 node scripts/audit/build.mjs --base=<URL> --stage=site              # sin servidor ni navegador
 node scripts/audit/verify.mjs <URL> && node scripts/audit/browser-check.mjs <URL>
 ```
+
+## Copias en otros proveedores (02/12/2026, tarde)
+
+ChatGPT no pudo abrir `futuro-audit.asistente-demo.workers.dev`: su navegador devolvió «URL is not accessible via this
+tool» y su `curl`, «Could not resolve host». Desde DNS público (8.8.8.8) el dominio resuelve, así que es una
+restricción del entorno de ChatGPT sobre ese dominio, no una falla del portal. Se publicó la misma copia en dos
+proveedores distintos, sin gasto y con cuentas ya existentes.
+
+| Copia | URL | Alojamiento | Cómo se apaga |
+|---|---|---|---|
+| Principal | https://tobiassssainete.github.io/futuro-audit/ | GitHub Pages, repositorio público `TobiassssAinete/futuro-audit` que contiene SOLO el portal generado (nada del código) | Borrar el repositorio |
+| Alternativa | https://futuro-audit.vercel.app/ | Vercel, proyecto `futuro-audit` (despliegue de archivos, sin repositorio conectado) | Borrar el proyecto |
+| Original | https://futuro-audit.asistente-demo.workers.dev/ | Cloudflare (Worker de solo archivos) | `wrangler delete --name futuro-audit` |
+
+Mismo contenido en las tres (72 páginas en dos representaciones, 93 partes, 98 capturas, 23 documentos, 38 archivos
+de datos: 426 recursos). Lo único que cambia son las direcciones de los enlaces, que son absolutas y apuntan a la
+propia copia. Para que funcione bajo la subcarpeta de GitHub Pages, los recursos (`/assets/…`) también se volvieron
+absolutos y las hojas de estilo referencian las fuentes de forma relativa.
+
+Verificación de cada copia: DNS público resuelve; `verify.mjs` 426 recursos, 0 errores (200 directo, tipo correcto,
+sin cookies, sin `X-Robots-Tag`); `robots.txt` con `Allow: /`; `browser-check.mjs` sin JavaScript ni cookies, 0
+solicitudes fallidas; lector de Anthropic y r.jina.ai abren el contenido. Vercel no muestra protección de acceso en
+el dominio de producción. **Sigue sin poder comprobarse desde acá que ChatGPT las abra.**
+
+Regenerar para otra dirección no requiere servidor ni navegador (usa lo ya capturado):
+`node scripts/audit/build.mjs --base=<URL> --stage=site`, y copiar `dist-audit/` sin `.cache`.

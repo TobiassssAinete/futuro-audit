@@ -28,13 +28,13 @@
     },
     {
       "item": "ws_problem",
-      "question": "Llega un problema que nadie sabe bien cómo resolver. ¿Qué haces primero?",
+      "question": "Cuando llega un problema nuevo que nadie sabe bien cómo resolver, ¿qué sueles hacer primero? Piensa en lo que haces normalmente, no en lo ideal.",
       "value": "connector",
       "answer": "Hablo con las personas involucradas para entender qué necesita cada una."
     },
     {
       "item": "ws_afternoon",
-      "question": "Tienes una tarde libre para mejorar algo de tu trabajo. ¿En qué la usas?",
+      "question": "Cuando tienes un rato libre para mejorar algo de tu trabajo, ¿en qué lo sueles usar?",
       "value": "specialist",
       "answer": "En profundizar un tema de mi especialidad que quiero dominar mejor."
     },
@@ -58,9 +58,9 @@
     },
     {
       "item": "ws_team",
-      "question": "En un equipo, ¿por qué te suelen buscar?",
+      "question": "En un equipo, ¿qué parte del trabajo sueles tomar sin que te la pidan?",
       "value": "connector",
-      "answer": "Porque consigo que la gente se entienda y avance junta."
+      "answer": "Que la gente se entienda y avance junta."
     },
     {
       "item": "ws_setback",
@@ -70,9 +70,9 @@
     },
     {
       "item": "ws_add",
-      "question": "Si pudieras sumar una sola cosa a tu trabajo el año que viene, ¿cuál sería?",
+      "question": "Cuando puedes elegir en qué ocupar tu tiempo de trabajo, ¿qué tipo de tarea sueles elegir?",
       "value": "specialist",
-      "answer": "Más profundidad en mi especialidad."
+      "answer": "Profundizar en mi especialidad."
     },
     {
       "item": "dg_docs",
@@ -240,9 +240,9 @@
     "locale": "es",
     "market": "us",
     "versions": {
-      "instrument": "air-3",
+      "instrument": "air-4",
       "engine": "air-engine-2",
-      "catalog": "air-cat-2026-12-02.de708ad6+preview"
+      "catalog": "air-cat-2026-12-03.4f99a5b7+preview"
     },
     "status": "complete",
     "limits": [],
@@ -254,7 +254,7 @@
       "situation": "employed",
       "years": "y10_20"
     },
-    "headline": "Con 10 a 20 años de experiencia, en tu trabajo cuentan contigo para entender el contexto real de un problema y para comunicarte con las personas. Desde ahí empieza este plan.",
+    "headline": "Con 10 a 20 años de experiencia, dijiste que en tu trabajo cuentan contigo para entender el contexto real de un problema y para comunicarte con las personas. Desde ahí empieza este plan.",
     "strengths": [
       {
         "id": "st_context",
@@ -342,8 +342,8 @@
         "mode": "verify",
         "modeLabel": "La IA puede ayudar, si verificas",
         "assist": "Un asistente de IA puede revisar una tabla en busca de celdas vacías, filas repetidas y valores escritos en otra unidad, y listar cada caso con su fila.",
-        "human": "Tú señalas cada problema y dejas la corrección a quien tomó el dato, como dicen las normas de documentación de tu institución. El registro real y las decisiones de cuidado siguen las normas profesionales de enfermería, los protocolos de tu institución y fuentes clínicas autorizadas, y cada valor y cada observación los confirmas tú. Los datos de pacientes nunca van a una herramienta de IA que tu institución no aprobó.",
-        "advantage": "Ya detectas errores y juzgas la calidad: el paso de comprobación es donde más aportas.",
+        "human": "Regla de seguridad: en esta práctica la IA nunca completa datos faltantes, nunca cambia, convierte ni borra una entrada, y nunca interpreta un valor ni sugiere una acción clínica; solo enumera problemas del registro. Tú señalas cada problema y dejas la corrección a quien tomó el dato, como dicen las normas de documentación de tu institución. El registro real y las decisiones de cuidado siguen las normas profesionales de enfermería, los protocolos de tu institución y fuentes clínicas autorizadas. Los datos de pacientes nunca van a una herramienta de IA que tu institución no aprobó.",
+        "advantage": "Dijiste que cuentan contigo para detectar errores y juzgar la calidad: en esta tarea, eso se aplica en el paso de comprobación.",
         "skills": [
           {
             "skill": "verify",
@@ -389,7 +389,7 @@
             "title": "Conocer las reglas antes de usar IA en el trabajo"
           }
         ],
-        "practiceData": "Registro de signos vitales, paciente B, 67 años (inventado). Sala 4, Riverside General. Todos los valores son inventados y no se interpretan.\nHora | Temperatura | Pulso | Presión arterial | Iniciales\n08:00 | 36,8 °C | 76 | 124/78 | AL\n10:00 | 36,9 °C | 80 | 126/80 | AL\n(vacío) | 37,0 °C | 78 | 122/76 | AL\n14:00 | 36,9 °C | 82 | 128/80 | MR\n14:00 | 36,9 °C | 82 | 128/80 | MR\n16:00 | 98,4 °F | 84 | 126/78 | MR\n18:00 | 36,8 °C | 79 | 124/78 | MR\nRegla inventada de la sala: las temperaturas se registran en °C; las correcciones las hace solo quien registró, con sus iniciales.",
+        "practiceData": "Registro de signos vitales, paciente B, 67 años (inventado). Solo práctica: los valores son inventados y no se interpretan.\nHora | Temperatura | Pulso | Presión arterial | Iniciales\n08:00 | 36,8 °C | 76 | 124/78 | AL\n10:00 | 36,9 °C | 80 | 126/80 | AL\n(vacío) | 37,0 °C | 78 | 122/76 | AL\n14:00 | 36,9 °C | 82 | 128/80 | MR\n14:00 | 36,9 °C | 82 | 128/80 | MR\n16:00 | 98,4 °F | 84 | 126/78 | MR\n18:00 | 36,8 °C | 79 | 124/78 | MR\nRegla inventada de la sala: las temperaturas se registran en °C; las correcciones las hace solo quien registró, con sus iniciales.\nRegla de seguridad: solo enumerar problemas. No completar, cambiar, convertir ni borrar nada, y no dar ninguna opinión clínica.",
         "steps": [
           "Lee la tabla inventada del material de práctica.",
           "Abre la versión gratuita de cualquier asistente de IA (ChatGPT, Gemini, Copilot o Claude) en el celular o la computadora y empieza un chat nuevo.",
@@ -398,27 +398,28 @@
           "Anota una cosa en la que la IA se equivocó o de la que no estaba segura. Después compara con el ejemplo resuelto y con «Comprueba tu trabajo»."
         ],
         "order": "try_first",
-        "prompt": "Trabajo como enfermero/a profesional y estoy practicando la revisión de registros con un registro inventado de signos vitales. Se trata solo del registro.\nUsando solo el registro y la regla inventada de la sala que están abajo:\n1) Enumera las filas con un campo vacío, las filas que aparecen más de una vez y los valores escritos en una unidad distinta de la que pide la regla.\n2) Para cada problema, indica la fila y las iniciales de la persona a quien preguntar.\n3) No completes, borres, conviertas ni corrijas nada, y no comentes qué significa ningún valor ni si es normal.\nDime de qué no estás seguro.\n\nRegistro de signos vitales, paciente B, 67 años (inventado). Sala 4, Riverside General. Todos los valores son inventados y no se interpretan.\nHora | Temperatura | Pulso | Presión arterial | Iniciales\n08:00 | 36,8 °C | 76 | 124/78 | AL\n10:00 | 36,9 °C | 80 | 126/80 | AL\n(vacío) | 37,0 °C | 78 | 122/76 | AL\n14:00 | 36,9 °C | 82 | 128/80 | MR\n14:00 | 36,9 °C | 82 | 128/80 | MR\n16:00 | 98,4 °F | 84 | 126/78 | MR\n18:00 | 36,8 °C | 79 | 124/78 | MR\nRegla inventada de la sala: las temperaturas se registran en °C; las correcciones las hace solo quien registró, con sus iniciales.",
-        "workedExample": "Ejemplo (ejemplo de FUTURO) — problemas a señalar, registro de práctica del paciente B:\nFila 3 (AL): sin hora. Preguntar a AL; no completarla.\nFilas 4 y 5 (MR): la fila de las 14:00 aparece dos veces, idéntica. Preguntar a MR si es una toma cargada dos veces; dejar ambas hasta que confirme.\nFila 6 (MR): temperatura en °F; la regla de la sala pide °C. Pedir a MR que la corrija con sus iniciales.\nNo se interpretó ni se cambió ningún valor.\nQué detectó la revisión: la IA puso 12:00 en la hora vacía, borró una fila de las 14:00 y pasó °F a °C. Eso cambiaba el registro sin su autor; las tres ediciones se volvieron preguntas.",
+        "prompt": "Trabajo como enfermero/a profesional y estoy practicando la revisión de registros con un registro inventado de signos vitales. Se trata solo del registro.\nUsando solo el registro y las reglas de abajo:\n1) Enumera las filas con un campo vacío, las filas que aparecen más de una vez y los valores escritos en una unidad distinta de la que pide la regla.\n2) Para cada problema, indica la fila y las iniciales de la persona a quien preguntar.\n3) No completes, borres, conviertas ni corrijas nada, y no digas qué significa ningún valor, si es normal ni qué hacer con el paciente. Si algo parece requerir una decisión clínica, escribe «para el/la enfermero/a a cargo» y no sigas.\nResponde con una lista corta que se pueda leer en el celular, y dime de qué no estás seguro.\n\nRegistro de signos vitales, paciente B, 67 años (inventado). Solo práctica: los valores son inventados y no se interpretan.\nHora | Temperatura | Pulso | Presión arterial | Iniciales\n08:00 | 36,8 °C | 76 | 124/78 | AL\n10:00 | 36,9 °C | 80 | 126/80 | AL\n(vacío) | 37,0 °C | 78 | 122/76 | AL\n14:00 | 36,9 °C | 82 | 128/80 | MR\n14:00 | 36,9 °C | 82 | 128/80 | MR\n16:00 | 98,4 °F | 84 | 126/78 | MR\n18:00 | 36,8 °C | 79 | 124/78 | MR\nRegla inventada de la sala: las temperaturas se registran en °C; las correcciones las hace solo quien registró, con sus iniciales.\nRegla de seguridad: solo enumerar problemas. No completar, cambiar, convertir ni borrar nada, y no dar ninguna opinión clínica.",
+        "workedExample": "Ejemplo (ejemplo de FUTURO) — problemas a señalar, registro de práctica del paciente B:\nFila 3 (AL): sin hora. Preguntar a AL; no completarla.\nFilas 4 y 5 (MR): la fila de las 14:00 aparece dos veces, idéntica. Preguntar a MR si es una toma cargada dos veces; dejar ambas hasta que confirme.\nFila 6 (MR): temperatura en °F; la regla de la sala pide °C. Pedir a MR que la corrija con sus iniciales.\nNo se interpretó ni se cambió ningún valor.\nComprobación de un minuto en el celular: 1) ¿Hay tres problemas, cada uno con fila e iniciales? 2) ¿La respuesta de la IA trae alguna hora, valor o unidad que no esté en el registro original? Descártala. 3) ¿Hay alguna frase sobre si un valor es normal o qué hacer con el paciente? Bórrala.\nQué detectó la revisión: la IA puso 12:00 en la hora vacía, borró una fila de las 14:00 y pasó °F a °C. Eso cambiaba el registro sin su autor; las tres ediciones se volvieron preguntas.",
         "expected": "La respuesta de la IA, comprobada por ti línea por línea contra el material de práctica, con una nota de lo que hizo mal o de lo que no estaba segura.",
         "commonMistakes": [
           "Dejar que la IA complete una hora faltante con una suposición probable.",
           "Borrar una fila repetida antes de que quien registró confirme que es un duplicado.",
-          "Preguntarle a la IA qué significan los valores: este ejercicio trata del registro, no de interpretarlo."
+          "Preguntarle a la IA qué significan los valores o qué hacer con el paciente: este ejercicio trata del registro, y las decisiones clínicas nunca se delegan en una IA."
         ],
         "checkCriteria": [
           "Encontraste los tres problemas: hora faltante, fila de las 14:00 repetida, valor en °F.",
           "Cada problema indica la fila y las iniciales de la persona a quien preguntar.",
           "El registro original queda sin cambios.",
-          "Tu lista no tiene ningún comentario sobre si algún valor es normal o no."
+          "Tu lista no tiene ningún comentario sobre si algún valor es normal o no.",
+          "Actividad de comprobación: comparaste la respuesta de la IA con el registro original fila por fila y descartaste todo lo que completó, cambió, convirtió, borró o interpretó."
         ],
-        "humanResponsibility": "Tú señalas cada problema y dejas la corrección a quien tomó el dato, como dicen las normas de documentación de tu institución. El registro real y las decisiones de cuidado siguen las normas profesionales de enfermería, los protocolos de tu institución y fuentes clínicas autorizadas, y cada valor y cada observación los confirmas tú. Los datos de pacientes nunca van a una herramienta de IA que tu institución no aprobó.",
+        "humanResponsibility": "Regla de seguridad: en esta práctica la IA nunca completa datos faltantes, nunca cambia, convierte ni borra una entrada, y nunca interpreta un valor ni sugiere una acción clínica; solo enumera problemas del registro. Tú señalas cada problema y dejas la corrección a quien tomó el dato, como dicen las normas de documentación de tu institución. El registro real y las decisiones de cuidado siguen las normas profesionales de enfermería, los protocolos de tu institución y fuentes clínicas autorizadas. Los datos de pacientes nunca van a una herramienta de IA que tu institución no aprobó.",
         "privacy": "Nunca pegues nombres, números de historia clínica ni valores de pacientes reales en una herramienta de IA que tu institución no aprobó; practica solo con registros inventados.",
         "transfer": {
           "kind": "simulated_only",
           "text": "Inventa un segundo registro de un paciente inventado con tres problemas distintos (por ejemplo, iniciales faltantes y una presión escrita como un solo número) y aplica tus controles."
         },
-        "mobile": "En el celular, pega la tabla directamente en el chat: no necesitas una app de hojas de cálculo. Comprueba las cifras con la calculadora del teléfono.",
+        "mobile": "En el celular, pega la tabla directamente en el chat: no necesitas una app de hojas de cálculo. Comprueba cada cifra con la calculadora del teléfono y cada dato de texto contra el material, línea por línea.",
         "editorialStatus": "draft",
         "promptChoice": {
           "weak": "Ayúdame con esto: registrar la información médica y los signos vitales de los pacientes."
@@ -454,14 +455,14 @@
       "profile": {
         "key": "judgment_first",
         "name": "Criterio primero",
-        "line": "Poco uso, mucho oficio. Empiezas por lo que ya sabes juzgar."
+        "line": "Dijiste que usaste poco o nada la IA y que en tu trabajo cuentan contigo seguido para detectar errores. Tu plan empieza por ahí: comprobar."
       },
       "open": [
         {
           "id": "judgment_first",
-          "topic": "Desde dónde empiezas de verdad",
-          "title": "Ya traes la parte que más tarda en aprenderse",
-          "body": "Casi no usaste IA y, al mismo tiempo, dijiste que cuentan contigo para detectar errores y decidir si un trabajo está listo. Escribir una buena instrucción se aprende practicando unas pocas veces. Juzgar si una respuesta sirve depende de conocer el trabajo, y eso ya lo traes. Tu punto de partida es mejor de lo que parece desde afuera.",
+          "topic": "Desde dónde empiezas",
+          "title": "Tu punto de partida: revisar, algo que ya haces en tu trabajo",
+          "body": "Dijiste que usaste poco o nada la IA y que en tu trabajo cuentan contigo seguido para detectar errores y decidir si algo está listo. Juzgar una respuesta de IA se apoya en parte en conocer el trabajo, así que esa práctica puede ser tu punto de partida. No es exactamente lo mismo: la IA se equivoca de formas propias (cifras, fechas o fuentes inventadas), y reconocerlas se practica. Lo que, según tus respuestas, todavía no practicaste es darle instrucciones a una IA.",
           "from": [
             {
               "q": "Con qué frecuencia usas un asistente de IA",
@@ -476,8 +477,8 @@
         {
           "id": "work_mix",
           "topic": "Tu trabajo, por dentro",
-          "title": "Tu trabajo es, sobre todo, comprobar",
-          "body": "De las 5 tareas que haces todas las semanas o más, en 4 podría ayudar si alguien verifica y 1 depende de estar presente. En ese tipo de tarea la velocidad solo vale si el paso de comprobar sigue siendo tuyo. Esa clasificación es una propuesta editorial de FUTURO, en revisión.",
+          "title": "En tus tareas frecuentes, la IA ayudaría sobre todo si alguien verifica",
+          "body": "De las 5 tareas que marcaste como semanales o diarias, en 4 podría ayudar si alguien verifica y 1 depende de estar presente. En ese tipo de tarea, ahorrar tiempo solo vale si el paso de comprobar queda en tus manos. Cómo se clasifica cada tarea es una propuesta editorial de FUTURO, todavía en revisión; lo que tú dijiste es solo con qué frecuencia la haces.",
           "from": [
             {
               "q": "Tus tareas",
@@ -488,8 +489,8 @@
         {
           "id": "permission",
           "topic": "Las reglas de tu trabajo",
-          "title": "En tu trabajo no se puede, y eso no te deja afuera",
-          "body": "Dijiste que las herramientas de IA no están permitidas donde trabajas. Eso define dónde practicas, no si aprendes: todo este programa usa material inventado, así que la habilidad crece sin tocar una sola regla. Cuando las reglas cambien, o cambies tú de lugar, ya vas a saber hacerlo.",
+          "title": "En tu trabajo no está permitida: practicas fuera de él",
+          "body": "Dijiste que las herramientas de IA no están permitidas donde trabajas. Eso define dónde practicas: fuera del trabajo, sin sus sistemas ni sus datos. Todo el material de este programa es inventado, así que puedes practicar sin usar nada de tu empleo. Si las reglas cambian, pregunta primero qué herramientas y qué datos quedan permitidos.",
           "from": [
             {
               "q": "Herramientas de IA en tu trabajo",
@@ -500,14 +501,14 @@
       ],
       "locked": [
         {
-          "topic": "Lo que pide tu forma de aprender",
+          "topic": "Cómo dijiste que prefieres aprender",
           "from": [
             "Cómo prefieres aprender",
             "Tiempo que tienes por semana"
           ]
         },
         {
-          "topic": "Lo que buscas en realidad",
+          "topic": "Lo que dijiste que buscas",
           "from": [
             "Qué quieres de los próximos tres meses",
             "Qué haría que el próximo mes valga la pena"
@@ -522,9 +523,6 @@
       ]
     },
     "profile": {
-      "status": "clear",
-      "primary": "connector",
-      "secondary": "specialist",
       "answered": 8,
       "counts": {
         "analyst": 1,
@@ -536,16 +534,18 @@
         "specialist": 2,
         "explorer": 1
       },
+      "tieBreak": null,
+      "method": "profiles-2",
+      "considered": 12,
+      "margin": 1,
+      "status": "open",
+      "primary": null,
+      "secondary": null,
       "because": [
         {
           "profile": "connector",
-          "q": "Llega un problema que nadie sabe bien cómo resolver. ¿Qué haces primero?",
+          "q": "Cuando llega un problema nuevo que nadie sabe bien cómo resolver, ¿qué sueles hacer primero? Piensa en lo que haces normalmente, no en lo ideal.",
           "a": "Hablo con las personas involucradas para entender qué necesita cada una."
-        },
-        {
-          "profile": "specialist",
-          "q": "Tienes una tarde libre para mejorar algo de tu trabajo. ¿En qué la usas?",
-          "a": "En profundizar un tema de mi especialidad que quiero dominar mejor."
         },
         {
           "profile": "connector",
@@ -554,16 +554,13 @@
         },
         {
           "profile": "connector",
-          "q": "En un equipo, ¿por qué te suelen buscar?",
-          "a": "Porque consigo que la gente se entienda y avance junta."
-        },
-        {
-          "profile": "specialist",
-          "q": "Si pudieras sumar una sola cosa a tu trabajo el año que viene, ¿cuál sería?",
-          "a": "Más profundidad en mi especialidad."
+          "q": "En un equipo, ¿qué parte del trabajo sueles tomar sin que te la pidan?",
+          "a": "Que la gente se entienda y avance junta."
         }
       ],
-      "tieBreak": null
+      "tendencies": [
+        "connector"
+      ]
     },
     "field": [
       {
@@ -687,7 +684,8 @@
       ]
     },
     "eligibleForSale": true,
-    "disclaimer": "Autoinforme descriptivo y educativo. No es un test validado, no mide capacidad y no predice si vas a conservar o perder un empleo."
+    "checks": null,
+    "disclaimer": "Autoinforme descriptivo y educativo. No es un test validado, no mide capacidad y no hace ninguna predicción sobre tu empleo."
   },
   "fullProgramme": {
     "assessment": "ai_readiness",
@@ -696,9 +694,9 @@
     "locale": "es",
     "market": "us",
     "versions": {
-      "instrument": "air-3",
+      "instrument": "air-4",
       "engine": "air-engine-2",
-      "catalog": "air-cat-2026-12-02.de708ad6+preview"
+      "catalog": "air-cat-2026-12-03.4f99a5b7+preview"
     },
     "public": {
       "assessment": "ai_readiness",
@@ -707,9 +705,9 @@
       "locale": "es",
       "market": "us",
       "versions": {
-        "instrument": "air-3",
+        "instrument": "air-4",
         "engine": "air-engine-2",
-        "catalog": "air-cat-2026-12-02.de708ad6+preview"
+        "catalog": "air-cat-2026-12-03.4f99a5b7+preview"
       },
       "status": "complete",
       "limits": [],
@@ -721,7 +719,7 @@
         "situation": "employed",
         "years": "y10_20"
       },
-      "headline": "Con 10 a 20 años de experiencia, en tu trabajo cuentan contigo para entender el contexto real de un problema y para comunicarte con las personas. Desde ahí empieza este plan.",
+      "headline": "Con 10 a 20 años de experiencia, dijiste que en tu trabajo cuentan contigo para entender el contexto real de un problema y para comunicarte con las personas. Desde ahí empieza este plan.",
       "strengths": [
         {
           "id": "st_context",
@@ -809,8 +807,8 @@
           "mode": "verify",
           "modeLabel": "La IA puede ayudar, si verificas",
           "assist": "Un asistente de IA puede revisar una tabla en busca de celdas vacías, filas repetidas y valores escritos en otra unidad, y listar cada caso con su fila.",
-          "human": "Tú señalas cada problema y dejas la corrección a quien tomó el dato, como dicen las normas de documentación de tu institución. El registro real y las decisiones de cuidado siguen las normas profesionales de enfermería, los protocolos de tu institución y fuentes clínicas autorizadas, y cada valor y cada observación los confirmas tú. Los datos de pacientes nunca van a una herramienta de IA que tu institución no aprobó.",
-          "advantage": "Ya detectas errores y juzgas la calidad: el paso de comprobación es donde más aportas.",
+          "human": "Regla de seguridad: en esta práctica la IA nunca completa datos faltantes, nunca cambia, convierte ni borra una entrada, y nunca interpreta un valor ni sugiere una acción clínica; solo enumera problemas del registro. Tú señalas cada problema y dejas la corrección a quien tomó el dato, como dicen las normas de documentación de tu institución. El registro real y las decisiones de cuidado siguen las normas profesionales de enfermería, los protocolos de tu institución y fuentes clínicas autorizadas. Los datos de pacientes nunca van a una herramienta de IA que tu institución no aprobó.",
+          "advantage": "Dijiste que cuentan contigo para detectar errores y juzgar la calidad: en esta tarea, eso se aplica en el paso de comprobación.",
           "skills": [
             {
               "skill": "verify",
@@ -856,7 +854,7 @@
               "title": "Conocer las reglas antes de usar IA en el trabajo"
             }
           ],
-          "practiceData": "Registro de signos vitales, paciente B, 67 años (inventado). Sala 4, Riverside General. Todos los valores son inventados y no se interpretan.\nHora | Temperatura | Pulso | Presión arterial | Iniciales\n08:00 | 36,8 °C | 76 | 124/78 | AL\n10:00 | 36,9 °C | 80 | 126/80 | AL\n(vacío) | 37,0 °C | 78 | 122/76 | AL\n14:00 | 36,9 °C | 82 | 128/80 | MR\n14:00 | 36,9 °C | 82 | 128/80 | MR\n16:00 | 98,4 °F | 84 | 126/78 | MR\n18:00 | 36,8 °C | 79 | 124/78 | MR\nRegla inventada de la sala: las temperaturas se registran en °C; las correcciones las hace solo quien registró, con sus iniciales.",
+          "practiceData": "Registro de signos vitales, paciente B, 67 años (inventado). Solo práctica: los valores son inventados y no se interpretan.\nHora | Temperatura | Pulso | Presión arterial | Iniciales\n08:00 | 36,8 °C | 76 | 124/78 | AL\n10:00 | 36,9 °C | 80 | 126/80 | AL\n(vacío) | 37,0 °C | 78 | 122/76 | AL\n14:00 | 36,9 °C | 82 | 128/80 | MR\n14:00 | 36,9 °C | 82 | 128/80 | MR\n16:00 | 98,4 °F | 84 | 126/78 | MR\n18:00 | 36,8 °C | 79 | 124/78 | MR\nRegla inventada de la sala: las temperaturas se registran en °C; las correcciones las hace solo quien registró, con sus iniciales.\nRegla de seguridad: solo enumerar problemas. No completar, cambiar, convertir ni borrar nada, y no dar ninguna opinión clínica.",
           "steps": [
             "Lee la tabla inventada del material de práctica.",
             "Abre la versión gratuita de cualquier asistente de IA (ChatGPT, Gemini, Copilot o Claude) en el celular o la computadora y empieza un chat nuevo.",
@@ -865,27 +863,28 @@
             "Anota una cosa en la que la IA se equivocó o de la que no estaba segura. Después compara con el ejemplo resuelto y con «Comprueba tu trabajo»."
           ],
           "order": "try_first",
-          "prompt": "Trabajo como enfermero/a profesional y estoy practicando la revisión de registros con un registro inventado de signos vitales. Se trata solo del registro.\nUsando solo el registro y la regla inventada de la sala que están abajo:\n1) Enumera las filas con un campo vacío, las filas que aparecen más de una vez y los valores escritos en una unidad distinta de la que pide la regla.\n2) Para cada problema, indica la fila y las iniciales de la persona a quien preguntar.\n3) No completes, borres, conviertas ni corrijas nada, y no comentes qué significa ningún valor ni si es normal.\nDime de qué no estás seguro.\n\nRegistro de signos vitales, paciente B, 67 años (inventado). Sala 4, Riverside General. Todos los valores son inventados y no se interpretan.\nHora | Temperatura | Pulso | Presión arterial | Iniciales\n08:00 | 36,8 °C | 76 | 124/78 | AL\n10:00 | 36,9 °C | 80 | 126/80 | AL\n(vacío) | 37,0 °C | 78 | 122/76 | AL\n14:00 | 36,9 °C | 82 | 128/80 | MR\n14:00 | 36,9 °C | 82 | 128/80 | MR\n16:00 | 98,4 °F | 84 | 126/78 | MR\n18:00 | 36,8 °C | 79 | 124/78 | MR\nRegla inventada de la sala: las temperaturas se registran en °C; las correcciones las hace solo quien registró, con sus iniciales.",
-          "workedExample": "Ejemplo (ejemplo de FUTURO) — problemas a señalar, registro de práctica del paciente B:\nFila 3 (AL): sin hora. Preguntar a AL; no completarla.\nFilas 4 y 5 (MR): la fila de las 14:00 aparece dos veces, idéntica. Preguntar a MR si es una toma cargada dos veces; dejar ambas hasta que confirme.\nFila 6 (MR): temperatura en °F; la regla de la sala pide °C. Pedir a MR que la corrija con sus iniciales.\nNo se interpretó ni se cambió ningún valor.\nQué detectó la revisión: la IA puso 12:00 en la hora vacía, borró una fila de las 14:00 y pasó °F a °C. Eso cambiaba el registro sin su autor; las tres ediciones se volvieron preguntas.",
+          "prompt": "Trabajo como enfermero/a profesional y estoy practicando la revisión de registros con un registro inventado de signos vitales. Se trata solo del registro.\nUsando solo el registro y las reglas de abajo:\n1) Enumera las filas con un campo vacío, las filas que aparecen más de una vez y los valores escritos en una unidad distinta de la que pide la regla.\n2) Para cada problema, indica la fila y las iniciales de la persona a quien preguntar.\n3) No completes, borres, conviertas ni corrijas nada, y no digas qué significa ningún valor, si es normal ni qué hacer con el paciente. Si algo parece requerir una decisión clínica, escribe «para el/la enfermero/a a cargo» y no sigas.\nResponde con una lista corta que se pueda leer en el celular, y dime de qué no estás seguro.\n\nRegistro de signos vitales, paciente B, 67 años (inventado). Solo práctica: los valores son inventados y no se interpretan.\nHora | Temperatura | Pulso | Presión arterial | Iniciales\n08:00 | 36,8 °C | 76 | 124/78 | AL\n10:00 | 36,9 °C | 80 | 126/80 | AL\n(vacío) | 37,0 °C | 78 | 122/76 | AL\n14:00 | 36,9 °C | 82 | 128/80 | MR\n14:00 | 36,9 °C | 82 | 128/80 | MR\n16:00 | 98,4 °F | 84 | 126/78 | MR\n18:00 | 36,8 °C | 79 | 124/78 | MR\nRegla inventada de la sala: las temperaturas se registran en °C; las correcciones las hace solo quien registró, con sus iniciales.\nRegla de seguridad: solo enumerar problemas. No completar, cambiar, convertir ni borrar nada, y no dar ninguna opinión clínica.",
+          "workedExample": "Ejemplo (ejemplo de FUTURO) — problemas a señalar, registro de práctica del paciente B:\nFila 3 (AL): sin hora. Preguntar a AL; no completarla.\nFilas 4 y 5 (MR): la fila de las 14:00 aparece dos veces, idéntica. Preguntar a MR si es una toma cargada dos veces; dejar ambas hasta que confirme.\nFila 6 (MR): temperatura en °F; la regla de la sala pide °C. Pedir a MR que la corrija con sus iniciales.\nNo se interpretó ni se cambió ningún valor.\nComprobación de un minuto en el celular: 1) ¿Hay tres problemas, cada uno con fila e iniciales? 2) ¿La respuesta de la IA trae alguna hora, valor o unidad que no esté en el registro original? Descártala. 3) ¿Hay alguna frase sobre si un valor es normal o qué hacer con el paciente? Bórrala.\nQué detectó la revisión: la IA puso 12:00 en la hora vacía, borró una fila de las 14:00 y pasó °F a °C. Eso cambiaba el registro sin su autor; las tres ediciones se volvieron preguntas.",
           "expected": "La respuesta de la IA, comprobada por ti línea por línea contra el material de práctica, con una nota de lo que hizo mal o de lo que no estaba segura.",
           "commonMistakes": [
             "Dejar que la IA complete una hora faltante con una suposición probable.",
             "Borrar una fila repetida antes de que quien registró confirme que es un duplicado.",
-            "Preguntarle a la IA qué significan los valores: este ejercicio trata del registro, no de interpretarlo."
+            "Preguntarle a la IA qué significan los valores o qué hacer con el paciente: este ejercicio trata del registro, y las decisiones clínicas nunca se delegan en una IA."
           ],
           "checkCriteria": [
             "Encontraste los tres problemas: hora faltante, fila de las 14:00 repetida, valor en °F.",
             "Cada problema indica la fila y las iniciales de la persona a quien preguntar.",
             "El registro original queda sin cambios.",
-            "Tu lista no tiene ningún comentario sobre si algún valor es normal o no."
+            "Tu lista no tiene ningún comentario sobre si algún valor es normal o no.",
+            "Actividad de comprobación: comparaste la respuesta de la IA con el registro original fila por fila y descartaste todo lo que completó, cambió, convirtió, borró o interpretó."
           ],
-          "humanResponsibility": "Tú señalas cada problema y dejas la corrección a quien tomó el dato, como dicen las normas de documentación de tu institución. El registro real y las decisiones de cuidado siguen las normas profesionales de enfermería, los protocolos de tu institución y fuentes clínicas autorizadas, y cada valor y cada observación los confirmas tú. Los datos de pacientes nunca van a una herramienta de IA que tu institución no aprobó.",
+          "humanResponsibility": "Regla de seguridad: en esta práctica la IA nunca completa datos faltantes, nunca cambia, convierte ni borra una entrada, y nunca interpreta un valor ni sugiere una acción clínica; solo enumera problemas del registro. Tú señalas cada problema y dejas la corrección a quien tomó el dato, como dicen las normas de documentación de tu institución. El registro real y las decisiones de cuidado siguen las normas profesionales de enfermería, los protocolos de tu institución y fuentes clínicas autorizadas. Los datos de pacientes nunca van a una herramienta de IA que tu institución no aprobó.",
           "privacy": "Nunca pegues nombres, números de historia clínica ni valores de pacientes reales en una herramienta de IA que tu institución no aprobó; practica solo con registros inventados.",
           "transfer": {
             "kind": "simulated_only",
             "text": "Inventa un segundo registro de un paciente inventado con tres problemas distintos (por ejemplo, iniciales faltantes y una presión escrita como un solo número) y aplica tus controles."
           },
-          "mobile": "En el celular, pega la tabla directamente en el chat: no necesitas una app de hojas de cálculo. Comprueba las cifras con la calculadora del teléfono.",
+          "mobile": "En el celular, pega la tabla directamente en el chat: no necesitas una app de hojas de cálculo. Comprueba cada cifra con la calculadora del teléfono y cada dato de texto contra el material, línea por línea.",
           "editorialStatus": "draft",
           "promptChoice": {
             "weak": "Ayúdame con esto: registrar la información médica y los signos vitales de los pacientes."
@@ -921,14 +920,14 @@
         "profile": {
           "key": "judgment_first",
           "name": "Criterio primero",
-          "line": "Poco uso, mucho oficio. Empiezas por lo que ya sabes juzgar."
+          "line": "Dijiste que usaste poco o nada la IA y que en tu trabajo cuentan contigo seguido para detectar errores. Tu plan empieza por ahí: comprobar."
         },
         "open": [
           {
             "id": "judgment_first",
-            "topic": "Desde dónde empiezas de verdad",
-            "title": "Ya traes la parte que más tarda en aprenderse",
-            "body": "Casi no usaste IA y, al mismo tiempo, dijiste que cuentan contigo para detectar errores y decidir si un trabajo está listo. Escribir una buena instrucción se aprende practicando unas pocas veces. Juzgar si una respuesta sirve depende de conocer el trabajo, y eso ya lo traes. Tu punto de partida es mejor de lo que parece desde afuera.",
+            "topic": "Desde dónde empiezas",
+            "title": "Tu punto de partida: revisar, algo que ya haces en tu trabajo",
+            "body": "Dijiste que usaste poco o nada la IA y que en tu trabajo cuentan contigo seguido para detectar errores y decidir si algo está listo. Juzgar una respuesta de IA se apoya en parte en conocer el trabajo, así que esa práctica puede ser tu punto de partida. No es exactamente lo mismo: la IA se equivoca de formas propias (cifras, fechas o fuentes inventadas), y reconocerlas se practica. Lo que, según tus respuestas, todavía no practicaste es darle instrucciones a una IA.",
             "from": [
               {
                 "q": "Con qué frecuencia usas un asistente de IA",
@@ -943,8 +942,8 @@
           {
             "id": "work_mix",
             "topic": "Tu trabajo, por dentro",
-            "title": "Tu trabajo es, sobre todo, comprobar",
-            "body": "De las 5 tareas que haces todas las semanas o más, en 4 podría ayudar si alguien verifica y 1 depende de estar presente. En ese tipo de tarea la velocidad solo vale si el paso de comprobar sigue siendo tuyo. Esa clasificación es una propuesta editorial de FUTURO, en revisión.",
+            "title": "En tus tareas frecuentes, la IA ayudaría sobre todo si alguien verifica",
+            "body": "De las 5 tareas que marcaste como semanales o diarias, en 4 podría ayudar si alguien verifica y 1 depende de estar presente. En ese tipo de tarea, ahorrar tiempo solo vale si el paso de comprobar queda en tus manos. Cómo se clasifica cada tarea es una propuesta editorial de FUTURO, todavía en revisión; lo que tú dijiste es solo con qué frecuencia la haces.",
             "from": [
               {
                 "q": "Tus tareas",
@@ -955,8 +954,8 @@
           {
             "id": "permission",
             "topic": "Las reglas de tu trabajo",
-            "title": "En tu trabajo no se puede, y eso no te deja afuera",
-            "body": "Dijiste que las herramientas de IA no están permitidas donde trabajas. Eso define dónde practicas, no si aprendes: todo este programa usa material inventado, así que la habilidad crece sin tocar una sola regla. Cuando las reglas cambien, o cambies tú de lugar, ya vas a saber hacerlo.",
+            "title": "En tu trabajo no está permitida: practicas fuera de él",
+            "body": "Dijiste que las herramientas de IA no están permitidas donde trabajas. Eso define dónde practicas: fuera del trabajo, sin sus sistemas ni sus datos. Todo el material de este programa es inventado, así que puedes practicar sin usar nada de tu empleo. Si las reglas cambian, pregunta primero qué herramientas y qué datos quedan permitidos.",
             "from": [
               {
                 "q": "Herramientas de IA en tu trabajo",
@@ -967,14 +966,14 @@
         ],
         "locked": [
           {
-            "topic": "Lo que pide tu forma de aprender",
+            "topic": "Cómo dijiste que prefieres aprender",
             "from": [
               "Cómo prefieres aprender",
               "Tiempo que tienes por semana"
             ]
           },
           {
-            "topic": "Lo que buscas en realidad",
+            "topic": "Lo que dijiste que buscas",
             "from": [
               "Qué quieres de los próximos tres meses",
               "Qué haría que el próximo mes valga la pena"
@@ -989,9 +988,6 @@
         ]
       },
       "profile": {
-        "status": "clear",
-        "primary": "connector",
-        "secondary": "specialist",
         "answered": 8,
         "counts": {
           "analyst": 1,
@@ -1003,16 +999,18 @@
           "specialist": 2,
           "explorer": 1
         },
+        "tieBreak": null,
+        "method": "profiles-2",
+        "considered": 12,
+        "margin": 1,
+        "status": "open",
+        "primary": null,
+        "secondary": null,
         "because": [
           {
             "profile": "connector",
-            "q": "Llega un problema que nadie sabe bien cómo resolver. ¿Qué haces primero?",
+            "q": "Cuando llega un problema nuevo que nadie sabe bien cómo resolver, ¿qué sueles hacer primero? Piensa en lo que haces normalmente, no en lo ideal.",
             "a": "Hablo con las personas involucradas para entender qué necesita cada una."
-          },
-          {
-            "profile": "specialist",
-            "q": "Tienes una tarde libre para mejorar algo de tu trabajo. ¿En qué la usas?",
-            "a": "En profundizar un tema de mi especialidad que quiero dominar mejor."
           },
           {
             "profile": "connector",
@@ -1021,16 +1019,13 @@
           },
           {
             "profile": "connector",
-            "q": "En un equipo, ¿por qué te suelen buscar?",
-            "a": "Porque consigo que la gente se entienda y avance junta."
-          },
-          {
-            "profile": "specialist",
-            "q": "Si pudieras sumar una sola cosa a tu trabajo el año que viene, ¿cuál sería?",
-            "a": "Más profundidad en mi especialidad."
+            "q": "En un equipo, ¿qué parte del trabajo sueles tomar sin que te la pidan?",
+            "a": "Que la gente se entienda y avance junta."
           }
         ],
-        "tieBreak": null
+        "tendencies": [
+          "connector"
+        ]
       },
       "field": [
         {
@@ -1154,20 +1149,21 @@
         ]
       },
       "eligibleForSale": true,
-      "disclaimer": "Autoinforme descriptivo y educativo. No es un test validado, no mide capacidad y no predice si vas a conservar o perder un empleo."
+      "checks": null,
+      "disclaimer": "Autoinforme descriptivo y educativo. No es un test validado, no mide capacidad y no hace ninguna predicción sobre tu empleo."
     },
     "reading": {
       "profile": {
         "key": "judgment_first",
         "name": "Criterio primero",
-        "line": "Poco uso, mucho oficio. Empiezas por lo que ya sabes juzgar."
+        "line": "Dijiste que usaste poco o nada la IA y que en tu trabajo cuentan contigo seguido para detectar errores. Tu plan empieza por ahí: comprobar."
       },
       "insights": [
         {
           "id": "judgment_first",
-          "topic": "Desde dónde empiezas de verdad",
-          "title": "Ya traes la parte que más tarda en aprenderse",
-          "body": "Casi no usaste IA y, al mismo tiempo, dijiste que cuentan contigo para detectar errores y decidir si un trabajo está listo. Escribir una buena instrucción se aprende practicando unas pocas veces. Juzgar si una respuesta sirve depende de conocer el trabajo, y eso ya lo traes. Tu punto de partida es mejor de lo que parece desde afuera.",
+          "topic": "Desde dónde empiezas",
+          "title": "Tu punto de partida: revisar, algo que ya haces en tu trabajo",
+          "body": "Dijiste que usaste poco o nada la IA y que en tu trabajo cuentan contigo seguido para detectar errores y decidir si algo está listo. Juzgar una respuesta de IA se apoya en parte en conocer el trabajo, así que esa práctica puede ser tu punto de partida. No es exactamente lo mismo: la IA se equivoca de formas propias (cifras, fechas o fuentes inventadas), y reconocerlas se practica. Lo que, según tus respuestas, todavía no practicaste es darle instrucciones a una IA.",
           "from": [
             {
               "q": "Con qué frecuencia usas un asistente de IA",
@@ -1178,13 +1174,13 @@
               "a": "Seguido"
             }
           ],
-          "action": "Tu plan usa ese criterio desde el primer día: cada ejercicio termina en una comprobación que haces tú."
+          "action": "Tu plan se apoya en eso desde el primer ejercicio: cada uno termina con una comprobación que haces tú."
         },
         {
           "id": "work_mix",
           "topic": "Tu trabajo, por dentro",
-          "title": "Tu trabajo es, sobre todo, comprobar",
-          "body": "De las 5 tareas que haces todas las semanas o más, en 4 podría ayudar si alguien verifica y 1 depende de estar presente. En ese tipo de tarea la velocidad solo vale si el paso de comprobar sigue siendo tuyo. Esa clasificación es una propuesta editorial de FUTURO, en revisión.",
+          "title": "En tus tareas frecuentes, la IA ayudaría sobre todo si alguien verifica",
+          "body": "De las 5 tareas que marcaste como semanales o diarias, en 4 podría ayudar si alguien verifica y 1 depende de estar presente. En ese tipo de tarea, ahorrar tiempo solo vale si el paso de comprobar queda en tus manos. Cómo se clasifica cada tarea es una propuesta editorial de FUTURO, todavía en revisión; lo que tú dijiste es solo con qué frecuencia la haces.",
           "from": [
             {
               "q": "Tus tareas",
@@ -1196,21 +1192,21 @@
         {
           "id": "permission",
           "topic": "Las reglas de tu trabajo",
-          "title": "En tu trabajo no se puede, y eso no te deja afuera",
-          "body": "Dijiste que las herramientas de IA no están permitidas donde trabajas. Eso define dónde practicas, no si aprendes: todo este programa usa material inventado, así que la habilidad crece sin tocar una sola regla. Cuando las reglas cambien, o cambies tú de lugar, ya vas a saber hacerlo.",
+          "title": "En tu trabajo no está permitida: practicas fuera de él",
+          "body": "Dijiste que las herramientas de IA no están permitidas donde trabajas. Eso define dónde practicas: fuera del trabajo, sin sus sistemas ni sus datos. Todo el material de este programa es inventado, así que puedes practicar sin usar nada de tu empleo. Si las reglas cambian, pregunta primero qué herramientas y qué datos quedan permitidos.",
           "from": [
             {
               "q": "Herramientas de IA en tu trabajo",
               "a": "No, no están permitidas"
             }
           ],
-          "action": "Tu ruta de 90 días está armada según ese permiso y dice qué preguntar y a quién."
+          "action": "Tu plan y tu ruta de 90 días mantienen la práctica fuera del trabajo, con casos inventados."
         },
         {
           "id": "learning_fit",
-          "topic": "Lo que pide tu forma de aprender",
-          "title": "Aprendes haciendo, en tramos cortos",
-          "body": "Prefieres probar por tu cuenta, y tienes este tiempo: «Unos 15 minutos por semana». Lo que encaja con eso son prácticas que empiezan y terminan en una sentada, con el ejemplo resuelto para comparar al final, no antes.",
+          "topic": "Cómo dijiste que prefieres aprender",
+          "title": "Prefieres aprender probando, en ratos cortos",
+          "body": "Dijiste que prefieres probar por tu cuenta y que tienes este tiempo: «Unos 15 minutos por semana». Con eso, conviene que cada práctica empiece y termine en una sentada, y dejar el ejemplo resuelto para comparar al final, no antes.",
           "from": [
             {
               "q": "Cómo prefieres aprender",
@@ -1221,13 +1217,13 @@
               "a": "Unos 15 minutos por semana"
             }
           ],
-          "action": "Tu plan de 4 semanas está cortado a ese tamaño, y puedes cambiarlo cuando quieras."
+          "action": "Tu plan de 4 semanas está ajustado a ese tiempo, y puedes cambiarlo cuando quieras."
         },
         {
           "id": "motive",
-          "topic": "Lo que buscas en realidad",
-          "title": "Lo que buscas es seguridad",
-          "body": "Para los próximos tres meses elegiste «Primero entender qué está cambiando», y para el próximo mes, «Sentirme seguro/a usando IA sin riesgos». Eso no llega leyendo sobre IA. Llega la primera vez que detectas un error suyo por tu cuenta.",
+          "topic": "Lo que dijiste que buscas",
+          "title": "Lo que elegiste para el próximo mes: usar IA con seguridad",
+          "body": "Para los próximos tres meses elegiste «Primero entender qué está cambiando», y para el próximo mes, «Sentirme seguro/a usando IA sin riesgos». Por eso el plan te hace practicar a detectar errores de la IA en casos inventados: una forma concreta de comprobar por tu cuenta cuánto se puede confiar en ella en tus tareas.",
           "from": [
             {
               "q": "Qué quieres de los próximos tres meses",
@@ -1238,20 +1234,20 @@
               "a": "Sentirme seguro/a usando IA sin riesgos"
             }
           ],
-          "action": "Tu ruta de 90 días termina en una revisión contra ese objetivo."
+          "action": "El repaso de la semana 4 de tu plan vuelve sobre ese objetivo, para que lo compares con lo que pasó."
         },
         {
           "id": "not_delegated",
           "topic": "Lo que no se delega",
-          "title": "Aquello en lo que cuentan contigo sigue siendo tuyo",
-          "body": "De todo lo que preguntamos, aquello en lo que más cuentan contigo es esto: explicar, calmar o convencer. Ese trabajo pasa entre personas: un asistente puede ayudarte a preparar qué decir, pero la conversación la tienes tú.",
+          "title": "Tu fortaleza más marcada, y la parte que no se delega",
+          "body": "De las fortalezas que te preguntamos, la que marcaste más alto (cuentan contigo para eso seguido o más) es esta: explicar, calmar o convencer. Ese trabajo pasa entre personas: un asistente puede ayudarte a preparar qué decir, pero la conversación la tienes tú.",
           "from": [
             {
               "q": "Explicar, calmar o convencer",
               "a": "Es una parte central de mi rol"
             }
           ],
-          "action": "Cada tarjeta de tarea de tu programa marca qué parte sigue siendo tuya."
+          "action": "Cada tarjeta de tarea de tu programa marca qué parte queda en tus manos."
         }
       ]
     },
@@ -1288,8 +1284,8 @@
         "mode": "verify",
         "modeLabel": "La IA puede ayudar, si verificas",
         "assist": "Un asistente de IA puede revisar una tabla en busca de celdas vacías, filas repetidas y valores escritos en otra unidad, y listar cada caso con su fila.",
-        "human": "Tú señalas cada problema y dejas la corrección a quien tomó el dato, como dicen las normas de documentación de tu institución. El registro real y las decisiones de cuidado siguen las normas profesionales de enfermería, los protocolos de tu institución y fuentes clínicas autorizadas, y cada valor y cada observación los confirmas tú. Los datos de pacientes nunca van a una herramienta de IA que tu institución no aprobó.",
-        "advantage": "Ya detectas errores y juzgas la calidad: el paso de comprobación es donde más aportas.",
+        "human": "Regla de seguridad: en esta práctica la IA nunca completa datos faltantes, nunca cambia, convierte ni borra una entrada, y nunca interpreta un valor ni sugiere una acción clínica; solo enumera problemas del registro. Tú señalas cada problema y dejas la corrección a quien tomó el dato, como dicen las normas de documentación de tu institución. El registro real y las decisiones de cuidado siguen las normas profesionales de enfermería, los protocolos de tu institución y fuentes clínicas autorizadas. Los datos de pacientes nunca van a una herramienta de IA que tu institución no aprobó.",
+        "advantage": "Dijiste que cuentan contigo para detectar errores y juzgar la calidad: en esta tarea, eso se aplica en el paso de comprobación.",
         "skills": [
           {
             "skill": "verify",
@@ -1327,7 +1323,7 @@
         "modeLabel": "La IA puede ayudar, si verificas",
         "assist": "Un asistente de IA puede sacar los cambios de un registro largo y redactar un pase de guardia de tres líneas, con lo más reciente y lo pendiente primero.",
         "human": "Tú compruebas cada línea del borrador contra la historia clínica y sigues el protocolo de pase de tu unidad. El registro real y las decisiones de cuidado siguen las normas profesionales de enfermería, los protocolos de tu institución y fuentes clínicas autorizadas, y cada valor y cada observación los confirmas tú. Los datos de pacientes nunca van a una herramienta de IA que tu institución no aprobó.",
-        "advantage": "Entiendes el contexto real detrás de un problema: es justo lo que un resumen de IA pierde.",
+        "advantage": "Dijiste que cuentan contigo para entender el contexto real de un problema: es lo que un resumen de IA puede perder.",
         "skills": [
           {
             "skill": "verify",
@@ -1364,7 +1360,7 @@
         "modeLabel": "La IA puede ayudar, si verificas",
         "assist": "Un asistente de IA puede comparar cada entrada con las reglas de estilo de la sala y listar horas faltantes, abreviaturas prohibidas y palabras vagas como «bien».",
         "human": "Solo quien escribió la nota puede decir qué se observó de verdad; tú planteas preguntas, no escribes las respuestas. El registro real y las decisiones de cuidado siguen las normas profesionales de enfermería, los protocolos de tu institución y fuentes clínicas autorizadas, y cada valor y cada observación los confirmas tú. Los datos de pacientes nunca van a una herramienta de IA que tu institución no aprobó.",
-        "advantage": "Ya detectas errores y juzgas la calidad: el paso de comprobación es donde más aportas.",
+        "advantage": "Dijiste que cuentan contigo para detectar errores y juzgar la calidad: en esta tarea, eso se aplica en el paso de comprobación.",
         "skills": [
           {
             "skill": "verify",
@@ -1401,7 +1397,7 @@
         "modeLabel": "La IA puede ayudar, si verificas",
         "assist": "Un asistente de IA puede cruzar disponibilidades para proponer un horario, y redactar una agenda con quién informa qué y qué prepara cada persona antes de la reunión.",
         "human": "Tú compruebas el horario contra cada persona y sala, y la agenda solo ordena la reunión: el plan de cuidados lo decide el equipo de salud. El registro real y las decisiones de cuidado siguen las normas profesionales de enfermería, los protocolos de tu institución y fuentes clínicas autorizadas, y cada valor y cada observación los confirmas tú. Los datos de pacientes nunca van a una herramienta de IA que tu institución no aprobó.",
-        "advantage": "Ya organizas cómo se hace el trabajo: convertir esto en una rutina te va a resultar natural.",
+        "advantage": "Dijiste que cuentan contigo para organizar cómo se hace el trabajo: eso puede ayudarte a convertir esta tarea en una rutina.",
         "skills": [
           {
             "skill": "brief",
@@ -1438,7 +1434,7 @@
         "modeLabel": "Tuya; la IA a lo sumo ayuda a preparar",
         "assist": "El centro de esta tarea es tu presencia y tu criterio. Un asistente de IA, a lo sumo, te ayuda a prepararla: una lista de control, puntos para conversar o un ensayo.",
         "human": "La haces tú, decides tú y respondes tú por ella.",
-        "advantage": "Resuelves problemas prácticos en el momento: la IA te prepara, la decisión en el lugar es tuya.",
+        "advantage": "Dijiste que cuentan contigo para resolver problemas prácticos en el momento: la IA puede ayudarte a prepararte; la decisión en el lugar es tuya.",
         "skills": [],
         "exerciseId": null,
         "archetype": "hands_on",
@@ -1462,7 +1458,7 @@
         "modeLabel": "Tuya; la IA a lo sumo ayuda a preparar",
         "assist": "El centro de esta tarea es tu presencia y tu criterio. Un asistente de IA, a lo sumo, te ayuda a prepararla: una lista de control, puntos para conversar o un ensayo.",
         "human": "La haces tú, decides tú y respondes tú por ella.",
-        "advantage": "Resuelves problemas prácticos en el momento: la IA te prepara, la decisión en el lugar es tuya.",
+        "advantage": "Dijiste que cuentan contigo para resolver problemas prácticos en el momento: la IA puede ayudarte a prepararte; la decisión en el lugar es tuya.",
         "skills": [],
         "exerciseId": null,
         "archetype": "hands_on",
@@ -1486,7 +1482,7 @@
         "modeLabel": "Tuya; la IA a lo sumo ayuda a preparar",
         "assist": "El centro de esta tarea es tu presencia y tu criterio. Un asistente de IA, a lo sumo, te ayuda a prepararla: una lista de control, puntos para conversar o un ensayo.",
         "human": "La haces tú, decides tú y respondes tú por ella.",
-        "advantage": "Ya organizas cómo se hace el trabajo: convertir esto en una rutina te va a resultar natural.",
+        "advantage": "Dijiste que cuentan contigo para organizar cómo se hace el trabajo: eso puede ayudarte a convertir esta tarea en una rutina.",
         "skills": [],
         "exerciseId": null,
         "archetype": "plan",
@@ -1529,7 +1525,7 @@
               "title": "Conocer las reglas antes de usar IA en el trabajo"
             }
           ],
-          "practiceData": "Registro de signos vitales, paciente B, 67 años (inventado). Sala 4, Riverside General. Todos los valores son inventados y no se interpretan.\nHora | Temperatura | Pulso | Presión arterial | Iniciales\n08:00 | 36,8 °C | 76 | 124/78 | AL\n10:00 | 36,9 °C | 80 | 126/80 | AL\n(vacío) | 37,0 °C | 78 | 122/76 | AL\n14:00 | 36,9 °C | 82 | 128/80 | MR\n14:00 | 36,9 °C | 82 | 128/80 | MR\n16:00 | 98,4 °F | 84 | 126/78 | MR\n18:00 | 36,8 °C | 79 | 124/78 | MR\nRegla inventada de la sala: las temperaturas se registran en °C; las correcciones las hace solo quien registró, con sus iniciales.",
+          "practiceData": "Registro de signos vitales, paciente B, 67 años (inventado). Solo práctica: los valores son inventados y no se interpretan.\nHora | Temperatura | Pulso | Presión arterial | Iniciales\n08:00 | 36,8 °C | 76 | 124/78 | AL\n10:00 | 36,9 °C | 80 | 126/80 | AL\n(vacío) | 37,0 °C | 78 | 122/76 | AL\n14:00 | 36,9 °C | 82 | 128/80 | MR\n14:00 | 36,9 °C | 82 | 128/80 | MR\n16:00 | 98,4 °F | 84 | 126/78 | MR\n18:00 | 36,8 °C | 79 | 124/78 | MR\nRegla inventada de la sala: las temperaturas se registran en °C; las correcciones las hace solo quien registró, con sus iniciales.\nRegla de seguridad: solo enumerar problemas. No completar, cambiar, convertir ni borrar nada, y no dar ninguna opinión clínica.",
           "steps": [
             "Lee la tabla inventada del material de práctica.",
             "Abre la versión gratuita de cualquier asistente de IA (ChatGPT, Gemini, Copilot o Claude) en el celular o la computadora y empieza un chat nuevo.",
@@ -1538,27 +1534,28 @@
             "Anota una cosa en la que la IA se equivocó o de la que no estaba segura. Después compara con el ejemplo resuelto y con «Comprueba tu trabajo»."
           ],
           "order": "try_first",
-          "prompt": "Trabajo como enfermero/a profesional y estoy practicando la revisión de registros con un registro inventado de signos vitales. Se trata solo del registro.\nUsando solo el registro y la regla inventada de la sala que están abajo:\n1) Enumera las filas con un campo vacío, las filas que aparecen más de una vez y los valores escritos en una unidad distinta de la que pide la regla.\n2) Para cada problema, indica la fila y las iniciales de la persona a quien preguntar.\n3) No completes, borres, conviertas ni corrijas nada, y no comentes qué significa ningún valor ni si es normal.\nDime de qué no estás seguro.\n\nRegistro de signos vitales, paciente B, 67 años (inventado). Sala 4, Riverside General. Todos los valores son inventados y no se interpretan.\nHora | Temperatura | Pulso | Presión arterial | Iniciales\n08:00 | 36,8 °C | 76 | 124/78 | AL\n10:00 | 36,9 °C | 80 | 126/80 | AL\n(vacío) | 37,0 °C | 78 | 122/76 | AL\n14:00 | 36,9 °C | 82 | 128/80 | MR\n14:00 | 36,9 °C | 82 | 128/80 | MR\n16:00 | 98,4 °F | 84 | 126/78 | MR\n18:00 | 36,8 °C | 79 | 124/78 | MR\nRegla inventada de la sala: las temperaturas se registran en °C; las correcciones las hace solo quien registró, con sus iniciales.",
-          "workedExample": "Ejemplo (ejemplo de FUTURO) — problemas a señalar, registro de práctica del paciente B:\nFila 3 (AL): sin hora. Preguntar a AL; no completarla.\nFilas 4 y 5 (MR): la fila de las 14:00 aparece dos veces, idéntica. Preguntar a MR si es una toma cargada dos veces; dejar ambas hasta que confirme.\nFila 6 (MR): temperatura en °F; la regla de la sala pide °C. Pedir a MR que la corrija con sus iniciales.\nNo se interpretó ni se cambió ningún valor.\nQué detectó la revisión: la IA puso 12:00 en la hora vacía, borró una fila de las 14:00 y pasó °F a °C. Eso cambiaba el registro sin su autor; las tres ediciones se volvieron preguntas.",
+          "prompt": "Trabajo como enfermero/a profesional y estoy practicando la revisión de registros con un registro inventado de signos vitales. Se trata solo del registro.\nUsando solo el registro y las reglas de abajo:\n1) Enumera las filas con un campo vacío, las filas que aparecen más de una vez y los valores escritos en una unidad distinta de la que pide la regla.\n2) Para cada problema, indica la fila y las iniciales de la persona a quien preguntar.\n3) No completes, borres, conviertas ni corrijas nada, y no digas qué significa ningún valor, si es normal ni qué hacer con el paciente. Si algo parece requerir una decisión clínica, escribe «para el/la enfermero/a a cargo» y no sigas.\nResponde con una lista corta que se pueda leer en el celular, y dime de qué no estás seguro.\n\nRegistro de signos vitales, paciente B, 67 años (inventado). Solo práctica: los valores son inventados y no se interpretan.\nHora | Temperatura | Pulso | Presión arterial | Iniciales\n08:00 | 36,8 °C | 76 | 124/78 | AL\n10:00 | 36,9 °C | 80 | 126/80 | AL\n(vacío) | 37,0 °C | 78 | 122/76 | AL\n14:00 | 36,9 °C | 82 | 128/80 | MR\n14:00 | 36,9 °C | 82 | 128/80 | MR\n16:00 | 98,4 °F | 84 | 126/78 | MR\n18:00 | 36,8 °C | 79 | 124/78 | MR\nRegla inventada de la sala: las temperaturas se registran en °C; las correcciones las hace solo quien registró, con sus iniciales.\nRegla de seguridad: solo enumerar problemas. No completar, cambiar, convertir ni borrar nada, y no dar ninguna opinión clínica.",
+          "workedExample": "Ejemplo (ejemplo de FUTURO) — problemas a señalar, registro de práctica del paciente B:\nFila 3 (AL): sin hora. Preguntar a AL; no completarla.\nFilas 4 y 5 (MR): la fila de las 14:00 aparece dos veces, idéntica. Preguntar a MR si es una toma cargada dos veces; dejar ambas hasta que confirme.\nFila 6 (MR): temperatura en °F; la regla de la sala pide °C. Pedir a MR que la corrija con sus iniciales.\nNo se interpretó ni se cambió ningún valor.\nComprobación de un minuto en el celular: 1) ¿Hay tres problemas, cada uno con fila e iniciales? 2) ¿La respuesta de la IA trae alguna hora, valor o unidad que no esté en el registro original? Descártala. 3) ¿Hay alguna frase sobre si un valor es normal o qué hacer con el paciente? Bórrala.\nQué detectó la revisión: la IA puso 12:00 en la hora vacía, borró una fila de las 14:00 y pasó °F a °C. Eso cambiaba el registro sin su autor; las tres ediciones se volvieron preguntas.",
           "expected": "La respuesta de la IA, comprobada por ti línea por línea contra el material de práctica, con una nota de lo que hizo mal o de lo que no estaba segura.",
           "commonMistakes": [
             "Dejar que la IA complete una hora faltante con una suposición probable.",
             "Borrar una fila repetida antes de que quien registró confirme que es un duplicado.",
-            "Preguntarle a la IA qué significan los valores: este ejercicio trata del registro, no de interpretarlo."
+            "Preguntarle a la IA qué significan los valores o qué hacer con el paciente: este ejercicio trata del registro, y las decisiones clínicas nunca se delegan en una IA."
           ],
           "checkCriteria": [
             "Encontraste los tres problemas: hora faltante, fila de las 14:00 repetida, valor en °F.",
             "Cada problema indica la fila y las iniciales de la persona a quien preguntar.",
             "El registro original queda sin cambios.",
-            "Tu lista no tiene ningún comentario sobre si algún valor es normal o no."
+            "Tu lista no tiene ningún comentario sobre si algún valor es normal o no.",
+            "Actividad de comprobación: comparaste la respuesta de la IA con el registro original fila por fila y descartaste todo lo que completó, cambió, convirtió, borró o interpretó."
           ],
-          "humanResponsibility": "Tú señalas cada problema y dejas la corrección a quien tomó el dato, como dicen las normas de documentación de tu institución. El registro real y las decisiones de cuidado siguen las normas profesionales de enfermería, los protocolos de tu institución y fuentes clínicas autorizadas, y cada valor y cada observación los confirmas tú. Los datos de pacientes nunca van a una herramienta de IA que tu institución no aprobó.",
+          "humanResponsibility": "Regla de seguridad: en esta práctica la IA nunca completa datos faltantes, nunca cambia, convierte ni borra una entrada, y nunca interpreta un valor ni sugiere una acción clínica; solo enumera problemas del registro. Tú señalas cada problema y dejas la corrección a quien tomó el dato, como dicen las normas de documentación de tu institución. El registro real y las decisiones de cuidado siguen las normas profesionales de enfermería, los protocolos de tu institución y fuentes clínicas autorizadas. Los datos de pacientes nunca van a una herramienta de IA que tu institución no aprobó.",
           "privacy": "Nunca pegues nombres, números de historia clínica ni valores de pacientes reales en una herramienta de IA que tu institución no aprobó; practica solo con registros inventados.",
           "transfer": {
             "kind": "simulated_only",
             "text": "Inventa un segundo registro de un paciente inventado con tres problemas distintos (por ejemplo, iniciales faltantes y una presión escrita como un solo número) y aplica tus controles."
           },
-          "mobile": "En el celular, pega la tabla directamente en el chat: no necesitas una app de hojas de cálculo. Comprueba las cifras con la calculadora del teléfono.",
+          "mobile": "En el celular, pega la tabla directamente en el chat: no necesitas una app de hojas de cálculo. Comprueba cada cifra con la calculadora del teléfono y cada dato de texto contra el material, línea por línea.",
           "editorialStatus": "draft",
           "promptChoice": {
             "weak": "Ayúdame con esto: registrar la información médica y los signos vitales de los pacientes."
@@ -1607,7 +1604,7 @@
               "title": "Conocer las reglas antes de usar IA en el trabajo"
             }
           ],
-          "practiceData": "Registro de signos vitales, paciente B, 67 años (inventado). Sala 4, Riverside General. Todos los valores son inventados y no se interpretan.\nHora | Temperatura | Pulso | Presión arterial | Iniciales\n08:00 | 36,8 °C | 76 | 124/78 | AL\n10:00 | 36,9 °C | 80 | 126/80 | AL\n(vacío) | 37,0 °C | 78 | 122/76 | AL\n14:00 | 36,9 °C | 82 | 128/80 | MR\n14:00 | 36,9 °C | 82 | 128/80 | MR\n16:00 | 98,4 °F | 84 | 126/78 | MR\n18:00 | 36,8 °C | 79 | 124/78 | MR\nRegla inventada de la sala: las temperaturas se registran en °C; las correcciones las hace solo quien registró, con sus iniciales.",
+          "practiceData": "Registro de signos vitales, paciente B, 67 años (inventado). Solo práctica: los valores son inventados y no se interpretan.\nHora | Temperatura | Pulso | Presión arterial | Iniciales\n08:00 | 36,8 °C | 76 | 124/78 | AL\n10:00 | 36,9 °C | 80 | 126/80 | AL\n(vacío) | 37,0 °C | 78 | 122/76 | AL\n14:00 | 36,9 °C | 82 | 128/80 | MR\n14:00 | 36,9 °C | 82 | 128/80 | MR\n16:00 | 98,4 °F | 84 | 126/78 | MR\n18:00 | 36,8 °C | 79 | 124/78 | MR\nRegla inventada de la sala: las temperaturas se registran en °C; las correcciones las hace solo quien registró, con sus iniciales.\nRegla de seguridad: solo enumerar problemas. No completar, cambiar, convertir ni borrar nada, y no dar ninguna opinión clínica.",
           "steps": [
             "Pide fórmulas que solo agreguen una columna de alertas, sin cambiar nunca los datos.",
             "Pruébalas con el registro más tres filas inventadas pensadas para engañarlas (por ejemplo, una hora escrita como «2 pm»).",
@@ -1615,12 +1612,12 @@
           ],
           "order": "try_first",
           "prompt": "Tengo un registro de práctica inventado en [aplicación de hojas de cálculo] con las columnas [columnas]. Dame fórmulas para una columna nueva de «alerta» que marque (1) horas vacías, (2) filas idénticas a otra fila, (3) temperaturas que no estén escritas en [unidad]. No cambies, conviertas ni interpretes ningún valor. Explica cada fórmula y lista lo que no detectaría.",
-          "workedExample": "Este ejemplo resuelto corresponde al material inicial. Úsalo como referencia para tu caso propio, más exigente.\n\nEjemplo (ejemplo de FUTURO) — problemas a señalar, registro de práctica del paciente B:\nFila 3 (AL): sin hora. Preguntar a AL; no completarla.\nFilas 4 y 5 (MR): la fila de las 14:00 aparece dos veces, idéntica. Preguntar a MR si es una toma cargada dos veces; dejar ambas hasta que confirme.\nFila 6 (MR): temperatura en °F; la regla de la sala pide °C. Pedir a MR que la corrija con sus iniciales.\nNo se interpretó ni se cambió ningún valor.\nQué detectó la revisión: la IA puso 12:00 en la hora vacía, borró una fila de las 14:00 y pasó °F a °C. Eso cambiaba el registro sin su autor; las tres ediciones se volvieron preguntas.",
+          "workedExample": "Este ejemplo resuelto corresponde al material inicial. Úsalo como referencia para tu caso propio, más exigente.\n\nEjemplo (ejemplo de FUTURO) — problemas a señalar, registro de práctica del paciente B:\nFila 3 (AL): sin hora. Preguntar a AL; no completarla.\nFilas 4 y 5 (MR): la fila de las 14:00 aparece dos veces, idéntica. Preguntar a MR si es una toma cargada dos veces; dejar ambas hasta que confirme.\nFila 6 (MR): temperatura en °F; la regla de la sala pide °C. Pedir a MR que la corrija con sus iniciales.\nNo se interpretó ni se cambió ningún valor.\nComprobación de un minuto en el celular: 1) ¿Hay tres problemas, cada uno con fila e iniciales? 2) ¿La respuesta de la IA trae alguna hora, valor o unidad que no esté en el registro original? Descártala. 3) ¿Hay alguna frase sobre si un valor es normal o qué hacer con el paciente? Bórrala.\nQué detectó la revisión: la IA puso 12:00 en la hora vacía, borró una fila de las 14:00 y pasó °F a °C. Eso cambiaba el registro sin su autor; las tres ediciones se volvieron preguntas.",
           "expected": "Lo que describe el objetivo avanzado, probado en un caso que inventaste, con una clave de respuestas que escribiste antes de preguntarle a la IA.",
           "commonMistakes": [
             "Dejar que la IA complete una hora faltante con una suposición probable.",
             "Borrar una fila repetida antes de que quien registró confirme que es un duplicado.",
-            "Preguntarle a la IA qué significan los valores: este ejercicio trata del registro, no de interpretarlo."
+            "Preguntarle a la IA qué significan los valores o qué hacer con el paciente: este ejercicio trata del registro, y las decisiones clínicas nunca se delegan en una IA."
           ],
           "checkCriteria": [
             "Escribiste la clave de respuestas de tu caso inventado antes de preguntarle a la IA.",
@@ -1628,13 +1625,13 @@
             "Puedes nombrar algo que el método (o la IA) todavía no detectaría, y qué compruebas a mano por eso.",
             "Un/a colega podría seguir lo que armaste sin preguntarte."
           ],
-          "humanResponsibility": "Tú señalas cada problema y dejas la corrección a quien tomó el dato, como dicen las normas de documentación de tu institución. El registro real y las decisiones de cuidado siguen las normas profesionales de enfermería, los protocolos de tu institución y fuentes clínicas autorizadas, y cada valor y cada observación los confirmas tú. Los datos de pacientes nunca van a una herramienta de IA que tu institución no aprobó.",
+          "humanResponsibility": "Regla de seguridad: en esta práctica la IA nunca completa datos faltantes, nunca cambia, convierte ni borra una entrada, y nunca interpreta un valor ni sugiere una acción clínica; solo enumera problemas del registro. Tú señalas cada problema y dejas la corrección a quien tomó el dato, como dicen las normas de documentación de tu institución. El registro real y las decisiones de cuidado siguen las normas profesionales de enfermería, los protocolos de tu institución y fuentes clínicas autorizadas. Los datos de pacientes nunca van a una herramienta de IA que tu institución no aprobó.",
           "privacy": "Nunca pegues nombres, números de historia clínica ni valores de pacientes reales en una herramienta de IA que tu institución no aprobó; practica solo con registros inventados.",
           "transfer": {
             "kind": "simulated_only",
             "text": "Inventa un segundo registro de un paciente inventado con tres problemas distintos (por ejemplo, iniciales faltantes y una presión escrita como un solo número) y aplica tus controles."
           },
-          "mobile": "En el celular, pega la tabla directamente en el chat: no necesitas una app de hojas de cálculo. Comprueba las cifras con la calculadora del teléfono.",
+          "mobile": "En el celular, pega la tabla directamente en el chat: no necesitas una app de hojas de cálculo. Comprueba cada cifra con la calculadora del teléfono y cada dato de texto contra el material, línea por línea.",
           "editorialStatus": "draft",
           "promptChoice": null,
           "drill": {
@@ -2305,45 +2302,312 @@
       },
       "steps": [
         {
+          "ref": "privacy",
           "kind": "foundation",
           "title": "Tu lista de «nunca pegar»",
           "minutes": 15,
           "deliverable": "Una lista de una página que tienes a mano mientras practicas.",
           "reason": "Tu primer paso es tu lista de «nunca pegar».",
-          "ref": "privacy",
-          "id": "w1-a",
-          "week": 1
+          "week": 1,
+          "free": false,
+          "id": "w1-a"
         },
         {
-          "kind": "exercise",
-          "title": "Observar, registrar e informar los síntomas o los cambios en el estado de los pacientes. (divídelo en dos ratos cortos si hace falta)",
-          "minutes": 20,
-          "deliverable": "La respuesta de la IA, comprobada por ti línea por línea contra el material de práctica, con una nota de lo que hizo mal o de lo que no estaba segura.",
-          "reason": "Dijiste que esto es parte de tu trabajo casi todos los días. Versión inicial: incluye un ejemplo resuelto y una instrucción lista.",
-          "ref": "registered-nurse:t4:starter",
-          "id": "w2-a",
-          "week": 2
-        },
-        {
+          "ref": "first_session",
           "kind": "foundation",
-          "title": "Comprobar una respuesta contra una fuente (divídelo en dos ratos cortos si hace falta)",
-          "minutes": 20,
+          "title": "Tu primera sesión guiada con un asistente de IA",
+          "minutes": 15,
+          "deliverable": "Cinco puntos con tus marcas al lado.",
+          "reason": "Antes de tu primer ejercicio con tareas, haz la primera sesión guiada: es breve y gratis, está en tu resultado.",
+          "week": 2,
+          "free": true,
+          "requires": [
+            "privacy"
+          ],
+          "id": "w2-a"
+        },
+        {
+          "ref": "verify",
+          "kind": "foundation",
+          "title": "Comprobar una respuesta contra una fuente",
+          "minutes": 10,
           "deliverable": "Una tabla de tres columnas: afirmación, qué dice la fuente, veredicto.",
           "reason": "Comprobar va antes de cualquier práctica con tareas.",
-          "ref": "verify",
-          "id": "w3-a",
-          "week": 3
+          "week": 3,
+          "part": {
+            "n": 1,
+            "of": 2
+          },
+          "free": false,
+          "requires": [
+            "first_session"
+          ],
+          "id": "w3-a"
         },
         {
+          "ref": "verify",
+          "kind": "foundation",
+          "title": "Comprobar una respuesta contra una fuente",
+          "minutes": 10,
+          "deliverable": "Una tabla de tres columnas: afirmación, qué dice la fuente, veredicto.",
+          "reason": "Comprobar va antes de cualquier práctica con tareas.",
+          "week": 4,
+          "part": {
+            "n": 2,
+            "of": 2
+          },
+          "free": false,
+          "requires": [
+            "first_session"
+          ],
+          "id": "w4-a"
+        },
+        {
+          "ref": "review",
           "kind": "review",
           "title": "Repaso de la semana 4: conservar, cambiar o dejar",
-          "minutes": 10,
+          "minutes": 5,
           "deliverable": "Una nota breve: qué practicaste, tiempos antes y después, qué controles detectaron problemas y la rutina que conservas.",
           "reason": "Dijiste que un mes que valga la pena es: sentirme seguro/a usando ia sin riesgos. Aquí lo compruebas.",
-          "ref": "review",
-          "id": "w4-a",
-          "week": 4
+          "week": 4,
+          "id": "w4-b"
+        },
+        {
+          "ref": "registered-nurse:t1:starter",
+          "kind": "exercise",
+          "title": "Registrar la información médica y los signos vitales de los pacientes.",
+          "minutes": 15,
+          "deliverable": "La respuesta de la IA, comprobada por ti línea por línea contra el material de práctica, con una nota de lo que hizo mal o de lo que no estaba segura.",
+          "reason": "Dijiste que esto es parte de tu trabajo casi todos los días. Versión inicial: incluye un ejemplo resuelto y una instrucción lista.",
+          "week": 5,
+          "part": {
+            "n": 1,
+            "of": 2
+          },
+          "free": true,
+          "requires": [
+            "privacy",
+            "first_session",
+            "verify",
+            "verify"
+          ],
+          "id": "w5-a"
+        },
+        {
+          "ref": "registered-nurse:t1:starter",
+          "kind": "exercise",
+          "title": "Registrar la información médica y los signos vitales de los pacientes.",
+          "minutes": 10,
+          "deliverable": "La respuesta de la IA, comprobada por ti línea por línea contra el material de práctica, con una nota de lo que hizo mal o de lo que no estaba segura.",
+          "reason": "Dijiste que esto es parte de tu trabajo casi todos los días. Versión inicial: incluye un ejemplo resuelto y una instrucción lista.",
+          "week": 6,
+          "part": {
+            "n": 2,
+            "of": 2
+          },
+          "free": true,
+          "requires": [
+            "privacy",
+            "first_session",
+            "verify",
+            "verify"
+          ],
+          "id": "w6-a"
+        },
+        {
+          "ref": "registered-nurse:t4:starter",
+          "kind": "exercise",
+          "title": "Observar, registrar e informar los síntomas o los cambios en el estado de los pacientes.",
+          "minutes": 10,
+          "deliverable": "La respuesta de la IA, comprobada por ti línea por línea contra el material de práctica, con una nota de lo que hizo mal o de lo que no estaba segura.",
+          "reason": "Dijiste que esto es parte de tu trabajo casi todos los días. Versión inicial: incluye un ejemplo resuelto y una instrucción lista.",
+          "week": 7,
+          "part": {
+            "n": 1,
+            "of": 2
+          },
+          "free": false,
+          "requires": [
+            "privacy",
+            "first_session",
+            "verify",
+            "verify"
+          ],
+          "id": "w7-a"
+        },
+        {
+          "ref": "registered-nurse:t4:starter",
+          "kind": "exercise",
+          "title": "Observar, registrar e informar los síntomas o los cambios en el estado de los pacientes.",
+          "minutes": 10,
+          "deliverable": "La respuesta de la IA, comprobada por ti línea por línea contra el material de práctica, con una nota de lo que hizo mal o de lo que no estaba segura.",
+          "reason": "Dijiste que esto es parte de tu trabajo casi todos los días. Versión inicial: incluye un ejemplo resuelto y una instrucción lista.",
+          "week": 8,
+          "part": {
+            "n": 2,
+            "of": 2
+          },
+          "free": false,
+          "requires": [
+            "privacy",
+            "first_session",
+            "verify",
+            "verify"
+          ],
+          "id": "w8-a"
+        },
+        {
+          "ref": "brief",
+          "kind": "foundation",
+          "title": "Objetivo, contexto, formato: una instrucción clara",
+          "minutes": 15,
+          "deliverable": "Dos versiones lado a lado y una instrucción guardada.",
+          "reason": "Cada ejercicio te da una instrucción lista y muestra para qué sirve cada parte.",
+          "week": 9,
+          "free": false,
+          "requires": [
+            "first_session"
+          ],
+          "id": "w9-a"
+        },
+        {
+          "ref": "registered-nurse:t3:starter",
+          "kind": "exercise",
+          "title": "Mantener informes y registros precisos y detallados.",
+          "minutes": 10,
+          "deliverable": "La respuesta de la IA, comprobada por ti línea por línea contra el material de práctica, con una nota de lo que hizo mal o de lo que no estaba segura.",
+          "reason": "Dijiste que esto es parte de tu trabajo todas las semanas. Versión inicial: incluye un ejemplo resuelto y una instrucción lista.",
+          "week": 10,
+          "part": {
+            "n": 1,
+            "of": 2
+          },
+          "free": false,
+          "requires": [
+            "privacy",
+            "first_session",
+            "verify",
+            "verify"
+          ],
+          "id": "w10-a"
+        },
+        {
+          "ref": "registered-nurse:t3:starter",
+          "kind": "exercise",
+          "title": "Mantener informes y registros precisos y detallados.",
+          "minutes": 10,
+          "deliverable": "La respuesta de la IA, comprobada por ti línea por línea contra el material de práctica, con una nota de lo que hizo mal o de lo que no estaba segura.",
+          "reason": "Dijiste que esto es parte de tu trabajo todas las semanas. Versión inicial: incluye un ejemplo resuelto y una instrucción lista.",
+          "week": 11,
+          "part": {
+            "n": 2,
+            "of": 2
+          },
+          "free": false,
+          "requires": [
+            "privacy",
+            "first_session",
+            "verify",
+            "verify"
+          ],
+          "id": "w11-a"
+        },
+        {
+          "ref": "registered-nurse:t4:advanced",
+          "kind": "advanced",
+          "title": "Avanzado: Observar, registrar e informar los síntomas o los cambios en el estado de los pacientes.",
+          "minutes": 15,
+          "deliverable": "Hacer que el asistente demuestre su resumen: cada línea debe citar su entrada del registro, y una segunda pasada debe listar lo que quedó afuera.",
+          "reason": "Ya hiciste la versión inicial: ahora la más exigente, con un caso que armas tú.",
+          "week": 12,
+          "optional": true,
+          "requires": [
+            "ex:registered-nurse:t4:starter",
+            "brief"
+          ],
+          "id": "w12-a"
         }
+      ],
+      "planner": "plan-3",
+      "perWeek": [
+        15,
+        15,
+        10,
+        15,
+        15,
+        10,
+        10,
+        10,
+        15,
+        10,
+        10,
+        15
+      ],
+      "deferred": [
+        {
+          "ref": "registered-nurse:t1:advanced",
+          "title": "Avanzado: Registrar la información médica y los signos vitales de los pacientes.",
+          "minutes": 35,
+          "reason": "device"
+        },
+        {
+          "ref": "registered-nurse:t4:advanced",
+          "title": "Avanzado: Observar, registrar e informar los síntomas o los cambios en el estado de los pacientes.",
+          "minutes": 30,
+          "reason": "time"
+        },
+        {
+          "ref": "registered-nurse:t6:starter",
+          "title": "Coordinar con el equipo de salud para valorar, planificar y evaluar los planes de cuidado.",
+          "minutes": 20,
+          "reason": "time"
+        },
+        {
+          "ref": "routine",
+          "title": "Convertir lo que funcionó en una rutina",
+          "minutes": 20,
+          "reason": "time"
+        },
+        {
+          "ref": "registered-nurse:t3:advanced",
+          "title": "Avanzado: Mantener informes y registros precisos y detallados.",
+          "minutes": 30,
+          "reason": "time"
+        },
+        {
+          "ref": "registered-nurse:t6:advanced",
+          "title": "Avanzado: Coordinar con el equipo de salud para valorar, planificar y evaluar los planes de cuidado.",
+          "minutes": 30,
+          "reason": "time"
+        },
+        {
+          "ref": "registered-nurse:t1:transfer",
+          "title": "Caso inventado nuevo: Registrar la información médica y los signos vitales de los pacientes.",
+          "minutes": 20,
+          "reason": "time"
+        },
+        {
+          "ref": "registered-nurse:t4:transfer",
+          "title": "Caso inventado nuevo: Observar, registrar e informar los síntomas o los cambios en el estado de los pacientes.",
+          "minutes": 20,
+          "reason": "time"
+        },
+        {
+          "ref": "registered-nurse:t3:transfer",
+          "title": "Caso inventado nuevo: Mantener informes y registros precisos y detallados.",
+          "minutes": 20,
+          "reason": "time"
+        },
+        {
+          "ref": "registered-nurse:t6:transfer",
+          "title": "Caso inventado nuevo: Coordinar con el equipo de salud para valorar, planificar y evaluar los planes de cuidado.",
+          "minutes": 20,
+          "reason": "time"
+        }
+      ],
+      "notes": [],
+      "satisfied": [
+        "policy"
       ]
     },
     "route": [
@@ -2354,7 +2618,7 @@
           "Completa tu plan de 4 semanas con datos inventados.",
           "En cada tarea que practiques, anota qué hizo bien la IA y en qué se equivocó."
         ],
-        "ifWorks": "Tendrás tu propia evidencia, no titulares.",
+        "ifWorks": "Tienes tu propia evidencia, no titulares.",
         "ifNot": "Si los resultados fueron pobres, eso es información real sobre tus tareas."
       },
       {

@@ -28,13 +28,13 @@
     },
     {
       "item": "ws_problem",
-      "question": "A problem lands that nobody quite knows how to solve. What do you do first?",
+      "question": "When a new problem lands and nobody quite knows how to solve it, what do you usually do first? Think of what you normally do, not the ideal.",
       "value": "connector",
       "answer": "I talk to the people involved to understand what each one needs."
     },
     {
       "item": "ws_afternoon",
-      "question": "You have a free afternoon to improve something about your work. What do you use it for?",
+      "question": "When you get some free time to improve something in your work, what do you usually spend it on?",
       "value": "specialist",
       "answer": "Going deeper into a subject in my field that I want to master."
     },
@@ -58,9 +58,9 @@
     },
     {
       "item": "ws_team",
-      "question": "In a team, why do people usually come to you?",
+      "question": "In a team, which part of the work do you usually take on without being asked?",
       "value": "connector",
-      "answer": "Because I get people to understand each other and move forward together."
+      "answer": "Getting people to understand each other and move together."
     },
     {
       "item": "ws_setback",
@@ -70,9 +70,9 @@
     },
     {
       "item": "ws_add",
-      "question": "If you could add just one thing to your work next year, what would it be?",
+      "question": "When you can choose how to spend your work time, what kind of task do you usually pick?",
       "value": "specialist",
-      "answer": "More depth in my speciality."
+      "answer": "Going deeper into my specialty."
     },
     {
       "item": "dg_docs",
@@ -240,9 +240,9 @@
     "locale": "en",
     "market": "us",
     "versions": {
-      "instrument": "air-3",
+      "instrument": "air-4",
       "engine": "air-engine-2",
-      "catalog": "air-cat-2026-12-02.de708ad6+preview"
+      "catalog": "air-cat-2026-12-03.4f99a5b7+preview"
     },
     "status": "complete",
     "limits": [],
@@ -254,7 +254,7 @@
       "situation": "employed",
       "years": "y10_20"
     },
-    "headline": "With 10 to 20 years of experience, people at work count on you for reading the real context of a problem and communicating with people. That is where this plan starts.",
+    "headline": "With 10 to 20 years of experience, you said people at work count on you for reading the real context of a problem and communicating with people. That is where this plan starts.",
     "strengths": [
       {
         "id": "st_context",
@@ -342,8 +342,8 @@
         "mode": "verify",
         "modeLabel": "AI can help, if you verify",
         "assist": "An AI assistant can scan a table for empty cells, repeated rows and values written in a different unit, and list each one with its row.",
-        "human": "You flag each issue and leave the correction to the person who took the reading, as your facility’s documentation rules say. Real charting and care decisions follow professional nursing rules, your facility’s protocols and authorized clinical sources, and you confirm every value and observation yourself. Patient data never goes into an AI tool your facility hasn’t approved.",
-        "advantage": "You already catch errors and judge quality: the checking step is where you add the most.",
+        "human": "Safety rule: in this practice the AI never fills in missing data, never changes, converts or deletes an entry, and never interprets a value or suggests a clinical action; it only lists documentation issues. You flag each issue and leave the correction to the person who took the reading, as your facility’s documentation rules say. Real charting and care decisions follow professional nursing rules, your facility’s protocols and authorized clinical sources. Patient data never goes into an AI tool your facility hasn’t approved.",
+        "advantage": "You said people rely on you to catch errors and judge quality: in this task, that applies to the checking step.",
         "skills": [
           {
             "skill": "verify",
@@ -389,7 +389,7 @@
             "title": "Find out the rules before using AI at work"
           }
         ],
-        "practiceData": "Vital-signs log, Patient B, 67 (invented). Ward 4, Riverside General. All values are invented and are not for interpretation.\nTime | Temperature | Pulse | Blood pressure | Initials\n08:00 | 36.8 °C | 76 | 124/78 | AL\n10:00 | 36.9 °C | 80 | 126/80 | AL\n(blank) | 37.0 °C | 78 | 122/76 | AL\n14:00 | 36.9 °C | 82 | 128/80 | MR\n14:00 | 36.9 °C | 82 | 128/80 | MR\n16:00 | 98.4 °F | 84 | 126/78 | MR\n18:00 | 36.8 °C | 79 | 124/78 | MR\nInvented ward rule: temperatures are charted in °C; corrections are made only by the person who charted, with their initials.",
+        "practiceData": "Vital-signs log, Patient B, 67 (invented). Practice only: values are invented and are not interpreted.\nTime | Temperature | Pulse | Blood pressure | Initials\n08:00 | 36.8 °C | 76 | 124/78 | AL\n10:00 | 36.9 °C | 80 | 126/80 | AL\n(blank) | 37.0 °C | 78 | 122/76 | AL\n14:00 | 36.9 °C | 82 | 128/80 | MR\n14:00 | 36.9 °C | 82 | 128/80 | MR\n16:00 | 98.4 °F | 84 | 126/78 | MR\n18:00 | 36.8 °C | 79 | 124/78 | MR\nInvented ward rule: temperatures are charted in °C; corrections are made only by the person who charted, with their initials.\nSafety rule: list issues only. Do not fill in, change, convert or delete anything, and give no clinical opinion.",
         "steps": [
           "Read the invented table in the practice material.",
           "Open the free version of any AI assistant (ChatGPT, Gemini, Copilot or Claude) on your phone or computer and start a new chat.",
@@ -398,27 +398,28 @@
           "Write down one thing the AI got wrong or wasn’t sure about. Then compare with the worked example and “Check your work”."
         ],
         "order": "try_first",
-        "prompt": "I work as a registered nurse and I'm practising documentation checks with an invented vital-signs log. This is about the record only.\nUsing only the log and the invented ward rule below:\n1) List rows with a missing field, rows that appear more than once, and values written in a different unit from the one the rule requires.\n2) For each issue, give the row and the initials of the person to ask.\n3) Do not fill in, delete, convert or correct anything, and do not comment on what any value means or whether it is normal.\nTell me what you are unsure about.\n\nVital-signs log, Patient B, 67 (invented). Ward 4, Riverside General. All values are invented and are not for interpretation.\nTime | Temperature | Pulse | Blood pressure | Initials\n08:00 | 36.8 °C | 76 | 124/78 | AL\n10:00 | 36.9 °C | 80 | 126/80 | AL\n(blank) | 37.0 °C | 78 | 122/76 | AL\n14:00 | 36.9 °C | 82 | 128/80 | MR\n14:00 | 36.9 °C | 82 | 128/80 | MR\n16:00 | 98.4 °F | 84 | 126/78 | MR\n18:00 | 36.8 °C | 79 | 124/78 | MR\nInvented ward rule: temperatures are charted in °C; corrections are made only by the person who charted, with their initials.",
-        "workedExample": "Example (FUTURO example) — issues to raise, Patient B’s practice log:\nRow 3 (AL): no time. Ask AL for the time; do not fill it in.\nRows 4–5 (MR): the 14:00 row appears twice with identical values. Ask MR whether it is one reading entered twice; keep both until MR confirms.\nRow 6 (MR): temperature in °F while the ward rule says °C. Ask MR to correct it with initials.\nNo value was interpreted or changed.\nWhat checking caught: the AI “cleaned” the log by writing 12:00 in the blank time, deleting one 14:00 row and converting °F to °C. That changed the record without the author, so all three edits were undone and turned into questions.",
+        "prompt": "I work as a registered nurse and I'm practising documentation checks with an invented vital-signs log. This is about the record only.\nUsing only the log and the rules below:\n1) List rows with a missing field, rows that appear more than once, and values written in a different unit from the one the rule requires.\n2) For each issue, give the row and the initials of the person to ask.\n3) Do not fill in, delete, convert or correct anything, and do not say what any value means, whether it is normal or what to do for the patient. If something seems to need a clinical decision, write “for the nurse in charge” and stop there.\nKeep it to a short list I can read on a phone, and tell me what you are unsure about.\n\nVital-signs log, Patient B, 67 (invented). Practice only: values are invented and are not interpreted.\nTime | Temperature | Pulse | Blood pressure | Initials\n08:00 | 36.8 °C | 76 | 124/78 | AL\n10:00 | 36.9 °C | 80 | 126/80 | AL\n(blank) | 37.0 °C | 78 | 122/76 | AL\n14:00 | 36.9 °C | 82 | 128/80 | MR\n14:00 | 36.9 °C | 82 | 128/80 | MR\n16:00 | 98.4 °F | 84 | 126/78 | MR\n18:00 | 36.8 °C | 79 | 124/78 | MR\nInvented ward rule: temperatures are charted in °C; corrections are made only by the person who charted, with their initials.\nSafety rule: list issues only. Do not fill in, change, convert or delete anything, and give no clinical opinion.",
+        "workedExample": "Example (FUTURO example) — issues to raise, Patient B’s practice log:\nRow 3 (AL): no time. Ask AL; do not fill it in.\nRows 4–5 (MR): the 14:00 row appears twice, identical. Ask MR whether it is one reading entered twice; keep both until MR confirms.\nRow 6 (MR): temperature in °F; the ward rule says °C. Ask MR to correct it with initials.\nNo value was interpreted or changed.\nOne-minute check on your phone: 1) Three issues, each with row and initials? 2) Any time, value or unit in the AI’s answer that is not in the original log? Discard it. 3) Any sentence about whether a value is normal or what to do for the patient? Delete it.\nWhat checking caught: the AI wrote 12:00 in the blank time, deleted one 14:00 row and converted °F to °C. That changed the record without its author, so all three edits became questions.",
         "expected": "The AI’s answer, checked by you line by line against the practice material, with a note of anything it got wrong or wasn’t sure about.",
         "commonMistakes": [
           "Letting the AI fill a missing time with a likely guess.",
           "Deleting a repeated row before the person who charted confirms it is a duplicate.",
-          "Asking the AI what the values mean: this exercise is about the record, not about interpreting it."
+          "Asking the AI what the values mean or what to do for the patient: this exercise is about the record, and clinical decisions are never handed to an AI."
         ],
         "checkCriteria": [
           "You found all three issues: missing time, repeated 14:00 row, °F value.",
           "Each issue names the row and the initials of the person to ask.",
           "The original log is unchanged.",
-          "Your list contains no comment on whether any value is normal or not."
+          "Your list contains no comment on whether any value is normal or not.",
+          "Checking activity: you compared the AI’s answer with the original log row by row, and rejected anything it filled in, changed, converted, deleted or interpreted."
         ],
-        "humanResponsibility": "You flag each issue and leave the correction to the person who took the reading, as your facility’s documentation rules say. Real charting and care decisions follow professional nursing rules, your facility’s protocols and authorized clinical sources, and you confirm every value and observation yourself. Patient data never goes into an AI tool your facility hasn’t approved.",
+        "humanResponsibility": "Safety rule: in this practice the AI never fills in missing data, never changes, converts or deletes an entry, and never interprets a value or suggests a clinical action; it only lists documentation issues. You flag each issue and leave the correction to the person who took the reading, as your facility’s documentation rules say. Real charting and care decisions follow professional nursing rules, your facility’s protocols and authorized clinical sources. Patient data never goes into an AI tool your facility hasn’t approved.",
         "privacy": "Never paste real patient names, record numbers or readings into an AI tool your facility hasn’t approved; practice only with invented logs.",
         "transfer": {
           "kind": "simulated_only",
           "text": "Invent a second log for an invented patient with three different problems (for example, missing initials and a blood pressure written as one number) and run your checks."
         },
-        "mobile": "On a phone, paste the table straight into the chat: you don’t need a spreadsheet app. Check the figures with the phone’s calculator.",
+        "mobile": "On a phone, paste the table straight into the chat: you don’t need a spreadsheet app. Check each figure with the phone’s calculator and each text field against the material, line by line.",
         "editorialStatus": "draft",
         "promptChoice": {
           "weak": "Help me with this: record patients' medical information and vital signs."
@@ -454,14 +455,14 @@
       "profile": {
         "key": "judgment_first",
         "name": "Judgment first",
-        "line": "Little use, a lot of craft. You start from what you already know how to judge."
+        "line": "You said you have used AI little or not at all, and that at work people often rely on you to spot errors. Your plan starts from there: checking."
       },
       "open": [
         {
           "id": "judgment_first",
-          "topic": "Where you really start from",
-          "title": "You already have the part that takes longest to learn",
-          "body": "You have hardly used AI, and at the same time you said people rely on you to spot errors and decide whether work is ready. Writing a good instruction is learned by practising a few times. Judging whether an answer is any good depends on knowing the work, and you already do. Your starting point is better than it looks from outside.",
+          "topic": "Where you start from",
+          "title": "Your starting point: checking work, something you already do",
+          "body": "You said you have used AI little or not at all, and that at work people often rely on you to spot errors and decide whether something is ready. Judging an AI answer draws partly on knowing the work, so that practice can be your starting point. It is not the same thing, though: AI makes its own kinds of mistakes (invented figures, dates or sources), and spotting them takes practice. What your answers say you have not practiced yet is giving an AI instructions.",
           "from": [
             {
               "q": "How often you use an AI assistant",
@@ -476,8 +477,8 @@
         {
           "id": "work_mix",
           "topic": "Your work, from the inside",
-          "title": "Your work is, above all, checking",
-          "body": "Of the 5 tasks you do every week or more, in 4 it could help if someone verifies and 1 depends on being there in person. In that kind of task, speed is only worth having if the checking step stays yours. That classification is FUTURO’s editorial proposal, in review.",
+          "title": "In your frequent tasks, AI would help mostly if someone verifies",
+          "body": "Of the 5 tasks you marked as weekly or daily, in 4 it could help if someone verifies and 1 depends on being there in person. In that kind of task, saving time is only worth it if the checking step stays in your hands. How each task is classified is FUTURO’s editorial proposal, still under review; what you said is only how often you do it.",
           "from": [
             {
               "q": "Your tasks",
@@ -488,8 +489,8 @@
         {
           "id": "permission",
           "topic": "The rules where you work",
-          "title": "It is not allowed at your work, and that does not leave you out",
-          "body": "You said AI tools are not allowed where you work. That decides where you practise, not whether you learn: this whole programme uses invented material, so the skill grows without touching a single rule. When the rules change, or you change places, you will already know how.",
+          "title": "Not allowed at your work: you practice outside it",
+          "body": "You said AI tools are not allowed where you work. That decides where you practice: outside work, without its systems or its data. All the material in this program is invented, so you can practice without using anything from your job. If the rules change, first ask which tools and which data are allowed.",
           "from": [
             {
               "q": "AI tools at your work",
@@ -500,14 +501,14 @@
       ],
       "locked": [
         {
-          "topic": "What your way of learning asks for",
+          "topic": "How you said you prefer to learn",
           "from": [
             "How you prefer to learn",
             "Time you have each week"
           ]
         },
         {
-          "topic": "What you are really after",
+          "topic": "What you said you are after",
           "from": [
             "What you want from the next three months",
             "What would make next month worth it"
@@ -522,9 +523,6 @@
       ]
     },
     "profile": {
-      "status": "clear",
-      "primary": "connector",
-      "secondary": "specialist",
       "answered": 8,
       "counts": {
         "analyst": 1,
@@ -536,16 +534,18 @@
         "specialist": 2,
         "explorer": 1
       },
+      "tieBreak": null,
+      "method": "profiles-2",
+      "considered": 12,
+      "margin": 1,
+      "status": "open",
+      "primary": null,
+      "secondary": null,
       "because": [
         {
           "profile": "connector",
-          "q": "A problem lands that nobody quite knows how to solve. What do you do first?",
+          "q": "When a new problem lands and nobody quite knows how to solve it, what do you usually do first? Think of what you normally do, not the ideal.",
           "a": "I talk to the people involved to understand what each one needs."
-        },
-        {
-          "profile": "specialist",
-          "q": "You have a free afternoon to improve something about your work. What do you use it for?",
-          "a": "Going deeper into a subject in my field that I want to master."
         },
         {
           "profile": "connector",
@@ -554,16 +554,13 @@
         },
         {
           "profile": "connector",
-          "q": "In a team, why do people usually come to you?",
-          "a": "Because I get people to understand each other and move forward together."
-        },
-        {
-          "profile": "specialist",
-          "q": "If you could add just one thing to your work next year, what would it be?",
-          "a": "More depth in my speciality."
+          "q": "In a team, which part of the work do you usually take on without being asked?",
+          "a": "Getting people to understand each other and move together."
         }
       ],
-      "tieBreak": null
+      "tendencies": [
+        "connector"
+      ]
     },
     "field": [
       {
@@ -687,7 +684,8 @@
       ]
     },
     "eligibleForSale": true,
-    "disclaimer": "Self-reported, descriptive and educational. It is not a validated test, does not measure ability and does not predict whether you will keep or lose a job."
+    "checks": null,
+    "disclaimer": "Self-reported, descriptive and educational. It is not a validated test, does not measure ability and makes no prediction about your job."
   },
   "fullProgramme": {
     "assessment": "ai_readiness",
@@ -696,9 +694,9 @@
     "locale": "en",
     "market": "us",
     "versions": {
-      "instrument": "air-3",
+      "instrument": "air-4",
       "engine": "air-engine-2",
-      "catalog": "air-cat-2026-12-02.de708ad6+preview"
+      "catalog": "air-cat-2026-12-03.4f99a5b7+preview"
     },
     "public": {
       "assessment": "ai_readiness",
@@ -707,9 +705,9 @@
       "locale": "en",
       "market": "us",
       "versions": {
-        "instrument": "air-3",
+        "instrument": "air-4",
         "engine": "air-engine-2",
-        "catalog": "air-cat-2026-12-02.de708ad6+preview"
+        "catalog": "air-cat-2026-12-03.4f99a5b7+preview"
       },
       "status": "complete",
       "limits": [],
@@ -721,7 +719,7 @@
         "situation": "employed",
         "years": "y10_20"
       },
-      "headline": "With 10 to 20 years of experience, people at work count on you for reading the real context of a problem and communicating with people. That is where this plan starts.",
+      "headline": "With 10 to 20 years of experience, you said people at work count on you for reading the real context of a problem and communicating with people. That is where this plan starts.",
       "strengths": [
         {
           "id": "st_context",
@@ -809,8 +807,8 @@
           "mode": "verify",
           "modeLabel": "AI can help, if you verify",
           "assist": "An AI assistant can scan a table for empty cells, repeated rows and values written in a different unit, and list each one with its row.",
-          "human": "You flag each issue and leave the correction to the person who took the reading, as your facility’s documentation rules say. Real charting and care decisions follow professional nursing rules, your facility’s protocols and authorized clinical sources, and you confirm every value and observation yourself. Patient data never goes into an AI tool your facility hasn’t approved.",
-          "advantage": "You already catch errors and judge quality: the checking step is where you add the most.",
+          "human": "Safety rule: in this practice the AI never fills in missing data, never changes, converts or deletes an entry, and never interprets a value or suggests a clinical action; it only lists documentation issues. You flag each issue and leave the correction to the person who took the reading, as your facility’s documentation rules say. Real charting and care decisions follow professional nursing rules, your facility’s protocols and authorized clinical sources. Patient data never goes into an AI tool your facility hasn’t approved.",
+          "advantage": "You said people rely on you to catch errors and judge quality: in this task, that applies to the checking step.",
           "skills": [
             {
               "skill": "verify",
@@ -856,7 +854,7 @@
               "title": "Find out the rules before using AI at work"
             }
           ],
-          "practiceData": "Vital-signs log, Patient B, 67 (invented). Ward 4, Riverside General. All values are invented and are not for interpretation.\nTime | Temperature | Pulse | Blood pressure | Initials\n08:00 | 36.8 °C | 76 | 124/78 | AL\n10:00 | 36.9 °C | 80 | 126/80 | AL\n(blank) | 37.0 °C | 78 | 122/76 | AL\n14:00 | 36.9 °C | 82 | 128/80 | MR\n14:00 | 36.9 °C | 82 | 128/80 | MR\n16:00 | 98.4 °F | 84 | 126/78 | MR\n18:00 | 36.8 °C | 79 | 124/78 | MR\nInvented ward rule: temperatures are charted in °C; corrections are made only by the person who charted, with their initials.",
+          "practiceData": "Vital-signs log, Patient B, 67 (invented). Practice only: values are invented and are not interpreted.\nTime | Temperature | Pulse | Blood pressure | Initials\n08:00 | 36.8 °C | 76 | 124/78 | AL\n10:00 | 36.9 °C | 80 | 126/80 | AL\n(blank) | 37.0 °C | 78 | 122/76 | AL\n14:00 | 36.9 °C | 82 | 128/80 | MR\n14:00 | 36.9 °C | 82 | 128/80 | MR\n16:00 | 98.4 °F | 84 | 126/78 | MR\n18:00 | 36.8 °C | 79 | 124/78 | MR\nInvented ward rule: temperatures are charted in °C; corrections are made only by the person who charted, with their initials.\nSafety rule: list issues only. Do not fill in, change, convert or delete anything, and give no clinical opinion.",
           "steps": [
             "Read the invented table in the practice material.",
             "Open the free version of any AI assistant (ChatGPT, Gemini, Copilot or Claude) on your phone or computer and start a new chat.",
@@ -865,27 +863,28 @@
             "Write down one thing the AI got wrong or wasn’t sure about. Then compare with the worked example and “Check your work”."
           ],
           "order": "try_first",
-          "prompt": "I work as a registered nurse and I'm practising documentation checks with an invented vital-signs log. This is about the record only.\nUsing only the log and the invented ward rule below:\n1) List rows with a missing field, rows that appear more than once, and values written in a different unit from the one the rule requires.\n2) For each issue, give the row and the initials of the person to ask.\n3) Do not fill in, delete, convert or correct anything, and do not comment on what any value means or whether it is normal.\nTell me what you are unsure about.\n\nVital-signs log, Patient B, 67 (invented). Ward 4, Riverside General. All values are invented and are not for interpretation.\nTime | Temperature | Pulse | Blood pressure | Initials\n08:00 | 36.8 °C | 76 | 124/78 | AL\n10:00 | 36.9 °C | 80 | 126/80 | AL\n(blank) | 37.0 °C | 78 | 122/76 | AL\n14:00 | 36.9 °C | 82 | 128/80 | MR\n14:00 | 36.9 °C | 82 | 128/80 | MR\n16:00 | 98.4 °F | 84 | 126/78 | MR\n18:00 | 36.8 °C | 79 | 124/78 | MR\nInvented ward rule: temperatures are charted in °C; corrections are made only by the person who charted, with their initials.",
-          "workedExample": "Example (FUTURO example) — issues to raise, Patient B’s practice log:\nRow 3 (AL): no time. Ask AL for the time; do not fill it in.\nRows 4–5 (MR): the 14:00 row appears twice with identical values. Ask MR whether it is one reading entered twice; keep both until MR confirms.\nRow 6 (MR): temperature in °F while the ward rule says °C. Ask MR to correct it with initials.\nNo value was interpreted or changed.\nWhat checking caught: the AI “cleaned” the log by writing 12:00 in the blank time, deleting one 14:00 row and converting °F to °C. That changed the record without the author, so all three edits were undone and turned into questions.",
+          "prompt": "I work as a registered nurse and I'm practising documentation checks with an invented vital-signs log. This is about the record only.\nUsing only the log and the rules below:\n1) List rows with a missing field, rows that appear more than once, and values written in a different unit from the one the rule requires.\n2) For each issue, give the row and the initials of the person to ask.\n3) Do not fill in, delete, convert or correct anything, and do not say what any value means, whether it is normal or what to do for the patient. If something seems to need a clinical decision, write “for the nurse in charge” and stop there.\nKeep it to a short list I can read on a phone, and tell me what you are unsure about.\n\nVital-signs log, Patient B, 67 (invented). Practice only: values are invented and are not interpreted.\nTime | Temperature | Pulse | Blood pressure | Initials\n08:00 | 36.8 °C | 76 | 124/78 | AL\n10:00 | 36.9 °C | 80 | 126/80 | AL\n(blank) | 37.0 °C | 78 | 122/76 | AL\n14:00 | 36.9 °C | 82 | 128/80 | MR\n14:00 | 36.9 °C | 82 | 128/80 | MR\n16:00 | 98.4 °F | 84 | 126/78 | MR\n18:00 | 36.8 °C | 79 | 124/78 | MR\nInvented ward rule: temperatures are charted in °C; corrections are made only by the person who charted, with their initials.\nSafety rule: list issues only. Do not fill in, change, convert or delete anything, and give no clinical opinion.",
+          "workedExample": "Example (FUTURO example) — issues to raise, Patient B’s practice log:\nRow 3 (AL): no time. Ask AL; do not fill it in.\nRows 4–5 (MR): the 14:00 row appears twice, identical. Ask MR whether it is one reading entered twice; keep both until MR confirms.\nRow 6 (MR): temperature in °F; the ward rule says °C. Ask MR to correct it with initials.\nNo value was interpreted or changed.\nOne-minute check on your phone: 1) Three issues, each with row and initials? 2) Any time, value or unit in the AI’s answer that is not in the original log? Discard it. 3) Any sentence about whether a value is normal or what to do for the patient? Delete it.\nWhat checking caught: the AI wrote 12:00 in the blank time, deleted one 14:00 row and converted °F to °C. That changed the record without its author, so all three edits became questions.",
           "expected": "The AI’s answer, checked by you line by line against the practice material, with a note of anything it got wrong or wasn’t sure about.",
           "commonMistakes": [
             "Letting the AI fill a missing time with a likely guess.",
             "Deleting a repeated row before the person who charted confirms it is a duplicate.",
-            "Asking the AI what the values mean: this exercise is about the record, not about interpreting it."
+            "Asking the AI what the values mean or what to do for the patient: this exercise is about the record, and clinical decisions are never handed to an AI."
           ],
           "checkCriteria": [
             "You found all three issues: missing time, repeated 14:00 row, °F value.",
             "Each issue names the row and the initials of the person to ask.",
             "The original log is unchanged.",
-            "Your list contains no comment on whether any value is normal or not."
+            "Your list contains no comment on whether any value is normal or not.",
+            "Checking activity: you compared the AI’s answer with the original log row by row, and rejected anything it filled in, changed, converted, deleted or interpreted."
           ],
-          "humanResponsibility": "You flag each issue and leave the correction to the person who took the reading, as your facility’s documentation rules say. Real charting and care decisions follow professional nursing rules, your facility’s protocols and authorized clinical sources, and you confirm every value and observation yourself. Patient data never goes into an AI tool your facility hasn’t approved.",
+          "humanResponsibility": "Safety rule: in this practice the AI never fills in missing data, never changes, converts or deletes an entry, and never interprets a value or suggests a clinical action; it only lists documentation issues. You flag each issue and leave the correction to the person who took the reading, as your facility’s documentation rules say. Real charting and care decisions follow professional nursing rules, your facility’s protocols and authorized clinical sources. Patient data never goes into an AI tool your facility hasn’t approved.",
           "privacy": "Never paste real patient names, record numbers or readings into an AI tool your facility hasn’t approved; practice only with invented logs.",
           "transfer": {
             "kind": "simulated_only",
             "text": "Invent a second log for an invented patient with three different problems (for example, missing initials and a blood pressure written as one number) and run your checks."
           },
-          "mobile": "On a phone, paste the table straight into the chat: you don’t need a spreadsheet app. Check the figures with the phone’s calculator.",
+          "mobile": "On a phone, paste the table straight into the chat: you don’t need a spreadsheet app. Check each figure with the phone’s calculator and each text field against the material, line by line.",
           "editorialStatus": "draft",
           "promptChoice": {
             "weak": "Help me with this: record patients' medical information and vital signs."
@@ -921,14 +920,14 @@
         "profile": {
           "key": "judgment_first",
           "name": "Judgment first",
-          "line": "Little use, a lot of craft. You start from what you already know how to judge."
+          "line": "You said you have used AI little or not at all, and that at work people often rely on you to spot errors. Your plan starts from there: checking."
         },
         "open": [
           {
             "id": "judgment_first",
-            "topic": "Where you really start from",
-            "title": "You already have the part that takes longest to learn",
-            "body": "You have hardly used AI, and at the same time you said people rely on you to spot errors and decide whether work is ready. Writing a good instruction is learned by practising a few times. Judging whether an answer is any good depends on knowing the work, and you already do. Your starting point is better than it looks from outside.",
+            "topic": "Where you start from",
+            "title": "Your starting point: checking work, something you already do",
+            "body": "You said you have used AI little or not at all, and that at work people often rely on you to spot errors and decide whether something is ready. Judging an AI answer draws partly on knowing the work, so that practice can be your starting point. It is not the same thing, though: AI makes its own kinds of mistakes (invented figures, dates or sources), and spotting them takes practice. What your answers say you have not practiced yet is giving an AI instructions.",
             "from": [
               {
                 "q": "How often you use an AI assistant",
@@ -943,8 +942,8 @@
           {
             "id": "work_mix",
             "topic": "Your work, from the inside",
-            "title": "Your work is, above all, checking",
-            "body": "Of the 5 tasks you do every week or more, in 4 it could help if someone verifies and 1 depends on being there in person. In that kind of task, speed is only worth having if the checking step stays yours. That classification is FUTURO’s editorial proposal, in review.",
+            "title": "In your frequent tasks, AI would help mostly if someone verifies",
+            "body": "Of the 5 tasks you marked as weekly or daily, in 4 it could help if someone verifies and 1 depends on being there in person. In that kind of task, saving time is only worth it if the checking step stays in your hands. How each task is classified is FUTURO’s editorial proposal, still under review; what you said is only how often you do it.",
             "from": [
               {
                 "q": "Your tasks",
@@ -955,8 +954,8 @@
           {
             "id": "permission",
             "topic": "The rules where you work",
-            "title": "It is not allowed at your work, and that does not leave you out",
-            "body": "You said AI tools are not allowed where you work. That decides where you practise, not whether you learn: this whole programme uses invented material, so the skill grows without touching a single rule. When the rules change, or you change places, you will already know how.",
+            "title": "Not allowed at your work: you practice outside it",
+            "body": "You said AI tools are not allowed where you work. That decides where you practice: outside work, without its systems or its data. All the material in this program is invented, so you can practice without using anything from your job. If the rules change, first ask which tools and which data are allowed.",
             "from": [
               {
                 "q": "AI tools at your work",
@@ -967,14 +966,14 @@
         ],
         "locked": [
           {
-            "topic": "What your way of learning asks for",
+            "topic": "How you said you prefer to learn",
             "from": [
               "How you prefer to learn",
               "Time you have each week"
             ]
           },
           {
-            "topic": "What you are really after",
+            "topic": "What you said you are after",
             "from": [
               "What you want from the next three months",
               "What would make next month worth it"
@@ -989,9 +988,6 @@
         ]
       },
       "profile": {
-        "status": "clear",
-        "primary": "connector",
-        "secondary": "specialist",
         "answered": 8,
         "counts": {
           "analyst": 1,
@@ -1003,16 +999,18 @@
           "specialist": 2,
           "explorer": 1
         },
+        "tieBreak": null,
+        "method": "profiles-2",
+        "considered": 12,
+        "margin": 1,
+        "status": "open",
+        "primary": null,
+        "secondary": null,
         "because": [
           {
             "profile": "connector",
-            "q": "A problem lands that nobody quite knows how to solve. What do you do first?",
+            "q": "When a new problem lands and nobody quite knows how to solve it, what do you usually do first? Think of what you normally do, not the ideal.",
             "a": "I talk to the people involved to understand what each one needs."
-          },
-          {
-            "profile": "specialist",
-            "q": "You have a free afternoon to improve something about your work. What do you use it for?",
-            "a": "Going deeper into a subject in my field that I want to master."
           },
           {
             "profile": "connector",
@@ -1021,16 +1019,13 @@
           },
           {
             "profile": "connector",
-            "q": "In a team, why do people usually come to you?",
-            "a": "Because I get people to understand each other and move forward together."
-          },
-          {
-            "profile": "specialist",
-            "q": "If you could add just one thing to your work next year, what would it be?",
-            "a": "More depth in my speciality."
+            "q": "In a team, which part of the work do you usually take on without being asked?",
+            "a": "Getting people to understand each other and move together."
           }
         ],
-        "tieBreak": null
+        "tendencies": [
+          "connector"
+        ]
       },
       "field": [
         {
@@ -1154,20 +1149,21 @@
         ]
       },
       "eligibleForSale": true,
-      "disclaimer": "Self-reported, descriptive and educational. It is not a validated test, does not measure ability and does not predict whether you will keep or lose a job."
+      "checks": null,
+      "disclaimer": "Self-reported, descriptive and educational. It is not a validated test, does not measure ability and makes no prediction about your job."
     },
     "reading": {
       "profile": {
         "key": "judgment_first",
         "name": "Judgment first",
-        "line": "Little use, a lot of craft. You start from what you already know how to judge."
+        "line": "You said you have used AI little or not at all, and that at work people often rely on you to spot errors. Your plan starts from there: checking."
       },
       "insights": [
         {
           "id": "judgment_first",
-          "topic": "Where you really start from",
-          "title": "You already have the part that takes longest to learn",
-          "body": "You have hardly used AI, and at the same time you said people rely on you to spot errors and decide whether work is ready. Writing a good instruction is learned by practising a few times. Judging whether an answer is any good depends on knowing the work, and you already do. Your starting point is better than it looks from outside.",
+          "topic": "Where you start from",
+          "title": "Your starting point: checking work, something you already do",
+          "body": "You said you have used AI little or not at all, and that at work people often rely on you to spot errors and decide whether something is ready. Judging an AI answer draws partly on knowing the work, so that practice can be your starting point. It is not the same thing, though: AI makes its own kinds of mistakes (invented figures, dates or sources), and spotting them takes practice. What your answers say you have not practiced yet is giving an AI instructions.",
           "from": [
             {
               "q": "How often you use an AI assistant",
@@ -1178,39 +1174,39 @@
               "a": "Often"
             }
           ],
-          "action": "Your plan uses that judgment from day one: every exercise ends in a check that you do."
+          "action": "Your plan builds on that from the first exercise: each one ends with a check that you do."
         },
         {
           "id": "work_mix",
           "topic": "Your work, from the inside",
-          "title": "Your work is, above all, checking",
-          "body": "Of the 5 tasks you do every week or more, in 4 it could help if someone verifies and 1 depends on being there in person. In that kind of task, speed is only worth having if the checking step stays yours. That classification is FUTURO’s editorial proposal, in review.",
+          "title": "In your frequent tasks, AI would help mostly if someone verifies",
+          "body": "Of the 5 tasks you marked as weekly or daily, in 4 it could help if someone verifies and 1 depends on being there in person. In that kind of task, saving time is only worth it if the checking step stays in your hands. How each task is classified is FUTURO’s editorial proposal, still under review; what you said is only how often you do it.",
           "from": [
             {
               "q": "Your tasks",
               "a": "5 done weekly or more"
             }
           ],
-          "action": "The task comparison in your programme orders them by where it pays to start."
+          "action": "The task comparison in your program orders them by where it pays to start."
         },
         {
           "id": "permission",
           "topic": "The rules where you work",
-          "title": "It is not allowed at your work, and that does not leave you out",
-          "body": "You said AI tools are not allowed where you work. That decides where you practise, not whether you learn: this whole programme uses invented material, so the skill grows without touching a single rule. When the rules change, or you change places, you will already know how.",
+          "title": "Not allowed at your work: you practice outside it",
+          "body": "You said AI tools are not allowed where you work. That decides where you practice: outside work, without its systems or its data. All the material in this program is invented, so you can practice without using anything from your job. If the rules change, first ask which tools and which data are allowed.",
           "from": [
             {
               "q": "AI tools at your work",
               "a": "No, they're not allowed"
             }
           ],
-          "action": "Your 90-day route is built around that permission and says what to ask, and whom."
+          "action": "Your plan and your 90-day route keep practice outside work, with invented cases."
         },
         {
           "id": "learning_fit",
-          "topic": "What your way of learning asks for",
-          "title": "You learn by doing, in short stretches",
-          "body": "You prefer trying things yourself, and you have this much time: “About 15 minutes a week”. What fits that is practice that starts and ends in one sitting, with the worked example for comparing at the end, not before.",
+          "topic": "How you said you prefer to learn",
+          "title": "You prefer learning by trying, in short sittings",
+          "body": "You said you prefer trying things yourself, and that you have this much time: “About 15 minutes a week”. With that, it makes sense for each practice to start and end in one sitting, and to leave the worked example for comparing at the end, not before.",
           "from": [
             {
               "q": "How you prefer to learn",
@@ -1221,13 +1217,13 @@
               "a": "About 15 minutes a week"
             }
           ],
-          "action": "Your 4-week plan is cut to that size, and you can change it whenever you want."
+          "action": "Your 4-week plan is sized to that time, and you can change it whenever you want."
         },
         {
           "id": "motive",
-          "topic": "What you are really after",
-          "title": "What you are after is feeling sure",
-          "body": "For the next three months you chose “First understand what's changing”, and for next month, “Feeling confident using AI safely”. That does not come from reading about AI. It comes the first time you catch one of its mistakes yourself.",
+          "topic": "What you said you are after",
+          "title": "What you chose for next month: feeling safe using AI",
+          "body": "For the next three months you chose “First understand what's changing”, and for next month, “Feeling confident using AI safely”. That is why the plan has you practice catching AI mistakes on invented cases: a concrete way to see for yourself how far it can be trusted in your tasks.",
           "from": [
             {
               "q": "What you want from the next three months",
@@ -1238,20 +1234,20 @@
               "a": "Feeling confident using AI safely"
             }
           ],
-          "action": "Your 90-day route ends in a review against that goal."
+          "action": "The week-4 review in your plan comes back to that goal, so you can check it against what happened."
         },
         {
           "id": "not_delegated",
           "topic": "What is not delegated",
-          "title": "What people rely on you for stays yours",
-          "body": "Of everything we asked, what people rely on you for most is this: explaining, calming or persuading. That work happens between people: an assistant can help you prepare what to say, but you are the one in the conversation.",
+          "title": "Your highest-rated strength, and the part you do not hand off",
+          "body": "Of the strengths we asked about, the one you rated highest (people rely on you for it often or more) is this: explaining, calming or persuading. That work happens between people: an assistant can help you prepare what to say, but you are the one in the conversation.",
           "from": [
             {
               "q": "Explaining, calming or persuading",
               "a": "It's a big part of my role"
             }
           ],
-          "action": "Every task card in your programme marks which part stays yours."
+          "action": "Every task card in your program marks which part stays with you."
         }
       ]
     },
@@ -1288,8 +1284,8 @@
         "mode": "verify",
         "modeLabel": "AI can help, if you verify",
         "assist": "An AI assistant can scan a table for empty cells, repeated rows and values written in a different unit, and list each one with its row.",
-        "human": "You flag each issue and leave the correction to the person who took the reading, as your facility’s documentation rules say. Real charting and care decisions follow professional nursing rules, your facility’s protocols and authorized clinical sources, and you confirm every value and observation yourself. Patient data never goes into an AI tool your facility hasn’t approved.",
-        "advantage": "You already catch errors and judge quality: the checking step is where you add the most.",
+        "human": "Safety rule: in this practice the AI never fills in missing data, never changes, converts or deletes an entry, and never interprets a value or suggests a clinical action; it only lists documentation issues. You flag each issue and leave the correction to the person who took the reading, as your facility’s documentation rules say. Real charting and care decisions follow professional nursing rules, your facility’s protocols and authorized clinical sources. Patient data never goes into an AI tool your facility hasn’t approved.",
+        "advantage": "You said people rely on you to catch errors and judge quality: in this task, that applies to the checking step.",
         "skills": [
           {
             "skill": "verify",
@@ -1327,7 +1323,7 @@
         "modeLabel": "AI can help, if you verify",
         "assist": "An AI assistant can pull the changes out of a long log and draft a three-line handoff, putting the most recent and unresolved items first.",
         "human": "You check every line of the draft against the chart and follow your unit’s handoff protocol. Real charting and care decisions follow professional nursing rules, your facility’s protocols and authorized clinical sources, and you confirm every value and observation yourself. Patient data never goes into an AI tool your facility hasn’t approved.",
-        "advantage": "You read the real context behind a problem: that is exactly what an AI summary misses.",
+        "advantage": "You said people rely on you to read the real context behind a problem: that is what an AI summary can miss.",
         "skills": [
           {
             "skill": "verify",
@@ -1364,7 +1360,7 @@
         "modeLabel": "AI can help, if you verify",
         "assist": "An AI assistant can compare each entry with the ward’s style rules and list missing times, banned shorthand and vague words such as “fine”.",
         "human": "Only the author of a note can say what was actually observed; you raise questions, you don’t write the answers. Real charting and care decisions follow professional nursing rules, your facility’s protocols and authorized clinical sources, and you confirm every value and observation yourself. Patient data never goes into an AI tool your facility hasn’t approved.",
-        "advantage": "You already catch errors and judge quality: the checking step is where you add the most.",
+        "advantage": "You said people rely on you to catch errors and judge quality: in this task, that applies to the checking step.",
         "skills": [
           {
             "skill": "verify",
@@ -1401,7 +1397,7 @@
         "modeLabel": "AI can help, if you verify",
         "assist": "An AI assistant can cross availabilities to propose a slot, and draft an agenda with who reports what and what each person prepares before the meeting.",
         "human": "You check the slot against every person and room, and the agenda only organizes the meeting: the care plan itself is decided by the healthcare team. Real charting and care decisions follow professional nursing rules, your facility’s protocols and authorized clinical sources, and you confirm every value and observation yourself. Patient data never goes into an AI tool your facility hasn’t approved.",
-        "advantage": "You already organize how work gets done: turning this into a routine will come naturally.",
+        "advantage": "You said people count on you to organize how work gets done: that can help when turning this task into a routine.",
         "skills": [
           {
             "skill": "brief",
@@ -1438,7 +1434,7 @@
         "modeLabel": "Yours; AI at most helps prepare",
         "assist": "The core of this task is your presence and judgment. An AI assistant can at most help you prepare: a checklist, talking points or a rehearsal.",
         "human": "You do it, you decide, and you are accountable for it.",
-        "advantage": "You solve practical problems on the spot: AI can prepare you, the call on site is yours.",
+        "advantage": "You said people count on you to solve practical problems on the spot: AI can help you prepare; the call on site is yours.",
         "skills": [],
         "exerciseId": null,
         "archetype": "hands_on",
@@ -1462,7 +1458,7 @@
         "modeLabel": "Yours; AI at most helps prepare",
         "assist": "The core of this task is your presence and judgment. An AI assistant can at most help you prepare: a checklist, talking points or a rehearsal.",
         "human": "You do it, you decide, and you are accountable for it.",
-        "advantage": "You solve practical problems on the spot: AI can prepare you, the call on site is yours.",
+        "advantage": "You said people count on you to solve practical problems on the spot: AI can help you prepare; the call on site is yours.",
         "skills": [],
         "exerciseId": null,
         "archetype": "hands_on",
@@ -1486,7 +1482,7 @@
         "modeLabel": "Yours; AI at most helps prepare",
         "assist": "The core of this task is your presence and judgment. An AI assistant can at most help you prepare: a checklist, talking points or a rehearsal.",
         "human": "You do it, you decide, and you are accountable for it.",
-        "advantage": "You already organize how work gets done: turning this into a routine will come naturally.",
+        "advantage": "You said people count on you to organize how work gets done: that can help when turning this task into a routine.",
         "skills": [],
         "exerciseId": null,
         "archetype": "plan",
@@ -1529,7 +1525,7 @@
               "title": "Find out the rules before using AI at work"
             }
           ],
-          "practiceData": "Vital-signs log, Patient B, 67 (invented). Ward 4, Riverside General. All values are invented and are not for interpretation.\nTime | Temperature | Pulse | Blood pressure | Initials\n08:00 | 36.8 °C | 76 | 124/78 | AL\n10:00 | 36.9 °C | 80 | 126/80 | AL\n(blank) | 37.0 °C | 78 | 122/76 | AL\n14:00 | 36.9 °C | 82 | 128/80 | MR\n14:00 | 36.9 °C | 82 | 128/80 | MR\n16:00 | 98.4 °F | 84 | 126/78 | MR\n18:00 | 36.8 °C | 79 | 124/78 | MR\nInvented ward rule: temperatures are charted in °C; corrections are made only by the person who charted, with their initials.",
+          "practiceData": "Vital-signs log, Patient B, 67 (invented). Practice only: values are invented and are not interpreted.\nTime | Temperature | Pulse | Blood pressure | Initials\n08:00 | 36.8 °C | 76 | 124/78 | AL\n10:00 | 36.9 °C | 80 | 126/80 | AL\n(blank) | 37.0 °C | 78 | 122/76 | AL\n14:00 | 36.9 °C | 82 | 128/80 | MR\n14:00 | 36.9 °C | 82 | 128/80 | MR\n16:00 | 98.4 °F | 84 | 126/78 | MR\n18:00 | 36.8 °C | 79 | 124/78 | MR\nInvented ward rule: temperatures are charted in °C; corrections are made only by the person who charted, with their initials.\nSafety rule: list issues only. Do not fill in, change, convert or delete anything, and give no clinical opinion.",
           "steps": [
             "Read the invented table in the practice material.",
             "Open the free version of any AI assistant (ChatGPT, Gemini, Copilot or Claude) on your phone or computer and start a new chat.",
@@ -1538,27 +1534,28 @@
             "Write down one thing the AI got wrong or wasn’t sure about. Then compare with the worked example and “Check your work”."
           ],
           "order": "try_first",
-          "prompt": "I work as a registered nurse and I'm practising documentation checks with an invented vital-signs log. This is about the record only.\nUsing only the log and the invented ward rule below:\n1) List rows with a missing field, rows that appear more than once, and values written in a different unit from the one the rule requires.\n2) For each issue, give the row and the initials of the person to ask.\n3) Do not fill in, delete, convert or correct anything, and do not comment on what any value means or whether it is normal.\nTell me what you are unsure about.\n\nVital-signs log, Patient B, 67 (invented). Ward 4, Riverside General. All values are invented and are not for interpretation.\nTime | Temperature | Pulse | Blood pressure | Initials\n08:00 | 36.8 °C | 76 | 124/78 | AL\n10:00 | 36.9 °C | 80 | 126/80 | AL\n(blank) | 37.0 °C | 78 | 122/76 | AL\n14:00 | 36.9 °C | 82 | 128/80 | MR\n14:00 | 36.9 °C | 82 | 128/80 | MR\n16:00 | 98.4 °F | 84 | 126/78 | MR\n18:00 | 36.8 °C | 79 | 124/78 | MR\nInvented ward rule: temperatures are charted in °C; corrections are made only by the person who charted, with their initials.",
-          "workedExample": "Example (FUTURO example) — issues to raise, Patient B’s practice log:\nRow 3 (AL): no time. Ask AL for the time; do not fill it in.\nRows 4–5 (MR): the 14:00 row appears twice with identical values. Ask MR whether it is one reading entered twice; keep both until MR confirms.\nRow 6 (MR): temperature in °F while the ward rule says °C. Ask MR to correct it with initials.\nNo value was interpreted or changed.\nWhat checking caught: the AI “cleaned” the log by writing 12:00 in the blank time, deleting one 14:00 row and converting °F to °C. That changed the record without the author, so all three edits were undone and turned into questions.",
+          "prompt": "I work as a registered nurse and I'm practising documentation checks with an invented vital-signs log. This is about the record only.\nUsing only the log and the rules below:\n1) List rows with a missing field, rows that appear more than once, and values written in a different unit from the one the rule requires.\n2) For each issue, give the row and the initials of the person to ask.\n3) Do not fill in, delete, convert or correct anything, and do not say what any value means, whether it is normal or what to do for the patient. If something seems to need a clinical decision, write “for the nurse in charge” and stop there.\nKeep it to a short list I can read on a phone, and tell me what you are unsure about.\n\nVital-signs log, Patient B, 67 (invented). Practice only: values are invented and are not interpreted.\nTime | Temperature | Pulse | Blood pressure | Initials\n08:00 | 36.8 °C | 76 | 124/78 | AL\n10:00 | 36.9 °C | 80 | 126/80 | AL\n(blank) | 37.0 °C | 78 | 122/76 | AL\n14:00 | 36.9 °C | 82 | 128/80 | MR\n14:00 | 36.9 °C | 82 | 128/80 | MR\n16:00 | 98.4 °F | 84 | 126/78 | MR\n18:00 | 36.8 °C | 79 | 124/78 | MR\nInvented ward rule: temperatures are charted in °C; corrections are made only by the person who charted, with their initials.\nSafety rule: list issues only. Do not fill in, change, convert or delete anything, and give no clinical opinion.",
+          "workedExample": "Example (FUTURO example) — issues to raise, Patient B’s practice log:\nRow 3 (AL): no time. Ask AL; do not fill it in.\nRows 4–5 (MR): the 14:00 row appears twice, identical. Ask MR whether it is one reading entered twice; keep both until MR confirms.\nRow 6 (MR): temperature in °F; the ward rule says °C. Ask MR to correct it with initials.\nNo value was interpreted or changed.\nOne-minute check on your phone: 1) Three issues, each with row and initials? 2) Any time, value or unit in the AI’s answer that is not in the original log? Discard it. 3) Any sentence about whether a value is normal or what to do for the patient? Delete it.\nWhat checking caught: the AI wrote 12:00 in the blank time, deleted one 14:00 row and converted °F to °C. That changed the record without its author, so all three edits became questions.",
           "expected": "The AI’s answer, checked by you line by line against the practice material, with a note of anything it got wrong or wasn’t sure about.",
           "commonMistakes": [
             "Letting the AI fill a missing time with a likely guess.",
             "Deleting a repeated row before the person who charted confirms it is a duplicate.",
-            "Asking the AI what the values mean: this exercise is about the record, not about interpreting it."
+            "Asking the AI what the values mean or what to do for the patient: this exercise is about the record, and clinical decisions are never handed to an AI."
           ],
           "checkCriteria": [
             "You found all three issues: missing time, repeated 14:00 row, °F value.",
             "Each issue names the row and the initials of the person to ask.",
             "The original log is unchanged.",
-            "Your list contains no comment on whether any value is normal or not."
+            "Your list contains no comment on whether any value is normal or not.",
+            "Checking activity: you compared the AI’s answer with the original log row by row, and rejected anything it filled in, changed, converted, deleted or interpreted."
           ],
-          "humanResponsibility": "You flag each issue and leave the correction to the person who took the reading, as your facility’s documentation rules say. Real charting and care decisions follow professional nursing rules, your facility’s protocols and authorized clinical sources, and you confirm every value and observation yourself. Patient data never goes into an AI tool your facility hasn’t approved.",
+          "humanResponsibility": "Safety rule: in this practice the AI never fills in missing data, never changes, converts or deletes an entry, and never interprets a value or suggests a clinical action; it only lists documentation issues. You flag each issue and leave the correction to the person who took the reading, as your facility’s documentation rules say. Real charting and care decisions follow professional nursing rules, your facility’s protocols and authorized clinical sources. Patient data never goes into an AI tool your facility hasn’t approved.",
           "privacy": "Never paste real patient names, record numbers or readings into an AI tool your facility hasn’t approved; practice only with invented logs.",
           "transfer": {
             "kind": "simulated_only",
             "text": "Invent a second log for an invented patient with three different problems (for example, missing initials and a blood pressure written as one number) and run your checks."
           },
-          "mobile": "On a phone, paste the table straight into the chat: you don’t need a spreadsheet app. Check the figures with the phone’s calculator.",
+          "mobile": "On a phone, paste the table straight into the chat: you don’t need a spreadsheet app. Check each figure with the phone’s calculator and each text field against the material, line by line.",
           "editorialStatus": "draft",
           "promptChoice": {
             "weak": "Help me with this: record patients' medical information and vital signs."
@@ -1607,7 +1604,7 @@
               "title": "Find out the rules before using AI at work"
             }
           ],
-          "practiceData": "Vital-signs log, Patient B, 67 (invented). Ward 4, Riverside General. All values are invented and are not for interpretation.\nTime | Temperature | Pulse | Blood pressure | Initials\n08:00 | 36.8 °C | 76 | 124/78 | AL\n10:00 | 36.9 °C | 80 | 126/80 | AL\n(blank) | 37.0 °C | 78 | 122/76 | AL\n14:00 | 36.9 °C | 82 | 128/80 | MR\n14:00 | 36.9 °C | 82 | 128/80 | MR\n16:00 | 98.4 °F | 84 | 126/78 | MR\n18:00 | 36.8 °C | 79 | 124/78 | MR\nInvented ward rule: temperatures are charted in °C; corrections are made only by the person who charted, with their initials.",
+          "practiceData": "Vital-signs log, Patient B, 67 (invented). Practice only: values are invented and are not interpreted.\nTime | Temperature | Pulse | Blood pressure | Initials\n08:00 | 36.8 °C | 76 | 124/78 | AL\n10:00 | 36.9 °C | 80 | 126/80 | AL\n(blank) | 37.0 °C | 78 | 122/76 | AL\n14:00 | 36.9 °C | 82 | 128/80 | MR\n14:00 | 36.9 °C | 82 | 128/80 | MR\n16:00 | 98.4 °F | 84 | 126/78 | MR\n18:00 | 36.8 °C | 79 | 124/78 | MR\nInvented ward rule: temperatures are charted in °C; corrections are made only by the person who charted, with their initials.\nSafety rule: list issues only. Do not fill in, change, convert or delete anything, and give no clinical opinion.",
           "steps": [
             "Ask for formulas that only add a flag column, never change the data.",
             "Test them on the log plus three invented rows built to fool them (for example, a time written as “2 pm”).",
@@ -1615,12 +1612,12 @@
           ],
           "order": "try_first",
           "prompt": "I have an invented practice log in [spreadsheet app] with columns [columns]. Give me formulas for a new “flag” column that marks (1) blank times, (2) rows identical to another row, (3) temperatures not written in [unit]. Do not change, convert or interpret any value. Explain each formula and list what it would miss.",
-          "workedExample": "This worked example solves the starting material. Use it as the reference for your own, harder case.\n\nExample (FUTURO example) — issues to raise, Patient B’s practice log:\nRow 3 (AL): no time. Ask AL for the time; do not fill it in.\nRows 4–5 (MR): the 14:00 row appears twice with identical values. Ask MR whether it is one reading entered twice; keep both until MR confirms.\nRow 6 (MR): temperature in °F while the ward rule says °C. Ask MR to correct it with initials.\nNo value was interpreted or changed.\nWhat checking caught: the AI “cleaned” the log by writing 12:00 in the blank time, deleting one 14:00 row and converting °F to °C. That changed the record without the author, so all three edits were undone and turned into questions.",
+          "workedExample": "This worked example solves the starting material. Use it as the reference for your own, harder case.\n\nExample (FUTURO example) — issues to raise, Patient B’s practice log:\nRow 3 (AL): no time. Ask AL; do not fill it in.\nRows 4–5 (MR): the 14:00 row appears twice, identical. Ask MR whether it is one reading entered twice; keep both until MR confirms.\nRow 6 (MR): temperature in °F; the ward rule says °C. Ask MR to correct it with initials.\nNo value was interpreted or changed.\nOne-minute check on your phone: 1) Three issues, each with row and initials? 2) Any time, value or unit in the AI’s answer that is not in the original log? Discard it. 3) Any sentence about whether a value is normal or what to do for the patient? Delete it.\nWhat checking caught: the AI wrote 12:00 in the blank time, deleted one 14:00 row and converted °F to °C. That changed the record without its author, so all three edits became questions.",
           "expected": "What the advanced goal describes, tested on a case you invented, with an answer key you wrote before asking the AI.",
           "commonMistakes": [
             "Letting the AI fill a missing time with a likely guess.",
             "Deleting a repeated row before the person who charted confirms it is a duplicate.",
-            "Asking the AI what the values mean: this exercise is about the record, not about interpreting it."
+            "Asking the AI what the values mean or what to do for the patient: this exercise is about the record, and clinical decisions are never handed to an AI."
           ],
           "checkCriteria": [
             "You wrote the answer key for your invented case before asking the AI.",
@@ -1628,13 +1625,13 @@
             "You can name one thing the method (or the AI) would still miss, and what you check by hand because of it.",
             "A colleague could follow what you built without asking you."
           ],
-          "humanResponsibility": "You flag each issue and leave the correction to the person who took the reading, as your facility’s documentation rules say. Real charting and care decisions follow professional nursing rules, your facility’s protocols and authorized clinical sources, and you confirm every value and observation yourself. Patient data never goes into an AI tool your facility hasn’t approved.",
+          "humanResponsibility": "Safety rule: in this practice the AI never fills in missing data, never changes, converts or deletes an entry, and never interprets a value or suggests a clinical action; it only lists documentation issues. You flag each issue and leave the correction to the person who took the reading, as your facility’s documentation rules say. Real charting and care decisions follow professional nursing rules, your facility’s protocols and authorized clinical sources. Patient data never goes into an AI tool your facility hasn’t approved.",
           "privacy": "Never paste real patient names, record numbers or readings into an AI tool your facility hasn’t approved; practice only with invented logs.",
           "transfer": {
             "kind": "simulated_only",
             "text": "Invent a second log for an invented patient with three different problems (for example, missing initials and a blood pressure written as one number) and run your checks."
           },
-          "mobile": "On a phone, paste the table straight into the chat: you don’t need a spreadsheet app. Check the figures with the phone’s calculator.",
+          "mobile": "On a phone, paste the table straight into the chat: you don’t need a spreadsheet app. Check each figure with the phone’s calculator and each text field against the material, line by line.",
           "editorialStatus": "draft",
           "promptChoice": null,
           "drill": {
@@ -2305,45 +2302,312 @@
       },
       "steps": [
         {
+          "ref": "privacy",
           "kind": "foundation",
           "title": "Your “never paste” list",
           "minutes": 15,
           "deliverable": "A one-page list you keep next to you while practicing.",
           "reason": "Your first step is your “never paste” list.",
-          "ref": "privacy",
-          "id": "w1-a",
-          "week": 1
+          "week": 1,
+          "free": false,
+          "id": "w1-a"
         },
         {
-          "kind": "exercise",
-          "title": "Monitor, record, and report symptoms or changes in patients' conditions. (split into two short sittings if needed)",
-          "minutes": 20,
-          "deliverable": "The AI’s answer, checked by you line by line against the practice material, with a note of anything it got wrong or wasn’t sure about.",
-          "reason": "You said this is part of your work most working days. Starting version: it includes a worked example and a ready instruction.",
-          "ref": "registered-nurse:t4:starter",
-          "id": "w2-a",
-          "week": 2
-        },
-        {
+          "ref": "first_session",
           "kind": "foundation",
-          "title": "Check an answer against a source (split into two short sittings if needed)",
-          "minutes": 20,
+          "title": "Your first guided session with an AI assistant",
+          "minutes": 15,
+          "deliverable": "Five points with your own marks next to them.",
+          "reason": "Before your first task exercise, do the short guided first session: it’s free, in your result.",
+          "week": 2,
+          "free": true,
+          "requires": [
+            "privacy"
+          ],
+          "id": "w2-a"
+        },
+        {
+          "ref": "verify",
+          "kind": "foundation",
+          "title": "Check an answer against a source",
+          "minutes": 10,
           "deliverable": "A three-column table: claim, what the source says, verdict.",
           "reason": "Checking comes before any task practice.",
-          "ref": "verify",
-          "id": "w3-a",
-          "week": 3
+          "week": 3,
+          "part": {
+            "n": 1,
+            "of": 2
+          },
+          "free": false,
+          "requires": [
+            "first_session"
+          ],
+          "id": "w3-a"
         },
         {
+          "ref": "verify",
+          "kind": "foundation",
+          "title": "Check an answer against a source",
+          "minutes": 10,
+          "deliverable": "A three-column table: claim, what the source says, verdict.",
+          "reason": "Checking comes before any task practice.",
+          "week": 4,
+          "part": {
+            "n": 2,
+            "of": 2
+          },
+          "free": false,
+          "requires": [
+            "first_session"
+          ],
+          "id": "w4-a"
+        },
+        {
+          "ref": "review",
           "kind": "review",
           "title": "Week-4 review: keep, change or drop",
-          "minutes": 10,
+          "minutes": 5,
           "deliverable": "A short note: what you practiced, times before and after, which checks caught problems, and the one routine you keep.",
           "reason": "You said a worthwhile month means: feeling confident using ai safely. This is where you check it.",
-          "ref": "review",
-          "id": "w4-a",
-          "week": 4
+          "week": 4,
+          "id": "w4-b"
+        },
+        {
+          "ref": "registered-nurse:t1:starter",
+          "kind": "exercise",
+          "title": "Record patients' medical information and vital signs.",
+          "minutes": 15,
+          "deliverable": "The AI’s answer, checked by you line by line against the practice material, with a note of anything it got wrong or wasn’t sure about.",
+          "reason": "You said this is part of your work most working days. Starting version: it includes a worked example and a ready instruction.",
+          "week": 5,
+          "part": {
+            "n": 1,
+            "of": 2
+          },
+          "free": true,
+          "requires": [
+            "privacy",
+            "first_session",
+            "verify",
+            "verify"
+          ],
+          "id": "w5-a"
+        },
+        {
+          "ref": "registered-nurse:t1:starter",
+          "kind": "exercise",
+          "title": "Record patients' medical information and vital signs.",
+          "minutes": 10,
+          "deliverable": "The AI’s answer, checked by you line by line against the practice material, with a note of anything it got wrong or wasn’t sure about.",
+          "reason": "You said this is part of your work most working days. Starting version: it includes a worked example and a ready instruction.",
+          "week": 6,
+          "part": {
+            "n": 2,
+            "of": 2
+          },
+          "free": true,
+          "requires": [
+            "privacy",
+            "first_session",
+            "verify",
+            "verify"
+          ],
+          "id": "w6-a"
+        },
+        {
+          "ref": "registered-nurse:t4:starter",
+          "kind": "exercise",
+          "title": "Monitor, record, and report symptoms or changes in patients' conditions.",
+          "minutes": 10,
+          "deliverable": "The AI’s answer, checked by you line by line against the practice material, with a note of anything it got wrong or wasn’t sure about.",
+          "reason": "You said this is part of your work most working days. Starting version: it includes a worked example and a ready instruction.",
+          "week": 7,
+          "part": {
+            "n": 1,
+            "of": 2
+          },
+          "free": false,
+          "requires": [
+            "privacy",
+            "first_session",
+            "verify",
+            "verify"
+          ],
+          "id": "w7-a"
+        },
+        {
+          "ref": "registered-nurse:t4:starter",
+          "kind": "exercise",
+          "title": "Monitor, record, and report symptoms or changes in patients' conditions.",
+          "minutes": 10,
+          "deliverable": "The AI’s answer, checked by you line by line against the practice material, with a note of anything it got wrong or wasn’t sure about.",
+          "reason": "You said this is part of your work most working days. Starting version: it includes a worked example and a ready instruction.",
+          "week": 8,
+          "part": {
+            "n": 2,
+            "of": 2
+          },
+          "free": false,
+          "requires": [
+            "privacy",
+            "first_session",
+            "verify",
+            "verify"
+          ],
+          "id": "w8-a"
+        },
+        {
+          "ref": "brief",
+          "kind": "foundation",
+          "title": "Goal, context, format: a clear instruction",
+          "minutes": 15,
+          "deliverable": "Two versions side by side and one saved instruction.",
+          "reason": "Each exercise gives you a ready instruction and shows why each part matters.",
+          "week": 9,
+          "free": false,
+          "requires": [
+            "first_session"
+          ],
+          "id": "w9-a"
+        },
+        {
+          "ref": "registered-nurse:t3:starter",
+          "kind": "exercise",
+          "title": "Maintain accurate, detailed reports and records.",
+          "minutes": 10,
+          "deliverable": "The AI’s answer, checked by you line by line against the practice material, with a note of anything it got wrong or wasn’t sure about.",
+          "reason": "You said this is part of your work every week. Starting version: it includes a worked example and a ready instruction.",
+          "week": 10,
+          "part": {
+            "n": 1,
+            "of": 2
+          },
+          "free": false,
+          "requires": [
+            "privacy",
+            "first_session",
+            "verify",
+            "verify"
+          ],
+          "id": "w10-a"
+        },
+        {
+          "ref": "registered-nurse:t3:starter",
+          "kind": "exercise",
+          "title": "Maintain accurate, detailed reports and records.",
+          "minutes": 10,
+          "deliverable": "The AI’s answer, checked by you line by line against the practice material, with a note of anything it got wrong or wasn’t sure about.",
+          "reason": "You said this is part of your work every week. Starting version: it includes a worked example and a ready instruction.",
+          "week": 11,
+          "part": {
+            "n": 2,
+            "of": 2
+          },
+          "free": false,
+          "requires": [
+            "privacy",
+            "first_session",
+            "verify",
+            "verify"
+          ],
+          "id": "w11-a"
+        },
+        {
+          "ref": "registered-nurse:t4:advanced",
+          "kind": "advanced",
+          "title": "Advanced: Monitor, record, and report symptoms or changes in patients' conditions.",
+          "minutes": 15,
+          "deliverable": "Make the assistant prove its summary: every line must cite its log entry, and a second pass must list anything left out.",
+          "reason": "You did the starting version: now the harder one, on a case you build yourself.",
+          "week": 12,
+          "optional": true,
+          "requires": [
+            "ex:registered-nurse:t4:starter",
+            "brief"
+          ],
+          "id": "w12-a"
         }
+      ],
+      "planner": "plan-3",
+      "perWeek": [
+        15,
+        15,
+        10,
+        15,
+        15,
+        10,
+        10,
+        10,
+        15,
+        10,
+        10,
+        15
+      ],
+      "deferred": [
+        {
+          "ref": "registered-nurse:t1:advanced",
+          "title": "Advanced: Record patients' medical information and vital signs.",
+          "minutes": 35,
+          "reason": "device"
+        },
+        {
+          "ref": "registered-nurse:t4:advanced",
+          "title": "Advanced: Monitor, record, and report symptoms or changes in patients' conditions.",
+          "minutes": 30,
+          "reason": "time"
+        },
+        {
+          "ref": "registered-nurse:t6:starter",
+          "title": "Consult and coordinate with healthcare team members to assess, plan, implement, or evaluate patient care plans.",
+          "minutes": 20,
+          "reason": "time"
+        },
+        {
+          "ref": "routine",
+          "title": "Turn what worked into a routine",
+          "minutes": 20,
+          "reason": "time"
+        },
+        {
+          "ref": "registered-nurse:t3:advanced",
+          "title": "Advanced: Maintain accurate, detailed reports and records.",
+          "minutes": 30,
+          "reason": "time"
+        },
+        {
+          "ref": "registered-nurse:t6:advanced",
+          "title": "Advanced: Consult and coordinate with healthcare team members to assess, plan, implement, or evaluate patient care plans.",
+          "minutes": 30,
+          "reason": "time"
+        },
+        {
+          "ref": "registered-nurse:t1:transfer",
+          "title": "New invented case: Record patients' medical information and vital signs.",
+          "minutes": 20,
+          "reason": "time"
+        },
+        {
+          "ref": "registered-nurse:t4:transfer",
+          "title": "New invented case: Monitor, record, and report symptoms or changes in patients' conditions.",
+          "minutes": 20,
+          "reason": "time"
+        },
+        {
+          "ref": "registered-nurse:t3:transfer",
+          "title": "New invented case: Maintain accurate, detailed reports and records.",
+          "minutes": 20,
+          "reason": "time"
+        },
+        {
+          "ref": "registered-nurse:t6:transfer",
+          "title": "New invented case: Consult and coordinate with healthcare team members to assess, plan, implement, or evaluate patient care plans.",
+          "minutes": 20,
+          "reason": "time"
+        }
+      ],
+      "notes": [],
+      "satisfied": [
+        "policy"
       ]
     },
     "route": [
@@ -2354,7 +2618,7 @@
           "Complete your 4-week plan with invented data.",
           "For each task you practice, note what the AI did well and what it got wrong."
         ],
-        "ifWorks": "You will have your own evidence, not headlines.",
+        "ifWorks": "You have your own evidence, not headlines.",
         "ifNot": "If the results were poor, that is real information about your tasks."
       },
       {

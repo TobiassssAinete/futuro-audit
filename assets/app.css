@@ -1904,3 +1904,107 @@ details.more summary{cursor:pointer;font-weight:700;color:var(--teal);min-height
 .sm-status li{max-width:80ch}
 @media (min-width:860px){.sm-samples{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media print{.sm-banner{background:#fff;border:1px solid var(--print-line)}}
+
+/* Road to 10 · explorador */
+/* Ejemplo completo de cada capacidad (E11): problema, material, instrucción, resultado visible, ajustes y qué revisar.
+   Nada se anima con opacidad; la comparación de instrucciones funciona con botones de radio y CSS, sin JavaScript. */
+.ex-demo{display:block;min-width:0}
+.ex-demo > * + *{margin-top:var(--space-4)}
+.ex-demo-top{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px}
+.ex-demo-k{font-family:var(--font-ui);letter-spacing:0;margin:0}
+.ex-label{margin:0;font-size:12.5px;font-weight:800;padding:3px 10px;border-radius:999px;background:var(--stone);color:var(--ink)}
+.ex-stage-s{min-width:0}
+.ex-stage-s > * + *{margin-top:var(--space-2)}
+.ex-step-h{display:flex;align-items:center;gap:10px;font-family:var(--font-ui);font-size:16px;font-weight:800;letter-spacing:0;margin:0}
+.ex-step-n{flex:none;display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:50%;background:var(--ink);color:var(--paper);font-size:13px}
+.ex-problem{margin:0;font-size:16px;line-height:1.55;max-width:70ch}
+.ex-pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:15px;line-height:1.55}
+.ex-ask{max-width:none;margin-left:0}
+.ex-ask .ex-pre{font-size:15px}
+.ex-result{position:relative;background:var(--white);border:1px solid var(--line);border-left:4px solid var(--teal);border-radius:var(--radius-medium);padding:12px 16px;min-width:0}
+.ex-result > * + *{margin-top:var(--space-3)}
+.ex-tag{margin:0;font-size:12px;font-weight:800;color:var(--teal)}
+.ex-out{margin:0;min-width:0}
+.ex-out-t{margin:0 0 6px;font-size:13.5px;font-weight:800;color:var(--ink)}
+.ex-code{margin:0;max-width:100%;overflow-x:auto;background:var(--ink);color:var(--paper);border-radius:var(--radius-small);padding:12px 14px;font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:13.5px;line-height:1.5;white-space:pre}
+.ex-code:focus-visible{outline-color:var(--moss)}
+.ex-detail .table-wrap,.ex-table-wrap{position:relative;max-width:100%;overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius-small)}
+.ex-table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.45}
+.ex-table th,.ex-table td{text-align:left;vertical-align:top;padding:7px 10px;border-bottom:1px solid var(--line);min-width:6ch}
+.ex-table th{background:var(--paper-deep);font-weight:800;font-size:13px}
+.ex-table tbody tr:last-child td{border-bottom:0}
+.ex-bars{margin:0}
+.ex-bars-unit{font-weight:500;color:var(--muted)}
+.ex-bars ul{list-style:none;padding:0;margin:0;display:grid;gap:4px}
+.ex-bars li{margin:0;display:grid;grid-template-columns:4.5em minmax(0,1fr) 3.5em;align-items:center;gap:8px;font-size:13.5px}
+.ex-bar-g{display:block;width:100%;height:14px;background:var(--paper-deep);border-radius:2px}
+.ex-bar-g rect{fill:var(--teal)}
+.ex-bar-v{text-align:right;font-variant-numeric:tabular-nums;font-weight:700}
+.ex-bars-note{margin:6px 0 0;font-size:13px;color:var(--muted)}
+.ex-steps{list-style:none;padding:0;margin:0;display:grid;gap:8px;counter-reset:exs}
+.ex-steps li{margin:0;position:relative;border:1px solid var(--line);border-radius:var(--radius-small);padding:10px 12px;background:var(--surface);min-width:0}
+.ex-steps-t{margin:0 0 4px;font-weight:800;font-size:15px}
+.ex-steps-m{margin:6px 0 0;font-size:14px;line-height:1.5}
+.ex-kind{display:inline-block;margin-bottom:6px;font-size:12px;font-weight:800;padding:2px 8px;border-radius:999px;background:var(--stone);color:var(--ink)}
+.ex-step-ai{border-left:4px solid var(--teal)}
+.ex-step-ai .ex-kind{background:var(--ev-source)}
+.ex-step-rule{border-left:4px solid var(--stone)}
+.ex-step-person{border-left:4px solid var(--copper)}
+.ex-pair{display:grid;grid-template-columns:minmax(0,1fr);gap:10px}
+.ex-pair > div{border:1px solid var(--line);border-radius:var(--radius-small);padding:10px 12px;min-width:0}
+.ex-pair-before{background:var(--paper-deep)}
+.ex-pair-after{background:var(--surface)}
+.ex-sources ol{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.ex-sources li{margin:0;font-size:14.5px;line-height:1.5}
+.ex-sources-ref{font-weight:800;color:var(--teal)}
+.ex-sources-says{color:var(--muted)}
+.ex-sources-note{margin:0 0 8px;font-size:13px;font-weight:700;background:var(--paper-deep);border-radius:var(--radius-small);padding:6px 10px}
+.ex-picture{margin:0;border:2px dashed var(--line);border-radius:var(--radius-medium);padding:12px 14px;background:var(--paper-deep)}
+.ex-picture-k{margin:0 0 6px;font-size:12px;font-weight:800;color:var(--teal)}
+.ex-screen{border:2px solid var(--ink);border-radius:var(--radius-medium);overflow:hidden}
+.ex-screen-bar{margin:0;background:var(--ink);color:var(--paper);font-size:13px;font-weight:700;padding:6px 12px}
+.ex-screen-k{font-weight:800;color:var(--moss)}
+.ex-screen .ex-pre{padding:10px 12px;font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:13.5px}
+.ex-cmp{border:1px solid var(--line);border-radius:var(--radius-medium);padding:10px 12px 14px;margin-left:0;margin-right:0;min-width:0}
+.ex-cmp-legend{font-size:13.5px;font-weight:800;padding:0 6px}
+.ex-cmp-r{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0,0,0,0);border:0}
+.ex-cmp-tabs{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 var(--space-3)}
+.ex-cmp-tabs label{display:inline-flex;align-items:center;min-height:44px;padding:8px 14px;border:1px solid var(--ink);border-radius:999px;font-size:14.5px;font-weight:700;cursor:pointer;background:var(--white);color:var(--ink)}
+.ex-cmp-r1:checked ~ .ex-cmp-tabs .ex-cmp-l1,.ex-cmp-r2:checked ~ .ex-cmp-tabs .ex-cmp-l2{background:var(--ink);color:var(--paper)}
+.ex-cmp-r1:focus-visible ~ .ex-cmp-tabs .ex-cmp-l1,.ex-cmp-r2:focus-visible ~ .ex-cmp-tabs .ex-cmp-l2{outline:3px solid var(--focus);outline-offset:3px}
+.ex-cmp-p > * + *{margin-top:var(--space-4)}
+.ex-cmp-r1:checked ~ .ex-cmp-p2,.ex-cmp-r2:checked ~ .ex-cmp-p1{display:none}
+.ex-why-k,.ex-revised-k{margin-top:var(--space-3)}
+.ex-why{margin:0;font-size:15px;line-height:1.55;max-width:70ch}
+.ex-checks ul{margin:0;padding-left:1.2em}
+.ex-checks li{margin:0 0 6px;font-size:15px;line-height:1.5}
+.ex-k-next{margin-top:var(--space-3)}
+.ex-demo-foot{margin:var(--space-4) 0 0}
+@media (min-width:720px){.ex-pair{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media print{.ex-cmp-p1,.ex-cmp-p2{display:block !important}.ex-cmp-tabs{display:none}.ex-code{background:#fff;color:#000;border:1px solid var(--line);white-space:pre-wrap}}
+@media (max-width:520px){.ex-demo{padding:12px 10px}.ex-cmp{padding:8px 8px 12px}.ex-result{padding:10px}.ex-result .ex-pair > div{padding:8px}}
+
+/* Road to 10 · actividades demostradas y plan */
+.rd-checks { margin-block: 2.5rem; }
+.ck-list { list-style: none; padding: 0; display: grid; gap: .5rem; }
+.ck-item details { border: 1px solid var(--line, #d9d4c7); border-radius: 10px; padding: .75rem 1rem; }
+.ck-item summary { cursor: pointer; display: grid; gap: .25rem; min-height: 44px; }
+.ck-state { font-size: .8rem; font-weight: 600; letter-spacing: .02em; }
+.ck-correct .ck-state { color: var(--ok, #2f6b3a); }
+.ck-incorrect .ck-state { color: var(--warn, #8a4b0f); }
+.ck-not_observed .ck-state { color: var(--muted, #5b5b53); }
+.air-later { margin-top: 1.5rem; }
+.air-later > summary { cursor: pointer; font-weight: 600; min-height: 44px; display: flex; align-items: center; }
+.air-plan-notes { padding-left: 1.1rem; }
+.id-hero-open .id-text { max-width: 40rem; }
+/* Road to 10 · Hoy: la siguiente actividad arriba del programa */
+.today { margin-top: var(--space-5); padding: var(--space-5); border: 1px solid var(--ink-line); border-radius: var(--radius-medium); max-width: 46rem; }
+.today-k { color: var(--ink-muted); font-size: .9rem; margin: 0 0 var(--space-2); }
+.today-title { font-size: clamp(1.25rem, 4vw, 1.75rem); margin: 0 0 var(--space-3); }
+.today-line { margin: 0 0 var(--space-2); }
+.hero-free { margin-top: var(--space-3); }
+@media (max-width: 640px) { .air-hero .hero-lead { font-size: 1.02rem; } .today { padding: var(--space-4); } }
+/* Road to 10 · oferta como transformación */
+.offer-transform { border-top: 1px solid var(--print-line); padding-top: var(--space-5); }
+.ot-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: var(--space-4) var(--space-6); margin-block: var(--space-4); }
+.ot-grid ul { padding-left: 1.1rem; margin: var(--space-2) 0 0; }

@@ -28,13 +28,13 @@
     },
     {
       "item": "ws_problem",
-      "question": "A problem lands that nobody quite knows how to solve. What do you do first?",
+      "question": "When a new problem lands and nobody quite knows how to solve it, what do you usually do first? Think of what you normally do, not the ideal.",
       "value": "builder",
       "answer": "I put together a first solution, even an imperfect one, to see whether it works."
     },
     {
       "item": "ws_afternoon",
-      "question": "You have a free afternoon to improve something about your work. What do you use it for?",
+      "question": "When you get some free time to improve something in your work, what do you usually spend it on?",
       "value": "explorer",
       "answer": "Trying a tool or a method I do not know yet."
     },
@@ -58,9 +58,9 @@
     },
     {
       "item": "ws_team",
-      "question": "In a team, why do people usually come to you?",
+      "question": "In a team, which part of the work do you usually take on without being asked?",
       "value": "builder",
-      "answer": "Because I make things exist: I get them started."
+      "answer": "Getting pending things started."
     },
     {
       "item": "ws_setback",
@@ -70,7 +70,7 @@
     },
     {
       "item": "ws_add",
-      "question": "If you could add just one thing to your work next year, what would it be?",
+      "question": "When you can choose how to spend your work time, what kind of task do you usually pick?",
       "value": null,
       "answer": "Not sure / doesn't apply"
     },
@@ -252,9 +252,9 @@
     "locale": "en",
     "market": "us",
     "versions": {
-      "instrument": "air-3",
+      "instrument": "air-4",
       "engine": "air-engine-2",
-      "catalog": "air-cat-2026-12-02.de708ad6+preview"
+      "catalog": "air-cat-2026-12-03.4f99a5b7+preview"
     },
     "status": "complete",
     "limits": [],
@@ -266,7 +266,7 @@
       "situation": "between",
       "years": "y3_10"
     },
-    "headline": "With 3 to 10 years of experience, people at work count on you for communicating with people and reading the real context of a problem. That is where this plan starts.",
+    "headline": "With 3 to 10 years of experience, you said people at work count on you for communicating with people and reading the real context of a problem. That is where this plan starts.",
     "strengths": [
       {
         "id": "st_people",
@@ -355,7 +355,7 @@
         "modeLabel": "AI can prepare a first version",
         "assist": "An AI assistant can propose a folder structure that covers paper and digital files, a naming rule, and a week-by-week plan with owners up to the review date.",
         "human": "You check the plan against your organization’s retention and signature rules, decide what may be scanned or must stay on paper, and agree dates with the people who will do the work.",
-        "advantage": "You already organize how work gets done: turning this into a routine will come naturally.",
+        "advantage": "You said people count on you to organize how work gets done: that can help when turning this task into a routine.",
         "skills": [
           {
             "skill": "procedure",
@@ -468,7 +468,7 @@
         "solving practical problems on the spot"
       ],
       "say": [
-        "I’m practising with AI assistants on tasks from my work, such as set up and manage paper or electronic filing systems, recording information, updating paperwork, or maintaining documents, such as attendance records, correspondence, or other material, using invented data and checking every result myself.",
+        "I’m practicing with AI assistants on tasks from my work, such as set up and manage paper or electronic filing systems, recording information, updating paperwork, or maintaining documents, such as attendance records, correspondence, or other material, using invented data and checking every result myself.",
         "Before using an AI tool at work, I ask which tools are approved and what information must stay out of them."
       ]
     },
@@ -476,14 +476,14 @@
       "profile": {
         "key": "judgment_first",
         "name": "Judgment first",
-        "line": "Little use, a lot of craft. You start from what you already know how to judge."
+        "line": "You said you have used AI little or not at all, and that at work people often rely on you to spot errors. Your plan starts from there: checking."
       },
       "open": [
         {
           "id": "judgment_first",
-          "topic": "Where you really start from",
-          "title": "You already have the part that takes longest to learn",
-          "body": "You have hardly used AI, and at the same time you said people rely on you to spot errors and decide whether work is ready. Writing a good instruction is learned by practising a few times. Judging whether an answer is any good depends on knowing the work, and you already do. Your starting point is better than it looks from outside.",
+          "topic": "Where you start from",
+          "title": "Your starting point: checking work, something you already do",
+          "body": "You said you have used AI little or not at all, and that at work people often rely on you to spot errors and decide whether something is ready. Judging an AI answer draws partly on knowing the work, so that practice can be your starting point. It is not the same thing, though: AI makes its own kinds of mistakes (invented figures, dates or sources), and spotting them takes practice. What your answers say you have not practiced yet is giving an AI instructions.",
           "from": [
             {
               "q": "How often you use an AI assistant",
@@ -498,8 +498,8 @@
         {
           "id": "work_mix",
           "topic": "Your work, from the inside",
-          "title": "Most of your work does not happen on a screen",
-          "body": "Of the 4 tasks you do every week or more, in 1 an assistant could prepare a first version, in 1 it could help if someone verifies and 2 depend on being there in person. There, AI helps at the edges (recording, summarising, preparing), not at the centre. Your programme does not promise to change what does not change. That classification is FUTURO’s editorial proposal, in review.",
+          "title": "Many of your frequent tasks depend on being there in person",
+          "body": "Of the 4 tasks you marked as weekly or daily, in 1 an assistant could prepare a first version, in 1 it could help if someone verifies and 2 depend on being there in person. In that kind of task, AI usually helps with what surrounds the work (recording, summarizing, preparing), not with the moment you are there. Your program does not promise to change that part. How each task is classified is FUTURO’s editorial proposal, still under review; what you said is only how often you do it.",
           "from": [
             {
               "q": "Your tasks",
@@ -510,14 +510,14 @@
       ],
       "locked": [
         {
-          "topic": "What your way of learning asks for",
+          "topic": "How you said you prefer to learn",
           "from": [
             "How you prefer to learn",
             "Time you have each week"
           ]
         },
         {
-          "topic": "What you are really after",
+          "topic": "What you said you are after",
           "from": [
             "What you want from the next three months",
             "What would make next month worth it"
@@ -538,9 +538,6 @@
       ]
     },
     "profile": {
-      "status": "blend",
-      "primary": "explorer",
-      "secondary": "builder",
       "answered": 6,
       "counts": {
         "analyst": 0,
@@ -552,15 +549,22 @@
         "specialist": 0,
         "explorer": 3
       },
+      "tieBreak": null,
+      "method": "profiles-2",
+      "considered": 12,
+      "margin": 0,
+      "status": "open",
+      "primary": null,
+      "secondary": null,
       "because": [
         {
           "profile": "builder",
-          "q": "A problem lands that nobody quite knows how to solve. What do you do first?",
+          "q": "When a new problem lands and nobody quite knows how to solve it, what do you usually do first? Think of what you normally do, not the ideal.",
           "a": "I put together a first solution, even an imperfect one, to see whether it works."
         },
         {
           "profile": "explorer",
-          "q": "You have a free afternoon to improve something about your work. What do you use it for?",
+          "q": "When you get some free time to improve something in your work, what do you usually spend it on?",
           "a": "Trying a tool or a method I do not know yet."
         },
         {
@@ -575,8 +579,8 @@
         },
         {
           "profile": "builder",
-          "q": "In a team, why do people usually come to you?",
-          "a": "Because I make things exist: I get them started."
+          "q": "In a team, which part of the work do you usually take on without being asked?",
+          "a": "Getting pending things started."
         },
         {
           "profile": "builder",
@@ -584,7 +588,10 @@
           "a": "Try another version straight away."
         }
       ],
-      "tieBreak": null
+      "tendencies": [
+        "builder",
+        "explorer"
+      ]
     },
     "field": [
       {
@@ -699,7 +706,8 @@
       ]
     },
     "eligibleForSale": true,
-    "disclaimer": "Self-reported, descriptive and educational. It is not a validated test, does not measure ability and does not predict whether you will keep or lose a job."
+    "checks": null,
+    "disclaimer": "Self-reported, descriptive and educational. It is not a validated test, does not measure ability and makes no prediction about your job."
   },
   "fullProgramme": {
     "assessment": "ai_readiness",
@@ -708,9 +716,9 @@
     "locale": "en",
     "market": "us",
     "versions": {
-      "instrument": "air-3",
+      "instrument": "air-4",
       "engine": "air-engine-2",
-      "catalog": "air-cat-2026-12-02.de708ad6+preview"
+      "catalog": "air-cat-2026-12-03.4f99a5b7+preview"
     },
     "public": {
       "assessment": "ai_readiness",
@@ -719,9 +727,9 @@
       "locale": "en",
       "market": "us",
       "versions": {
-        "instrument": "air-3",
+        "instrument": "air-4",
         "engine": "air-engine-2",
-        "catalog": "air-cat-2026-12-02.de708ad6+preview"
+        "catalog": "air-cat-2026-12-03.4f99a5b7+preview"
       },
       "status": "complete",
       "limits": [],
@@ -733,7 +741,7 @@
         "situation": "between",
         "years": "y3_10"
       },
-      "headline": "With 3 to 10 years of experience, people at work count on you for communicating with people and reading the real context of a problem. That is where this plan starts.",
+      "headline": "With 3 to 10 years of experience, you said people at work count on you for communicating with people and reading the real context of a problem. That is where this plan starts.",
       "strengths": [
         {
           "id": "st_people",
@@ -822,7 +830,7 @@
           "modeLabel": "AI can prepare a first version",
           "assist": "An AI assistant can propose a folder structure that covers paper and digital files, a naming rule, and a week-by-week plan with owners up to the review date.",
           "human": "You check the plan against your organization’s retention and signature rules, decide what may be scanned or must stay on paper, and agree dates with the people who will do the work.",
-          "advantage": "You already organize how work gets done: turning this into a routine will come naturally.",
+          "advantage": "You said people count on you to organize how work gets done: that can help when turning this task into a routine.",
           "skills": [
             {
               "skill": "procedure",
@@ -935,7 +943,7 @@
           "solving practical problems on the spot"
         ],
         "say": [
-          "I’m practising with AI assistants on tasks from my work, such as set up and manage paper or electronic filing systems, recording information, updating paperwork, or maintaining documents, such as attendance records, correspondence, or other material, using invented data and checking every result myself.",
+          "I’m practicing with AI assistants on tasks from my work, such as set up and manage paper or electronic filing systems, recording information, updating paperwork, or maintaining documents, such as attendance records, correspondence, or other material, using invented data and checking every result myself.",
           "Before using an AI tool at work, I ask which tools are approved and what information must stay out of them."
         ]
       },
@@ -943,14 +951,14 @@
         "profile": {
           "key": "judgment_first",
           "name": "Judgment first",
-          "line": "Little use, a lot of craft. You start from what you already know how to judge."
+          "line": "You said you have used AI little or not at all, and that at work people often rely on you to spot errors. Your plan starts from there: checking."
         },
         "open": [
           {
             "id": "judgment_first",
-            "topic": "Where you really start from",
-            "title": "You already have the part that takes longest to learn",
-            "body": "You have hardly used AI, and at the same time you said people rely on you to spot errors and decide whether work is ready. Writing a good instruction is learned by practising a few times. Judging whether an answer is any good depends on knowing the work, and you already do. Your starting point is better than it looks from outside.",
+            "topic": "Where you start from",
+            "title": "Your starting point: checking work, something you already do",
+            "body": "You said you have used AI little or not at all, and that at work people often rely on you to spot errors and decide whether something is ready. Judging an AI answer draws partly on knowing the work, so that practice can be your starting point. It is not the same thing, though: AI makes its own kinds of mistakes (invented figures, dates or sources), and spotting them takes practice. What your answers say you have not practiced yet is giving an AI instructions.",
             "from": [
               {
                 "q": "How often you use an AI assistant",
@@ -965,8 +973,8 @@
           {
             "id": "work_mix",
             "topic": "Your work, from the inside",
-            "title": "Most of your work does not happen on a screen",
-            "body": "Of the 4 tasks you do every week or more, in 1 an assistant could prepare a first version, in 1 it could help if someone verifies and 2 depend on being there in person. There, AI helps at the edges (recording, summarising, preparing), not at the centre. Your programme does not promise to change what does not change. That classification is FUTURO’s editorial proposal, in review.",
+            "title": "Many of your frequent tasks depend on being there in person",
+            "body": "Of the 4 tasks you marked as weekly or daily, in 1 an assistant could prepare a first version, in 1 it could help if someone verifies and 2 depend on being there in person. In that kind of task, AI usually helps with what surrounds the work (recording, summarizing, preparing), not with the moment you are there. Your program does not promise to change that part. How each task is classified is FUTURO’s editorial proposal, still under review; what you said is only how often you do it.",
             "from": [
               {
                 "q": "Your tasks",
@@ -977,14 +985,14 @@
         ],
         "locked": [
           {
-            "topic": "What your way of learning asks for",
+            "topic": "How you said you prefer to learn",
             "from": [
               "How you prefer to learn",
               "Time you have each week"
             ]
           },
           {
-            "topic": "What you are really after",
+            "topic": "What you said you are after",
             "from": [
               "What you want from the next three months",
               "What would make next month worth it"
@@ -1005,9 +1013,6 @@
         ]
       },
       "profile": {
-        "status": "blend",
-        "primary": "explorer",
-        "secondary": "builder",
         "answered": 6,
         "counts": {
           "analyst": 0,
@@ -1019,15 +1024,22 @@
           "specialist": 0,
           "explorer": 3
         },
+        "tieBreak": null,
+        "method": "profiles-2",
+        "considered": 12,
+        "margin": 0,
+        "status": "open",
+        "primary": null,
+        "secondary": null,
         "because": [
           {
             "profile": "builder",
-            "q": "A problem lands that nobody quite knows how to solve. What do you do first?",
+            "q": "When a new problem lands and nobody quite knows how to solve it, what do you usually do first? Think of what you normally do, not the ideal.",
             "a": "I put together a first solution, even an imperfect one, to see whether it works."
           },
           {
             "profile": "explorer",
-            "q": "You have a free afternoon to improve something about your work. What do you use it for?",
+            "q": "When you get some free time to improve something in your work, what do you usually spend it on?",
             "a": "Trying a tool or a method I do not know yet."
           },
           {
@@ -1042,8 +1054,8 @@
           },
           {
             "profile": "builder",
-            "q": "In a team, why do people usually come to you?",
-            "a": "Because I make things exist: I get them started."
+            "q": "In a team, which part of the work do you usually take on without being asked?",
+            "a": "Getting pending things started."
           },
           {
             "profile": "builder",
@@ -1051,7 +1063,10 @@
             "a": "Try another version straight away."
           }
         ],
-        "tieBreak": null
+        "tendencies": [
+          "builder",
+          "explorer"
+        ]
       },
       "field": [
         {
@@ -1166,20 +1181,21 @@
         ]
       },
       "eligibleForSale": true,
-      "disclaimer": "Self-reported, descriptive and educational. It is not a validated test, does not measure ability and does not predict whether you will keep or lose a job."
+      "checks": null,
+      "disclaimer": "Self-reported, descriptive and educational. It is not a validated test, does not measure ability and makes no prediction about your job."
     },
     "reading": {
       "profile": {
         "key": "judgment_first",
         "name": "Judgment first",
-        "line": "Little use, a lot of craft. You start from what you already know how to judge."
+        "line": "You said you have used AI little or not at all, and that at work people often rely on you to spot errors. Your plan starts from there: checking."
       },
       "insights": [
         {
           "id": "judgment_first",
-          "topic": "Where you really start from",
-          "title": "You already have the part that takes longest to learn",
-          "body": "You have hardly used AI, and at the same time you said people rely on you to spot errors and decide whether work is ready. Writing a good instruction is learned by practising a few times. Judging whether an answer is any good depends on knowing the work, and you already do. Your starting point is better than it looks from outside.",
+          "topic": "Where you start from",
+          "title": "Your starting point: checking work, something you already do",
+          "body": "You said you have used AI little or not at all, and that at work people often rely on you to spot errors and decide whether something is ready. Judging an AI answer draws partly on knowing the work, so that practice can be your starting point. It is not the same thing, though: AI makes its own kinds of mistakes (invented figures, dates or sources), and spotting them takes practice. What your answers say you have not practiced yet is giving an AI instructions.",
           "from": [
             {
               "q": "How often you use an AI assistant",
@@ -1190,26 +1206,26 @@
               "a": "Often"
             }
           ],
-          "action": "Your plan uses that judgment from day one: every exercise ends in a check that you do."
+          "action": "Your plan builds on that from the first exercise: each one ends with a check that you do."
         },
         {
           "id": "work_mix",
           "topic": "Your work, from the inside",
-          "title": "Most of your work does not happen on a screen",
-          "body": "Of the 4 tasks you do every week or more, in 1 an assistant could prepare a first version, in 1 it could help if someone verifies and 2 depend on being there in person. There, AI helps at the edges (recording, summarising, preparing), not at the centre. Your programme does not promise to change what does not change. That classification is FUTURO’s editorial proposal, in review.",
+          "title": "Many of your frequent tasks depend on being there in person",
+          "body": "Of the 4 tasks you marked as weekly or daily, in 1 an assistant could prepare a first version, in 1 it could help if someone verifies and 2 depend on being there in person. In that kind of task, AI usually helps with what surrounds the work (recording, summarizing, preparing), not with the moment you are there. Your program does not promise to change that part. How each task is classified is FUTURO’s editorial proposal, still under review; what you said is only how often you do it.",
           "from": [
             {
               "q": "Your tasks",
               "a": "4 done weekly or more"
             }
           ],
-          "action": "The task comparison in your programme orders them by where it pays to start."
+          "action": "The task comparison in your program orders them by where it pays to start."
         },
         {
           "id": "learning_fit",
-          "topic": "What your way of learning asks for",
-          "title": "You want to understand first, then try",
-          "body": "You prefer to see how it is done before trying, and you have this much time: “2 hours a week or more”. That is why in your exercises the worked example comes first and the practice after.",
+          "topic": "How you said you prefer to learn",
+          "title": "You prefer to understand first, then try",
+          "body": "You said you prefer to see how it is done before trying, and that you have this much time: “2 hours a week or more”. That is why your exercises suggest reading the worked example first and practicing after.",
           "from": [
             {
               "q": "How you prefer to learn",
@@ -1220,13 +1236,13 @@
               "a": "2 hours a week or more"
             }
           ],
-          "action": "Your 4-week plan is cut to that size, and you can change it whenever you want."
+          "action": "Your 4-week plan is sized to that time, and you can change it whenever you want."
         },
         {
           "id": "motive",
-          "topic": "What you are really after",
-          "title": "What you are after is seeing your options",
-          "body": "For the next three months you chose “Move toward a different role”, and for next month, “A clearer view of my options”. Seeing options starts with being able to say precisely what you do today. Your field already puts that in order.",
+          "topic": "What you said you are after",
+          "title": "What you chose for next month: seeing your options",
+          "body": "For the next three months you chose “Move toward a different role”, and for next month, “A clearer view of my options”. A useful first step is describing precisely what you do today; your task map puts that in order from what you marked.",
           "from": [
             {
               "q": "What you want from the next three months",
@@ -1237,33 +1253,33 @@
               "a": "A clearer view of my options"
             }
           ],
-          "action": "Your 90-day route ends in a review against that goal."
+          "action": "The week-4 review in your plan comes back to that goal, so you can check it against what happened."
         },
         {
           "id": "not_delegated",
           "topic": "What is not delegated",
-          "title": "What people rely on you for stays yours",
-          "body": "Of everything we asked, what people rely on you for most is this: explaining, calming or persuading. That work happens between people: an assistant can help you prepare what to say, but you are the one in the conversation.",
+          "title": "Your highest-rated strength, and the part you do not hand off",
+          "body": "Of the strengths we asked about, the one you rated highest (people rely on you for it often or more) is this: explaining, calming or persuading. That work happens between people: an assistant can help you prepare what to say, but you are the one in the conversation.",
           "from": [
             {
               "q": "Explaining, calming or persuading",
               "a": "It's a big part of my role"
             }
           ],
-          "action": "Every task card in your programme marks which part stays yours."
+          "action": "Every task card in your program marks which part stays with you."
         },
         {
           "id": "unknowns",
           "topic": "What you do not know yet",
           "title": "What you do not know yet, and why it matters to say so",
-          "body": "You answered “Not sure” to one question: knowing what not to paste into an AI tool. That does not count against you and was not turned into a zero. It does say where it is not worth starting blind.",
+          "body": "You answered “Not sure” to one question: knowing what not to paste into an AI tool. That does not count against you and was not turned into a zero. It does mark points worth finding out about before you rely on them.",
           "from": [
             {
               "q": "Knowing what not to paste into an AI tool",
               "a": "Not sure"
             }
           ],
-          "action": "The plan treats those points as unknown and deals with them first."
+          "action": "The plan does not take those points for granted: for each one it picks the most cautious or most supported option."
         }
       ]
     },
@@ -1286,20 +1302,24 @@
           "minutes": 15
         },
         {
-          "title": "Create, maintain, and enter information into databases.",
-          "minutes": 25
+          "title": "Your first guided session with an AI assistant",
+          "minutes": 15
         },
         {
           "title": "Check an answer against a source",
           "minutes": 20
         },
         {
-          "title": "Explore: Chat assistants",
+          "title": "Goal, context, format: a clear instruction",
           "minutes": 15
         },
         {
-          "title": "Advanced: Set up and manage paper or electronic filing systems, recording information, updating paperwork, or maintaining documents, such as attendance records, correspondence, or other material.",
-          "minutes": 30
+          "title": "Set up and manage paper or electronic filing systems, recording information, updating paperwork, or maintaining documents, such as attendance records, correspondence, or other material.",
+          "minutes": 20
+        },
+        {
+          "title": "Create, maintain, and enter information into databases.",
+          "minutes": 25
         }
       ],
       "ninetyDays": "In 90 days: Talk to someone in the role"
@@ -1317,7 +1337,7 @@
         "modeLabel": "AI can prepare a first version",
         "assist": "An AI assistant can propose a folder structure that covers paper and digital files, a naming rule, and a week-by-week plan with owners up to the review date.",
         "human": "You check the plan against your organization’s retention and signature rules, decide what may be scanned or must stay on paper, and agree dates with the people who will do the work.",
-        "advantage": "You already organize how work gets done: turning this into a routine will come naturally.",
+        "advantage": "You said people count on you to organize how work gets done: that can help when turning this task into a routine.",
         "skills": [
           {
             "skill": "procedure",
@@ -1351,7 +1371,7 @@
         "modeLabel": "AI can help, if you verify",
         "assist": "An AI assistant can find likely duplicates, flag emails without an “@”, spot dates in mixed formats and suggest formulas or validation rules for the table.",
         "human": "You decide which rows are really the same person, never invent a missing email or a date, and check each change row by row on a copy before the shared table is touched.",
-        "advantage": "You already catch errors and judge quality: the checking step is where you add the most.",
+        "advantage": "You said people rely on you to catch errors and judge quality: in this task, that applies to the checking step.",
         "skills": [
           {
             "skill": "digital",
@@ -1383,9 +1403,9 @@
         },
         "mode": "assist",
         "modeLabel": "AI can prepare a first version",
-        "assist": "An AI assistant can explain mail merge step by step for your version of the word processor, suggest which columns the letter needs and write a short checklist for the final print.",
-        "human": "You try every step on a copy with a few rows, check that menu names match your version, preview several letters before printing all 60, and decide what to do with incomplete rows.",
-        "advantage": "People count on you to communicate: you decide tone and what is said, AI only drafts.",
+        "assist": "An AI assistant can explain mail merge step by step for the program you use, list the rows with blank fields and write a short checklist for the test print and the final print.",
+        "human": "You try every step on a copy with a few rows, check that menu names match your program and version, preview every row with a blank field, print or send only the letters whose data is complete, and keep the held letters on a separate list until someone confirms the missing data.",
+        "advantage": "You said people count on you to communicate: you decide the tone and what is said; AI only drafts.",
         "skills": [
           {
             "skill": "digital",
@@ -1424,7 +1444,7 @@
         "modeLabel": "AI can prepare a first version",
         "assist": "An AI assistant can read all 14 messages at once, list each decision with the message it comes from, and draft a short update for each person who needs it.",
         "human": "You check that each point reflects the latest message on that topic, not an earlier one, and you confirm money and commitments with the people involved before passing them on.",
-        "advantage": "You read the real context behind a problem: that is exactly what an AI summary misses.",
+        "advantage": "You said people rely on you to read the real context behind a problem: that is what an AI summary can miss.",
         "skills": [
           {
             "skill": "verify",
@@ -1458,7 +1478,7 @@
         "modeLabel": "Yours; AI at most helps prepare",
         "assist": "The core of this task is your presence and judgment. An AI assistant can at most help you prepare: a checklist, talking points or a rehearsal.",
         "human": "You do it, you decide, and you are accountable for it.",
-        "advantage": "People count on you to communicate: you decide tone and what is said, AI only drafts.",
+        "advantage": "You said people count on you to communicate: you decide the tone and what is said; AI only drafts.",
         "skills": [],
         "exerciseId": null,
         "archetype": "people",
@@ -1481,7 +1501,7 @@
         "modeLabel": "Yours; AI at most helps prepare",
         "assist": "The core of this task is your presence and judgment. An AI assistant can at most help you prepare: a checklist, talking points or a rehearsal.",
         "human": "You do it, you decide, and you are accountable for it.",
-        "advantage": "People count on you to communicate: you decide tone and what is said, AI only drafts.",
+        "advantage": "You said people count on you to communicate: you decide the tone and what is said; AI only drafts.",
         "skills": [],
         "exerciseId": null,
         "archetype": "people",
@@ -1701,7 +1721,7 @@
             "kind": "simulated_only",
             "text": "Invent a 15-row table with the errors you see most (spaces, uppercase emails, old phones) and run the full check."
           },
-          "mobile": "On a phone, paste the table straight into the chat: you don’t need a spreadsheet app. Check the figures with the phone’s calculator.",
+          "mobile": "On a phone, paste the table straight into the chat: you don’t need a spreadsheet app. Check each figure with the phone’s calculator and each text field against the material, line by line.",
           "editorialStatus": "draft",
           "promptChoice": {
             "weak": "Help me with this: create, maintain, and enter information into databases."
@@ -1773,7 +1793,7 @@
             "kind": "simulated_only",
             "text": "Invent a 15-row table with the errors you see most (spaces, uppercase emails, old phones) and run the full check."
           },
-          "mobile": "On a phone, paste the table straight into the chat: you don’t need a spreadsheet app. Check the figures with the phone’s calculator.",
+          "mobile": "On a phone, paste the table straight into the chat: you don’t need a spreadsheet app. Check each figure with the phone’s calculator and each text field against the material, line by line.",
           "editorialStatus": "draft",
           "promptChoice": null,
           "drill": {
@@ -1815,7 +1835,7 @@
               "title": "Your “never paste” list"
             }
           ],
-          "practiceData": "Letter (invented): “Dear [Title] [Last name], Fernhill Engineering will close for its annual systems upgrade on Friday, May 15. Site teams are not affected. If you have a delivery planned for that day, please contact Priya Nandi. Kind regards, Fernhill Engineering.”\nFirst 6 of the 60 client rows (invented), columns: Title | First name | Last name | Company | Address | City\n1. Ms | Helen | Osei | Marlow Homes | 14 Quarry Lane | Ridgeway\n2. Mr | Ben | Castell | Castell Concrete | Unit 3, Mill Yard | Eastbrook\n3. (blank) | Sami | Rautio | Northgate Water | 2 Weir Road | Northgate\n4. Dr | Ines | Faro | Faro Architects | (blank) | Ridgeway\n5. Mr | Owen | O’Leary-Tate | Tate Glazing | 88 Harbour Street, Floor 2 | Port Marren\n6. Ms | Lucia | Brennan | (blank) | 7 Forge Close | Eastbrook",
+          "practiceData": "Letter (invented): “Dear [Title] [Last name], Fernhill Engineering will close for its annual systems upgrade on Friday, May 15. Site teams are not affected. If you have a delivery planned for that day, please contact Priya Nandi. Kind regards, Fernhill Engineering.”\nOffice rule (invented): no title → the greeting uses first name and last name (“Dear Sami Rautio,”). No address or no city → the letter is held: it is not printed or sent, and it goes on a list of held letters until someone confirms the data. No company → the letter goes out (the company is not in the letter).\nBlank fields: what an empty merge field prints depends on the program and its version (nothing and a double space, an empty line, or the field name). Don’t assume it: check it in the preview.\nFull list of the 60 clients (invented), as CSV; an empty cell is a blank field:\nN,Title,First name,Last name,Company,Address,City\n1,Ms,Helen,Osei,Marlow Homes,14 Quarry Lane,Ridgeway\n2,Mr,Ben,Castell,Castell Concrete,\"Unit 3, Mill Yard\",Eastbrook\n3,,Sami,Rautio,Northgate Water,2 Weir Road,Northgate\n4,Dr,Ines,Faro,Faro Architects,,Ridgeway\n5,Mr,Owen,O’Leary-Tate,Tate Glazing,\"88 Harbour Street, Floor 2\",Port Marren\n6,Ms,Lucia,Brennan,,7 Forge Close,Eastbrook\n7,Mr,Tomas,Adair,Adair Surveying,21 Station Road,Northgate\n8,Ms,Grace,Okafor,Okafor Lettings,5 Linden Walk,Ridgeway\n9,Mr,Ravi,Menon,Menon Electrical,112 Canal Street,Port Marren\n10,Ms,Hanna,Lind,Lindvale Interiors,9 Orchard Row,Eastbrook\n11,Dr,Felix,Arendt,Arendt Geotechnics,3 Abbey Court,Northgate\n12,Ms,Carmen,Ruiz-Pell,Pell Landscapes,47 Meadow Lane,Ridgeway\n13,Mr,Declan,Moyes,Moyes Plant Hire,\"Unit 7, Brook Park\",Eastbrook\n14,Ms,Yara,Haddad,Haddad Tiling,18 Wharf Road,Port Marren\n15,Mr,Piotr,Nowicki,Nowicki Steel,60 Foundry Way,Northgate\n16,Ms,Aoife,Kerrigan,Kerrigan Planning,2 Chapel Yard,Ridgeway\n17,,Jonah,Pryce,Pryce Roofing,31 Hill Crescent,Eastbrook\n18,Mr,Kwame,Asante,Asante Drainage,74 Long Street,Port Marren\n19,Dr,Mei,Okubo,Okubo Acoustics,11 Bell Lane,Northgate\n20,Mr,Stefan,Varga,Varga Joinery,8 Mill Road,Ridgeway\n21,Ms,Leah,Corrigan,Corrigan Fencing,25 Ashdown Road,Eastbrook\n22,Mr,Arjun,Desai,Desai Lifts,90 Victoria Parade,Port Marren\n23,Ms,Nadia,Ferro,Ferro Paving,6 Elm Grove,\n24,Mr,Callum,Reid,Reid & Sons Scaffolding,15 Tannery Lane,Northgate\n25,Ms,Ingrid,Solberg,Solberg Glass,40 Harbour Street,Port Marren\n26,Mr,Marco,Bellini,Bellini Stone,3 Quarry Lane,Ridgeway\n27,Ms,Fatima,Rahman,Rahman Surveys,19 Kings Walk,Eastbrook\n28,Mr,Lewis,Hartley,Hartley Plumbing,55 Spring Street,Northgate\n29,Dr,Oren,Levi,Levi Structural,12 Market Square,Ridgeway\n30,Ms,Siobhan,Daly,Daly Cleaning Services,7 Rope Walk,Port Marren\n31,Mr,Hugo,Lambert,Lambert Timber,28 Saw Mill Lane,Eastbrook\n32,Ms,Amara,Nwosu,Nwosu Design,\"Flat 4, 10 Park View\",Northgate\n33,Mr,Emil,Strand,Strand Cranes,81 Dock Road,Port Marren\n34,Ms,Rosa,Quintero,Quintero Tiles,16 Cedar Close,Ridgeway\n35,Mr,Patrick,Doyle-Hume,Hume Electrical,4 Bridge End,Eastbrook\n36,Ms,Elif,Kaya,Kaya Interiors,23 Garden Row,Northgate\n37,Mr,George,Fenwick,Fenwick Haulage,\"Unit 12, Westgate Estate\",Port Marren\n38,Ms,Julia,Weiss,Weiss Consulting,,Ridgeway\n39,Mr,Samuel,Eze,Eze Concrete Pumping,37 Furnace Road,Eastbrook\n40,Ms,Clara,Duval,Duval Architects,9 Rosemary Lane,Northgate\n41,Mr,Ivan,Petrov,Petrov Welding,52 Iron Street,Port Marren\n42,Dr,Anika,Sen,Sen Environmental,14 Willow Bank,Ridgeway\n43,Mr,Liam,Fairclough,Fairclough Brickwork,66 Kiln Lane,Eastbrook\n44,Ms,Maya,Collins,,20 Laurel Drive,Northgate\n45,Mr,Daniel,Kowal,Kowal Insulation,3 Granary Court,Port Marren\n46,Ms,Teresa,Arrieta,Arrieta Gardens,27 Fern Street,Ridgeway\n47,Mr,Noah,Whitby,Whitby Security,8 Watch House Lane,Eastbrook\n48,Ms,Priyanka,Rao,Rao Engineering Supplies,101 Commerce Way,Northgate\n49,Mr,Erik,Dahl,Dahl Marine Works,5 Slipway,Port Marren\n50,Ms,Olivia,Grant,Grant Property Care,13 Beech Avenue,Ridgeway\n51,,Robin,Carver,Carver Signs,44 High Street,Eastbrook\n52,Mr,Matteo,Conti,Conti Flooring,70 Loom Street,Northgate\n53,Ms,Zara,Hussain,Hussain Facilities,2 Pier Approach,Port Marren\n54,Mr,Aaron,Blake,Blake Demolition,58 Gravel Pit Road,Ridgeway\n55,Ms,Freya,Holm,Holm Ventilation,17 Larch Way,Eastbrook\n56,Dr,Victor,Mensah,Mensah Testing Labs,6 Science Park,Northgate\n57,Ms,Lena,Fischer,Fischer Windows,29 Sail Street,Port Marren\n58,Mr,Rory,Cullen,Cullen Groundworks,33 Clay Lane,Ridgeway\n59,Ms,Ayesha,Malik,Malik Cleaning,11 Rose Court,Eastbrook\n60,Mr,Joel,Varela,Varela Pumps,48 Reservoir Road,Northgate",
           "steps": [
             "Read the invented case in the practice material.",
             "Open the free version of any AI assistant (ChatGPT, Gemini, Copilot or Claude) on your phone or computer and start a new chat.",
@@ -1824,21 +1844,21 @@
             "Write down one thing the AI got wrong or wasn’t sure about. Then compare with the worked example and “Check your work”."
           ],
           "order": "example_first",
-          "prompt": "I work as an administrative assistant and I need to send an invented letter to 60 clients using mail merge, a feature I rarely use. Below are the letter and the first 6 rows of the invented client list.\n1) Give me numbered, plain steps to set up the merge in a word processor, and tell me which menu names may differ between versions.\n2) Go through the 6 rows and say, for each one, how the greeting and address would come out, and which rows have a blank that needs a decision.\n3) Suggest how to test it before printing all 60.\nDo not change or fill in any client data. Tell me which steps you are unsure about.\n\nLetter (invented): “Dear [Title] [Last name], Fernhill Engineering will close for its annual systems upgrade on Friday, May 15. Site teams are not affected. If you have a delivery planned for that day, please contact Priya Nandi. Kind regards, Fernhill Engineering.”\nFirst 6 of the 60 client rows (invented), columns: Title | First name | Last name | Company | Address | City\n1. Ms | Helen | Osei | Marlow Homes | 14 Quarry Lane | Ridgeway\n2. Mr | Ben | Castell | Castell Concrete | Unit 3, Mill Yard | Eastbrook\n3. (blank) | Sami | Rautio | Northgate Water | 2 Weir Road | Northgate\n4. Dr | Ines | Faro | Faro Architects | (blank) | Ridgeway\n5. Mr | Owen | O’Leary-Tate | Tate Glazing | 88 Harbour Street, Floor 2 | Port Marren\n6. Ms | Lucia | Brennan | (blank) | 7 Forge Close | Eastbrook",
-          "workedExample": "Example (FUTURO example): Guide for Priya: 1) Save the client list as a spreadsheet with one header row. 2) In the letter, start a mail merge of type “Letters” and select that list. 3) Replace [Title] and [Last name] with merge fields. 4) Preview rows 3, 4 and 6 before anything else. 5) Print a test of 3 letters, then all 60. Rule for blanks: row 3 has no title, so the greeting becomes “Dear Sami Rautio”; row 4 has no address, so it is held until someone confirms it.\nThe AI’s first guide used menu names from another version and would have printed “Dear  Rautio” with a double space; testing on a copy caught both.",
+          "prompt": "I work as an administrative assistant and I need to send an invented letter to 60 clients using mail merge, a feature I rarely use. Below are the letter, the office rule and the full invented client list as CSV.\n1) Give me numbered, plain steps to set up the merge, and tell me which menu names may differ between programs and versions.\n2) Go through the 60 rows and list every row with a blank field: how its greeting would come out and whether the letter is printed or held under the rule.\n3) Explain how to test before printing: preview, a test of 3 letters, printing only the complete letters and a list of the held ones.\nDo not change or fill in any client data. If you don't know what my program does with an empty field, say so. Tell me which steps you are unsure about.\n\nLetter (invented): “Dear [Title] [Last name], Fernhill Engineering will close for its annual systems upgrade on Friday, May 15. Site teams are not affected. If you have a delivery planned for that day, please contact Priya Nandi. Kind regards, Fernhill Engineering.”\nOffice rule (invented): no title → the greeting uses first name and last name (“Dear Sami Rautio,”). No address or no city → the letter is held: it is not printed or sent, and it goes on a list of held letters until someone confirms the data. No company → the letter goes out (the company is not in the letter).\nBlank fields: what an empty merge field prints depends on the program and its version (nothing and a double space, an empty line, or the field name). Don’t assume it: check it in the preview.\nFull list of the 60 clients (invented), as CSV; an empty cell is a blank field:\nN,Title,First name,Last name,Company,Address,City\n1,Ms,Helen,Osei,Marlow Homes,14 Quarry Lane,Ridgeway\n2,Mr,Ben,Castell,Castell Concrete,\"Unit 3, Mill Yard\",Eastbrook\n3,,Sami,Rautio,Northgate Water,2 Weir Road,Northgate\n4,Dr,Ines,Faro,Faro Architects,,Ridgeway\n5,Mr,Owen,O’Leary-Tate,Tate Glazing,\"88 Harbour Street, Floor 2\",Port Marren\n6,Ms,Lucia,Brennan,,7 Forge Close,Eastbrook\n7,Mr,Tomas,Adair,Adair Surveying,21 Station Road,Northgate\n8,Ms,Grace,Okafor,Okafor Lettings,5 Linden Walk,Ridgeway\n9,Mr,Ravi,Menon,Menon Electrical,112 Canal Street,Port Marren\n10,Ms,Hanna,Lind,Lindvale Interiors,9 Orchard Row,Eastbrook\n11,Dr,Felix,Arendt,Arendt Geotechnics,3 Abbey Court,Northgate\n12,Ms,Carmen,Ruiz-Pell,Pell Landscapes,47 Meadow Lane,Ridgeway\n13,Mr,Declan,Moyes,Moyes Plant Hire,\"Unit 7, Brook Park\",Eastbrook\n14,Ms,Yara,Haddad,Haddad Tiling,18 Wharf Road,Port Marren\n15,Mr,Piotr,Nowicki,Nowicki Steel,60 Foundry Way,Northgate\n16,Ms,Aoife,Kerrigan,Kerrigan Planning,2 Chapel Yard,Ridgeway\n17,,Jonah,Pryce,Pryce Roofing,31 Hill Crescent,Eastbrook\n18,Mr,Kwame,Asante,Asante Drainage,74 Long Street,Port Marren\n19,Dr,Mei,Okubo,Okubo Acoustics,11 Bell Lane,Northgate\n20,Mr,Stefan,Varga,Varga Joinery,8 Mill Road,Ridgeway\n21,Ms,Leah,Corrigan,Corrigan Fencing,25 Ashdown Road,Eastbrook\n22,Mr,Arjun,Desai,Desai Lifts,90 Victoria Parade,Port Marren\n23,Ms,Nadia,Ferro,Ferro Paving,6 Elm Grove,\n24,Mr,Callum,Reid,Reid & Sons Scaffolding,15 Tannery Lane,Northgate\n25,Ms,Ingrid,Solberg,Solberg Glass,40 Harbour Street,Port Marren\n26,Mr,Marco,Bellini,Bellini Stone,3 Quarry Lane,Ridgeway\n27,Ms,Fatima,Rahman,Rahman Surveys,19 Kings Walk,Eastbrook\n28,Mr,Lewis,Hartley,Hartley Plumbing,55 Spring Street,Northgate\n29,Dr,Oren,Levi,Levi Structural,12 Market Square,Ridgeway\n30,Ms,Siobhan,Daly,Daly Cleaning Services,7 Rope Walk,Port Marren\n31,Mr,Hugo,Lambert,Lambert Timber,28 Saw Mill Lane,Eastbrook\n32,Ms,Amara,Nwosu,Nwosu Design,\"Flat 4, 10 Park View\",Northgate\n33,Mr,Emil,Strand,Strand Cranes,81 Dock Road,Port Marren\n34,Ms,Rosa,Quintero,Quintero Tiles,16 Cedar Close,Ridgeway\n35,Mr,Patrick,Doyle-Hume,Hume Electrical,4 Bridge End,Eastbrook\n36,Ms,Elif,Kaya,Kaya Interiors,23 Garden Row,Northgate\n37,Mr,George,Fenwick,Fenwick Haulage,\"Unit 12, Westgate Estate\",Port Marren\n38,Ms,Julia,Weiss,Weiss Consulting,,Ridgeway\n39,Mr,Samuel,Eze,Eze Concrete Pumping,37 Furnace Road,Eastbrook\n40,Ms,Clara,Duval,Duval Architects,9 Rosemary Lane,Northgate\n41,Mr,Ivan,Petrov,Petrov Welding,52 Iron Street,Port Marren\n42,Dr,Anika,Sen,Sen Environmental,14 Willow Bank,Ridgeway\n43,Mr,Liam,Fairclough,Fairclough Brickwork,66 Kiln Lane,Eastbrook\n44,Ms,Maya,Collins,,20 Laurel Drive,Northgate\n45,Mr,Daniel,Kowal,Kowal Insulation,3 Granary Court,Port Marren\n46,Ms,Teresa,Arrieta,Arrieta Gardens,27 Fern Street,Ridgeway\n47,Mr,Noah,Whitby,Whitby Security,8 Watch House Lane,Eastbrook\n48,Ms,Priyanka,Rao,Rao Engineering Supplies,101 Commerce Way,Northgate\n49,Mr,Erik,Dahl,Dahl Marine Works,5 Slipway,Port Marren\n50,Ms,Olivia,Grant,Grant Property Care,13 Beech Avenue,Ridgeway\n51,,Robin,Carver,Carver Signs,44 High Street,Eastbrook\n52,Mr,Matteo,Conti,Conti Flooring,70 Loom Street,Northgate\n53,Ms,Zara,Hussain,Hussain Facilities,2 Pier Approach,Port Marren\n54,Mr,Aaron,Blake,Blake Demolition,58 Gravel Pit Road,Ridgeway\n55,Ms,Freya,Holm,Holm Ventilation,17 Larch Way,Eastbrook\n56,Dr,Victor,Mensah,Mensah Testing Labs,6 Science Park,Northgate\n57,Ms,Lena,Fischer,Fischer Windows,29 Sail Street,Port Marren\n58,Mr,Rory,Cullen,Cullen Groundworks,33 Clay Lane,Ridgeway\n59,Ms,Ayesha,Malik,Malik Cleaning,11 Rose Court,Eastbrook\n60,Mr,Joel,Varela,Varela Pumps,48 Reservoir Road,Northgate",
+          "workedExample": "Example (FUTURO example): guide for Priya. 1) Save the list as a spreadsheet with one header row. 2) In the letter, start a mail merge of type “Letters” and select that list; menu names change with the program and version. 3) Replace the two greeting markers (Title and Last name) with merge fields. 4) In the preview, check the 8 rows with a blank field: 3, 4, 6, 17, 23, 38, 44 and 51. 5) Hold the letters for rows 4 and 38 (no address) and 23 (no city): they are not printed and go on the held list. 6) Print a test of 3 letters, then the 57 letters that can go out.\nBlanks under the rule: no title (rows 3, 17 and 51) → “Dear Sami Rautio,” (with a conditional merge rule, or by merging those rows separately); no company (rows 6 and 44) → the letter goes out.\nHeld list: row 4, Ines Faro, address missing; row 23, Nadia Ferro, city missing; row 38, Julia Weiss, address missing.\nThe AI’s first guide used menu names from another version, assumed an empty field simply disappears and said to print all 60; the preview on a copy showed “Dear  Rautio” with a double space and the three letters without a full address.",
           "expected": "The AI’s answer, checked by you line by line against the practice material, with a note of anything it got wrong or wasn’t sure about.",
           "commonMistakes": [
             "Following menu names from the AI without checking them in your own version of the program.",
-            "Printing all 60 letters without previewing the rows with blank fields.",
+            "Printing every letter in one go, including the ones with no address or city, without previewing the rows with blank fields first.",
             "Running the first test on the real client list instead of a copy."
           ],
           "checkCriteria": [
             "You ran the steps on a copy and every step worked in your version.",
-            "You previewed the rows with a blank title, address or company and decided what happens to each.",
+            "You previewed the 8 rows with a blank field and applied the office rule: 3 letters held (rows 4, 23 and 38) and 57 ready to print.",
             "Priya could follow your guide without asking you a question.",
-            "You can name the step the AI got wrong and how you noticed."
+            "Your held list names each row, the client and the missing field, and you can name the step the AI got wrong."
           ],
-          "humanResponsibility": "You try every step on a copy with a few rows, check that menu names match your version, preview several letters before printing all 60, and decide what to do with incomplete rows.",
+          "humanResponsibility": "You try every step on a copy with a few rows, check that menu names match your program and version, preview every row with a blank field, print or send only the letters whose data is complete, and keep the held letters on a separate list until someone confirms the missing data.",
           "privacy": "Never paste the real client list (names and addresses) into an AI tool your workplace hasn’t approved; describe the columns instead.",
           "transfer": {
             "kind": "simulated_only",
@@ -1852,19 +1872,19 @@
           "drill": {
             "difficulty": 2,
             "errorType": "overconfidence",
-            "aiAnswer": "Steps:\n1. Save the client list as a spreadsheet with one header row: Title, First name, Last name, Company, Address, City.\n2. Open the letter and start a mail merge of type Letters; select the client list. Menu names vary by version, so look for Mail merge or Mailings.\n3. Replace the two placeholders in the greeting with the Title and Last name merge fields, keeping one space between them.\n4. Preview the merged letters.\n5. Print a test of 3 letters, then all 60.\nRows with blanks:\nRow 3: no title. The merge simply skips an empty field, so the greeting will read “Dear Rautio,”. No change needed.\nRow 4: no address. Hold this letter until someone confirms the address.\nRow 6: no company. The company isn't used in the letter, so it can go out.\nRow 5: the hyphenated surname O’Leary-Tate merges as written.",
+            "aiAnswer": "Steps:\n1. Save the client list as a spreadsheet with one header row.\n2. Open the letter and start a mail merge of type Letters; select the client list. Menu names vary by program and version, so look for Mail merge or Mailings.\n3. Replace the two placeholders in the greeting with the Title and Last name merge fields, keeping one space between them.\n4. Preview the merged letters.\n5. Print a test of 3 letters, then the 57 complete ones.\nRows with blanks:\nRows 3, 17 and 51: no title. The merge simply skips an empty field, so the greeting will read “Dear Rautio,”. No change needed.\nRows 4 and 38: no address; row 23: no city. Hold these 3 letters and list them until someone confirms the data.\nRows 6 and 44: no company. The company isn't used in the letter, so they can go out.\nRow 5: the hyphenated surname O’Leary-Tate merges as written.",
             "question": "What did the AI get wrong?",
             "options": [
-              "Row 3 needs a decision: with a blank title the greeting keeps the space before the surname and reads oddly, so “no change needed” is wrong.",
+              "Rows 3, 17 and 51 need the office rule: a blank title leaves the typed space and no first name, so “no change needed” is wrong.",
               "It should not hold row 4: the city, Ridgeway, is enough to send the letter.",
               "Row 6 should be held too, because a letter can't go out without a company name."
             ],
             "correct": 0,
             "feedback": {
-              "what": "A merge doesn't remove the space typed between the two fields, so row 3 comes out as “Dear” followed by a double space and “Rautio”, with no title; the AI said no change was needed.",
-              "why": "A clumsy greeting goes out to a real client under the company's name, and the same blank may repeat in many of the other 54 rows.",
-              "check": "Preview row 3 in the merge on a copy of the list and read the greeting exactly as it prints, spaces included.",
-              "fix": "Decide a rule for a blank title (for example “Dear Sami Rautio”) and ask the AI how to set a merge rule that applies it only when the title is empty.",
+              "what": "Whatever the program prints for an empty field, the space typed between the two fields stays, so row 3 can come out as “Dear”, a double space and “Rautio”; the office rule asks for “Dear Sami Rautio,”. The AI said no change was needed.",
+              "why": "A clumsy greeting goes out to a client under the company's name, and the same blank title repeats in rows 17 and 51.",
+              "check": "Preview row 3 in the merge on a copy of the list, read the greeting exactly as it prints, spaces included, and compare it with the office rule.",
+              "fix": "Apply the rule (“Dear Sami Rautio,” when there is no title): ask the AI how to set a conditional merge rule in your program, or merge rows 3, 17 and 51 separately.",
               "lesson": "Preview the rows with blanks before trusting “it will just work”."
             },
             "evidence": {
@@ -1885,7 +1905,7 @@
               "title": "Your “never paste” list"
             }
           ],
-          "practiceData": "Letter (invented): “Dear [Title] [Last name], Fernhill Engineering will close for its annual systems upgrade on Friday, May 15. Site teams are not affected. If you have a delivery planned for that day, please contact Priya Nandi. Kind regards, Fernhill Engineering.”\nFirst 6 of the 60 client rows (invented), columns: Title | First name | Last name | Company | Address | City\n1. Ms | Helen | Osei | Marlow Homes | 14 Quarry Lane | Ridgeway\n2. Mr | Ben | Castell | Castell Concrete | Unit 3, Mill Yard | Eastbrook\n3. (blank) | Sami | Rautio | Northgate Water | 2 Weir Road | Northgate\n4. Dr | Ines | Faro | Faro Architects | (blank) | Ridgeway\n5. Mr | Owen | O’Leary-Tate | Tate Glazing | 88 Harbour Street, Floor 2 | Port Marren\n6. Ms | Lucia | Brennan | (blank) | 7 Forge Close | Eastbrook",
+          "practiceData": "Letter (invented): “Dear [Title] [Last name], Fernhill Engineering will close for its annual systems upgrade on Friday, May 15. Site teams are not affected. If you have a delivery planned for that day, please contact Priya Nandi. Kind regards, Fernhill Engineering.”\nOffice rule (invented): no title → the greeting uses first name and last name (“Dear Sami Rautio,”). No address or no city → the letter is held: it is not printed or sent, and it goes on a list of held letters until someone confirms the data. No company → the letter goes out (the company is not in the letter).\nBlank fields: what an empty merge field prints depends on the program and its version (nothing and a double space, an empty line, or the field name). Don’t assume it: check it in the preview.\nFull list of the 60 clients (invented), as CSV; an empty cell is a blank field:\nN,Title,First name,Last name,Company,Address,City\n1,Ms,Helen,Osei,Marlow Homes,14 Quarry Lane,Ridgeway\n2,Mr,Ben,Castell,Castell Concrete,\"Unit 3, Mill Yard\",Eastbrook\n3,,Sami,Rautio,Northgate Water,2 Weir Road,Northgate\n4,Dr,Ines,Faro,Faro Architects,,Ridgeway\n5,Mr,Owen,O’Leary-Tate,Tate Glazing,\"88 Harbour Street, Floor 2\",Port Marren\n6,Ms,Lucia,Brennan,,7 Forge Close,Eastbrook\n7,Mr,Tomas,Adair,Adair Surveying,21 Station Road,Northgate\n8,Ms,Grace,Okafor,Okafor Lettings,5 Linden Walk,Ridgeway\n9,Mr,Ravi,Menon,Menon Electrical,112 Canal Street,Port Marren\n10,Ms,Hanna,Lind,Lindvale Interiors,9 Orchard Row,Eastbrook\n11,Dr,Felix,Arendt,Arendt Geotechnics,3 Abbey Court,Northgate\n12,Ms,Carmen,Ruiz-Pell,Pell Landscapes,47 Meadow Lane,Ridgeway\n13,Mr,Declan,Moyes,Moyes Plant Hire,\"Unit 7, Brook Park\",Eastbrook\n14,Ms,Yara,Haddad,Haddad Tiling,18 Wharf Road,Port Marren\n15,Mr,Piotr,Nowicki,Nowicki Steel,60 Foundry Way,Northgate\n16,Ms,Aoife,Kerrigan,Kerrigan Planning,2 Chapel Yard,Ridgeway\n17,,Jonah,Pryce,Pryce Roofing,31 Hill Crescent,Eastbrook\n18,Mr,Kwame,Asante,Asante Drainage,74 Long Street,Port Marren\n19,Dr,Mei,Okubo,Okubo Acoustics,11 Bell Lane,Northgate\n20,Mr,Stefan,Varga,Varga Joinery,8 Mill Road,Ridgeway\n21,Ms,Leah,Corrigan,Corrigan Fencing,25 Ashdown Road,Eastbrook\n22,Mr,Arjun,Desai,Desai Lifts,90 Victoria Parade,Port Marren\n23,Ms,Nadia,Ferro,Ferro Paving,6 Elm Grove,\n24,Mr,Callum,Reid,Reid & Sons Scaffolding,15 Tannery Lane,Northgate\n25,Ms,Ingrid,Solberg,Solberg Glass,40 Harbour Street,Port Marren\n26,Mr,Marco,Bellini,Bellini Stone,3 Quarry Lane,Ridgeway\n27,Ms,Fatima,Rahman,Rahman Surveys,19 Kings Walk,Eastbrook\n28,Mr,Lewis,Hartley,Hartley Plumbing,55 Spring Street,Northgate\n29,Dr,Oren,Levi,Levi Structural,12 Market Square,Ridgeway\n30,Ms,Siobhan,Daly,Daly Cleaning Services,7 Rope Walk,Port Marren\n31,Mr,Hugo,Lambert,Lambert Timber,28 Saw Mill Lane,Eastbrook\n32,Ms,Amara,Nwosu,Nwosu Design,\"Flat 4, 10 Park View\",Northgate\n33,Mr,Emil,Strand,Strand Cranes,81 Dock Road,Port Marren\n34,Ms,Rosa,Quintero,Quintero Tiles,16 Cedar Close,Ridgeway\n35,Mr,Patrick,Doyle-Hume,Hume Electrical,4 Bridge End,Eastbrook\n36,Ms,Elif,Kaya,Kaya Interiors,23 Garden Row,Northgate\n37,Mr,George,Fenwick,Fenwick Haulage,\"Unit 12, Westgate Estate\",Port Marren\n38,Ms,Julia,Weiss,Weiss Consulting,,Ridgeway\n39,Mr,Samuel,Eze,Eze Concrete Pumping,37 Furnace Road,Eastbrook\n40,Ms,Clara,Duval,Duval Architects,9 Rosemary Lane,Northgate\n41,Mr,Ivan,Petrov,Petrov Welding,52 Iron Street,Port Marren\n42,Dr,Anika,Sen,Sen Environmental,14 Willow Bank,Ridgeway\n43,Mr,Liam,Fairclough,Fairclough Brickwork,66 Kiln Lane,Eastbrook\n44,Ms,Maya,Collins,,20 Laurel Drive,Northgate\n45,Mr,Daniel,Kowal,Kowal Insulation,3 Granary Court,Port Marren\n46,Ms,Teresa,Arrieta,Arrieta Gardens,27 Fern Street,Ridgeway\n47,Mr,Noah,Whitby,Whitby Security,8 Watch House Lane,Eastbrook\n48,Ms,Priyanka,Rao,Rao Engineering Supplies,101 Commerce Way,Northgate\n49,Mr,Erik,Dahl,Dahl Marine Works,5 Slipway,Port Marren\n50,Ms,Olivia,Grant,Grant Property Care,13 Beech Avenue,Ridgeway\n51,,Robin,Carver,Carver Signs,44 High Street,Eastbrook\n52,Mr,Matteo,Conti,Conti Flooring,70 Loom Street,Northgate\n53,Ms,Zara,Hussain,Hussain Facilities,2 Pier Approach,Port Marren\n54,Mr,Aaron,Blake,Blake Demolition,58 Gravel Pit Road,Ridgeway\n55,Ms,Freya,Holm,Holm Ventilation,17 Larch Way,Eastbrook\n56,Dr,Victor,Mensah,Mensah Testing Labs,6 Science Park,Northgate\n57,Ms,Lena,Fischer,Fischer Windows,29 Sail Street,Port Marren\n58,Mr,Rory,Cullen,Cullen Groundworks,33 Clay Lane,Ridgeway\n59,Ms,Ayesha,Malik,Malik Cleaning,11 Rose Court,Eastbrook\n60,Mr,Joel,Varela,Varela Pumps,48 Reservoir Road,Northgate",
           "steps": [
             "Ask for a troubleshooting section: blank fields, names with apostrophes, two-line addresses, dates that print as numbers.",
             "Add 5 broken rows of your own to the copy and check that the guide tells you what to do with each.",
@@ -1893,11 +1913,11 @@
           ],
           "order": "example_first",
           "prompt": "I use [word processor and version] and [spreadsheet app]. Write a one-page mail merge guide for [audience] who has never done one. Include: numbered steps with the exact menu path, a rule for blank fields (greeting without title, missing address), a test-print step with 3 letters, and a troubleshooting list for [problems you have seen]. Mark any menu name you are not sure exists in my version.",
-          "workedExample": "This worked example solves the starting material. Use it as the reference for your own, harder case.\n\nExample (FUTURO example): Guide for Priya: 1) Save the client list as a spreadsheet with one header row. 2) In the letter, start a mail merge of type “Letters” and select that list. 3) Replace [Title] and [Last name] with merge fields. 4) Preview rows 3, 4 and 6 before anything else. 5) Print a test of 3 letters, then all 60. Rule for blanks: row 3 has no title, so the greeting becomes “Dear Sami Rautio”; row 4 has no address, so it is held until someone confirms it.\nThe AI’s first guide used menu names from another version and would have printed “Dear  Rautio” with a double space; testing on a copy caught both.",
+          "workedExample": "This worked example solves the starting material. Use it as the reference for your own, harder case.\n\nExample (FUTURO example): guide for Priya. 1) Save the list as a spreadsheet with one header row. 2) In the letter, start a mail merge of type “Letters” and select that list; menu names change with the program and version. 3) Replace the two greeting markers (Title and Last name) with merge fields. 4) In the preview, check the 8 rows with a blank field: 3, 4, 6, 17, 23, 38, 44 and 51. 5) Hold the letters for rows 4 and 38 (no address) and 23 (no city): they are not printed and go on the held list. 6) Print a test of 3 letters, then the 57 letters that can go out.\nBlanks under the rule: no title (rows 3, 17 and 51) → “Dear Sami Rautio,” (with a conditional merge rule, or by merging those rows separately); no company (rows 6 and 44) → the letter goes out.\nHeld list: row 4, Ines Faro, address missing; row 23, Nadia Ferro, city missing; row 38, Julia Weiss, address missing.\nThe AI’s first guide used menu names from another version, assumed an empty field simply disappears and said to print all 60; the preview on a copy showed “Dear  Rautio” with a double space and the three letters without a full address.",
           "expected": "What the advanced goal describes, tested on a case you invented, with an answer key you wrote before asking the AI.",
           "commonMistakes": [
             "Following menu names from the AI without checking them in your own version of the program.",
-            "Printing all 60 letters without previewing the rows with blank fields.",
+            "Printing every letter in one go, including the ones with no address or city, without previewing the rows with blank fields first.",
             "Running the first test on the real client list instead of a copy."
           ],
           "checkCriteria": [
@@ -1906,7 +1926,7 @@
             "You can name one thing the method (or the AI) would still miss, and what you check by hand because of it.",
             "A colleague could follow what you built without asking you."
           ],
-          "humanResponsibility": "You try every step on a copy with a few rows, check that menu names match your version, preview several letters before printing all 60, and decide what to do with incomplete rows.",
+          "humanResponsibility": "You try every step on a copy with a few rows, check that menu names match your program and version, preview every row with a blank field, print or send only the letters whose data is complete, and keep the held letters on a separate list until someone confirms the missing data.",
           "privacy": "Never paste the real client list (names and addresses) into an AI tool your workplace hasn’t approved; describe the columns instead.",
           "transfer": {
             "kind": "simulated_only",
@@ -1918,19 +1938,19 @@
           "drill": {
             "difficulty": 2,
             "errorType": "overconfidence",
-            "aiAnswer": "Steps:\n1. Save the client list as a spreadsheet with one header row: Title, First name, Last name, Company, Address, City.\n2. Open the letter and start a mail merge of type Letters; select the client list. Menu names vary by version, so look for Mail merge or Mailings.\n3. Replace the two placeholders in the greeting with the Title and Last name merge fields, keeping one space between them.\n4. Preview the merged letters.\n5. Print a test of 3 letters, then all 60.\nRows with blanks:\nRow 3: no title. The merge simply skips an empty field, so the greeting will read “Dear Rautio,”. No change needed.\nRow 4: no address. Hold this letter until someone confirms the address.\nRow 6: no company. The company isn't used in the letter, so it can go out.\nRow 5: the hyphenated surname O’Leary-Tate merges as written.",
+            "aiAnswer": "Steps:\n1. Save the client list as a spreadsheet with one header row.\n2. Open the letter and start a mail merge of type Letters; select the client list. Menu names vary by program and version, so look for Mail merge or Mailings.\n3. Replace the two placeholders in the greeting with the Title and Last name merge fields, keeping one space between them.\n4. Preview the merged letters.\n5. Print a test of 3 letters, then the 57 complete ones.\nRows with blanks:\nRows 3, 17 and 51: no title. The merge simply skips an empty field, so the greeting will read “Dear Rautio,”. No change needed.\nRows 4 and 38: no address; row 23: no city. Hold these 3 letters and list them until someone confirms the data.\nRows 6 and 44: no company. The company isn't used in the letter, so they can go out.\nRow 5: the hyphenated surname O’Leary-Tate merges as written.",
             "question": "What did the AI get wrong?",
             "options": [
-              "Row 3 needs a decision: with a blank title the greeting keeps the space before the surname and reads oddly, so “no change needed” is wrong.",
+              "Rows 3, 17 and 51 need the office rule: a blank title leaves the typed space and no first name, so “no change needed” is wrong.",
               "It should not hold row 4: the city, Ridgeway, is enough to send the letter.",
               "Row 6 should be held too, because a letter can't go out without a company name."
             ],
             "correct": 0,
             "feedback": {
-              "what": "A merge doesn't remove the space typed between the two fields, so row 3 comes out as “Dear” followed by a double space and “Rautio”, with no title; the AI said no change was needed.",
-              "why": "A clumsy greeting goes out to a real client under the company's name, and the same blank may repeat in many of the other 54 rows.",
-              "check": "Preview row 3 in the merge on a copy of the list and read the greeting exactly as it prints, spaces included.",
-              "fix": "Decide a rule for a blank title (for example “Dear Sami Rautio”) and ask the AI how to set a merge rule that applies it only when the title is empty.",
+              "what": "Whatever the program prints for an empty field, the space typed between the two fields stays, so row 3 can come out as “Dear”, a double space and “Rautio”; the office rule asks for “Dear Sami Rautio,”. The AI said no change was needed.",
+              "why": "A clumsy greeting goes out to a client under the company's name, and the same blank title repeats in rows 17 and 51.",
+              "check": "Preview row 3 in the merge on a copy of the list, read the greeting exactly as it prints, spaces included, and compare it with the office rule.",
+              "fix": "Apply the rule (“Dear Sami Rautio,” when there is no title): ask the AI how to set a conditional merge rule in your program, or merge rows 3, 17 and 51 separately.",
               "lesson": "Preview the rows with blanks before trusting “it will just work”."
             },
             "evidence": {
@@ -2265,185 +2285,277 @@
       },
       "steps": [
         {
+          "ref": "privacy",
           "kind": "foundation",
           "title": "Your “never paste” list",
           "minutes": 15,
           "deliverable": "A one-page list you keep next to you while practicing.",
           "reason": "Your first step is your “never paste” list.",
-          "ref": "privacy",
-          "id": "w1-a",
-          "week": 1
+          "week": 1,
+          "free": false,
+          "id": "w1-a"
         },
         {
-          "kind": "exercise",
-          "title": "Create, maintain, and enter information into databases.",
-          "minutes": 25,
-          "deliverable": "The AI’s answer, checked by you line by line against the practice material, with a note of anything it got wrong or wasn’t sure about.",
-          "reason": "You said this is part of your work every week. Starting version: it includes a worked example and a ready instruction.",
-          "ref": "administrative-assistant:t4:starter",
-          "id": "w1-b",
-          "week": 1
+          "ref": "first_session",
+          "kind": "foundation",
+          "title": "Your first guided session with an AI assistant",
+          "minutes": 15,
+          "deliverable": "Five points with your own marks next to them.",
+          "reason": "Before your first task exercise, do the short guided first session: it’s free, in your result.",
+          "week": 1,
+          "free": true,
+          "requires": [
+            "privacy"
+          ],
+          "id": "w1-b"
         },
         {
+          "ref": "verify",
           "kind": "foundation",
           "title": "Check an answer against a source",
           "minutes": 20,
           "deliverable": "A three-column table: claim, what the source says, verdict.",
           "reason": "Checking comes before any task practice.",
-          "ref": "verify",
-          "id": "w1-c",
-          "week": 1
+          "week": 1,
+          "free": false,
+          "requires": [
+            "first_session"
+          ],
+          "id": "w1-c"
         },
         {
-          "kind": "explore",
-          "title": "Explore: Chat assistants",
-          "minutes": 15,
-          "deliverable": "Open one free assistant on your phone. Type: \"Write a 4-sentence message telling an invented team that Friday's meeting moves to Monday at 10.\" Read it. Then reply: \"Make it friendlier and shorter.\" Compare both versions and note one thing you would still change yourself.",
-          "reason": "Chosen for The Explorer. It suits people who write to others a lot, like to try ideas quickly, or want routine messages done faster.",
-          "ref": "explore:conversation",
-          "id": "w1-d",
-          "week": 1
-        },
-        {
-          "kind": "advanced",
-          "title": "Advanced: Set up and manage paper or electronic filing systems, recording information, updating paperwork, or maintaining documents, such as attendance records, correspondence, or other material.",
-          "minutes": 30,
-          "deliverable": "Write the ongoing routine that keeps the files in order after the review, so the cleanup never has to be done again from zero.",
-          "reason": "You did the starting version: now the harder one, on a case you build yourself.",
-          "ref": "administrative-assistant:t6:advanced",
-          "id": "w1-e",
-          "week": 1
-        },
-        {
-          "kind": "exercise",
-          "title": "Use computers for various applications, such as database management or word processing.",
-          "minutes": 20,
-          "deliverable": "The AI’s answer, checked by you line by line against the practice material, with a note of anything it got wrong or wasn’t sure about.",
-          "reason": "You said this is part of your work occasionally. Starting version: it includes a worked example and a ready instruction.",
-          "ref": "administrative-assistant:t3:starter",
-          "id": "w2-a",
-          "week": 2
-        },
-        {
+          "ref": "brief",
           "kind": "foundation",
           "title": "Goal, context, format: a clear instruction",
           "minutes": 15,
           "deliverable": "Two versions side by side and one saved instruction.",
           "reason": "Each exercise gives you a ready instruction and shows why each part matters.",
-          "ref": "brief",
-          "id": "w2-b",
-          "week": 2
+          "week": 1,
+          "free": false,
+          "requires": [
+            "first_session"
+          ],
+          "id": "w1-d"
         },
         {
-          "kind": "explore",
-          "title": "Explore: Learning with an AI tutor",
-          "minutes": 15,
-          "deliverable": "Pick a work word you have never fully understood (for example \"cash flow\"). On your phone, ask a free assistant: \"Explain cash flow with an invented corner shop, in five sentences. Then ask me three questions, one at a time, and wait for my answers.\" Answer them, then explain the idea aloud in your own words.",
-          "reason": "Chosen for The Builder. It suits people who enjoy picking up new subjects, want to deepen one area, or learn by practising step by step.",
-          "ref": "explore:learning",
-          "id": "w2-c",
-          "week": 2
+          "ref": "administrative-assistant:t6:starter",
+          "kind": "exercise",
+          "title": "Set up and manage paper or electronic filing systems, recording information, updating paperwork, or maintaining documents, such as attendance records, correspondence, or other material.",
+          "minutes": 20,
+          "deliverable": "The AI’s answer, checked by you line by line against the practice material, with a note of anything it got wrong or wasn’t sure about.",
+          "reason": "You said this is part of your work every week. Starting version: it includes a worked example and a ready instruction.",
+          "week": 1,
+          "free": true,
+          "requires": [
+            "privacy",
+            "first_session",
+            "verify",
+            "brief"
+          ],
+          "id": "w1-e"
         },
         {
+          "ref": "administrative-assistant:t4:starter",
+          "kind": "exercise",
+          "title": "Create, maintain, and enter information into databases.",
+          "minutes": 25,
+          "deliverable": "The AI’s answer, checked by you line by line against the practice material, with a note of anything it got wrong or wasn’t sure about.",
+          "reason": "You said this is part of your work every week. Starting version: it includes a worked example and a ready instruction.",
+          "week": 1,
+          "free": false,
+          "requires": [
+            "privacy",
+            "first_session",
+            "verify",
+            "verify"
+          ],
+          "id": "w1-f"
+        },
+        {
+          "ref": "administrative-assistant:t6:advanced",
+          "kind": "advanced",
+          "title": "Advanced: Set up and manage paper or electronic filing systems, recording information, updating paperwork, or maintaining documents, such as attendance records, correspondence, or other material.",
+          "minutes": 30,
+          "deliverable": "Write the ongoing routine that keeps the files in order after the review, so the cleanup never has to be done again from zero.",
+          "reason": "You did the starting version: now the harder one, on a case you build yourself.",
+          "week": 2,
+          "requires": [
+            "ex:administrative-assistant:t6:starter",
+            "brief"
+          ],
+          "id": "w2-a"
+        },
+        {
+          "ref": "administrative-assistant:t3:starter",
+          "kind": "exercise",
+          "title": "Use computers for various applications, such as database management or word processing.",
+          "minutes": 20,
+          "deliverable": "The AI’s answer, checked by you line by line against the practice material, with a note of anything it got wrong or wasn’t sure about.",
+          "reason": "You said this is part of your work occasionally. Starting version: it includes a worked example and a ready instruction.",
+          "week": 2,
+          "free": false,
+          "requires": [
+            "privacy",
+            "first_session",
+            "verify"
+          ],
+          "id": "w2-b"
+        },
+        {
+          "ref": "administrative-assistant:t4:advanced",
           "kind": "advanced",
           "title": "Advanced: Create, maintain, and enter information into databases.",
           "minutes": 35,
           "deliverable": "Stop the mess at the source: design entry rules for the table so new rows can’t repeat the same errors.",
           "reason": "You did the starting version: now the harder one, on a case you build yourself.",
-          "ref": "administrative-assistant:t4:advanced",
-          "id": "w2-d",
-          "week": 2
+          "week": 2,
+          "optional": true,
+          "requires": [
+            "ex:administrative-assistant:t4:starter",
+            "brief"
+          ],
+          "id": "w2-c"
         },
         {
+          "ref": "administrative-assistant:t7:starter",
           "kind": "exercise",
           "title": "Operate electronic mail systems and coordinate the flow of information, internally or with other organizations.",
           "minutes": 20,
           "deliverable": "The AI’s answer, checked by you line by line against the practice material, with a note of anything it got wrong or wasn’t sure about.",
           "reason": "You said this is part of your work occasionally. Starting version: it includes a worked example and a ready instruction.",
-          "ref": "administrative-assistant:t7:starter",
-          "id": "w2-e",
-          "week": 2
+          "week": 2,
+          "free": false,
+          "optional": true,
+          "requires": [
+            "privacy",
+            "first_session",
+            "verify"
+          ],
+          "id": "w2-d"
         },
         {
+          "ref": "routine",
           "kind": "routine",
           "title": "Turn what worked into a routine",
           "minutes": 20,
           "deliverable": "A saved template, a checklist and two time notes.",
           "reason": "In week 4 you save one thing that worked as a template.",
-          "ref": "routine",
-          "id": "w3-a",
-          "week": 3
+          "week": 3,
+          "free": false,
+          "requires": [
+            "ex:administrative-assistant:t6:starter",
+            "ex:administrative-assistant:t4:starter"
+          ],
+          "id": "w3-a"
         },
         {
+          "ref": "administrative-assistant:t3:advanced",
           "kind": "advanced",
           "title": "Advanced: Use computers for various applications, such as database management or word processing.",
           "minutes": 30,
           "deliverable": "Build a one-page mail merge guide that the whole office can reuse, including what to do when the data is messy.",
           "reason": "You did the starting version: now the harder one, on a case you build yourself.",
-          "ref": "administrative-assistant:t3:advanced",
-          "id": "w3-b",
-          "week": 3
+          "week": 3,
+          "optional": true,
+          "requires": [
+            "ex:administrative-assistant:t3:starter",
+            "brief"
+          ],
+          "id": "w3-b"
         },
         {
+          "ref": "administrative-assistant:t7:advanced",
           "kind": "advanced",
           "title": "Advanced: Operate electronic mail systems and coordinate the flow of information, internally or with other organizations.",
           "minutes": 30,
           "deliverable": "Build a thread tracker you can rerun every time a new message arrives, so the summary stays current without rereading everything.",
           "reason": "You did the starting version: now the harder one, on a case you build yourself.",
-          "ref": "administrative-assistant:t7:advanced",
-          "id": "w3-c",
-          "week": 3
+          "week": 3,
+          "optional": true,
+          "requires": [
+            "ex:administrative-assistant:t7:starter",
+            "brief"
+          ],
+          "id": "w3-c"
         },
         {
+          "ref": "administrative-assistant:t6:transfer",
           "kind": "transfer",
           "title": "New invented case: Set up and manage paper or electronic filing systems, recording information, updating paperwork, or maintaining documents, such as attendance records, correspondence, or other material.",
           "minutes": 20,
           "deliverable": "Invent a second office with a different deadline and two people with less time, and plan it again.",
           "reason": "Without a clear permission to use AI at work, practice stays with invented cases.",
-          "ref": "administrative-assistant:t6:transfer",
-          "id": "w3-d",
-          "week": 3
+          "week": 3,
+          "optional": true,
+          "requires": [
+            "ex:administrative-assistant:t6:starter"
+          ],
+          "id": "w3-d"
         },
         {
+          "ref": "administrative-assistant:t4:transfer",
           "kind": "transfer",
           "title": "New invented case: Create, maintain, and enter information into databases.",
           "minutes": 20,
           "deliverable": "Invent a 15-row table with the errors you see most (spaces, uppercase emails, old phones) and run the full check.",
           "reason": "Without a clear permission to use AI at work, practice stays with invented cases.",
-          "ref": "administrative-assistant:t4:transfer",
-          "id": "w4-a",
-          "week": 4
+          "week": 3,
+          "optional": true,
+          "requires": [
+            "ex:administrative-assistant:t4:starter"
+          ],
+          "id": "w3-e"
         },
         {
+          "ref": "administrative-assistant:t3:transfer",
           "kind": "transfer",
           "title": "New invented case: Use computers for various applications, such as database management or word processing.",
           "minutes": 20,
           "deliverable": "Invent a 10-row list with three broken rows and a short letter, and run the full merge on it.",
           "reason": "Without a clear permission to use AI at work, practice stays with invented cases.",
-          "ref": "administrative-assistant:t3:transfer",
-          "id": "w4-b",
-          "week": 4
+          "week": 4,
+          "optional": true,
+          "requires": [
+            "ex:administrative-assistant:t3:starter"
+          ],
+          "id": "w4-a"
         },
         {
+          "ref": "administrative-assistant:t7:transfer",
           "kind": "transfer",
           "title": "New invented case: Operate electronic mail systems and coordinate the flow of information, internally or with other organizations.",
           "minutes": 20,
           "deliverable": "Write an invented 10-message thread where the price changes twice and one task is never assigned, and summarize it.",
           "reason": "Without a clear permission to use AI at work, practice stays with invented cases.",
-          "ref": "administrative-assistant:t7:transfer",
-          "id": "w4-c",
-          "week": 4
+          "week": 4,
+          "optional": true,
+          "requires": [
+            "ex:administrative-assistant:t7:starter"
+          ],
+          "id": "w4-b"
         },
         {
+          "ref": "review",
           "kind": "review",
           "title": "Week-4 review: keep, change or drop",
           "minutes": 10,
           "deliverable": "A short note: what you practiced, times before and after, which checks caught problems, and the one routine you keep.",
           "reason": "You said a worthwhile month means: a clearer view of my options. This is where you check it.",
-          "ref": "review",
-          "id": "w4-d",
-          "week": 4
+          "week": 4,
+          "id": "w4-c"
         }
+      ],
+      "planner": "plan-3",
+      "perWeek": [
+        110,
+        105,
+        120,
+        50
+      ],
+      "deferred": [],
+      "notes": [],
+      "satisfied": [
+        "policy"
       ]
     },
     "route": [
@@ -2451,7 +2563,7 @@
         "days": "1-30",
         "title": "Practice what you already do",
         "actions": [
-          "Complete your 4-week plan: the skills transfer to any role.",
+          "Complete your 4-week plan: skills like giving instructions, checking answers and protecting data can be useful in other roles too.",
           "Note which tasks you enjoy practicing most."
         ],
         "ifWorks": "Those tasks are a clue for the roles to look at.",
@@ -2477,7 +2589,7 @@
           "Compare their answer with what you practiced."
         ],
         "ifWorks": "Decide on a next concrete step (a course, a project, an application).",
-        "ifNot": "Staying is a valid outcome: you leave with stronger skills either way."
+        "ifNot": "Staying is a valid outcome: what you practiced can be used in your current role too."
       }
     ],
     "explore": {

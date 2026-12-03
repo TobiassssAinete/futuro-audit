@@ -28,13 +28,13 @@
     },
     {
       "item": "ws_problem",
-      "question": "Llega un problema que nadie sabe bien cómo resolver. ¿Qué haces primero?",
+      "question": "Cuando llega un problema nuevo que nadie sabe bien cómo resolver, ¿qué sueles hacer primero? Piensa en lo que haces normalmente, no en lo ideal.",
       "value": "builder",
       "answer": "Armo una primera solución, aunque sea imperfecta, para ver si funciona."
     },
     {
       "item": "ws_afternoon",
-      "question": "Tienes una tarde libre para mejorar algo de tu trabajo. ¿En qué la usas?",
+      "question": "Cuando tienes un rato libre para mejorar algo de tu trabajo, ¿en qué lo sueles usar?",
       "value": "explorer",
       "answer": "En probar una herramienta o un método que todavía no conozco."
     },
@@ -58,9 +58,9 @@
     },
     {
       "item": "ws_team",
-      "question": "En un equipo, ¿por qué te suelen buscar?",
+      "question": "En un equipo, ¿qué parte del trabajo sueles tomar sin que te la pidan?",
       "value": "builder",
-      "answer": "Porque hago que las cosas existan: las pongo en marcha."
+      "answer": "Poner en marcha lo que está pendiente."
     },
     {
       "item": "ws_setback",
@@ -70,7 +70,7 @@
     },
     {
       "item": "ws_add",
-      "question": "Si pudieras sumar una sola cosa a tu trabajo el año que viene, ¿cuál sería?",
+      "question": "Cuando puedes elegir en qué ocupar tu tiempo de trabajo, ¿qué tipo de tarea sueles elegir?",
       "value": null,
       "answer": "No sé / no aplica"
     },
@@ -252,9 +252,9 @@
     "locale": "es",
     "market": "us",
     "versions": {
-      "instrument": "air-3",
+      "instrument": "air-4",
       "engine": "air-engine-2",
-      "catalog": "air-cat-2026-12-02.de708ad6+preview"
+      "catalog": "air-cat-2026-12-03.4f99a5b7+preview"
     },
     "status": "complete",
     "limits": [],
@@ -266,7 +266,7 @@
       "situation": "between",
       "years": "y3_10"
     },
-    "headline": "Con 3 a 10 años de experiencia, en tu trabajo cuentan contigo para comunicarte con las personas y para entender el contexto real de un problema. Desde ahí empieza este plan.",
+    "headline": "Con 3 a 10 años de experiencia, dijiste que en tu trabajo cuentan contigo para comunicarte con las personas y para entender el contexto real de un problema. Desde ahí empieza este plan.",
     "strengths": [
       {
         "id": "st_people",
@@ -355,7 +355,7 @@
         "modeLabel": "La IA puede preparar una primera versión",
         "assist": "Un asistente de IA puede proponer una estructura de carpetas que abarque papel y digital, una regla de nombres y un plan semana a semana con responsables hasta la fecha de la revisión.",
         "human": "Tú compruebas el plan contra las reglas de conservación y de firmas de tu organización, decides qué se puede escanear y qué tiene que quedar en papel, y acuerdas las fechas con quienes van a hacer el trabajo.",
-        "advantage": "Ya organizas cómo se hace el trabajo: convertir esto en una rutina te va a resultar natural.",
+        "advantage": "Dijiste que cuentan contigo para organizar cómo se hace el trabajo: eso puede ayudarte a convertir esta tarea en una rutina.",
         "skills": [
           {
             "skill": "procedure",
@@ -476,14 +476,14 @@
       "profile": {
         "key": "judgment_first",
         "name": "Criterio primero",
-        "line": "Poco uso, mucho oficio. Empiezas por lo que ya sabes juzgar."
+        "line": "Dijiste que usaste poco o nada la IA y que en tu trabajo cuentan contigo seguido para detectar errores. Tu plan empieza por ahí: comprobar."
       },
       "open": [
         {
           "id": "judgment_first",
-          "topic": "Desde dónde empiezas de verdad",
-          "title": "Ya traes la parte que más tarda en aprenderse",
-          "body": "Casi no usaste IA y, al mismo tiempo, dijiste que cuentan contigo para detectar errores y decidir si un trabajo está listo. Escribir una buena instrucción se aprende practicando unas pocas veces. Juzgar si una respuesta sirve depende de conocer el trabajo, y eso ya lo traes. Tu punto de partida es mejor de lo que parece desde afuera.",
+          "topic": "Desde dónde empiezas",
+          "title": "Tu punto de partida: revisar, algo que ya haces en tu trabajo",
+          "body": "Dijiste que usaste poco o nada la IA y que en tu trabajo cuentan contigo seguido para detectar errores y decidir si algo está listo. Juzgar una respuesta de IA se apoya en parte en conocer el trabajo, así que esa práctica puede ser tu punto de partida. No es exactamente lo mismo: la IA se equivoca de formas propias (cifras, fechas o fuentes inventadas), y reconocerlas se practica. Lo que, según tus respuestas, todavía no practicaste es darle instrucciones a una IA.",
           "from": [
             {
               "q": "Con qué frecuencia usas un asistente de IA",
@@ -498,8 +498,8 @@
         {
           "id": "work_mix",
           "topic": "Tu trabajo, por dentro",
-          "title": "La mayor parte de tu trabajo no pasa por una pantalla",
-          "body": "De las 4 tareas que haces todas las semanas o más, en 1 un asistente podría preparar una primera versión, en 1 podría ayudar si alguien verifica y 2 dependen de estar presente. Ahí la IA te sirve en los bordes (registrar, resumir, preparar), no en el centro. Tu programa no promete cambiar lo que no cambia. Esa clasificación es una propuesta editorial de FUTURO, en revisión.",
+          "title": "Buena parte de tus tareas frecuentes depende de estar presente",
+          "body": "De las 4 tareas que marcaste como semanales o diarias, en 1 un asistente podría preparar una primera versión, en 1 podría ayudar si alguien verifica y 2 dependen de estar presente. En ese tipo de tarea, la IA suele ayudar con lo que rodea al trabajo (registrar, resumir, preparar), no con el momento en que estás presente. Tu programa no promete cambiar esa parte. Cómo se clasifica cada tarea es una propuesta editorial de FUTURO, todavía en revisión; lo que tú dijiste es solo con qué frecuencia la haces.",
           "from": [
             {
               "q": "Tus tareas",
@@ -510,14 +510,14 @@
       ],
       "locked": [
         {
-          "topic": "Lo que pide tu forma de aprender",
+          "topic": "Cómo dijiste que prefieres aprender",
           "from": [
             "Cómo prefieres aprender",
             "Tiempo que tienes por semana"
           ]
         },
         {
-          "topic": "Lo que buscas en realidad",
+          "topic": "Lo que dijiste que buscas",
           "from": [
             "Qué quieres de los próximos tres meses",
             "Qué haría que el próximo mes valga la pena"
@@ -538,9 +538,6 @@
       ]
     },
     "profile": {
-      "status": "blend",
-      "primary": "explorer",
-      "secondary": "builder",
       "answered": 6,
       "counts": {
         "analyst": 0,
@@ -552,15 +549,22 @@
         "specialist": 0,
         "explorer": 3
       },
+      "tieBreak": null,
+      "method": "profiles-2",
+      "considered": 12,
+      "margin": 0,
+      "status": "open",
+      "primary": null,
+      "secondary": null,
       "because": [
         {
           "profile": "builder",
-          "q": "Llega un problema que nadie sabe bien cómo resolver. ¿Qué haces primero?",
+          "q": "Cuando llega un problema nuevo que nadie sabe bien cómo resolver, ¿qué sueles hacer primero? Piensa en lo que haces normalmente, no en lo ideal.",
           "a": "Armo una primera solución, aunque sea imperfecta, para ver si funciona."
         },
         {
           "profile": "explorer",
-          "q": "Tienes una tarde libre para mejorar algo de tu trabajo. ¿En qué la usas?",
+          "q": "Cuando tienes un rato libre para mejorar algo de tu trabajo, ¿en qué lo sueles usar?",
           "a": "En probar una herramienta o un método que todavía no conozco."
         },
         {
@@ -575,8 +579,8 @@
         },
         {
           "profile": "builder",
-          "q": "En un equipo, ¿por qué te suelen buscar?",
-          "a": "Porque hago que las cosas existan: las pongo en marcha."
+          "q": "En un equipo, ¿qué parte del trabajo sueles tomar sin que te la pidan?",
+          "a": "Poner en marcha lo que está pendiente."
         },
         {
           "profile": "builder",
@@ -584,7 +588,10 @@
           "a": "Probar enseguida otra versión."
         }
       ],
-      "tieBreak": null
+      "tendencies": [
+        "builder",
+        "explorer"
+      ]
     },
     "field": [
       {
@@ -699,7 +706,8 @@
       ]
     },
     "eligibleForSale": true,
-    "disclaimer": "Autoinforme descriptivo y educativo. No es un test validado, no mide capacidad y no predice si vas a conservar o perder un empleo."
+    "checks": null,
+    "disclaimer": "Autoinforme descriptivo y educativo. No es un test validado, no mide capacidad y no hace ninguna predicción sobre tu empleo."
   },
   "fullProgramme": {
     "assessment": "ai_readiness",
@@ -708,9 +716,9 @@
     "locale": "es",
     "market": "us",
     "versions": {
-      "instrument": "air-3",
+      "instrument": "air-4",
       "engine": "air-engine-2",
-      "catalog": "air-cat-2026-12-02.de708ad6+preview"
+      "catalog": "air-cat-2026-12-03.4f99a5b7+preview"
     },
     "public": {
       "assessment": "ai_readiness",
@@ -719,9 +727,9 @@
       "locale": "es",
       "market": "us",
       "versions": {
-        "instrument": "air-3",
+        "instrument": "air-4",
         "engine": "air-engine-2",
-        "catalog": "air-cat-2026-12-02.de708ad6+preview"
+        "catalog": "air-cat-2026-12-03.4f99a5b7+preview"
       },
       "status": "complete",
       "limits": [],
@@ -733,7 +741,7 @@
         "situation": "between",
         "years": "y3_10"
       },
-      "headline": "Con 3 a 10 años de experiencia, en tu trabajo cuentan contigo para comunicarte con las personas y para entender el contexto real de un problema. Desde ahí empieza este plan.",
+      "headline": "Con 3 a 10 años de experiencia, dijiste que en tu trabajo cuentan contigo para comunicarte con las personas y para entender el contexto real de un problema. Desde ahí empieza este plan.",
       "strengths": [
         {
           "id": "st_people",
@@ -822,7 +830,7 @@
           "modeLabel": "La IA puede preparar una primera versión",
           "assist": "Un asistente de IA puede proponer una estructura de carpetas que abarque papel y digital, una regla de nombres y un plan semana a semana con responsables hasta la fecha de la revisión.",
           "human": "Tú compruebas el plan contra las reglas de conservación y de firmas de tu organización, decides qué se puede escanear y qué tiene que quedar en papel, y acuerdas las fechas con quienes van a hacer el trabajo.",
-          "advantage": "Ya organizas cómo se hace el trabajo: convertir esto en una rutina te va a resultar natural.",
+          "advantage": "Dijiste que cuentan contigo para organizar cómo se hace el trabajo: eso puede ayudarte a convertir esta tarea en una rutina.",
           "skills": [
             {
               "skill": "procedure",
@@ -943,14 +951,14 @@
         "profile": {
           "key": "judgment_first",
           "name": "Criterio primero",
-          "line": "Poco uso, mucho oficio. Empiezas por lo que ya sabes juzgar."
+          "line": "Dijiste que usaste poco o nada la IA y que en tu trabajo cuentan contigo seguido para detectar errores. Tu plan empieza por ahí: comprobar."
         },
         "open": [
           {
             "id": "judgment_first",
-            "topic": "Desde dónde empiezas de verdad",
-            "title": "Ya traes la parte que más tarda en aprenderse",
-            "body": "Casi no usaste IA y, al mismo tiempo, dijiste que cuentan contigo para detectar errores y decidir si un trabajo está listo. Escribir una buena instrucción se aprende practicando unas pocas veces. Juzgar si una respuesta sirve depende de conocer el trabajo, y eso ya lo traes. Tu punto de partida es mejor de lo que parece desde afuera.",
+            "topic": "Desde dónde empiezas",
+            "title": "Tu punto de partida: revisar, algo que ya haces en tu trabajo",
+            "body": "Dijiste que usaste poco o nada la IA y que en tu trabajo cuentan contigo seguido para detectar errores y decidir si algo está listo. Juzgar una respuesta de IA se apoya en parte en conocer el trabajo, así que esa práctica puede ser tu punto de partida. No es exactamente lo mismo: la IA se equivoca de formas propias (cifras, fechas o fuentes inventadas), y reconocerlas se practica. Lo que, según tus respuestas, todavía no practicaste es darle instrucciones a una IA.",
             "from": [
               {
                 "q": "Con qué frecuencia usas un asistente de IA",
@@ -965,8 +973,8 @@
           {
             "id": "work_mix",
             "topic": "Tu trabajo, por dentro",
-            "title": "La mayor parte de tu trabajo no pasa por una pantalla",
-            "body": "De las 4 tareas que haces todas las semanas o más, en 1 un asistente podría preparar una primera versión, en 1 podría ayudar si alguien verifica y 2 dependen de estar presente. Ahí la IA te sirve en los bordes (registrar, resumir, preparar), no en el centro. Tu programa no promete cambiar lo que no cambia. Esa clasificación es una propuesta editorial de FUTURO, en revisión.",
+            "title": "Buena parte de tus tareas frecuentes depende de estar presente",
+            "body": "De las 4 tareas que marcaste como semanales o diarias, en 1 un asistente podría preparar una primera versión, en 1 podría ayudar si alguien verifica y 2 dependen de estar presente. En ese tipo de tarea, la IA suele ayudar con lo que rodea al trabajo (registrar, resumir, preparar), no con el momento en que estás presente. Tu programa no promete cambiar esa parte. Cómo se clasifica cada tarea es una propuesta editorial de FUTURO, todavía en revisión; lo que tú dijiste es solo con qué frecuencia la haces.",
             "from": [
               {
                 "q": "Tus tareas",
@@ -977,14 +985,14 @@
         ],
         "locked": [
           {
-            "topic": "Lo que pide tu forma de aprender",
+            "topic": "Cómo dijiste que prefieres aprender",
             "from": [
               "Cómo prefieres aprender",
               "Tiempo que tienes por semana"
             ]
           },
           {
-            "topic": "Lo que buscas en realidad",
+            "topic": "Lo que dijiste que buscas",
             "from": [
               "Qué quieres de los próximos tres meses",
               "Qué haría que el próximo mes valga la pena"
@@ -1005,9 +1013,6 @@
         ]
       },
       "profile": {
-        "status": "blend",
-        "primary": "explorer",
-        "secondary": "builder",
         "answered": 6,
         "counts": {
           "analyst": 0,
@@ -1019,15 +1024,22 @@
           "specialist": 0,
           "explorer": 3
         },
+        "tieBreak": null,
+        "method": "profiles-2",
+        "considered": 12,
+        "margin": 0,
+        "status": "open",
+        "primary": null,
+        "secondary": null,
         "because": [
           {
             "profile": "builder",
-            "q": "Llega un problema que nadie sabe bien cómo resolver. ¿Qué haces primero?",
+            "q": "Cuando llega un problema nuevo que nadie sabe bien cómo resolver, ¿qué sueles hacer primero? Piensa en lo que haces normalmente, no en lo ideal.",
             "a": "Armo una primera solución, aunque sea imperfecta, para ver si funciona."
           },
           {
             "profile": "explorer",
-            "q": "Tienes una tarde libre para mejorar algo de tu trabajo. ¿En qué la usas?",
+            "q": "Cuando tienes un rato libre para mejorar algo de tu trabajo, ¿en qué lo sueles usar?",
             "a": "En probar una herramienta o un método que todavía no conozco."
           },
           {
@@ -1042,8 +1054,8 @@
           },
           {
             "profile": "builder",
-            "q": "En un equipo, ¿por qué te suelen buscar?",
-            "a": "Porque hago que las cosas existan: las pongo en marcha."
+            "q": "En un equipo, ¿qué parte del trabajo sueles tomar sin que te la pidan?",
+            "a": "Poner en marcha lo que está pendiente."
           },
           {
             "profile": "builder",
@@ -1051,7 +1063,10 @@
             "a": "Probar enseguida otra versión."
           }
         ],
-        "tieBreak": null
+        "tendencies": [
+          "builder",
+          "explorer"
+        ]
       },
       "field": [
         {
@@ -1166,20 +1181,21 @@
         ]
       },
       "eligibleForSale": true,
-      "disclaimer": "Autoinforme descriptivo y educativo. No es un test validado, no mide capacidad y no predice si vas a conservar o perder un empleo."
+      "checks": null,
+      "disclaimer": "Autoinforme descriptivo y educativo. No es un test validado, no mide capacidad y no hace ninguna predicción sobre tu empleo."
     },
     "reading": {
       "profile": {
         "key": "judgment_first",
         "name": "Criterio primero",
-        "line": "Poco uso, mucho oficio. Empiezas por lo que ya sabes juzgar."
+        "line": "Dijiste que usaste poco o nada la IA y que en tu trabajo cuentan contigo seguido para detectar errores. Tu plan empieza por ahí: comprobar."
       },
       "insights": [
         {
           "id": "judgment_first",
-          "topic": "Desde dónde empiezas de verdad",
-          "title": "Ya traes la parte que más tarda en aprenderse",
-          "body": "Casi no usaste IA y, al mismo tiempo, dijiste que cuentan contigo para detectar errores y decidir si un trabajo está listo. Escribir una buena instrucción se aprende practicando unas pocas veces. Juzgar si una respuesta sirve depende de conocer el trabajo, y eso ya lo traes. Tu punto de partida es mejor de lo que parece desde afuera.",
+          "topic": "Desde dónde empiezas",
+          "title": "Tu punto de partida: revisar, algo que ya haces en tu trabajo",
+          "body": "Dijiste que usaste poco o nada la IA y que en tu trabajo cuentan contigo seguido para detectar errores y decidir si algo está listo. Juzgar una respuesta de IA se apoya en parte en conocer el trabajo, así que esa práctica puede ser tu punto de partida. No es exactamente lo mismo: la IA se equivoca de formas propias (cifras, fechas o fuentes inventadas), y reconocerlas se practica. Lo que, según tus respuestas, todavía no practicaste es darle instrucciones a una IA.",
           "from": [
             {
               "q": "Con qué frecuencia usas un asistente de IA",
@@ -1190,13 +1206,13 @@
               "a": "Seguido"
             }
           ],
-          "action": "Tu plan usa ese criterio desde el primer día: cada ejercicio termina en una comprobación que haces tú."
+          "action": "Tu plan se apoya en eso desde el primer ejercicio: cada uno termina con una comprobación que haces tú."
         },
         {
           "id": "work_mix",
           "topic": "Tu trabajo, por dentro",
-          "title": "La mayor parte de tu trabajo no pasa por una pantalla",
-          "body": "De las 4 tareas que haces todas las semanas o más, en 1 un asistente podría preparar una primera versión, en 1 podría ayudar si alguien verifica y 2 dependen de estar presente. Ahí la IA te sirve en los bordes (registrar, resumir, preparar), no en el centro. Tu programa no promete cambiar lo que no cambia. Esa clasificación es una propuesta editorial de FUTURO, en revisión.",
+          "title": "Buena parte de tus tareas frecuentes depende de estar presente",
+          "body": "De las 4 tareas que marcaste como semanales o diarias, en 1 un asistente podría preparar una primera versión, en 1 podría ayudar si alguien verifica y 2 dependen de estar presente. En ese tipo de tarea, la IA suele ayudar con lo que rodea al trabajo (registrar, resumir, preparar), no con el momento en que estás presente. Tu programa no promete cambiar esa parte. Cómo se clasifica cada tarea es una propuesta editorial de FUTURO, todavía en revisión; lo que tú dijiste es solo con qué frecuencia la haces.",
           "from": [
             {
               "q": "Tus tareas",
@@ -1207,9 +1223,9 @@
         },
         {
           "id": "learning_fit",
-          "topic": "Lo que pide tu forma de aprender",
-          "title": "Primero quieres entender, después probar",
-          "body": "Prefieres ver cómo se hace antes de intentarlo, y tienes este tiempo: «2 horas por semana o más». Por eso en tus ejercicios el ejemplo resuelto va primero y la práctica después.",
+          "topic": "Cómo dijiste que prefieres aprender",
+          "title": "Prefieres entender primero y probar después",
+          "body": "Dijiste que prefieres ver cómo se hace antes de intentarlo y que tienes este tiempo: «2 horas por semana o más». Por eso tus ejercicios sugieren leer primero el ejemplo resuelto y practicar después.",
           "from": [
             {
               "q": "Cómo prefieres aprender",
@@ -1220,13 +1236,13 @@
               "a": "2 horas por semana o más"
             }
           ],
-          "action": "Tu plan de 4 semanas está cortado a ese tamaño, y puedes cambiarlo cuando quieras."
+          "action": "Tu plan de 4 semanas está ajustado a ese tiempo, y puedes cambiarlo cuando quieras."
         },
         {
           "id": "motive",
-          "topic": "Lo que buscas en realidad",
-          "title": "Lo que buscas es ver tus opciones",
-          "body": "Para los próximos tres meses elegiste «Ir hacia otro rol», y para el próximo mes, «Una visión más clara de mis opciones». Ver opciones empieza por poder decir con precisión qué haces hoy. Tu mapa ya lo ordena.",
+          "topic": "Lo que dijiste que buscas",
+          "title": "Lo que elegiste para el próximo mes: ver tus opciones",
+          "body": "Para los próximos tres meses elegiste «Ir hacia otro rol», y para el próximo mes, «Una visión más clara de mis opciones». Un primer paso útil es poder describir con precisión qué haces hoy; tu mapa de tareas lo ordena a partir de lo que marcaste.",
           "from": [
             {
               "q": "Qué quieres de los próximos tres meses",
@@ -1237,33 +1253,33 @@
               "a": "Una visión más clara de mis opciones"
             }
           ],
-          "action": "Tu ruta de 90 días termina en una revisión contra ese objetivo."
+          "action": "El repaso de la semana 4 de tu plan vuelve sobre ese objetivo, para que lo compares con lo que pasó."
         },
         {
           "id": "not_delegated",
           "topic": "Lo que no se delega",
-          "title": "Aquello en lo que cuentan contigo sigue siendo tuyo",
-          "body": "De todo lo que preguntamos, aquello en lo que más cuentan contigo es esto: explicar, calmar o convencer. Ese trabajo pasa entre personas: un asistente puede ayudarte a preparar qué decir, pero la conversación la tienes tú.",
+          "title": "Tu fortaleza más marcada, y la parte que no se delega",
+          "body": "De las fortalezas que te preguntamos, la que marcaste más alto (cuentan contigo para eso seguido o más) es esta: explicar, calmar o convencer. Ese trabajo pasa entre personas: un asistente puede ayudarte a preparar qué decir, pero la conversación la tienes tú.",
           "from": [
             {
               "q": "Explicar, calmar o convencer",
               "a": "Es una parte central de mi rol"
             }
           ],
-          "action": "Cada tarjeta de tarea de tu programa marca qué parte sigue siendo tuya."
+          "action": "Cada tarjeta de tarea de tu programa marca qué parte queda en tus manos."
         },
         {
           "id": "unknowns",
           "topic": "Lo que todavía no sabes",
           "title": "Lo que todavía no sabes, y por qué importa decirlo",
-          "body": "Respondiste «No sé» en una pregunta: reconocer qué no pegar en una herramienta de IA. No cuenta en tu contra ni se convirtió en un cero. Sí dice por dónde no conviene empezar a ciegas.",
+          "body": "Respondiste «No sé» en una pregunta: reconocer qué no pegar en una herramienta de IA. No cuenta en tu contra ni se convirtió en un cero. Sí marca puntos que conviene averiguar antes de apoyarte en ellos.",
           "from": [
             {
               "q": "Reconocer qué no pegar en una herramienta de IA",
               "a": "No sé"
             }
           ],
-          "action": "El plan trata esos puntos como desconocidos y los aborda primero."
+          "action": "El plan no da esos puntos por sabidos: en cada uno elige la opción más prudente o con más apoyo."
         }
       ]
     },
@@ -1286,20 +1302,24 @@
           "minutes": 15
         },
         {
-          "title": "Crear y mantener bases de datos e ingresar información en ellas.",
-          "minutes": 25
+          "title": "Tu primera sesión guiada con un asistente de IA",
+          "minutes": 15
         },
         {
           "title": "Comprobar una respuesta contra una fuente",
           "minutes": 20
         },
         {
-          "title": "Explora: Asistentes de chat",
+          "title": "Objetivo, contexto, formato: una instrucción clara",
           "minutes": 15
         },
         {
-          "title": "Avanzado: Organizar y gestionar sistemas de archivo en papel o electrónicos: registrar información, actualizar la documentación y conservar documentos como registros de asistencia, correspondencia u otros materiales.",
-          "minutes": 30
+          "title": "Organizar y gestionar sistemas de archivo en papel o electrónicos: registrar información, actualizar la documentación y conservar documentos como registros de asistencia, correspondencia u otros materiales.",
+          "minutes": 20
+        },
+        {
+          "title": "Crear y mantener bases de datos e ingresar información en ellas.",
+          "minutes": 25
         }
       ],
       "ninetyDays": "En 90 días: Hablar con alguien del rol"
@@ -1317,7 +1337,7 @@
         "modeLabel": "La IA puede preparar una primera versión",
         "assist": "Un asistente de IA puede proponer una estructura de carpetas que abarque papel y digital, una regla de nombres y un plan semana a semana con responsables hasta la fecha de la revisión.",
         "human": "Tú compruebas el plan contra las reglas de conservación y de firmas de tu organización, decides qué se puede escanear y qué tiene que quedar en papel, y acuerdas las fechas con quienes van a hacer el trabajo.",
-        "advantage": "Ya organizas cómo se hace el trabajo: convertir esto en una rutina te va a resultar natural.",
+        "advantage": "Dijiste que cuentan contigo para organizar cómo se hace el trabajo: eso puede ayudarte a convertir esta tarea en una rutina.",
         "skills": [
           {
             "skill": "procedure",
@@ -1351,7 +1371,7 @@
         "modeLabel": "La IA puede ayudar, si verificas",
         "assist": "Un asistente de IA puede encontrar posibles duplicados, marcar correos sin «@», detectar fechas en formatos mezclados y sugerir fórmulas o reglas de validación para la tabla.",
         "human": "Tú decides qué filas son realmente la misma persona, nunca inventas un correo ni una fecha que falten, y compruebas cada cambio fila por fila en una copia antes de tocar la tabla compartida.",
-        "advantage": "Ya detectas errores y juzgas la calidad: el paso de comprobación es donde más aportas.",
+        "advantage": "Dijiste que cuentan contigo para detectar errores y juzgar la calidad: en esta tarea, eso se aplica en el paso de comprobación.",
         "skills": [
           {
             "skill": "digital",
@@ -1383,9 +1403,9 @@
         },
         "mode": "assist",
         "modeLabel": "La IA puede preparar una primera versión",
-        "assist": "Un asistente de IA puede explicar la combinación de correspondencia paso a paso para tu versión del procesador de textos, sugerir qué columnas necesita la carta y escribir una lista breve para la impresión final.",
-        "human": "Tú pruebas cada paso en una copia con pocas filas, compruebas que los nombres de los menús coinciden con tu versión, revisas varias cartas antes de imprimir las 60 y decides qué hacer con las filas incompletas.",
-        "advantage": "Cuentan contigo para comunicar: tú decides el tono y qué se dice; la IA solo redacta.",
+        "assist": "Un asistente de IA puede explicar la combinación de correspondencia paso a paso para la aplicación que usas, listar las filas con campos vacíos y escribir una lista breve para la impresión de prueba y la final.",
+        "human": "Tú pruebas cada paso en una copia con pocas filas, compruebas que los nombres de los menús coinciden con tu aplicación y su versión, revisas en la vista previa cada fila con un campo vacío, imprimes o envías solo las cartas con datos completos y dejas las retenidas en una lista aparte hasta que alguien confirme el dato que falta.",
+        "advantage": "Dijiste que cuentan contigo para comunicar: tú decides el tono y qué se dice; la IA solo redacta.",
         "skills": [
           {
             "skill": "digital",
@@ -1424,7 +1444,7 @@
         "modeLabel": "La IA puede preparar una primera versión",
         "assist": "Un asistente de IA puede leer los 14 mensajes de una vez, listar cada decisión con el mensaje de donde sale y redactar una actualización breve para cada persona que la necesite.",
         "human": "Tú compruebas que cada punto refleja el último mensaje sobre ese tema, no uno anterior, y confirmas dinero y compromisos con las personas involucradas antes de reenviarlos.",
-        "advantage": "Entiendes el contexto real detrás de un problema: es justo lo que un resumen de IA pierde.",
+        "advantage": "Dijiste que cuentan contigo para entender el contexto real de un problema: es lo que un resumen de IA puede perder.",
         "skills": [
           {
             "skill": "verify",
@@ -1458,7 +1478,7 @@
         "modeLabel": "Tuya; la IA a lo sumo ayuda a preparar",
         "assist": "El centro de esta tarea es tu presencia y tu criterio. Un asistente de IA, a lo sumo, te ayuda a prepararla: una lista de control, puntos para conversar o un ensayo.",
         "human": "La haces tú, decides tú y respondes tú por ella.",
-        "advantage": "Cuentan contigo para comunicar: tú decides el tono y qué se dice; la IA solo redacta.",
+        "advantage": "Dijiste que cuentan contigo para comunicar: tú decides el tono y qué se dice; la IA solo redacta.",
         "skills": [],
         "exerciseId": null,
         "archetype": "people",
@@ -1481,7 +1501,7 @@
         "modeLabel": "Tuya; la IA a lo sumo ayuda a preparar",
         "assist": "El centro de esta tarea es tu presencia y tu criterio. Un asistente de IA, a lo sumo, te ayuda a prepararla: una lista de control, puntos para conversar o un ensayo.",
         "human": "La haces tú, decides tú y respondes tú por ella.",
-        "advantage": "Cuentan contigo para comunicar: tú decides el tono y qué se dice; la IA solo redacta.",
+        "advantage": "Dijiste que cuentan contigo para comunicar: tú decides el tono y qué se dice; la IA solo redacta.",
         "skills": [],
         "exerciseId": null,
         "archetype": "people",
@@ -1701,7 +1721,7 @@
             "kind": "simulated_only",
             "text": "Inventa una tabla de 15 filas con los errores que más ves (espacios, correos en mayúscula, teléfonos viejos) y haz el control completo."
           },
-          "mobile": "En el celular, pega la tabla directamente en el chat: no necesitas una app de hojas de cálculo. Comprueba las cifras con la calculadora del teléfono.",
+          "mobile": "En el celular, pega la tabla directamente en el chat: no necesitas una app de hojas de cálculo. Comprueba cada cifra con la calculadora del teléfono y cada dato de texto contra el material, línea por línea.",
           "editorialStatus": "draft",
           "promptChoice": {
             "weak": "Ayúdame con esto: crear y mantener bases de datos e ingresar información en ellas."
@@ -1773,7 +1793,7 @@
             "kind": "simulated_only",
             "text": "Inventa una tabla de 15 filas con los errores que más ves (espacios, correos en mayúscula, teléfonos viejos) y haz el control completo."
           },
-          "mobile": "En el celular, pega la tabla directamente en el chat: no necesitas una app de hojas de cálculo. Comprueba las cifras con la calculadora del teléfono.",
+          "mobile": "En el celular, pega la tabla directamente en el chat: no necesitas una app de hojas de cálculo. Comprueba cada cifra con la calculadora del teléfono y cada dato de texto contra el material, línea por línea.",
           "editorialStatus": "draft",
           "promptChoice": null,
           "drill": {
@@ -1815,7 +1835,7 @@
               "title": "Tu lista de «nunca pegar»"
             }
           ],
-          "practiceData": "Carta (inventada): «Estimado/a [Tratamiento] [Apellido]: Fernhill Engineering cerrará por la actualización anual de sistemas el viernes 15 de mayo. Los equipos en obra no se ven afectados. Si tiene una entrega prevista para ese día, comuníquese con Priya Nandi. Saludos cordiales, Fernhill Engineering.»\nPrimeras 6 de las 60 filas de clientes (inventadas), columnas: Tratamiento | Nombre | Apellido | Empresa | Dirección | Ciudad\n1. Sra. | Helen | Osei | Marlow Homes | Quarry Lane 14 | Ridgeway\n2. Sr. | Ben | Castell | Castell Concrete | Unidad 3, Mill Yard | Eastbrook\n3. (vacío) | Sami | Rautio | Northgate Water | Weir Road 2 | Northgate\n4. Dra. | Ines | Faro | Faro Architects | (vacío) | Ridgeway\n5. Sr. | Owen | O’Leary-Tate | Tate Glazing | Harbour Street 88, piso 2 | Port Marren\n6. Sra. | Lucia | Brennan | (vacío) | Forge Close 7 | Eastbrook",
+          "practiceData": "Carta (inventada): «Estimado/a [Tratamiento] [Apellido]: Fernhill Engineering cerrará por la actualización anual de sistemas el viernes 15 de mayo. Los equipos en obra no se ven afectados. Si tiene una entrega prevista para ese día, comuníquese con Priya Nandi. Saludos cordiales, Fernhill Engineering.»\nRegla de la oficina (inventada): sin tratamiento → el saludo usa nombre y apellido («Estimado/a Sami Rautio:»). Sin dirección o sin ciudad → la carta se retiene: no se imprime ni se envía, y va a una lista de retenidas hasta que alguien confirme el dato. Sin empresa → la carta sale (la empresa no figura en la carta).\nCampos vacíos: lo que imprime un campo de combinación vacío depende de la aplicación y de su versión (nada y un doble espacio, una línea en blanco o el nombre del campo). No lo supongas: míralo en la vista previa.\nLista completa de los 60 clientes (inventados), en CSV; una celda vacía es un campo vacío:\nN,Tratamiento,Nombre,Apellido,Empresa,Dirección,Ciudad\n1,Sra.,Helen,Osei,Marlow Homes,Quarry Lane 14,Ridgeway\n2,Sr.,Ben,Castell,Castell Concrete,\"Unidad 3, Mill Yard\",Eastbrook\n3,,Sami,Rautio,Northgate Water,Weir Road 2,Northgate\n4,Dra.,Ines,Faro,Faro Architects,,Ridgeway\n5,Sr.,Owen,O’Leary-Tate,Tate Glazing,\"Harbour Street 88, piso 2\",Port Marren\n6,Sra.,Lucia,Brennan,,Forge Close 7,Eastbrook\n7,Sr.,Tomas,Adair,Adair Surveying,Station Road 21,Northgate\n8,Sra.,Grace,Okafor,Okafor Lettings,Linden Walk 5,Ridgeway\n9,Sr.,Ravi,Menon,Menon Electrical,Canal Street 112,Port Marren\n10,Sra.,Hanna,Lind,Lindvale Interiors,Orchard Row 9,Eastbrook\n11,Dr.,Felix,Arendt,Arendt Geotechnics,Abbey Court 3,Northgate\n12,Sra.,Carmen,Ruiz-Pell,Pell Landscapes,Meadow Lane 47,Ridgeway\n13,Sr.,Declan,Moyes,Moyes Plant Hire,\"Unidad 7, Brook Park\",Eastbrook\n14,Sra.,Yara,Haddad,Haddad Tiling,Wharf Road 18,Port Marren\n15,Sr.,Piotr,Nowicki,Nowicki Steel,Foundry Way 60,Northgate\n16,Sra.,Aoife,Kerrigan,Kerrigan Planning,Chapel Yard 2,Ridgeway\n17,,Jonah,Pryce,Pryce Roofing,Hill Crescent 31,Eastbrook\n18,Sr.,Kwame,Asante,Asante Drainage,Long Street 74,Port Marren\n19,Dra.,Mei,Okubo,Okubo Acoustics,Bell Lane 11,Northgate\n20,Sr.,Stefan,Varga,Varga Joinery,Mill Road 8,Ridgeway\n21,Sra.,Leah,Corrigan,Corrigan Fencing,Ashdown Road 25,Eastbrook\n22,Sr.,Arjun,Desai,Desai Lifts,Victoria Parade 90,Port Marren\n23,Sra.,Nadia,Ferro,Ferro Paving,Elm Grove 6,\n24,Sr.,Callum,Reid,Reid & Sons Scaffolding,Tannery Lane 15,Northgate\n25,Sra.,Ingrid,Solberg,Solberg Glass,Harbour Street 40,Port Marren\n26,Sr.,Marco,Bellini,Bellini Stone,Quarry Lane 3,Ridgeway\n27,Sra.,Fatima,Rahman,Rahman Surveys,Kings Walk 19,Eastbrook\n28,Sr.,Lewis,Hartley,Hartley Plumbing,Spring Street 55,Northgate\n29,Dr.,Oren,Levi,Levi Structural,Market Square 12,Ridgeway\n30,Sra.,Siobhan,Daly,Daly Cleaning Services,Rope Walk 7,Port Marren\n31,Sr.,Hugo,Lambert,Lambert Timber,Saw Mill Lane 28,Eastbrook\n32,Sra.,Amara,Nwosu,Nwosu Design,\"Park View 10, depto. 4\",Northgate\n33,Sr.,Emil,Strand,Strand Cranes,Dock Road 81,Port Marren\n34,Sra.,Rosa,Quintero,Quintero Tiles,Cedar Close 16,Ridgeway\n35,Sr.,Patrick,Doyle-Hume,Hume Electrical,Bridge End 4,Eastbrook\n36,Sra.,Elif,Kaya,Kaya Interiors,Garden Row 23,Northgate\n37,Sr.,George,Fenwick,Fenwick Haulage,\"Unidad 12, Westgate Estate\",Port Marren\n38,Sra.,Julia,Weiss,Weiss Consulting,,Ridgeway\n39,Sr.,Samuel,Eze,Eze Concrete Pumping,Furnace Road 37,Eastbrook\n40,Sra.,Clara,Duval,Duval Architects,Rosemary Lane 9,Northgate\n41,Sr.,Ivan,Petrov,Petrov Welding,Iron Street 52,Port Marren\n42,Dra.,Anika,Sen,Sen Environmental,Willow Bank 14,Ridgeway\n43,Sr.,Liam,Fairclough,Fairclough Brickwork,Kiln Lane 66,Eastbrook\n44,Sra.,Maya,Collins,,Laurel Drive 20,Northgate\n45,Sr.,Daniel,Kowal,Kowal Insulation,Granary Court 3,Port Marren\n46,Sra.,Teresa,Arrieta,Arrieta Gardens,Fern Street 27,Ridgeway\n47,Sr.,Noah,Whitby,Whitby Security,Watch House Lane 8,Eastbrook\n48,Sra.,Priyanka,Rao,Rao Engineering Supplies,Commerce Way 101,Northgate\n49,Sr.,Erik,Dahl,Dahl Marine Works,Slipway 5,Port Marren\n50,Sra.,Olivia,Grant,Grant Property Care,Beech Avenue 13,Ridgeway\n51,,Robin,Carver,Carver Signs,High Street 44,Eastbrook\n52,Sr.,Matteo,Conti,Conti Flooring,Loom Street 70,Northgate\n53,Sra.,Zara,Hussain,Hussain Facilities,Pier Approach 2,Port Marren\n54,Sr.,Aaron,Blake,Blake Demolition,Gravel Pit Road 58,Ridgeway\n55,Sra.,Freya,Holm,Holm Ventilation,Larch Way 17,Eastbrook\n56,Dr.,Victor,Mensah,Mensah Testing Labs,Science Park 6,Northgate\n57,Sra.,Lena,Fischer,Fischer Windows,Sail Street 29,Port Marren\n58,Sr.,Rory,Cullen,Cullen Groundworks,Clay Lane 33,Ridgeway\n59,Sra.,Ayesha,Malik,Malik Cleaning,Rose Court 11,Eastbrook\n60,Sr.,Joel,Varela,Varela Pumps,Reservoir Road 48,Northgate",
           "steps": [
             "Lee el caso inventado del material de práctica.",
             "Abre la versión gratuita de cualquier asistente de IA (ChatGPT, Gemini, Copilot o Claude) en el celular o la computadora y empieza un chat nuevo.",
@@ -1824,21 +1844,21 @@
             "Anota una cosa en la que la IA se equivocó o de la que no estaba segura. Después compara con el ejemplo resuelto y con «Comprueba tu trabajo»."
           ],
           "order": "example_first",
-          "prompt": "Trabajo como asistente administrativo/a y tengo que enviar una carta inventada a 60 clientes con combinación de correspondencia, una función que casi no uso. Abajo están la carta y las primeras 6 filas de la lista inventada de clientes.\n1) Dame pasos numerados y simples para armar la combinación en un procesador de textos, y dime qué nombres de menú pueden cambiar según la versión.\n2) Recorre las 6 filas y di, para cada una, cómo saldrían el saludo y la dirección, y qué filas tienen un campo vacío que requiere una decisión.\n3) Sugiere cómo probarlo antes de imprimir las 60.\nNo cambies ni completes ningún dato de clientes. Dime de qué pasos no estás seguro.\n\nCarta (inventada): «Estimado/a [Tratamiento] [Apellido]: Fernhill Engineering cerrará por la actualización anual de sistemas el viernes 15 de mayo. Los equipos en obra no se ven afectados. Si tiene una entrega prevista para ese día, comuníquese con Priya Nandi. Saludos cordiales, Fernhill Engineering.»\nPrimeras 6 de las 60 filas de clientes (inventadas), columnas: Tratamiento | Nombre | Apellido | Empresa | Dirección | Ciudad\n1. Sra. | Helen | Osei | Marlow Homes | Quarry Lane 14 | Ridgeway\n2. Sr. | Ben | Castell | Castell Concrete | Unidad 3, Mill Yard | Eastbrook\n3. (vacío) | Sami | Rautio | Northgate Water | Weir Road 2 | Northgate\n4. Dra. | Ines | Faro | Faro Architects | (vacío) | Ridgeway\n5. Sr. | Owen | O’Leary-Tate | Tate Glazing | Harbour Street 88, piso 2 | Port Marren\n6. Sra. | Lucia | Brennan | (vacío) | Forge Close 7 | Eastbrook",
-          "workedExample": "Ejemplo (ejemplo de FUTURO): guía para Priya: 1) Guarda la lista como hoja de cálculo con una fila de encabezados. 2) En la carta, inicia una combinación de tipo «Cartas» y elige esa lista. 3) Reemplaza [Tratamiento] y [Apellido] por campos de combinación. 4) Revisa primero las filas 3, 4 y 6 en la vista previa. 5) Imprime una prueba de 3 cartas y después las 60. Vacíos: sin tratamiento (fila 3), el saludo queda «Estimado/a Sami Rautio»; sin dirección (fila 4), la carta se retiene hasta confirmarla.\nLa primera guía de la IA usaba menús de otra versión e iba a imprimir «Estimado/a  Rautio» con doble espacio; probar en una copia detectó las dos cosas.",
+          "prompt": "Trabajo como asistente administrativo/a y tengo que enviar una carta inventada a 60 clientes con combinación de correspondencia, una función que casi no uso. Abajo están la carta, la regla de la oficina y la lista inventada completa en CSV.\n1) Dame pasos numerados y simples para armar la combinación, y dime qué nombres de menú pueden cambiar según la aplicación y la versión.\n2) Recorre las 60 filas y enumera cada fila con un campo vacío: cómo saldría su saludo y si la carta se imprime o se retiene según la regla.\n3) Explica cómo probarlo antes de imprimir: vista previa, prueba de 3 cartas, impresión solo de las cartas completas y lista de las retenidas.\nNo cambies ni completes ningún dato de clientes. Si no sabes qué hace mi aplicación con un campo vacío, dilo. Dime de qué pasos no estás seguro.\n\nCarta (inventada): «Estimado/a [Tratamiento] [Apellido]: Fernhill Engineering cerrará por la actualización anual de sistemas el viernes 15 de mayo. Los equipos en obra no se ven afectados. Si tiene una entrega prevista para ese día, comuníquese con Priya Nandi. Saludos cordiales, Fernhill Engineering.»\nRegla de la oficina (inventada): sin tratamiento → el saludo usa nombre y apellido («Estimado/a Sami Rautio:»). Sin dirección o sin ciudad → la carta se retiene: no se imprime ni se envía, y va a una lista de retenidas hasta que alguien confirme el dato. Sin empresa → la carta sale (la empresa no figura en la carta).\nCampos vacíos: lo que imprime un campo de combinación vacío depende de la aplicación y de su versión (nada y un doble espacio, una línea en blanco o el nombre del campo). No lo supongas: míralo en la vista previa.\nLista completa de los 60 clientes (inventados), en CSV; una celda vacía es un campo vacío:\nN,Tratamiento,Nombre,Apellido,Empresa,Dirección,Ciudad\n1,Sra.,Helen,Osei,Marlow Homes,Quarry Lane 14,Ridgeway\n2,Sr.,Ben,Castell,Castell Concrete,\"Unidad 3, Mill Yard\",Eastbrook\n3,,Sami,Rautio,Northgate Water,Weir Road 2,Northgate\n4,Dra.,Ines,Faro,Faro Architects,,Ridgeway\n5,Sr.,Owen,O’Leary-Tate,Tate Glazing,\"Harbour Street 88, piso 2\",Port Marren\n6,Sra.,Lucia,Brennan,,Forge Close 7,Eastbrook\n7,Sr.,Tomas,Adair,Adair Surveying,Station Road 21,Northgate\n8,Sra.,Grace,Okafor,Okafor Lettings,Linden Walk 5,Ridgeway\n9,Sr.,Ravi,Menon,Menon Electrical,Canal Street 112,Port Marren\n10,Sra.,Hanna,Lind,Lindvale Interiors,Orchard Row 9,Eastbrook\n11,Dr.,Felix,Arendt,Arendt Geotechnics,Abbey Court 3,Northgate\n12,Sra.,Carmen,Ruiz-Pell,Pell Landscapes,Meadow Lane 47,Ridgeway\n13,Sr.,Declan,Moyes,Moyes Plant Hire,\"Unidad 7, Brook Park\",Eastbrook\n14,Sra.,Yara,Haddad,Haddad Tiling,Wharf Road 18,Port Marren\n15,Sr.,Piotr,Nowicki,Nowicki Steel,Foundry Way 60,Northgate\n16,Sra.,Aoife,Kerrigan,Kerrigan Planning,Chapel Yard 2,Ridgeway\n17,,Jonah,Pryce,Pryce Roofing,Hill Crescent 31,Eastbrook\n18,Sr.,Kwame,Asante,Asante Drainage,Long Street 74,Port Marren\n19,Dra.,Mei,Okubo,Okubo Acoustics,Bell Lane 11,Northgate\n20,Sr.,Stefan,Varga,Varga Joinery,Mill Road 8,Ridgeway\n21,Sra.,Leah,Corrigan,Corrigan Fencing,Ashdown Road 25,Eastbrook\n22,Sr.,Arjun,Desai,Desai Lifts,Victoria Parade 90,Port Marren\n23,Sra.,Nadia,Ferro,Ferro Paving,Elm Grove 6,\n24,Sr.,Callum,Reid,Reid & Sons Scaffolding,Tannery Lane 15,Northgate\n25,Sra.,Ingrid,Solberg,Solberg Glass,Harbour Street 40,Port Marren\n26,Sr.,Marco,Bellini,Bellini Stone,Quarry Lane 3,Ridgeway\n27,Sra.,Fatima,Rahman,Rahman Surveys,Kings Walk 19,Eastbrook\n28,Sr.,Lewis,Hartley,Hartley Plumbing,Spring Street 55,Northgate\n29,Dr.,Oren,Levi,Levi Structural,Market Square 12,Ridgeway\n30,Sra.,Siobhan,Daly,Daly Cleaning Services,Rope Walk 7,Port Marren\n31,Sr.,Hugo,Lambert,Lambert Timber,Saw Mill Lane 28,Eastbrook\n32,Sra.,Amara,Nwosu,Nwosu Design,\"Park View 10, depto. 4\",Northgate\n33,Sr.,Emil,Strand,Strand Cranes,Dock Road 81,Port Marren\n34,Sra.,Rosa,Quintero,Quintero Tiles,Cedar Close 16,Ridgeway\n35,Sr.,Patrick,Doyle-Hume,Hume Electrical,Bridge End 4,Eastbrook\n36,Sra.,Elif,Kaya,Kaya Interiors,Garden Row 23,Northgate\n37,Sr.,George,Fenwick,Fenwick Haulage,\"Unidad 12, Westgate Estate\",Port Marren\n38,Sra.,Julia,Weiss,Weiss Consulting,,Ridgeway\n39,Sr.,Samuel,Eze,Eze Concrete Pumping,Furnace Road 37,Eastbrook\n40,Sra.,Clara,Duval,Duval Architects,Rosemary Lane 9,Northgate\n41,Sr.,Ivan,Petrov,Petrov Welding,Iron Street 52,Port Marren\n42,Dra.,Anika,Sen,Sen Environmental,Willow Bank 14,Ridgeway\n43,Sr.,Liam,Fairclough,Fairclough Brickwork,Kiln Lane 66,Eastbrook\n44,Sra.,Maya,Collins,,Laurel Drive 20,Northgate\n45,Sr.,Daniel,Kowal,Kowal Insulation,Granary Court 3,Port Marren\n46,Sra.,Teresa,Arrieta,Arrieta Gardens,Fern Street 27,Ridgeway\n47,Sr.,Noah,Whitby,Whitby Security,Watch House Lane 8,Eastbrook\n48,Sra.,Priyanka,Rao,Rao Engineering Supplies,Commerce Way 101,Northgate\n49,Sr.,Erik,Dahl,Dahl Marine Works,Slipway 5,Port Marren\n50,Sra.,Olivia,Grant,Grant Property Care,Beech Avenue 13,Ridgeway\n51,,Robin,Carver,Carver Signs,High Street 44,Eastbrook\n52,Sr.,Matteo,Conti,Conti Flooring,Loom Street 70,Northgate\n53,Sra.,Zara,Hussain,Hussain Facilities,Pier Approach 2,Port Marren\n54,Sr.,Aaron,Blake,Blake Demolition,Gravel Pit Road 58,Ridgeway\n55,Sra.,Freya,Holm,Holm Ventilation,Larch Way 17,Eastbrook\n56,Dr.,Victor,Mensah,Mensah Testing Labs,Science Park 6,Northgate\n57,Sra.,Lena,Fischer,Fischer Windows,Sail Street 29,Port Marren\n58,Sr.,Rory,Cullen,Cullen Groundworks,Clay Lane 33,Ridgeway\n59,Sra.,Ayesha,Malik,Malik Cleaning,Rose Court 11,Eastbrook\n60,Sr.,Joel,Varela,Varela Pumps,Reservoir Road 48,Northgate",
+          "workedExample": "Ejemplo (ejemplo de FUTURO): guía para Priya. 1) Guarda la lista como hoja de cálculo con una fila de encabezados. 2) En la carta, inicia una combinación de tipo «Cartas» y elige esa lista; los nombres de los menús cambian según la aplicación y la versión. 3) Reemplaza los dos marcadores del saludo (Tratamiento y Apellido) por campos de combinación. 4) En la vista previa, revisa las 8 filas con un campo vacío: 3, 4, 6, 17, 23, 38, 44 y 51. 5) Retén las cartas de las filas 4 y 38 (sin dirección) y 23 (sin ciudad): no se imprimen y van a la lista de retenidas. 6) Imprime una prueba de 3 cartas y después las 57 cartas que pueden salir.\nVacíos según la regla: sin tratamiento (filas 3, 17 y 51) → «Estimado/a Sami Rautio:» (con una regla condicional de la combinación, o combinando esas filas aparte); sin empresa (filas 6 y 44) → la carta sale.\nLista de retenidas: fila 4, Ines Faro, falta la dirección; fila 23, Nadia Ferro, falta la ciudad; fila 38, Julia Weiss, falta la dirección.\nLa primera guía de la IA usaba menús de otra versión, daba por hecho que un campo vacío simplemente desaparece y mandaba imprimir las 60; la vista previa en una copia mostró «Estimado/a  Rautio» con doble espacio y las tres cartas sin dirección completa.",
           "expected": "La respuesta de la IA, comprobada por ti línea por línea contra el material de práctica, con una nota de lo que hizo mal o de lo que no estaba segura.",
           "commonMistakes": [
             "Seguir los nombres de menú que da la IA sin comprobarlos en tu versión del programa.",
-            "Imprimir las 60 cartas sin revisar en la vista previa las filas con campos vacíos.",
+            "Imprimir todas las cartas de una vez, incluidas las que no tienen dirección o ciudad, sin revisar antes en la vista previa las filas con campos vacíos.",
             "Hacer la primera prueba con la lista real de clientes en lugar de una copia."
           ],
           "checkCriteria": [
             "Hiciste los pasos en una copia y cada paso funcionó en tu versión.",
-            "Revisaste en la vista previa las filas sin tratamiento, dirección o empresa y decidiste qué pasa con cada una.",
+            "Revisaste en la vista previa las 8 filas con un campo vacío y aplicaste la regla de la oficina: 3 cartas retenidas (filas 4, 23 y 38) y 57 listas para imprimir.",
             "Priya podría seguir tu guía sin hacerte ninguna pregunta.",
-            "Puedes señalar el paso en que se equivocó la IA y cómo lo notaste."
+            "Tu lista de retenidas indica la fila, el cliente y el dato que falta, y puedes señalar el paso en que se equivocó la IA."
           ],
-          "humanResponsibility": "Tú pruebas cada paso en una copia con pocas filas, compruebas que los nombres de los menús coinciden con tu versión, revisas varias cartas antes de imprimir las 60 y decides qué hacer con las filas incompletas.",
+          "humanResponsibility": "Tú pruebas cada paso en una copia con pocas filas, compruebas que los nombres de los menús coinciden con tu aplicación y su versión, revisas en la vista previa cada fila con un campo vacío, imprimes o envías solo las cartas con datos completos y dejas las retenidas en una lista aparte hasta que alguien confirme el dato que falta.",
           "privacy": "Nunca pegues la lista real de clientes (nombres y direcciones) en una herramienta de IA que tu trabajo no aprobó; describe las columnas en su lugar.",
           "transfer": {
             "kind": "simulated_only",
@@ -1852,19 +1872,19 @@
           "drill": {
             "difficulty": 2,
             "errorType": "overconfidence",
-            "aiAnswer": "Pasos:\n1. Guarda la lista de clientes como hoja de cálculo con una fila de encabezados: Tratamiento, Nombre, Apellido, Empresa, Dirección, Ciudad.\n2. Abre la carta e inicia una combinación de correspondencia de tipo Cartas; selecciona la lista de clientes. Los nombres de menú cambian según la versión: busca Combinar correspondencia o Correspondencia.\n3. Reemplaza los dos marcadores del saludo por los campos Tratamiento y Apellido, con un espacio entre ellos.\n4. Revisa la vista previa de las cartas combinadas.\n5. Imprime una prueba de 3 cartas y después las 60.\nFilas con campos vacíos:\nFila 3: sin tratamiento. La combinación simplemente omite un campo vacío, así que el saludo quedará «Estimado/a Rautio:». No es necesario cambiar nada.\nFila 4: sin dirección. Retener esta carta hasta que alguien confirme la dirección.\nFila 6: sin empresa. La empresa no se usa en la carta, así que puede salir.\nFila 5: el apellido compuesto O’Leary-Tate se combina tal como está.",
+            "aiAnswer": "Pasos:\n1. Guarda la lista de clientes como hoja de cálculo con una fila de encabezados.\n2. Abre la carta e inicia una combinación de correspondencia de tipo Cartas; selecciona la lista de clientes. Los nombres de menú cambian según la aplicación y la versión: busca Combinar correspondencia o Correspondencia.\n3. Reemplaza los dos marcadores del saludo por los campos Tratamiento y Apellido, con un espacio entre ellos.\n4. Revisa la vista previa de las cartas combinadas.\n5. Imprime una prueba de 3 cartas y después las 57 completas.\nFilas con campos vacíos:\nFilas 3, 17 y 51: sin tratamiento. La combinación simplemente omite un campo vacío, así que el saludo quedará «Estimado/a Rautio:». No es necesario cambiar nada.\nFilas 4 y 38: sin dirección; fila 23: sin ciudad. Retener estas 3 cartas y anotarlas en una lista hasta que alguien confirme el dato.\nFilas 6 y 44: sin empresa. La empresa no se usa en la carta, así que pueden salir.\nFila 5: el apellido compuesto O’Leary-Tate se combina tal como está.",
             "question": "¿En qué se equivocó la IA?",
             "options": [
-              "La fila 3 requiere una decisión: con el tratamiento vacío, el saludo conserva el espacio antes del apellido y queda raro, así que «no es necesario cambiar nada» está mal.",
+              "Las filas 3, 17 y 51 necesitan la regla de la oficina: el tratamiento vacío deja el espacio escrito y falta el nombre, así que «no es necesario cambiar nada» está mal.",
               "No debió retener la fila 4: la ciudad, Ridgeway, alcanza para enviar la carta.",
               "La fila 6 también tenía que retenerse, porque una carta no puede salir sin nombre de empresa."
             ],
             "correct": 0,
             "feedback": {
-              "what": "La combinación no borra el espacio escrito entre los dos campos, así que la fila 3 sale con «Estimado/a», doble espacio y «Rautio», sin tratamiento; la IA dijo que no era necesario cambiar nada.",
-              "why": "Un saludo mal armado le llega a un cliente con el nombre de la empresa, y el mismo vacío puede repetirse en muchas de las otras 54 filas.",
-              "check": "En una copia de la lista, revisa la vista previa de la fila 3 y lee el saludo tal como se imprime, espacios incluidos.",
-              "fix": "Decide una regla para el tratamiento vacío (por ejemplo «Estimado/a Sami Rautio») y pregunta a la IA cómo crear una regla de combinación que la aplique solo cuando el tratamiento esté vacío.",
+              "what": "Imprima lo que imprima la aplicación para un campo vacío, el espacio escrito entre los dos campos queda, así que la fila 3 puede salir con «Estimado/a», doble espacio y «Rautio»; la regla de la oficina pide «Estimado/a Sami Rautio:». La IA dijo que no era necesario cambiar nada.",
+              "why": "Un saludo mal armado le llega a un cliente con el nombre de la empresa, y el mismo tratamiento vacío se repite en las filas 17 y 51.",
+              "check": "En una copia de la lista, revisa la vista previa de la fila 3, lee el saludo tal como se imprime, espacios incluidos, y compáralo con la regla de la oficina.",
+              "fix": "Aplica la regla («Estimado/a Sami Rautio:» cuando no hay tratamiento): pregunta a la IA cómo crear una regla condicional de combinación en tu aplicación, o combina aparte las filas 3, 17 y 51.",
               "lesson": "Revisa la vista previa de las filas con campos vacíos antes de creer que «saldrá bien solo»."
             },
             "evidence": {
@@ -1885,7 +1905,7 @@
               "title": "Tu lista de «nunca pegar»"
             }
           ],
-          "practiceData": "Carta (inventada): «Estimado/a [Tratamiento] [Apellido]: Fernhill Engineering cerrará por la actualización anual de sistemas el viernes 15 de mayo. Los equipos en obra no se ven afectados. Si tiene una entrega prevista para ese día, comuníquese con Priya Nandi. Saludos cordiales, Fernhill Engineering.»\nPrimeras 6 de las 60 filas de clientes (inventadas), columnas: Tratamiento | Nombre | Apellido | Empresa | Dirección | Ciudad\n1. Sra. | Helen | Osei | Marlow Homes | Quarry Lane 14 | Ridgeway\n2. Sr. | Ben | Castell | Castell Concrete | Unidad 3, Mill Yard | Eastbrook\n3. (vacío) | Sami | Rautio | Northgate Water | Weir Road 2 | Northgate\n4. Dra. | Ines | Faro | Faro Architects | (vacío) | Ridgeway\n5. Sr. | Owen | O’Leary-Tate | Tate Glazing | Harbour Street 88, piso 2 | Port Marren\n6. Sra. | Lucia | Brennan | (vacío) | Forge Close 7 | Eastbrook",
+          "practiceData": "Carta (inventada): «Estimado/a [Tratamiento] [Apellido]: Fernhill Engineering cerrará por la actualización anual de sistemas el viernes 15 de mayo. Los equipos en obra no se ven afectados. Si tiene una entrega prevista para ese día, comuníquese con Priya Nandi. Saludos cordiales, Fernhill Engineering.»\nRegla de la oficina (inventada): sin tratamiento → el saludo usa nombre y apellido («Estimado/a Sami Rautio:»). Sin dirección o sin ciudad → la carta se retiene: no se imprime ni se envía, y va a una lista de retenidas hasta que alguien confirme el dato. Sin empresa → la carta sale (la empresa no figura en la carta).\nCampos vacíos: lo que imprime un campo de combinación vacío depende de la aplicación y de su versión (nada y un doble espacio, una línea en blanco o el nombre del campo). No lo supongas: míralo en la vista previa.\nLista completa de los 60 clientes (inventados), en CSV; una celda vacía es un campo vacío:\nN,Tratamiento,Nombre,Apellido,Empresa,Dirección,Ciudad\n1,Sra.,Helen,Osei,Marlow Homes,Quarry Lane 14,Ridgeway\n2,Sr.,Ben,Castell,Castell Concrete,\"Unidad 3, Mill Yard\",Eastbrook\n3,,Sami,Rautio,Northgate Water,Weir Road 2,Northgate\n4,Dra.,Ines,Faro,Faro Architects,,Ridgeway\n5,Sr.,Owen,O’Leary-Tate,Tate Glazing,\"Harbour Street 88, piso 2\",Port Marren\n6,Sra.,Lucia,Brennan,,Forge Close 7,Eastbrook\n7,Sr.,Tomas,Adair,Adair Surveying,Station Road 21,Northgate\n8,Sra.,Grace,Okafor,Okafor Lettings,Linden Walk 5,Ridgeway\n9,Sr.,Ravi,Menon,Menon Electrical,Canal Street 112,Port Marren\n10,Sra.,Hanna,Lind,Lindvale Interiors,Orchard Row 9,Eastbrook\n11,Dr.,Felix,Arendt,Arendt Geotechnics,Abbey Court 3,Northgate\n12,Sra.,Carmen,Ruiz-Pell,Pell Landscapes,Meadow Lane 47,Ridgeway\n13,Sr.,Declan,Moyes,Moyes Plant Hire,\"Unidad 7, Brook Park\",Eastbrook\n14,Sra.,Yara,Haddad,Haddad Tiling,Wharf Road 18,Port Marren\n15,Sr.,Piotr,Nowicki,Nowicki Steel,Foundry Way 60,Northgate\n16,Sra.,Aoife,Kerrigan,Kerrigan Planning,Chapel Yard 2,Ridgeway\n17,,Jonah,Pryce,Pryce Roofing,Hill Crescent 31,Eastbrook\n18,Sr.,Kwame,Asante,Asante Drainage,Long Street 74,Port Marren\n19,Dra.,Mei,Okubo,Okubo Acoustics,Bell Lane 11,Northgate\n20,Sr.,Stefan,Varga,Varga Joinery,Mill Road 8,Ridgeway\n21,Sra.,Leah,Corrigan,Corrigan Fencing,Ashdown Road 25,Eastbrook\n22,Sr.,Arjun,Desai,Desai Lifts,Victoria Parade 90,Port Marren\n23,Sra.,Nadia,Ferro,Ferro Paving,Elm Grove 6,\n24,Sr.,Callum,Reid,Reid & Sons Scaffolding,Tannery Lane 15,Northgate\n25,Sra.,Ingrid,Solberg,Solberg Glass,Harbour Street 40,Port Marren\n26,Sr.,Marco,Bellini,Bellini Stone,Quarry Lane 3,Ridgeway\n27,Sra.,Fatima,Rahman,Rahman Surveys,Kings Walk 19,Eastbrook\n28,Sr.,Lewis,Hartley,Hartley Plumbing,Spring Street 55,Northgate\n29,Dr.,Oren,Levi,Levi Structural,Market Square 12,Ridgeway\n30,Sra.,Siobhan,Daly,Daly Cleaning Services,Rope Walk 7,Port Marren\n31,Sr.,Hugo,Lambert,Lambert Timber,Saw Mill Lane 28,Eastbrook\n32,Sra.,Amara,Nwosu,Nwosu Design,\"Park View 10, depto. 4\",Northgate\n33,Sr.,Emil,Strand,Strand Cranes,Dock Road 81,Port Marren\n34,Sra.,Rosa,Quintero,Quintero Tiles,Cedar Close 16,Ridgeway\n35,Sr.,Patrick,Doyle-Hume,Hume Electrical,Bridge End 4,Eastbrook\n36,Sra.,Elif,Kaya,Kaya Interiors,Garden Row 23,Northgate\n37,Sr.,George,Fenwick,Fenwick Haulage,\"Unidad 12, Westgate Estate\",Port Marren\n38,Sra.,Julia,Weiss,Weiss Consulting,,Ridgeway\n39,Sr.,Samuel,Eze,Eze Concrete Pumping,Furnace Road 37,Eastbrook\n40,Sra.,Clara,Duval,Duval Architects,Rosemary Lane 9,Northgate\n41,Sr.,Ivan,Petrov,Petrov Welding,Iron Street 52,Port Marren\n42,Dra.,Anika,Sen,Sen Environmental,Willow Bank 14,Ridgeway\n43,Sr.,Liam,Fairclough,Fairclough Brickwork,Kiln Lane 66,Eastbrook\n44,Sra.,Maya,Collins,,Laurel Drive 20,Northgate\n45,Sr.,Daniel,Kowal,Kowal Insulation,Granary Court 3,Port Marren\n46,Sra.,Teresa,Arrieta,Arrieta Gardens,Fern Street 27,Ridgeway\n47,Sr.,Noah,Whitby,Whitby Security,Watch House Lane 8,Eastbrook\n48,Sra.,Priyanka,Rao,Rao Engineering Supplies,Commerce Way 101,Northgate\n49,Sr.,Erik,Dahl,Dahl Marine Works,Slipway 5,Port Marren\n50,Sra.,Olivia,Grant,Grant Property Care,Beech Avenue 13,Ridgeway\n51,,Robin,Carver,Carver Signs,High Street 44,Eastbrook\n52,Sr.,Matteo,Conti,Conti Flooring,Loom Street 70,Northgate\n53,Sra.,Zara,Hussain,Hussain Facilities,Pier Approach 2,Port Marren\n54,Sr.,Aaron,Blake,Blake Demolition,Gravel Pit Road 58,Ridgeway\n55,Sra.,Freya,Holm,Holm Ventilation,Larch Way 17,Eastbrook\n56,Dr.,Victor,Mensah,Mensah Testing Labs,Science Park 6,Northgate\n57,Sra.,Lena,Fischer,Fischer Windows,Sail Street 29,Port Marren\n58,Sr.,Rory,Cullen,Cullen Groundworks,Clay Lane 33,Ridgeway\n59,Sra.,Ayesha,Malik,Malik Cleaning,Rose Court 11,Eastbrook\n60,Sr.,Joel,Varela,Varela Pumps,Reservoir Road 48,Northgate",
           "steps": [
             "Pide una sección de problemas frecuentes: campos vacíos, apellidos con apóstrofo, direcciones de dos líneas, fechas que se imprimen como números.",
             "Agrega a la copia 5 filas rotas tuyas y comprueba que la guía dice qué hacer con cada una.",
@@ -1893,11 +1913,11 @@
           ],
           "order": "example_first",
           "prompt": "Uso [procesador de textos y versión] y [aplicación de hojas de cálculo]. Escribe una guía de una página de combinación de correspondencia para [público] que nunca hizo una. Incluye: pasos numerados con la ruta exacta de menús, una regla para campos vacíos (saludo sin tratamiento, dirección faltante), un paso de impresión de prueba con 3 cartas y una lista de problemas frecuentes para [problemas que viste]. Marca cualquier nombre de menú que no sepas si existe en mi versión.",
-          "workedExample": "Este ejemplo resuelto corresponde al material inicial. Úsalo como referencia para tu caso propio, más exigente.\n\nEjemplo (ejemplo de FUTURO): guía para Priya: 1) Guarda la lista como hoja de cálculo con una fila de encabezados. 2) En la carta, inicia una combinación de tipo «Cartas» y elige esa lista. 3) Reemplaza [Tratamiento] y [Apellido] por campos de combinación. 4) Revisa primero las filas 3, 4 y 6 en la vista previa. 5) Imprime una prueba de 3 cartas y después las 60. Vacíos: sin tratamiento (fila 3), el saludo queda «Estimado/a Sami Rautio»; sin dirección (fila 4), la carta se retiene hasta confirmarla.\nLa primera guía de la IA usaba menús de otra versión e iba a imprimir «Estimado/a  Rautio» con doble espacio; probar en una copia detectó las dos cosas.",
+          "workedExample": "Este ejemplo resuelto corresponde al material inicial. Úsalo como referencia para tu caso propio, más exigente.\n\nEjemplo (ejemplo de FUTURO): guía para Priya. 1) Guarda la lista como hoja de cálculo con una fila de encabezados. 2) En la carta, inicia una combinación de tipo «Cartas» y elige esa lista; los nombres de los menús cambian según la aplicación y la versión. 3) Reemplaza los dos marcadores del saludo (Tratamiento y Apellido) por campos de combinación. 4) En la vista previa, revisa las 8 filas con un campo vacío: 3, 4, 6, 17, 23, 38, 44 y 51. 5) Retén las cartas de las filas 4 y 38 (sin dirección) y 23 (sin ciudad): no se imprimen y van a la lista de retenidas. 6) Imprime una prueba de 3 cartas y después las 57 cartas que pueden salir.\nVacíos según la regla: sin tratamiento (filas 3, 17 y 51) → «Estimado/a Sami Rautio:» (con una regla condicional de la combinación, o combinando esas filas aparte); sin empresa (filas 6 y 44) → la carta sale.\nLista de retenidas: fila 4, Ines Faro, falta la dirección; fila 23, Nadia Ferro, falta la ciudad; fila 38, Julia Weiss, falta la dirección.\nLa primera guía de la IA usaba menús de otra versión, daba por hecho que un campo vacío simplemente desaparece y mandaba imprimir las 60; la vista previa en una copia mostró «Estimado/a  Rautio» con doble espacio y las tres cartas sin dirección completa.",
           "expected": "Lo que describe el objetivo avanzado, probado en un caso que inventaste, con una clave de respuestas que escribiste antes de preguntarle a la IA.",
           "commonMistakes": [
             "Seguir los nombres de menú que da la IA sin comprobarlos en tu versión del programa.",
-            "Imprimir las 60 cartas sin revisar en la vista previa las filas con campos vacíos.",
+            "Imprimir todas las cartas de una vez, incluidas las que no tienen dirección o ciudad, sin revisar antes en la vista previa las filas con campos vacíos.",
             "Hacer la primera prueba con la lista real de clientes en lugar de una copia."
           ],
           "checkCriteria": [
@@ -1906,7 +1926,7 @@
             "Puedes nombrar algo que el método (o la IA) todavía no detectaría, y qué compruebas a mano por eso.",
             "Un/a colega podría seguir lo que armaste sin preguntarte."
           ],
-          "humanResponsibility": "Tú pruebas cada paso en una copia con pocas filas, compruebas que los nombres de los menús coinciden con tu versión, revisas varias cartas antes de imprimir las 60 y decides qué hacer con las filas incompletas.",
+          "humanResponsibility": "Tú pruebas cada paso en una copia con pocas filas, compruebas que los nombres de los menús coinciden con tu aplicación y su versión, revisas en la vista previa cada fila con un campo vacío, imprimes o envías solo las cartas con datos completos y dejas las retenidas en una lista aparte hasta que alguien confirme el dato que falta.",
           "privacy": "Nunca pegues la lista real de clientes (nombres y direcciones) en una herramienta de IA que tu trabajo no aprobó; describe las columnas en su lugar.",
           "transfer": {
             "kind": "simulated_only",
@@ -1918,19 +1938,19 @@
           "drill": {
             "difficulty": 2,
             "errorType": "overconfidence",
-            "aiAnswer": "Pasos:\n1. Guarda la lista de clientes como hoja de cálculo con una fila de encabezados: Tratamiento, Nombre, Apellido, Empresa, Dirección, Ciudad.\n2. Abre la carta e inicia una combinación de correspondencia de tipo Cartas; selecciona la lista de clientes. Los nombres de menú cambian según la versión: busca Combinar correspondencia o Correspondencia.\n3. Reemplaza los dos marcadores del saludo por los campos Tratamiento y Apellido, con un espacio entre ellos.\n4. Revisa la vista previa de las cartas combinadas.\n5. Imprime una prueba de 3 cartas y después las 60.\nFilas con campos vacíos:\nFila 3: sin tratamiento. La combinación simplemente omite un campo vacío, así que el saludo quedará «Estimado/a Rautio:». No es necesario cambiar nada.\nFila 4: sin dirección. Retener esta carta hasta que alguien confirme la dirección.\nFila 6: sin empresa. La empresa no se usa en la carta, así que puede salir.\nFila 5: el apellido compuesto O’Leary-Tate se combina tal como está.",
+            "aiAnswer": "Pasos:\n1. Guarda la lista de clientes como hoja de cálculo con una fila de encabezados.\n2. Abre la carta e inicia una combinación de correspondencia de tipo Cartas; selecciona la lista de clientes. Los nombres de menú cambian según la aplicación y la versión: busca Combinar correspondencia o Correspondencia.\n3. Reemplaza los dos marcadores del saludo por los campos Tratamiento y Apellido, con un espacio entre ellos.\n4. Revisa la vista previa de las cartas combinadas.\n5. Imprime una prueba de 3 cartas y después las 57 completas.\nFilas con campos vacíos:\nFilas 3, 17 y 51: sin tratamiento. La combinación simplemente omite un campo vacío, así que el saludo quedará «Estimado/a Rautio:». No es necesario cambiar nada.\nFilas 4 y 38: sin dirección; fila 23: sin ciudad. Retener estas 3 cartas y anotarlas en una lista hasta que alguien confirme el dato.\nFilas 6 y 44: sin empresa. La empresa no se usa en la carta, así que pueden salir.\nFila 5: el apellido compuesto O’Leary-Tate se combina tal como está.",
             "question": "¿En qué se equivocó la IA?",
             "options": [
-              "La fila 3 requiere una decisión: con el tratamiento vacío, el saludo conserva el espacio antes del apellido y queda raro, así que «no es necesario cambiar nada» está mal.",
+              "Las filas 3, 17 y 51 necesitan la regla de la oficina: el tratamiento vacío deja el espacio escrito y falta el nombre, así que «no es necesario cambiar nada» está mal.",
               "No debió retener la fila 4: la ciudad, Ridgeway, alcanza para enviar la carta.",
               "La fila 6 también tenía que retenerse, porque una carta no puede salir sin nombre de empresa."
             ],
             "correct": 0,
             "feedback": {
-              "what": "La combinación no borra el espacio escrito entre los dos campos, así que la fila 3 sale con «Estimado/a», doble espacio y «Rautio», sin tratamiento; la IA dijo que no era necesario cambiar nada.",
-              "why": "Un saludo mal armado le llega a un cliente con el nombre de la empresa, y el mismo vacío puede repetirse en muchas de las otras 54 filas.",
-              "check": "En una copia de la lista, revisa la vista previa de la fila 3 y lee el saludo tal como se imprime, espacios incluidos.",
-              "fix": "Decide una regla para el tratamiento vacío (por ejemplo «Estimado/a Sami Rautio») y pregunta a la IA cómo crear una regla de combinación que la aplique solo cuando el tratamiento esté vacío.",
+              "what": "Imprima lo que imprima la aplicación para un campo vacío, el espacio escrito entre los dos campos queda, así que la fila 3 puede salir con «Estimado/a», doble espacio y «Rautio»; la regla de la oficina pide «Estimado/a Sami Rautio:». La IA dijo que no era necesario cambiar nada.",
+              "why": "Un saludo mal armado le llega a un cliente con el nombre de la empresa, y el mismo tratamiento vacío se repite en las filas 17 y 51.",
+              "check": "En una copia de la lista, revisa la vista previa de la fila 3, lee el saludo tal como se imprime, espacios incluidos, y compáralo con la regla de la oficina.",
+              "fix": "Aplica la regla («Estimado/a Sami Rautio:» cuando no hay tratamiento): pregunta a la IA cómo crear una regla condicional de combinación en tu aplicación, o combina aparte las filas 3, 17 y 51.",
               "lesson": "Revisa la vista previa de las filas con campos vacíos antes de creer que «saldrá bien solo»."
             },
             "evidence": {
@@ -2265,185 +2285,277 @@
       },
       "steps": [
         {
+          "ref": "privacy",
           "kind": "foundation",
           "title": "Tu lista de «nunca pegar»",
           "minutes": 15,
           "deliverable": "Una lista de una página que tienes a mano mientras practicas.",
           "reason": "Tu primer paso es tu lista de «nunca pegar».",
-          "ref": "privacy",
-          "id": "w1-a",
-          "week": 1
+          "week": 1,
+          "free": false,
+          "id": "w1-a"
         },
         {
-          "kind": "exercise",
-          "title": "Crear y mantener bases de datos e ingresar información en ellas.",
-          "minutes": 25,
-          "deliverable": "La respuesta de la IA, comprobada por ti línea por línea contra el material de práctica, con una nota de lo que hizo mal o de lo que no estaba segura.",
-          "reason": "Dijiste que esto es parte de tu trabajo todas las semanas. Versión inicial: incluye un ejemplo resuelto y una instrucción lista.",
-          "ref": "administrative-assistant:t4:starter",
-          "id": "w1-b",
-          "week": 1
+          "ref": "first_session",
+          "kind": "foundation",
+          "title": "Tu primera sesión guiada con un asistente de IA",
+          "minutes": 15,
+          "deliverable": "Cinco puntos con tus marcas al lado.",
+          "reason": "Antes de tu primer ejercicio con tareas, haz la primera sesión guiada: es breve y gratis, está en tu resultado.",
+          "week": 1,
+          "free": true,
+          "requires": [
+            "privacy"
+          ],
+          "id": "w1-b"
         },
         {
+          "ref": "verify",
           "kind": "foundation",
           "title": "Comprobar una respuesta contra una fuente",
           "minutes": 20,
           "deliverable": "Una tabla de tres columnas: afirmación, qué dice la fuente, veredicto.",
           "reason": "Comprobar va antes de cualquier práctica con tareas.",
-          "ref": "verify",
-          "id": "w1-c",
-          "week": 1
+          "week": 1,
+          "free": false,
+          "requires": [
+            "first_session"
+          ],
+          "id": "w1-c"
         },
         {
-          "kind": "explore",
-          "title": "Explora: Asistentes de chat",
-          "minutes": 15,
-          "deliverable": "Abre un asistente gratuito en tu teléfono. Escribe: \"Redacta un mensaje de 4 frases que avise a un equipo inventado que la reunión del viernes pasa al lunes a las 10.\" Léelo. Luego responde: \"Hazlo más cercano y más corto.\" Compara las dos versiones y anota una cosa que aún cambiarías tú.",
-          "reason": "Elegida para el Perfil Explorador. Encaja con quienes escriben mucho a otras personas, prueban ideas rápido o quieren resolver mensajes de rutina en menos tiempo.",
-          "ref": "explore:conversation",
-          "id": "w1-d",
-          "week": 1
-        },
-        {
-          "kind": "advanced",
-          "title": "Avanzado: Organizar y gestionar sistemas de archivo en papel o electrónicos: registrar información, actualizar la documentación y conservar documentos como registros de asistencia, correspondencia u otros materiales.",
-          "minutes": 30,
-          "deliverable": "Escribir la rutina continua que mantiene el archivo en orden después de la revisión, para que la limpieza nunca vuelva a hacerse desde cero.",
-          "reason": "Ya hiciste la versión inicial: ahora la más exigente, con un caso que armas tú.",
-          "ref": "administrative-assistant:t6:advanced",
-          "id": "w1-e",
-          "week": 1
-        },
-        {
-          "kind": "exercise",
-          "title": "Usar computadoras para distintas aplicaciones, como la gestión de bases de datos o el procesamiento de textos.",
-          "minutes": 20,
-          "deliverable": "La respuesta de la IA, comprobada por ti línea por línea contra el material de práctica, con una nota de lo que hizo mal o de lo que no estaba segura.",
-          "reason": "Dijiste que esto es parte de tu trabajo de vez en cuando. Versión inicial: incluye un ejemplo resuelto y una instrucción lista.",
-          "ref": "administrative-assistant:t3:starter",
-          "id": "w2-a",
-          "week": 2
-        },
-        {
+          "ref": "brief",
           "kind": "foundation",
           "title": "Objetivo, contexto, formato: una instrucción clara",
           "minutes": 15,
           "deliverable": "Dos versiones lado a lado y una instrucción guardada.",
           "reason": "Cada ejercicio te da una instrucción lista y muestra para qué sirve cada parte.",
-          "ref": "brief",
-          "id": "w2-b",
-          "week": 2
+          "week": 1,
+          "free": false,
+          "requires": [
+            "first_session"
+          ],
+          "id": "w1-d"
         },
         {
-          "kind": "explore",
-          "title": "Explora: Aprender con un tutor de IA",
-          "minutes": 15,
-          "deliverable": "Elige una palabra del trabajo que nunca entendiste del todo (por ejemplo, \"flujo de caja\"). En tu teléfono, pide a un asistente gratuito: \"Explica el flujo de caja con una tienda de barrio inventada, en cinco frases. Luego hazme tres preguntas, una a la vez, y espera mis respuestas.\" Respóndelas y después explica la idea en voz alta con tus palabras.",
-          "reason": "Elegida para el Perfil Constructor. Encaja con quienes disfrutan aprender temas nuevos, quieren profundizar en un área o aprenden practicando paso a paso.",
-          "ref": "explore:learning",
-          "id": "w2-c",
-          "week": 2
+          "ref": "administrative-assistant:t6:starter",
+          "kind": "exercise",
+          "title": "Organizar y gestionar sistemas de archivo en papel o electrónicos: registrar información, actualizar la documentación y conservar documentos como registros de asistencia, correspondencia u otros materiales.",
+          "minutes": 20,
+          "deliverable": "La respuesta de la IA, comprobada por ti línea por línea contra el material de práctica, con una nota de lo que hizo mal o de lo que no estaba segura.",
+          "reason": "Dijiste que esto es parte de tu trabajo todas las semanas. Versión inicial: incluye un ejemplo resuelto y una instrucción lista.",
+          "week": 1,
+          "free": true,
+          "requires": [
+            "privacy",
+            "first_session",
+            "verify",
+            "brief"
+          ],
+          "id": "w1-e"
         },
         {
+          "ref": "administrative-assistant:t4:starter",
+          "kind": "exercise",
+          "title": "Crear y mantener bases de datos e ingresar información en ellas.",
+          "minutes": 25,
+          "deliverable": "La respuesta de la IA, comprobada por ti línea por línea contra el material de práctica, con una nota de lo que hizo mal o de lo que no estaba segura.",
+          "reason": "Dijiste que esto es parte de tu trabajo todas las semanas. Versión inicial: incluye un ejemplo resuelto y una instrucción lista.",
+          "week": 1,
+          "free": false,
+          "requires": [
+            "privacy",
+            "first_session",
+            "verify",
+            "verify"
+          ],
+          "id": "w1-f"
+        },
+        {
+          "ref": "administrative-assistant:t6:advanced",
+          "kind": "advanced",
+          "title": "Avanzado: Organizar y gestionar sistemas de archivo en papel o electrónicos: registrar información, actualizar la documentación y conservar documentos como registros de asistencia, correspondencia u otros materiales.",
+          "minutes": 30,
+          "deliverable": "Escribir la rutina continua que mantiene el archivo en orden después de la revisión, para que la limpieza nunca vuelva a hacerse desde cero.",
+          "reason": "Ya hiciste la versión inicial: ahora la más exigente, con un caso que armas tú.",
+          "week": 2,
+          "requires": [
+            "ex:administrative-assistant:t6:starter",
+            "brief"
+          ],
+          "id": "w2-a"
+        },
+        {
+          "ref": "administrative-assistant:t3:starter",
+          "kind": "exercise",
+          "title": "Usar computadoras para distintas aplicaciones, como la gestión de bases de datos o el procesamiento de textos.",
+          "minutes": 20,
+          "deliverable": "La respuesta de la IA, comprobada por ti línea por línea contra el material de práctica, con una nota de lo que hizo mal o de lo que no estaba segura.",
+          "reason": "Dijiste que esto es parte de tu trabajo de vez en cuando. Versión inicial: incluye un ejemplo resuelto y una instrucción lista.",
+          "week": 2,
+          "free": false,
+          "requires": [
+            "privacy",
+            "first_session",
+            "verify"
+          ],
+          "id": "w2-b"
+        },
+        {
+          "ref": "administrative-assistant:t4:advanced",
           "kind": "advanced",
           "title": "Avanzado: Crear y mantener bases de datos e ingresar información en ellas.",
           "minutes": 35,
           "deliverable": "Frenar el desorden desde el origen: diseñar reglas de carga para la tabla de modo que las filas nuevas no repitan los mismos errores.",
           "reason": "Ya hiciste la versión inicial: ahora la más exigente, con un caso que armas tú.",
-          "ref": "administrative-assistant:t4:advanced",
-          "id": "w2-d",
-          "week": 2
+          "week": 2,
+          "optional": true,
+          "requires": [
+            "ex:administrative-assistant:t4:starter",
+            "brief"
+          ],
+          "id": "w2-c"
         },
         {
+          "ref": "administrative-assistant:t7:starter",
           "kind": "exercise",
           "title": "Operar sistemas de correo electrónico y coordinar el flujo de información, dentro de la organización o con otras organizaciones.",
           "minutes": 20,
           "deliverable": "La respuesta de la IA, comprobada por ti línea por línea contra el material de práctica, con una nota de lo que hizo mal o de lo que no estaba segura.",
           "reason": "Dijiste que esto es parte de tu trabajo de vez en cuando. Versión inicial: incluye un ejemplo resuelto y una instrucción lista.",
-          "ref": "administrative-assistant:t7:starter",
-          "id": "w2-e",
-          "week": 2
+          "week": 2,
+          "free": false,
+          "optional": true,
+          "requires": [
+            "privacy",
+            "first_session",
+            "verify"
+          ],
+          "id": "w2-d"
         },
         {
+          "ref": "routine",
           "kind": "routine",
           "title": "Convertir lo que funcionó en una rutina",
           "minutes": 20,
           "deliverable": "Una plantilla guardada, una lista de control y dos notas de tiempo.",
           "reason": "En la semana 4 guardas como plantilla una cosa que funcionó.",
-          "ref": "routine",
-          "id": "w3-a",
-          "week": 3
+          "week": 3,
+          "free": false,
+          "requires": [
+            "ex:administrative-assistant:t6:starter",
+            "ex:administrative-assistant:t4:starter"
+          ],
+          "id": "w3-a"
         },
         {
+          "ref": "administrative-assistant:t3:advanced",
           "kind": "advanced",
           "title": "Avanzado: Usar computadoras para distintas aplicaciones, como la gestión de bases de datos o el procesamiento de textos.",
           "minutes": 30,
           "deliverable": "Armar una guía de combinación de correspondencia de una página que toda la oficina pueda reutilizar, incluido qué hacer cuando los datos están desordenados.",
           "reason": "Ya hiciste la versión inicial: ahora la más exigente, con un caso que armas tú.",
-          "ref": "administrative-assistant:t3:advanced",
-          "id": "w3-b",
-          "week": 3
+          "week": 3,
+          "optional": true,
+          "requires": [
+            "ex:administrative-assistant:t3:starter",
+            "brief"
+          ],
+          "id": "w3-b"
         },
         {
+          "ref": "administrative-assistant:t7:advanced",
           "kind": "advanced",
           "title": "Avanzado: Operar sistemas de correo electrónico y coordinar el flujo de información, dentro de la organización o con otras organizaciones.",
           "minutes": 30,
           "deliverable": "Armar un registro del hilo que puedas volver a usar cada vez que llega un mensaje nuevo, para que el resumen siga al día sin releer todo.",
           "reason": "Ya hiciste la versión inicial: ahora la más exigente, con un caso que armas tú.",
-          "ref": "administrative-assistant:t7:advanced",
-          "id": "w3-c",
-          "week": 3
+          "week": 3,
+          "optional": true,
+          "requires": [
+            "ex:administrative-assistant:t7:starter",
+            "brief"
+          ],
+          "id": "w3-c"
         },
         {
+          "ref": "administrative-assistant:t6:transfer",
           "kind": "transfer",
           "title": "Caso inventado nuevo: Organizar y gestionar sistemas de archivo en papel o electrónicos: registrar información, actualizar la documentación y conservar documentos como registros de asistencia, correspondencia u otros materiales.",
           "minutes": 20,
           "deliverable": "Inventa una segunda oficina con otro plazo y dos personas con menos tiempo, y vuelve a planificar.",
           "reason": "Sin un permiso claro para usar IA en el trabajo, la práctica sigue con casos inventados.",
-          "ref": "administrative-assistant:t6:transfer",
-          "id": "w3-d",
-          "week": 3
+          "week": 3,
+          "optional": true,
+          "requires": [
+            "ex:administrative-assistant:t6:starter"
+          ],
+          "id": "w3-d"
         },
         {
+          "ref": "administrative-assistant:t4:transfer",
           "kind": "transfer",
           "title": "Caso inventado nuevo: Crear y mantener bases de datos e ingresar información en ellas.",
           "minutes": 20,
           "deliverable": "Inventa una tabla de 15 filas con los errores que más ves (espacios, correos en mayúscula, teléfonos viejos) y haz el control completo.",
           "reason": "Sin un permiso claro para usar IA en el trabajo, la práctica sigue con casos inventados.",
-          "ref": "administrative-assistant:t4:transfer",
-          "id": "w4-a",
-          "week": 4
+          "week": 3,
+          "optional": true,
+          "requires": [
+            "ex:administrative-assistant:t4:starter"
+          ],
+          "id": "w3-e"
         },
         {
+          "ref": "administrative-assistant:t3:transfer",
           "kind": "transfer",
           "title": "Caso inventado nuevo: Usar computadoras para distintas aplicaciones, como la gestión de bases de datos o el procesamiento de textos.",
           "minutes": 20,
           "deliverable": "Inventa una lista de 10 filas con tres filas rotas y una carta breve, y haz la combinación completa con ellas.",
           "reason": "Sin un permiso claro para usar IA en el trabajo, la práctica sigue con casos inventados.",
-          "ref": "administrative-assistant:t3:transfer",
-          "id": "w4-b",
-          "week": 4
+          "week": 4,
+          "optional": true,
+          "requires": [
+            "ex:administrative-assistant:t3:starter"
+          ],
+          "id": "w4-a"
         },
         {
+          "ref": "administrative-assistant:t7:transfer",
           "kind": "transfer",
           "title": "Caso inventado nuevo: Operar sistemas de correo electrónico y coordinar el flujo de información, dentro de la organización o con otras organizaciones.",
           "minutes": 20,
           "deliverable": "Escribe un hilo inventado de 10 mensajes en el que el precio cambie dos veces y una tarea nunca se asigne, y resúmelo.",
           "reason": "Sin un permiso claro para usar IA en el trabajo, la práctica sigue con casos inventados.",
-          "ref": "administrative-assistant:t7:transfer",
-          "id": "w4-c",
-          "week": 4
+          "week": 4,
+          "optional": true,
+          "requires": [
+            "ex:administrative-assistant:t7:starter"
+          ],
+          "id": "w4-b"
         },
         {
+          "ref": "review",
           "kind": "review",
           "title": "Repaso de la semana 4: conservar, cambiar o dejar",
           "minutes": 10,
           "deliverable": "Una nota breve: qué practicaste, tiempos antes y después, qué controles detectaron problemas y la rutina que conservas.",
           "reason": "Dijiste que un mes que valga la pena es: una visión más clara de mis opciones. Aquí lo compruebas.",
-          "ref": "review",
-          "id": "w4-d",
-          "week": 4
+          "week": 4,
+          "id": "w4-c"
         }
+      ],
+      "planner": "plan-3",
+      "perWeek": [
+        110,
+        105,
+        120,
+        50
+      ],
+      "deferred": [],
+      "notes": [],
+      "satisfied": [
+        "policy"
       ]
     },
     "route": [
@@ -2451,7 +2563,7 @@
         "days": "1-30",
         "title": "Practicar lo que ya haces",
         "actions": [
-          "Completa tu plan de 4 semanas: las habilidades se trasladan a cualquier rol.",
+          "Completa tu plan de 4 semanas: habilidades como dar instrucciones, comprobar respuestas y cuidar los datos pueden servir también en otros roles.",
           "Anota qué tareas disfrutas más practicar."
         ],
         "ifWorks": "Esas tareas son una pista de qué roles mirar.",
@@ -2477,7 +2589,7 @@
           "Compara su respuesta con lo que practicaste."
         ],
         "ifWorks": "Decide un próximo paso concreto (un curso, un proyecto, una postulación).",
-        "ifNot": "Quedarte también es un resultado válido: sales con más habilidades de todos modos."
+        "ifNot": "Quedarte también es un resultado válido: lo que practicaste también sirve en tu rol actual."
       }
     ],
     "explore": {

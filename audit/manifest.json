@@ -1,7 +1,7 @@
 {
   "name": "FUTURO audit portal",
-  "commit": "9bccc1b",
-  "generated_at": "2026-12-02T23:12:40.052Z",
+  "commit": "0a9dc5d",
+  "generated_at": "2026-12-03T07:27:02.702Z",
   "fictitious_data_only": true,
   "checkout_enabled": false,
   "entry": "https://tobiassssainete.github.io/futuro-audit/",
@@ -11,7 +11,9 @@
     "Todo es ficticio: las cuatro personas de ejemplo y la sesión del recorrido tienen respuestas inventadas. No hay datos de usuarios reales.",
     "La venta está apagada (CHECKOUT_ENABLED=false). No existe una pantalla de checkout que mostrar: la «vista previa del checkout» es la oferta con el aviso de que todavía no está a la venta. El precio previsto es USD 14.99, pago único.",
     "Los ocho perfiles son hipótesis educativas en borrador, no tipos psicológicos validados.",
-    "El contenido de los ejercicios, la clasificación de tareas y los textos de perfiles y de «Tu lectura» son borradores sin revisión profesional.",
+    "El contenido de los ejercicios, la clasificación de tareas y los textos de perfiles y de «Lo que muestran tus respuestas» son borradores sin revisión profesional. El registro de revisiones humanas (content/reviews/register.json) está vacío: nada fue revisado por un profesional.",
+    "Las notas de la reauditoría A–K de Road to 10 son una estimación técnica provisional de quien hizo los cambios, no una auditoría externa.",
+    "Las simulaciones de perfiles miden propiedades del motor con respuestas inventadas; no son validez psicométrica.",
     "Los precios de herramientas se consultaron en páginas oficiales el día indicado en el catálogo y cambian. Tres quedaron sin confirmar (Make, DeepL, CapCut).",
     "Nada se probó con personas reales. Las mediciones de rendimiento son de laboratorio.",
     "La versión visual del cuestionario es la variante sin JavaScript (todas las preguntas en una página). Con JavaScript la aplicación muestra una pregunta por pantalla: ver las capturas del recorrido.",
@@ -40,13 +42,13 @@
       "url": "https://tobiassssainete.github.io/futuro-audit/docs",
       "type": "text/html",
       "title": "Documentación",
-      "description": "23 documentos técnicos y de método."
+      "description": "33 documentos técnicos y de método."
     },
     {
       "url": "https://tobiassssainete.github.io/futuro-audit/data",
       "type": "text/html",
       "title": "Datos estructurados",
-      "description": "38 archivos."
+      "description": "43 archivos."
     },
     {
       "url": "https://tobiassssainete.github.io/futuro-audit/audit/manifest.json",
@@ -675,13 +677,13 @@
     {
       "url": "https://tobiassssainete.github.io/futuro-audit/visual/en/explorer-organization",
       "type": "text/html",
-      "title": "Explorer · Personal organisation (visual, en)",
+      "title": "Explorer · Personal organization (visual, en)",
       "description": "Copia estática de la página real con estilos."
     },
     {
       "url": "https://tobiassssainete.github.io/futuro-audit/text/en/explorer-organization",
       "type": "text/html",
-      "title": "Explorer · Personal organisation (solo texto, en)",
+      "title": "Explorer · Personal organization (solo texto, en)",
       "description": "El mismo HTML sin estilos ni scripts, con todo lo plegado a la vista."
     },
     {
@@ -1483,6 +1485,126 @@
       "description": "Una sección del programa en su propia página."
     },
     {
+      "url": "https://tobiassssainete.github.io/futuro-audit/docs/ROAD_TO_10_MASTER",
+      "type": "text/html",
+      "title": "road-to-10/ROAD_TO_10_MASTER.md",
+      "description": "Road to 10: registro de hallazgos E01–E13, pilares, fases y reauditoría A–K provisional"
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/docs/ROAD_TO_10_MASTER.md",
+      "type": "text/markdown",
+      "title": "road-to-10/ROAD_TO_10_MASTER.md (Markdown)",
+      "description": "Road to 10: registro de hallazgos E01–E13, pilares, fases y reauditoría A–K provisional"
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/docs/AUDIT_BASELINE",
+      "type": "text/html",
+      "title": "road-to-10/AUDIT_BASELINE.md",
+      "description": "Road to 10: línea de base y reproducción de los hallazgos"
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/docs/AUDIT_BASELINE.md",
+      "type": "text/markdown",
+      "title": "road-to-10/AUDIT_BASELINE.md (Markdown)",
+      "description": "Road to 10: línea de base y reproducción de los hallazgos"
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/docs/MASTER_BACKLOG",
+      "type": "text/html",
+      "title": "road-to-10/MASTER_BACKLOG.md",
+      "description": "Road to 10: lo que queda, con causa, prioridad, prueba y criterio de aceptación"
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/docs/MASTER_BACKLOG.md",
+      "type": "text/markdown",
+      "title": "road-to-10/MASTER_BACKLOG.md (Markdown)",
+      "description": "Road to 10: lo que queda, con causa, prioridad, prueba y criterio de aceptación"
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/docs/DECISION_LOG",
+      "type": "text/html",
+      "title": "road-to-10/DECISION_LOG.md",
+      "description": "Road to 10: decisiones con alternativas y costos"
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/docs/DECISION_LOG.md",
+      "type": "text/markdown",
+      "title": "road-to-10/DECISION_LOG.md (Markdown)",
+      "description": "Road to 10: decisiones con alternativas y costos"
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/docs/EVIDENCE",
+      "type": "text/html",
+      "title": "road-to-10/EVIDENCE.md",
+      "description": "Road to 10: evidencia antes/después, con comandos"
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/docs/EVIDENCE.md",
+      "type": "text/markdown",
+      "title": "road-to-10/EVIDENCE.md (Markdown)",
+      "description": "Road to 10: evidencia antes/después, con comandos"
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/docs/HUMAN_VALIDATION_REQUIRED",
+      "type": "text/html",
+      "title": "road-to-10/HUMAN_VALIDATION_REQUIRED.md",
+      "description": "Road to 10: validaciones humanas pendientes y protocolos (10 segundos, 15 adultos)"
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/docs/HUMAN_VALIDATION_REQUIRED.md",
+      "type": "text/markdown",
+      "title": "road-to-10/HUMAN_VALIDATION_REQUIRED.md (Markdown)",
+      "description": "Road to 10: validaciones humanas pendientes y protocolos (10 segundos, 15 adultos)"
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/docs/INTERPRETATION_AUDIT",
+      "type": "text/html",
+      "title": "INTERPRETATION_AUDIT.md",
+      "description": "Auditoría de las 350 interpretaciones del informe"
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/docs/INTERPRETATION_AUDIT.md",
+      "type": "text/markdown",
+      "title": "INTERPRETATION_AUDIT.md (Markdown)",
+      "description": "Auditoría de las 350 interpretaciones del informe"
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/docs/EDITORIAL_REVIEW",
+      "type": "text/html",
+      "title": "EDITORIAL_REVIEW.md",
+      "description": "Revisión bilingüe y glosario"
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/docs/EDITORIAL_REVIEW.md",
+      "type": "text/markdown",
+      "title": "EDITORIAL_REVIEW.md (Markdown)",
+      "description": "Revisión bilingüe y glosario"
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/docs/EXERCISE_AUDIT",
+      "type": "text/html",
+      "title": "EXERCISE_AUDIT.md",
+      "description": "Auditoría de los 144 ejercicios"
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/docs/EXERCISE_AUDIT.md",
+      "type": "text/markdown",
+      "title": "EXERCISE_AUDIT.md (Markdown)",
+      "description": "Auditoría de los 144 ejercicios"
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/docs/competitive-2026-12-02",
+      "type": "text/html",
+      "title": "research/competitive-2026-12-02.md",
+      "description": "Investigación competitiva verificada (02/12)"
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/docs/competitive-2026-12-02.md",
+      "type": "text/markdown",
+      "title": "research/competitive-2026-12-02.md (Markdown)",
+      "description": "Investigación competitiva verificada (02/12)"
+    },
+    {
       "url": "https://tobiassssainete.github.io/futuro-audit/docs/EVOLUTION",
       "type": "text/html",
       "title": "EVOLUTION.md",
@@ -1534,13 +1656,13 @@
       "url": "https://tobiassssainete.github.io/futuro-audit/docs/LIVING_INTELLIGENCE",
       "type": "text/html",
       "title": "LIVING_INTELLIGENCE.md",
-      "description": "Capa de interacción, informe personal y «Tu lectura»"
+      "description": "Capa de interacción e informe personal (histórico: varias frases citadas fueron retiradas)"
     },
     {
       "url": "https://tobiassssainete.github.io/futuro-audit/docs/LIVING_INTELLIGENCE.md",
       "type": "text/markdown",
       "title": "LIVING_INTELLIGENCE.md (Markdown)",
-      "description": "Capa de interacción, informe personal y «Tu lectura»"
+      "description": "Capa de interacción e informe personal (histórico: varias frases citadas fueron retiradas)"
     },
     {
       "url": "https://tobiassssainete.github.io/futuro-audit/docs/EXPERIENCE_SYSTEM",
@@ -1761,7 +1883,7 @@
     {
       "url": "https://tobiassssainete.github.io/futuro-audit/data/instrument.json",
       "type": "application/json",
-      "title": "Cuestionario completo (instrumento air-3)",
+      "title": "Cuestionario completo (instrumento air-4)",
       "description": "Todas las preguntas, opciones, escalas, textos de ayuda y reglas de omisión adaptativa, en español e inglés. Las preguntas de tareas se generan por ocupación (ver exercises/)."
     },
     {
@@ -1769,6 +1891,36 @@
       "type": "application/json",
       "title": "Perfiles: definición, matriz de ponderación y reglas",
       "description": "Los ocho perfiles con sus textos, qué respuesta de cada situación suma a qué perfil (1 punto cada una) y las reglas del motor."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/data/checks.json",
+      "type": "application/json",
+      "title": "Actividades breves de habilidad demostrada (air-4)",
+      "description": "Seis actividades de un intento con su respuesta correcta, explicación y límite. Solo la verificación se da por demostrada, y solo con las tres de comprobar correctas."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/data/persona-matrix.json",
+      "type": "application/json",
+      "title": "Matriz de 15 personas ficticias × 2 idiomas",
+      "description": "Respuestas inventadas y resultado de las invariantes del producto (presupuesto semanal, orden, primera sesión, diferidas con motivo, textos prohibidos). Nadie real respondió esto."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/data/profile-sim-air3.json",
+      "type": "application/json",
+      "title": "Simulación de perfiles, regla anterior (air-3)",
+      "description": "Propiedades del motor con respuestas inventadas (20.000 casos por escenario). No es validez psicométrica."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/data/profile-sim-air4.json",
+      "type": "application/json",
+      "title": "Simulación de perfiles, regla nueva (air-4)",
+      "description": "Ídem con profiles-2 y situaciones adaptativas."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/data/exercise-audit.json",
+      "type": "application/json",
+      "title": "Auditoría automática de los 144 ejercicios",
+      "description": "Cuentas, totales, fechas, paridad de idiomas, material, seguridad; lo corregido, lo aceptado con motivo y lo que espera revisión profesional."
     },
     {
       "url": "https://tobiassssainete.github.io/futuro-audit/data/possibilities.json",
@@ -1822,7 +1974,7 @@
       "url": "https://tobiassssainete.github.io/futuro-audit/data/samples/general.en.json",
       "type": "application/json",
       "title": "Persona de ejemplo «general» (en): respuestas y resultados",
-      "description": "Someone whose job is not in the catalogue yet (general result). Respuestas inventadas (con la pregunta y la opción elegida), informe gratis calculado (public) y programa completo calculado (premium)."
+      "description": "Someone whose job is not in the catalog yet (general result). Respuestas inventadas (con la pregunta y la opción elegida), informe gratis calculado (public) y programa completo calculado (premium)."
     },
     {
       "url": "https://tobiassssainete.github.io/futuro-audit/data/exercises/accountant.json",

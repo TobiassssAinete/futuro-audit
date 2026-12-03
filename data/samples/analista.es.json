@@ -28,13 +28,13 @@
     },
     {
       "item": "ws_problem",
-      "question": "Llega un problema que nadie sabe bien cómo resolver. ¿Qué haces primero?",
+      "question": "Cuando llega un problema nuevo que nadie sabe bien cómo resolver, ¿qué sueles hacer primero? Piensa en lo que haces normalmente, no en lo ideal.",
       "value": "analyst",
       "answer": "Junto los datos que hay y miro qué dicen antes de opinar."
     },
     {
       "item": "ws_afternoon",
-      "question": "Tienes una tarde libre para mejorar algo de tu trabajo. ¿En qué la usas?",
+      "question": "Cuando tienes un rato libre para mejorar algo de tu trabajo, ¿en qué lo sueles usar?",
       "value": "optimizer",
       "answer": "En ordenar un proceso que hoy lleva más pasos de los que debería."
     },
@@ -58,9 +58,9 @@
     },
     {
       "item": "ws_team",
-      "question": "En un equipo, ¿por qué te suelen buscar?",
+      "question": "En un equipo, ¿qué parte del trabajo sueles tomar sin que te la pidan?",
       "value": "specialist",
-      "answer": "Porque sé mucho de un tema y pueden confiar en lo que digo."
+      "answer": "Responder las dudas de mi tema."
     },
     {
       "item": "ws_setback",
@@ -70,9 +70,9 @@
     },
     {
       "item": "ws_add",
-      "question": "Si pudieras sumar una sola cosa a tu trabajo el año que viene, ¿cuál sería?",
+      "question": "Cuando puedes elegir en qué ocupar tu tiempo de trabajo, ¿qué tipo de tarea sueles elegir?",
       "value": "strategist",
-      "answer": "Más participación en las decisiones de hacia dónde vamos."
+      "answer": "Decidir prioridades o hacia dónde ir."
     },
     {
       "item": "dg_docs",
@@ -258,9 +258,9 @@
     "locale": "es",
     "market": "us",
     "versions": {
-      "instrument": "air-3",
+      "instrument": "air-4",
       "engine": "air-engine-2",
-      "catalog": "air-cat-2026-12-02.de708ad6+preview"
+      "catalog": "air-cat-2026-12-03.4f99a5b7+preview"
     },
     "status": "complete",
     "limits": [],
@@ -272,7 +272,7 @@
       "situation": "employed",
       "years": "y10_20"
     },
-    "headline": "Con 10 a 20 años de experiencia, en tu trabajo cuentan contigo para entender el contexto real de un problema y para detectar errores y juzgar la calidad. Desde ahí empieza este plan.",
+    "headline": "Con 10 a 20 años de experiencia, dijiste que en tu trabajo cuentan contigo para entender el contexto real de un problema y para detectar errores y juzgar la calidad. Desde ahí empieza este plan.",
     "strengths": [
       {
         "id": "st_context",
@@ -357,7 +357,7 @@
         "modeLabel": "La IA puede ayudar, si verificas",
         "assist": "Un asistente de IA puede recalcular subtotales, detectar partidas que aparecen dos veces y listar líneas que pueden estar mal ubicadas, citando la línea de donde sale cada hallazgo.",
         "human": "Tú recalculas cada cifra, rastreas cada partida hasta el mayor y decides tú las clasificaciones. Esta práctica usa una lista inventada; las conclusiones reales siguen las normas profesionales aplicables y fuentes autorizadas, y las firma un profesional habilitado.",
-        "advantage": "Ya detectas errores y juzgas la calidad: el paso de comprobación es donde más aportas.",
+        "advantage": "Dijiste que cuentan contigo para detectar errores y juzgar la calidad: en esta tarea, eso se aplica en el paso de comprobación.",
         "skills": [
           {
             "skill": "verify",
@@ -397,7 +397,7 @@
             "title": "Conocer las reglas antes de usar IA en el trabajo"
           }
         ],
-        "practiceData": "Lindqvist Joinery, estado de resultados, 3.er trimestre (inventado):\nVentas 412.000\nCosto de ventas 251.000 (incluye alquiler del taller 18.000)\nGanancia bruta 171.000\nGastos: Alquiler 18.000 · Sueldos administrativos 42.000 · Servicios 6.500 · Seguros 3.200 · Amortizaciones 7.800 · Total gastos 77.500\nGanancia operativa 93.500\nNotas del mayor: un solo contrato de alquiler, alquiler pagado en el trimestre 18.000. Las ventas incluyen un subsidio de 9.800 del programa inventado Ridgeline Skills Fund.\nLista inventada de Ashcombe & Tull (solo para este ejercicio): cada costo aparece una sola vez; los subsidios van como «Otros ingresos», no como ventas; cada subtotal tiene que poder recalcularse.",
+        "practiceData": "Lindqvist Joinery, estado de resultados, 3.er trimestre (inventado):\nVentas 412.000\nCosto de ventas 251.000 (incluye alquiler del taller 18.000)\nGanancia bruta 171.000\nGastos: Alquiler 18.000 · Sueldos administrativos 42.000 · Servicios 6.500 · Seguros 3.200 · Amortizaciones 7.800 · Total gastos 77.500\nGanancia operativa 93.500\nNotas del mayor: un solo contrato de alquiler, alquiler pagado en el trimestre 18.000. Las ventas incluyen un subsidio de 9.800 del programa inventado Ridgeline Skills Fund.\nLista inventada de Ashcombe & Tull (solo para este ejercicio): cada costo aparece una sola vez; los subsidios van como «Otros ingresos», no como ventas; cada subtotal tiene que poder recalcularse; «Otros ingresos» va después de la ganancia operativa, y ganancia total = ganancia operativa + otros ingresos.",
         "steps": [
           "Lee el documento inventado del material de práctica. Todavía no mires el ejemplo resuelto.",
           "Abre un asistente de IA que puedas usar y empieza un chat nuevo.",
@@ -406,19 +406,21 @@
           "Anota una cosa en la que la IA se equivocó o de la que no estaba segura. Después compara con el ejemplo resuelto y con «Comprueba tu trabajo»."
         ],
         "order": "try_first",
-        "prompt": "Trabajo como contador/a y estoy practicando con un estado de resultados inventado. Actúa como un segundo revisor cuidadoso.\nUsando solo el estado, las notas del mayor y la lista inventada de abajo:\n1) Recalcula cada subtotal y total y muestra cada cálculo.\n2) Enumera cualquier costo que aparezca más de una vez y cualquier partida clasificada en contra de la lista, citando la línea exacta.\n3) No decidas clasificaciones finales; márcalas como preguntas para un revisor calificado.\nTermina diciéndome de qué hallazgos estás menos seguro.\n\nLindqvist Joinery, estado de resultados, 3.er trimestre (inventado):\nVentas 412.000\nCosto de ventas 251.000 (incluye alquiler del taller 18.000)\nGanancia bruta 171.000\nGastos: Alquiler 18.000 · Sueldos administrativos 42.000 · Servicios 6.500 · Seguros 3.200 · Amortizaciones 7.800 · Total gastos 77.500\nGanancia operativa 93.500\nNotas del mayor: un solo contrato de alquiler, alquiler pagado en el trimestre 18.000. Las ventas incluyen un subsidio de 9.800 del programa inventado Ridgeline Skills Fund.\nLista inventada de Ashcombe & Tull (solo para este ejercicio): cada costo aparece una sola vez; los subsidios van como «Otros ingresos», no como ventas; cada subtotal tiene que poder recalcularse.",
-        "workedExample": "Ejemplo (ejemplo de FUTURO, lista inventada): 1) Cuenta: 412.000 − 251.000 = 161.000, no 171.000. 2) El alquiler de 18.000 aparece en el costo de ventas y en los gastos, pero hay un solo contrato → los costos están inflados en 18.000. En qué línea queda es una decisión de clasificación. 3) El subsidio de 9.800 pasa de ventas a Otros ingresos (ventas 402.200). Ganancia total: 412.000 − (251.000 + 77.500 − 18.000) = 101.500, no 93.500.\nLa IA aceptó la ganancia bruta de 171.000 tal como figuraba y sugirió quitar el alquiler de las dos líneas; recalcular el subtotal y leer la nota del mayor detectó las dos cosas.",
+        "prompt": "Trabajo como contador/a y estoy practicando con un estado de resultados inventado. Actúa como un segundo revisor cuidadoso.\nUsando solo el estado, las notas del mayor y la lista inventada de abajo:\n1) Recalcula cada subtotal y total y muestra cada cálculo.\n2) Enumera cualquier costo que aparezca más de una vez y cualquier partida clasificada en contra de la lista, citando la línea exacta.\n3) No decidas clasificaciones finales; márcalas como preguntas para un revisor calificado.\nTermina diciéndome de qué hallazgos estás menos seguro.\n\nLindqvist Joinery, estado de resultados, 3.er trimestre (inventado):\nVentas 412.000\nCosto de ventas 251.000 (incluye alquiler del taller 18.000)\nGanancia bruta 171.000\nGastos: Alquiler 18.000 · Sueldos administrativos 42.000 · Servicios 6.500 · Seguros 3.200 · Amortizaciones 7.800 · Total gastos 77.500\nGanancia operativa 93.500\nNotas del mayor: un solo contrato de alquiler, alquiler pagado en el trimestre 18.000. Las ventas incluyen un subsidio de 9.800 del programa inventado Ridgeline Skills Fund.\nLista inventada de Ashcombe & Tull (solo para este ejercicio): cada costo aparece una sola vez; los subsidios van como «Otros ingresos», no como ventas; cada subtotal tiene que poder recalcularse; «Otros ingresos» va después de la ganancia operativa, y ganancia total = ganancia operativa + otros ingresos.",
+        "workedExample": "Ejemplo (ejemplo de FUTURO, lista inventada).\nAjustes:\n1) Cuenta: 412.000 − 251.000 = 161.000, no 171.000. Cada resultado de abajo quedaba 10.000 más alto.\n2) El alquiler de 18.000 está en el costo de ventas y en los gastos, pero hay un solo contrato: se cuenta una vez. Aquí queda en el costo de ventas (alquiler del taller) y sale de los gastos; en qué línea queda es una decisión de clasificación de un revisor habilitado.\n3) El subsidio de 9.800 pasa de ventas a Otros ingresos (regla de la lista). Cambia la ganancia bruta y la operativa, no la total.\nLínea | Original | Corregido\nVentas | 412.000 | 402.200\nCosto de ventas | 251.000 | 251.000\nGanancia bruta | 171.000 | 151.200\nTotal gastos | 77.500 | 59.500\nGanancia operativa | 93.500 | 91.700\nOtros ingresos (subsidio) | 0 | 9.800\nGanancia total | 93.500 | 101.500\nTres resultados: bruta = ventas − costo de ventas; operativa = bruta − gastos; total = operativa + otros ingresos. Si el alquiler quedara en gastos: bruta 169.200, operativa y total sin cambios.\nPuente: 93.500 − 10.000 + 18.000 + 0 = 101.500. Comprobación cruzada: 412.000 − (251.000 + 77.500 − 18.000) = 101.500.\nPlantilla reutilizable: escribe las cifras impresas, recalcula cada subtotal desde sus líneas, y cada control (impreso − recalculado) tiene que dar 0. Archivos: /materials/accountant-t1-statement-es.csv (este caso con filas de control) y /materials/accountant-t1-template-es.csv.\nLa IA aceptó la ganancia bruta de 171.000 tal como figuraba y sugirió quitar el alquiler de las dos líneas; recalcular el subtotal y leer la nota del mayor detectó las dos cosas.",
         "expected": "La respuesta de la IA, comprobada por ti línea por línea contra el material de práctica, con una nota de lo que hizo mal o de lo que no estaba segura.",
         "commonMistakes": [
           "Revisar las clasificaciones pero no recalcular los subtotales.",
           "Aceptar lo que la IA dice que exige una norma sin leer la norma.",
-          "Corregir una partida contada dos veces quitándola de los dos lugares."
+          "Corregir una partida contada dos veces quitándola de los dos lugares.",
+          "Mezclar los tres resultados: comparar una ganancia operativa corregida con una ganancia total, o una ganancia bruta con cualquiera de las dos."
         ],
         "checkCriteria": [
           "Recalculaste tú cada subtotal y total.",
           "Cada hallazgo cita la línea del estado, la nota del mayor y la regla de la lista.",
           "Las preguntas de clasificación quedan marcadas como decisiones de un revisor habilitado, no resueltas por la IA.",
-          "Puedes señalar un error de la IA y cómo lo detectaste."
+          "Puedes señalar un error de la IA y cómo lo detectaste.",
+          "Tu estado corregido separa la ganancia bruta (151.200, o 169.200 si el alquiler queda en gastos), la operativa (91.700) y la total (101.500), y cada fila de control da 0."
         ],
         "humanResponsibility": "Tú recalculas cada cifra, rastreas cada partida hasta el mayor y decides tú las clasificaciones. Esta práctica usa una lista inventada; las conclusiones reales siguen las normas profesionales aplicables y fuentes autorizadas, y las firma un profesional habilitado.",
         "privacy": "Los estados contables de clientes son confidenciales: nunca pegues cifras ni nombres reales de clientes en una herramienta de IA que tu estudio no aprobó.",
@@ -461,15 +463,15 @@
     "reading": {
       "profile": {
         "key": "fast_user",
-        "name": "Uso rápido",
-        "line": "Ya la usas con soltura. Lo que falta es el hábito de comprobar."
+        "name": "Uso habitual",
+        "line": "Dijiste que usas IA con regularidad y que comprobar sus respuestas contra una fuente todavía no lo haces por tu cuenta. Ese es el paso que conviene sumar primero."
       },
       "open": [
         {
           "id": "overtrust",
           "topic": "Tu relación con la IA",
-          "title": "Usas la IA más de lo que la compruebas",
-          "body": "Usas un asistente con frecuencia y, según tu propia respuesta, comprobar lo que dice contra una fuente todavía no es un hábito tuyo. El riesgo de esa combinación no es quedarte atrás. Es que un error salga con tu nombre porque la respuesta sonaba segura. No necesitas usarla más; necesitas una forma corta y fija de revisarla.",
+          "title": "Usas la IA seguido; comprobarla por tu cuenta, todavía no",
+          "body": "Dijiste que usas un asistente todas las semanas o más, y que comprobar sus respuestas contra una fuente todavía no lo haces por tu cuenta. Con esa combinación, un error de la IA puede terminar en tu trabajo sin que nadie lo note, porque la respuesta sonaba segura. La solución no es usarla menos: es sumar una comprobación corta y fija antes de usar una respuesta.",
           "from": [
             {
               "q": "Con qué frecuencia usas un asistente de IA",
@@ -484,8 +486,8 @@
         {
           "id": "work_mix",
           "topic": "Tu trabajo, por dentro",
-          "title": "Tu trabajo es, sobre todo, comprobar",
-          "body": "De las 7 tareas que haces todas las semanas o más, en todas podría ayudar si alguien verifica. En ese tipo de tarea la velocidad solo vale si el paso de comprobar sigue siendo tuyo. Esa clasificación es una propuesta editorial de FUTURO, en revisión.",
+          "title": "En tus tareas frecuentes, la IA ayudaría sobre todo si alguien verifica",
+          "body": "De las 7 tareas que marcaste como semanales o diarias, en todas podría ayudar si alguien verifica. En ese tipo de tarea, ahorrar tiempo solo vale si el paso de comprobar queda en tus manos. Cómo se clasifica cada tarea es una propuesta editorial de FUTURO, todavía en revisión; lo que tú dijiste es solo con qué frecuencia la haces.",
           "from": [
             {
               "q": "Tus tareas",
@@ -496,21 +498,22 @@
       ],
       "locked": [
         {
-          "topic": "Lo que ya te sale, y se pierde",
+          "topic": "Lo que ya te funciona, y cómo guardarlo",
           "from": [
+            "Con qué frecuencia usas un asistente de IA",
             "Darle instrucciones claras a una IA",
             "Convertir lo que funcionó en una rutina"
           ]
         },
         {
-          "topic": "Lo que pide tu forma de aprender",
+          "topic": "Cómo dijiste que prefieres aprender",
           "from": [
             "Cómo prefieres aprender",
             "Tiempo que tienes por semana"
           ]
         },
         {
-          "topic": "Lo que buscas en realidad",
+          "topic": "Lo que dijiste que buscas",
           "from": [
             "Qué quieres de los próximos tres meses",
             "Qué haría que el próximo mes valga la pena"
@@ -525,9 +528,6 @@
       ]
     },
     "profile": {
-      "status": "clear",
-      "primary": "analyst",
-      "secondary": "optimizer",
       "answered": 8,
       "counts": {
         "analyst": 4,
@@ -539,26 +539,23 @@
         "specialist": 1,
         "explorer": 0
       },
+      "tieBreak": null,
+      "method": "profiles-2",
+      "considered": 8,
+      "margin": 2,
+      "status": "clear",
+      "primary": "analyst",
+      "secondary": null,
       "because": [
         {
           "profile": "analyst",
-          "q": "Llega un problema que nadie sabe bien cómo resolver. ¿Qué haces primero?",
+          "q": "Cuando llega un problema nuevo que nadie sabe bien cómo resolver, ¿qué sueles hacer primero? Piensa en lo que haces normalmente, no en lo ideal.",
           "a": "Junto los datos que hay y miro qué dicen antes de opinar."
-        },
-        {
-          "profile": "optimizer",
-          "q": "Tienes una tarde libre para mejorar algo de tu trabajo. ¿En qué la usas?",
-          "a": "En ordenar un proceso que hoy lleva más pasos de los que debería."
         },
         {
           "profile": "analyst",
           "q": "Te piden explicar algo complicado a alguien que no sabe del tema. ¿Cómo lo encaras?",
           "a": "Busco el dato o el ejemplo concreto que lo demuestra."
-        },
-        {
-          "profile": "optimizer",
-          "q": "Te dan una herramienta nueva en el trabajo. ¿Qué es lo primero que haces?",
-          "a": "Me fijo qué tarea repetida me puede ahorrar."
         },
         {
           "profile": "analyst",
@@ -570,8 +567,7 @@
           "q": "Algo no salió como esperabas. ¿Qué te sale hacer?",
           "a": "Revisar qué pasó exactamente antes de cambiar nada."
         }
-      ],
-      "tieBreak": null
+      ]
     },
     "field": [
       {
@@ -698,7 +694,8 @@
       ]
     },
     "eligibleForSale": true,
-    "disclaimer": "Autoinforme descriptivo y educativo. No es un test validado, no mide capacidad y no predice si vas a conservar o perder un empleo."
+    "checks": null,
+    "disclaimer": "Autoinforme descriptivo y educativo. No es un test validado, no mide capacidad y no hace ninguna predicción sobre tu empleo."
   },
   "fullProgramme": {
     "assessment": "ai_readiness",
@@ -707,9 +704,9 @@
     "locale": "es",
     "market": "us",
     "versions": {
-      "instrument": "air-3",
+      "instrument": "air-4",
       "engine": "air-engine-2",
-      "catalog": "air-cat-2026-12-02.de708ad6+preview"
+      "catalog": "air-cat-2026-12-03.4f99a5b7+preview"
     },
     "public": {
       "assessment": "ai_readiness",
@@ -718,9 +715,9 @@
       "locale": "es",
       "market": "us",
       "versions": {
-        "instrument": "air-3",
+        "instrument": "air-4",
         "engine": "air-engine-2",
-        "catalog": "air-cat-2026-12-02.de708ad6+preview"
+        "catalog": "air-cat-2026-12-03.4f99a5b7+preview"
       },
       "status": "complete",
       "limits": [],
@@ -732,7 +729,7 @@
         "situation": "employed",
         "years": "y10_20"
       },
-      "headline": "Con 10 a 20 años de experiencia, en tu trabajo cuentan contigo para entender el contexto real de un problema y para detectar errores y juzgar la calidad. Desde ahí empieza este plan.",
+      "headline": "Con 10 a 20 años de experiencia, dijiste que en tu trabajo cuentan contigo para entender el contexto real de un problema y para detectar errores y juzgar la calidad. Desde ahí empieza este plan.",
       "strengths": [
         {
           "id": "st_context",
@@ -817,7 +814,7 @@
           "modeLabel": "La IA puede ayudar, si verificas",
           "assist": "Un asistente de IA puede recalcular subtotales, detectar partidas que aparecen dos veces y listar líneas que pueden estar mal ubicadas, citando la línea de donde sale cada hallazgo.",
           "human": "Tú recalculas cada cifra, rastreas cada partida hasta el mayor y decides tú las clasificaciones. Esta práctica usa una lista inventada; las conclusiones reales siguen las normas profesionales aplicables y fuentes autorizadas, y las firma un profesional habilitado.",
-          "advantage": "Ya detectas errores y juzgas la calidad: el paso de comprobación es donde más aportas.",
+          "advantage": "Dijiste que cuentan contigo para detectar errores y juzgar la calidad: en esta tarea, eso se aplica en el paso de comprobación.",
           "skills": [
             {
               "skill": "verify",
@@ -857,7 +854,7 @@
               "title": "Conocer las reglas antes de usar IA en el trabajo"
             }
           ],
-          "practiceData": "Lindqvist Joinery, estado de resultados, 3.er trimestre (inventado):\nVentas 412.000\nCosto de ventas 251.000 (incluye alquiler del taller 18.000)\nGanancia bruta 171.000\nGastos: Alquiler 18.000 · Sueldos administrativos 42.000 · Servicios 6.500 · Seguros 3.200 · Amortizaciones 7.800 · Total gastos 77.500\nGanancia operativa 93.500\nNotas del mayor: un solo contrato de alquiler, alquiler pagado en el trimestre 18.000. Las ventas incluyen un subsidio de 9.800 del programa inventado Ridgeline Skills Fund.\nLista inventada de Ashcombe & Tull (solo para este ejercicio): cada costo aparece una sola vez; los subsidios van como «Otros ingresos», no como ventas; cada subtotal tiene que poder recalcularse.",
+          "practiceData": "Lindqvist Joinery, estado de resultados, 3.er trimestre (inventado):\nVentas 412.000\nCosto de ventas 251.000 (incluye alquiler del taller 18.000)\nGanancia bruta 171.000\nGastos: Alquiler 18.000 · Sueldos administrativos 42.000 · Servicios 6.500 · Seguros 3.200 · Amortizaciones 7.800 · Total gastos 77.500\nGanancia operativa 93.500\nNotas del mayor: un solo contrato de alquiler, alquiler pagado en el trimestre 18.000. Las ventas incluyen un subsidio de 9.800 del programa inventado Ridgeline Skills Fund.\nLista inventada de Ashcombe & Tull (solo para este ejercicio): cada costo aparece una sola vez; los subsidios van como «Otros ingresos», no como ventas; cada subtotal tiene que poder recalcularse; «Otros ingresos» va después de la ganancia operativa, y ganancia total = ganancia operativa + otros ingresos.",
           "steps": [
             "Lee el documento inventado del material de práctica. Todavía no mires el ejemplo resuelto.",
             "Abre un asistente de IA que puedas usar y empieza un chat nuevo.",
@@ -866,19 +863,21 @@
             "Anota una cosa en la que la IA se equivocó o de la que no estaba segura. Después compara con el ejemplo resuelto y con «Comprueba tu trabajo»."
           ],
           "order": "try_first",
-          "prompt": "Trabajo como contador/a y estoy practicando con un estado de resultados inventado. Actúa como un segundo revisor cuidadoso.\nUsando solo el estado, las notas del mayor y la lista inventada de abajo:\n1) Recalcula cada subtotal y total y muestra cada cálculo.\n2) Enumera cualquier costo que aparezca más de una vez y cualquier partida clasificada en contra de la lista, citando la línea exacta.\n3) No decidas clasificaciones finales; márcalas como preguntas para un revisor calificado.\nTermina diciéndome de qué hallazgos estás menos seguro.\n\nLindqvist Joinery, estado de resultados, 3.er trimestre (inventado):\nVentas 412.000\nCosto de ventas 251.000 (incluye alquiler del taller 18.000)\nGanancia bruta 171.000\nGastos: Alquiler 18.000 · Sueldos administrativos 42.000 · Servicios 6.500 · Seguros 3.200 · Amortizaciones 7.800 · Total gastos 77.500\nGanancia operativa 93.500\nNotas del mayor: un solo contrato de alquiler, alquiler pagado en el trimestre 18.000. Las ventas incluyen un subsidio de 9.800 del programa inventado Ridgeline Skills Fund.\nLista inventada de Ashcombe & Tull (solo para este ejercicio): cada costo aparece una sola vez; los subsidios van como «Otros ingresos», no como ventas; cada subtotal tiene que poder recalcularse.",
-          "workedExample": "Ejemplo (ejemplo de FUTURO, lista inventada): 1) Cuenta: 412.000 − 251.000 = 161.000, no 171.000. 2) El alquiler de 18.000 aparece en el costo de ventas y en los gastos, pero hay un solo contrato → los costos están inflados en 18.000. En qué línea queda es una decisión de clasificación. 3) El subsidio de 9.800 pasa de ventas a Otros ingresos (ventas 402.200). Ganancia total: 412.000 − (251.000 + 77.500 − 18.000) = 101.500, no 93.500.\nLa IA aceptó la ganancia bruta de 171.000 tal como figuraba y sugirió quitar el alquiler de las dos líneas; recalcular el subtotal y leer la nota del mayor detectó las dos cosas.",
+          "prompt": "Trabajo como contador/a y estoy practicando con un estado de resultados inventado. Actúa como un segundo revisor cuidadoso.\nUsando solo el estado, las notas del mayor y la lista inventada de abajo:\n1) Recalcula cada subtotal y total y muestra cada cálculo.\n2) Enumera cualquier costo que aparezca más de una vez y cualquier partida clasificada en contra de la lista, citando la línea exacta.\n3) No decidas clasificaciones finales; márcalas como preguntas para un revisor calificado.\nTermina diciéndome de qué hallazgos estás menos seguro.\n\nLindqvist Joinery, estado de resultados, 3.er trimestre (inventado):\nVentas 412.000\nCosto de ventas 251.000 (incluye alquiler del taller 18.000)\nGanancia bruta 171.000\nGastos: Alquiler 18.000 · Sueldos administrativos 42.000 · Servicios 6.500 · Seguros 3.200 · Amortizaciones 7.800 · Total gastos 77.500\nGanancia operativa 93.500\nNotas del mayor: un solo contrato de alquiler, alquiler pagado en el trimestre 18.000. Las ventas incluyen un subsidio de 9.800 del programa inventado Ridgeline Skills Fund.\nLista inventada de Ashcombe & Tull (solo para este ejercicio): cada costo aparece una sola vez; los subsidios van como «Otros ingresos», no como ventas; cada subtotal tiene que poder recalcularse; «Otros ingresos» va después de la ganancia operativa, y ganancia total = ganancia operativa + otros ingresos.",
+          "workedExample": "Ejemplo (ejemplo de FUTURO, lista inventada).\nAjustes:\n1) Cuenta: 412.000 − 251.000 = 161.000, no 171.000. Cada resultado de abajo quedaba 10.000 más alto.\n2) El alquiler de 18.000 está en el costo de ventas y en los gastos, pero hay un solo contrato: se cuenta una vez. Aquí queda en el costo de ventas (alquiler del taller) y sale de los gastos; en qué línea queda es una decisión de clasificación de un revisor habilitado.\n3) El subsidio de 9.800 pasa de ventas a Otros ingresos (regla de la lista). Cambia la ganancia bruta y la operativa, no la total.\nLínea | Original | Corregido\nVentas | 412.000 | 402.200\nCosto de ventas | 251.000 | 251.000\nGanancia bruta | 171.000 | 151.200\nTotal gastos | 77.500 | 59.500\nGanancia operativa | 93.500 | 91.700\nOtros ingresos (subsidio) | 0 | 9.800\nGanancia total | 93.500 | 101.500\nTres resultados: bruta = ventas − costo de ventas; operativa = bruta − gastos; total = operativa + otros ingresos. Si el alquiler quedara en gastos: bruta 169.200, operativa y total sin cambios.\nPuente: 93.500 − 10.000 + 18.000 + 0 = 101.500. Comprobación cruzada: 412.000 − (251.000 + 77.500 − 18.000) = 101.500.\nPlantilla reutilizable: escribe las cifras impresas, recalcula cada subtotal desde sus líneas, y cada control (impreso − recalculado) tiene que dar 0. Archivos: /materials/accountant-t1-statement-es.csv (este caso con filas de control) y /materials/accountant-t1-template-es.csv.\nLa IA aceptó la ganancia bruta de 171.000 tal como figuraba y sugirió quitar el alquiler de las dos líneas; recalcular el subtotal y leer la nota del mayor detectó las dos cosas.",
           "expected": "La respuesta de la IA, comprobada por ti línea por línea contra el material de práctica, con una nota de lo que hizo mal o de lo que no estaba segura.",
           "commonMistakes": [
             "Revisar las clasificaciones pero no recalcular los subtotales.",
             "Aceptar lo que la IA dice que exige una norma sin leer la norma.",
-            "Corregir una partida contada dos veces quitándola de los dos lugares."
+            "Corregir una partida contada dos veces quitándola de los dos lugares.",
+            "Mezclar los tres resultados: comparar una ganancia operativa corregida con una ganancia total, o una ganancia bruta con cualquiera de las dos."
           ],
           "checkCriteria": [
             "Recalculaste tú cada subtotal y total.",
             "Cada hallazgo cita la línea del estado, la nota del mayor y la regla de la lista.",
             "Las preguntas de clasificación quedan marcadas como decisiones de un revisor habilitado, no resueltas por la IA.",
-            "Puedes señalar un error de la IA y cómo lo detectaste."
+            "Puedes señalar un error de la IA y cómo lo detectaste.",
+            "Tu estado corregido separa la ganancia bruta (151.200, o 169.200 si el alquiler queda en gastos), la operativa (91.700) y la total (101.500), y cada fila de control da 0."
           ],
           "humanResponsibility": "Tú recalculas cada cifra, rastreas cada partida hasta el mayor y decides tú las clasificaciones. Esta práctica usa una lista inventada; las conclusiones reales siguen las normas profesionales aplicables y fuentes autorizadas, y las firma un profesional habilitado.",
           "privacy": "Los estados contables de clientes son confidenciales: nunca pegues cifras ni nombres reales de clientes en una herramienta de IA que tu estudio no aprobó.",
@@ -921,15 +920,15 @@
       "reading": {
         "profile": {
           "key": "fast_user",
-          "name": "Uso rápido",
-          "line": "Ya la usas con soltura. Lo que falta es el hábito de comprobar."
+          "name": "Uso habitual",
+          "line": "Dijiste que usas IA con regularidad y que comprobar sus respuestas contra una fuente todavía no lo haces por tu cuenta. Ese es el paso que conviene sumar primero."
         },
         "open": [
           {
             "id": "overtrust",
             "topic": "Tu relación con la IA",
-            "title": "Usas la IA más de lo que la compruebas",
-            "body": "Usas un asistente con frecuencia y, según tu propia respuesta, comprobar lo que dice contra una fuente todavía no es un hábito tuyo. El riesgo de esa combinación no es quedarte atrás. Es que un error salga con tu nombre porque la respuesta sonaba segura. No necesitas usarla más; necesitas una forma corta y fija de revisarla.",
+            "title": "Usas la IA seguido; comprobarla por tu cuenta, todavía no",
+            "body": "Dijiste que usas un asistente todas las semanas o más, y que comprobar sus respuestas contra una fuente todavía no lo haces por tu cuenta. Con esa combinación, un error de la IA puede terminar en tu trabajo sin que nadie lo note, porque la respuesta sonaba segura. La solución no es usarla menos: es sumar una comprobación corta y fija antes de usar una respuesta.",
             "from": [
               {
                 "q": "Con qué frecuencia usas un asistente de IA",
@@ -944,8 +943,8 @@
           {
             "id": "work_mix",
             "topic": "Tu trabajo, por dentro",
-            "title": "Tu trabajo es, sobre todo, comprobar",
-            "body": "De las 7 tareas que haces todas las semanas o más, en todas podría ayudar si alguien verifica. En ese tipo de tarea la velocidad solo vale si el paso de comprobar sigue siendo tuyo. Esa clasificación es una propuesta editorial de FUTURO, en revisión.",
+            "title": "En tus tareas frecuentes, la IA ayudaría sobre todo si alguien verifica",
+            "body": "De las 7 tareas que marcaste como semanales o diarias, en todas podría ayudar si alguien verifica. En ese tipo de tarea, ahorrar tiempo solo vale si el paso de comprobar queda en tus manos. Cómo se clasifica cada tarea es una propuesta editorial de FUTURO, todavía en revisión; lo que tú dijiste es solo con qué frecuencia la haces.",
             "from": [
               {
                 "q": "Tus tareas",
@@ -956,21 +955,22 @@
         ],
         "locked": [
           {
-            "topic": "Lo que ya te sale, y se pierde",
+            "topic": "Lo que ya te funciona, y cómo guardarlo",
             "from": [
+              "Con qué frecuencia usas un asistente de IA",
               "Darle instrucciones claras a una IA",
               "Convertir lo que funcionó en una rutina"
             ]
           },
           {
-            "topic": "Lo que pide tu forma de aprender",
+            "topic": "Cómo dijiste que prefieres aprender",
             "from": [
               "Cómo prefieres aprender",
               "Tiempo que tienes por semana"
             ]
           },
           {
-            "topic": "Lo que buscas en realidad",
+            "topic": "Lo que dijiste que buscas",
             "from": [
               "Qué quieres de los próximos tres meses",
               "Qué haría que el próximo mes valga la pena"
@@ -985,9 +985,6 @@
         ]
       },
       "profile": {
-        "status": "clear",
-        "primary": "analyst",
-        "secondary": "optimizer",
         "answered": 8,
         "counts": {
           "analyst": 4,
@@ -999,26 +996,23 @@
           "specialist": 1,
           "explorer": 0
         },
+        "tieBreak": null,
+        "method": "profiles-2",
+        "considered": 8,
+        "margin": 2,
+        "status": "clear",
+        "primary": "analyst",
+        "secondary": null,
         "because": [
           {
             "profile": "analyst",
-            "q": "Llega un problema que nadie sabe bien cómo resolver. ¿Qué haces primero?",
+            "q": "Cuando llega un problema nuevo que nadie sabe bien cómo resolver, ¿qué sueles hacer primero? Piensa en lo que haces normalmente, no en lo ideal.",
             "a": "Junto los datos que hay y miro qué dicen antes de opinar."
-          },
-          {
-            "profile": "optimizer",
-            "q": "Tienes una tarde libre para mejorar algo de tu trabajo. ¿En qué la usas?",
-            "a": "En ordenar un proceso que hoy lleva más pasos de los que debería."
           },
           {
             "profile": "analyst",
             "q": "Te piden explicar algo complicado a alguien que no sabe del tema. ¿Cómo lo encaras?",
             "a": "Busco el dato o el ejemplo concreto que lo demuestra."
-          },
-          {
-            "profile": "optimizer",
-            "q": "Te dan una herramienta nueva en el trabajo. ¿Qué es lo primero que haces?",
-            "a": "Me fijo qué tarea repetida me puede ahorrar."
           },
           {
             "profile": "analyst",
@@ -1030,8 +1024,7 @@
             "q": "Algo no salió como esperabas. ¿Qué te sale hacer?",
             "a": "Revisar qué pasó exactamente antes de cambiar nada."
           }
-        ],
-        "tieBreak": null
+        ]
       },
       "field": [
         {
@@ -1158,20 +1151,21 @@
         ]
       },
       "eligibleForSale": true,
-      "disclaimer": "Autoinforme descriptivo y educativo. No es un test validado, no mide capacidad y no predice si vas a conservar o perder un empleo."
+      "checks": null,
+      "disclaimer": "Autoinforme descriptivo y educativo. No es un test validado, no mide capacidad y no hace ninguna predicción sobre tu empleo."
     },
     "reading": {
       "profile": {
         "key": "fast_user",
-        "name": "Uso rápido",
-        "line": "Ya la usas con soltura. Lo que falta es el hábito de comprobar."
+        "name": "Uso habitual",
+        "line": "Dijiste que usas IA con regularidad y que comprobar sus respuestas contra una fuente todavía no lo haces por tu cuenta. Ese es el paso que conviene sumar primero."
       },
       "insights": [
         {
           "id": "overtrust",
           "topic": "Tu relación con la IA",
-          "title": "Usas la IA más de lo que la compruebas",
-          "body": "Usas un asistente con frecuencia y, según tu propia respuesta, comprobar lo que dice contra una fuente todavía no es un hábito tuyo. El riesgo de esa combinación no es quedarte atrás. Es que un error salga con tu nombre porque la respuesta sonaba segura. No necesitas usarla más; necesitas una forma corta y fija de revisarla.",
+          "title": "Usas la IA seguido; comprobarla por tu cuenta, todavía no",
+          "body": "Dijiste que usas un asistente todas las semanas o más, y que comprobar sus respuestas contra una fuente todavía no lo haces por tu cuenta. Con esa combinación, un error de la IA puede terminar en tu trabajo sin que nadie lo note, porque la respuesta sonaba segura. La solución no es usarla menos: es sumar una comprobación corta y fija antes de usar una respuesta.",
           "from": [
             {
               "q": "Con qué frecuencia usas un asistente de IA",
@@ -1182,13 +1176,13 @@
               "a": "Con algo de ayuda"
             }
           ],
-          "action": "Empieza por los desafíos «Encuentra el error de la IA»: entrenan justo ese paso, con casos de tu oficio."
+          "action": "Empieza por los ejercicios de comprobar de tu plan (entre ellos «Encuentra el error de la IA», donde tu ocupación los tiene): practican justo ese paso."
         },
         {
           "id": "work_mix",
           "topic": "Tu trabajo, por dentro",
-          "title": "Tu trabajo es, sobre todo, comprobar",
-          "body": "De las 7 tareas que haces todas las semanas o más, en todas podría ayudar si alguien verifica. En ese tipo de tarea la velocidad solo vale si el paso de comprobar sigue siendo tuyo. Esa clasificación es una propuesta editorial de FUTURO, en revisión.",
+          "title": "En tus tareas frecuentes, la IA ayudaría sobre todo si alguien verifica",
+          "body": "De las 7 tareas que marcaste como semanales o diarias, en todas podría ayudar si alguien verifica. En ese tipo de tarea, ahorrar tiempo solo vale si el paso de comprobar queda en tus manos. Cómo se clasifica cada tarea es una propuesta editorial de FUTURO, todavía en revisión; lo que tú dijiste es solo con qué frecuencia la haces.",
           "from": [
             {
               "q": "Tus tareas",
@@ -1199,10 +1193,14 @@
         },
         {
           "id": "no_routine",
-          "topic": "Lo que ya te sale, y se pierde",
-          "title": "Sabes pedir, pero empiezas de cero cada vez",
-          "body": "Dijiste que das instrucciones claras por tu cuenta, y que convertir lo que funcionó en algo reutilizable todavía no. Esa es la diferencia entre usar IA y ahorrar tiempo con ella: lo que hoy te sale bien, mañana lo vuelves a escribir.",
+          "topic": "Lo que ya te funciona, y cómo guardarlo",
+          "title": "Instrucciones claras, sí; convertirlas en rutina, todavía no por tu cuenta",
+          "body": "Dijiste que le das instrucciones claras a una IA por tu cuenta, y que convertir algo que funcionó en una rutina reutilizable (una instrucción guardada, una lista de control o una plantilla) todavía no lo haces por tu cuenta. Eso no dice cuánto repites hoy. Sí señala un paso concreto: guardar una instrucción que te funcionó para volver a usarla y mejorarla.",
           "from": [
+            {
+              "q": "Con qué frecuencia usas un asistente de IA",
+              "a": "Casi todos los días"
+            },
             {
               "q": "Darle instrucciones claras a una IA",
               "a": "Podría enseñarlo"
@@ -1212,13 +1210,13 @@
               "a": "Con algo de ayuda"
             }
           ],
-          "action": "Los kits de tu programa son exactamente eso: tus mejores instrucciones, guardadas para volver a usarlas."
+          "action": "Tu programa incluye kits de instrucciones para guardar, adaptar y volver a usar; empieza por guardar una que ya te funcionó."
         },
         {
           "id": "learning_fit",
-          "topic": "Lo que pide tu forma de aprender",
-          "title": "Aprendes haciendo",
-          "body": "Prefieres probar por tu cuenta, y tienes este tiempo: «Alrededor de 1 hora por semana». Lo que encaja con eso son prácticas que empiezan y terminan en una sentada, con el ejemplo resuelto para comparar al final, no antes.",
+          "topic": "Cómo dijiste que prefieres aprender",
+          "title": "Prefieres aprender probando",
+          "body": "Dijiste que prefieres probar por tu cuenta y que tienes este tiempo: «Alrededor de 1 hora por semana». Con eso, conviene que cada práctica empiece y termine en una sentada, y dejar el ejemplo resuelto para comparar al final, no antes.",
           "from": [
             {
               "q": "Cómo prefieres aprender",
@@ -1229,13 +1227,13 @@
               "a": "Alrededor de 1 hora por semana"
             }
           ],
-          "action": "Tu plan de 4 semanas está cortado a ese tamaño, y puedes cambiarlo cuando quieras."
+          "action": "Tu plan de 4 semanas está ajustado a ese tiempo, y puedes cambiarlo cuando quieras."
         },
         {
           "id": "motive",
-          "topic": "Lo que buscas en realidad",
-          "title": "Lo que buscas es que salga mejor",
-          "body": "Para los próximos tres meses elegiste «Asumir nuevas responsabilidades», y para el próximo mes, «Más calidad en lo que entrego». La calidad sube cuando la IA es una segunda mirada, no una primera versión que nadie revisa.",
+          "topic": "Lo que dijiste que buscas",
+          "title": "Lo que elegiste para el próximo mes: más calidad",
+          "body": "Para los próximos tres meses elegiste «Asumir nuevas responsabilidades», y para el próximo mes, «Más calidad en lo que entrego». Para eso conviene usar la IA como una segunda mirada sobre tu trabajo, no como una primera versión que sale sin revisar.",
           "from": [
             {
               "q": "Qué quieres de los próximos tres meses",
@@ -1246,20 +1244,20 @@
               "a": "Más calidad en lo que entrego"
             }
           ],
-          "action": "Tu ruta de 90 días termina en una revisión contra ese objetivo."
+          "action": "El repaso de la semana 4 de tu plan vuelve sobre ese objetivo, para que lo compares con lo que pasó."
         },
         {
           "id": "not_delegated",
           "topic": "Lo que no se delega",
-          "title": "Aquello en lo que cuentan contigo sigue siendo tuyo",
-          "body": "De todo lo que preguntamos, aquello en lo que más cuentan contigo es esto: entender la situación real detrás de un problema. Un asistente solo conoce lo que alguien le escribe. Lo que no está escrito, lo sabes tú.",
+          "title": "Tu fortaleza más marcada, y la parte que no se delega",
+          "body": "De las fortalezas que te preguntamos, la que marcaste más alto (cuentan contigo para eso seguido o más) es esta: entender la situación real detrás de un problema. Un asistente solo conoce lo que alguien le escribe. El contexto que no está escrito tiene que aportarlo alguien que conoce la situación.",
           "from": [
             {
               "q": "Entender la situación real detrás de un problema",
               "a": "Es una parte central de mi rol"
             }
           ],
-          "action": "Cada tarjeta de tarea de tu programa marca qué parte sigue siendo tuya."
+          "action": "Cada tarjeta de tarea de tu programa marca qué parte queda en tus manos."
         }
       ]
     },
@@ -1279,16 +1277,12 @@
           "minutes": 15
         },
         {
-          "title": "Procesar facturas para su pago.",
-          "minutes": 20
-        },
-        {
           "title": "Comprobar una respuesta contra una fuente",
           "minutes": 20
         },
         {
-          "title": "Explora: Investigación con fuentes",
-          "minutes": 15
+          "title": "Preparar, examinar o analizar registros contables, estados financieros u otros informes financieros para evaluar su exactitud, su integridad y su conformidad con las normas de presentación y de procedimiento.",
+          "minutes": 20
         }
       ],
       "ninetyDays": "En 90 días: Evidencia de crecimiento"
@@ -1306,7 +1300,7 @@
         "modeLabel": "La IA puede ayudar, si verificas",
         "assist": "Un asistente de IA puede recalcular subtotales, detectar partidas que aparecen dos veces y listar líneas que pueden estar mal ubicadas, citando la línea de donde sale cada hallazgo.",
         "human": "Tú recalculas cada cifra, rastreas cada partida hasta el mayor y decides tú las clasificaciones. Esta práctica usa una lista inventada; las conclusiones reales siguen las normas profesionales aplicables y fuentes autorizadas, y las firma un profesional habilitado.",
-        "advantage": "Ya detectas errores y juzgas la calidad: el paso de comprobación es donde más aportas.",
+        "advantage": "Dijiste que cuentan contigo para detectar errores y juzgar la calidad: en esta tarea, eso se aplica en el paso de comprobación.",
         "skills": [
           {
             "skill": "verify",
@@ -1342,7 +1336,7 @@
         "modeLabel": "La IA puede ayudar, si verificas",
         "assist": "Un asistente de IA puede poner cada factura junto a su orden, su nota de entrega y su historial de pagos, y marcar diferencias de cantidad, posibles duplicados y cambios en los datos del proveedor.",
         "human": "Tú confirmas cada alerta en los documentos, verificas cualquier cambio de datos bancarios por un contacto que ya estaba registrado, y solo la persona autorizada aprueba la tanda de pagos.",
-        "advantage": "Ya detectas errores y juzgas la calidad: el paso de comprobación es donde más aportas.",
+        "advantage": "Dijiste que cuentan contigo para detectar errores y juzgar la calidad: en esta tarea, eso se aplica en el paso de comprobación.",
         "skills": [
           {
             "skill": "verify",
@@ -1376,7 +1370,7 @@
         "modeLabel": "La IA puede ayudar, si verificas",
         "assist": "Un asistente de IA puede sugerir fórmulas de emparejamiento, listar lo que queda suelto de cada lado y redactar la conciliación con cada partida rotulada.",
         "human": "Tú comparas importes, no solo referencias, confirmas cada diferencia en los talones de cheques, las boletas de depósito y el extracto, y haces aprobar los ajustes antes de registrarlos.",
-        "advantage": "Ya detectas errores y juzgas la calidad: el paso de comprobación es donde más aportas.",
+        "advantage": "Dijiste que cuentan contigo para detectar errores y juzgar la calidad: en esta tarea, eso se aplica en el paso de comprobación.",
         "skills": [
           {
             "skill": "digital",
@@ -1410,7 +1404,7 @@
         "modeLabel": "La IA puede ayudar, si verificas",
         "assist": "Un asistente de IA puede comparar las tres opciones según el riesgo que cubren, el costo, el esfuerzo y lo que el negocio necesita para que cada una funcione, y listar la información que falta.",
         "human": "Tú compruebas los hechos (quién hace qué y con qué frecuencia), juzgas qué le sirve a este negocio y escribes la recomendación. Esta práctica usa una lista inventada; las evaluaciones reales siguen las normas profesionales aplicables y la metodología de tu estudio.",
-        "advantage": "Entiendes el contexto real detrás de un problema: es justo lo que un resumen de IA pierde.",
+        "advantage": "Dijiste que cuentan contigo para entender el contexto real de un problema: es lo que un resumen de IA puede perder.",
         "skills": [
           {
             "skill": "verify",
@@ -1445,7 +1439,7 @@
         "modeLabel": "La IA puede ayudar, si verificas",
         "assist": "Un asistente de IA puede proponer cada asiento de ajuste con cuentas e importes, explicar por qué hace falta y armar un cuadro para los meses siguientes.",
         "human": "Tú confirmas los hechos (fechas, condiciones, qué está impago), recalculas cada importe para el mes que se cierra y sigues las políticas de tu estudio y el marco contable del cliente para las cuentas que se usan.",
-        "advantage": "Ya detectas errores y juzgas la calidad: el paso de comprobación es donde más aportas.",
+        "advantage": "Dijiste que cuentan contigo para detectar errores y juzgar la calidad: en esta tarea, eso se aplica en el paso de comprobación.",
         "skills": [
           {
             "skill": "verify",
@@ -1479,7 +1473,7 @@
         "modeLabel": "La IA puede ayudar, si verificas",
         "assist": "Un asistente de IA puede ordenar la hoja en ingresos y gastos, plantear el cálculo paso a paso y listar los conceptos que no tienen respaldo.",
         "human": "Este ejercicio es solo educativo y usa una tasa única inventada. Las tasas, deducciones y vencimientos reales salen solo de la autoridad fiscal oficial y de la guía profesional vigente, y una declaración real es responsabilidad de un profesional habilitado.",
-        "advantage": "Ya detectas errores y juzgas la calidad: el paso de comprobación es donde más aportas.",
+        "advantage": "Dijiste que cuentan contigo para detectar errores y juzgar la calidad: en esta tarea, eso se aplica en el paso de comprobación.",
         "skills": [
           {
             "skill": "verify",
@@ -1514,7 +1508,7 @@
         "modeLabel": "La IA puede ayudar, si verificas",
         "assist": "Un asistente de IA puede sugerir fórmulas para números de factura duplicados, pagos en fin de semana y cuentas bancarias compartidas entre proveedores y empleados, y resumir qué podría significar cada alerta.",
         "human": "Tú compruebas cada alerta contra documentos, buscas explicaciones inocentes, registras hechos sin acusar a nadie y escalas según el procedimiento de tu estudio. Las investigaciones reales siguen las normas profesionales aplicables, la ley y las reglas de tu estudio.",
-        "advantage": "Ya detectas errores y juzgas la calidad: el paso de comprobación es donde más aportas.",
+        "advantage": "Dijiste que cuentan contigo para detectar errores y juzgar la calidad: en esta tarea, eso se aplica en el paso de comprobación.",
         "skills": [
           {
             "skill": "digital",
@@ -1598,7 +1592,7 @@
               "title": "Conocer las reglas antes de usar IA en el trabajo"
             }
           ],
-          "practiceData": "Lindqvist Joinery, estado de resultados, 3.er trimestre (inventado):\nVentas 412.000\nCosto de ventas 251.000 (incluye alquiler del taller 18.000)\nGanancia bruta 171.000\nGastos: Alquiler 18.000 · Sueldos administrativos 42.000 · Servicios 6.500 · Seguros 3.200 · Amortizaciones 7.800 · Total gastos 77.500\nGanancia operativa 93.500\nNotas del mayor: un solo contrato de alquiler, alquiler pagado en el trimestre 18.000. Las ventas incluyen un subsidio de 9.800 del programa inventado Ridgeline Skills Fund.\nLista inventada de Ashcombe & Tull (solo para este ejercicio): cada costo aparece una sola vez; los subsidios van como «Otros ingresos», no como ventas; cada subtotal tiene que poder recalcularse.",
+          "practiceData": "Lindqvist Joinery, estado de resultados, 3.er trimestre (inventado):\nVentas 412.000\nCosto de ventas 251.000 (incluye alquiler del taller 18.000)\nGanancia bruta 171.000\nGastos: Alquiler 18.000 · Sueldos administrativos 42.000 · Servicios 6.500 · Seguros 3.200 · Amortizaciones 7.800 · Total gastos 77.500\nGanancia operativa 93.500\nNotas del mayor: un solo contrato de alquiler, alquiler pagado en el trimestre 18.000. Las ventas incluyen un subsidio de 9.800 del programa inventado Ridgeline Skills Fund.\nLista inventada de Ashcombe & Tull (solo para este ejercicio): cada costo aparece una sola vez; los subsidios van como «Otros ingresos», no como ventas; cada subtotal tiene que poder recalcularse; «Otros ingresos» va después de la ganancia operativa, y ganancia total = ganancia operativa + otros ingresos.",
           "steps": [
             "Lee el documento inventado del material de práctica. Todavía no mires el ejemplo resuelto.",
             "Abre un asistente de IA que puedas usar y empieza un chat nuevo.",
@@ -1607,19 +1601,21 @@
             "Anota una cosa en la que la IA se equivocó o de la que no estaba segura. Después compara con el ejemplo resuelto y con «Comprueba tu trabajo»."
           ],
           "order": "try_first",
-          "prompt": "Trabajo como contador/a y estoy practicando con un estado de resultados inventado. Actúa como un segundo revisor cuidadoso.\nUsando solo el estado, las notas del mayor y la lista inventada de abajo:\n1) Recalcula cada subtotal y total y muestra cada cálculo.\n2) Enumera cualquier costo que aparezca más de una vez y cualquier partida clasificada en contra de la lista, citando la línea exacta.\n3) No decidas clasificaciones finales; márcalas como preguntas para un revisor calificado.\nTermina diciéndome de qué hallazgos estás menos seguro.\n\nLindqvist Joinery, estado de resultados, 3.er trimestre (inventado):\nVentas 412.000\nCosto de ventas 251.000 (incluye alquiler del taller 18.000)\nGanancia bruta 171.000\nGastos: Alquiler 18.000 · Sueldos administrativos 42.000 · Servicios 6.500 · Seguros 3.200 · Amortizaciones 7.800 · Total gastos 77.500\nGanancia operativa 93.500\nNotas del mayor: un solo contrato de alquiler, alquiler pagado en el trimestre 18.000. Las ventas incluyen un subsidio de 9.800 del programa inventado Ridgeline Skills Fund.\nLista inventada de Ashcombe & Tull (solo para este ejercicio): cada costo aparece una sola vez; los subsidios van como «Otros ingresos», no como ventas; cada subtotal tiene que poder recalcularse.",
-          "workedExample": "Ejemplo (ejemplo de FUTURO, lista inventada): 1) Cuenta: 412.000 − 251.000 = 161.000, no 171.000. 2) El alquiler de 18.000 aparece en el costo de ventas y en los gastos, pero hay un solo contrato → los costos están inflados en 18.000. En qué línea queda es una decisión de clasificación. 3) El subsidio de 9.800 pasa de ventas a Otros ingresos (ventas 402.200). Ganancia total: 412.000 − (251.000 + 77.500 − 18.000) = 101.500, no 93.500.\nLa IA aceptó la ganancia bruta de 171.000 tal como figuraba y sugirió quitar el alquiler de las dos líneas; recalcular el subtotal y leer la nota del mayor detectó las dos cosas.",
+          "prompt": "Trabajo como contador/a y estoy practicando con un estado de resultados inventado. Actúa como un segundo revisor cuidadoso.\nUsando solo el estado, las notas del mayor y la lista inventada de abajo:\n1) Recalcula cada subtotal y total y muestra cada cálculo.\n2) Enumera cualquier costo que aparezca más de una vez y cualquier partida clasificada en contra de la lista, citando la línea exacta.\n3) No decidas clasificaciones finales; márcalas como preguntas para un revisor calificado.\nTermina diciéndome de qué hallazgos estás menos seguro.\n\nLindqvist Joinery, estado de resultados, 3.er trimestre (inventado):\nVentas 412.000\nCosto de ventas 251.000 (incluye alquiler del taller 18.000)\nGanancia bruta 171.000\nGastos: Alquiler 18.000 · Sueldos administrativos 42.000 · Servicios 6.500 · Seguros 3.200 · Amortizaciones 7.800 · Total gastos 77.500\nGanancia operativa 93.500\nNotas del mayor: un solo contrato de alquiler, alquiler pagado en el trimestre 18.000. Las ventas incluyen un subsidio de 9.800 del programa inventado Ridgeline Skills Fund.\nLista inventada de Ashcombe & Tull (solo para este ejercicio): cada costo aparece una sola vez; los subsidios van como «Otros ingresos», no como ventas; cada subtotal tiene que poder recalcularse; «Otros ingresos» va después de la ganancia operativa, y ganancia total = ganancia operativa + otros ingresos.",
+          "workedExample": "Ejemplo (ejemplo de FUTURO, lista inventada).\nAjustes:\n1) Cuenta: 412.000 − 251.000 = 161.000, no 171.000. Cada resultado de abajo quedaba 10.000 más alto.\n2) El alquiler de 18.000 está en el costo de ventas y en los gastos, pero hay un solo contrato: se cuenta una vez. Aquí queda en el costo de ventas (alquiler del taller) y sale de los gastos; en qué línea queda es una decisión de clasificación de un revisor habilitado.\n3) El subsidio de 9.800 pasa de ventas a Otros ingresos (regla de la lista). Cambia la ganancia bruta y la operativa, no la total.\nLínea | Original | Corregido\nVentas | 412.000 | 402.200\nCosto de ventas | 251.000 | 251.000\nGanancia bruta | 171.000 | 151.200\nTotal gastos | 77.500 | 59.500\nGanancia operativa | 93.500 | 91.700\nOtros ingresos (subsidio) | 0 | 9.800\nGanancia total | 93.500 | 101.500\nTres resultados: bruta = ventas − costo de ventas; operativa = bruta − gastos; total = operativa + otros ingresos. Si el alquiler quedara en gastos: bruta 169.200, operativa y total sin cambios.\nPuente: 93.500 − 10.000 + 18.000 + 0 = 101.500. Comprobación cruzada: 412.000 − (251.000 + 77.500 − 18.000) = 101.500.\nPlantilla reutilizable: escribe las cifras impresas, recalcula cada subtotal desde sus líneas, y cada control (impreso − recalculado) tiene que dar 0. Archivos: /materials/accountant-t1-statement-es.csv (este caso con filas de control) y /materials/accountant-t1-template-es.csv.\nLa IA aceptó la ganancia bruta de 171.000 tal como figuraba y sugirió quitar el alquiler de las dos líneas; recalcular el subtotal y leer la nota del mayor detectó las dos cosas.",
           "expected": "La respuesta de la IA, comprobada por ti línea por línea contra el material de práctica, con una nota de lo que hizo mal o de lo que no estaba segura.",
           "commonMistakes": [
             "Revisar las clasificaciones pero no recalcular los subtotales.",
             "Aceptar lo que la IA dice que exige una norma sin leer la norma.",
-            "Corregir una partida contada dos veces quitándola de los dos lugares."
+            "Corregir una partida contada dos veces quitándola de los dos lugares.",
+            "Mezclar los tres resultados: comparar una ganancia operativa corregida con una ganancia total, o una ganancia bruta con cualquiera de las dos."
           ],
           "checkCriteria": [
             "Recalculaste tú cada subtotal y total.",
             "Cada hallazgo cita la línea del estado, la nota del mayor y la regla de la lista.",
             "Las preguntas de clasificación quedan marcadas como decisiones de un revisor habilitado, no resueltas por la IA.",
-            "Puedes señalar un error de la IA y cómo lo detectaste."
+            "Puedes señalar un error de la IA y cómo lo detectaste.",
+            "Tu estado corregido separa la ganancia bruta (151.200, o 169.200 si el alquiler queda en gastos), la operativa (91.700) y la total (101.500), y cada fila de control da 0."
           ],
           "humanResponsibility": "Tú recalculas cada cifra, rastreas cada partida hasta el mayor y decides tú las clasificaciones. Esta práctica usa una lista inventada; las conclusiones reales siguen las normas profesionales aplicables y fuentes autorizadas, y las firma un profesional habilitado.",
           "privacy": "Los estados contables de clientes son confidenciales: nunca pegues cifras ni nombres reales de clientes en una herramienta de IA que tu estudio no aprobó.",
@@ -1672,7 +1668,7 @@
               "title": "Conocer las reglas antes de usar IA en el trabajo"
             }
           ],
-          "practiceData": "Lindqvist Joinery, estado de resultados, 3.er trimestre (inventado):\nVentas 412.000\nCosto de ventas 251.000 (incluye alquiler del taller 18.000)\nGanancia bruta 171.000\nGastos: Alquiler 18.000 · Sueldos administrativos 42.000 · Servicios 6.500 · Seguros 3.200 · Amortizaciones 7.800 · Total gastos 77.500\nGanancia operativa 93.500\nNotas del mayor: un solo contrato de alquiler, alquiler pagado en el trimestre 18.000. Las ventas incluyen un subsidio de 9.800 del programa inventado Ridgeline Skills Fund.\nLista inventada de Ashcombe & Tull (solo para este ejercicio): cada costo aparece una sola vez; los subsidios van como «Otros ingresos», no como ventas; cada subtotal tiene que poder recalcularse.",
+          "practiceData": "Lindqvist Joinery, estado de resultados, 3.er trimestre (inventado):\nVentas 412.000\nCosto de ventas 251.000 (incluye alquiler del taller 18.000)\nGanancia bruta 171.000\nGastos: Alquiler 18.000 · Sueldos administrativos 42.000 · Servicios 6.500 · Seguros 3.200 · Amortizaciones 7.800 · Total gastos 77.500\nGanancia operativa 93.500\nNotas del mayor: un solo contrato de alquiler, alquiler pagado en el trimestre 18.000. Las ventas incluyen un subsidio de 9.800 del programa inventado Ridgeline Skills Fund.\nLista inventada de Ashcombe & Tull (solo para este ejercicio): cada costo aparece una sola vez; los subsidios van como «Otros ingresos», no como ventas; cada subtotal tiene que poder recalcularse; «Otros ingresos» va después de la ganancia operativa, y ganancia total = ganancia operativa + otros ingresos.",
           "steps": [
             "Pide controles en la hoja de cálculo: cada subtotal se recalcula, ningún nombre de cuenta aparece dos veces, los totales coinciden con los totales de control que calculaste a mano.",
             "Inventa un segundo estado con cuatro errores sembrados (cuenta, doble registro, mala clasificación, signo cambiado).",
@@ -1680,12 +1676,13 @@
           ],
           "order": "try_first",
           "prompt": "Actúa como segunda revisora. Estado inventado: [pégalo]. Notas del mayor: [pégalas]. Lista de control: [reglas inventadas]. Lista cada posible problema con la línea exacta, la cuenta y la regla que incumple. Marca cada uno SEGURO o REVISAR. No afirmes qué exige ninguna norma contable real; escribe «requiere un revisor habilitado» en su lugar.",
-          "workedExample": "Este ejemplo resuelto corresponde al material inicial. Úsalo como referencia para tu caso propio, más exigente.\n\nEjemplo (ejemplo de FUTURO, lista inventada): 1) Cuenta: 412.000 − 251.000 = 161.000, no 171.000. 2) El alquiler de 18.000 aparece en el costo de ventas y en los gastos, pero hay un solo contrato → los costos están inflados en 18.000. En qué línea queda es una decisión de clasificación. 3) El subsidio de 9.800 pasa de ventas a Otros ingresos (ventas 402.200). Ganancia total: 412.000 − (251.000 + 77.500 − 18.000) = 101.500, no 93.500.\nLa IA aceptó la ganancia bruta de 171.000 tal como figuraba y sugirió quitar el alquiler de las dos líneas; recalcular el subtotal y leer la nota del mayor detectó las dos cosas.",
+          "workedExample": "Este ejemplo resuelto corresponde al material inicial. Úsalo como referencia para tu caso propio, más exigente.\n\nEjemplo (ejemplo de FUTURO, lista inventada).\nAjustes:\n1) Cuenta: 412.000 − 251.000 = 161.000, no 171.000. Cada resultado de abajo quedaba 10.000 más alto.\n2) El alquiler de 18.000 está en el costo de ventas y en los gastos, pero hay un solo contrato: se cuenta una vez. Aquí queda en el costo de ventas (alquiler del taller) y sale de los gastos; en qué línea queda es una decisión de clasificación de un revisor habilitado.\n3) El subsidio de 9.800 pasa de ventas a Otros ingresos (regla de la lista). Cambia la ganancia bruta y la operativa, no la total.\nLínea | Original | Corregido\nVentas | 412.000 | 402.200\nCosto de ventas | 251.000 | 251.000\nGanancia bruta | 171.000 | 151.200\nTotal gastos | 77.500 | 59.500\nGanancia operativa | 93.500 | 91.700\nOtros ingresos (subsidio) | 0 | 9.800\nGanancia total | 93.500 | 101.500\nTres resultados: bruta = ventas − costo de ventas; operativa = bruta − gastos; total = operativa + otros ingresos. Si el alquiler quedara en gastos: bruta 169.200, operativa y total sin cambios.\nPuente: 93.500 − 10.000 + 18.000 + 0 = 101.500. Comprobación cruzada: 412.000 − (251.000 + 77.500 − 18.000) = 101.500.\nPlantilla reutilizable: escribe las cifras impresas, recalcula cada subtotal desde sus líneas, y cada control (impreso − recalculado) tiene que dar 0. Archivos: /materials/accountant-t1-statement-es.csv (este caso con filas de control) y /materials/accountant-t1-template-es.csv.\nLa IA aceptó la ganancia bruta de 171.000 tal como figuraba y sugirió quitar el alquiler de las dos líneas; recalcular el subtotal y leer la nota del mayor detectó las dos cosas.",
           "expected": "Lo que describe el objetivo avanzado, probado en un caso que inventaste, con una clave de respuestas que escribiste antes de preguntarle a la IA.",
           "commonMistakes": [
             "Revisar las clasificaciones pero no recalcular los subtotales.",
             "Aceptar lo que la IA dice que exige una norma sin leer la norma.",
-            "Corregir una partida contada dos veces quitándola de los dos lugares."
+            "Corregir una partida contada dos veces quitándola de los dos lugares.",
+            "Mezclar los tres resultados: comparar una ganancia operativa corregida con una ganancia total, o una ganancia bruta con cualquiera de las dos."
           ],
           "checkCriteria": [
             "Escribiste la clave de respuestas de tu caso inventado antes de preguntarle a la IA.",
@@ -1915,7 +1912,7 @@
             "kind": "real_with_approved_tool",
             "text": "Concilia una cuenta real con las herramientas aprobadas de tu estudio, emparejando por referencia e importe, y haz aprobar los ajustes antes de registrarlos."
           },
-          "mobile": "En el celular, pega la tabla directamente en el chat: no necesitas una app de hojas de cálculo. Comprueba las cifras con la calculadora del teléfono.",
+          "mobile": "En el celular, pega la tabla directamente en el chat: no necesitas una app de hojas de cálculo. Comprueba cada cifra con la calculadora del teléfono y cada dato de texto contra el material, línea por línea.",
           "editorialStatus": "draft",
           "promptChoice": {
             "weak": "Ayúdame con esto: revisar cuentas para detectar diferencias y conciliarlas."
@@ -1983,7 +1980,7 @@
             "kind": "real_with_approved_tool",
             "text": "Concilia una cuenta real con las herramientas aprobadas de tu estudio, emparejando por referencia e importe, y haz aprobar los ajustes antes de registrarlos."
           },
-          "mobile": "En el celular, pega la tabla directamente en el chat: no necesitas una app de hojas de cálculo. Comprueba las cifras con la calculadora del teléfono.",
+          "mobile": "En el celular, pega la tabla directamente en el chat: no necesitas una app de hojas de cálculo. Comprueba cada cifra con la calculadora del teléfono y cada dato de texto contra el material, línea por línea.",
           "editorialStatus": "draft",
           "promptChoice": null,
           "drill": {
@@ -2200,7 +2197,7 @@
             "kind": "real_with_approved_tool",
             "text": "Prepara los asientos de ajuste de un cierre real con las herramientas aprobadas de tu estudio, recalcula cada uno y pide a un colega con más experiencia que los revise antes de registrarlos."
           },
-          "mobile": "En el celular, pega la tabla directamente en el chat: no necesitas una app de hojas de cálculo. Comprueba las cifras con la calculadora del teléfono.",
+          "mobile": "En el celular, pega la tabla directamente en el chat: no necesitas una app de hojas de cálculo. Comprueba cada cifra con la calculadora del teléfono y cada dato de texto contra el material, línea por línea.",
           "editorialStatus": "draft",
           "promptChoice": {
             "weak": "Ayúdame con esto: preparar asientos de ajuste."
@@ -2268,7 +2265,7 @@
             "kind": "real_with_approved_tool",
             "text": "Prepara los asientos de ajuste de un cierre real con las herramientas aprobadas de tu estudio, recalcula cada uno y pide a un colega con más experiencia que los revise antes de registrarlos."
           },
-          "mobile": "En el celular, pega la tabla directamente en el chat: no necesitas una app de hojas de cálculo. Comprueba las cifras con la calculadora del teléfono.",
+          "mobile": "En el celular, pega la tabla directamente en el chat: no necesitas una app de hojas de cálculo. Comprueba cada cifra con la calculadora del teléfono y cada dato de texto contra el material, línea por línea.",
           "editorialStatus": "draft",
           "promptChoice": null,
           "drill": {
@@ -2347,7 +2344,7 @@
             "kind": "real_with_approved_tool",
             "text": "Usa la estructura de la hoja (no las reglas inventadas) para ordenar un expediente real solo con las herramientas aprobadas de tu estudio, con cada tasa y deducción tomada de la fuente oficial y revisada por un profesional habilitado."
           },
-          "mobile": "En el celular, pega la tabla directamente en el chat: no necesitas una app de hojas de cálculo. Comprueba las cifras con la calculadora del teléfono.",
+          "mobile": "En el celular, pega la tabla directamente en el chat: no necesitas una app de hojas de cálculo. Comprueba cada cifra con la calculadora del teléfono y cada dato de texto contra el material, línea por línea.",
           "editorialStatus": "draft",
           "promptChoice": {
             "weak": "Ayúdame con esto: calcular los impuestos adeudados y preparar declaraciones de impuestos, asegurando el cumplimiento de los requisitos de pago, presentación y demás obligaciones fiscales."
@@ -2423,7 +2420,7 @@
             "kind": "real_with_approved_tool",
             "text": "Usa la estructura de la hoja (no las reglas inventadas) para ordenar un expediente real solo con las herramientas aprobadas de tu estudio, con cada tasa y deducción tomada de la fuente oficial y revisada por un profesional habilitado."
           },
-          "mobile": "En el celular, pega la tabla directamente en el chat: no necesitas una app de hojas de cálculo. Comprueba las cifras con la calculadora del teléfono.",
+          "mobile": "En el celular, pega la tabla directamente en el chat: no necesitas una app de hojas de cálculo. Comprueba cada cifra con la calculadora del teléfono y cada dato de texto contra el material, línea por línea.",
           "editorialStatus": "draft",
           "promptChoice": null,
           "drill": {
@@ -2502,7 +2499,7 @@
             "kind": "real_with_approved_tool",
             "text": "Usa los controles con datos reales de un cliente solo con las herramientas aprobadas y las reglas de datos de tu estudio, y trata cada alerta según el procedimiento de escalamiento de tu estudio."
           },
-          "mobile": "En el celular, pega la tabla directamente en el chat: no necesitas una app de hojas de cálculo. Comprueba las cifras con la calculadora del teléfono.",
+          "mobile": "En el celular, pega la tabla directamente en el chat: no necesitas una app de hojas de cálculo. Comprueba cada cifra con la calculadora del teléfono y cada dato de texto contra el material, línea por línea.",
           "editorialStatus": "draft",
           "promptChoice": {
             "weak": "Ayúdame con esto: reunir y analizar datos para detectar controles deficientes, duplicación de tareas, gastos excesivos, fraude o incumplimiento de leyes, reglamentos y políticas de la dirección."
@@ -2578,7 +2575,7 @@
             "kind": "real_with_approved_tool",
             "text": "Usa los controles con datos reales de un cliente solo con las herramientas aprobadas y las reglas de datos de tu estudio, y trata cada alerta según el procedimiento de escalamiento de tu estudio."
           },
-          "mobile": "En el celular, pega la tabla directamente en el chat: no necesitas una app de hojas de cálculo. Comprueba las cifras con la calculadora del teléfono.",
+          "mobile": "En el celular, pega la tabla directamente en el chat: no necesitas una app de hojas de cálculo. Comprueba cada cifra con la calculadora del teléfono y cada dato de texto contra el material, línea por línea.",
           "editorialStatus": "draft",
           "promptChoice": null,
           "drill": {
@@ -2915,125 +2912,429 @@
       },
       "steps": [
         {
+          "ref": "privacy",
           "kind": "foundation",
           "title": "Tu lista de «nunca pegar»",
           "minutes": 15,
           "deliverable": "Una lista de una página que tienes a mano mientras practicas.",
           "reason": "Tu primer paso es tu lista de «nunca pegar».",
-          "ref": "privacy",
-          "id": "w1-a",
-          "week": 1
+          "week": 1,
+          "free": false,
+          "id": "w1-a"
         },
         {
-          "kind": "exercise",
-          "title": "Procesar facturas para su pago.",
-          "minutes": 20,
-          "deliverable": "La respuesta de la IA, comprobada por ti línea por línea contra el material de práctica, con una nota de lo que hizo mal o de lo que no estaba segura.",
-          "reason": "Dijiste que esto es parte de tu trabajo casi todos los días. Versión inicial: incluye un ejemplo resuelto y una instrucción lista.",
-          "ref": "accountant:t2:starter",
-          "id": "w1-b",
-          "week": 1
-        },
-        {
+          "ref": "verify",
           "kind": "foundation",
           "title": "Comprobar una respuesta contra una fuente",
           "minutes": 20,
           "deliverable": "Una tabla de tres columnas: afirmación, qué dice la fuente, veredicto.",
           "reason": "Comprobar va antes de cualquier práctica con tareas.",
-          "ref": "verify",
-          "id": "w1-c",
-          "week": 1
+          "week": 1,
+          "free": false,
+          "id": "w1-b"
         },
         {
+          "ref": "accountant:t1:starter",
+          "kind": "exercise",
+          "title": "Preparar, examinar o analizar registros contables, estados financieros u otros informes financieros para evaluar su exactitud, su integridad y su conformidad con las normas de presentación y de procedimiento.",
+          "minutes": 20,
+          "deliverable": "La respuesta de la IA, comprobada por ti línea por línea contra el material de práctica, con una nota de lo que hizo mal o de lo que no estaba segura.",
+          "reason": "Dijiste que esto es parte de tu trabajo casi todos los días. Versión inicial: incluye un ejemplo resuelto y una instrucción lista.",
+          "week": 1,
+          "free": true,
+          "requires": [
+            "privacy",
+            "verify",
+            "verify"
+          ],
+          "id": "w1-c"
+        },
+        {
+          "ref": "explore:research",
           "kind": "explore",
           "title": "Explora: Investigación con fuentes",
           "minutes": 15,
           "deliverable": "En tu teléfono, abre una herramienta gratuita que muestre fuentes. Pregunta: \"¿Cada cuánto conviene que quienes trabajan en oficina descansen de la pantalla? Muestra fuentes.\" Abre dos enlaces. De cada uno anota quién lo publicó, la fecha y si de verdad dice lo que afirma el resumen. Decide en cuál confías más y por qué.",
           "reason": "Elegida para el Perfil Analista. Encaja con quienes comparan opciones, necesitan evidencia antes de decidir o profundizan en un tema.",
-          "ref": "explore:research",
-          "id": "w1-d",
-          "week": 1
+          "week": 2,
+          "optional": true,
+          "requires": [
+            "privacy"
+          ],
+          "id": "w2-a"
         },
         {
-          "kind": "advanced",
-          "title": "Avanzado: Preparar, examinar o analizar registros contables, estados financieros u otros informes financieros para evaluar su exactitud, su integridad y su conformidad con las normas de presentación y de procedimiento.",
-          "minutes": 30,
-          "deliverable": "Armar una lista de revisión de estados contables con controles cruzados automáticos, y probarla con un estado con errores sembrados.",
-          "reason": "Ya hiciste la versión inicial: ahora la más exigente, con un caso que armas tú.",
-          "ref": "accountant:t1:advanced",
-          "id": "w2-a",
-          "week": 2
+          "ref": "accountant:t2:starter",
+          "kind": "exercise",
+          "title": "Procesar facturas para su pago.",
+          "minutes": 20,
+          "deliverable": "La respuesta de la IA, comprobada por ti línea por línea contra el material de práctica, con una nota de lo que hizo mal o de lo que no estaba segura.",
+          "reason": "Dijiste que esto es parte de tu trabajo casi todos los días. Versión inicial: incluye un ejemplo resuelto y una instrucción lista.",
+          "week": 2,
+          "free": false,
+          "requires": [
+            "privacy",
+            "verify",
+            "verify"
+          ],
+          "id": "w2-b"
         },
         {
+          "ref": "accountant:t3:starter",
           "kind": "exercise",
           "title": "Revisar cuentas para detectar diferencias y conciliarlas.",
           "minutes": 25,
           "deliverable": "La respuesta de la IA, comprobada por ti línea por línea contra el material de práctica, con una nota de lo que hizo mal o de lo que no estaba segura.",
           "reason": "Dijiste que esto es parte de tu trabajo casi todos los días. Versión inicial: incluye un ejemplo resuelto y una instrucción lista.",
-          "ref": "accountant:t3:starter",
-          "id": "w2-b",
-          "week": 2
+          "week": 2,
+          "free": false,
+          "requires": [
+            "privacy",
+            "verify",
+            "verify"
+          ],
+          "id": "w2-c"
         },
         {
-          "kind": "explore",
-          "title": "Explora: Asistentes de chat",
-          "minutes": 15,
-          "deliverable": "Abre un asistente gratuito en tu teléfono. Escribe: \"Redacta un mensaje de 4 frases que avise a un equipo inventado que la reunión del viernes pasa al lunes a las 10.\" Léelo. Luego responde: \"Hazlo más cercano y más corto.\" Compara las dos versiones y anota una cosa que aún cambiarías tú.",
-          "reason": "Elegida para el Perfil Optimizador. Encaja con quienes escriben mucho a otras personas, prueban ideas rápido o quieren resolver mensajes de rutina en menos tiempo.",
-          "ref": "explore:conversation",
-          "id": "w2-c",
-          "week": 2
+          "ref": "accountant:t1:advanced",
+          "kind": "advanced",
+          "title": "Avanzado: Preparar, examinar o analizar registros contables, estados financieros u otros informes financieros para evaluar su exactitud, su integridad y su conformidad con las normas de presentación y de procedimiento.",
+          "minutes": 30,
+          "deliverable": "Armar una lista de revisión de estados contables con controles cruzados automáticos, y probarla con un estado con errores sembrados.",
+          "reason": "Ya hiciste la versión inicial: ahora la más exigente, con un caso que armas tú.",
+          "week": 3,
+          "requires": [
+            "ex:accountant:t1:starter"
+          ],
+          "id": "w3-a"
         },
         {
+          "ref": "accountant:t2:advanced",
           "kind": "advanced",
           "title": "Avanzado: Procesar facturas para su pago.",
           "minutes": 30,
           "deliverable": "Armar una hoja de cotejo de tres vías y una lista previa al pago que detecte duplicados, diferencias de cantidad y cambios de datos bancarios en cada tanda.",
           "reason": "Ya hiciste la versión inicial: ahora la más exigente, con un caso que armas tú.",
-          "ref": "accountant:t2:advanced",
-          "id": "w3-a",
-          "week": 3
+          "week": 3,
+          "optional": true,
+          "requires": [
+            "ex:accountant:t2:starter"
+          ],
+          "id": "w3-b"
         },
         {
+          "ref": "accountant:t6:starter",
           "kind": "exercise",
           "title": "Inspeccionar los libros contables y los sistemas de contabilidad para evaluar su eficiencia, su eficacia y el uso de procedimientos contables aceptados para registrar las operaciones.",
           "minutes": 25,
           "deliverable": "La respuesta de la IA, comprobada por ti línea por línea contra el material de práctica, con una nota de lo que hizo mal o de lo que no estaba segura.",
           "reason": "Dijiste que esto es parte de tu trabajo casi todos los días. Versión inicial: incluye un ejemplo resuelto y una instrucción lista.",
-          "ref": "accountant:t6:starter",
-          "id": "w3-b",
-          "week": 3
+          "week": 4,
+          "free": false,
+          "optional": true,
+          "requires": [
+            "privacy",
+            "verify",
+            "verify"
+          ],
+          "id": "w4-a"
         },
         {
+          "ref": "routine",
           "kind": "routine",
           "title": "Convertir lo que funcionó en una rutina",
           "minutes": 20,
           "deliverable": "Una plantilla guardada, una lista de control y dos notas de tiempo.",
           "reason": "En la semana 4 guardas como plantilla una cosa que funcionó.",
-          "ref": "routine",
-          "id": "w4-a",
-          "week": 4
+          "week": 4,
+          "free": false,
+          "requires": [
+            "ex:accountant:t1:starter",
+            "ex:accountant:t2:starter"
+          ],
+          "id": "w4-b"
         },
         {
-          "kind": "advanced",
-          "title": "Avanzado: Revisar cuentas para detectar diferencias y conciliarlas.",
-          "minutes": 35,
-          "deliverable": "Armar una hoja de conciliación reutilizable que empareje por referencia Y por importe, y pase las partidas abiertas al mes siguiente.",
-          "reason": "Ya hiciste la versión inicial: ahora la más exigente, con un caso que armas tú.",
-          "ref": "accountant:t3:advanced",
-          "id": "w4-b",
-          "week": 4
-        },
-        {
+          "ref": "review",
           "kind": "review",
           "title": "Repaso de la semana 4: conservar, cambiar o dejar",
           "minutes": 10,
           "deliverable": "Una nota breve: qué practicaste, tiempos antes y después, qué controles detectaron problemas y la rutina que conservas.",
           "reason": "Dijiste que un mes que valga la pena es: más calidad en lo que entrego. Aquí lo compruebas.",
-          "ref": "review",
-          "id": "w4-c",
-          "week": 4
+          "week": 4,
+          "id": "w4-c"
+        },
+        {
+          "ref": "accountant:t3:advanced",
+          "kind": "advanced",
+          "title": "Avanzado: Revisar cuentas para detectar diferencias y conciliarlas.",
+          "minutes": 35,
+          "deliverable": "Armar una hoja de conciliación reutilizable que empareje por referencia Y por importe, y pase las partidas abiertas al mes siguiente.",
+          "reason": "Ya hiciste la versión inicial: ahora la más exigente, con un caso que armas tú.",
+          "week": 5,
+          "optional": true,
+          "requires": [
+            "ex:accountant:t3:starter"
+          ],
+          "id": "w5-a"
+        },
+        {
+          "ref": "accountant:t4:starter",
+          "kind": "exercise",
+          "title": "Preparar asientos de ajuste.",
+          "minutes": 25,
+          "deliverable": "La respuesta de la IA, comprobada por ti línea por línea contra el material de práctica, con una nota de lo que hizo mal o de lo que no estaba segura.",
+          "reason": "Dijiste que esto es parte de tu trabajo todas las semanas. Versión inicial: incluye un ejemplo resuelto y una instrucción lista.",
+          "week": 5,
+          "free": false,
+          "optional": true,
+          "requires": [
+            "privacy",
+            "verify",
+            "verify"
+          ],
+          "id": "w5-b"
+        },
+        {
+          "ref": "accountant:t5:starter",
+          "kind": "exercise",
+          "title": "Calcular los impuestos adeudados y preparar declaraciones de impuestos, asegurando el cumplimiento de los requisitos de pago, presentación y demás obligaciones fiscales.",
+          "minutes": 25,
+          "deliverable": "La respuesta de la IA, comprobada por ti línea por línea contra el material de práctica, con una nota de lo que hizo mal o de lo que no estaba segura.",
+          "reason": "Dijiste que esto es parte de tu trabajo todas las semanas. Versión inicial: incluye un ejemplo resuelto y una instrucción lista.",
+          "week": 6,
+          "free": false,
+          "optional": true,
+          "requires": [
+            "privacy",
+            "verify",
+            "verify"
+          ],
+          "id": "w6-a"
+        },
+        {
+          "ref": "accountant:t8:starter",
+          "kind": "exercise",
+          "title": "Reunir y analizar datos para detectar controles deficientes, duplicación de tareas, gastos excesivos, fraude o incumplimiento de leyes, reglamentos y políticas de la dirección.",
+          "minutes": 25,
+          "deliverable": "La respuesta de la IA, comprobada por ti línea por línea contra el material de práctica, con una nota de lo que hizo mal o de lo que no estaba segura.",
+          "reason": "Dijiste que esto es parte de tu trabajo todas las semanas. Versión inicial: incluye un ejemplo resuelto y una instrucción lista.",
+          "week": 6,
+          "free": false,
+          "optional": true,
+          "requires": [
+            "privacy",
+            "verify",
+            "verify"
+          ],
+          "id": "w6-b"
+        },
+        {
+          "ref": "accountant:t7:starter",
+          "kind": "exercise",
+          "title": "Preparar informes detallados sobre los hallazgos de auditoría.",
+          "minutes": 20,
+          "deliverable": "La respuesta de la IA, comprobada por ti línea por línea contra el material de práctica, con una nota de lo que hizo mal o de lo que no estaba segura.",
+          "reason": "Dijiste que esto es parte de tu trabajo de vez en cuando. Versión inicial: incluye un ejemplo resuelto y una instrucción lista.",
+          "week": 7,
+          "free": false,
+          "optional": true,
+          "requires": [
+            "privacy",
+            "verify",
+            "verify"
+          ],
+          "id": "w7-a"
+        },
+        {
+          "ref": "accountant:t6:advanced",
+          "kind": "advanced",
+          "title": "Avanzado: Inspeccionar los libros contables y los sistemas de contabilidad para evaluar su eficiencia, su eficacia y el uso de procedimientos contables aceptados para registrar las operaciones.",
+          "minutes": 35,
+          "deliverable": "Diseñar cómo comprobarías el control después del cambio: qué evidencia, cuánta y qué resultado cuenta como que funciona.",
+          "reason": "Ya hiciste la versión inicial: ahora la más exigente, con un caso que armas tú.",
+          "week": 7,
+          "optional": true,
+          "requires": [
+            "ex:accountant:t6:starter"
+          ],
+          "id": "w7-b"
+        },
+        {
+          "ref": "accountant:t4:advanced",
+          "kind": "advanced",
+          "title": "Avanzado: Preparar asientos de ajuste.",
+          "minutes": 35,
+          "deliverable": "Armar un cuadro de ajustes de cierre que funcione todo el año y se controle solo, incluidos los casos especiales.",
+          "reason": "Ya hiciste la versión inicial: ahora la más exigente, con un caso que armas tú.",
+          "week": 8,
+          "optional": true,
+          "requires": [
+            "ex:accountant:t4:starter"
+          ],
+          "id": "w8-a"
+        },
+        {
+          "ref": "accountant:t5:advanced",
+          "kind": "advanced",
+          "title": "Avanzado: Calcular los impuestos adeudados y preparar declaraciones de impuestos, asegurando el cumplimiento de los requisitos de pago, presentación y demás obligaciones fiscales.",
+          "minutes": 35,
+          "deliverable": "Armar una lista de documentos del cliente y una hoja de cálculo que separe hechos, reglas inventadas y conceptos que esperan respaldo, para que nada sin respaldo llegue al resultado.",
+          "reason": "Ya hiciste la versión inicial: ahora la más exigente, con un caso que armas tú.",
+          "week": 9,
+          "optional": true,
+          "requires": [
+            "ex:accountant:t5:starter"
+          ],
+          "id": "w9-a"
+        },
+        {
+          "ref": "accountant:t1:transfer",
+          "kind": "transfer",
+          "title": "Aplícalo: Preparar, examinar o analizar registros contables, estados financieros u otros informes financieros para evaluar su exactitud, su integridad y su conformidad con las normas de presentación y de procedimiento.",
+          "minutes": 20,
+          "deliverable": "Usa la lista con un estado real solo con las herramientas aprobadas y las reglas de datos de tu estudio, como preparación de la revisión que firma un profesional habilitado.",
+          "reason": "Tu trabajo tiene herramientas aprobadas: puedes probar un caso real dentro de sus reglas.",
+          "week": 9,
+          "optional": true,
+          "requires": [
+            "ex:accountant:t1:starter"
+          ],
+          "id": "w9-b"
+        },
+        {
+          "ref": "accountant:t8:advanced",
+          "kind": "advanced",
+          "title": "Avanzado: Reunir y analizar datos para detectar controles deficientes, duplicación de tareas, gastos excesivos, fraude o incumplimiento de leyes, reglamentos y políticas de la dirección.",
+          "minutes": 35,
+          "deliverable": "Armar un conjunto reutilizable de controles de pagos con un registro de falsos positivos, para que cada mes las alertas se resuelvan más rápido sin bajar la exigencia.",
+          "reason": "Ya hiciste la versión inicial: ahora la más exigente, con un caso que armas tú.",
+          "week": 10,
+          "optional": true,
+          "requires": [
+            "ex:accountant:t8:starter"
+          ],
+          "id": "w10-a"
+        },
+        {
+          "ref": "accountant:t2:transfer",
+          "kind": "transfer",
+          "title": "Aplícalo: Procesar facturas para su pago.",
+          "minutes": 20,
+          "deliverable": "Usa la lista con una tanda de pagos real en las herramientas aprobadas de tu estudio, y deja la aprobación final en la persona autorizada.",
+          "reason": "Tu trabajo tiene herramientas aprobadas: puedes probar un caso real dentro de sus reglas.",
+          "week": 10,
+          "optional": true,
+          "requires": [
+            "ex:accountant:t2:starter"
+          ],
+          "id": "w10-b"
+        },
+        {
+          "ref": "accountant:t7:advanced",
+          "kind": "advanced",
+          "title": "Avanzado: Preparar informes detallados sobre los hallazgos de auditoría.",
+          "minutes": 30,
+          "deliverable": "Armar un kit de redacción de hallazgos: una instrucción, un formato fijo y un «control de afirmaciones» que liste cada frase con su evidencia.",
+          "reason": "Ya hiciste la versión inicial: ahora la más exigente, con un caso que armas tú.",
+          "week": 11,
+          "optional": true,
+          "requires": [
+            "ex:accountant:t7:starter"
+          ],
+          "id": "w11-a"
+        },
+        {
+          "ref": "accountant:t3:transfer",
+          "kind": "transfer",
+          "title": "Aplícalo: Revisar cuentas para detectar diferencias y conciliarlas.",
+          "minutes": 20,
+          "deliverable": "Concilia una cuenta real con las herramientas aprobadas de tu estudio, emparejando por referencia e importe, y haz aprobar los ajustes antes de registrarlos.",
+          "reason": "Tu trabajo tiene herramientas aprobadas: puedes probar un caso real dentro de sus reglas.",
+          "week": 11,
+          "optional": true,
+          "requires": [
+            "ex:accountant:t3:starter"
+          ],
+          "id": "w11-b"
+        },
+        {
+          "ref": "accountant:t6:transfer",
+          "kind": "transfer",
+          "title": "Aplícalo: Inspeccionar los libros contables y los sistemas de contabilidad para evaluar su eficiencia, su eficacia y el uso de procedimientos contables aceptados para registrar las operaciones.",
+          "minutes": 20,
+          "deliverable": "Usa el formato de comparación para preparar una evaluación real de controles solo con las herramientas aprobadas de tu estudio, describiendo al cliente sin nombres, y siguiendo la metodología y la revisión de tu estudio.",
+          "reason": "Tu trabajo tiene herramientas aprobadas: puedes probar un caso real dentro de sus reglas.",
+          "week": 12,
+          "optional": true,
+          "requires": [
+            "ex:accountant:t6:starter"
+          ],
+          "id": "w12-a"
+        },
+        {
+          "ref": "accountant:t4:transfer",
+          "kind": "transfer",
+          "title": "Aplícalo: Preparar asientos de ajuste.",
+          "minutes": 20,
+          "deliverable": "Prepara los asientos de ajuste de un cierre real con las herramientas aprobadas de tu estudio, recalcula cada uno y pide a un colega con más experiencia que los revise antes de registrarlos.",
+          "reason": "Tu trabajo tiene herramientas aprobadas: puedes probar un caso real dentro de sus reglas.",
+          "week": 12,
+          "optional": true,
+          "requires": [
+            "ex:accountant:t4:starter"
+          ],
+          "id": "w12-b"
+        },
+        {
+          "ref": "accountant:t5:transfer",
+          "kind": "transfer",
+          "title": "Aplícalo: Calcular los impuestos adeudados y preparar declaraciones de impuestos, asegurando el cumplimiento de los requisitos de pago, presentación y demás obligaciones fiscales.",
+          "minutes": 20,
+          "deliverable": "Usa la estructura de la hoja (no las reglas inventadas) para ordenar un expediente real solo con las herramientas aprobadas de tu estudio, con cada tasa y deducción tomada de la fuente oficial y revisada por un profesional habilitado.",
+          "reason": "Tu trabajo tiene herramientas aprobadas: puedes probar un caso real dentro de sus reglas.",
+          "week": 12,
+          "optional": true,
+          "requires": [
+            "ex:accountant:t5:starter"
+          ],
+          "id": "w12-c"
         }
+      ],
+      "planner": "plan-3",
+      "perWeek": [
+        55,
+        60,
+        60,
+        55,
+        60,
+        50,
+        55,
+        35,
+        55,
+        55,
+        50,
+        60
+      ],
+      "deferred": [
+        {
+          "ref": "accountant:t8:transfer",
+          "title": "Aplícalo: Reunir y analizar datos para detectar controles deficientes, duplicación de tareas, gastos excesivos, fraude o incumplimiento de leyes, reglamentos y políticas de la dirección.",
+          "minutes": 20,
+          "reason": "time"
+        },
+        {
+          "ref": "accountant:t7:transfer",
+          "title": "Aplícalo: Preparar informes detallados sobre los hallazgos de auditoría.",
+          "minutes": 20,
+          "reason": "time"
+        }
+      ],
+      "notes": [],
+      "satisfied": [
+        "brief",
+        "first_session",
+        "policy"
       ]
     },
     "route": [
