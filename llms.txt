@@ -1,6 +1,6 @@
 # FUTURO — audit portal
 
-> Read-only static copy of the FUTURO application for external audit. Fictitious data only. Sales are off. Commit 0a9dc5d, generated 2026-12-03T07:27:02.702Z.
+> Read-only static copy of the FUTURO application for external audit. Fictitious data only. Sales are off. Commit 0a9dc5d, generated 2026-12-03T07:34:56.426Z.
 
 ## Start here
 - [Index](https://tobiassssainete.github.io/futuro-audit/): entry point
@@ -475,3 +475,105 @@
 - [Cierre del ejercicio · 390 px · recorrido real](https://tobiassssainete.github.io/futuro-audit/shots/journey-accountant-es-390-04-after.png): Captura real de la aplicación.
 - [Oferta y vista previa del programa · 390 px · recorrido real](https://tobiassssainete.github.io/futuro-audit/shots/journey-accountant-es-390-05-preview.png): Captura real de la aplicación.
 - [Espacio personal · 390 px · recorrido real](https://tobiassssainete.github.io/futuro-audit/shots/journey-accountant-es-390-09-space.png): Captura real de la aplicación.
+- [Antes (02/12/2026): galería de capturas](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/gallery): Capturas de la versión auditada externamente (5,9/10), para comparar.
+- [Antes · en-explorer-1440-full.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/en-explorer-1440-full.png): Captura de la versión anterior.
+- [Antes · en-explorer-1440-viewport.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/en-explorer-1440-viewport.png): Captura de la versión anterior.
+- [Antes · en-explorer-390-full.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/en-explorer-390-full.png): Captura de la versión anterior.
+- [Antes · en-explorer-390-viewport.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/en-explorer-390-viewport.png): Captura de la versión anterior.
+- [Antes · en-landing-1440-full.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/en-landing-1440-full.png): Captura de la versión anterior.
+- [Antes · en-landing-1440-viewport.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/en-landing-1440-viewport.png): Captura de la versión anterior.
+- [Antes · en-landing-390-full.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/en-landing-390-full.png): Captura de la versión anterior.
+- [Antes · en-landing-390-viewport.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/en-landing-390-viewport.png): Captura de la versión anterior.
+- [Antes · en-landing-demo-answered-1440.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/en-landing-demo-answered-1440.png): Captura de la versión anterior.
+- [Antes · en-landing-demo-answered-390.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/en-landing-demo-answered-390.png): Captura de la versión anterior.
+- [Antes · en-method-1440-full.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/en-method-1440-full.png): Captura de la versión anterior.
+- [Antes · en-method-1440-viewport.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/en-method-1440-viewport.png): Captura de la versión anterior.
+- [Antes · en-method-390-full.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/en-method-390-full.png): Captura de la versión anterior.
+- [Antes · en-method-390-viewport.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/en-method-390-viewport.png): Captura de la versión anterior.
+- [Antes · en-programme-analista-1440-full.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/en-programme-analista-1440-full.png): Captura de la versión anterior.
+- [Antes · en-programme-analista-1440-viewport.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/en-programme-analista-1440-viewport.png): Captura de la versión anterior.
+- [Antes · en-programme-analista-390-full.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/en-programme-analista-390-full.png): Captura de la versión anterior.
+- [Antes · en-programme-analista-390-viewport.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/en-programme-analista-390-viewport.png): Captura de la versión anterior.
+- [Antes · en-report-analista-1440-full.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/en-report-analista-1440-full.png): Captura de la versión anterior.
+- [Antes · en-report-analista-1440-viewport.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/en-report-analista-1440-viewport.png): Captura de la versión anterior.
+- [Antes · en-report-analista-390-full.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/en-report-analista-390-full.png): Captura de la versión anterior.
+- [Antes · en-report-analista-390-viewport.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/en-report-analista-390-viewport.png): Captura de la versión anterior.
+- [Antes · en-report-conector-1440-full.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/en-report-conector-1440-full.png): Captura de la versión anterior.
+- [Antes · en-report-conector-1440-viewport.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/en-report-conector-1440-viewport.png): Captura de la versión anterior.
+- [Antes · en-report-conector-390-full.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/en-report-conector-390-full.png): Captura de la versión anterior.
+- [Antes · en-report-conector-390-viewport.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/en-report-conector-390-viewport.png): Captura de la versión anterior.
+- [Antes · en-report-mezcla-1440-full.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/en-report-mezcla-1440-full.png): Captura de la versión anterior.
+- [Antes · en-report-mezcla-1440-viewport.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/en-report-mezcla-1440-viewport.png): Captura de la versión anterior.
+- [Antes · en-report-mezcla-390-full.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/en-report-mezcla-390-full.png): Captura de la versión anterior.
+- [Antes · en-report-mezcla-390-viewport.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/en-report-mezcla-390-viewport.png): Captura de la versión anterior.
+- [Antes · en-samples-index-1440-full.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/en-samples-index-1440-full.png): Captura de la versión anterior.
+- [Antes · en-samples-index-1440-viewport.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/en-samples-index-1440-viewport.png): Captura de la versión anterior.
+- [Antes · en-samples-index-390-full.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/en-samples-index-390-full.png): Captura de la versión anterior.
+- [Antes · en-samples-index-390-viewport.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/en-samples-index-390-viewport.png): Captura de la versión anterior.
+- [Antes · es-explorer-1440-full.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/es-explorer-1440-full.png): Captura de la versión anterior.
+- [Antes · es-explorer-1440-viewport.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/es-explorer-1440-viewport.png): Captura de la versión anterior.
+- [Antes · es-explorer-390-full.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/es-explorer-390-full.png): Captura de la versión anterior.
+- [Antes · es-explorer-390-viewport.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/es-explorer-390-viewport.png): Captura de la versión anterior.
+- [Antes · es-landing-1440-full.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/es-landing-1440-full.png): Captura de la versión anterior.
+- [Antes · es-landing-1440-viewport.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/es-landing-1440-viewport.png): Captura de la versión anterior.
+- [Antes · es-landing-390-full.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/es-landing-390-full.png): Captura de la versión anterior.
+- [Antes · es-landing-390-viewport.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/es-landing-390-viewport.png): Captura de la versión anterior.
+- [Antes · es-landing-demo-answered-1440.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/es-landing-demo-answered-1440.png): Captura de la versión anterior.
+- [Antes · es-landing-demo-answered-390.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/es-landing-demo-answered-390.png): Captura de la versión anterior.
+- [Antes · es-method-1440-full.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/es-method-1440-full.png): Captura de la versión anterior.
+- [Antes · es-method-1440-viewport.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/es-method-1440-viewport.png): Captura de la versión anterior.
+- [Antes · es-method-390-full.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/es-method-390-full.png): Captura de la versión anterior.
+- [Antes · es-method-390-viewport.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/es-method-390-viewport.png): Captura de la versión anterior.
+- [Antes · es-programme-analista-1440-full.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/es-programme-analista-1440-full.png): Captura de la versión anterior.
+- [Antes · es-programme-analista-1440-viewport.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/es-programme-analista-1440-viewport.png): Captura de la versión anterior.
+- [Antes · es-programme-analista-390-full.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/es-programme-analista-390-full.png): Captura de la versión anterior.
+- [Antes · es-programme-analista-390-viewport.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/es-programme-analista-390-viewport.png): Captura de la versión anterior.
+- [Antes · es-report-analista-1440-full.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/es-report-analista-1440-full.png): Captura de la versión anterior.
+- [Antes · es-report-analista-1440-viewport.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/es-report-analista-1440-viewport.png): Captura de la versión anterior.
+- [Antes · es-report-analista-390-full.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/es-report-analista-390-full.png): Captura de la versión anterior.
+- [Antes · es-report-analista-390-viewport.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/es-report-analista-390-viewport.png): Captura de la versión anterior.
+- [Antes · es-report-conector-1440-full.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/es-report-conector-1440-full.png): Captura de la versión anterior.
+- [Antes · es-report-conector-1440-viewport.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/es-report-conector-1440-viewport.png): Captura de la versión anterior.
+- [Antes · es-report-conector-390-full.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/es-report-conector-390-full.png): Captura de la versión anterior.
+- [Antes · es-report-conector-390-viewport.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/es-report-conector-390-viewport.png): Captura de la versión anterior.
+- [Antes · es-report-mezcla-1440-full.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/es-report-mezcla-1440-full.png): Captura de la versión anterior.
+- [Antes · es-report-mezcla-1440-viewport.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/es-report-mezcla-1440-viewport.png): Captura de la versión anterior.
+- [Antes · es-report-mezcla-390-full.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/es-report-mezcla-390-full.png): Captura de la versión anterior.
+- [Antes · es-report-mezcla-390-viewport.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/es-report-mezcla-390-viewport.png): Captura de la versión anterior.
+- [Antes · es-samples-index-1440-full.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/es-samples-index-1440-full.png): Captura de la versión anterior.
+- [Antes · es-samples-index-1440-viewport.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/es-samples-index-1440-viewport.png): Captura de la versión anterior.
+- [Antes · es-samples-index-390-full.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/es-samples-index-390-full.png): Captura de la versión anterior.
+- [Antes · es-samples-index-390-viewport.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/es-samples-index-390-viewport.png): Captura de la versión anterior.
+- [Antes · journey-accountant-en-1440-02-question.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/journey-accountant-en-1440-02-question.png): Captura de la versión anterior.
+- [Antes · journey-accountant-en-1440-03a-field.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/journey-accountant-en-1440-03a-field.png): Captura de la versión anterior.
+- [Antes · journey-accountant-en-1440-03b-drill.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/journey-accountant-en-1440-03b-drill.png): Captura de la versión anterior.
+- [Antes · journey-accountant-en-1440-04-after.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/journey-accountant-en-1440-04-after.png): Captura de la versión anterior.
+- [Antes · journey-accountant-en-1440-05-preview.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/journey-accountant-en-1440-05-preview.png): Captura de la versión anterior.
+- [Antes · journey-accountant-en-1440-06-plan.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/journey-accountant-en-1440-06-plan.png): Captura de la versión anterior.
+- [Antes · journey-accountant-en-1440-07-builder.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/journey-accountant-en-1440-07-builder.png): Captura de la versión anterior.
+- [Antes · journey-accountant-en-1440-08-plan-change.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/journey-accountant-en-1440-08-plan-change.png): Captura de la versión anterior.
+- [Antes · journey-accountant-en-1440-09-space.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/journey-accountant-en-1440-09-space.png): Captura de la versión anterior.
+- [Antes · journey-accountant-en-390-02-question.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/journey-accountant-en-390-02-question.png): Captura de la versión anterior.
+- [Antes · journey-accountant-en-390-03a-field.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/journey-accountant-en-390-03a-field.png): Captura de la versión anterior.
+- [Antes · journey-accountant-en-390-03b-drill.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/journey-accountant-en-390-03b-drill.png): Captura de la versión anterior.
+- [Antes · journey-accountant-en-390-04-after.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/journey-accountant-en-390-04-after.png): Captura de la versión anterior.
+- [Antes · journey-accountant-en-390-05-preview.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/journey-accountant-en-390-05-preview.png): Captura de la versión anterior.
+- [Antes · journey-accountant-en-390-09-space.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/journey-accountant-en-390-09-space.png): Captura de la versión anterior.
+- [Antes · journey-accountant-es-1440-02-question.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/journey-accountant-es-1440-02-question.png): Captura de la versión anterior.
+- [Antes · journey-accountant-es-1440-03a-field.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/journey-accountant-es-1440-03a-field.png): Captura de la versión anterior.
+- [Antes · journey-accountant-es-1440-03b-drill.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/journey-accountant-es-1440-03b-drill.png): Captura de la versión anterior.
+- [Antes · journey-accountant-es-1440-04-after.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/journey-accountant-es-1440-04-after.png): Captura de la versión anterior.
+- [Antes · journey-accountant-es-1440-05-preview.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/journey-accountant-es-1440-05-preview.png): Captura de la versión anterior.
+- [Antes · journey-accountant-es-1440-06-plan.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/journey-accountant-es-1440-06-plan.png): Captura de la versión anterior.
+- [Antes · journey-accountant-es-1440-07-builder.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/journey-accountant-es-1440-07-builder.png): Captura de la versión anterior.
+- [Antes · journey-accountant-es-1440-08-plan-change.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/journey-accountant-es-1440-08-plan-change.png): Captura de la versión anterior.
+- [Antes · journey-accountant-es-1440-09-space.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/journey-accountant-es-1440-09-space.png): Captura de la versión anterior.
+- [Antes · journey-accountant-es-390-02-question.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/journey-accountant-es-390-02-question.png): Captura de la versión anterior.
+- [Antes · journey-accountant-es-390-03a-field.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/journey-accountant-es-390-03a-field.png): Captura de la versión anterior.
+- [Antes · journey-accountant-es-390-03b-drill.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/journey-accountant-es-390-03b-drill.png): Captura de la versión anterior.
+- [Antes · journey-accountant-es-390-04-after.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/journey-accountant-es-390-04-after.png): Captura de la versión anterior.
+- [Antes · journey-accountant-es-390-05-preview.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/journey-accountant-es-390-05-preview.png): Captura de la versión anterior.
+- [Antes · journey-accountant-es-390-09-space.png](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/journey-accountant-es-390-09-space.png): Captura de la versión anterior.
+- [Antes · instrument.json](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/data/instrument.json): Dato de la versión anterior.
+- [Antes · profiles.json](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/data/profiles.json): Dato de la versión anterior.
+- [Antes · test-results.txt](https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/data/test-results.txt): Dato de la versión anterior.

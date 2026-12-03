@@ -1,7 +1,7 @@
 {
   "name": "FUTURO audit portal",
   "commit": "0a9dc5d",
-  "generated_at": "2026-12-03T07:27:02.702Z",
+  "generated_at": "2026-12-03T07:34:56.426Z",
   "fictitious_data_only": true,
   "checkout_enabled": false,
   "entry": "https://tobiassssainete.github.io/futuro-audit/",
@@ -2725,6 +2725,618 @@
       "type": "image/png",
       "title": "Espacio personal · 390 px · recorrido real",
       "description": "Captura real de la aplicación."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/gallery",
+      "type": "text/html",
+      "title": "Antes (02/12/2026): galería de capturas",
+      "description": "Capturas de la versión auditada externamente (5,9/10), para comparar."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/en-explorer-1440-full.png",
+      "type": "image/png",
+      "title": "Antes · en-explorer-1440-full.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/en-explorer-1440-viewport.png",
+      "type": "image/png",
+      "title": "Antes · en-explorer-1440-viewport.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/en-explorer-390-full.png",
+      "type": "image/png",
+      "title": "Antes · en-explorer-390-full.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/en-explorer-390-viewport.png",
+      "type": "image/png",
+      "title": "Antes · en-explorer-390-viewport.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/en-landing-1440-full.png",
+      "type": "image/png",
+      "title": "Antes · en-landing-1440-full.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/en-landing-1440-viewport.png",
+      "type": "image/png",
+      "title": "Antes · en-landing-1440-viewport.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/en-landing-390-full.png",
+      "type": "image/png",
+      "title": "Antes · en-landing-390-full.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/en-landing-390-viewport.png",
+      "type": "image/png",
+      "title": "Antes · en-landing-390-viewport.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/en-landing-demo-answered-1440.png",
+      "type": "image/png",
+      "title": "Antes · en-landing-demo-answered-1440.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/en-landing-demo-answered-390.png",
+      "type": "image/png",
+      "title": "Antes · en-landing-demo-answered-390.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/en-method-1440-full.png",
+      "type": "image/png",
+      "title": "Antes · en-method-1440-full.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/en-method-1440-viewport.png",
+      "type": "image/png",
+      "title": "Antes · en-method-1440-viewport.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/en-method-390-full.png",
+      "type": "image/png",
+      "title": "Antes · en-method-390-full.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/en-method-390-viewport.png",
+      "type": "image/png",
+      "title": "Antes · en-method-390-viewport.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/en-programme-analista-1440-full.png",
+      "type": "image/png",
+      "title": "Antes · en-programme-analista-1440-full.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/en-programme-analista-1440-viewport.png",
+      "type": "image/png",
+      "title": "Antes · en-programme-analista-1440-viewport.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/en-programme-analista-390-full.png",
+      "type": "image/png",
+      "title": "Antes · en-programme-analista-390-full.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/en-programme-analista-390-viewport.png",
+      "type": "image/png",
+      "title": "Antes · en-programme-analista-390-viewport.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/en-report-analista-1440-full.png",
+      "type": "image/png",
+      "title": "Antes · en-report-analista-1440-full.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/en-report-analista-1440-viewport.png",
+      "type": "image/png",
+      "title": "Antes · en-report-analista-1440-viewport.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/en-report-analista-390-full.png",
+      "type": "image/png",
+      "title": "Antes · en-report-analista-390-full.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/en-report-analista-390-viewport.png",
+      "type": "image/png",
+      "title": "Antes · en-report-analista-390-viewport.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/en-report-conector-1440-full.png",
+      "type": "image/png",
+      "title": "Antes · en-report-conector-1440-full.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/en-report-conector-1440-viewport.png",
+      "type": "image/png",
+      "title": "Antes · en-report-conector-1440-viewport.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/en-report-conector-390-full.png",
+      "type": "image/png",
+      "title": "Antes · en-report-conector-390-full.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/en-report-conector-390-viewport.png",
+      "type": "image/png",
+      "title": "Antes · en-report-conector-390-viewport.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/en-report-mezcla-1440-full.png",
+      "type": "image/png",
+      "title": "Antes · en-report-mezcla-1440-full.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/en-report-mezcla-1440-viewport.png",
+      "type": "image/png",
+      "title": "Antes · en-report-mezcla-1440-viewport.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/en-report-mezcla-390-full.png",
+      "type": "image/png",
+      "title": "Antes · en-report-mezcla-390-full.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/en-report-mezcla-390-viewport.png",
+      "type": "image/png",
+      "title": "Antes · en-report-mezcla-390-viewport.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/en-samples-index-1440-full.png",
+      "type": "image/png",
+      "title": "Antes · en-samples-index-1440-full.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/en-samples-index-1440-viewport.png",
+      "type": "image/png",
+      "title": "Antes · en-samples-index-1440-viewport.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/en-samples-index-390-full.png",
+      "type": "image/png",
+      "title": "Antes · en-samples-index-390-full.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/en-samples-index-390-viewport.png",
+      "type": "image/png",
+      "title": "Antes · en-samples-index-390-viewport.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/es-explorer-1440-full.png",
+      "type": "image/png",
+      "title": "Antes · es-explorer-1440-full.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/es-explorer-1440-viewport.png",
+      "type": "image/png",
+      "title": "Antes · es-explorer-1440-viewport.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/es-explorer-390-full.png",
+      "type": "image/png",
+      "title": "Antes · es-explorer-390-full.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/es-explorer-390-viewport.png",
+      "type": "image/png",
+      "title": "Antes · es-explorer-390-viewport.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/es-landing-1440-full.png",
+      "type": "image/png",
+      "title": "Antes · es-landing-1440-full.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/es-landing-1440-viewport.png",
+      "type": "image/png",
+      "title": "Antes · es-landing-1440-viewport.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/es-landing-390-full.png",
+      "type": "image/png",
+      "title": "Antes · es-landing-390-full.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/es-landing-390-viewport.png",
+      "type": "image/png",
+      "title": "Antes · es-landing-390-viewport.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/es-landing-demo-answered-1440.png",
+      "type": "image/png",
+      "title": "Antes · es-landing-demo-answered-1440.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/es-landing-demo-answered-390.png",
+      "type": "image/png",
+      "title": "Antes · es-landing-demo-answered-390.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/es-method-1440-full.png",
+      "type": "image/png",
+      "title": "Antes · es-method-1440-full.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/es-method-1440-viewport.png",
+      "type": "image/png",
+      "title": "Antes · es-method-1440-viewport.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/es-method-390-full.png",
+      "type": "image/png",
+      "title": "Antes · es-method-390-full.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/es-method-390-viewport.png",
+      "type": "image/png",
+      "title": "Antes · es-method-390-viewport.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/es-programme-analista-1440-full.png",
+      "type": "image/png",
+      "title": "Antes · es-programme-analista-1440-full.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/es-programme-analista-1440-viewport.png",
+      "type": "image/png",
+      "title": "Antes · es-programme-analista-1440-viewport.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/es-programme-analista-390-full.png",
+      "type": "image/png",
+      "title": "Antes · es-programme-analista-390-full.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/es-programme-analista-390-viewport.png",
+      "type": "image/png",
+      "title": "Antes · es-programme-analista-390-viewport.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/es-report-analista-1440-full.png",
+      "type": "image/png",
+      "title": "Antes · es-report-analista-1440-full.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/es-report-analista-1440-viewport.png",
+      "type": "image/png",
+      "title": "Antes · es-report-analista-1440-viewport.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/es-report-analista-390-full.png",
+      "type": "image/png",
+      "title": "Antes · es-report-analista-390-full.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/es-report-analista-390-viewport.png",
+      "type": "image/png",
+      "title": "Antes · es-report-analista-390-viewport.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/es-report-conector-1440-full.png",
+      "type": "image/png",
+      "title": "Antes · es-report-conector-1440-full.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/es-report-conector-1440-viewport.png",
+      "type": "image/png",
+      "title": "Antes · es-report-conector-1440-viewport.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/es-report-conector-390-full.png",
+      "type": "image/png",
+      "title": "Antes · es-report-conector-390-full.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/es-report-conector-390-viewport.png",
+      "type": "image/png",
+      "title": "Antes · es-report-conector-390-viewport.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/es-report-mezcla-1440-full.png",
+      "type": "image/png",
+      "title": "Antes · es-report-mezcla-1440-full.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/es-report-mezcla-1440-viewport.png",
+      "type": "image/png",
+      "title": "Antes · es-report-mezcla-1440-viewport.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/es-report-mezcla-390-full.png",
+      "type": "image/png",
+      "title": "Antes · es-report-mezcla-390-full.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/es-report-mezcla-390-viewport.png",
+      "type": "image/png",
+      "title": "Antes · es-report-mezcla-390-viewport.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/es-samples-index-1440-full.png",
+      "type": "image/png",
+      "title": "Antes · es-samples-index-1440-full.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/es-samples-index-1440-viewport.png",
+      "type": "image/png",
+      "title": "Antes · es-samples-index-1440-viewport.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/es-samples-index-390-full.png",
+      "type": "image/png",
+      "title": "Antes · es-samples-index-390-full.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/es-samples-index-390-viewport.png",
+      "type": "image/png",
+      "title": "Antes · es-samples-index-390-viewport.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/journey-accountant-en-1440-02-question.png",
+      "type": "image/png",
+      "title": "Antes · journey-accountant-en-1440-02-question.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/journey-accountant-en-1440-03a-field.png",
+      "type": "image/png",
+      "title": "Antes · journey-accountant-en-1440-03a-field.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/journey-accountant-en-1440-03b-drill.png",
+      "type": "image/png",
+      "title": "Antes · journey-accountant-en-1440-03b-drill.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/journey-accountant-en-1440-04-after.png",
+      "type": "image/png",
+      "title": "Antes · journey-accountant-en-1440-04-after.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/journey-accountant-en-1440-05-preview.png",
+      "type": "image/png",
+      "title": "Antes · journey-accountant-en-1440-05-preview.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/journey-accountant-en-1440-06-plan.png",
+      "type": "image/png",
+      "title": "Antes · journey-accountant-en-1440-06-plan.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/journey-accountant-en-1440-07-builder.png",
+      "type": "image/png",
+      "title": "Antes · journey-accountant-en-1440-07-builder.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/journey-accountant-en-1440-08-plan-change.png",
+      "type": "image/png",
+      "title": "Antes · journey-accountant-en-1440-08-plan-change.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/journey-accountant-en-1440-09-space.png",
+      "type": "image/png",
+      "title": "Antes · journey-accountant-en-1440-09-space.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/journey-accountant-en-390-02-question.png",
+      "type": "image/png",
+      "title": "Antes · journey-accountant-en-390-02-question.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/journey-accountant-en-390-03a-field.png",
+      "type": "image/png",
+      "title": "Antes · journey-accountant-en-390-03a-field.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/journey-accountant-en-390-03b-drill.png",
+      "type": "image/png",
+      "title": "Antes · journey-accountant-en-390-03b-drill.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/journey-accountant-en-390-04-after.png",
+      "type": "image/png",
+      "title": "Antes · journey-accountant-en-390-04-after.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/journey-accountant-en-390-05-preview.png",
+      "type": "image/png",
+      "title": "Antes · journey-accountant-en-390-05-preview.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/journey-accountant-en-390-09-space.png",
+      "type": "image/png",
+      "title": "Antes · journey-accountant-en-390-09-space.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/journey-accountant-es-1440-02-question.png",
+      "type": "image/png",
+      "title": "Antes · journey-accountant-es-1440-02-question.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/journey-accountant-es-1440-03a-field.png",
+      "type": "image/png",
+      "title": "Antes · journey-accountant-es-1440-03a-field.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/journey-accountant-es-1440-03b-drill.png",
+      "type": "image/png",
+      "title": "Antes · journey-accountant-es-1440-03b-drill.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/journey-accountant-es-1440-04-after.png",
+      "type": "image/png",
+      "title": "Antes · journey-accountant-es-1440-04-after.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/journey-accountant-es-1440-05-preview.png",
+      "type": "image/png",
+      "title": "Antes · journey-accountant-es-1440-05-preview.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/journey-accountant-es-1440-06-plan.png",
+      "type": "image/png",
+      "title": "Antes · journey-accountant-es-1440-06-plan.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/journey-accountant-es-1440-07-builder.png",
+      "type": "image/png",
+      "title": "Antes · journey-accountant-es-1440-07-builder.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/journey-accountant-es-1440-08-plan-change.png",
+      "type": "image/png",
+      "title": "Antes · journey-accountant-es-1440-08-plan-change.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/journey-accountant-es-1440-09-space.png",
+      "type": "image/png",
+      "title": "Antes · journey-accountant-es-1440-09-space.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/journey-accountant-es-390-02-question.png",
+      "type": "image/png",
+      "title": "Antes · journey-accountant-es-390-02-question.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/journey-accountant-es-390-03a-field.png",
+      "type": "image/png",
+      "title": "Antes · journey-accountant-es-390-03a-field.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/journey-accountant-es-390-03b-drill.png",
+      "type": "image/png",
+      "title": "Antes · journey-accountant-es-390-03b-drill.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/journey-accountant-es-390-04-after.png",
+      "type": "image/png",
+      "title": "Antes · journey-accountant-es-390-04-after.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/journey-accountant-es-390-05-preview.png",
+      "type": "image/png",
+      "title": "Antes · journey-accountant-es-390-05-preview.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/shots/journey-accountant-es-390-09-space.png",
+      "type": "image/png",
+      "title": "Antes · journey-accountant-es-390-09-space.png",
+      "description": "Captura de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/data/instrument.json",
+      "type": "application/json",
+      "title": "Antes · instrument.json",
+      "description": "Dato de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/data/profiles.json",
+      "type": "application/json",
+      "title": "Antes · profiles.json",
+      "description": "Dato de la versión anterior."
+    },
+    {
+      "url": "https://tobiassssainete.github.io/futuro-audit/before-2026-12-02/data/test-results.txt",
+      "type": "text/plain",
+      "title": "Antes · test-results.txt",
+      "description": "Dato de la versión anterior."
     }
   ]
 }
