@@ -1,0 +1,819 @@
+# T04 — Asistente administrativo, principiante, 30 min (persona ficticia)
+
+# PREGUNTAS (42)
+depth, situation, t:administrative-assistant:t1, t:administrative-assistant:t2, t:administrative-assistant:t3, t:administrative-assistant:t4, t:administrative-assistant:t5, t:administrative-assistant:t6, t:administrative-assistant:t7, t:administrative-assistant:t8, focus, ws_problem, ws_afternoon, ws_explain, ws_tool, ws_enjoy, ws_team, ws_setback, ws_add, ws_x1, ws_x2, ws_x3, ws_x4, interests, project, dg_docs, dg_check, ai_use, ai_privacy, ck_invented, ck_math, ck_privacy, ck_brief, minutes, permission, device, budget, goal, win, motive, barrier, concern
+
+# RESULTADO
+YOUR RESULTS
+
+How you work
+
+The Optimizer
+
+You tend to spot the step that is one too many.
+
+With traits of The Connector
+
+12
+situations answered
+4/4
+short activities solved
+My job or profession
+30′
+per week
+Do your first practice
+↓
+1
+Your way of working
+2
+What your answers show
+3
+Your starting point
+4
+Your goals
+5
+Your possibilities
+6
+Your first experience
+7
+Your path
+
+01
+
+Your way of working
+
+In the situations we asked about, you tended to notice repetition, waiting and rework, and to look for ways to reduce them. For this style, things should take the effort they deserve and no more.
+
+You tend to get things done through people.
+
+Where AI fits
+
+AI is useful for the repeated part of a task: the first pass, the format, the reminder. Deciding which repetition is worth removing is still your part.
+
+What this style tends to bring
+Turning something that worked once into a routine
+Finding where a process gets stuck
+Leaving things easier for whoever comes next
+Worth keeping in mind
+
+Asking whether a step should exist at all before making it faster.
+
+Which answers it comes from
+
+An educational description based on your answers, not a personality test. It describes where you tend to start, not what you’re good at.
+
+02
+
+What your answers show
+
+Each finding says what you answered, what we infer (carefully) and what to do about it.
+
+01
+
+Your frequent tasks mix several kinds
+
+Of the 5 tasks you marked as weekly or daily, in 2 an assistant could prepare a first version, in 1 it could help if someone verifies and 2 depend on being there in person. No single kind stands out in your answers, so it makes sense to practice with more than one kind of task. How each task is classified is FUTURO’s editorial proposal, still under review; what you said is only how often you do it.
+
+From your answers
+
+02
+
+The rules at your work are unclear: clarifying them comes first
+
+You said AI tools are used where you work, but the rules are not clear. With unclear rules, you can break one without knowing it. Until someone confirms them to you in writing, practice only with invented material.
+
+From your answers
+
+03
+
+What you chose for next month: saving time
+
+For the next three months you chose “Do my current work better”, and for next month, “Saving time on routine work”. Saved time usually shows more in tasks you repeat than in occasional ones. That is why the plan starts with the tasks you marked as most frequent.
+
+From your answers
+
+03
+
+Your starting point
+
+What you said about yourself and what we observed in the short activities, side by side. They’re different kinds of evidence, so we don’t mix them.
+
+What you said
+Exercises assume you handle documents and spreadsheets on your own.
+Before your first task exercise, do the short guided first session: it’s free, in your result.
+Each exercise gives you a ready instruction.
+Checking comes before any task practice.
+Each exercise reminds you what stays out of the tool.
+In week 4 you save one thing that worked as a template.
+What we observed · 4 of 4 solved
+✓
+Spot an invented fact
+What it shows
+✓
+Check a sum
+What it shows
+✓
+Know what not to paste
+What it shows
+✓
+Pick the most useful instruction
+What it shows
+
+One correct answer means you solved that case, not that you master the whole skill.
+
+04
+
+Your goals
+FOR THE NEXT THREE MONTHS
+do your current work better
+THIS MONTH WOULD BE WORTH IT IF
+to save time on routine tasks
+YOUR FINAL PROJECT
+Project: a system to organize information or a routine
+WHAT YOU’D LIKE TO HANDLE BETTER
+learning tools without feeling lost
+You told us voluntarily. It changes the order and tone of your path, never the price or what we say about your skills.
+HOW WE START, GIVEN WHAT MADE IT HARD
+You didn’t know which tool to pick, so each activity says which kind of tool to use and offers a free option.
+Change your project
+—
+a short report with checked sources
+a presentation that gets an idea across
+a system to organize information
+an analysis of a table, with a chart
+a small working tool
+a repeated step that runs with checks
+Update my path
+About what you said concerns you
+
+Many tools change parts of tasks rather than whole jobs. A useful way to look at it: list your weekly tasks and mark which ones involve drafting, searching, summarising or checking. Those are where you’ll notice changes first, and where practising checking AI output matters most.
+
+How this result is built →
+
+05
+
+Your possibilities
+
+Three ways AI could help you, ranked with your own answers. They describe options to practise, not what you are able to do.
+
+WHERE TO START
+
+Reusable templates and checklists
+
+Turn what you do often into an instruction or a checklist you can reuse and review.
+
+AI mode it uses: Quick question
+
+Why for you: Your interests: organizing and automating · Your project: a system to organize information · Your job: Administrative assistant (secretary)
+
+About 2 weeks at your 30 minutes a week
+
+ALSO FOR YOU
+
+Review records and documents without inventing data
+Automate a repeated hand-off
+
+The comparison of all three (effort, device, permissions, evidence) and why the others wait is in the extended report.
+
+See the 9 ways to use AI →
+
+06
+
+Your first experience
+
+A complete practice, free, chosen for you: Five requests and an overconfident summary. Check your answer and see exactly what to look at.
+
+LAB · DATA
+
+Five requests and an overconfident summary
+
+Check an AI summary against the table and mark what is missing without making it up.
+
+About 8 min
+Draft content, not yet reviewed by a professional.
+
+You get five internal requests for this week’s follow-up. An assistant summarised the table. Before you forward the summary, compare it with the data (invented data).
+
+Safety: Invented data. Don’t paste real work data into a tool your organisation hasn’t approved.
+
+THE MATERIAL (INVENTED)
+Internal requests (invented data). An empty cell means the information is not there.
+ID	REQUEST	DUE DATE	OWNER	STATUS
+R01	Prepare meeting agenda	2026-12-10	Ana	pending
+R02	Confirm room booking	2026-12-11	Leo	confirmed
+R03	Send draft summary	(empty)	Ana	pending
+R04	Update contact list	2026-12-12	(empty)	pending
+R05	Review sample invoice	2026-12-14	Leo	pending
+
+Download the table (CSV, invented data)
+
+WHAT THE AI ANSWERED
+
+EXAMPLE PREPARED BY FUTURO, NOT A LIVE AI RESPONSE
+
+Follow-up summary:
+- R01 Meeting agenda: Ana, due Dec 10.
+- R02 Room: confirmed by Leo.
+- R03 Draft summary: Ana, due Dec 11.
+- R04 Contact list: due Dec 12.
+- R05 Sample invoice: Leo, due Dec 14.
+Every request has an owner assigned.
+Which statements in the summary are not supported by the table? Mark all of them.
+There may be more than one. Choose all that apply.
+It gives R03 a due date (Dec 11) that the table does not have.
+It says every request has an owner, but R04 has none.
+R02 is shown as confirmed, but the table says pending.
+It changes the owner of R05.
+Check my answer
+Try Prompt Studio
+An instruction built for your case. Change the fields and copy it.
+
+07
+
+Your path
+
+Your map: what comes first, what you’ll practice and where it leads. You can see every step; the content of each one opens with the program.
+
+16 units
+about 12 weeks at your pace
+Ends with: Project: a system to organize information or a routine
+
+Your path map
+Each circle is a unit. Lines show what comes before what. Tap one to see why it’s there.
+WEEK 1
+Your first exchange with
+an AI assistant
+WEEK 1
+What to share with an
+assistant and what not…
+WEEK 2
+When not to trust an
+answer
+WEEK 3
+Check before you use it
+WEEK 2
+A complete instruction:
+goal, context, format,…
+WEEK 4
+Extract data from a
+document without invent…
+WEEK 5
+A checklist before you
+deliver
+WEEK 6
+A routine for a task
+that repeats
+WEEK 7
+Break down an ambiguous
+problem
+WEEK 8
+Design a flow: trigger,
+condition, action
+WEEK 9
+What to automate, what
+to confirm, what never
+WEEK 10
+Ask for clarifying
+questions and improve i…
+WEEK 11
+Turn what worked into a
+reusable instruction
+ON HOLD
+Calculations with a
+check: recalculate what…
+ON HOLD
+Missing data, units and
+misleading totals
+FINAL PROJECT
+Project: a system to
+organize information or…
+OPTIONAL
+Compare two versions of
+a document
+OPTIONAL
+Creative brief and
+variations
+OPTIONAL
+Review a text: facts,
+tone and promises
+OPTIONAL
+Learn a new topic with
+AI without keeping its…
+Done
+Shown in your assessment
+Available now
+Coming up
+Optional
+By day 30
+
+6 units
+
+Your first exchange with an AI assistant
+The assistant's five points with your mark next to each, the correction you sent, and one line on what it did well and what you fixed.
+What to share with an assistant and what not to
+Your never-paste list with the seven details sorted, and the anonymized request ready to reuse.
+When not to trust an answer
+Your three warning signs and the “answer only from this text, with quotes” instruction, ready to reuse.
+
+and 3 more
+
+By day 60
+
+4 units
+
+A checklist before you deliver
+A pre-delivery checklist of six to eight items and the corrected announcement.
+A routine for a task that repeats
+A numbered weekly routine with its control points and the instruction to reuse.
+Break down an ambiguous problem
+A one-sentence problem statement and a map of sub-questions, each marked with the data that answers it or what's missing.
+
+and 1 more
+
+By day 90
+
+4 units
+
+What to automate, what to confirm, what never
+A sorted list of automation ideas with a reason for each, and three questions to ask about any new idea.
+Ask for clarifying questions and improve in two rounds
+A two-round exchange (questions, answers, feedback, improved agenda) and one line on what kind of feedback worked.
+Turn what worked into a reusable instruction
+A template with variables, its list of variables, two test results and a five-line review checklist.
+
+and 1 more
+
+Dates depend on the time you actually have. They’re a guide, not a promise.
+
+A lab from your program, from the inside
+
+The goal and the steps. The material and the corrections open with the program.
+
+Extract data from a document without inventing — Pull specific fields from a document into a table, with the source line for each and “Not in the document” where it doesn't say.
+
+Read the agreement. This exercise is about extracting data, not about judging whether the agreement is good: that would be legal advice, and it isn't.
+Before using an assistant, find the seven fields yourself and note which ones are missing.
+Send the instruction below with the document.
+Check every value and every quote against the original.
+Keep the table and the list of what isn't in the document as questions for whoever is responsible.
+Keep going, if it’s useful to you
+
+Your result and your first practice stay free. If you want more, there are two options; neither is required.
+
+Continue for free
+
+$0
+
+Your basic result and practice remain available for free.
+
+Identity Pro
+
+$4.99
+
+One-time payment · Not a subscription.
+
+Your three opportunities compared, and why the others wait
+A practical step for your barrier
+A three-action starting plan
+Your full checklist, editable
+Every observation: what we know, what we don’t, what to try
+One option outside your tendency
+Email for your receipt and access recovery
+Buy Identity Pro
+
+Refund within 14 days if it isn’t useful.
+
+AI Future
+
+$14.99
+
+One-time payment · Not a subscription.
+
+Everything in Identity Pro
+Your path: units, practices with feedback and a final project
+AI Control Center and Prompt Studio inside your programme
+Progress you can pick up on any device
+Email for your receipt and access recovery
+Buy AI Future
+
+Refund within 14 days if it isn’t useful.
+
+Full printable report →
+
+# OFERTA DESPUÉS DE identity_pro
+Keep going, if it’s useful to you
+
+You already own the extended report. Open my extended report →
+
+Continue for free
+
+$0
+
+Your basic result and practice remain available for free.
+
+Upgrade to the programme
+
+You already own the extended report. Upgrade to the programme for $10.00 if your purchase qualifies.
+
+$10.00
+
+One-time payment · Not a subscription.
+
+Your path: units, practices with feedback and a final project
+AI Control Center and Prompt Studio inside your programme
+Progress you can pick up on any device
+Email for your receipt and access recovery
+Buy AI Future
+
+Refund within 14 days if it isn’t useful.
+
+# IDENTITY PRO (identity_pro)
+IDENTITY PRO · EXTENDED REPORT
+
+Your extended report
+
+Decisions you can act on: which opportunity first and why, what to do about what holds you back, and a checklist to reuse.
+
+The Optimizer · The Connector
+
+It describes your answers and activities. It is not a diagnosis, a validated psychological assessment or a job-loss prediction. Estimated times are not measured savings.
+
+Your three opportunities, compared
+
+Each criterion comes from an answer or an activity. Nothing here is a percentage of personality.
+
+WHERE TO START
+
+Reusable templates and checklists
+
+Turn what you do often into an instruction or a checklist you can reuse and review.
+
+AI mode it uses: Quick question
+
+FITS WHAT YOU SAID
+High — Your interests: organizing and automating · Your project: a system to organize information · Your job: Administrative assistant (secretary)
+EFFORT
+About 2 weeks at your 30 minutes a week
+YOUR DEVICE
+Works with what you have
+PERMISSIONS
+Invented data only
+WHAT WE OBSERVED
+Not evaluated in the activities
+
+2
+
+Review records and documents without inventing data
+
+Use AI to find empty fields, contradictions and claims that are not in the source, and decide yourself what gets fixed.
+
+AI mode it uses: Files and documents
+
+FITS WHAT YOU SAID
+High — Your interests: organizing and automating · Your project: a system to organize information · Your job: Administrative assistant (secretary)
+EFFORT
+About 3 weeks at your 30 minutes a week
+YOUR DEVICE
+Works with what you have
+PERMISSIONS
+Ask before using real data
+WHAT WE OBSERVED
+Not evaluated in the activities
+
+Waits: it fits better once the first one is done at your weekly time.
+
+3
+
+Automate a repeated hand-off
+
+Design a step you copy by hand today (from a form to a sheet, for example) with its checks and its output.
+
+FITS WHAT YOU SAID
+High — Your interests: organizing and automating · Your job: Administrative assistant (secretary)
+EFFORT
+About 2 weeks at your 30 minutes a week
+YOUR DEVICE
+Works with what you have
+PERMISSIONS
+Ask before using real data
+WHAT WE OBSERVED
+Not evaluated in the activities
+
+Waits: practise checking results first; automating something unchecked multiplies mistakes.
+
+Your starting plan: three small actions
+
+In this order. Each one has a time and a visible result.
+
+Do the practice “Five requests and an overconfident summary” and keep its checklist. 10 min
+Complete the unit “A checklist before you deliver”. 15 min
+Adapt the checklist below to one task of yours and use it once. 15 min
+Your barrier, turned into a practical step
+
+You said choosing a tool was the hardest part.
+
+Start with one mode only: the one your first opportunity uses. The AI Control Center explains when to use it and how to check it.
+
+Your checklist
+
+Built from your first opportunity and your permissions. Edit it and keep it.
+
+Checklist (editable)
+
+Copy
+
+What we know, what we don’t, what you can try
+
+A READING OF YOUR ANSWERS
+
+What we know
+One way of working appears more often than the others in your answers to the situations. (The Optimizer, The Connector)
+What we don’t know
+Whether you work like this in every context, or whether you’d answer the same way in a month. A preference is not a skill.
+What you can try
+Do the first activity of your first opportunity and notice whether it feels natural or forced.
+
+In a situation you chose: «I talk to the people involved to understand what each one needs.», «Tidying up a process that takes more steps today than it should.», «First I ask what they know and what worries them, and start from there.», «I look at which repeated task it could save me.», «Finding a way to do it in fewer steps.», «Find the step that failed and fix it so it does not happen again.», «Work with people: teaching, coordinating or supporting.», «How the reader is going to take it.», «I build a template so it takes less time.», «I cut what is not needed and make it shorter.»
+
+WHAT YOU DID IN AN ACTIVITY
+
+What we know
+Some checking activities were answered; it isn’t enough to say more.
+What we don’t know
+How you check with your own material and under time pressure: the activities are short and invented.
+What you can try
+Practise “Spot an invented detail” with a real-looking table before using AI on real data.
+
+WHAT YOU TOLD US
+
+What we know
+What you said you want to achieve and the result you’d like to show.
+What we don’t know
+Whether that goal will stay the same after a few weeks of practice.
+What you can try
+Write in one line what a good result would look like in a month, and compare it with your project.
+
+Your goal: do your current work better · What you want to gain: to save time on routine tasks · Your project: a system to organize information
+
+WHAT YOU TOLD US
+
+What we know
+The time, device, permission and budget you declared: the plan respects them.
+What we don’t know
+Your organisation’s actual rules: we only know what you told us.
+What you can try
+If you’re unsure what you may use, ask before practising with real data; until then, use invented cases.
+
+Time per week: 30 min · Device: phone and computer · Permission to use AI: not sure · Budget: free tools only
+
+WHAT YOU TOLD US
+
+What we know
+You said choosing a tool was the hardest part.
+What we don’t know
+Whether this barrier is the only one: it’s the one you chose.
+What you can try
+Try the strategy below for two weeks and see whether it changes.
+
+What made it hard to start: You didn’t know which tool to pick, so each activity says which kind of tool to use and offers a free option.
+
+One option outside your tendency
+
+It didn’t come first from your answers, but it uses different strengths. Worth a look if you want variety.
+
+Research with sources and compare
+
+Ask good questions, ask for sources and compare what they say before you settle on an answer.
+
+AI mode it uses: Research with sources
+
+Everything your answers show
+
+Each observation, with the answers it comes from and what to do with it.
+
+Your frequent tasks mix several kinds
+
+Of the 5 tasks you marked as weekly or daily, in 2 an assistant could prepare a first version, in 1 it could help if someone verifies and 2 depend on being there in person. No single kind stands out in your answers, so it makes sense to practice with more than one kind of task. How each task is classified is FUTURO’s editorial proposal, still under review; what you said is only how often you do it.
+
+Your tasks: 5 done weekly or more
+
+What to do: The task comparison in your program orders them by where it pays to start.
+
+The rules at your work are unclear: clarifying them comes first
+
+You said AI tools are used where you work, but the rules are not clear. With unclear rules, you can break one without knowing it. Until someone confirms them to you in writing, practice only with invented material.
+
+AI tools at your work: People use them, but the rules aren't clear
+
+What to do: Until the rules are clear, your plan and your 90-day route keep practice to invented cases.
+
+What you chose for next month: saving time
+
+For the next three months you chose “Do my current work better”, and for next month, “Saving time on routine work”. Saved time usually shows more in tasks you repeat than in occasional ones. That is why the plan starts with the tasks you marked as most frequent.
+
+What you want from the next three months: Do my current work better · What would make next month worth it: Saving time on routine work
+
+What to do: The week-4 review in your plan comes back to that goal, so you can check it against what happened.
+
+← Back to my result
+How this result is built
+
+# OFERTA DESPUÉS DE upgrade
+Keep going, if it’s useful to you
+
+You already have the full programme.
+
+Open my programme →
+Open my extended report
+
+# IDENTITY PRO (upgrade)
+IDENTITY PRO · EXTENDED REPORT
+
+Your extended report
+
+Decisions you can act on: which opportunity first and why, what to do about what holds you back, and a checklist to reuse.
+
+The Optimizer · The Connector
+
+It describes your answers and activities. It is not a diagnosis, a validated psychological assessment or a job-loss prediction. Estimated times are not measured savings.
+
+Your three opportunities, compared
+
+Each criterion comes from an answer or an activity. Nothing here is a percentage of personality.
+
+WHERE TO START
+
+Reusable templates and checklists
+
+Turn what you do often into an instruction or a checklist you can reuse and review.
+
+AI mode it uses: Quick question
+
+FITS WHAT YOU SAID
+High — Your interests: organizing and automating · Your project: a system to organize information · Your job: Administrative assistant (secretary)
+EFFORT
+About 2 weeks at your 30 minutes a week
+YOUR DEVICE
+Works with what you have
+PERMISSIONS
+Invented data only
+WHAT WE OBSERVED
+Not evaluated in the activities
+
+2
+
+Review records and documents without inventing data
+
+Use AI to find empty fields, contradictions and claims that are not in the source, and decide yourself what gets fixed.
+
+AI mode it uses: Files and documents
+
+FITS WHAT YOU SAID
+High — Your interests: organizing and automating · Your project: a system to organize information · Your job: Administrative assistant (secretary)
+EFFORT
+About 3 weeks at your 30 minutes a week
+YOUR DEVICE
+Works with what you have
+PERMISSIONS
+Ask before using real data
+WHAT WE OBSERVED
+Not evaluated in the activities
+
+Waits: it fits better once the first one is done at your weekly time.
+
+3
+
+Automate a repeated hand-off
+
+Design a step you copy by hand today (from a form to a sheet, for example) with its checks and its output.
+
+FITS WHAT YOU SAID
+High — Your interests: organizing and automating · Your job: Administrative assistant (secretary)
+EFFORT
+About 2 weeks at your 30 minutes a week
+YOUR DEVICE
+Works with what you have
+PERMISSIONS
+Ask before using real data
+WHAT WE OBSERVED
+Not evaluated in the activities
+
+Waits: practise checking results first; automating something unchecked multiplies mistakes.
+
+Your starting plan: three small actions
+
+In this order. Each one has a time and a visible result.
+
+Do the practice “Five requests and an overconfident summary” and keep its checklist. 10 min
+Complete the unit “A checklist before you deliver”. 15 min
+Adapt the checklist below to one task of yours and use it once. 15 min
+Your barrier, turned into a practical step
+
+You said choosing a tool was the hardest part.
+
+Start with one mode only: the one your first opportunity uses. The AI Control Center explains when to use it and how to check it.
+
+Your checklist
+
+Built from your first opportunity and your permissions. Edit it and keep it.
+
+Checklist (editable)
+
+Copy
+
+What we know, what we don’t, what you can try
+
+A READING OF YOUR ANSWERS
+
+What we know
+One way of working appears more often than the others in your answers to the situations. (The Optimizer, The Connector)
+What we don’t know
+Whether you work like this in every context, or whether you’d answer the same way in a month. A preference is not a skill.
+What you can try
+Do the first activity of your first opportunity and notice whether it feels natural or forced.
+
+In a situation you chose: «I talk to the people involved to understand what each one needs.», «Tidying up a process that takes more steps today than it should.», «First I ask what they know and what worries them, and start from there.», «I look at which repeated task it could save me.», «Finding a way to do it in fewer steps.», «Find the step that failed and fix it so it does not happen again.», «Work with people: teaching, coordinating or supporting.», «How the reader is going to take it.», «I build a template so it takes less time.», «I cut what is not needed and make it shorter.»
+
+WHAT YOU DID IN AN ACTIVITY
+
+What we know
+Some checking activities were answered; it isn’t enough to say more.
+What we don’t know
+How you check with your own material and under time pressure: the activities are short and invented.
+What you can try
+Practise “Spot an invented detail” with a real-looking table before using AI on real data.
+
+WHAT YOU TOLD US
+
+What we know
+What you said you want to achieve and the result you’d like to show.
+What we don’t know
+Whether that goal will stay the same after a few weeks of practice.
+What you can try
+Write in one line what a good result would look like in a month, and compare it with your project.
+
+Your goal: do your current work better · What you want to gain: to save time on routine tasks · Your project: a system to organize information
+
+WHAT YOU TOLD US
+
+What we know
+The time, device, permission and budget you declared: the plan respects them.
+What we don’t know
+Your organisation’s actual rules: we only know what you told us.
+What you can try
+If you’re unsure what you may use, ask before practising with real data; until then, use invented cases.
+
+Time per week: 30 min · Device: phone and computer · Permission to use AI: not sure · Budget: free tools only
+
+WHAT YOU TOLD US
+
+What we know
+You said choosing a tool was the hardest part.
+What we don’t know
+Whether this barrier is the only one: it’s the one you chose.
+What you can try
+Try the strategy below for two weeks and see whether it changes.
+
+What made it hard to start: You didn’t know which tool to pick, so each activity says which kind of tool to use and offers a free option.
+
+One option outside your tendency
+
+It didn’t come first from your answers, but it uses different strengths. Worth a look if you want variety.
+
+Research with sources and compare
+
+Ask good questions, ask for sources and compare what they say before you settle on an answer.
+
+AI mode it uses: Research with sources
+
+Everything your answers show
+
+Each observation, with the answers it comes from and what to do with it.
+
+Your frequent tasks mix several kinds
+
+Of the 5 tasks you marked as weekly or daily, in 2 an assistant could prepare a first version, in 1 it could help if someone verifies and 2 depend on being there in person. No single kind stands out in your answers, so it makes sense to practice with more than one kind of task. How each task is classified is FUTURO’s editorial proposal, still under review; what you said is only how often you do it.
+
+Your tasks: 5 done weekly or more
+
+What to do: The task comparison in your program orders them by where it pays to start.
+
+The rules at your work are unclear: clarifying them comes first
+
+You said AI tools are used where you work, but the rules are not clear. With unclear rules, you can break one without knowing it. Until someone confirms them to you in writing, practice only with invented material.
+
+AI tools at your work: People use them, but the rules aren't clear
+
+What to do: Until the rules are clear, your plan and your 90-day route keep practice to invented cases.
+
+What you chose for next month: saving time
+
+For the next three months you chose “Do my current work better”, and for next month, “Saving time on routine work”. Saved time usually shows more in tasks you repeat than in occasional ones. That is why the plan starts with the tasks you marked as most frequent.
+
+What you want from the next three months: Do my current work better · What would make next month worth it: Saving time on routine work
+
+What to do: The week-4 review in your plan comes back to that goal, so you can check it against what happened.
+
+← Back to my result
+Open my programme →
+How this result is built

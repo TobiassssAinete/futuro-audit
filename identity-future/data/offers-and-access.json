@@ -1,0 +1,203 @@
+{
+  "note": "Hipótesis de precio (spec 04), venta apagada en todos los entornos. Los importes salen de price_versions; el cliente elige un SKU, nunca un importe.",
+  "skus": [
+    {
+      "sku": "identity_pro",
+      "grants": "identity"
+    },
+    {
+      "sku": "ai_future",
+      "grants": "future"
+    },
+    {
+      "sku": "ai_future_upgrade",
+      "grants": "future"
+    }
+  ],
+  "prices": [
+    {
+      "id": "price-2026-12-idp-us-usd-0499",
+      "amountMinor": 499,
+      "currency": "USD",
+      "label": "FUTURO Identity Pro — one-time payment",
+      "market": "us"
+    },
+    {
+      "id": "price-2026-12-idp-intl-usd-0499",
+      "amountMinor": 499,
+      "currency": "USD",
+      "label": "FUTURO Identity Pro — one-time payment",
+      "market": "intl"
+    },
+    {
+      "id": "price-2026-12-upg-us-usd-1000",
+      "amountMinor": 1000,
+      "currency": "USD",
+      "label": "FUTURO AI Future — upgrade from Identity Pro",
+      "market": "us"
+    },
+    {
+      "id": "price-2026-12-upg-intl-usd-1000",
+      "amountMinor": 1000,
+      "currency": "USD",
+      "label": "FUTURO AI Future — upgrade from Identity Pro",
+      "market": "intl"
+    },
+    {
+      "id": "price-2026-11-air-us-usd-1499 / intl",
+      "amountMinor": 1499,
+      "currency": "USD",
+      "label": "AI Future (programa)",
+      "market": "us, intl"
+    }
+  ],
+  "levels": {
+    "free": "evaluación, resultado básico, primera oportunidad, primera práctica",
+    "identity": "análisis ampliado (Identity Pro)",
+    "future": "análisis ampliado + programa (FUTURE incluye IDENTITY)",
+    "legacy": "derechos sin alcance (anteriores a 0007) = future"
+  },
+  "offered": [
+    {
+      "variant": "control",
+      "level": "free",
+      "upgradeEligible": true,
+      "skus": [
+        "ai_future"
+      ]
+    },
+    {
+      "variant": "control",
+      "level": "free",
+      "upgradeEligible": false,
+      "skus": [
+        "ai_future"
+      ]
+    },
+    {
+      "variant": "control",
+      "level": "identity",
+      "upgradeEligible": true,
+      "skus": [
+        "ai_future_upgrade"
+      ]
+    },
+    {
+      "variant": "control",
+      "level": "identity",
+      "upgradeEligible": false,
+      "skus": []
+    },
+    {
+      "variant": "control",
+      "level": "future",
+      "upgradeEligible": true,
+      "skus": []
+    },
+    {
+      "variant": "control",
+      "level": "future",
+      "upgradeEligible": false,
+      "skus": []
+    },
+    {
+      "variant": "tiers",
+      "level": "free",
+      "upgradeEligible": true,
+      "skus": [
+        "identity_pro",
+        "ai_future"
+      ]
+    },
+    {
+      "variant": "tiers",
+      "level": "free",
+      "upgradeEligible": false,
+      "skus": [
+        "identity_pro",
+        "ai_future"
+      ]
+    },
+    {
+      "variant": "tiers",
+      "level": "identity",
+      "upgradeEligible": true,
+      "skus": [
+        "ai_future_upgrade"
+      ]
+    },
+    {
+      "variant": "tiers",
+      "level": "identity",
+      "upgradeEligible": false,
+      "skus": []
+    },
+    {
+      "variant": "tiers",
+      "level": "future",
+      "upgradeEligible": true,
+      "skus": []
+    },
+    {
+      "variant": "tiers",
+      "level": "future",
+      "upgradeEligible": false,
+      "skus": []
+    }
+  ],
+  "upgrade": {
+    "fromSku": "identity_pro",
+    "fromAmount": 499,
+    "toAmount": 1499,
+    "amount": 1000,
+    "currency": "USD",
+    "rule": "Solo con una compra Identity Pro pagada y vigente de 499 USD en el mismo mercado, y programa a 1499 USD. Si algo no coincide no se cotiza 10 por defecto."
+  },
+  "transitions": [
+    [
+      "FREE",
+      "pago Pro verificado",
+      "IDENTITY"
+    ],
+    [
+      "FREE",
+      "pago Future verificado",
+      "FUTURE"
+    ],
+    [
+      "IDENTITY",
+      "upgrade verificado",
+      "FUTURE"
+    ],
+    [
+      "FUTURE",
+      "webhook repetido",
+      "FUTURE (idempotente)"
+    ],
+    [
+      "FUTURE por upgrade",
+      "reembolso del upgrade",
+      "IDENTITY"
+    ],
+    [
+      "IDENTITY",
+      "reembolso Pro",
+      "FREE"
+    ],
+    [
+      "FUTURE (Pro + upgrade)",
+      "reembolso de la Pro base",
+      "FUTURE + alerta para revisión humana (ID-05)"
+    ],
+    [
+      "FUTURE directo",
+      "reembolso o contracargo",
+      "FREE"
+    ],
+    [
+      "cualquiera",
+      "pago no conciliado o con diferencias",
+      "sin cambio (cuarentena)"
+    ]
+  ]
+}

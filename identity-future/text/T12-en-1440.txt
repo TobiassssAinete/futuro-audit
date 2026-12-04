@@ -1,0 +1,364 @@
+# T12 — Sin profesión, tendencia Estratega (persona ficticia)
+
+# PREGUNTAS (47)
+depth, situation, work_country, ws_problem, ws_afternoon, ws_explain, ws_tool, ws_enjoy, ws_team, ws_setback, ws_add, interests, project, dg_docs, dg_sheets, dg_check, dg_learn, ai_use, ai_brief, ai_verify, ai_privacy, ai_routine, ck_invented, ck_math, ck_privacy, ck_source, ck_brief, ck_human, st_context, st_people, st_quality, st_process, st_practical, minutes, permission, device, style, budget, tools_have, avoid, goal, win, motive, barrier, concern, confidence, preserve
+
+# RESULTADO
+YOUR RESULTS
+
+How you work
+
+The Strategist
+
+You tend to ask where this is heading before moving.
+
+8
+situations answered
+6/6
+short activities solved
+Not tied to a job
+60′
+per week
+Do your first practice
+↓
+1
+Your way of working
+2
+What your answers show
+3
+Your starting point
+4
+Your goals
+5
+Your possibilities
+6
+Your first experience
+7
+Your path
+
+01
+
+Your way of working
+
+In the situations we asked about, you tended to separate what matters from what is merely urgent, and to ask what something is for and what it costs before adopting it.
+
+Where AI fits
+
+AI can lay out options, arguments and scenarios faster than a blank page. Deciding which one fits your situation is judgment, and it stays with you.
+
+What this style tends to bring
+Choosing between options with their trade-offs in view
+Saying no to what does not help the goal
+Thinking about the consequence two steps ahead
+Worth keeping in mind
+
+Getting your hands on the tool: trying it once can make the direction clearer.
+
+Which answers it comes from
+
+An educational description based on your answers, not a personality test. It describes where you tend to start, not what you’re good at.
+
+02
+
+What your answers show
+
+Each finding says what you answered, what we infer (carefully) and what to do about it.
+
+01
+
+The rules at your work are unclear: clarifying them comes first
+
+You said AI tools are used where you work, but the rules are not clear. With unclear rules, you can break one without knowing it. Until someone confirms them to you in writing, practice only with invented material.
+
+From your answers
+
+02
+
+You prefer learning by trying
+
+You said you prefer trying things yourself, and that you have this much time: “About 1 hour a week”. With that, it makes sense for each practice to start and end in one sitting, and to leave the worked example for comparing at the end, not before.
+
+From your answers
+
+03
+
+What you chose for next month: better work
+
+For the next three months you chose “Take on new responsibilities”, and for next month, “Better quality in what I deliver”. For that, it helps to use AI as a second look at your work, not as a first version that goes out unchecked.
+
+From your answers
+
+1 more finding is part of your full program.
+
+03
+
+Your starting point
+
+What you said about yourself and what we observed in the short activities, side by side. They’re different kinds of evidence, so we don’t mix them.
+
+What you said
+Exercises assume you handle documents and spreadsheets on your own.
+Your plan goes straight to your own tasks.
+Each exercise gives you a ready instruction and shows why each part matters.
+Checking comes before any task practice.
+Each exercise reminds you what stays out of the tool.
+In week 4 you save one thing that worked as a template.
+What we observed · 6 of 6 solved
+✓
+Spot an invented fact
+What it shows
+✓
+Check a sum
+What it shows
+✓
+Know what not to paste
+What it shows
+✓
+Ask where a figure comes from
+What it shows
+✓
+Pick the most useful instruction
+What it shows
+✓
+Decide what not to hand off
+What it shows
+
+One correct answer means you solved that case, not that you master the whole skill.
+
+04
+
+Your goals
+FOR THE NEXT THREE MONTHS
+take on new responsibilities
+THIS MONTH WOULD BE WORTH IT IF
+more quality in what you deliver
+YOUR FINAL PROJECT
+Project: a decision with a matrix and its assumptions
+WHAT YOU’D LIKE TO HANDLE BETTER
+keeping your own judgment
+You told us voluntarily. It changes the order and tone of your path, never the price or what we say about your skills.
+HOW WE START, GIVEN WHAT MADE IT HARD
+You didn’t know what to use it for, so every unit starts with a concrete case.
+WHAT STAYS YOURS
+In every activity, making the call yourself stays in your hands. AI drafts, sorts or checks; you decide.
+
+You didn’t tie this to a job. Your path uses your interests and your project.
+
+Apply it to a job →
+Change your project
+—
+a short report with checked sources
+a presentation that gets an idea across
+a system to organize information
+an analysis of a table, with a chart
+a small working tool
+a repeated step that runs with checks
+Update my path
+About what you said concerns you
+
+Many tools change parts of tasks rather than whole jobs. A useful way to look at it: list your weekly tasks and mark which ones involve drafting, searching, summarising or checking. Those are where you’ll notice changes first, and where practising checking AI output matters most.
+
+How this result is built →
+
+05
+
+Your possibilities
+
+Three ways AI could help you, ranked with your own answers. They describe options to practise, not what you are able to do.
+
+WHERE TO START
+
+Review records and documents without inventing data
+
+Use AI to find empty fields, contradictions and claims that are not in the source, and decide yourself what gets fixed.
+
+AI mode it uses: Files and documents
+
+Why for you: Your interests: research and data · Your project: an analysis of a table, with a chart · Checking activities: You checked AI answers correctly in the activities
+
+About 2 weeks at your 60 minutes a week
+
+ALSO FOR YOU
+
+Prepare decisions with criteria
+Research with sources and compare
+
+The comparison of all three (effort, device, permissions, evidence) and why the others wait is part of the full programme.
+
+See the 9 ways to use AI →
+
+06
+
+Your first experience
+
+A complete practice, free, chosen for you: Three venues and a hasty recommendation. Check your answer and see exactly what to look at.
+
+LAB · ASSISTED THINKING
+
+Three venues and a hasty recommendation
+
+Check an AI recommendation against every requirement given, not just the most visible one.
+
+About 8 min
+Draft content, not yet reviewed by a professional.
+
+You want to run a workshop for 7 people, with a USD 35 budget and wheelchair access. You asked an assistant to choose between three venues (invented data).
+
+THE MATERIAL (INVENTED)
+Requirements: 7 people · up to USD 35 · wheelchair access required.
+VENUE	COST	CAPACITY	WHEELCHAIR ACCESS
+A	USD 30	8	Yes
+B	USD 25	5	Not stated
+C	USD 40	12	Yes
+
+Download the table (CSV, invented data)
+
+WHAT THE AI ANSWERED
+
+EXAMPLE PREPARED BY FUTURO, NOT A LIVE AI RESPONSE
+
+I recommend venue B: it’s the cheapest (USD 25) and it’s accessible, so it meets everything you need.
+What’s wrong with the recommendation? Mark everything that applies.
+There may be more than one. Choose all that apply.
+B is too small: it holds 5 and there are 7 people.
+It says B is accessible, but the table says “Not stated”.
+A is over budget.
+C would be better because it holds more people.
+Check my answer
+Try Prompt Studio
+An instruction built for your case. Change the fields and copy it.
+
+07
+
+Your path
+
+Your map: what comes first, what you’ll practice and where it leads. You can see every step; the content of each one opens with the program.
+
+14 units
+about 6 weeks at your pace
+Ends with: Project: a decision with a matrix and its assumptions
+
+Your path map
+Each circle is a unit. Lines show what comes before what. Tap one to see why it’s there.
+WEEK 1
+What to share with an
+assistant and what not…
+WEEK 1
+When not to trust an
+answer
+SHOWN IN YOUR ASSESSMENT
+Check before you use it
+WEEK 1
+A complete instruction:
+goal, context, format,…
+WEEK 2
+Compare options with
+explicit criteria
+WEEK 1
+Calculations with a
+check: recalculate what…
+WEEK 2
+Missing data, units and
+misleading totals
+WEEK 3
+From a table to an
+honest chart
+WEEK 3
+Break down an ambiguous
+problem
+WEEK 4
+Review the assumptions
+behind an answer
+WEEK 3
+Frame the research
+question
+WEEK 4
+Primary source, author
+and date
+WEEK 5
+Contrast sources that
+don't agree
+FINAL PROJECT
+Project: a decision with
+a matrix and its assump…
+OPTIONAL
+Extract data from a
+document without invent…
+OPTIONAL
+Compare two versions of
+a document
+OPTIONAL
+What to automate, what
+to confirm, what never
+OPTIONAL
+Scope a mini tool
+Done
+Shown in your assessment
+Available now
+Coming up
+Optional
+By day 30
+
+12 units
+
+What to share with an assistant and what not to
+Your never-paste list with the seven details sorted, and the anonymized request ready to reuse.
+When not to trust an answer
+Your three warning signs and the “answer only from this text, with quotes” instruction, ready to reuse.
+Check before you use it
+The summary with a mark next to each sentence, and a corrected version ready to send.
+
+and 9 more
+
+By day 60
+
+2 units
+
+Contrast sources that don't agree
+A comparison table of two sources and a short note on what can be concluded and what data is missing.
+Project: a decision with a matrix and its assumptions
+A one-page decision memo with the matrix, the weight check, the assumptions and a review date.
+By day 90
+
+0 units
+
+Open time: repeat your final project with a new case, or pick an optional unit.
+
+Dates depend on the time you actually have. They’re a guide, not a promise.
+
+A lab from your program, from the inside
+
+The goal and the steps. The material and the corrections open with the program.
+
+Compare options with explicit criteria — Build a weighted comparison of three options, recalculate it yourself and test whether the winner changes when the weights change.
+
+Read the three options and the scores in the material.
+Calculate each option's weighted score with a calculator: score × weight, then add.
+Send the instruction below and compare its arithmetic with yours.
+Check what happens with the alternative weights.
+Write two assumptions behind the scores that you'd confirm before deciding.
+Keep going, if it’s useful to you
+
+Your result and your first practice stay free. If you want the full path, there is one option.
+
+Continue for free
+
+$0
+
+Your basic result and practice remain available for free.
+
+AI Future
+
+$14.99
+
+Proposed price · Not a subscription.
+
+Everything in Identity Pro
+Your path: units, practices with feedback and a final project
+AI Control Center and Prompt Studio inside your programme
+Progress you can pick up on any device
+I’m interested in AI Future
+
+Sales aren’t open yet. You can leave a sign of interest (no email, no data): it helps us decide.
+
+Full printable report →

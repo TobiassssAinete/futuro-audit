@@ -1,0 +1,26 @@
+id,phase,priority,task,depends_on,acceptance,status,evidence,commit
+F00-01,F00,P0,Baseline y rama,,commit y pruebas iniciales registrados,verified_technical,DECISION_LOG ID-01; CI 489/489 en f521708/13c56c2,94f4b8b
+F00-02,F00,P0,Mapear deuda Road to 10,F00-01,B-01 a B-16 y E01 a E13 rastreados,verified_technical,docs/your-ai-future/BACKLOG.md (B-xx) + TEST_MATRIX T39 (E06-E13),94f4b8b
+F01-01,F01,P1,Portada y demo gráfica,F00-01,"T30,T31,T32",verified_technical,"Portada y demo de Your AI Future reutilizadas; recorridos 320-1440, sin JS (EVIDENCE)",HEAD
+F01-02,F01,P0,Aviso sinceridad y oferta transparente,F00-01,"T17,T18,T32",verified_technical,identity-future.test T17/T18/T32 + capturas 00-sincerity,e7359ab
+F02-01,F02,P0,Versionar instrumento y motivaciones,F00-01,"T07,T08,T09,T10",verified_technical,air-6 + QUESTION_MAP + T07-T10,e7359ab
+F02-02,F02,P1,Profesión opcional y adaptativas,F02-01,"T03,T04,T13",verified_technical,T03/T04 + future-pages T18,e7359ab
+F02-03,F02,P0,Checks y guardado,F02-01,"T11,T12,T33,T34",verified_technical,T11 + readiness-pages (reanudar) + T33/T34,5951a86
+F03-01,F03,P0,Motor y trazabilidad,F02-01,"T07,T08,T09,T10",verified_technical,src/domain/future/identity.ts + T07-T10,94f4b8b
+F03-02,F03,P1,Revelación y resultado gratis,F03-01,"T31,T32,T38",verified_technical,capítulo 5 oportunidades + T38 + recorridos,e7359ab
+F03-03,F03,P1,Identity Pro accionable,F03-02,"T35,T40",verified_technical,/evaluacion/analisis + T35/T40 + capturas 10-identity-pro,e7359ab
+F04-01,F04,P0,Reutilizar planificador y restricciones,F03-01,"T01,T02,T05,T06,T14,T15,T16",verified_technical,plan-3 + T01/T02/T14/T15/T16 + future.test,5951a86
+F04-02,F04,P1,Ruta administración,F04-01,"T01,T02,T33",verified_technical,lab-adm-requests + CSV + recorrido T04,e7359ab
+F04-03,F04,P1,Ruta sin profesión,F04-01,"T03,T04,T34",verified_technical,lab-gen-venues/lab-gen-brief + ID-09 + recorridos T11/T12,e7359ab
+F05-01,F05,P0,Versionar ofertas y SKU,F03-03,"T17,T18,T28",verified_technical,migración 0007 + migration-0007.test,5951a86
+F05-02,F05,P0,Entitlements y protección servidor,F05-01,"T19,T20,T25,T26,T40",verified_technical,readinessLevel + getReadinessPlan con alcance + T19/T20/T25/T26/T40,5951a86
+F05-03,F05,P0,Upgrade y conciliación sandbox,F05-02,"T21,T22,T23,T24,T27,T29",verified_technical,T21-T24/T27/T29 + compras de prueba por la interfaz,5951a86
+F06-01,F06,P1,Home Hoy y navegación,F04-02;F04-03;F05-02,"T31,T38",verified_technical,programa de Your AI Future + enlace al análisis desde Perfil,HEAD
+F06-02,F06,P1,Prompt Studio y Control Center mínimos,F04-01,"T03,T04,T15",verified_technical,existentes (YF-11/YF-13) + T03/T04 plantillas distintas,HEAD
+F06-03,F06,P1,"Prácticas, proyecto y recursos",F04-02;F04-03,"T33,T34",verified_technical,48 laboratorios + proyectos + CSV,e7359ab
+F07-01,F07,P0,Eventos y privacidad,F05-01,"T36,T37",verified_technical,offer_select + props con sku/variant + T36/T37,5951a86
+F07-02,F07,P0,Hardening y e2e,F06-01;F05-03,T01–T40,in_progress,"CI 527/527 + recorridos; e2e histórica Firefox/WebKit no re-ejecutada (B-11)",HEAD
+F08-01,F08,P0 humano,Preparar revisión y beta,F07-02,H01–H04,blocked_human,HUMAN_GATES.md (protocolos),HEAD
+F08-02,F08,P0 humano,"Proveedor, políticas y aprobación piloto",F05-03,"H05,H06",blocked_human,RELEASE_CHECKLIST.md + FIRST_20_BUYERS.md,HEAD
+F09-01,F09,P1,Exportar reauditoría sanitizada,F07-02,manifest y evidencia por commit,verified_technical,scripts/audit/identity-data.ts + identity-portal.mjs (ver EVIDENCE),HEAD
+F09-02,F09,P1,Decisión comercial y bloqueos,F08-01;F08-02;F09-01,estado real sin métricas inventadas,verified_technical,IMPLEMENTATION_STATUS + FIRST_20_BUYERS + ECONOMICS,HEAD

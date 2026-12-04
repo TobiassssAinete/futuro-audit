@@ -1,0 +1,20 @@
+{
+  "product": "FUTURO — Identity & Future",
+  "branch": "identity-future-commercial",
+  "commit": "5b474fe0840959cd1c45ac5fa5232025e3cbe954",
+  "generated": "2026-12-04T18:52:50.802Z",
+  "content": {
+    "curriculum": "curriculum-1",
+    "labs": "labs-1",
+    "prompts": "prompts-1",
+    "modes": "modes-1"
+  },
+  "instrument": "air-6",
+  "counts": {
+    "units": 33,
+    "labs": 48,
+    "prompts": 20,
+    "modes": 9,
+    "personas": 18
+  }
+}

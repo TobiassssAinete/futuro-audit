@@ -1,0 +1,396 @@
+# T04 — Asistente administrativo, principiante, 30 min (persona ficticia)
+
+# PREGUNTAS (42)
+depth, situation, t:administrative-assistant:t1, t:administrative-assistant:t2, t:administrative-assistant:t3, t:administrative-assistant:t4, t:administrative-assistant:t5, t:administrative-assistant:t6, t:administrative-assistant:t7, t:administrative-assistant:t8, focus, ws_problem, ws_afternoon, ws_explain, ws_tool, ws_enjoy, ws_team, ws_setback, ws_add, ws_x1, ws_x2, ws_x3, ws_x4, interests, project, dg_docs, dg_check, ai_use, ai_privacy, ck_invented, ck_math, ck_privacy, ck_brief, minutes, permission, device, budget, goal, win, motive, barrier, concern
+
+# RESULTADO
+TU RESULTADO
+
+Tu forma de trabajar
+
+Perfil Optimizador
+
+Sueles ver el paso que sobra.
+
+Con rasgos del Perfil Conector
+
+12
+situaciones respondidas
+4/4
+actividades cortas resueltas
+Mi trabajo o profesión
+30′
+por semana
+Hacer tu primera práctica
+↓
+1
+Tu forma de trabajar
+2
+Lo que muestran tus respuestas
+3
+Tu punto de partida
+4
+Tus objetivos
+5
+Tus posibilidades
+6
+Tu primera experiencia
+7
+Tu camino
+
+01
+
+Tu forma de trabajar
+
+En las situaciones que te planteamos, solías notar lo repetido, las esperas y el retrabajo, y buscar cómo reducirlos. Para este estilo, las cosas deberían llevar el esfuerzo que merecen y no más.
+
+Sueles lograr las cosas apoyándote en otras personas.
+
+Dónde entra la IA
+
+La IA sirve para la parte repetida de una tarea: la primera pasada, el formato, el recordatorio. Decidir qué repetición vale la pena quitar sigue siendo tu parte.
+
+Lo que este estilo suele aportar
+Convertir algo que funcionó una vez en una rutina
+Encontrar dónde se traba un proceso
+Dejar las cosas más fáciles para quien viene después
+Para tener presente
+
+Preguntarte si un paso debería existir antes de hacerlo más rápido.
+
+De qué respuestas sale
+
+Una descripción educativa basada en tus respuestas, no un test de personalidad. Dice por dónde sueles empezar, no en qué eres bueno/a.
+
+02
+
+Lo que muestran tus respuestas
+
+Cada hallazgo dice qué respondiste, qué inferimos (con cuidado) y qué hacer con eso.
+
+01
+
+Tus tareas frecuentes mezclan varios tipos
+
+De las 5 tareas que marcaste como semanales o diarias, en 2 un asistente podría preparar una primera versión, en 1 podría ayudar si alguien verifica y 2 dependen de estar presente. En tus respuestas no predomina un solo tipo, así que conviene practicar con más de un tipo de tarea. Cómo se clasifica cada tarea es una propuesta editorial de FUTURO, todavía en revisión; lo que tú dijiste es solo con qué frecuencia la haces.
+
+De tus respuestas
+
+02
+
+Las reglas de tu trabajo no están claras: aclararlas va primero
+
+Dijiste que en tu trabajo se usan herramientas de IA, pero que las reglas no están claras. Con reglas poco claras, puedes romper una sin saberlo. Hasta que alguien te las confirme por escrito, practica solo con material inventado.
+
+De tus respuestas
+
+03
+
+Lo que elegiste para el próximo mes: ahorrar tiempo
+
+Para los próximos tres meses elegiste «Hacer mejor mi trabajo actual», y para el próximo mes, «Ahorrar tiempo en tareas de rutina». El ahorro de tiempo suele notarse más en las tareas que repites que en las ocasionales. Por eso el plan empieza por las tareas que marcaste como más frecuentes.
+
+De tus respuestas
+
+03
+
+Tu punto de partida
+
+Lo que dijiste de ti y lo que observamos en las actividades cortas, lado a lado. Son evidencias distintas, por eso no las mezclamos.
+
+Lo que dijiste
+Los ejercicios suponen que manejas documentos y hojas de cálculo por tu cuenta.
+Antes de tu primer ejercicio con tareas, haz la primera sesión guiada: es breve y gratis, está en tu resultado.
+Cada ejercicio te da una instrucción lista.
+Comprobar va antes de cualquier práctica con tareas.
+Cada ejercicio te recuerda qué queda fuera de la herramienta.
+En la semana 4 guardas como plantilla una cosa que funcionó.
+Lo que observamos · 4 de 4 resueltas
+✓
+Detectar un dato inventado
+Qué muestra
+✓
+Revisar una suma
+Qué muestra
+✓
+Reconocer qué no pegar
+Qué muestra
+✓
+Elegir la instrucción más útil
+Qué muestra
+
+Una respuesta correcta significa que resolviste ese caso, no que domines toda la habilidad.
+
+04
+
+Tus objetivos
+PARA LOS PRÓXIMOS TRES MESES
+hacer mejor tu trabajo actual
+ESTE MES VALDRÍA LA PENA SI LOGRAS
+ahorrar tiempo en tareas de rutina
+TU PROYECTO FINAL
+Proyecto: sistema para organizar información o una rutina
+LO QUE TE GUSTARÍA MANEJAR MEJOR
+aprender herramientas sin sentirte perdido/a
+Nos lo contaste de forma voluntaria. Cambia el orden y el tono de tu camino, nunca el precio ni lo que decimos de tus habilidades.
+CÓMO EMPEZAMOS, SEGÚN LO QUE TE FRENÓ
+No sabías qué herramienta elegir: cada actividad dice qué tipo de herramienta usar y ofrece una opción gratuita.
+Cambiar tu proyecto
+—
+un informe corto con fuentes comprobadas
+una presentación para comunicar una idea
+un sistema para ordenar información
+el análisis de una tabla, con un gráfico
+una pequeña herramienta que funcione
+un paso repetido que se haga solo, con control
+Actualizar mi camino
+Sobre lo que dijiste que te preocupa
+
+Muchas herramientas cambian partes de las tareas más que trabajos enteros. Una forma útil de mirarlo: anota tus tareas de la semana y marca cuáles incluyen redactar, buscar, resumir o revisar. Ahí vas a notar los cambios primero, y ahí más importa practicar la comprobación.
+
+Cómo se arma este resultado →
+
+05
+
+Tus posibilidades
+
+Tres maneras en que la IA podría ayudarte, ordenadas con tus propias respuestas. Describen opciones para practicar, no lo que ya sabes hacer.
+
+POR DÓNDE EMPEZAR
+
+Plantillas y listas de control reutilizables
+
+Convertir lo que haces seguido en una instrucción o una lista que puedes volver a usar y revisar.
+
+Modo de IA que usa: Consulta rápida
+
+Por qué para ti: Tus intereses: organizar y automatizar · Tu proyecto: un sistema para ordenar información · Tu profesión: Asistente administrativo/a (secretario/a)
+
+Unas 2 semanas con tus 30 minutos semanales
+
+TAMBIÉN PARA TI
+
+Revisar registros y documentos sin inventar datos
+Automatizar un traspaso repetido
+
+La comparación de las tres (esfuerzo, dispositivo, permisos, evidencia) y por qué las otras esperan está en el análisis ampliado.
+
+Ver las 9 formas de usar la IA →
+
+06
+
+Tu primera experiencia
+
+Una práctica completa, gratis y elegida para ti: Cinco solicitudes y un resumen demasiado seguro. Corrige tu respuesta y mira exactamente en qué fijarte.
+
+LABORATORIO · DATOS
+
+Cinco solicitudes y un resumen demasiado seguro
+
+Comprobar un resumen de la IA contra la tabla y marcar lo que falta sin inventarlo.
+
+Unos 8 min
+Contenido en borrador, todavía sin revisión profesional.
+
+Te pasan cinco solicitudes internas para el seguimiento de la semana. Un asistente resumió la tabla. Antes de reenviar el resumen, compáralo con los datos (datos inventados).
+
+Cuidado: Datos inventados. No pegues datos reales de tu trabajo en una herramienta que tu organización no haya aprobado.
+
+EL MATERIAL (INVENTADO)
+Solicitudes internas (datos inventados). Una celda vacía significa que el dato no está.
+ID	SOLICITUD	FECHA LÍMITE	RESPONSABLE	ESTADO
+R01	Preparar la agenda de la reunión	2026-12-10	Ana	pendiente
+R02	Confirmar la reserva de la sala	2026-12-11	Leo	confirmada
+R03	Enviar el borrador del resumen	(vacía)	Ana	pendiente
+R04	Actualizar la lista de contactos	2026-12-12	(vacío)	pendiente
+R05	Revisar la factura de muestra	2026-12-14	Leo	pendiente
+
+Descargar la tabla (CSV, datos inventados)
+
+LO QUE RESPONDIÓ LA IA
+
+EJEMPLO PREPARADO POR FUTURO, NO ES UNA RESPUESTA DE IA EN VIVO
+
+Resumen para el seguimiento:
+- R01 Agenda de la reunión: Ana, vence el 10/12.
+- R02 Sala: confirmada por Leo.
+- R03 Borrador del resumen: Ana, vence el 11/12.
+- R04 Lista de contactos: vence el 12/12.
+- R05 Factura de muestra: Leo, vence el 14/12.
+Todas las solicitudes tienen responsable asignado.
+¿Qué afirmaciones del resumen no están sustentadas por la tabla? Marca todas.
+Puede haber más de una. Elige todas las que correspondan.
+Le pone a R03 una fecha límite (11/12) que la tabla no tiene.
+Dice que todas las solicitudes tienen responsable, pero R04 no lo tiene.
+R02 figura como confirmada, pero en la tabla está pendiente.
+Cambia el responsable de R05.
+Corregir mi respuesta
+Prueba Prompt Studio
+Una instrucción armada para tu caso. Cambia los campos y cópiala.
+
+07
+
+Tu camino
+
+Tu mapa: qué va primero, qué vas a practicar y adónde lleva. Puedes ver cada paso; el contenido de cada uno se abre con el programa.
+
+16 unidades
+unas 12 semanas a tu ritmo
+Termina con: Proyecto: sistema para organizar información o una rutina
+
+El mapa de tu camino
+Cada círculo es una unidad. Las líneas muestran qué va antes de qué. Toca una para ver por qué está.
+SEMANA 1
+Tu primer intercambio
+con un asistente de IA
+SEMANA 1
+Qué compartir con un
+asistente y qué no
+SEMANA 2
+Cuándo no confiar en una
+respuesta
+SEMANA 3
+Comprobar antes de usar
+SEMANA 2
+Una instrucción
+completa: objetivo, con…
+SEMANA 4
+Extraer datos de un
+documento sin inventar
+SEMANA 5
+Lista de control antes
+de entregar
+SEMANA 6
+Rutina para una tarea
+que se repite
+SEMANA 7
+Descomponer un problema
+ambiguo
+SEMANA 8
+Diseñar un flujo:
+disparador, condición,…
+SEMANA 9
+Qué automatizar, qué
+confirmar y qué nunca
+SEMANA 10
+Pedir preguntas
+aclaratorias y mejorar…
+SEMANA 11
+Convertir lo que
+funcionó en una instruc…
+EN ESPERA
+Cálculos con control:
+recalcular lo que dice…
+EN ESPERA
+Datos faltantes,
+unidades y totales enga…
+PROYECTO FINAL
+Proyecto: sistema para
+organizar información o…
+OPCIONAL
+Comparar dos versiones
+de un documento
+OPCIONAL
+Brief creativo y
+variaciones
+OPCIONAL
+Revisar un texto:
+hechos, tono y promesas
+OPCIONAL
+Aprender un tema nuevo
+con IA sin quedarte con…
+Hecho
+Mostrado en tu evaluación
+Disponible ahora
+Más adelante
+Opcional
+Hacia el día 30
+
+6 unidades
+
+Tu primer intercambio con un asistente de IA
+Los cinco puntos del asistente con tu marca al lado de cada uno, la corrección que enviaste y una línea sobre qué hizo bien y qué corregiste.
+Qué compartir con un asistente y qué no
+Tu lista de «nunca pegar» con los siete datos clasificados y el pedido anonimizado listo para reutilizar.
+Cuándo no confiar en una respuesta
+Tus tres señales de alerta y la instrucción «responde solo con este texto, con citas», lista para reutilizar.
+
+y 3 más
+
+Hacia el día 60
+
+4 unidades
+
+Lista de control antes de entregar
+Una lista de control de seis a ocho puntos y el aviso corregido.
+Rutina para una tarea que se repite
+Una rutina semanal numerada con sus puntos de control y la instrucción para reutilizar.
+Descomponer un problema ambiguo
+Un enunciado del problema en una frase y un mapa de subpreguntas, cada una marcada con el dato que la responde o lo que falta.
+
+y 1 más
+
+Hacia el día 90
+
+4 unidades
+
+Qué automatizar, qué confirmar y qué nunca
+Una lista clasificada de ideas de automatización con una razón para cada una, y tres preguntas para hacerle a cualquier idea nueva.
+Pedir preguntas aclaratorias y mejorar en dos vueltas
+Un intercambio de dos vueltas (preguntas, respuestas, comentarios, agenda mejorada) y una línea sobre qué tipo de comentario funcionó.
+Convertir lo que funcionó en una instrucción reutilizable
+Una plantilla con variables, su lista de variables, dos resultados de prueba y una lista de revisión de cinco líneas.
+
+y 1 más
+
+Las fechas dependen del tiempo que de verdad tengas. Son una guía, no una promesa.
+
+Un laboratorio de tu programa, por dentro
+
+El objetivo y los pasos. El material y las correcciones se abren con el programa.
+
+Extraer datos de un documento sin inventar — Pasar campos concretos de un documento a una tabla, con la línea de origen de cada uno y «No está en el documento» donde no lo dice.
+
+Lee el contrato. Este ejercicio trata de extraer datos, no de juzgar si el contrato es bueno: eso sería asesoría legal, y no lo es.
+Antes de usar un asistente, busca tú los siete campos y anota cuáles faltan.
+Envía la instrucción de abajo con el documento.
+Revisa cada valor y cada cita contra el original.
+Guarda la tabla y la lista de lo que no está en el documento como preguntas para quien corresponda.
+Seguir, si te sirve
+
+Tu resultado y tu primera práctica siguen gratis. Si quieres más, hay dos opciones; ninguna es obligatoria.
+
+Seguir gratis
+
+USD 0
+
+Tu resultado básico y la práctica siguen disponibles sin pagar.
+
+Identity Pro
+
+4,99 US$
+
+Precio previsto · No es una suscripción.
+
+Tus tres oportunidades comparadas y por qué las otras esperan
+Un paso práctico para tu barrera
+Un plan de arranque de tres acciones
+Tu lista de control completa y editable
+Cada observación: qué sabemos, qué no y qué probar
+Una opción fuera de tu tendencia
+Me interesa Identity Pro
+AI Future
+
+14,99 US$
+
+Precio previsto · No es una suscripción.
+
+Todo lo de Identity Pro
+Tu camino: unidades, prácticas con devolución y un proyecto final
+AI Control Center y Prompt Studio dentro de tu programa
+Progreso que retomas en cualquier dispositivo
+Me interesa AI Future
+
+La venta todavía no está abierta. Puedes dejar una señal de interés (sin correo ni datos): nos ayuda a decidir.
+
+Informe completo para imprimir →

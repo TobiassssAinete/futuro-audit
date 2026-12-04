@@ -1,0 +1,17 @@
+{
+  "T10: solo cambia la preocupación (6 valores)": {
+    "identicalPlanIdentityAndOffer": true
+  },
+  "T03 vs T04: sin profesión creativo vs analítico": {
+    "communication_creation": {
+      "firstLab": "lab-gen-brief",
+      "firstOpportunity": "create_pieces",
+      "project": "x-communication"
+    },
+    "research_data": {
+      "firstLab": "lab-gen-venues",
+      "firstOpportunity": "research_sources",
+      "project": "x-research"
+    }
+  }
+}

@@ -1,0 +1,387 @@
+# T17 — Sin JavaScript (persona ficticia)
+
+# PREGUNTAS (51)
+depth, situation, work_country, ws_problem, ws_afternoon, ws_explain, ws_tool, ws_enjoy, ws_team, ws_setback, ws_add, ws_x1, ws_x2, ws_x3, ws_x4, interests, project, dg_docs, dg_sheets, dg_check, dg_learn, ai_use, ai_brief, ai_verify, ai_privacy, ai_routine, ck_invented, ck_math, ck_privacy, ck_source, ck_brief, ck_human, st_context, st_people, st_quality, st_process, st_practical, minutes, permission, device, style, budget, tools_have, avoid, goal, win, motive, barrier, concern, confidence, preserve
+
+# RESULTADO
+TU RESULTADO
+
+Tu forma de trabajar
+
+Perfil Especialista
+
+Sueles ir a fondo en un tema.
+
+Con rasgos del Perfil Analista
+
+12
+situaciones respondidas
+6/6
+actividades cortas resueltas
+Sin una profesión
+30′
+por semana
+Hacer tu primera práctica
+↓
+1
+Tu forma de trabajar
+2
+Lo que muestran tus respuestas
+3
+Tu punto de partida
+4
+Tus objetivos
+5
+Tus posibilidades
+6
+Tu primera experiencia
+7
+Tu camino
+
+01
+
+Tu forma de trabajar
+
+En las situaciones que te planteamos, solías apoyarte en lo que sabes de tu campo y cuidar que quede exacto. Para este estilo, la precisión es parte del trabajo, no un detalle.
+
+Sueles empezar por lo que dice la evidencia.
+
+Dónde entra la IA
+
+La IA habla con seguridad de todos los campos, también del tuyo, y puede equivocarse. Conocer tu tema te ayuda a notar algunos de esos errores, siempre que compruebes contra una fuente y no contra lo que suena bien.
+
+Lo que este estilo suele aportar
+Prestar atención al detalle en tu tema
+Conocer las reglas de tu campo y cuándo se aplican
+Responder consultas sobre tu tema
+Para tener presente
+
+Permitir que un primer borrador sea imperfecto: la herramienta prepara, el estándar sigue siendo tuyo.
+
+De qué respuestas sale
+
+Una descripción educativa basada en tus respuestas, no un test de personalidad. Dice por dónde sueles empezar, no en qué eres bueno/a.
+
+02
+
+Lo que muestran tus respuestas
+
+Cada hallazgo dice qué respondiste, qué inferimos (con cuidado) y qué hacer con eso.
+
+01
+
+Las reglas de tu trabajo no están claras: aclararlas va primero
+
+Dijiste que en tu trabajo se usan herramientas de IA, pero que las reglas no están claras. Con reglas poco claras, puedes romper una sin saberlo. Hasta que alguien te las confirme por escrito, practica solo con material inventado.
+
+De tus respuestas
+
+02
+
+Prefieres aprender probando, en ratos cortos
+
+Dijiste que prefieres probar por tu cuenta y que tienes este tiempo: «Unos 30 minutos por semana». Con eso, conviene que cada práctica empiece y termine en una sentada, y dejar el ejemplo resuelto para comparar al final, no antes.
+
+De tus respuestas
+
+03
+
+Lo que elegiste para el próximo mes: más calidad
+
+Para los próximos tres meses elegiste «Hacer mejor mi trabajo actual», y para el próximo mes, «Más calidad en lo que entrego». Para eso conviene usar la IA como una segunda mirada sobre tu trabajo, no como una primera versión que sale sin revisar.
+
+De tus respuestas
+
+1 hallazgo más está en tu programa completo.
+
+03
+
+Tu punto de partida
+
+Lo que dijiste de ti y lo que observamos en las actividades cortas, lado a lado. Son evidencias distintas, por eso no las mezclamos.
+
+Lo que dijiste
+Los ejercicios suponen que manejas documentos y hojas de cálculo por tu cuenta.
+Tu plan va directo a tus propias tareas.
+Cada ejercicio te da una instrucción lista y muestra para qué sirve cada parte.
+Comprobar va antes de cualquier práctica con tareas.
+Cada ejercicio te recuerda qué queda fuera de la herramienta.
+En la semana 4 guardas como plantilla una cosa que funcionó.
+Lo que observamos · 6 de 6 resueltas
+✓
+Detectar un dato inventado
+Qué muestra
+✓
+Revisar una suma
+Qué muestra
+✓
+Reconocer qué no pegar
+Qué muestra
+✓
+Preguntar de dónde sale una cifra
+Qué muestra
+✓
+Elegir la instrucción más útil
+Qué muestra
+✓
+Decidir qué no delegar
+Qué muestra
+
+Una respuesta correcta significa que resolviste ese caso, no que domines toda la habilidad.
+
+04
+
+Tus objetivos
+PARA LOS PRÓXIMOS TRES MESES
+hacer mejor tu trabajo actual
+ESTE MES VALDRÍA LA PENA SI LOGRAS
+más calidad en lo que entregas
+TU PROYECTO FINAL
+Proyecto: informe corto con fuentes contrastadas
+LO QUE TE GUSTARÍA MANEJAR MEJOR
+descubrir posibilidades
+Nos lo contaste de forma voluntaria. Cambia el orden y el tono de tu camino, nunca el precio ni lo que decimos de tus habilidades.
+CÓMO EMPEZAMOS, SEGÚN LO QUE TE FRENÓ
+No sabías para qué usarla: cada unidad empieza con un caso concreto.
+LO QUE SIGUE SIENDO TUYO
+En cada actividad, decidir con tu criterio queda en tus manos. La IA redacta, ordena o revisa; tú decides.
+
+No lo ataste a una profesión. Tu camino usa tus intereses y tu proyecto.
+
+Aplicarlo a una profesión →
+Cambiar tu proyecto
+—
+un informe corto con fuentes comprobadas
+una presentación para comunicar una idea
+un sistema para ordenar información
+el análisis de una tabla, con un gráfico
+una pequeña herramienta que funcione
+un paso repetido que se haga solo, con control
+Actualizar mi camino
+Sobre lo que dijiste que te preocupa
+
+Muchas herramientas cambian partes de las tareas más que trabajos enteros. Una forma útil de mirarlo: anota tus tareas de la semana y marca cuáles incluyen redactar, buscar, resumir o revisar. Ahí vas a notar los cambios primero, y ahí más importa practicar la comprobación.
+
+Cómo se arma este resultado →
+
+05
+
+Tus posibilidades
+
+Tres maneras en que la IA podría ayudarte, ordenadas con tus propias respuestas. Describen opciones para practicar, no lo que ya sabes hacer.
+
+POR DÓNDE EMPEZAR
+
+Investigar con fuentes y comparar
+
+Hacer buenas preguntas, pedir fuentes y comparar lo que dicen antes de quedarte con una respuesta.
+
+Modo de IA que usa: Investigación con fuentes
+
+Por qué para ti: Tus intereses: investigar y entender datos, aprender y enseñar · Tu proyecto: un informe corto con fuentes comprobadas · Actividades de comprobación: En las actividades comprobaste bien respuestas de IA
+
+Unas 3 semanas con tus 30 minutos semanales
+
+TAMBIÉN PARA TI
+
+Preparar decisiones con criterios
+Crear piezas con un brief y revisarlas
+
+La comparación de las tres (esfuerzo, dispositivo, permisos, evidencia) y por qué las otras esperan está en el análisis ampliado.
+
+Ver las 9 formas de usar la IA →
+
+06
+
+Tu primera experiencia
+
+Una práctica completa, gratis y elegida para ti: Tres espacios y una recomendación apurada. Corrige tu respuesta y mira exactamente en qué fijarte.
+
+LABORATORIO · PENSAMIENTO ASISTIDO
+
+Tres espacios y una recomendación apurada
+
+Comprobar una recomendación de la IA contra todos los requisitos dados, no solo el más visible.
+
+Unos 8 min
+Contenido en borrador, todavía sin revisión profesional.
+
+Quieres dar un taller para 7 personas, con un presupuesto de USD 35 y acceso para silla de ruedas. Le pediste a un asistente que elija entre tres espacios (datos inventados).
+
+EL MATERIAL (INVENTADO)
+Requisitos: 7 personas · hasta USD 35 · acceso para silla de ruedas obligatorio.
+ESPACIO	COSTO	CAPACIDAD	ACCESO PARA SILLA DE RUEDAS
+A	USD 30	8	Sí
+B	USD 25	5	No informado
+C	USD 40	12	Sí
+
+Descargar la tabla (CSV, datos inventados)
+
+LO QUE RESPONDIÓ LA IA
+
+EJEMPLO PREPARADO POR FUTURO, NO ES UNA RESPUESTA DE IA EN VIVO
+
+Te recomiendo el espacio B: es el más económico (USD 25) y es accesible, así que cumple con todo lo que necesitas.
+¿Qué está mal en la recomendación? Marca todo lo que aplique.
+Puede haber más de una. Elige todas las que correspondan.
+B no alcanza: tiene capacidad para 5 y son 7 personas.
+Afirma que B es accesible, pero la tabla dice «No informado».
+A supera el presupuesto.
+C sería mejor porque tiene más capacidad.
+Corregir mi respuesta
+Prueba Prompt Studio
+Una instrucción armada para tu caso. Cambia los campos y cópiala.
+
+07
+
+Tu camino
+
+Tu mapa: qué va primero, qué vas a practicar y adónde lleva. Puedes ver cada paso; el contenido de cada uno se abre con el programa.
+
+13 unidades
+unas 10 semanas a tu ritmo
+Termina con: Proyecto: informe corto con fuentes contrastadas
+
+El mapa de tu camino
+Cada círculo es una unidad. Las líneas muestran qué va antes de qué. Toca una para ver por qué está.
+SEMANA 1
+Qué compartir con un
+asistente y qué no
+SEMANA 1
+Cuándo no confiar en una
+respuesta
+MOSTRADO EN TU EVALUACIÓN
+Comprobar antes de usar
+SEMANA 2
+Una instrucción
+completa: objetivo, con…
+SEMANA 2
+Formular la pregunta de
+investigación
+SEMANA 3
+Fuente primaria, autor y
+fecha
+SEMANA 4
+Contrastar fuentes que
+no coinciden
+SEMANA 5
+Revisar los supuestos de
+una respuesta
+SEMANA 6
+Cálculos con control:
+recalcular lo que dice…
+SEMANA 8
+Extraer datos de un
+documento sin inventar
+SEMANA 9
+Comparar dos versiones
+de un documento
+SEMANA 10
+Datos faltantes,
+unidades y totales enga…
+PROYECTO FINAL
+Proyecto: informe corto
+con fuentes contrastadas
+OPCIONAL
+De una tabla a un
+gráfico honesto
+OPCIONAL
+Revisar un texto:
+hechos, tono y promesas
+OPCIONAL
+Aprender un tema nuevo
+con IA sin quedarte con…
+OPCIONAL
+Descomponer un problema
+ambiguo
+Hecho
+Mostrado en tu evaluación
+Disponible ahora
+Más adelante
+Opcional
+Hacia el día 30
+
+7 unidades
+
+Qué compartir con un asistente y qué no
+Tu lista de «nunca pegar» con los siete datos clasificados y el pedido anonimizado listo para reutilizar.
+Cuándo no confiar en una respuesta
+Tus tres señales de alerta y la instrucción «responde solo con este texto, con citas», lista para reutilizar.
+Comprobar antes de usar
+El resumen con una marca al lado de cada frase y una versión corregida lista para enviar.
+
+y 4 más
+
+Hacia el día 60
+
+4 unidades
+
+Revisar los supuestos de una respuesta
+Una lista de supuestos marcados como respaldados, contradichos o sin probar, la estimación recalculada y una prueba pequeña para hacer.
+Cálculos con control: recalcular lo que dice la IA
+La tabla recalculada con cada paso, el total correcto y una explicación del error en una línea.
+Extraer datos de un documento sin inventar
+Una tabla con siete campos y sus líneas de origen, y una lista de lo que el documento no dice.
+
+y 1 más
+
+Hacia el día 90
+
+2 unidades
+
+Comparar dos versiones de un documento
+Una tabla de diferencias en tres columnas, los dos totales y una pregunta para el proveedor.
+Datos faltantes, unidades y totales engañosos
+Una lista de los problemas de la tabla, el total sostenible con su nota y una revisión breve que puedes reutilizar con otras tablas.
+
+Las fechas dependen del tiempo que de verdad tengas. Son una guía, no una promesa.
+
+Un laboratorio de tu programa, por dentro
+
+El objetivo y los pasos. El material y las correcciones se abren con el programa.
+
+Formular la pregunta de investigación — Convertir una pregunta vaga en una que puedes responder con el tiempo y las fuentes que tienes, y decir qué te dirá y qué no.
+
+Lee la pregunta de la directora y el contexto.
+Anota a quién se refiere, qué resultado importa y en qué período.
+Envía la instrucción de abajo para obtener tres versiones, de la más amplia a la más concreta.
+Elige la versión que puedes responder en dos semanas y sin presupuesto.
+Escribe un resultado que cambiaría tu recomendación.
+Seguir, si te sirve
+
+Tu resultado y tu primera práctica siguen gratis. Si quieres más, hay dos opciones; ninguna es obligatoria.
+
+Seguir gratis
+
+USD 0
+
+Tu resultado básico y la práctica siguen disponibles sin pagar.
+
+Identity Pro
+
+4,99 US$
+
+Precio previsto · No es una suscripción.
+
+Tus tres oportunidades comparadas y por qué las otras esperan
+Un paso práctico para tu barrera
+Un plan de arranque de tres acciones
+Tu lista de control completa y editable
+Cada observación: qué sabemos, qué no y qué probar
+Una opción fuera de tu tendencia
+Me interesa Identity Pro
+AI Future
+
+14,99 US$
+
+Precio previsto · No es una suscripción.
+
+Todo lo de Identity Pro
+Tu camino: unidades, prácticas con devolución y un proyecto final
+AI Control Center y Prompt Studio dentro de tu programa
+Progreso que retomas en cualquier dispositivo
+Me interesa AI Future
+
+La venta todavía no está abierta. Puedes dejar una señal de interés (sin correo ni datos): nos ayuda a decidir.
+
+Informe completo para imprimir →

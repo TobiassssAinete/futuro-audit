@@ -1,0 +1,65 @@
+{
+  "product": "FUTURO — Identity & Future",
+  "branch": "identity-future-commercial",
+  "commit": "5b474fe0840959cd1c45ac5fa5232025e3cbe954",
+  "generated": "2026-12-04T18:52:50.802Z",
+  "content": {
+    "curriculum": "curriculum-1",
+    "labs": "labs-1",
+    "prompts": "prompts-1",
+    "modes": "modes-1"
+  },
+  "instrument": "air-6",
+  "counts": {
+    "units": 33,
+    "labs": 48,
+    "prompts": 20,
+    "modes": 9,
+    "personas": 18
+  },
+  "pages": [
+    "T04-es-390-00-sincerity.html",
+    "T04-es-390-01-path.html",
+    "T04-es-390-02-question.html",
+    "T04-es-390-03-result-full.html",
+    "T04-es-390-03-result.html",
+    "T04-es-390-10-identity-pro-identity_pro.html",
+    "T04-es-390-10-identity-pro-upgrade.html",
+    "T12-en-1440-00-sincerity.html",
+    "T12-en-1440-01-path.html",
+    "T12-en-1440-02-question.html",
+    "T12-en-1440-03-result-full.html",
+    "T12-en-1440-03-result.html",
+    "T12-en-1440-10-identity-pro-identity_pro.html",
+    "T11-es-390-00-sincerity.html",
+    "T11-es-390-01-path.html",
+    "T11-es-390-02-question.html",
+    "T11-es-390-03-result-full.html",
+    "T11-es-390-03-result.html",
+    "T11-es-390-10-identity-pro-ai_future.html"
+  ],
+  "shots": 131,
+  "docs": [
+    "BEFORE_AFTER.md",
+    "DECISION_LOG.md",
+    "ECONOMICS.md",
+    "EVIDENCE.md",
+    "FIRST_20_BUYERS.md",
+    "HUMAN_GATES.md",
+    "IMPLEMENTATION_STATUS.md",
+    "QUESTION_MAP.md",
+    "RELEASE_CHECKLIST.md",
+    "TEST_MATRIX.md"
+  ],
+  "data": [
+    "ai-modes.json",
+    "counterfactuals-identity.json",
+    "curriculum-units.json",
+    "instrument-air-6.json",
+    "labs-with-answers.json",
+    "manifest.json",
+    "offers-and-access.json",
+    "personas-identity.json",
+    "prompt-templates.json"
+  ]
+}

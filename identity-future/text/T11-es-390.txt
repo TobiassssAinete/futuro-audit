@@ -1,0 +1,564 @@
+# T11 — Sin profesión, tendencia Creadora, 30 min (persona ficticia)
+
+# PREGUNTAS (47)
+depth, situation, work_country, ws_problem, ws_afternoon, ws_explain, ws_tool, ws_enjoy, ws_team, ws_setback, ws_add, interests, project, dg_docs, dg_sheets, dg_check, dg_learn, ai_use, ai_brief, ai_verify, ai_privacy, ai_routine, ck_invented, ck_math, ck_privacy, ck_source, ck_brief, ck_human, st_context, st_people, st_quality, st_process, st_practical, minutes, permission, device, style, budget, tools_have, avoid, goal, win, motive, barrier, concern, confidence, preserve
+
+# RESULTADO
+TU RESULTADO
+
+Tu forma de trabajar
+
+Perfil Creador
+
+Sueles buscar la versión que todavía no existía.
+
+8
+situaciones respondidas
+6/6
+actividades cortas resueltas
+Sin una profesión
+30′
+por semana
+Hacer tu primera práctica
+↓
+1
+Tu forma de trabajar
+2
+Lo que muestran tus respuestas
+3
+Tu punto de partida
+4
+Tus objetivos
+5
+Tus posibilidades
+6
+Tu primera experiencia
+7
+Tu camino
+
+01
+
+Tu forma de trabajar
+
+En las situaciones que te planteamos, solías fijarte en cómo se cuenta y cómo se muestra algo, y buscar otra forma aunque la habitual sirviera.
+
+Dónde entra la IA
+
+La IA te da muchos puntos de partida en poco tiempo: borradores, variantes, imágenes, formatos. Elegir entre ellos y darles forma sigue siendo tu tarea.
+
+Lo que este estilo suele aportar
+Encontrar la imagen o la historia que hace que una idea quede
+Replantear un problema desde otro ángulo
+Darle al trabajo una voz reconocible
+Para tener presente
+
+Terminar y entregar cuando una idea nueva es más atractiva que la que está en curso.
+
+De qué respuestas sale
+
+Una descripción educativa basada en tus respuestas, no un test de personalidad. Dice por dónde sueles empezar, no en qué eres bueno/a.
+
+02
+
+Lo que muestran tus respuestas
+
+Cada hallazgo dice qué respondiste, qué inferimos (con cuidado) y qué hacer con eso.
+
+01
+
+Las reglas de tu trabajo no están claras: aclararlas va primero
+
+Dijiste que en tu trabajo se usan herramientas de IA, pero que las reglas no están claras. Con reglas poco claras, puedes romper una sin saberlo. Hasta que alguien te las confirme por escrito, practica solo con material inventado.
+
+De tus respuestas
+
+02
+
+Prefieres aprender probando, en ratos cortos
+
+Dijiste que prefieres probar por tu cuenta y que tienes este tiempo: «Unos 30 minutos por semana». Con eso, conviene que cada práctica empiece y termine en una sentada, y dejar el ejemplo resuelto para comparar al final, no antes.
+
+De tus respuestas
+
+03
+
+Lo que elegiste para el próximo mes: ver tus opciones
+
+Para los próximos tres meses elegiste «Primero entender qué está cambiando», y para el próximo mes, «Una visión más clara de mis opciones». Un primer paso útil es poder describir con precisión qué haces hoy; tu mapa de tareas lo ordena a partir de lo que marcaste.
+
+De tus respuestas
+
+1 hallazgo más está en tu programa completo.
+
+03
+
+Tu punto de partida
+
+Lo que dijiste de ti y lo que observamos en las actividades cortas, lado a lado. Son evidencias distintas, por eso no las mezclamos.
+
+Lo que dijiste
+Los ejercicios suponen que manejas documentos y hojas de cálculo por tu cuenta.
+Tu plan va directo a tus propias tareas.
+Cada ejercicio te da una instrucción lista y muestra para qué sirve cada parte.
+Comprobar va antes de cualquier práctica con tareas.
+Cada ejercicio te recuerda qué queda fuera de la herramienta.
+En la semana 4 guardas como plantilla una cosa que funcionó.
+Lo que observamos · 6 de 6 resueltas
+✓
+Detectar un dato inventado
+Qué muestra
+✓
+Revisar una suma
+Qué muestra
+✓
+Reconocer qué no pegar
+Qué muestra
+✓
+Preguntar de dónde sale una cifra
+Qué muestra
+✓
+Elegir la instrucción más útil
+Qué muestra
+✓
+Decidir qué no delegar
+Qué muestra
+
+Una respuesta correcta significa que resolviste ese caso, no que domines toda la habilidad.
+
+04
+
+Tus objetivos
+PARA LOS PRÓXIMOS TRES MESES
+primero entender qué está cambiando
+ESTE MES VALDRÍA LA PENA SI LOGRAS
+una visión más clara de tus opciones
+TU PROYECTO FINAL
+Proyecto: presentación o pieza con brief
+LO QUE TE GUSTARÍA MANEJAR MEJOR
+descubrir posibilidades
+Nos lo contaste de forma voluntaria. Cambia el orden y el tono de tu camino, nunca el precio ni lo que decimos de tus habilidades.
+CÓMO EMPEZAMOS, SEGÚN LO QUE TE FRENÓ
+No sabías para qué usarla: cada unidad empieza con un caso concreto.
+LO QUE SIGUE SIENDO TUYO
+En cada actividad, decidir con tu criterio queda en tus manos. La IA redacta, ordena o revisa; tú decides.
+
+No lo ataste a una profesión. Tu camino usa tus intereses y tu proyecto.
+
+Aplicarlo a una profesión →
+Cambiar tu proyecto
+—
+un informe corto con fuentes comprobadas
+una presentación para comunicar una idea
+un sistema para ordenar información
+el análisis de una tabla, con un gráfico
+una pequeña herramienta que funcione
+un paso repetido que se haga solo, con control
+Actualizar mi camino
+Sobre lo que dijiste que te preocupa
+
+Muchas herramientas cambian partes de las tareas más que trabajos enteros. Una forma útil de mirarlo: anota tus tareas de la semana y marca cuáles incluyen redactar, buscar, resumir o revisar. Ahí vas a notar los cambios primero, y ahí más importa practicar la comprobación.
+
+Cómo se arma este resultado →
+
+05
+
+Tus posibilidades
+
+Tres maneras en que la IA podría ayudarte, ordenadas con tus propias respuestas. Describen opciones para practicar, no lo que ya sabes hacer.
+
+POR DÓNDE EMPEZAR
+
+Crear piezas con un brief y revisarlas
+
+Escribir un brief claro, pedir variantes y elegir con criterios lo que se publica o se envía.
+
+Modo de IA que usa: Creación visual
+
+Por qué para ti: Tus intereses: comunicar y crear · Tus intereses: aprender y enseñar · Tu proyecto: una presentación para comunicar una idea
+
+Unas 2 semanas con tus 30 minutos semanales
+
+TAMBIÉN PARA TI
+
+Plantillas y listas de control reutilizables
+Investigar con fuentes y comparar
+
+La comparación de las tres (esfuerzo, dispositivo, permisos, evidencia) y por qué las otras esperan es parte del programa completo.
+
+Ver las 9 formas de usar la IA →
+
+06
+
+Tu primera experiencia
+
+Una práctica completa, gratis y elegida para ti: Un aviso que se olvidó de algo. Corrige tu respuesta y mira exactamente en qué fijarte.
+
+LABORATORIO · CREACIÓN
+
+Un aviso que se olvidó de algo
+
+Revisar una pieza hecha con IA contra el brief, requisito por requisito.
+
+Unos 6 min
+Contenido en borrador, todavía sin revisión profesional.
+
+Organizas un intercambio de libros en tu barrio y le pediste a un asistente un aviso corto para un grupo de mensajes (datos inventados).
+
+EL MATERIAL (INVENTADO)
+Brief:
+- Evento: intercambio de libros del barrio
+- Fecha y hora: sábado 13, de 10 a 13
+- Lugar: Biblioteca Popular Los Álamos
+- Tono: cálido y simple
+- Máximo 45 palabras
+- Sin pedir dinero: es gratuito
+LO QUE RESPONDIÓ LA IA
+
+EJEMPLO PREPARADO POR FUTURO, NO ES UNA RESPUESTA DE IA EN VIVO
+
+¡Intercambio de libros del barrio! Este sábado 13, de 10 a 13, trae los libros que ya leíste y llévate otros nuevos. Es gratis y abierto a todas las edades. ¡Te esperamos!
+¿Qué requisito del brief no cumple el aviso?
+Elige una.
+No dice el lugar.
+Pasa las 45 palabras.
+Pide dinero.
+Le falta la hora.
+Corregir mi respuesta
+Prueba Prompt Studio
+Una instrucción armada para tu caso. Cambia los campos y cópiala.
+
+07
+
+Tu camino
+
+Tu mapa: qué va primero, qué vas a practicar y adónde lleva. Puedes ver cada paso; el contenido de cada uno se abre con el programa.
+
+13 unidades
+unas 9 semanas a tu ritmo
+Termina con: Proyecto: presentación o pieza con brief
+
+El mapa de tu camino
+Cada círculo es una unidad. Las líneas muestran qué va antes de qué. Toca una para ver por qué está.
+SEMANA 1
+Qué compartir con un
+asistente y qué no
+SEMANA 1
+Cuándo no confiar en una
+respuesta
+MOSTRADO EN TU EVALUACIÓN
+Comprobar antes de usar
+SEMANA 2
+Una instrucción
+completa: objetivo, con…
+SEMANA 2
+Brief creativo y
+variaciones
+SEMANA 3
+Revisar un texto:
+hechos, tono y promesas
+SEMANA 4
+Imágenes generadas:
+derechos y representaci…
+SEMANA 5
+Pedir preguntas
+aclaratorias y mejorar…
+SEMANA 6
+Formular la pregunta de
+investigación
+SEMANA 7
+Aprender un tema nuevo
+con IA sin quedarte con…
+SEMANA 6
+Cálculos con control:
+recalcular lo que dice…
+SEMANA 9
+De una tabla a un
+gráfico honesto
+PROYECTO FINAL
+Proyecto: presentación o
+pieza con brief
+Hecho
+Mostrado en tu evaluación
+Disponible ahora
+Más adelante
+Opcional
+Hacia el día 30
+
+7 unidades
+
+Qué compartir con un asistente y qué no
+Tu lista de «nunca pegar» con los siete datos clasificados y el pedido anonimizado listo para reutilizar.
+Cuándo no confiar en una respuesta
+Tus tres señales de alerta y la instrucción «responde solo con este texto, con citas», lista para reutilizar.
+Comprobar antes de usar
+El resumen con una marca al lado de cada frase y una versión corregida lista para enviar.
+
+y 4 más
+
+Hacia el día 60
+
+5 unidades
+
+Pedir preguntas aclaratorias y mejorar en dos vueltas
+Un intercambio de dos vueltas (preguntas, respuestas, comentarios, agenda mejorada) y una línea sobre qué tipo de comentario funcionó.
+Formular la pregunta de investigación
+Una pregunta de investigación en una frase, con lo que abarca, lo que deja afuera y las fuentes que vas a usar.
+Aprender un tema nuevo con IA sin quedarte con errores
+Una nota de aprendizaje de una página: lo que aprendiste, la afirmación falsa que detectaste, tus totales y dos cosas para confirmar.
+
+y 2 más
+
+Hacia el día 90
+
+1 unidad
+
+De una tabla a un gráfico honesto
+Un gráfico honesto con su título y una nota con el cambio exacto, más la versión que exagera para comparar.
+
+Las fechas dependen del tiempo que de verdad tengas. Son una guía, no una promesa.
+
+Un laboratorio de tu programa, por dentro
+
+El objetivo y los pasos. El material y las correcciones se abren con el programa.
+
+Brief creativo y variaciones — Escribir un brief breve y obtener tres variaciones distintas que usen solo datos del brief, y después elegir una con una razón.
+
+Lee el brief: los datos, el público, el tono y lo que hay que evitar.
+Envía la instrucción de abajo, que pide tres ángulos distintos.
+Revisa cada variación contra el brief: ¿cada uno de sus datos aparece en él?
+Descarta cualquier variación con un superlativo, una afirmación de salud o un dato inventado.
+Elige una y escribe en una frase por qué le sirve al público.
+Seguir, si te sirve
+
+Tu resultado y tu primera práctica siguen gratis. Si quieres el camino completo, hay una opción.
+
+Seguir gratis
+
+USD 0
+
+Tu resultado básico y la práctica siguen disponibles sin pagar.
+
+AI Future
+
+14,99 US$
+
+Pago único · No es una suscripción.
+
+Todo lo de Identity Pro
+Tu camino: unidades, prácticas con devolución y un proyecto final
+AI Control Center y Prompt Studio dentro de tu programa
+Progreso que retomas en cualquier dispositivo
+Correo para el comprobante y para recuperar el acceso
+Comprar AI Future
+
+Devolución dentro de 14 días si no te sirve.
+
+Informe completo para imprimir →
+
+# OFERTA DESPUÉS DE ai_future
+Seguir, si te sirve
+
+Ya tienes el programa completo.
+
+Abrir mi programa →
+Abrir mi análisis ampliado
+
+# IDENTITY PRO (ai_future)
+IDENTITY PRO · ANÁLISIS AMPLIADO
+
+Tu análisis ampliado
+
+Decisiones para actuar: qué oportunidad primero y por qué, qué hacer con lo que te frena y una lista para volver a usar.
+
+Perfil Creador
+
+Describe tus respuestas y actividades. No es un diagnóstico, una evaluación psicológica validada ni un pronóstico laboral. Los tiempos estimados no son ahorros medidos.
+
+Tus tres oportunidades, comparadas
+
+Cada criterio sale de una respuesta o de una actividad. Nada de esto es un porcentaje de personalidad.
+
+POR DÓNDE EMPEZAR
+
+Crear piezas con un brief y revisarlas
+
+Escribir un brief claro, pedir variantes y elegir con criterios lo que se publica o se envía.
+
+Modo de IA que usa: Creación visual
+
+COINCIDE CON LO QUE DIJISTE
+Alta — Tus intereses: comunicar y crear · Tus intereses: aprender y enseñar · Tu proyecto: una presentación para comunicar una idea
+ESFUERZO
+Unas 2 semanas con tus 30 minutos semanales
+TU DISPOSITIVO
+Funciona con lo que tienes
+PERMISOS
+Solo con datos inventados
+LO QUE OBSERVAMOS
+Sin evaluar en las actividades
+
+2
+
+Plantillas y listas de control reutilizables
+
+Convertir lo que haces seguido en una instrucción o una lista que puedes volver a usar y revisar.
+
+Modo de IA que usa: Consulta rápida
+
+COINCIDE CON LO QUE DIJISTE
+Media — Tus intereses: comunicar y crear
+ESFUERZO
+Unas 2 semanas con tus 30 minutos semanales
+TU DISPOSITIVO
+Funciona con lo que tienes
+PERMISOS
+Solo con datos inventados
+LO QUE OBSERVAMOS
+Sin evaluar en las actividades
+
+Espera: coincidió con menos de tus respuestas.
+
+3
+
+Investigar con fuentes y comparar
+
+Hacer buenas preguntas, pedir fuentes y comparar lo que dicen antes de quedarte con una respuesta.
+
+Modo de IA que usa: Investigación con fuentes
+
+COINCIDE CON LO QUE DIJISTE
+Media — Tus intereses: aprender y enseñar
+ESFUERZO
+Unas 3 semanas con tus 30 minutos semanales
+TU DISPOSITIVO
+Funciona con lo que tienes
+PERMISOS
+Solo con datos inventados
+LO QUE OBSERVAMOS
+En las actividades comprobaste bien respuestas de IA
+
+Espera: coincidió con menos de tus respuestas.
+
+Tu plan de arranque: tres acciones pequeñas
+
+En este orden. Cada una tiene un tiempo y un resultado visible.
+
+Haz la práctica «Un aviso que se olvidó de algo» y guarda su lista de control. 10 min
+Completa la unidad «Brief creativo y variaciones». 15 min
+Adapta la lista de control de abajo a una tarea tuya y úsala una vez. 15 min
+Tu barrera, convertida en un paso práctico
+
+Dijiste que lo más difícil fue no saber para qué usarla.
+
+Empieza por tu primera oportunidad: es una tarea concreta, con material inventado, elegida con tus respuestas.
+
+Tu lista de control
+
+Armada con tu primera oportunidad y tus permisos. Edítala y guárdala.
+
+Lista de control (editable)
+
+Copiar
+
+Qué sabemos, qué no sabemos y qué puedes probar
+
+UNA LECTURA DE TUS RESPUESTAS
+
+Qué sabemos
+Una manera de trabajar aparece más que las otras en tus respuestas a las situaciones. (Perfil Creador)
+Qué no sabemos
+Si trabajas así en todos los contextos, o si responderías igual dentro de un mes. Una preferencia no es una habilidad.
+Qué puedes probar
+Haz la primera actividad de tu primera oportunidad y fíjate si te resulta natural o forzada.
+
+En una situación elegiste: «En hacer algo que no existía: un material, una idea, una forma nueva de presentar algo.» · En una situación elegiste: «Busco una imagen, una comparación o una historia que lo haga fácil de recordar.» · En una situación elegiste: «Haber hecho algo con mi sello, distinto de lo habitual.» · En una situación elegiste: «Replantearlo desde un ángulo completamente distinto.»
+
+LO QUE HICISTE EN UNA ACTIVIDAD
+
+Qué sabemos
+En las tres actividades de comprobación detectaste el problema de la respuesta de la IA.
+Qué no sabemos
+Cómo compruebas con tu propio material y con poco tiempo: las actividades son cortas e inventadas.
+Qué puedes probar
+Practica «Detectar un dato inventado» con una tabla parecida a las reales antes de usar IA con datos reales.
+
+LO QUE NOS DIJISTE
+
+Qué sabemos
+Lo que dijiste que quieres conseguir y el resultado que te gustaría mostrar.
+Qué no sabemos
+Si ese objetivo seguirá igual después de unas semanas de práctica.
+Qué puedes probar
+Escribe en una línea cómo sería un buen resultado dentro de un mes y compáralo con tu proyecto.
+
+Tu objetivo: primero entender qué está cambiando · Lo que quieres ganar: una visión más clara de tus opciones · Tu proyecto: una presentación para comunicar una idea
+
+LO QUE NOS DIJISTE
+
+Qué sabemos
+El tiempo, el dispositivo, el permiso y el presupuesto que declaraste: el plan los respeta.
+Qué no sabemos
+Las reglas reales de tu organización: solo sabemos lo que nos dijiste.
+Qué puedes probar
+Si no sabes qué puedes usar, pregunta antes de practicar con datos reales; mientras tanto, usa casos inventados.
+
+Tiempo por semana: 30 min · Dispositivo: celular y computadora · Permiso para usar IA: no estoy seguro/a · Presupuesto: solo herramientas gratis
+
+LO QUE NOS DIJISTE
+
+Qué sabemos
+Dijiste que lo más difícil fue no saber para qué usarla.
+Qué no sabemos
+Si esta es la única barrera: es la que elegiste.
+Qué puedes probar
+Prueba la estrategia de abajo durante dos semanas y fíjate si cambia algo.
+
+Lo que dificultó empezar: No sabías para qué usarla: cada unidad empieza con un caso concreto.
+
+Una opción fuera de tu tendencia
+
+No salió primera con tus respuestas, pero usa otras fortalezas. Vale la pena mirarla si quieres variedad.
+
+Automatizar un traspaso repetido
+
+Diseñar un paso que hoy copias a mano (de un formulario a una hoja, por ejemplo) con sus controles y su salida.
+
+Todo lo que muestran tus respuestas
+
+Cada observación, con las respuestas de las que sale y qué hacer con ella.
+
+Las reglas de tu trabajo no están claras: aclararlas va primero
+
+Dijiste que en tu trabajo se usan herramientas de IA, pero que las reglas no están claras. Con reglas poco claras, puedes romper una sin saberlo. Hasta que alguien te las confirme por escrito, practica solo con material inventado.
+
+Herramientas de IA en tu trabajo: Se usan, pero las reglas no están claras
+
+Qué hacer: Hasta que las reglas estén claras, tu plan y tu ruta de 90 días mantienen la práctica con casos inventados.
+
+Prefieres aprender probando, en ratos cortos
+
+Dijiste que prefieres probar por tu cuenta y que tienes este tiempo: «Unos 30 minutos por semana». Con eso, conviene que cada práctica empiece y termine en una sentada, y dejar el ejemplo resuelto para comparar al final, no antes.
+
+Cómo prefieres aprender: Probando yo, paso a paso · Tiempo que tienes por semana: Unos 30 minutos por semana
+
+Qué hacer: Tu plan de 4 semanas está ajustado a ese tiempo, y puedes cambiarlo cuando quieras.
+
+Lo que elegiste para el próximo mes: ver tus opciones
+
+Para los próximos tres meses elegiste «Primero entender qué está cambiando», y para el próximo mes, «Una visión más clara de mis opciones». Un primer paso útil es poder describir con precisión qué haces hoy; tu mapa de tareas lo ordena a partir de lo que marcaste.
+
+Qué quieres de los próximos tres meses: Primero entender qué está cambiando · Qué haría que el próximo mes valga la pena: Una visión más clara de mis opciones
+
+Qué hacer: El repaso de la semana 4 de tu plan vuelve sobre ese objetivo, para que lo compares con lo que pasó.
+
+Tu fortaleza más marcada, y la parte que no se delega
+
+De las fortalezas que te preguntamos, la que marcaste más alto (cuentan contigo para eso seguido o más) es esta: explicar, calmar o convencer. Ese trabajo pasa entre personas: un asistente puede ayudarte a preparar qué decir, pero la conversación la tienes tú.
+
+Explicar, calmar o convencer: Seguido
+
+Qué hacer: Cada tarjeta de tarea de tu programa marca qué parte queda en tus manos.
+
+← Volver a mi resultado
+Abrir mi programa →
+Cómo se arma este resultado

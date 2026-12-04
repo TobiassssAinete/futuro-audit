@@ -1,0 +1,48 @@
+# FUTURO — Identity & Future (auditoría)
+
+Commit 5b474fe0840959cd1c45ac5fa5232025e3cbe954. Contenido ficticio y en borrador. Venta apagada; las compras de las capturas son de la pasarela de prueba local.
+
+## Empieza aquí
+- docs/IMPLEMENTATION_STATUS.md
+- docs/TEST_MATRIX.md
+- docs/DECISION_LOG.md
+- docs/EVIDENCE.md
+- docs/HUMAN_GATES.md
+- data/personas-identity.json
+- data/offers-and-access.json
+- data/instrument-air-6.json
+- data/labs-with-answers.json
+
+## Pantallas (HTML)
+- pages/T04-es-390-00-sincerity.html
+- pages/T04-es-390-01-path.html
+- pages/T04-es-390-02-question.html
+- pages/T04-es-390-03-result-full.html
+- pages/T04-es-390-03-result.html
+- pages/T04-es-390-10-identity-pro-identity_pro.html
+- pages/T04-es-390-10-identity-pro-upgrade.html
+- pages/T12-en-1440-00-sincerity.html
+- pages/T12-en-1440-01-path.html
+- pages/T12-en-1440-02-question.html
+- pages/T12-en-1440-03-result-full.html
+- pages/T12-en-1440-03-result.html
+- pages/T12-en-1440-10-identity-pro-identity_pro.html
+- pages/T11-es-390-00-sincerity.html
+- pages/T11-es-390-01-path.html
+- pages/T11-es-390-02-question.html
+- pages/T11-es-390-03-result-full.html
+- pages/T11-es-390-03-result.html
+- pages/T11-es-390-10-identity-pro-ai_future.html
+
+## Texto visible
+- text/T03-en-390.txt
+- text/T04-en-1440.txt
+- text/T04-es-390.txt
+- text/T09-es-390.txt
+- text/T11-es-390.txt
+- text/T12-en-1440.txt
+- text/T12-es-320.txt
+- text/T12-es-360.txt
+- text/T12-es-430.txt
+- text/T12-es-768.txt
+- text/T17-es-390.txt

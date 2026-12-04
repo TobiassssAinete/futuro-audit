@@ -1,0 +1,314 @@
+# T09 — Responde «No sé» casi siempre, decide después (persona ficticia)
+
+# PREGUNTAS (33)
+depth, situation, ws_problem, ws_afternoon, ws_explain, ws_tool, ws_enjoy, ws_team, ws_setback, ws_add, ws_x1, ws_x2, ws_x3, ws_x4, interests, project, dg_docs, dg_check, ai_use, ai_privacy, ck_invented, ck_math, ck_privacy, ck_brief, minutes, permission, device, budget, goal, win, motive, barrier, concern
+
+# RESULTADO
+TU RESULTADO
+
+0
+situaciones respondidas
+0/4
+actividades cortas resueltas
+Lo decido después
+30′
+por semana
+Hacer tu primera práctica
+↓
+1
+Tu forma de trabajar
+2
+Lo que muestran tus respuestas
+3
+Tu punto de partida
+4
+Tus objetivos
+5
+Tus posibilidades
+6
+Tu primera experiencia
+7
+Tu camino
+
+01
+
+Tu forma de trabajar
+Todavía no hay un patrón claro
+
+Tus respuestas se reparten entre varios estilos, así que no nombramos uno. Es un resultado válido: tu camino se arma con tus objetivos, tus actividades y tus condiciones.
+
+Una descripción educativa basada en tus respuestas, no un test de personalidad. Dice por dónde sueles empezar, no en qué eres bueno/a.
+
+02
+
+Lo que muestran tus respuestas
+
+Cada hallazgo dice qué respondiste, qué inferimos (con cuidado) y qué hacer con eso.
+
+01
+
+Lo que todavía no sabes, y por qué importa decirlo
+
+Respondiste «No sé» en 4 preguntas: con qué frecuencia usas un asistente de IA; reconocer qué no pegar en una herramienta de IA; herramientas de IA en tu trabajo; comprobar si una fuente es confiable. No cuenta en tu contra ni se convirtió en un cero. Sí marca puntos que conviene averiguar antes de apoyarte en ellos.
+
+De tus respuestas
+
+03
+
+Tu punto de partida
+
+Lo que dijiste de ti y lo que observamos en las actividades cortas, lado a lado. Son evidencias distintas, por eso no las mezclamos.
+
+Lo que dijiste
+Los ejercicios incluyen la ayuda paso a paso, por si acaso.
+Antes de tu primer ejercicio con tareas, tu plan incluye una sesión guiada breve.
+Cada ejercicio te da una instrucción lista.
+Comprobar va antes de cualquier práctica con tareas.
+Tu primer paso es tu lista de «nunca pegar».
+En la semana 4 guardas como plantilla una cosa que funcionó.
+Lo que observamos · 0 de 4 resueltas
+–
+Detectar un dato inventado
+Sin observar (respondiste «No sé» o no se preguntó)
+–
+Revisar una suma
+Sin observar (respondiste «No sé» o no se preguntó)
+–
+Reconocer qué no pegar
+Sin observar (respondiste «No sé» o no se preguntó)
+–
+Elegir la instrucción más útil
+Sin observar (respondiste «No sé» o no se preguntó)
+
+Una respuesta correcta significa que resolviste ese caso, no que domines toda la habilidad.
+
+04
+
+Tus objetivos
+TU PROYECTO FINAL
+Proyecto: informe corto con fuentes contrastadas
+No elegiste uno, así que te proponemos uno. Puedes cambiarlo.
+
+No lo ataste a una profesión. Tu camino usa tus intereses y tu proyecto.
+
+Aplicarlo a una profesión →
+Cambiar tu proyecto
+—
+un informe corto con fuentes comprobadas
+una presentación para comunicar una idea
+un sistema para ordenar información
+el análisis de una tabla, con un gráfico
+una pequeña herramienta que funcione
+un paso repetido que se haga solo, con control
+Actualizar mi camino
+Sobre lo que dijiste que te preocupa
+
+Muchas herramientas cambian partes de las tareas más que trabajos enteros. Una forma útil de mirarlo: anota tus tareas de la semana y marca cuáles incluyen redactar, buscar, resumir o revisar. Ahí vas a notar los cambios primero, y ahí más importa practicar la comprobación.
+
+Cómo se arma este resultado →
+
+05
+
+Tus posibilidades
+
+Tres maneras en que la IA podría ayudarte, ordenadas con tus propias respuestas. Describen opciones para practicar, no lo que ya sabes hacer.
+
+POR DÓNDE EMPEZAR
+
+Revisar registros y documentos sin inventar datos
+
+Usar la IA para encontrar campos vacíos, contradicciones y datos que no están en la fuente, y decidir tú qué se corrige.
+
+Modo de IA que usa: Archivos y documentos
+
+Por qué para ti: Tus intereses: investigar y entender datos
+
+Unas 3 semanas con tus 30 minutos semanales
+
+TAMBIÉN PARA TI
+
+Investigar con fuentes y comparar
+Preparar decisiones con criterios
+
+La comparación de las tres (esfuerzo, dispositivo, permisos, evidencia) y por qué las otras esperan está en el análisis ampliado.
+
+Ver las 9 formas de usar la IA →
+
+06
+
+Tu primera experiencia
+
+Una práctica completa, gratis y elegida para ti: Tres espacios y una recomendación apurada. Corrige tu respuesta y mira exactamente en qué fijarte.
+
+LABORATORIO · PENSAMIENTO ASISTIDO
+
+Tres espacios y una recomendación apurada
+
+Comprobar una recomendación de la IA contra todos los requisitos dados, no solo el más visible.
+
+Unos 8 min
+Contenido en borrador, todavía sin revisión profesional.
+
+Quieres dar un taller para 7 personas, con un presupuesto de USD 35 y acceso para silla de ruedas. Le pediste a un asistente que elija entre tres espacios (datos inventados).
+
+EL MATERIAL (INVENTADO)
+Requisitos: 7 personas · hasta USD 35 · acceso para silla de ruedas obligatorio.
+ESPACIO	COSTO	CAPACIDAD	ACCESO PARA SILLA DE RUEDAS
+A	USD 30	8	Sí
+B	USD 25	5	No informado
+C	USD 40	12	Sí
+
+Descargar la tabla (CSV, datos inventados)
+
+LO QUE RESPONDIÓ LA IA
+
+EJEMPLO PREPARADO POR FUTURO, NO ES UNA RESPUESTA DE IA EN VIVO
+
+Te recomiendo el espacio B: es el más económico (USD 25) y es accesible, así que cumple con todo lo que necesitas.
+¿Qué está mal en la recomendación? Marca todo lo que aplique.
+Puede haber más de una. Elige todas las que correspondan.
+B no alcanza: tiene capacidad para 5 y son 7 personas.
+Afirma que B es accesible, pero la tabla dice «No informado».
+A supera el presupuesto.
+C sería mejor porque tiene más capacidad.
+Corregir mi respuesta
+Prueba Prompt Studio
+Una instrucción armada para tu caso. Cambia los campos y cópiala.
+
+07
+
+Tu camino
+
+Tu mapa: qué va primero, qué vas a practicar y adónde lleva. Puedes ver cada paso; el contenido de cada uno se abre con el programa.
+
+13 unidades
+unas 10 semanas a tu ritmo
+Termina con: Proyecto: informe corto con fuentes contrastadas
+
+El mapa de tu camino
+Cada círculo es una unidad. Las líneas muestran qué va antes de qué. Toca una para ver por qué está.
+SEMANA 1
+Tu primer intercambio
+con un asistente de IA
+SEMANA 1
+Qué compartir con un
+asistente y qué no
+SEMANA 2
+Cuándo no confiar en una
+respuesta
+SEMANA 3
+Comprobar antes de usar
+SEMANA 2
+Una instrucción
+completa: objetivo, con…
+SEMANA 4
+Descomponer un problema
+ambiguo
+SEMANA 5
+Comparar alternativas
+con criterios
+SEMANA 6
+Formular la pregunta de
+investigación
+SEMANA 7
+Fuente primaria, autor y
+fecha
+SEMANA 8
+Extraer datos de un
+documento sin inventar
+SEMANA 10
+Comparar dos versiones
+de un documento
+SEMANA 6
+Cálculos con control:
+recalcular lo que dice…
+PROYECTO FINAL
+Proyecto: informe corto
+con fuentes contrastadas
+OPCIONAL
+Datos faltantes,
+unidades y totales enga…
+OPCIONAL
+De una tabla a un
+gráfico honesto
+Hecho
+Mostrado en tu evaluación
+Disponible ahora
+Más adelante
+Opcional
+Hacia el día 30
+
+6 unidades
+
+Tu primer intercambio con un asistente de IA
+Los cinco puntos del asistente con tu marca al lado de cada uno, la corrección que enviaste y una línea sobre qué hizo bien y qué corregiste.
+Qué compartir con un asistente y qué no
+Tu lista de «nunca pegar» con los siete datos clasificados y el pedido anonimizado listo para reutilizar.
+Cuándo no confiar en una respuesta
+Tus tres señales de alerta y la instrucción «responde solo con este texto, con citas», lista para reutilizar.
+
+y 3 más
+
+Hacia el día 60
+
+6 unidades
+
+Comparar alternativas con criterios
+Una matriz de decisión con las cuentas, el resultado con dos juegos de pesos y dos supuestos para confirmar.
+Formular la pregunta de investigación
+Una pregunta de investigación en una frase, con lo que abarca, lo que deja afuera y las fuentes que vas a usar.
+Fuente primaria, autor y fecha
+Una ficha de fuentes (autor, fecha, primaria o secundaria, cita exacta) y una versión precisa de la afirmación.
+
+y 3 más
+
+Hacia el día 90
+
+1 unidad
+
+Comparar dos versiones de un documento
+Una tabla de diferencias en tres columnas, los dos totales y una pregunta para el proveedor.
+
+Las fechas dependen del tiempo que de verdad tengas. Son una guía, no una promesa.
+
+Un laboratorio de tu programa, por dentro
+
+El objetivo y los pasos. El material y las correcciones se abren con el programa.
+
+Descomponer un problema ambiguo — Reformular un problema vago en una frase, dividirlo en subpreguntas y decir qué datos responden cada una antes de buscar soluciones.
+
+Lee la situación y los datos. Todavía no pienses en soluciones.
+Escribe el problema en una frase: qué cambió, desde cuándo y cómo lo sabes.
+Envía la instrucción de abajo y obtén de cuatro a seis subpreguntas.
+Para cada subpregunta, marca si los datos del material la responden o si falta algo.
+Elige la subpregunta por la que empezarías y escribe qué necesitarías para responderla esta semana.
+Seguir, si te sirve
+
+Tu resultado y tu primera práctica siguen gratis. Si quieres más, hay dos opciones; ninguna es obligatoria.
+
+El análisis ampliado necesita un poco más de evidencia (ver abajo). El resultado gratis y el programa siguen disponibles.
+
+Responder al menos 6 de las situaciones de trabajo
+Hacer al menos 3 de las actividades breves
+Decir qué quieres conseguir
+Seguir gratis
+
+USD 0
+
+Tu resultado básico y la práctica siguen disponibles sin pagar.
+
+AI Future
+
+14,99 US$
+
+Precio previsto · No es una suscripción.
+
+Todo lo de Identity Pro
+Tu camino: unidades, prácticas con devolución y un proyecto final
+AI Control Center y Prompt Studio dentro de tu programa
+Progreso que retomas en cualquier dispositivo
+Me interesa AI Future
+
+La venta todavía no está abierta. Puedes dejar una señal de interés (sin correo ni datos): nos ayuda a decidir.
+
+Informe completo para imprimir →
