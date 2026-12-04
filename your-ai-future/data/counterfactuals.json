@@ -1,0 +1,108 @@
+{
+  "T01 vs T02 (misma profesión y nivel, distinta tendencia)": {
+    "T01": {
+      "project": "x-decision",
+      "units": [
+        "f-privacy",
+        "f-limits",
+        "f-verify",
+        "i-brief",
+        "a-calc",
+        "a-missing",
+        "a-chart",
+        "t-compare",
+        "t-decompose",
+        "r-question",
+        "r-sources",
+        "d-extract",
+        "d-compare",
+        "p-checklist",
+        "p-routine",
+        "x-decision"
+      ]
+    },
+    "T02": {
+      "project": "x-organize",
+      "units": [
+        "f-privacy",
+        "f-limits",
+        "f-verify",
+        "i-brief",
+        "t-decompose",
+        "p-checklist",
+        "p-routine",
+        "m-flow",
+        "m-risks",
+        "d-extract",
+        "d-compare",
+        "a-calc",
+        "t-compare",
+        "t-assumptions",
+        "i-iterate",
+        "i-reuse",
+        "x-organize"
+      ]
+    },
+    "onlyT01": [
+      "a-missing",
+      "a-chart",
+      "r-question",
+      "r-sources",
+      "x-decision"
+    ],
+    "onlyT02": [
+      "m-flow",
+      "m-risks",
+      "t-assumptions",
+      "i-iterate",
+      "i-reuse",
+      "x-organize"
+    ]
+  },
+  "T11 vs T12 (sin profesión, Creadora vs Estratega)": {
+    "T11": {
+      "project": "x-communication",
+      "units": [
+        "f-privacy",
+        "f-limits",
+        "f-verify",
+        "i-brief",
+        "c-brief",
+        "c-review",
+        "c-visual",
+        "i-iterate",
+        "r-question",
+        "l-learn",
+        "a-calc",
+        "a-chart",
+        "x-communication"
+      ]
+    },
+    "T12": {
+      "project": "x-decision",
+      "units": [
+        "f-privacy",
+        "f-limits",
+        "f-verify",
+        "i-brief",
+        "t-compare",
+        "a-calc",
+        "a-missing",
+        "a-chart",
+        "t-decompose",
+        "t-assumptions",
+        "r-question",
+        "r-sources",
+        "r-contrast",
+        "x-decision"
+      ]
+    }
+  },
+  "T15 vs T15b (solo cambia la motivación)": {
+    "sameUnits": true,
+    "firstLab": {
+      "T15": "lab-privacy-sort",
+      "T15b": "lab-verify-figures"
+    }
+  }
+}

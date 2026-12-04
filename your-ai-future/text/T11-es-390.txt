@@ -1,0 +1,362 @@
+# T11 — Sin profesión, tendencia Creadora, 30 min (persona ficticia)
+
+# PREGUNTAS (45)
+depth, situation, work_country, ws_problem, ws_afternoon, ws_explain, ws_tool, ws_enjoy, ws_team, ws_setback, ws_add, interests, project, dg_docs, dg_sheets, dg_check, dg_learn, ai_use, ai_brief, ai_verify, ai_privacy, ai_routine, ck_invented, ck_math, ck_privacy, ck_source, ck_brief, ck_human, st_context, st_people, st_quality, st_process, st_practical, minutes, permission, device, style, budget, tools_have, goal, win, motive, barrier, confidence, preserve
+
+# RESULTADO
+TU RESULTADO
+
+Tu forma de trabajar
+
+Perfil Creador
+
+Sueles buscar la versión que todavía no existía.
+
+8
+situaciones respondidas
+6/6
+actividades cortas resueltas
+Sin una profesión
+30′
+por semana
+Hacer tu primera práctica
+↓
+1
+Tu forma de trabajar
+2
+Lo que muestran tus respuestas
+3
+Tu punto de partida
+4
+Tus objetivos
+5
+Tus posibilidades
+6
+Tu primera experiencia
+7
+Tu camino
+
+01
+
+Tu forma de trabajar
+
+En las situaciones que te planteamos, solías fijarte en cómo se cuenta y cómo se muestra algo, y buscar otra forma aunque la habitual sirviera.
+
+Dónde entra la IA
+
+La IA te da muchos puntos de partida en poco tiempo: borradores, variantes, imágenes, formatos. Elegir entre ellos y darles forma sigue siendo tu tarea.
+
+Lo que este estilo suele aportar
+Encontrar la imagen o la historia que hace que una idea quede
+Replantear un problema desde otro ángulo
+Darle al trabajo una voz reconocible
+Para tener presente
+
+Terminar y entregar cuando una idea nueva es más atractiva que la que está en curso.
+
+De qué respuestas sale
+
+Una descripción educativa basada en tus respuestas, no un test de personalidad. Dice por dónde sueles empezar, no en qué eres bueno/a.
+
+02
+
+Lo que muestran tus respuestas
+
+Cada hallazgo dice qué respondiste, qué inferimos (con cuidado) y qué hacer con eso.
+
+01
+
+Las reglas de tu trabajo no están claras: aclararlas va primero
+
+Dijiste que en tu trabajo se usan herramientas de IA, pero que las reglas no están claras. Con reglas poco claras, puedes romper una sin saberlo. Hasta que alguien te las confirme por escrito, practica solo con material inventado.
+
+De tus respuestas
+
+02
+
+Prefieres aprender probando, en ratos cortos
+
+Dijiste que prefieres probar por tu cuenta y que tienes este tiempo: «Unos 30 minutos por semana». Con eso, conviene que cada práctica empiece y termine en una sentada, y dejar el ejemplo resuelto para comparar al final, no antes.
+
+De tus respuestas
+
+03
+
+Lo que elegiste para el próximo mes: ver tus opciones
+
+Para los próximos tres meses elegiste «Primero entender qué está cambiando», y para el próximo mes, «Una visión más clara de mis opciones». Un primer paso útil es poder describir con precisión qué haces hoy; tu mapa de tareas lo ordena a partir de lo que marcaste.
+
+De tus respuestas
+
+1 hallazgo más está en tu programa completo.
+
+03
+
+Tu punto de partida
+
+Lo que dijiste de ti y lo que observamos en las actividades cortas, lado a lado. Son evidencias distintas, por eso no las mezclamos.
+
+Lo que dijiste
+Los ejercicios suponen que manejas documentos y hojas de cálculo por tu cuenta.
+Tu plan va directo a tus propias tareas.
+Cada ejercicio te da una instrucción lista y muestra para qué sirve cada parte.
+Comprobar va antes de cualquier práctica con tareas.
+Cada ejercicio te recuerda qué queda fuera de la herramienta.
+En la semana 4 guardas como plantilla una cosa que funcionó.
+Lo que observamos · 6 de 6 resueltas
+✓
+Detectar un dato inventado
+Qué muestra
+✓
+Revisar una suma
+Qué muestra
+✓
+Reconocer qué no pegar
+Qué muestra
+✓
+Preguntar de dónde sale una cifra
+Qué muestra
+✓
+Elegir la instrucción más útil
+Qué muestra
+✓
+Decidir qué no delegar
+Qué muestra
+
+Una respuesta correcta significa que resolviste ese caso, no que domines toda la habilidad.
+
+04
+
+Tus objetivos
+PARA LOS PRÓXIMOS TRES MESES
+primero entender qué está cambiando
+ESTE MES VALDRÍA LA PENA SI LOGRAS
+una visión más clara de tus opciones
+TU PROYECTO FINAL
+Proyecto: presentación o pieza con brief
+LO QUE TE GUSTARÍA MANEJAR MEJOR
+descubrir posibilidades
+Nos lo contaste de forma voluntaria. Cambia el orden y el tono de tu camino, nunca el precio ni lo que decimos de tus habilidades.
+CÓMO EMPEZAMOS, SEGÚN LO QUE TE FRENÓ
+No sabías para qué usarla: cada unidad empieza con un caso concreto.
+LO QUE SIGUE SIENDO TUYO
+En cada actividad, decidir con tu criterio queda en tus manos. La IA redacta, ordena o revisa; tú decides.
+
+No lo ataste a una profesión. Tu camino usa tus intereses y tu proyecto.
+
+Aplicarlo a una profesión →
+Cambiar tu proyecto
+—
+un informe corto con fuentes comprobadas
+una presentación para comunicar una idea
+un sistema para ordenar información
+el análisis de una tabla, con un gráfico
+una pequeña herramienta que funcione
+un paso repetido que se haga solo, con control
+Actualizar mi camino
+
+05
+
+Tus posibilidades
+
+Tres capacidades que encajan con lo que nos contaste, cada una con lo que produce y por qué está aquí.
+
+Revisar un texto: hechos, tono y promesas
+
+Revisar un borrador en tres pasadas separadas (hechos, promesas, tono) contra una ficha de datos y reescribirlo usando solo lo que la ficha respalda.
+
+Por qué para ti: Tu tendencia Creador suele empezar por aquí. Elegiste «comunicar y crear».
+
+Modo a usar:
+Consulta rápida
+
+Brief creativo y variaciones
+
+Escribir un brief breve y obtener tres variaciones distintas que usen solo datos del brief, y después elegir una con una razón.
+
+Por qué para ti: Tu tendencia Creador suele empezar por aquí. Elegiste «comunicar y crear».
+
+Modo a usar:
+Consulta rápida
+
+Imágenes generadas: derechos y representación
+
+Clasificar pedidos de imágenes en se puede, hay que revisar o no, y escribir una instrucción de imagen que evite personas reales, marcas y estereotipos.
+
+Por qué para ti: Tu tendencia Creador suele empezar por aquí. Elegiste «comunicar y crear».
+
+Modo a usar:
+Creación visual
+
+Ver las 9 formas de usar la IA →
+
+06
+
+Tu primera experiencia
+
+Una práctica completa, gratis y elegida para ti: Variaciones que respetan los datos. Corrige tu respuesta y mira exactamente en qué fijarte.
+
+LABORATORIO · CREACIÓN
+
+Variaciones que respetan los datos
+
+Elegir el texto del volante que sigue el brief sin agregar datos ni promesas.
+
+Unos 5 min
+Contenido en borrador, todavía sin revisión profesional.
+
+La comisión de padres de la Escuela Los Álamos (inventada) organiza una venta de pasteles. Le pediste a un asistente tres versiones del texto del volante a partir de un brief corto. El volante se pega el lunes y la comisión no quiere nada en él que no sea cierto. (Datos inventados.)
+
+Elige el texto que sigue este brief (datos inventados): Venta de pasteles en la Escuela Los Álamos. Sábado 14 de marzo, de 10:00 a 13:00, gimnasio de la escuela. Lo recaudado compra libros para la biblioteca escolar. Precios desde USD 1. Tono amable. Un título y como máximo dos líneas cortas. Nada que no podamos cumplir.
+Sigue el brief: fecha, hora y lugar correctos, dice para qué es el dinero, respeta la extensión, tono amable y no agrega datos ni promesas que no estén en el brief. Elige una.
+
+EJEMPLO PREPARADO POR FUTURO, NO ES UNA RESPUESTA DE IA EN VIVO
+
+Versión A
+¡Un sábado dulce para nuestra biblioteca!
+Venta de pasteles: sábado 14 de marzo, de 10:00 a 13:00, gimnasio de la escuela.
+Desde USD 1. Lo recaudado compra libros para la biblioteca.
+Versión B
+¡La venta de pasteles del año!
+Sábado 14 de marzo, desde las 9:00, gimnasio de la escuela. ¡Y café gratis!
+Desde USD 1 para nuestra biblioteca.
+Versión C
+¡No te lo pierdas, última oportunidad!
+Nuestra biblioteca necesita tu ayuda antes de que sea tarde. Ven el sábado 14 de marzo, de 10:00 a 13:00, al gimnasio de la escuela, trae a tu familia, compra lo más que puedas y comparte este volante con quien conozcas.
+Desde USD 1.
+Corregir mi respuesta
+Prueba Prompt Studio
+Una instrucción armada para tu caso. Cambia los campos y cópiala.
+
+07
+
+Tu camino
+
+Tu mapa: qué va primero, qué vas a practicar y adónde lleva. Puedes ver cada paso; el contenido de cada uno se abre con el programa.
+
+13 unidades
+unas 9 semanas a tu ritmo
+Termina con: Proyecto: presentación o pieza con brief
+
+El mapa de tu camino
+Cada círculo es una unidad. Las líneas muestran qué va antes de qué. Toca una para ver por qué está.
+SEMANA 1
+Qué compartir con un
+asistente y qué no
+SEMANA 1
+Cuándo no confiar en una
+respuesta
+MOSTRADO EN TU EVALUACIÓN
+Comprobar antes de usar
+SEMANA 2
+Una instrucción
+completa: objetivo, con…
+SEMANA 2
+Brief creativo y
+variaciones
+SEMANA 3
+Revisar un texto:
+hechos, tono y promesas
+SEMANA 4
+Imágenes generadas:
+derechos y representaci…
+SEMANA 5
+Pedir preguntas
+aclaratorias y mejorar…
+SEMANA 6
+Formular la pregunta de
+investigación
+SEMANA 7
+Aprender un tema nuevo
+con IA sin quedarte con…
+SEMANA 6
+Cálculos con control:
+recalcular lo que dice…
+SEMANA 9
+De una tabla a un
+gráfico honesto
+PROYECTO FINAL
+Proyecto: presentación o
+pieza con brief
+Hecho
+Mostrado en tu evaluación
+Disponible ahora
+Más adelante
+Opcional
+Hacia el día 30
+
+7 unidades
+
+Qué compartir con un asistente y qué no
+Tu lista de «nunca pegar» con los siete datos clasificados y el pedido anonimizado listo para reutilizar.
+Cuándo no confiar en una respuesta
+Tus tres señales de alerta y la instrucción «responde solo con este texto, con citas», lista para reutilizar.
+Comprobar antes de usar
+El resumen con una marca al lado de cada frase y una versión corregida lista para enviar.
+
+y 4 más
+
+Hacia el día 60
+
+5 unidades
+
+Pedir preguntas aclaratorias y mejorar en dos vueltas
+Un intercambio de dos vueltas (preguntas, respuestas, comentarios, agenda mejorada) y una línea sobre qué tipo de comentario funcionó.
+Formular la pregunta de investigación
+Una pregunta de investigación en una frase, con lo que abarca, lo que deja afuera y las fuentes que vas a usar.
+Aprender un tema nuevo con IA sin quedarte con errores
+Una nota de aprendizaje de una página: lo que aprendiste, la afirmación falsa que detectaste, tus totales y dos cosas para confirmar.
+
+y 2 más
+
+Hacia el día 90
+
+1 unidad
+
+De una tabla a un gráfico honesto
+Un gráfico honesto con su título y una nota con el cambio exacto, más la versión que exagera para comparar.
+
+Las fechas dependen del tiempo que de verdad tengas. Son una guía, no una promesa.
+
+Tu programa completo
+
+Lo que ves arriba ya es tuyo. El programa convierte el mapa en práctica: cada unidad con su material, su laboratorio y su devolución.
+
+Gratis, ahora
+Tu forma de trabajar y lo que muestran tus respuestas
+Tu punto de partida, con lo que observamos
+El mapa de tu camino y tus prioridades
+Un laboratorio completo con devolución
+El AI Control Center y una instrucción de Prompt Studio
+Con el programa
+Cada unidad de tu camino: pasos, material inventado, instrucción completa y cómo saber que salió bien
+Todos los laboratorios con devolución, reintentos y un caso nuevo para transferirlo
+Prompt Studio: todas tus plantillas, guardadas y reutilizables
+Tu proyecto final con rúbrica (autoevaluación, rotulada como tal)
+Pantalla Hoy, progreso y tu camino recalculado si cambia tu tiempo
+
+Armado con tus respuestas, no es un curso genérico.
+
+Un laboratorio de tu programa, por dentro
+
+El objetivo y los pasos. El material y las correcciones se abren con el programa.
+
+Revisar un texto: hechos, tono y promesas — Revisar un borrador en tres pasadas separadas (hechos, promesas, tono) contra una ficha de datos y reescribirlo usando solo lo que la ficha respalda.
+
+Lee la ficha de datos y después el borrador.
+Primera pasada, hechos: subraya cada frase que no coincide con la ficha.
+Segunda pasada, promesas: marca lo que garantiza un resultado o mete una presión que la oferta no respalda.
+Tercera pasada, tono: ¿a una persona ocupada le resultaría claro y respetuoso?
+Envía la instrucción de abajo, compara su revisión con la tuya y quédate con la versión que firmarías.
+
+Precio previsto: USD 14,99, pago único, sin suscripción.
+
+Algunas actividades sugieren una herramienta de IA externa; todas tienen una opción gratuita, y todo se puede practicar dentro de FUTURO con material inventado.
+
+No es un certificado, ni una garantía de empleo, ni una predicción sobre tu trabajo.
+
+La venta todavía no está abierta: hoy no se puede pagar. Si te interesa, avísanos; no pedimos ningún dato.
+
+Me interesaría
+
+Informe completo para imprimir →

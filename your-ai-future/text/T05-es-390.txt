@@ -1,0 +1,373 @@
+# T05 — Vendedor, tendencia Conector, 60 min (persona ficticia)
+
+# PREGUNTAS (59)
+depth, years, situation, work_country, t:sales-rep:t1, t:sales-rep:t2, t:sales-rep:t3, t:sales-rep:t4, t:sales-rep:t5, t:sales-rep:t6, t:sales-rep:t7, t:sales-rep:t8, focus, ws_problem, ws_afternoon, ws_explain, ws_tool, ws_enjoy, ws_team, ws_setback, ws_add, ws_x1, ws_x2, ws_x3, ws_x4, interests, project, dg_docs, dg_sheets, dg_check, dg_learn, ai_use, ai_brief, ai_verify, ai_privacy, ai_routine, ck_invented, ck_math, ck_privacy, ck_source, ck_brief, ck_human, st_context, st_people, st_quality, st_process, st_practical, minutes, permission, device, style, budget, tools_have, goal, win, motive, barrier, confidence, preserve
+
+# RESULTADO
+TU RESULTADO
+
+Tu forma de trabajar: entre dos
+
+Perfil Conector y Explorador
+
+Tus respuestas apuntan a los dos con el mismo peso. Mostramos los dos en vez de forzar uno.
+
+12
+situaciones respondidas
+6/6
+actividades cortas resueltas
+Mi trabajo o profesión
+60′
+por semana
+Hacer tu primera práctica
+↓
+1
+Tu forma de trabajar
+2
+Lo que muestran tus respuestas
+3
+Tu punto de partida
+4
+Tus objetivos
+5
+Tus posibilidades
+6
+Tu primera experiencia
+7
+Tu camino
+
+01
+
+Tu forma de trabajar
+
+En las situaciones que te planteamos, solías empezar por entender quién está involucrado y qué necesita cada uno. Para este estilo, una solución que nadie adopta todavía no es una solución.
+
+Sueles aprender explorando.
+
+Dónde entra la IA
+
+La IA puede ayudarte a preparar: ordenar un mensaje, probar un tono, anticipar preguntas. La conversación sigue siendo entre personas, que es donde este estilo suele poner la atención.
+
+Lo que este estilo suele aportar
+Explicar de modo que la otra persona entienda de verdad
+Calmar una conversación tensa
+Lograr que la gente avance junta
+Para tener presente
+
+Cuidar lo que te cuentan: lo que te confió un colega o un cliente no es material para una herramienta.
+
+De qué respuestas sale
+
+Una descripción educativa basada en tus respuestas, no un test de personalidad. Dice por dónde sueles empezar, no en qué eres bueno/a.
+
+02
+
+Lo que muestran tus respuestas
+
+Cada hallazgo dice qué respondiste, qué inferimos (con cuidado) y qué hacer con eso.
+
+01
+
+Usas la IA seguido; comprobarla por tu cuenta, todavía no
+
+Dijiste que usas un asistente todas las semanas o más, y que comprobar sus respuestas contra una fuente todavía no lo haces por tu cuenta. Con esa combinación, un error de la IA puede terminar en tu trabajo sin que nadie lo note, porque la respuesta sonaba segura. La solución no es usarla menos: es sumar una comprobación corta y fija antes de usar una respuesta.
+
+De tus respuestas
+
+02
+
+En tus tareas frecuentes, la IA ayudaría sobre todo si alguien verifica
+
+De las 6 tareas que marcaste como semanales o diarias, en 2 un asistente podría preparar una primera versión, en 3 podría ayudar si alguien verifica y 1 depende de estar presente. En ese tipo de tarea, ahorrar tiempo solo vale si el paso de comprobar queda en tus manos. Cómo se clasifica cada tarea es una propuesta editorial de FUTURO, todavía en revisión; lo que tú dijiste es solo con qué frecuencia la haces.
+
+De tus respuestas
+
+4 hallazgos más están en tu programa completo.
+
+03
+
+Tu punto de partida
+
+Lo que dijiste de ti y lo que observamos en las actividades cortas, lado a lado. Son evidencias distintas, por eso no las mezclamos.
+
+Lo que dijiste
+Los ejercicios suponen que manejas documentos y hojas de cálculo por tu cuenta.
+Tu plan va directo a tus propias tareas.
+Tú adaptas las instrucciones.
+Comprobar va antes de cualquier práctica con tareas.
+Cada ejercicio te recuerda qué queda fuera de la herramienta.
+En la semana 4 guardas como plantilla una cosa que funcionó.
+Lo que observamos · 6 de 6 resueltas
+✓
+Detectar un dato inventado
+Qué muestra
+✓
+Revisar una suma
+Qué muestra
+✓
+Reconocer qué no pegar
+Qué muestra
+✓
+Preguntar de dónde sale una cifra
+Qué muestra
+✓
+Elegir la instrucción más útil
+Qué muestra
+✓
+Decidir qué no delegar
+Qué muestra
+
+Una respuesta correcta significa que resolviste ese caso, no que domines toda la habilidad.
+
+04
+
+Tus objetivos
+PARA LOS PRÓXIMOS TRES MESES
+hacer mejor tu trabajo actual
+ESTE MES VALDRÍA LA PENA SI LOGRAS
+más calidad en lo que entregas
+TU PROYECTO FINAL
+Proyecto: presentación o pieza con brief
+LO QUE TE GUSTARÍA MANEJAR MEJOR
+explorar responsabilidades nuevas
+Nos lo contaste de forma voluntaria. Cambia el orden y el tono de tu camino, nunca el precio ni lo que decimos de tus habilidades.
+CÓMO EMPEZAMOS, SEGÚN LO QUE TE FRENÓ
+No sabías para qué usarla: cada unidad empieza con un caso concreto.
+LO QUE SIGUE SIENDO TUYO
+En cada actividad, decidir con tu criterio queda en tus manos. La IA redacta, ordena o revisa; tú decides.
+Cambiar tu proyecto
+—
+un informe corto con fuentes comprobadas
+una presentación para comunicar una idea
+un sistema para ordenar información
+el análisis de una tabla, con un gráfico
+una pequeña herramienta que funcione
+un paso repetido que se haga solo, con control
+Actualizar mi camino
+
+05
+
+Tus posibilidades
+
+Tres capacidades que encajan con lo que nos contaste, cada una con lo que produce y por qué está aquí.
+
+Revisar un texto: hechos, tono y promesas
+
+Revisar un borrador en tres pasadas separadas (hechos, promesas, tono) contra una ficha de datos y reescribirlo usando solo lo que la ficha respalda.
+
+Por qué para ti: Tu tendencia Conector suele empezar por aquí. Elegiste «comunicar y crear».
+
+Modo a usar:
+Consulta rápida
+
+Brief creativo y variaciones
+
+Escribir un brief breve y obtener tres variaciones distintas que usen solo datos del brief, y después elegir una con una razón.
+
+Por qué para ti: Tu tendencia Conector suele empezar por aquí. Tu tendencia Explorador suele empezar por aquí.
+
+Modo a usar:
+Consulta rápida
+
+De una tabla a un gráfico honesto
+
+Elegir un tipo de gráfico para una tabla, poner el eje de forma que no exagere y escribir un título y una nota que digan el cambio con exactitud.
+
+Por qué para ti: Tu tendencia Explorador suele empezar por aquí. Elegiste «comunicar y crear».
+
+Modo a usar:
+Datos
+
+Ver las 9 formas de usar la IA →
+
+06
+
+Tu primera experiencia
+
+Una práctica completa, gratis y elegida para ti: Un correo de seguimiento que promete de más. Corrige tu respuesta y mira exactamente en qué fijarte.
+
+LABORATORIO · FUNDAMENTOS
+
+Un correo de seguimiento que promete de más
+
+Encontrar en un correo redactado por la IA los compromisos que no respaldan ni la oferta ni tus notas de la llamada.
+
+Unos 6 min
+Contenido en borrador, todavía sin revisión profesional.
+
+Después de una llamada con una posible clienta, le pediste a un asistente que redactara el correo de seguimiento con tus notas y la ficha de la oferta. Se lee bien. Antes de enviarlo, revisa cada compromiso (datos inventados).
+
+Cuidado: Las fechas de entrega las confirma quien gestiona la logística antes de ponerlas en un correo.
+
+EL MATERIAL (INVENTADO)
+Ficha de la oferta (datos inventados): silla ergonómica K2, 189 cada una; 175 cada una desde 10 unidades. Entrega 10 días hábiles después del pedido. Garantía de 2 años. Instalación sin cargo en pedidos de 20 unidades o más.
+Notas de la llamada, 6 de octubre, Paula Ríos, Estudio Aliso (inventado): quiere 12 sillas. Preguntó por la garantía. Preguntó si es posible entregar antes del día 20; le dije que lo consultaría con logística.
+LO QUE RESPONDIÓ LA IA
+
+EJEMPLO PREPARADO POR FUTURO, NO ES UNA RESPUESTA DE IA EN VIVO
+
+Hola, Paula:
+Gracias por tu tiempo hoy. Según lo que hablamos:
+- 12 sillas K2 a 175 cada una, 2.100 en total.
+- Garantía de 2 años.
+- Entrega garantizada antes del día 20, con instalación incluida sin cargo.
+Responde este correo y te envío el formulario de pedido.
+Saludos
+¿Qué afirmaciones del correo no están respaldadas? Elige todas las que correspondan.
+Puede haber más de una. Elige todas las que correspondan.
+Garantiza la entrega antes del día 20, aunque solo dijiste que lo consultarías con logística.
+Incluye instalación sin cargo, que la oferta da solo desde 20 unidades.
+El total está mal: 12 × 175 no da 2.100.
+El precio de 175 vale solo desde 20 unidades.
+Corregir mi respuesta
+Prueba Prompt Studio
+Una instrucción armada para tu caso. Cambia los campos y cópiala.
+
+07
+
+Tu camino
+
+Tu mapa: qué va primero, qué vas a practicar y adónde lleva. Puedes ver cada paso; el contenido de cada uno se abre con el programa.
+
+16 unidades
+unas 6 semanas a tu ritmo
+Termina con: Proyecto: presentación o pieza con brief
+
+El mapa de tu camino
+Cada círculo es una unidad. Las líneas muestran qué va antes de qué. Toca una para ver por qué está.
+SEMANA 1
+Qué compartir con un
+asistente y qué no
+SEMANA 1
+Cuándo no confiar en una
+respuesta
+MOSTRADO EN TU EVALUACIÓN
+Comprobar antes de usar
+SEMANA 1
+Una instrucción
+completa: objetivo, con…
+SEMANA 1
+Brief creativo y
+variaciones
+SEMANA 2
+Revisar un texto:
+hechos, tono y promesas
+SEMANA 2
+Imágenes generadas:
+derechos y representaci…
+SEMANA 2
+Aprender un tema nuevo
+con IA sin quedarte con…
+SEMANA 3
+Pedir preguntas
+aclaratorias y mejorar…
+SEMANA 3
+Formular la pregunta de
+investigación
+SEMANA 3
+Fuente primaria, autor y
+fecha
+SEMANA 4
+Cálculos con control:
+recalcular lo que dice…
+SEMANA 4
+De una tabla a un
+gráfico honesto
+SEMANA 4
+Lista de control antes
+de entregar
+SEMANA 5
+Rutina para una tarea
+que se repite
+PROYECTO FINAL
+Proyecto: presentación o
+pieza con brief
+OPCIONAL
+Contrastar fuentes que
+no coinciden
+OPCIONAL
+Extraer datos de un
+documento sin inventar
+OPCIONAL
+Comparar dos versiones
+de un documento
+OPCIONAL
+Datos faltantes,
+unidades y totales enga…
+Hecho
+Mostrado en tu evaluación
+Disponible ahora
+Más adelante
+Opcional
+Hacia el día 30
+
+14 unidades
+
+Qué compartir con un asistente y qué no
+Tu lista de «nunca pegar» con los siete datos clasificados y el pedido anonimizado listo para reutilizar.
+Cuándo no confiar en una respuesta
+Tus tres señales de alerta y la instrucción «responde solo con este texto, con citas», lista para reutilizar.
+Comprobar antes de usar
+El resumen con una marca al lado de cada frase y una versión corregida lista para enviar.
+
+y 11 más
+
+Hacia el día 60
+
+2 unidades
+
+Rutina para una tarea que se repite
+Una rutina semanal numerada con sus puntos de control y la instrucción para reutilizar.
+Proyecto: presentación o pieza con brief
+Un esquema de cinco diapositivas con notas, el brief del que salió y tus notas de revisión.
+Hacia el día 90
+
+0 unidades
+
+Tiempo libre: repite tu proyecto final con un caso nuevo o elige una unidad opcional.
+
+Las fechas dependen del tiempo que de verdad tengas. Son una guía, no una promesa.
+
+Tu programa completo
+
+Lo que ves arriba ya es tuyo. El programa convierte el mapa en práctica: cada unidad con su material, su laboratorio y su devolución.
+
+Gratis, ahora
+Tu forma de trabajar y lo que muestran tus respuestas
+Tu punto de partida, con lo que observamos
+El mapa de tu camino y tus prioridades
+Un laboratorio completo con devolución
+El AI Control Center y una instrucción de Prompt Studio
+Con el programa
+Cada unidad de tu camino: pasos, material inventado, instrucción completa y cómo saber que salió bien
+Todos los laboratorios con devolución, reintentos y un caso nuevo para transferirlo
+Prompt Studio: todas tus plantillas, guardadas y reutilizables
+Tu proyecto final con rúbrica (autoevaluación, rotulada como tal)
+Pantalla Hoy, progreso y tu camino recalculado si cambia tu tiempo
+
+Armado con tus respuestas, no es un curso genérico.
+
+Un laboratorio de tu programa, por dentro
+
+El objetivo y los pasos. El material y las correcciones se abren con el programa.
+
+Brief creativo y variaciones — Escribir un brief breve y obtener tres variaciones distintas que usen solo datos del brief, y después elegir una con una razón.
+
+Lee el brief: los datos, el público, el tono y lo que hay que evitar.
+Envía la instrucción de abajo, que pide tres ángulos distintos.
+Revisa cada variación contra el brief: ¿cada uno de sus datos aparece en él?
+Descarta cualquier variación con un superlativo, una afirmación de salud o un dato inventado.
+Elige una y escribe en una frase por qué le sirve al público.
+
+Precio previsto: USD 14,99, pago único, sin suscripción.
+
+Algunas actividades sugieren una herramienta de IA externa; todas tienen una opción gratuita, y todo se puede practicar dentro de FUTURO con material inventado.
+
+No es un certificado, ni una garantía de empleo, ni una predicción sobre tu trabajo.
+
+La venta todavía no está abierta: hoy no se puede pagar. Si te interesa, avísanos; no pedimos ningún dato.
+
+Me interesaría
+Ver la vista previa de tu plan completo
+
+Informe completo para imprimir →

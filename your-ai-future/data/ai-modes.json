@@ -1,0 +1,1113 @@
+{
+  "version": "modes-1",
+  "status": "draft",
+  "checked_at": "2026-12-04",
+  "modes": [
+    {
+      "id": "quick",
+      "title": {
+        "en": "Quick question",
+        "es": "Consulta rápida"
+      },
+      "plain": {
+        "en": "One message, one answer. Good for drafting, explaining, or rewording something simple, then improving it in two or three short rounds.",
+        "es": "Un mensaje y una respuesta. Sirve para redactar, explicar o reformular algo simple, y para mejorarlo en dos o tres vueltas cortas."
+      },
+      "when": [
+        {
+          "en": "Drafting a message, a notice, or a short email.",
+          "es": "Redactar un mensaje, un aviso o un correo corto."
+        },
+        {
+          "en": "Understanding a term or an idea with an example.",
+          "es": "Entender un término o una idea con un ejemplo."
+        },
+        {
+          "en": "Changing a text's tone without changing the facts.",
+          "es": "Cambiar el tono de un texto sin cambiar los datos."
+        }
+      ],
+      "notWhen": {
+        "en": "When the answer depends on current information, multi-step calculations, or a long document. Another mode fits better there.",
+        "es": "Cuando la respuesta depende de datos actuales, de cálculos con varios pasos o de un documento largo: ahí conviene otro modo."
+      },
+      "demo": {
+        "task": {
+          "en": "Rewrite an office notice in a friendlier tone.",
+          "es": "Reescribir un aviso de la oficina en un tono más amable."
+        },
+        "input": {
+          "en": "Notice (invented text): “Be advised the kitchen closes at 3:00 p.m. Anyone who leaves dirty dishes will be notified.”",
+          "es": "Aviso (texto inventado): «Se informa que la cocina cierra a las 15:00. Quien deje platos sucios será notificado.»"
+        },
+        "output": {
+          "en": "Simulated answer prepared by FUTURO: “The kitchen closes at 3:00 p.m. Before you head out, please wash and put away your dishes. Thanks for helping keep our shared space nice!”",
+          "es": "Respuesta simulada preparada por FUTURO: «La cocina cierra a las 15:00. Antes de irte, lava y guarda tus platos. ¡Gracias por cuidar el espacio común!»"
+        },
+        "observe": {
+          "en": "The time didn't change; the tone did. The threat is gone, but the request is still there. Always check that the facts stayed the same.",
+          "es": "El horario no cambió; el tono sí. La amenaza desapareció sin que se perdiera el pedido. Comprueba siempre que los datos sigan iguales."
+        }
+      },
+      "verify": [
+        {
+          "en": "That the facts (times, figures, place names) haven't changed.",
+          "es": "Que los datos (horarios, cifras, nombres de lugares) no hayan cambiado."
+        },
+        {
+          "en": "That the tone suits the people who will read it.",
+          "es": "Que el tono sea adecuado para quien lo va a leer."
+        },
+        {
+          "en": "That it hasn't added promises or details you didn't give.",
+          "es": "Que no haya agregado promesas ni datos que no diste."
+        }
+      ],
+      "capabilityId": "conversation",
+      "official": [
+        {
+          "provider": "Microsoft",
+          "feature": "Copilot Chat",
+          "url": "https://support.microsoft.com/microsoft-copilot/getting-started-with-microsoft-copilot",
+          "status": "verified",
+          "checkedAt": "2026-12-04",
+          "note": {
+            "en": "Page loaded on 2026-12-04. It explains asking questions, requesting drafts, and following up when the first answer misses. Features depend on the account type.",
+            "es": "Página cargada el 2026-12-04. Explica cómo hacer preguntas, pedir borradores y seguir la conversación si la primera respuesta no sirve. Las funciones dependen del tipo de cuenta."
+          }
+        }
+      ],
+      "freeAlternative": {
+        "en": "The best-known chat assistants have free plans with usage limits. Without an assistant, you can practice the same exercise inside FUTURO with simulated outputs.",
+        "es": "Los asistentes de chat más conocidos tienen planes gratuitos con límites de uso. Sin asistente, puedes practicar el mismo ejercicio dentro de FUTURO con salidas simuladas."
+      },
+      "risk": {
+        "en": "A smooth answer can change a fact without telling you. Reading it carefully once is part of the job.",
+        "es": "Una respuesta fluida puede cambiar un dato sin avisar. Leerla con calma una vez es parte del trabajo."
+      }
+    },
+    {
+      "id": "deep",
+      "title": {
+        "en": "Deep reasoning",
+        "es": "Razonamiento profundo"
+      },
+      "plain": {
+        "en": "Some assistants let you give the model more time or effort before it answers. That can help when several options and constraints have to be weighed together. It doesn't guarantee a more accurate answer, and it takes longer and uses more of your plan.",
+        "es": "Algunos asistentes permiten darle más tiempo o esfuerzo antes de responder. Puede ayudar cuando hay varias opciones y restricciones que cruzar. No garantiza una respuesta más exacta: tarda más y consume más uso del plan."
+      },
+      "when": [
+        {
+          "en": "Comparing options with three or more constraints at once.",
+          "es": "Comparar opciones con tres o más restricciones a la vez."
+        },
+        {
+          "en": "Planning something whose steps depend on each other.",
+          "es": "Planificar algo con pasos que dependen unos de otros."
+        },
+        {
+          "en": "Reviewing reasoning that includes calculations or conditions.",
+          "es": "Revisar un razonamiento que incluye cálculos o condiciones."
+        }
+      ],
+      "notWhen": {
+        "en": "For drafting a message or explaining a term. A quick question is usually enough and answers sooner.",
+        "es": "Para redactar un mensaje o explicar un término. Una consulta rápida suele bastar y responde antes."
+      },
+      "demo": {
+        "task": {
+          "en": "Pick a time for a training session for a fictional team.",
+          "es": "Elegir el horario de una capacitación para un equipo ficticio."
+        },
+        "input": {
+          "en": "Team of 8 (invented data). Option 1: Tuesday 9:00 a.m.; 2 people cover customer service then. Option 2: Thursday 4:00 p.m.; 1 person leaves at 3:30. Option 3: two sessions of 4 on Wednesday. The room holds 6. Criteria: as many people as possible attend, and customer service never stops. List your assumptions and steps I can check.",
+          "es": "Equipo de 8 personas (datos inventados). Opción 1: martes 9:00; 2 personas atienden al público a esa hora. Opción 2: jueves 16:00; 1 persona sale a las 15:30. Opción 3: dos sesiones de 4 personas el miércoles. La sala es para 6. Criterios: que asista la mayor cantidad posible y que la atención al público no se corte. Lista tus supuestos y los pasos que puedo comprobar."
+        },
+        "output": {
+          "en": "Simulated answer prepared by FUTURO\nAssumptions: the reported absences are the only ones; the room can't be expanded.\nOption 1: 8 − 2 = 6 attend; 6 ≤ 6, it fits; service covered.\nOption 2: 8 − 1 = 7 attend; 7 > 6, it doesn't fit.\nOption 3: all 8 attend in two groups of 4; 4 ≤ 6, it fits. Missing: whether someone stays on customer service during each session.\nConditional recommendation: option 3, if the groups are set up so someone is always covering service; otherwise option 1.",
+          "es": "Respuesta simulada preparada por FUTURO\nSupuestos: las ausencias informadas son las únicas; la sala no se puede ampliar.\nOpción 1: asisten 8 − 2 = 6; 6 ≤ 6, cabe; atención cubierta.\nOpción 2: asisten 8 − 1 = 7; 7 > 6, no cabe.\nOpción 3: asisten 8 en dos grupos de 4; 4 ≤ 6, cabe. Dato faltante: si en cada sesión queda alguien en atención al público.\nRecomendación condicionada: la opción 3, si los grupos se arman para que siempre quede alguien atendiendo; si no, la opción 1."
+        },
+        "observe": {
+          "en": "The answer shows assumptions, criteria, and math you can repeat (7 > 6). You don't need to ask for the model's internal reasoning; what helps is what you can verify. And it ties the decision to a fact only you have.",
+          "es": "La respuesta muestra supuestos, criterios y operaciones que puedes repetir (7 > 6). No hace falta pedir el razonamiento interno del modelo: lo útil es lo que puedes verificar. Y deja la decisión condicionada a un dato que solo tú tienes."
+        }
+      },
+      "verify": [
+        {
+          "en": "Redo the calculations and comparisons with your own numbers.",
+          "es": "Rehaz los cálculos y las comparaciones con tus propios números."
+        },
+        {
+          "en": "Check each assumption; if one is false, the conclusion may change.",
+          "es": "Revisa cada supuesto: si uno es falso, la conclusión puede cambiar."
+        },
+        {
+          "en": "Make sure it didn't drop or soften a constraint.",
+          "es": "Comprueba que no haya quitado ni suavizado una restricción."
+        }
+      ],
+      "capabilityId": "conversation",
+      "official": [
+        {
+          "provider": "Anthropic",
+          "feature": "Claude: extended thinking and effort settings",
+          "url": "https://support.claude.com/en/articles/10574485-using-extended-thinking",
+          "status": "verified",
+          "checkedAt": "2026-12-04",
+          "note": {
+            "en": "Page loaded on 2026-12-04 (now titled “Change the model, effort, and thinking settings”). It explains the thinking toggle and effort levels: more effort gives more thorough answers, with longer waits and more usage. It doesn't claim it's always more accurate.",
+            "es": "Página cargada el 2026-12-04 (hoy titulada «Change the model, effort, and thinking settings»). Explica el interruptor de razonamiento y los niveles de esfuerzo: más esfuerzo da respuestas más detalladas, con más espera y más uso. No dice que sea siempre más exacto."
+          }
+        },
+        {
+          "provider": "OpenAI",
+          "feature": "ChatGPT: choosing a model and thinking level",
+          "url": "https://help.openai.com/en/articles/20001354-chatgpt-model-selector",
+          "status": "verified",
+          "checkedAt": "2026-12-04",
+          "note": {
+            "en": "Page loaded on 2026-12-04. It explains how to choose a model and thinking level in ChatGPT. Model names and what each plan includes change often, so check the page.",
+            "es": "Página cargada el 2026-12-04. Explica cómo elegir modelo y nivel de razonamiento en ChatGPT. Los nombres de modelos y lo que incluye cada plan cambian seguido: revísalo en la página."
+          }
+        }
+      ],
+      "freeAlternative": {
+        "en": "If your plan doesn't include a higher-effort mode, ask in a regular chat: “List your assumptions, your criteria, and steps I can check.” And split the problem into parts, one per message.",
+        "es": "Si tu plan no incluye un modo de mayor esfuerzo, pide en una consulta normal: «lista tus supuestos, tus criterios y los pasos que puedo comprobar». Y divide el problema en partes, una por mensaje."
+      },
+      "risk": {
+        "en": "A long, well-organized answer looks more reliable than it is. One wrong assumption at the start carries through to the conclusion.",
+        "es": "Una respuesta larga y ordenada parece más confiable de lo que es. Un supuesto equivocado al principio arrastra el resto de la conclusión."
+      }
+    },
+    {
+      "id": "research",
+      "title": {
+        "en": "Research with sources",
+        "es": "Investigación con fuentes"
+      },
+      "plain": {
+        "en": "The assistant searches the web and answers with links. Some have a longer research mode that builds a report. Sources help you check, but you have to open them.",
+        "es": "El asistente busca en la web y responde con enlaces. Algunos tienen un modo de investigación más largo que arma un informe. Las fuentes sirven para comprobar, pero hay que abrirlas."
+      },
+      "when": [
+        {
+          "en": "Questions about something current: requirements, schedules, recent changes.",
+          "es": "Preguntas sobre algo actual: requisitos, horarios, novedades."
+        },
+        {
+          "en": "When you'll cite the information or pass it on to others.",
+          "es": "Cuando vas a citar o contarle el dato a otras personas."
+        },
+        {
+          "en": "When two sites say different things and you need to see both.",
+          "es": "Cuando dos sitios dicen cosas distintas y necesitas ver ambos."
+        }
+      ],
+      "notWhen": {
+        "en": "For information in your own document (use files mode) or for drafting and opinions, where searching adds nothing.",
+        "es": "Para un dato que está en tu propio documento (usa el modo de archivos) o para redactar y opinar, donde buscar no agrega nada."
+      },
+      "demo": {
+        "task": {
+          "en": "Find out when applications open for a city scholarship (fictional case).",
+          "es": "Saber cuándo abre la convocatoria de una beca municipal (caso ficticio)."
+        },
+        "input": {
+          "en": "When do applications open for the Valle Claro Youth Scholarship (fictional city), and what are the requirements? Give the source, publisher, and date for each item.",
+          "es": "¿Cuándo abre la convocatoria de la Beca Joven de Valle Claro (ciudad ficticia) y qué requisitos pide? Dame fuente, organismo y fecha de cada dato."
+        },
+        "output": {
+          "en": "Simulated answer prepared by FUTURO (invented sources)\nApplications open March 3. Source 1: the city's official portal, updated January 10, 2027.\nRequirement: 2 years of residence in the city. Source 2: a Valle Claro Daily article published in 2025.",
+          "es": "Respuesta simulada preparada por FUTURO (fuentes inventadas)\nLa convocatoria abre el 3 de marzo. Fuente 1: portal oficial del municipio, actualizado el 10 de enero de 2027.\nRequisito: vivir en la ciudad hace 2 años. Fuente 2: nota del Diario Valle Claro, publicada en 2025."
+        },
+        "observe": {
+          "en": "The requirement comes from a 2025 news article, not the official source, so it may have changed. Open source 1 and see whether it mentions the requirement.",
+          "es": "El requisito viene de una nota de prensa de 2025, no de la fuente oficial: puede haber cambiado. Abre la fuente 1 y busca si menciona el requisito."
+        }
+      },
+      "verify": [
+        {
+          "en": "Date: when was each source published or updated?",
+          "es": "Fecha: ¿cuándo se publicó o actualizó cada fuente?"
+        },
+        {
+          "en": "Author: who publishes it? Is it the body that decides on the matter?",
+          "es": "Autor: ¿quién publica? ¿Es el organismo que decide sobre el tema?"
+        },
+        {
+          "en": "Real support: open the link and find the sentence that backs the claim.",
+          "es": "Respaldo real: abre el enlace y busca la frase que sostiene la afirmación."
+        }
+      ],
+      "capabilityId": "research",
+      "official": [
+        {
+          "provider": "OpenAI",
+          "feature": "ChatGPT search",
+          "url": "https://help.openai.com/en/articles/9237897-chatgpt-search",
+          "status": "verified",
+          "checkedAt": "2026-12-04",
+          "note": {
+            "en": "Page loaded on 2026-12-04 (“Searching the web with ChatGPT”). It explains citations and recommends opening a source to check that it supports the answer.",
+            "es": "Página cargada el 2026-12-04 («Searching the web with ChatGPT»). Explica las citas y recomienda abrir la fuente para comprobar que respalda la respuesta."
+          }
+        },
+        {
+          "provider": "OpenAI",
+          "feature": "ChatGPT deep research",
+          "url": "https://help.openai.com/en/articles/10500283-deep-research-faq",
+          "status": "verified",
+          "checkedAt": "2026-12-04",
+          "note": {
+            "en": "Page loaded on 2026-12-04. It describes multi-step research that produces a report with citations or source links. Limits depend on the plan.",
+            "es": "Página cargada el 2026-12-04. Describe una investigación de varios pasos que produce un informe con citas o enlaces. Los límites dependen del plan."
+          }
+        },
+        {
+          "provider": "Anthropic",
+          "feature": "Claude: research",
+          "url": "https://support.claude.com/en/articles/11088861-using-research-on-claude",
+          "status": "verified",
+          "checkedAt": "2026-12-04",
+          "note": {
+            "en": "Page loaded on 2026-12-04 (“Use research on Claude”). It describes successive searches to investigate a question in depth. The readable text doesn't detail how citations are shown.",
+            "es": "Página cargada el 2026-12-04 («Use research on Claude»). Describe búsquedas sucesivas para investigar una pregunta a fondo. En lo que se pudo leer no detalla cómo se muestran las citas."
+          }
+        },
+        {
+          "provider": "Google",
+          "feature": "Gemini Deep Research",
+          "url": "https://support.google.com/gemini/answer/15719111?hl=en",
+          "status": "verified",
+          "checkedAt": "2026-12-04",
+          "note": {
+            "en": "Page loaded on 2026-12-04 (“Use Deep Research in Gemini Apps”). It describes in-depth, real-time research on almost any subject.",
+            "es": "Página cargada el 2026-12-04 («Use Deep Research in Gemini Apps»). Describe investigación en profundidad y en tiempo real sobre casi cualquier tema."
+          }
+        }
+      ],
+      "freeAlternative": {
+        "en": "A regular search engine and the official page of the deciding body. Simple web search is often included in free plans; long-form research comes with limits.",
+        "es": "Un buscador común y la página oficial del organismo que decide. La búsqueda web simple suele estar en los planes gratuitos; la investigación larga, con límites."
+      },
+      "risk": {
+        "en": "A citation can exist and not say what the answer claims, or be out of date. A link proves nothing until you open it.",
+        "es": "Una cita puede existir y no decir lo que la respuesta afirma, o ser vieja. Que haya un enlace no prueba nada hasta que lo abres."
+      }
+    },
+    {
+      "id": "files",
+      "title": {
+        "en": "Files and documents",
+        "es": "Archivos y documentos"
+      },
+      "plain": {
+        "en": "You upload a PDF, a table, or a text and ask it to extract, compare, or summarize. The answer is based on that file, but it can skip parts or mix up details.",
+        "es": "Subes un PDF, una tabla o un texto y le pides que extraiga, compare o resuma. La respuesta se apoya en ese archivo, pero puede omitir partes o mezclar datos."
+      },
+      "when": [
+        {
+          "en": "Pulling fields from an authorized or fictional contract or form.",
+          "es": "Extraer campos de un contrato o un formulario autorizado o ficticio."
+        },
+        {
+          "en": "Comparing two versions of a document.",
+          "es": "Comparar dos versiones de un documento."
+        },
+        {
+          "en": "Finding where a long report says something.",
+          "es": "Ubicar dónde dice algo un informe largo."
+        }
+      ],
+      "notWhen": {
+        "en": "With client, patient, salary, or internal documents you don't have permission to share. Practice with fictional or anonymized material.",
+        "es": "Con documentos de clientes, pacientes, salarios o internos que no tienes permiso de compartir. Practica con material ficticio o anonimizado."
+      },
+      "demo": {
+        "task": {
+          "en": "Pull the cancellation terms from a fictional contract.",
+          "es": "Extraer las condiciones de cancelación de un contrato ficticio."
+        },
+        "input": {
+          "en": "Cleaning services contract (invented document, 5 clauses). Request: “Extract the cancellation notice and penalty. Cite the clause. If something isn't there, write ‘not found.’”",
+          "es": "Contrato de servicio de limpieza (documento inventado, 5 cláusulas). Pedido: «Extrae aviso para cancelar y penalidad. Cita la cláusula. Si algo no aparece, escribe “no aparece”»."
+        },
+        "output": {
+          "en": "Simulated answer prepared by FUTURO\nCancellation notice: 30 days, in writing. Clause 4: “with 30 days' written notice.”\nPenalty: not found.",
+          "es": "Respuesta simulada preparada por FUTURO\nAviso para cancelar: 30 días, por escrito. Cláusula 4: «con 30 días de aviso por escrito».\nPenalidad: no aparece."
+        },
+        "observe": {
+          "en": "“Not found” is a useful answer. Without that instruction, many assistants fill in what's “typical” for similar contracts.",
+          "es": "«No aparece» es una respuesta útil: sin esa instrucción, muchos asistentes completan con lo «habitual» en contratos parecidos."
+        }
+      },
+      "verify": [
+        {
+          "en": "Omitted data: count the fields requested and the fields returned.",
+          "es": "Datos omitidos: cuenta los campos pedidos y los entregados."
+        },
+        {
+          "en": "Every quote exists word for word in the document.",
+          "es": "Cada cita existe tal cual en el documento."
+        },
+        {
+          "en": "Confidentiality: you had permission to upload that file.",
+          "es": "Confidencialidad: tenías permiso para subir ese archivo."
+        }
+      ],
+      "capabilityId": "documents",
+      "official": [
+        {
+          "provider": "OpenAI",
+          "feature": "ChatGPT file uploads",
+          "url": "https://help.openai.com/en/articles/8555545-file-uploads-faq",
+          "status": "verified",
+          "checkedAt": "2026-12-04",
+          "note": {
+            "en": "Page loaded on 2026-12-04 (“Uploading files and audio to ChatGPT”). Covers uploading documents, spreadsheets, presentations, images, and audio.",
+            "es": "Página cargada el 2026-12-04 («Uploading files and audio to ChatGPT»). Cubre subir documentos, planillas, presentaciones, imágenes y audio."
+          }
+        },
+        {
+          "provider": "Anthropic",
+          "feature": "Claude: uploading files",
+          "url": "https://support.claude.com/en/articles/8241126-uploading-files-to-claude",
+          "status": "verified",
+          "checkedAt": "2026-12-04",
+          "note": {
+            "en": "Page loaded on 2026-12-04 (“Upload files to Claude”). Explains uploading documents (including PDFs) and images, supported formats, and size limits.",
+            "es": "Página cargada el 2026-12-04 («Upload files to Claude»). Explica cómo subir documentos (incluidos PDF) e imágenes, formatos y límites de tamaño."
+          }
+        },
+        {
+          "provider": "Google",
+          "feature": "Gemini: attach and analyze files",
+          "url": "https://support.google.com/gemini/answer/14903178?hl=en",
+          "status": "verified",
+          "checkedAt": "2026-12-04",
+          "note": {
+            "en": "Page loaded on 2026-12-04 (“Attach & analyze files in Gemini Apps”). Covers file types, attachment limits, and upload errors.",
+            "es": "Página cargada el 2026-12-04 («Attach & analyze files in Gemini Apps»). Cubre tipos de archivo, límites de adjuntos y errores de carga."
+          }
+        }
+      ],
+      "freeAlternative": {
+        "en": "Copy and paste only the part you need, anonymized, into a free chat instead of uploading the whole file. Or use your PDF reader's search to find each item.",
+        "es": "Copia y pega solo el fragmento necesario, anonimizado, en un chat gratuito en vez de subir el archivo completo. O usa la búsqueda del lector de PDF para ubicar cada dato."
+      },
+      "risk": {
+        "en": "Uploading a file means sharing it with an outside service. First check your organization's policy and remove names, signatures, and account numbers.",
+        "es": "Subir un archivo es compartirlo con un servicio externo. Antes, revisa la política de tu organización y quita nombres, firmas y números de cuenta."
+      }
+    },
+    {
+      "id": "data",
+      "title": {
+        "en": "Data",
+        "es": "Datos"
+      },
+      "plain": {
+        "en": "The assistant calculates, sorts, and charts a table. Some run code to do it, which helps, but it doesn't replace recalculating what matters.",
+        "es": "El asistente calcula, ordena y grafica una tabla. Algunos ejecutan código para hacerlo, lo que ayuda, pero no reemplaza recalcular lo importante."
+      },
+      "when": [
+        {
+          "en": "Sums, averages, and percentages from a small table.",
+          "es": "Sumas, promedios y porcentajes de una tabla pequeña."
+        },
+        {
+          "en": "Spotting odd or missing values.",
+          "es": "Detectar valores raros o faltantes."
+        },
+        {
+          "en": "Turning a table into a chart to explain it.",
+          "es": "Pasar una tabla a un gráfico para explicarla."
+        }
+      ],
+      "notWhen": {
+        "en": "With real personal or financial data you can't share, or when the result decides something about a person without human review.",
+        "es": "Con datos personales o financieros reales que no puedes compartir, o cuando el resultado decide algo sobre una persona sin revisión humana."
+      },
+      "demo": {
+        "task": {
+          "en": "Work out average weekly sales for a stand at a fictional market.",
+          "es": "Calcular el promedio de ventas semanales de un puesto en una feria ficticia."
+        },
+        "input": {
+          "en": "Sales in USD (invented data): week 1: 420; week 2: 380; week 3: no data; week 4: 460. What's the weekly average?",
+          "es": "Ventas en USD (datos inventados): semana 1: 420; semana 2: 380; semana 3: sin dato; semana 4: 460. ¿Cuál es el promedio semanal?"
+        },
+        "output": {
+          "en": "Simulated answer prepared by FUTURO: weekly average USD 315 (1,260 ÷ 4 weeks).",
+          "es": "Respuesta simulada preparada por FUTURO: promedio semanal 315 USD (1.260 ÷ 4 semanas)."
+        },
+        "observe": {
+          "en": "It divided by 4 as if the missing week sold zero. Using the 3 weeks with data: 1,260 ÷ 3 = 420. Both are possible, but you have to decide how to treat the missing value and say so.",
+          "es": "Dividió por 4 como si la semana sin dato hubiera vendido cero. Con las 3 semanas que tienen dato: 1.260 ÷ 3 = 420. Las dos cuentas son posibles, pero hay que decidir cómo tratar el faltante y decirlo."
+        }
+      },
+      "verify": [
+        {
+          "en": "Recalculate the totals and averages you'll use.",
+          "es": "Recalcula los totales y promedios que vayas a usar."
+        },
+        {
+          "en": "Units: the same currency, period, and scale across the table.",
+          "es": "Unidades: moneda, periodo y escala iguales en toda la tabla."
+        },
+        {
+          "en": "Missing values: how they were handled and whether that changes the conclusion.",
+          "es": "Valores faltantes: cómo se trataron y si eso cambia la conclusión."
+        },
+        {
+          "en": "In charts, that the axis starts where it should and doesn't exaggerate differences.",
+          "es": "En los gráficos, que el eje empiece donde corresponde y no exagere diferencias."
+        }
+      ],
+      "capabilityId": "data",
+      "official": [
+        {
+          "provider": "OpenAI",
+          "feature": "ChatGPT data analysis",
+          "url": "https://help.openai.com/en/articles/8437071-data-analysis-with-chatgpt",
+          "status": "verified",
+          "checkedAt": "2026-12-04",
+          "note": {
+            "en": "Page loaded on 2026-12-04. Explains inspecting uploaded data, creating tables and charts, and reviewing code-backed analysis.",
+            "es": "Página cargada el 2026-12-04. Explica cómo revisar datos subidos, crear tablas y gráficos y ver el análisis respaldado por código."
+          }
+        },
+        {
+          "provider": "Anthropic",
+          "feature": "Claude: create and edit files (code execution)",
+          "url": "https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude",
+          "status": "verified",
+          "checkedAt": "2026-12-04",
+          "note": {
+            "en": "Page loaded on 2026-12-04. Explains that Claude can run code to create and work with files, including analysis and spreadsheets.",
+            "es": "Página cargada el 2026-12-04. Explica que Claude puede ejecutar código para crear y trabajar con archivos, incluidos análisis y planillas."
+          }
+        },
+        {
+          "provider": "Microsoft",
+          "feature": "Copilot in Excel",
+          "url": "https://support.microsoft.com/en-us/copilot-excel",
+          "status": "verified",
+          "checkedAt": "2026-12-04",
+          "note": {
+            "en": "Page loaded on 2026-12-04 (“Get started with Copilot in Excel”). Describes a mode that analyzes the workbook without changing it and a plan mode to review the approach before changes. Requires a license that includes Copilot.",
+            "es": "Página cargada el 2026-12-04 («Get started with Copilot in Excel»). Describe un modo que analiza el libro sin modificarlo y un modo de plan para revisar el enfoque antes de cambiar nada. Requiere una licencia que incluya Copilot."
+          }
+        }
+      ],
+      "freeAlternative": {
+        "en": "A free spreadsheet: ask the assistant for the formula and apply it yourself, so the calculation stays visible and checkable.",
+        "es": "Una hoja de cálculo gratuita: pide al asistente la fórmula y aplícala tú, así el cálculo queda a la vista y lo puedes revisar."
+      },
+      "risk": {
+        "en": "A number with decimals looks precise even when it comes from a wrong sum or a missing value treated as zero.",
+        "es": "Un número con decimales parece exacto aunque venga de una suma mal hecha o de un faltante tratado como cero."
+      }
+    },
+    {
+      "id": "visual",
+      "title": {
+        "en": "Visual creation",
+        "es": "Creación visual"
+      },
+      "plain": {
+        "en": "It generates or edits images from a description. Good for exploring ideas and sketches. The result can include misspelled text, false details, or resemble other people's work.",
+        "es": "Genera o edita imágenes a partir de una descripción. Sirve para explorar ideas y bocetos. El resultado puede traer texto mal escrito, detalles falsos o parecerse a obras de otras personas."
+      },
+      "when": [
+        {
+          "en": "Sketches for a poster or a post.",
+          "es": "Bocetos para un cartel o una publicación."
+        },
+        {
+          "en": "Variations on one concept to choose from.",
+          "es": "Variaciones de un mismo concepto para elegir."
+        },
+        {
+          "en": "Illustrating an abstract idea in a presentation.",
+          "es": "Ilustrar una idea abstracta en una presentación."
+        }
+      ],
+      "notWhen": {
+        "en": "To show something as if it were real (a product, a place, a person), or to imitate someone's likeness or style without permission.",
+        "es": "Para mostrar algo como si fuera real (un producto, un lugar, una persona), o para imitar la imagen o el estilo de alguien sin permiso."
+      },
+      "demo": {
+        "task": {
+          "en": "Poster sketch for a book swap (fictional event).",
+          "es": "Boceto de cartel para un intercambio de libros (evento ficticio)."
+        },
+        "input": {
+          "en": "Warm illustration of a town square with a table of books. Text: “Book swap. Saturday 10:00 a.m. to 1:00 p.m.”",
+          "es": "Ilustración cálida de una plaza con una mesa de libros. Texto: «Intercambio de libros. Sábado de 10:00 a 13:00»."
+        },
+        "output": {
+          "en": "Simulated image, described by FUTURO: a square with a table full of books and three people browsing. The sign reads “Book swop. Saturday 10:00.”",
+          "es": "Imagen simulada, descrita por FUTURO: una plaza con una mesa llena de libros y tres personas mirando. El cartel dice «Intercambio de livros. Sábado 10:00»."
+        },
+        "observe": {
+          "en": "The text came out misspelled and without the end time. That's common: use the image as a background and add the text afterward in an editor.",
+          "es": "El texto salió con un error y sin la hora de cierre. Es habitual: usa la imagen como fondo y agrega el texto después en un editor."
+        }
+      },
+      "verify": [
+        {
+          "en": "Rights: that it doesn't copy brands, characters, or recognizable works.",
+          "es": "Derechos: que no copie marcas, personajes ni obras reconocibles."
+        },
+        {
+          "en": "Representation: who appears and how, without stereotypes.",
+          "es": "Representación: quién aparece y cómo, sin estereotipos."
+        },
+        {
+          "en": "Accuracy: every word and detail in the image, letter by letter.",
+          "es": "Exactitud: cada palabra y dato de la imagen, letra por letra."
+        }
+      ],
+      "capabilityId": "images",
+      "official": [
+        {
+          "provider": "OpenAI",
+          "feature": "ChatGPT Images",
+          "url": "https://help.openai.com/en/articles/11084440-chatgpt-images-faq",
+          "status": "verified",
+          "checkedAt": "2026-12-04",
+          "note": {
+            "en": "Page loaded on 2026-12-04 (“Images in ChatGPT”). Explains creating new images and editing existing ones. Available features vary by plan.",
+            "es": "Página cargada el 2026-12-04 («Images in ChatGPT»). Explica cómo crear imágenes nuevas y editar las existentes. Las funciones disponibles varían por plan."
+          }
+        },
+        {
+          "provider": "Google",
+          "feature": "Gemini: generate and edit images",
+          "url": "https://support.google.com/gemini/answer/14286560?hl=en",
+          "status": "verified",
+          "checkedAt": "2026-12-04",
+          "note": {
+            "en": "Page loaded on 2026-12-04. Explains creating and editing images and asks users not to violate others' copyright or privacy rights.",
+            "es": "Página cargada el 2026-12-04. Explica cómo crear y editar imágenes y pide no violar derechos de autor ni la privacidad de otras personas."
+          }
+        }
+      ],
+      "freeAlternative": {
+        "en": "Free-license image libraries or a design editor with templates, with the text always added by hand.",
+        "es": "Bancos de imágenes con licencia libre o un editor de diseño con plantillas, y el texto siempre agregado a mano."
+      },
+      "risk": {
+        "en": "A generated image can be mistaken for a real photo. Label it whenever it could mislead someone.",
+        "es": "Una imagen generada puede confundirse con una foto real. Rotúlala cuando pueda engañar a alguien."
+      }
+    },
+    {
+      "id": "build",
+      "title": {
+        "en": "Programming and building",
+        "es": "Programación y construcción"
+      },
+      "plain": {
+        "en": "You describe a small tool, and the assistant writes the code and shows a preview. Good for low-risk prototypes; testing them is your part.",
+        "es": "Describes una herramienta pequeña y el asistente escribe el código y muestra una vista previa. Sirve para prototipos de bajo riesgo; probarlos es tu parte."
+      },
+      "when": [
+        {
+          "en": "A prototype of a calculator, a list, or a form.",
+          "es": "Un prototipo de una calculadora, una lista o un formulario."
+        },
+        {
+          "en": "A simple page for personal use.",
+          "es": "Una página simple para uso personal."
+        },
+        {
+          "en": "Testing an idea before asking a developer for it.",
+          "es": "Probar una idea antes de pedírsela a alguien que programa."
+        }
+      ],
+      "notWhen": {
+        "en": "For anything that stores other people's data, takes payments, or goes public to many users without review by someone experienced.",
+        "es": "Para algo que guarde datos de otras personas, cobre o se publique para muchos usuarios sin que alguien con experiencia lo revise."
+      },
+      "demo": {
+        "task": {
+          "en": "A list to track lent tools (invented data).",
+          "es": "Una lista para anotar herramientas prestadas (datos inventados)."
+        },
+        "input": {
+          "en": "Make a page where I can add “tool, initials, date,” mark it returned, and see what's been out more than 14 days.",
+          "es": "Haz una página donde pueda agregar «herramienta, iniciales, fecha», marcar como devuelta y ver lo que está afuera hace más de 14 días."
+        },
+        "output": {
+          "en": "Simulated preview, described by FUTURO: a list with “Add” and “Returned” buttons. Adding “drill, R. M., 03/01” works. After reloading the page, the list is empty.",
+          "es": "Vista previa simulada, descrita por FUTURO: una lista con botones «Agregar» y «Devuelta». Funciona al agregar «taladro, R. M., 01/03». Al recargar la página, la lista aparece vacía."
+        },
+        "observe": {
+          "en": "It looked fine but saved nothing; persistence was missing. Always ask where the data is stored, and test reloading and closing.",
+          "es": "Se veía bien, pero no guardaba nada: faltaba la persistencia. Pregunta siempre dónde se guardan los datos y prueba recargar y cerrar."
+        }
+      },
+      "verify": [
+        {
+          "en": "Security: it doesn't store sensitive data or expose keys or passwords.",
+          "es": "Seguridad: no guarda datos sensibles ni expone claves o contraseñas."
+        },
+        {
+          "en": "Persistence: the data is still there after reloading or closing.",
+          "es": "Persistencia: los datos siguen ahí después de recargar o cerrar."
+        },
+        {
+          "en": "Errors: what happens with empty fields, invalid dates, or very long text.",
+          "es": "Errores: qué pasa con campos vacíos, fechas inválidas o textos muy largos."
+        }
+      ],
+      "capabilityId": "apps",
+      "official": [
+        {
+          "provider": "Anthropic",
+          "feature": "Claude: artifacts",
+          "url": "https://support.claude.com/en/articles/9487310-what-are-artifacts-and-how-do-i-use-them",
+          "status": "verified",
+          "checkedAt": "2026-12-04",
+          "note": {
+            "en": "Page loaded on 2026-12-04. Explains that artifacts (documents, dashboards, single pages, and small interactive tools) open beside the conversation.",
+            "es": "Página cargada el 2026-12-04. Explica que los artefactos (documentos, tableros, páginas y herramientas interactivas pequeñas) se abren junto a la conversación."
+          }
+        },
+        {
+          "provider": "Google",
+          "feature": "Gemini: Canvas",
+          "url": "https://support.google.com/gemini/answer/16047321?hl=en",
+          "status": "verified",
+          "checkedAt": "2026-12-04",
+          "note": {
+            "en": "Page loaded on 2026-12-04 (“Create docs, apps & more with Canvas”). Explains creating or editing docs, apps, and code, including editing code directly.",
+            "es": "Página cargada el 2026-12-04 («Create docs, apps & more with Canvas»). Explica cómo crear o editar documentos, apps y código, y editar el código directamente."
+          }
+        }
+      ],
+      "freeAlternative": {
+        "en": "A spreadsheet with data validation or a free form tool: many “small tools” can be done without code.",
+        "es": "Hoja de cálculo con validación de datos o un formulario gratuito: muchas «mini herramientas» se resuelven sin programar."
+      },
+      "risk": {
+        "en": "Working in the preview doesn't mean it's secure or saves data correctly. Don't share a tool that holds other people's data without a review.",
+        "es": "Que funcione en la vista previa no significa que sea seguro o que guarde bien los datos. No compartas una herramienta con datos de otras personas sin revisión."
+      }
+    },
+    {
+      "id": "automate",
+      "title": {
+        "en": "Automation and agents",
+        "es": "Automatización y agentes"
+      },
+      "plain": {
+        "en": "These are two different things. Classic automation follows fixed rules: if a form arrives, add a row. An AI agent decides steps on its own to finish a task. Both act on your accounts, so what matters is permissions and confirmation before any external action.",
+        "es": "Son dos cosas distintas. La automatización clásica sigue reglas fijas: si llega un formulario, agrega una fila. Un agente con IA decide pasos por su cuenta para completar una tarea. Las dos actúan sobre tus cuentas: lo importante son los permisos y la confirmación antes de cualquier acción externa."
+      },
+      "when": [
+        {
+          "en": "A task that repeats the same way many times.",
+          "es": "Una tarea que se repite igual muchas veces."
+        },
+        {
+          "en": "A multi-step process across apps.",
+          "es": "Un proceso de varios pasos entre aplicaciones."
+        },
+        {
+          "en": "Data that's copied by hand from one place to another today.",
+          "es": "Datos que hoy se copian a mano de un lugar a otro."
+        }
+      ],
+      "notWhen": {
+        "en": "To send, pay, delete, or publish anything without a person confirming, or when you don't know what permissions you're granting.",
+        "es": "Para enviar, pagar, borrar o publicar algo sin que una persona lo confirme, o cuando no sabes qué permisos le estás dando."
+      },
+      "demo": {
+        "task": {
+          "en": "Room bookings: from form to spreadsheet (fictional case).",
+          "es": "Reservas de sala: del formulario a la planilla (caso ficticio)."
+        },
+        "input": {
+          "en": "When someone fills out the booking form, check for conflicts, log it in the spreadsheet, and prepare the confirmation.",
+          "es": "Cuando alguien completa el formulario de reserva, revisar si choca con otra, anotarla en la planilla y preparar la confirmación."
+        },
+        "output": {
+          "en": "Simulated flow prepared by FUTURO\n1. Form arrives (trigger, classic).\n2. Conflicts with another booking? (fixed rule, classic). If so: mark “review” and stop.\n3. Add a row to the spreadsheet (classic).\n4. Draft the confirmation (AI).\n5. Front desk reviews and sends (person).",
+          "es": "Flujo simulado preparado por FUTURO\n1. Llega el formulario (disparador, clásica).\n2. ¿Choca con otra reserva? (regla fija, clásica). Si choca: marcar «revisar» y parar.\n3. Agregar fila en la planilla (clásica).\n4. Redactar borrador de confirmación (IA).\n5. Recepción revisa y envía (persona)."
+        },
+        "observe": {
+          "en": "Only one step uses AI: drafting. The rest are fixed rules, which are more predictable. And sending, an external action, is confirmed by a person.",
+          "es": "Solo un paso usa IA: redactar. Lo demás son reglas fijas, más predecibles. Y el envío, que es una acción externa, lo confirma una persona."
+        }
+      },
+      "verify": [
+        {
+          "en": "Permissions: which accounts it accesses and what it can do in each.",
+          "es": "Permisos: a qué cuentas accede y qué puede hacer en cada una."
+        },
+        {
+          "en": "Effects: what changes outside the tool (messages, files, payments) and whether it can be undone.",
+          "es": "Efectos: qué cambia fuera de la herramienta (mensajes, archivos, pagos) y si se puede deshacer."
+        },
+        {
+          "en": "Cost: how many runs your plan allows and what happens at the limit.",
+          "es": "Costo: cuántas ejecuciones permite tu plan y qué pasa al llegar al límite."
+        },
+        {
+          "en": "Failures: what happens if a step fails and who finds out.",
+          "es": "Fallos: qué pasa si un paso falla y quién se entera."
+        }
+      ],
+      "capabilityId": "automation",
+      "official": [
+        {
+          "provider": "Zapier",
+          "feature": "Zaps: triggers and actions (classic automation)",
+          "url": "https://help.zapier.com/hc/en-us/articles/8496181725453-Learn-key-concepts-in-Zaps",
+          "status": "verified",
+          "checkedAt": "2026-12-04",
+          "note": {
+            "en": "Page loaded on 2026-12-04 (now shown as “Zapier glossary”). Defines trigger and action in an automated workflow between apps.",
+            "es": "Página cargada el 2026-12-04 (hoy se muestra como «Zapier glossary»). Define disparador y acción en un flujo automático entre aplicaciones."
+          }
+        },
+        {
+          "provider": "OpenAI",
+          "feature": "ChatGPT Work (multi-step tasks with approvals)",
+          "url": "https://help.openai.com/en/articles/11752874-chatgpt-agent",
+          "status": "verified",
+          "checkedAt": "2026-12-04",
+          "note": {
+            "en": "Page loaded on 2026-12-04. Now titled “ChatGPT Work and Codex”: it says agent mode is no longer available and Work handles multi-step tasks; when an action needs your approval, you approve or decline it on screen.",
+            "es": "Página cargada el 2026-12-04. Hoy se titula «ChatGPT Work and Codex»: dice que el modo agente ya no está disponible y que Work realiza tareas de varios pasos; cuando una acción necesita tu aprobación, la apruebas o rechazas en pantalla."
+          }
+        },
+        {
+          "provider": "Anthropic",
+          "feature": "Claude in Chrome: permissions",
+          "url": "https://support.claude.com/en/articles/12902446-claude-in-chrome-permissions-guide",
+          "status": "verified",
+          "checkedAt": "2026-12-04",
+          "note": {
+            "en": "Page loaded on 2026-12-04. Explains permission modes and the actions that always require the user's explicit permission.",
+            "es": "Página cargada el 2026-12-04. Explica los modos de permiso y las acciones que siempre requieren permiso explícito de la persona."
+          }
+        }
+      ],
+      "freeAlternative": {
+        "en": "A written checklist and message templates cover a lot without automating. Several automation tools have free plans with a small number of runs.",
+        "es": "Una checklist escrita y plantillas de mensajes resuelven buena parte sin automatizar. Varias herramientas de automatización tienen planes gratuitos con pocas ejecuciones."
+      },
+      "risk": {
+        "en": "An automated mistake repeats every time the flow runs. Start with reversible actions and confirm anything that goes out to other people.",
+        "es": "Un error automatizado se repite cada vez que el flujo corre. Empieza con acciones reversibles y confirma todo lo que salga hacia otras personas."
+      }
+    },
+    {
+      "id": "specialist",
+      "title": {
+        "en": "Specialized assistant",
+        "es": "Asistente especializado"
+      },
+      "plain": {
+        "en": "You set up an assistant for a frequent task: fixed instructions, examples, and sometimes reference files. That way you don't repeat the context every time.",
+        "es": "Configuras un asistente para una tarea frecuente: instrucciones fijas, ejemplos y, a veces, archivos de referencia. Así no repites el contexto cada vez."
+      },
+      "when": [
+        {
+          "en": "The same task several times a week, with clear rules.",
+          "es": "La misma tarea varias veces por semana, con reglas claras."
+        },
+        {
+          "en": "A team that needs answers in the same format.",
+          "es": "Un equipo que necesita respuestas con el mismo formato."
+        },
+        {
+          "en": "Reference material that rarely changes.",
+          "es": "Material de referencia que cambia poco."
+        }
+      ],
+      "notWhen": {
+        "en": "For tasks that change every time, or if the instructions or files would include confidential data.",
+        "es": "Para tareas que cambian cada vez, o si las instrucciones o los archivos incluirían datos confidenciales."
+      },
+      "demo": {
+        "task": {
+          "en": "An assistant for meeting minutes (sample setup).",
+          "es": "Asistente para actas de reunión (configuración de ejemplo)."
+        },
+        "input": {
+          "en": "Fixed instructions: “From the notes I paste, write minutes with Decisions, Tasks (role and date only if stated), and To be confirmed. Use roles, never names. Don't turn proposals into decisions.” Test: invented notes that include “Ana proposes a 2-page brochure.”",
+          "es": "Instrucciones fijas: «Con las notas que te pegue, arma un acta con Decisiones, Tareas (rol y fecha solo si se dijeron) y Pendiente de confirmar. Usa roles, nunca nombres. No conviertas propuestas en decisiones». Prueba: notas inventadas donde aparece «Ana propone un folleto de 2 páginas»."
+        },
+        "output": {
+          "en": "Simulated answer prepared by FUTURO\nTo be confirmed: Design proposes a 2-page brochure.\nDecisions: none about the brochure.",
+          "es": "Respuesta simulada preparada por FUTURO\nPendiente de confirmar: Diseño propone un folleto de 2 páginas.\nDecisiones: ninguna sobre el folleto."
+        },
+        "observe": {
+          "en": "It replaced the name with the role and kept the proposal as pending. Testing with a tricky case is what tells you whether the instructions work.",
+          "es": "Cambió el nombre por el rol y dejó la propuesta como pendiente. La prueba con un caso difícil es lo que te dice si las instrucciones funcionan."
+        }
+      },
+      "verify": [
+        {
+          "en": "Scope: what it does and doesn't do, written into the instructions.",
+          "es": "Alcance: qué hace y qué no, escrito en las instrucciones."
+        },
+        {
+          "en": "Instructions: test it with a tricky case before relying on it.",
+          "es": "Instrucciones: pruébalo con un caso difícil antes de usarlo en serio."
+        },
+        {
+          "en": "Privacy: who can see or use it and what files it holds.",
+          "es": "Privacidad: quién puede verlo o usarlo y qué archivos tiene cargados."
+        }
+      ],
+      "capabilityId": "conversation",
+      "official": [
+        {
+          "provider": "Anthropic",
+          "feature": "Claude: projects",
+          "url": "https://support.claude.com/en/articles/9517075-what-are-projects",
+          "status": "verified",
+          "checkedAt": "2026-12-04",
+          "note": {
+            "en": "Page loaded on 2026-12-04. Explains projects: workspaces with their own chat history, knowledge base, and instructions.",
+            "es": "Página cargada el 2026-12-04. Explica los proyectos: espacios con su propio historial, base de conocimiento e instrucciones."
+          }
+        },
+        {
+          "provider": "Google",
+          "feature": "Gemini: Gems",
+          "url": "https://support.google.com/gemini/answer/15146780?hl=en",
+          "status": "verified",
+          "checkedAt": "2026-12-04",
+          "note": {
+            "en": "Page loaded on 2026-12-04 (“Use Gems in Gemini Apps”). Explains creating and saving Gems with your own instructions.",
+            "es": "Página cargada el 2026-12-04 («Use Gems in Gemini Apps»). Explica cómo crear y guardar Gems con instrucciones propias."
+          }
+        },
+        {
+          "provider": "OpenAI",
+          "feature": "ChatGPT: GPTs",
+          "url": "https://help.openai.com/en/articles/8554397-creating-a-gpt",
+          "status": "verified",
+          "checkedAt": "2026-12-04",
+          "note": {
+            "en": "Page loaded on 2026-12-04 (“Creating and editing GPTs”). Describes instructions and knowledge files, but notes GPTs are being retired and personal accounts can no longer create new ones. It may not be available to you.",
+            "es": "Página cargada el 2026-12-04 («Creating and editing GPTs»). Describe instrucciones y archivos de conocimiento, pero avisa que los GPTs se están retirando y que las cuentas personales ya no pueden crear nuevos. Puede no estar disponible para ti."
+          }
+        }
+      ],
+      "freeAlternative": {
+        "en": "Save your instruction in Prompt Studio and paste it at the start of each conversation. It does the same job as a saved setup.",
+        "es": "Guarda tu instrucción en Prompt Studio y pégala al comienzo de cada conversación: hace lo mismo que una configuración fija."
+      },
+      "risk": {
+        "en": "Files you add are available in every conversation with that assistant. If you share it, you share them too.",
+        "es": "Los archivos que cargas quedan disponibles en cada conversación con ese asistente. Si lo compartes, también los compartes."
+      }
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "cmp-quick-deep-decision",
+      "title": {
+        "en": "Quick question or deep reasoning for a decision",
+        "es": "Consulta rápida o razonamiento profundo para una decisión"
+      },
+      "task": {
+        "en": "Should a fictional office hire cleaning two or three times a week? Budget: USD 1,000 a month. Three times costs 1,200; twice costs 850. The office sees customers on Tuesdays and Thursdays. (invented data)",
+        "es": "¿Conviene contratar limpieza dos o tres veces por semana para una oficina ficticia? Presupuesto: 1.000 USD por mes. Tres veces cuesta 1.200; dos veces, 850. La oficina recibe público martes y jueves. (datos inventados)"
+      },
+      "runs": [
+        {
+          "mode": "quick",
+          "output": {
+            "en": "Simulated answer prepared by FUTURO: “Twice a week. It fits the budget.”",
+            "es": "Respuesta simulada preparada por FUTURO: «Dos veces por semana: entra en el presupuesto.»"
+          },
+          "observe": {
+            "en": "The conclusion is right, but it doesn't show the math or use the customer-day detail.",
+            "es": "Acierta la conclusión, pero no muestra el cálculo ni usa el dato de los días de público."
+          }
+        },
+        {
+          "mode": "deep",
+          "output": {
+            "en": "Simulated answer prepared by FUTURO\nCriteria: budget and customer days.\nThree times: 1,200 > 1,000, doesn't fit.\nTwice: 850 ≤ 1,000, fits; 150 left over.\nSuggestion: Tuesday and Thursday early, before customers arrive.\nMissing: whether someone handles basic cleaning on other days.",
+            "es": "Respuesta simulada preparada por FUTURO\nCriterios: presupuesto y días de público.\nTres veces: 1.200 > 1.000, no entra.\nDos veces: 850 ≤ 1.000, entra; margen de 150.\nSugerencia: martes y jueves temprano, antes de recibir público.\nDato faltante: si los otros días alguien limpia lo básico."
+          },
+          "observe": {
+            "en": "Same conclusion, but with criteria, the math, and a useful question. It took longer.",
+            "es": "Llega a lo mismo, pero con criterios, operaciones y una pregunta útil. Tardó más."
+          }
+        }
+      ],
+      "lesson": {
+        "en": "More effort doesn't always change the answer. It helps when several constraints have to be weighed and you want to see the criteria. For a simple comparison, a quick question was enough as long as you checked it.",
+        "es": "Más esfuerzo no siempre cambia la respuesta. Sirve cuando hay varias restricciones que cruzar y quieres ver los criterios. Para una cuenta simple, la consulta rápida bastaba si después verificabas."
+      }
+    },
+    {
+      "id": "cmp-quick-research-fact",
+      "title": {
+        "en": "Quick question or research for a current fact",
+        "es": "Consulta rápida o investigación para un dato actual"
+      },
+      "task": {
+        "en": "What are the current hours of the Valle Claro public library (fictional city)?",
+        "es": "¿Cuál es hoy el horario de la biblioteca municipal de Valle Claro (ciudad ficticia)?"
+      },
+      "runs": [
+        {
+          "mode": "quick",
+          "output": {
+            "en": "Simulated answer prepared by FUTURO: “It's open Monday to Friday, 9:00 a.m. to 6:00 p.m.”",
+            "es": "Respuesta simulada preparada por FUTURO: «Abre de lunes a viernes de 9:00 a 18:00.»"
+          },
+          "observe": {
+            "en": "It sounds confident, but doesn't say where it comes from or how recent it is. It may be outdated.",
+            "es": "Suena seguro, pero no dice de dónde sale ni de cuándo es. Puede venir de información vieja."
+          }
+        },
+        {
+          "mode": "research",
+          "output": {
+            "en": "Simulated answer prepared by FUTURO (invented sources)\nPer the library's official site, updated November 2: Monday to Friday 10:00 a.m. to 7:00 p.m.; Saturdays 9:00 a.m. to 1:00 p.m.\nA 2024 news article says 9:00 a.m. to 6:00 p.m.; it predates the change.",
+            "es": "Respuesta simulada preparada por FUTURO (fuentes inventadas)\nSegún el sitio oficial de la biblioteca, actualizado el 2 de noviembre: lunes a viernes de 10:00 a 19:00; sábados de 9:00 a 13:00.\nUna nota de prensa de 2024 dice de 9:00 a 18:00; es anterior al cambio."
+          },
+          "observe": {
+            "en": "It shows the source, the date, and why there are two versions. You still need to open the official link.",
+            "es": "Muestra la fuente, la fecha y por qué hay dos versiones. Todavía hay que abrir el enlace oficial."
+          }
+        }
+      ],
+      "lesson": {
+        "en": "For information that changes (hours, requirements, rules), ask for a source and a date. An unsourced answer may be two years old.",
+        "es": "Para datos que cambian (horarios, requisitos, reglas), pide fuente y fecha. Una respuesta sin fuente puede ser la de hace dos años."
+      }
+    },
+    {
+      "id": "cmp-quick-files-contract",
+      "title": {
+        "en": "Quick question or file upload to summarize a contract",
+        "es": "Consulta rápida o archivo para resumir un contrato"
+      },
+      "task": {
+        "en": "Find out how to cancel a fictional cleaning services contract.",
+        "es": "Saber cómo se cancela un contrato de servicio de limpieza ficticio."
+      },
+      "runs": [
+        {
+          "mode": "quick",
+          "output": {
+            "en": "Simulated answer prepared by FUTURO (without the document): “These contracts are usually canceled with 30 days' notice and a penalty of one month's fee.”",
+            "es": "Respuesta simulada preparada por FUTURO (sin el documento): «Normalmente estos contratos se cancelan con 30 días de aviso y una penalidad de un mes de cuota.»"
+          },
+          "observe": {
+            "en": "It answers with what's “typical,” not with your contract. The penalty is made up.",
+            "es": "Responde con lo «habitual», no con tu contrato. La penalidad es inventada."
+          }
+        },
+        {
+          "mode": "files",
+          "output": {
+            "en": "Simulated answer prepared by FUTURO (with the invented document)\nNotice: 30 days, in writing (clause 4).\nPenalty: not found in the document.",
+            "es": "Respuesta simulada preparada por FUTURO (con el documento inventado)\nAviso: 30 días, por escrito (cláusula 4).\nPenalidad: no aparece en el documento."
+          },
+          "observe": {
+            "en": "It cites the clause and says what's missing. You can check it by reading one line.",
+            "es": "Cita la cláusula y dice lo que falta. Puedes comprobarlo leyendo una línea."
+          }
+        }
+      ],
+      "lesson": {
+        "en": "If the answer must come from a document, provide it (authorized or fictional) and ask for quotes. Without it, the assistant fills in what's common, not what you signed.",
+        "es": "Si la respuesta tiene que salir de un documento, dáselo (autorizado o ficticio) y pide citas. Sin documento, el asistente completa con lo que es común, no con lo que firmaste."
+      }
+    },
+    {
+      "id": "cmp-data-quick-calc",
+      "title": {
+        "en": "Data mode or quick question for a calculation",
+        "es": "Datos o consulta rápida para un cálculo"
+      },
+      "task": {
+        "en": "Add up 12 monthly expenses (USD, invented data): 210, 185, 340, 95, 410, 120, 260, 175, 305, 90, 140, 100.",
+        "es": "Sumar 12 gastos de un mes (USD, datos inventados): 210, 185, 340, 95, 410, 120, 260, 175, 305, 90, 140, 100."
+      },
+      "runs": [
+        {
+          "mode": "quick",
+          "output": {
+            "en": "Simulated answer prepared by FUTURO: “The total is USD 2,340.”",
+            "es": "Respuesta simulada preparada por FUTURO: «El total es 2.340 USD.»"
+          },
+          "observe": {
+            "en": "The number is plausible and wrong; the correct total is 2,430. With no math shown, there's no way to notice.",
+            "es": "El número es plausible y está mal: el total correcto es 2.430. Sin operaciones a la vista, no hay cómo notarlo."
+          }
+        },
+        {
+          "mode": "data",
+          "output": {
+            "en": "Simulated answer prepared by FUTURO\nSum in groups: 210 + 185 + 340 + 95 = 830; 410 + 120 + 260 + 175 = 965; 305 + 90 + 140 + 100 = 635.\nTotal: 830 + 965 + 635 = USD 2,430.\nCheck: 12 values added.",
+            "es": "Respuesta simulada preparada por FUTURO\nSuma por partes: 210 + 185 + 340 + 95 = 830; 410 + 120 + 260 + 175 = 965; 305 + 90 + 140 + 100 = 635.\nTotal: 830 + 965 + 635 = 2.430 USD.\nControl: 12 valores sumados."
+          },
+          "observe": {
+            "en": "It shows the math and counts the values. You can repeat each part on a calculator.",
+            "es": "Muestra la operación y cuenta los valores. Puedes repetir cada parte con una calculadora."
+          }
+        }
+      ],
+      "lesson": {
+        "en": "For numbers you'll rely on, ask for the math or use a mode that calculates with code, and still recalculate. A total that looks right isn't a checked total.",
+        "es": "Para números que vas a usar, pide las operaciones o usa un modo que calcule con código, y recalcula igual. Un total con buena pinta no es un total comprobado."
+      }
+    },
+    {
+      "id": "cmp-quick-visual-poster",
+      "title": {
+        "en": "Text or image for a poster",
+        "es": "Texto o imagen para un cartel"
+      },
+      "task": {
+        "en": "Poster for a book swap: Saturday 10:00 a.m. to 1:00 p.m., Las Acacias Community Center (fictional event).",
+        "es": "Cartel para un intercambio de libros: sábado de 10:00 a 13:00, Centro Vecinal Las Acacias (evento ficticio)."
+      },
+      "runs": [
+        {
+          "mode": "quick",
+          "output": {
+            "en": "Simulated answer prepared by FUTURO: headline “Bring a book, take home a story” and body text with the full day, time, and place.",
+            "es": "Respuesta simulada preparada por FUTURO: titular «Trae un libro, llévate una historia» y texto con día, horario y lugar completos."
+          },
+          "observe": {
+            "en": "The text is accurate and can be checked letter by letter.",
+            "es": "El texto es exacto y se puede corregir letra por letra."
+          }
+        },
+        {
+          "mode": "visual",
+          "output": {
+            "en": "Simulated image, described by FUTURO: an appealing illustration of a square with books; the text inside the image reads “Book swop. Saturday 10:00.”",
+            "es": "Imagen simulada, descrita por FUTURO: ilustración atractiva de una plaza con libros; el texto dentro de la imagen dice «Intercambio de livros. Sábado 10:00»."
+          },
+          "observe": {
+            "en": "The image sets the mood, but the text has a typo and is missing the end time and the place.",
+            "es": "La imagen comunica el clima, pero el texto trae un error y le falta la hora de cierre y el lugar."
+          }
+        }
+      ],
+      "lesson": {
+        "en": "Combine modes: the image for the mood, the text drafted with a quick question and added by hand in an editor. Each mode does one part better.",
+        "es": "Combina modos: la imagen para el ambiente, el texto escrito con la consulta rápida y agregado a mano en un editor. Cada modo hace mejor una parte."
+      }
+    }
+  ]
+}

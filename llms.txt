@@ -1,5 +1,7 @@
 # FUTURO — audit portal
 
+> NEW VERSION (04 Dec 2026): Your AI Future — start at https://tobiassssainete.github.io/futuro-audit/your-ai-future/llms.txt . The content below describes the previous version (Road to 10), kept for comparison.
+
 > Read-only static copy of the FUTURO application for external audit. Fictitious data only. Sales are off. Commit 0a9dc5d, generated 2026-12-03T07:34:56.426Z.
 
 ## Start here

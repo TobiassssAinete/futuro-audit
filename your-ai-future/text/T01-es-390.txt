@@ -1,0 +1,373 @@
+# T01 — Contadora, tendencia Analista, usa IA a diario, 60 min (persona ficticia)
+
+# PREGUNTAS (59)
+depth, years, situation, work_country, t:accountant:t1, t:accountant:t2, t:accountant:t3, t:accountant:t4, t:accountant:t5, t:accountant:t6, t:accountant:t7, t:accountant:t8, focus, ws_problem, ws_afternoon, ws_explain, ws_tool, ws_enjoy, ws_team, ws_setback, ws_add, ws_x1, ws_x2, ws_x3, ws_x4, interests, project, dg_docs, dg_sheets, dg_check, dg_learn, ai_use, ai_brief, ai_verify, ai_privacy, ai_routine, ck_invented, ck_math, ck_privacy, ck_source, ck_brief, ck_human, st_context, st_people, st_quality, st_process, st_practical, minutes, permission, device, style, budget, tools_have, goal, win, motive, barrier, confidence, preserve
+
+# RESULTADO
+TU RESULTADO
+
+Tu forma de trabajar
+
+Perfil Analista
+
+Sueles empezar por lo que dice la evidencia.
+
+Con rasgos del Perfil Optimizador
+
+12
+situaciones respondidas
+6/6
+actividades cortas resueltas
+Mi trabajo o profesión
+60′
+por semana
+Hacer tu primera práctica
+↓
+1
+Tu forma de trabajar
+2
+Lo que muestran tus respuestas
+3
+Tu punto de partida
+4
+Tus objetivos
+5
+Tus posibilidades
+6
+Tu primera experiencia
+7
+Tu camino
+
+01
+
+Tu forma de trabajar
+
+En las situaciones que te planteamos, ante algo poco claro, solías empezar por mirar: juntar lo que hay, comparar y solo después opinar.
+
+Sueles ver el paso que sobra.
+
+Dónde entra la IA
+
+La IA puede leer, ordenar y resumir más material del que tienes tiempo de mirar. Sus respuestas se vuelven utilizables cuando alguien las comprueba contra la fuente, y este estilo suele empezar justo por ahí.
+
+Lo que este estilo suele aportar
+Notar cuando algo no cierra
+Pedir la fuente antes de confiar en una afirmación
+Explicar con datos y no con impresiones
+Para tener presente
+
+Decidir con información incompleta cuando esperar cuesta más que equivocarse un poco.
+
+De qué respuestas sale
+
+Una descripción educativa basada en tus respuestas, no un test de personalidad. Dice por dónde sueles empezar, no en qué eres bueno/a.
+
+02
+
+Lo que muestran tus respuestas
+
+Cada hallazgo dice qué respondiste, qué inferimos (con cuidado) y qué hacer con eso.
+
+01
+
+En tus tareas frecuentes, la IA ayudaría sobre todo si alguien verifica
+
+De las 7 tareas que marcaste como semanales o diarias, en todas podría ayudar si alguien verifica. En ese tipo de tarea, ahorrar tiempo solo vale si el paso de comprobar queda en tus manos. Cómo se clasifica cada tarea es una propuesta editorial de FUTURO, todavía en revisión; lo que tú dijiste es solo con qué frecuencia la haces.
+
+De tus respuestas
+
+02
+
+Prefieres aprender probando
+
+Dijiste que prefieres probar por tu cuenta y que tienes este tiempo: «Alrededor de 1 hora por semana». Con eso, conviene que cada práctica empiece y termine en una sentada, y dejar el ejemplo resuelto para comparar al final, no antes.
+
+De tus respuestas
+
+2 hallazgos más están en tu programa completo.
+
+03
+
+Tu punto de partida
+
+Lo que dijiste de ti y lo que observamos en las actividades cortas, lado a lado. Son evidencias distintas, por eso no las mezclamos.
+
+Lo que dijiste
+Recibes las versiones con hojas de cálculo y plantillas.
+Tu plan se enfoca en la confiabilidad y las rutinas, no en empezar.
+Armas kits de instrucciones reutilizables.
+Cada ejercicio termina con una comprobación contra el material.
+Cada ejercicio te recuerda qué queda fuera de la herramienta.
+Conviertes tu mejor ejercicio en una lista de control.
+Lo que observamos · 6 de 6 resueltas
+✓
+Detectar un dato inventado
+Qué muestra
+✓
+Revisar una suma
+Qué muestra
+✓
+Reconocer qué no pegar
+Qué muestra
+✓
+Preguntar de dónde sale una cifra
+Qué muestra
+✓
+Elegir la instrucción más útil
+Qué muestra
+✓
+Decidir qué no delegar
+Qué muestra
+
+Una respuesta correcta significa que resolviste ese caso, no que domines toda la habilidad.
+
+04
+
+Tus objetivos
+PARA LOS PRÓXIMOS TRES MESES
+hacer mejor tu trabajo actual
+ESTE MES VALDRÍA LA PENA SI LOGRAS
+más calidad en lo que entregas
+TU PROYECTO FINAL
+Proyecto: decisión con matriz y supuestos
+LO QUE TE GUSTARÍA MANEJAR MEJOR
+mantener tu propio criterio
+Nos lo contaste de forma voluntaria. Cambia el orden y el tono de tu camino, nunca el precio ni lo que decimos de tus habilidades.
+CÓMO EMPEZAMOS, SEGÚN LO QUE TE FRENÓ
+Ya empezaste: lo que mostraste que sabes hacer no se repite.
+LO QUE SIGUE SIENDO TUYO
+En cada actividad, decidir con tu criterio queda en tus manos. La IA redacta, ordena o revisa; tú decides.
+Cambiar tu proyecto
+—
+un informe corto con fuentes comprobadas
+una presentación para comunicar una idea
+un sistema para ordenar información
+el análisis de una tabla, con un gráfico
+una pequeña herramienta que funcione
+un paso repetido que se haga solo, con control
+Actualizar mi camino
+
+05
+
+Tus posibilidades
+
+Tres capacidades que encajan con lo que nos contaste, cada una con lo que produce y por qué está aquí.
+
+Cálculos con control: recalcular lo que dice la IA
+
+Recalcular una tabla fila por fila, encontrar dónde falla un total informado y explicar la diferencia.
+
+Por qué para ti: Tu tendencia Analista suele empezar por aquí. Elegiste «investigar y entender datos».
+
+Modo a usar:
+Datos
+
+Datos faltantes, unidades y totales engañosos
+
+Encontrar huecos, unidades mezcladas y subtotales contados dos veces en una tabla, e informar el total que de verdad se puede sostener, con lo que deja afuera.
+
+Por qué para ti: Tu tendencia Analista suele empezar por aquí. Elegiste «investigar y entender datos».
+
+Modo a usar:
+Datos
+
+De una tabla a un gráfico honesto
+
+Elegir un tipo de gráfico para una tabla, poner el eje de forma que no exagere y escribir un título y una nota que digan el cambio con exactitud.
+
+Por qué para ti: Tu tendencia Analista suele empezar por aquí. Elegiste «investigar y entender datos».
+
+Modo a usar:
+Datos
+
+Ver las 9 formas de usar la IA →
+
+06
+
+Tu primera experiencia
+
+Una práctica completa, gratis y elegida para ti: Recalcula los subtotales que sumó la IA. Corrige tu respuesta y mira exactamente en qué fijarte.
+
+LABORATORIO · DATOS
+
+Recalcula los subtotales que sumó la IA
+
+Revisar un estado de gastos agrupado por la IA contra sus filas y encontrar el subtotal que no cuadra.
+
+Unos 6 min
+Contenido en borrador, todavía sin revisión profesional.
+
+Estás cerrando marzo del Taller Mirasol, un negocio pequeño inventado. Le pediste a un asistente aprobado que agrupara las líneas de gastos por categoría y sumara subtotales. Su total parece coherente con sus subtotales. Antes de archivarlo, recalcula desde las filas (datos inventados).
+
+Cuidado: Practica con cifras inventadas. Con una contabilidad real, usa solo el asistente que aprobó tu estudio o empresa; el libro sigue siendo la fuente.
+
+CATEGORÍA	CUENTA	IMPORTE
+Personal	Sueldos	18.450,00
+Personal	Contribuciones a la seguridad social	4.612,50
+Local	Alquiler	6.200,00
+Local	Luz y agua	937,80
+Administración	Software contable	289,00
+Administración	Útiles de oficina	413,65
+Administración	Comisiones bancarias	176,40
+Local	Limpieza	540,00
+LO QUE RESPONDIÓ LA IA
+
+EJEMPLO PREPARADO POR FUTURO, NO ES UNA RESPUESTA DE IA EN VIVO
+
+Subtotales por categoría: Personal 23.062,50; Local 7.137,80; Administración 879,05. Total de gastos de marzo: 31.079,35.
+
+¿Cuál es el subtotal correcto de Local? (unidades monetarias)
+Corregir mi respuesta
+Prueba Prompt Studio
+Una instrucción armada para tu caso. Cambia los campos y cópiala.
+
+07
+
+Tu camino
+
+Tu mapa: qué va primero, qué vas a practicar y adónde lleva. Puedes ver cada paso; el contenido de cada uno se abre con el programa.
+
+16 unidades
+unas 6 semanas a tu ritmo
+Termina con: Proyecto: decisión con matriz y supuestos
+
+El mapa de tu camino
+Cada círculo es una unidad. Las líneas muestran qué va antes de qué. Toca una para ver por qué está.
+SEMANA 1
+Qué compartir con un
+asistente y qué no
+SEMANA 1
+Cuándo no confiar en una
+respuesta
+MOSTRADO EN TU EVALUACIÓN
+Comprobar antes de usar
+SEMANA 1
+Una instrucción
+completa: objetivo, con…
+SEMANA 1
+Cálculos con control:
+recalcular lo que dice…
+SEMANA 2
+Datos faltantes,
+unidades y totales enga…
+SEMANA 2
+De una tabla a un
+gráfico honesto
+SEMANA 3
+Comparar alternativas
+con criterios
+SEMANA 3
+Descomponer un problema
+ambiguo
+SEMANA 3
+Formular la pregunta de
+investigación
+SEMANA 4
+Fuente primaria, autor y
+fecha
+SEMANA 4
+Extraer datos de un
+documento sin inventar
+SEMANA 5
+Comparar dos versiones
+de un documento
+SEMANA 4
+Lista de control antes
+de entregar
+SEMANA 5
+Rutina para una tarea
+que se repite
+PROYECTO FINAL
+Proyecto: decisión con
+matriz y supuestos
+OPCIONAL
+Contrastar fuentes que
+no coinciden
+OPCIONAL
+Revisar los supuestos de
+una respuesta
+OPCIONAL
+Probar una herramienta
+hecha con IA
+OPCIONAL
+Convertir lo que
+funcionó en una instruc…
+Hecho
+Mostrado en tu evaluación
+Disponible ahora
+Más adelante
+Opcional
+Hacia el día 30
+
+13 unidades
+
+Qué compartir con un asistente y qué no
+Tu lista de «nunca pegar» con los siete datos clasificados y el pedido anonimizado listo para reutilizar.
+Cuándo no confiar en una respuesta
+Tus tres señales de alerta y la instrucción «responde solo con este texto, con citas», lista para reutilizar.
+Comprobar antes de usar
+El resumen con una marca al lado de cada frase y una versión corregida lista para enviar.
+
+y 10 más
+
+Hacia el día 60
+
+3 unidades
+
+Comparar dos versiones de un documento
+Una tabla de diferencias en tres columnas, los dos totales y una pregunta para el proveedor.
+Rutina para una tarea que se repite
+Una rutina semanal numerada con sus puntos de control y la instrucción para reutilizar.
+Proyecto: decisión con matriz y supuestos
+Un memo de decisión de una página con la matriz, la prueba de pesos, los supuestos y una fecha de revisión.
+Hacia el día 90
+
+0 unidades
+
+Tiempo libre: repite tu proyecto final con un caso nuevo o elige una unidad opcional.
+
+Las fechas dependen del tiempo que de verdad tengas. Son una guía, no una promesa.
+
+Tu programa completo
+
+Lo que ves arriba ya es tuyo. El programa convierte el mapa en práctica: cada unidad con su material, su laboratorio y su devolución.
+
+Gratis, ahora
+Tu forma de trabajar y lo que muestran tus respuestas
+Tu punto de partida, con lo que observamos
+El mapa de tu camino y tus prioridades
+Un laboratorio completo con devolución
+El AI Control Center y una instrucción de Prompt Studio
+Con el programa
+Cada unidad de tu camino: pasos, material inventado, instrucción completa y cómo saber que salió bien
+Todos los laboratorios con devolución, reintentos y un caso nuevo para transferirlo
+Prompt Studio: todas tus plantillas, guardadas y reutilizables
+Tu proyecto final con rúbrica (autoevaluación, rotulada como tal)
+Pantalla Hoy, progreso y tu camino recalculado si cambia tu tiempo
+
+Armado con tus respuestas, no es un curso genérico.
+
+Un laboratorio de tu programa, por dentro
+
+El objetivo y los pasos. El material y las correcciones se abren con el programa.
+
+Datos faltantes, unidades y totales engañosos — Encontrar huecos, unidades mezcladas y subtotales contados dos veces en una tabla, e informar el total que de verdad se puede sostener, con lo que deja afuera.
+
+Lee cada fila, incluida la columna de unidades.
+Marca cada problema: valor vacío, unidad distinta o una fila que ya suma otras filas.
+Convierte las libras a kilos con el factor indicado.
+Envía la instrucción de abajo y compara su lista de problemas con la tuya.
+Escribe el total que puedes sostener y una nota de una línea sobre lo que falta.
+
+Precio previsto: USD 14,99, pago único, sin suscripción.
+
+Algunas actividades sugieren una herramienta de IA externa; todas tienen una opción gratuita, y todo se puede practicar dentro de FUTURO con material inventado.
+
+No es un certificado, ni una garantía de empleo, ni una predicción sobre tu trabajo.
+
+La venta todavía no está abierta: hoy no se puede pagar. Si te interesa, avísanos; no pedimos ningún dato.
+
+Me interesaría
+Ver la vista previa de tu plan completo
+
+Informe completo para imprimir →

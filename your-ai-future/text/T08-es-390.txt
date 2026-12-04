@@ -1,0 +1,383 @@
+# T08 — Perfil mixto Analista y Creador, describe tareas (persona ficticia)
+
+# PREGUNTAS (51)
+depth, years, situation, work_country, task_areas, ws_problem, ws_afternoon, ws_explain, ws_tool, ws_enjoy, ws_team, ws_setback, ws_add, ws_x1, ws_x2, ws_x3, ws_x4, interests, project, dg_docs, dg_sheets, dg_check, dg_learn, ai_use, ai_brief, ai_verify, ai_privacy, ai_routine, ck_invented, ck_math, ck_privacy, ck_source, ck_brief, ck_human, st_context, st_people, st_quality, st_process, st_practical, minutes, permission, device, style, budget, tools_have, goal, win, motive, barrier, confidence, preserve
+
+# RESULTADO
+TU RESULTADO
+
+Tu forma de trabajar: entre dos
+
+Perfil Analista y Creador
+
+Tus respuestas apuntan a los dos con el mismo peso. Mostramos los dos en vez de forzar uno.
+
+12
+situaciones respondidas
+6/6
+actividades cortas resueltas
+Mi trabajo, descrito por tareas
+30′
+por semana
+Hacer tu primera práctica
+↓
+1
+Tu forma de trabajar
+2
+Lo que muestran tus respuestas
+3
+Tu punto de partida
+4
+Tus objetivos
+5
+Tus posibilidades
+6
+Tu primera experiencia
+7
+Tu camino
+
+01
+
+Tu forma de trabajar
+
+En las situaciones que te planteamos, ante algo poco claro, solías empezar por mirar: juntar lo que hay, comparar y solo después opinar.
+
+Sueles buscar la versión que todavía no existía.
+
+Dónde entra la IA
+
+La IA puede leer, ordenar y resumir más material del que tienes tiempo de mirar. Sus respuestas se vuelven utilizables cuando alguien las comprueba contra la fuente, y este estilo suele empezar justo por ahí.
+
+Lo que este estilo suele aportar
+Notar cuando algo no cierra
+Pedir la fuente antes de confiar en una afirmación
+Explicar con datos y no con impresiones
+Para tener presente
+
+Decidir con información incompleta cuando esperar cuesta más que equivocarse un poco.
+
+De qué respuestas sale
+
+Una descripción educativa basada en tus respuestas, no un test de personalidad. Dice por dónde sueles empezar, no en qué eres bueno/a.
+
+02
+
+Lo que muestran tus respuestas
+
+Cada hallazgo dice qué respondiste, qué inferimos (con cuidado) y qué hacer con eso.
+
+01
+
+Las reglas de tu trabajo no están claras: aclararlas va primero
+
+Dijiste que en tu trabajo se usan herramientas de IA, pero que las reglas no están claras. Con reglas poco claras, puedes romper una sin saberlo. Hasta que alguien te las confirme por escrito, practica solo con material inventado.
+
+De tus respuestas
+
+02
+
+Prefieres aprender probando, en ratos cortos
+
+Dijiste que prefieres probar por tu cuenta y que tienes este tiempo: «Unos 30 minutos por semana». Con eso, conviene que cada práctica empiece y termine en una sentada, y dejar el ejemplo resuelto para comparar al final, no antes.
+
+De tus respuestas
+
+03
+
+Lo que elegiste para el próximo mes: más calidad
+
+Para los próximos tres meses elegiste «Hacer mejor mi trabajo actual», y para el próximo mes, «Más calidad en lo que entrego». Para eso conviene usar la IA como una segunda mirada sobre tu trabajo, no como una primera versión que sale sin revisar.
+
+De tus respuestas
+
+1 hallazgo más está en tu programa completo.
+
+03
+
+Tu punto de partida
+
+Lo que dijiste de ti y lo que observamos en las actividades cortas, lado a lado. Son evidencias distintas, por eso no las mezclamos.
+
+Lo que dijiste
+Los ejercicios suponen que manejas documentos y hojas de cálculo por tu cuenta.
+Tu plan va directo a tus propias tareas.
+Cada ejercicio te da una instrucción lista y muestra para qué sirve cada parte.
+Comprobar va antes de cualquier práctica con tareas.
+Cada ejercicio te recuerda qué queda fuera de la herramienta.
+En la semana 4 guardas como plantilla una cosa que funcionó.
+Lo que observamos · 6 de 6 resueltas
+✓
+Detectar un dato inventado
+Qué muestra
+✓
+Revisar una suma
+Qué muestra
+✓
+Reconocer qué no pegar
+Qué muestra
+✓
+Preguntar de dónde sale una cifra
+Qué muestra
+✓
+Elegir la instrucción más útil
+Qué muestra
+✓
+Decidir qué no delegar
+Qué muestra
+
+Una respuesta correcta significa que resolviste ese caso, no que domines toda la habilidad.
+
+04
+
+Tus objetivos
+PARA LOS PRÓXIMOS TRES MESES
+hacer mejor tu trabajo actual
+ESTE MES VALDRÍA LA PENA SI LOGRAS
+más calidad en lo que entregas
+TU PROYECTO FINAL
+Proyecto: presentación o pieza con brief
+LO QUE TE GUSTARÍA MANEJAR MEJOR
+descubrir posibilidades
+Nos lo contaste de forma voluntaria. Cambia el orden y el tono de tu camino, nunca el precio ni lo que decimos de tus habilidades.
+CÓMO EMPEZAMOS, SEGÚN LO QUE TE FRENÓ
+No sabías para qué usarla: cada unidad empieza con un caso concreto.
+LO QUE SIGUE SIENDO TUYO
+En cada actividad, decidir con tu criterio queda en tus manos. La IA redacta, ordena o revisa; tú decides.
+
+No lo ataste a una profesión. Tu camino usa tus intereses y tu proyecto.
+
+Aplicarlo a una profesión →
+Cambiar tu proyecto
+—
+un informe corto con fuentes comprobadas
+una presentación para comunicar una idea
+un sistema para ordenar información
+el análisis de una tabla, con un gráfico
+una pequeña herramienta que funcione
+un paso repetido que se haga solo, con control
+Actualizar mi camino
+
+05
+
+Tus posibilidades
+
+Tres capacidades que encajan con lo que nos contaste, cada una con lo que produce y por qué está aquí.
+
+De una tabla a un gráfico honesto
+
+Elegir un tipo de gráfico para una tabla, poner el eje de forma que no exagere y escribir un título y una nota que digan el cambio con exactitud.
+
+Por qué para ti: Tu tendencia Analista suele empezar por aquí. Tu tendencia Creador suele empezar por aquí.
+
+Modo a usar:
+Datos
+
+Brief creativo y variaciones
+
+Escribir un brief breve y obtener tres variaciones distintas que usen solo datos del brief, y después elegir una con una razón.
+
+Por qué para ti: Tu tendencia Creador suele empezar por aquí. Elegiste «comunicar y crear».
+
+Modo a usar:
+Consulta rápida
+
+Imágenes generadas: derechos y representación
+
+Clasificar pedidos de imágenes en se puede, hay que revisar o no, y escribir una instrucción de imagen que evite personas reales, marcas y estereotipos.
+
+Por qué para ti: Tu tendencia Creador suele empezar por aquí. Elegiste «comunicar y crear».
+
+Modo a usar:
+Creación visual
+
+Ver las 9 formas de usar la IA →
+
+06
+
+Tu primera experiencia
+
+Una práctica completa, gratis y elegida para ti: Recalcular antes de creer. Corrige tu respuesta y mira exactamente en qué fijarte.
+
+LABORATORIO · FUNDAMENTOS
+
+Recalcular antes de creer
+
+Comprobar las cifras de un resumen contra la lista original y encontrar la que no cierra.
+
+Unos 5 min
+Contenido en borrador, todavía sin revisión profesional.
+
+La familia Ortega anota sus gastos del mes y le pidió a un asistente un resumen para ver cuánto les queda. El resumen se ve prolijo. Antes de usarlo para planificar el mes siguiente, Daniel lo revisa contra la lista. (Datos inventados.)
+
+EL MATERIAL (INVENTADO)
+Gastos del mes de la familia Ortega (montos inventados)
+Ingreso del mes: 1.700
+Alquiler: 820
+Supermercado: 410
+Luz, agua y gas: 135
+Transporte: 96
+Teléfono e internet: 58
+Útiles escolares: 40
+LO QUE RESPONDIÓ LA IA
+
+EJEMPLO PREPARADO POR FUTURO, NO ES UNA RESPUESTA DE IA EN VIVO
+
+Resumen del mes:
+- Gastos totales: 1.509.
+- Les quedan 191 del ingreso.
+- El gasto más grande es el alquiler (820), seguido del supermercado (410).
+- El transporte es cerca del 6 % del gasto total.
+¿Qué error tiene el resumen?
+Elige una.
+El total no cierra: los seis gastos suman 1.559, no 1.509, así que quedan 141, no 191.
+El supermercado no es el segundo gasto más grande: lo es luz, agua y gas.
+El transporte no es cerca del 6 % del gasto, sino del 16 %.
+Usó un ingreso distinto del que figura en la lista.
+Corregir mi respuesta
+Prueba Prompt Studio
+Una instrucción armada para tu caso. Cambia los campos y cópiala.
+
+07
+
+Tu camino
+
+Tu mapa: qué va primero, qué vas a practicar y adónde lleva. Puedes ver cada paso; el contenido de cada uno se abre con el programa.
+
+13 unidades
+unas 9 semanas a tu ritmo
+Termina con: Proyecto: presentación o pieza con brief
+
+El mapa de tu camino
+Cada círculo es una unidad. Las líneas muestran qué va antes de qué. Toca una para ver por qué está.
+SEMANA 1
+Qué compartir con un
+asistente y qué no
+SEMANA 1
+Cuándo no confiar en una
+respuesta
+MOSTRADO EN TU EVALUACIÓN
+Comprobar antes de usar
+SEMANA 2
+Una instrucción
+completa: objetivo, con…
+SEMANA 2
+Brief creativo y
+variaciones
+SEMANA 3
+Imágenes generadas:
+derechos y representaci…
+SEMANA 4
+Formular la pregunta de
+investigación
+SEMANA 5
+Fuente primaria, autor y
+fecha
+SEMANA 6
+Contrastar fuentes que
+no coinciden
+SEMANA 7
+Revisar un texto:
+hechos, tono y promesas
+SEMANA 4
+Cálculos con control:
+recalcular lo que dice…
+SEMANA 9
+De una tabla a un
+gráfico honesto
+PROYECTO FINAL
+Proyecto: presentación o
+pieza con brief
+OPCIONAL
+Datos faltantes,
+unidades y totales enga…
+OPCIONAL
+Pedir preguntas
+aclaratorias y mejorar…
+OPCIONAL
+Comparar dos versiones
+de un documento
+OPCIONAL
+Descomponer un problema
+ambiguo
+Hecho
+Mostrado en tu evaluación
+Disponible ahora
+Más adelante
+Opcional
+Hacia el día 30
+
+8 unidades
+
+Qué compartir con un asistente y qué no
+Tu lista de «nunca pegar» con los siete datos clasificados y el pedido anonimizado listo para reutilizar.
+Cuándo no confiar en una respuesta
+Tus tres señales de alerta y la instrucción «responde solo con este texto, con citas», lista para reutilizar.
+Comprobar antes de usar
+El resumen con una marca al lado de cada frase y una versión corregida lista para enviar.
+
+y 5 más
+
+Hacia el día 60
+
+4 unidades
+
+Fuente primaria, autor y fecha
+Una ficha de fuentes (autor, fecha, primaria o secundaria, cita exacta) y una versión precisa de la afirmación.
+Contrastar fuentes que no coinciden
+Una tabla que compara dos fuentes y una nota breve sobre qué se puede concluir y qué dato falta.
+Revisar un texto: hechos, tono y promesas
+Una lista de revisión en tres pasadas y una versión reescrita que dice solo lo que la oferta incluye.
+
+y 1 más
+
+Hacia el día 90
+
+1 unidad
+
+De una tabla a un gráfico honesto
+Un gráfico honesto con su título y una nota con el cambio exacto, más la versión que exagera para comparar.
+
+Las fechas dependen del tiempo que de verdad tengas. Son una guía, no una promesa.
+
+Tu programa completo
+
+Lo que ves arriba ya es tuyo. El programa convierte el mapa en práctica: cada unidad con su material, su laboratorio y su devolución.
+
+Gratis, ahora
+Tu forma de trabajar y lo que muestran tus respuestas
+Tu punto de partida, con lo que observamos
+El mapa de tu camino y tus prioridades
+Un laboratorio completo con devolución
+El AI Control Center y una instrucción de Prompt Studio
+Con el programa
+Cada unidad de tu camino: pasos, material inventado, instrucción completa y cómo saber que salió bien
+Todos los laboratorios con devolución, reintentos y un caso nuevo para transferirlo
+Prompt Studio: todas tus plantillas, guardadas y reutilizables
+Tu proyecto final con rúbrica (autoevaluación, rotulada como tal)
+Pantalla Hoy, progreso y tu camino recalculado si cambia tu tiempo
+
+Armado con tus respuestas, no es un curso genérico.
+
+Un laboratorio de tu programa, por dentro
+
+El objetivo y los pasos. El material y las correcciones se abren con el programa.
+
+Brief creativo y variaciones — Escribir un brief breve y obtener tres variaciones distintas que usen solo datos del brief, y después elegir una con una razón.
+
+Lee el brief: los datos, el público, el tono y lo que hay que evitar.
+Envía la instrucción de abajo, que pide tres ángulos distintos.
+Revisa cada variación contra el brief: ¿cada uno de sus datos aparece en él?
+Descarta cualquier variación con un superlativo, una afirmación de salud o un dato inventado.
+Elige una y escribe en una frase por qué le sirve al público.
+
+Precio previsto: USD 14,99, pago único, sin suscripción.
+
+Algunas actividades sugieren una herramienta de IA externa; todas tienen una opción gratuita, y todo se puede practicar dentro de FUTURO con material inventado.
+
+No es un certificado, ni una garantía de empleo, ni una predicción sobre tu trabajo.
+
+La venta todavía no está abierta: hoy no se puede pagar. Si te interesa, avísanos; no pedimos ningún dato.
+
+Me interesaría
+
+Informe completo para imprimir →

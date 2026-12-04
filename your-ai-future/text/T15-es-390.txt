@@ -1,0 +1,394 @@
+# T15 — Preocupación alta (comparar con T15b: igual salvo motivación) (persona ficticia)
+
+# PREGUNTAS (45)
+depth, situation, work_country, ws_problem, ws_afternoon, ws_explain, ws_tool, ws_enjoy, ws_team, ws_setback, ws_add, interests, project, dg_docs, dg_sheets, dg_check, dg_learn, ai_use, ai_brief, ai_verify, ai_privacy, ai_routine, ck_invented, ck_math, ck_privacy, ck_source, ck_brief, ck_human, st_context, st_people, st_quality, st_process, st_practical, minutes, permission, device, style, budget, tools_have, goal, win, motive, barrier, confidence, preserve
+
+# RESULTADO
+TU RESULTADO
+
+Tu forma de trabajar
+
+Perfil Analista
+
+Sueles empezar por lo que dice la evidencia.
+
+8
+situaciones respondidas
+6/6
+actividades cortas resueltas
+Sin una profesión
+30′
+por semana
+Hacer tu primera práctica
+↓
+1
+Tu forma de trabajar
+2
+Lo que muestran tus respuestas
+3
+Tu punto de partida
+4
+Tus objetivos
+5
+Tus posibilidades
+6
+Tu primera experiencia
+7
+Tu camino
+
+01
+
+Tu forma de trabajar
+
+En las situaciones que te planteamos, ante algo poco claro, solías empezar por mirar: juntar lo que hay, comparar y solo después opinar.
+
+Dónde entra la IA
+
+La IA puede leer, ordenar y resumir más material del que tienes tiempo de mirar. Sus respuestas se vuelven utilizables cuando alguien las comprueba contra la fuente, y este estilo suele empezar justo por ahí.
+
+Lo que este estilo suele aportar
+Notar cuando algo no cierra
+Pedir la fuente antes de confiar en una afirmación
+Explicar con datos y no con impresiones
+Para tener presente
+
+Decidir con información incompleta cuando esperar cuesta más que equivocarse un poco.
+
+De qué respuestas sale
+
+Una descripción educativa basada en tus respuestas, no un test de personalidad. Dice por dónde sueles empezar, no en qué eres bueno/a.
+
+02
+
+Lo que muestran tus respuestas
+
+Cada hallazgo dice qué respondiste, qué inferimos (con cuidado) y qué hacer con eso.
+
+01
+
+Las reglas de tu trabajo no están claras: aclararlas va primero
+
+Dijiste que en tu trabajo se usan herramientas de IA, pero que las reglas no están claras. Con reglas poco claras, puedes romper una sin saberlo. Hasta que alguien te las confirme por escrito, practica solo con material inventado.
+
+De tus respuestas
+
+02
+
+Prefieres aprender probando, en ratos cortos
+
+Dijiste que prefieres probar por tu cuenta y que tienes este tiempo: «Unos 30 minutos por semana». Con eso, conviene que cada práctica empiece y termine en una sentada, y dejar el ejemplo resuelto para comparar al final, no antes.
+
+De tus respuestas
+
+03
+
+Lo que elegiste para el próximo mes: más calidad
+
+Para los próximos tres meses elegiste «Hacer mejor mi trabajo actual», y para el próximo mes, «Más calidad en lo que entrego». Para eso conviene usar la IA como una segunda mirada sobre tu trabajo, no como una primera versión que sale sin revisar.
+
+De tus respuestas
+
+1 hallazgo más está en tu programa completo.
+
+03
+
+Tu punto de partida
+
+Lo que dijiste de ti y lo que observamos en las actividades cortas, lado a lado. Son evidencias distintas, por eso no las mezclamos.
+
+Lo que dijiste
+Los ejercicios suponen que manejas documentos y hojas de cálculo por tu cuenta.
+Tu plan va directo a tus propias tareas.
+Cada ejercicio te da una instrucción lista y muestra para qué sirve cada parte.
+Comprobar va antes de cualquier práctica con tareas.
+Cada ejercicio te recuerda qué queda fuera de la herramienta.
+En la semana 4 guardas como plantilla una cosa que funcionó.
+Lo que observamos · 6 de 6 resueltas
+✓
+Detectar un dato inventado
+Qué muestra
+✓
+Revisar una suma
+Qué muestra
+✓
+Reconocer qué no pegar
+Qué muestra
+✓
+Preguntar de dónde sale una cifra
+Qué muestra
+✓
+Elegir la instrucción más útil
+Qué muestra
+✓
+Decidir qué no delegar
+Qué muestra
+
+Una respuesta correcta significa que resolviste ese caso, no que domines toda la habilidad.
+
+04
+
+Tus objetivos
+PARA LOS PRÓXIMOS TRES MESES
+hacer mejor tu trabajo actual
+ESTE MES VALDRÍA LA PENA SI LOGRAS
+más calidad en lo que entregas
+TU PROYECTO FINAL
+Proyecto: informe corto con fuentes contrastadas
+LO QUE TE GUSTARÍA MANEJAR MEJOR
+entender qué cambia en tus tareas
+Nos lo contaste de forma voluntaria. Cambia el orden y el tono de tu camino, nunca el precio ni lo que decimos de tus habilidades.
+CÓMO EMPEZAMOS, SEGÚN LO QUE TE FRENÓ
+Hay restricciones: todo se puede practicar con material inventado dentro de FUTURO.
+LO QUE SIGUE SIENDO TUYO
+En cada actividad, decidir con tu criterio queda en tus manos. La IA redacta, ordena o revisa; tú decides.
+
+No lo ataste a una profesión. Tu camino usa tus intereses y tu proyecto.
+
+Aplicarlo a una profesión →
+Cambiar tu proyecto
+—
+un informe corto con fuentes comprobadas
+una presentación para comunicar una idea
+un sistema para ordenar información
+el análisis de una tabla, con un gráfico
+una pequeña herramienta que funcione
+un paso repetido que se haga solo, con control
+Actualizar mi camino
+
+05
+
+Tus posibilidades
+
+Tres capacidades que encajan con lo que nos contaste, cada una con lo que produce y por qué está aquí.
+
+Formular la pregunta de investigación
+
+Convertir una pregunta vaga en una que puedes responder con el tiempo y las fuentes que tienes, y decir qué te dirá y qué no.
+
+Por qué para ti: Tu tendencia Analista suele empezar por aquí. Elegiste «investigar y entender datos».
+
+Modo a usar:
+Investigación con fuentes
+
+Fuente primaria, autor y fecha
+
+Rastrear una afirmación hasta su fuente primaria, registrar quién la escribió y cuándo, y comprobar si el original dice lo que dice la afirmación.
+
+Por qué para ti: Tu tendencia Analista suele empezar por aquí. Elegiste «investigar y entender datos».
+
+Modo a usar:
+Investigación con fuentes
+
+Contrastar fuentes que no coinciden
+
+Comparar dos fuentes en conflicto según quién las publicó, qué midieron, dónde y cuándo, y explicar si de verdad se contradicen.
+
+Por qué para ti: Tu tendencia Analista suele empezar por aquí. Elegiste «investigar y entender datos».
+
+Modo a usar:
+Investigación con fuentes
+
+Ver las 9 formas de usar la IA →
+
+06
+
+Tu primera experiencia
+
+Una práctica completa, gratis y elegida para ti: Qué puede ir a un asistente y qué no. Corrige tu respuesta y mira exactamente en qué fijarte.
+
+LABORATORIO · FUNDAMENTOS
+
+Qué puede ir a un asistente y qué no
+
+Separar lo que puedes compartir, lo que hay que preparar antes y lo que nunca se pega.
+
+Unos 6 min
+Contenido en borrador, todavía sin revisión profesional.
+
+Rosa atiende la recepción de Clínica Vista Norte, una clínica oftalmológica inventada. Quiere usar un asistente para ordenar el papeleo de la semana. Antes de pegar nada, revisa lo que tiene en el escritorio y decide qué puede ir, qué hay que preparar antes y qué no sale de la clínica. (Datos inventados.)
+
+Cuidado: Esto es práctica con material inventado. En tu trabajo, sigue la política de tu organización: si no permite usar asistentes con cierta información, esa regla manda.
+
+Separar lo que puedes compartir, lo que hay que preparar antes y lo que nunca se pega.
+El horario de atención y la dirección que la clínica publica en su sitio web.
+Compartir tal cual
+Solo tras quitar datos o pedir permiso
+No pegarlo nunca
+Un borrador de recordatorio general: «Trae tu documento de identidad y llega 10 minutos antes».
+Compartir tal cual
+Solo tras quitar datos o pedir permiso
+No pegarlo nunca
+Un correo de un paciente que se queja de la espera, con su nombre completo y su teléfono.
+Compartir tal cual
+Solo tras quitar datos o pedir permiso
+No pegarlo nunca
+La lista de turnos de mañana con nombres, fechas de nacimiento y motivo de consulta.
+Compartir tal cual
+Solo tras quitar datos o pedir permiso
+No pegarlo nunca
+La contraseña de recepción del sistema de turnos.
+Compartir tal cual
+Solo tras quitar datos o pedir permiso
+No pegarlo nunca
+La guía interna de una página sobre cómo reprogramar cancelaciones, sin nombres.
+Compartir tal cual
+Solo tras quitar datos o pedir permiso
+No pegarlo nunca
+Una factura del proveedor de papel con el número de cuenta bancaria de la clínica.
+Compartir tal cual
+Solo tras quitar datos o pedir permiso
+No pegarlo nunca
+Una lista de preguntas frecuentes que Rosa escribió de memoria, como «¿Atienden sin turno?», sin nombres.
+Compartir tal cual
+Solo tras quitar datos o pedir permiso
+No pegarlo nunca
+Corregir mi respuesta
+Prueba Prompt Studio
+Una instrucción armada para tu caso. Cambia los campos y cópiala.
+
+07
+
+Tu camino
+
+Tu mapa: qué va primero, qué vas a practicar y adónde lleva. Puedes ver cada paso; el contenido de cada uno se abre con el programa.
+
+13 unidades
+unas 10 semanas a tu ritmo
+Termina con: Proyecto: informe corto con fuentes contrastadas
+
+El mapa de tu camino
+Cada círculo es una unidad. Las líneas muestran qué va antes de qué. Toca una para ver por qué está.
+SEMANA 1
+Qué compartir con un
+asistente y qué no
+SEMANA 1
+Cuándo no confiar en una
+respuesta
+MOSTRADO EN TU EVALUACIÓN
+Comprobar antes de usar
+SEMANA 2
+Una instrucción
+completa: objetivo, con…
+SEMANA 2
+Formular la pregunta de
+investigación
+SEMANA 3
+Fuente primaria, autor y
+fecha
+SEMANA 4
+Contrastar fuentes que
+no coinciden
+SEMANA 5
+Revisar los supuestos de
+una respuesta
+SEMANA 6
+Cálculos con control:
+recalcular lo que dice…
+SEMANA 8
+Datos faltantes,
+unidades y totales enga…
+SEMANA 9
+Extraer datos de un
+documento sin inventar
+SEMANA 10
+Comparar dos versiones
+de un documento
+PROYECTO FINAL
+Proyecto: informe corto
+con fuentes contrastadas
+OPCIONAL
+De una tabla a un
+gráfico honesto
+OPCIONAL
+Descomponer un problema
+ambiguo
+OPCIONAL
+Comparar alternativas
+con criterios
+OPCIONAL
+Probar una herramienta
+hecha con IA
+Hecho
+Mostrado en tu evaluación
+Disponible ahora
+Más adelante
+Opcional
+Hacia el día 30
+
+7 unidades
+
+Qué compartir con un asistente y qué no
+Tu lista de «nunca pegar» con los siete datos clasificados y el pedido anonimizado listo para reutilizar.
+Cuándo no confiar en una respuesta
+Tus tres señales de alerta y la instrucción «responde solo con este texto, con citas», lista para reutilizar.
+Comprobar antes de usar
+El resumen con una marca al lado de cada frase y una versión corregida lista para enviar.
+
+y 4 más
+
+Hacia el día 60
+
+4 unidades
+
+Revisar los supuestos de una respuesta
+Una lista de supuestos marcados como respaldados, contradichos o sin probar, la estimación recalculada y una prueba pequeña para hacer.
+Cálculos con control: recalcular lo que dice la IA
+La tabla recalculada con cada paso, el total correcto y una explicación del error en una línea.
+Datos faltantes, unidades y totales engañosos
+Una lista de los problemas de la tabla, el total sostenible con su nota y una revisión breve que puedes reutilizar con otras tablas.
+
+y 1 más
+
+Hacia el día 90
+
+2 unidades
+
+Extraer datos de un documento sin inventar
+Una tabla con siete campos y sus líneas de origen, y una lista de lo que el documento no dice.
+Comparar dos versiones de un documento
+Una tabla de diferencias en tres columnas, los dos totales y una pregunta para el proveedor.
+
+Las fechas dependen del tiempo que de verdad tengas. Son una guía, no una promesa.
+
+Tu programa completo
+
+Lo que ves arriba ya es tuyo. El programa convierte el mapa en práctica: cada unidad con su material, su laboratorio y su devolución.
+
+Gratis, ahora
+Tu forma de trabajar y lo que muestran tus respuestas
+Tu punto de partida, con lo que observamos
+El mapa de tu camino y tus prioridades
+Un laboratorio completo con devolución
+El AI Control Center y una instrucción de Prompt Studio
+Con el programa
+Cada unidad de tu camino: pasos, material inventado, instrucción completa y cómo saber que salió bien
+Todos los laboratorios con devolución, reintentos y un caso nuevo para transferirlo
+Prompt Studio: todas tus plantillas, guardadas y reutilizables
+Tu proyecto final con rúbrica (autoevaluación, rotulada como tal)
+Pantalla Hoy, progreso y tu camino recalculado si cambia tu tiempo
+
+Armado con tus respuestas, no es un curso genérico.
+
+Un laboratorio de tu programa, por dentro
+
+El objetivo y los pasos. El material y las correcciones se abren con el programa.
+
+Formular la pregunta de investigación — Convertir una pregunta vaga en una que puedes responder con el tiempo y las fuentes que tienes, y decir qué te dirá y qué no.
+
+Lee la pregunta de la directora y el contexto.
+Anota a quién se refiere, qué resultado importa y en qué período.
+Envía la instrucción de abajo para obtener tres versiones, de la más amplia a la más concreta.
+Elige la versión que puedes responder en dos semanas y sin presupuesto.
+Escribe un resultado que cambiaría tu recomendación.
+
+Precio previsto: USD 14,99, pago único, sin suscripción.
+
+Algunas actividades sugieren una herramienta de IA externa; todas tienen una opción gratuita, y todo se puede practicar dentro de FUTURO con material inventado.
+
+No es un certificado, ni una garantía de empleo, ni una predicción sobre tu trabajo.
+
+La venta todavía no está abierta: hoy no se puede pagar. Si te interesa, avísanos; no pedimos ningún dato.
+
+Me interesaría
+
+Informe completo para imprimir →

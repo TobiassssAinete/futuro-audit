@@ -1,0 +1,385 @@
+# T14 — Presupuesto cero y solo celular (persona ficticia)
+
+# PREGUNTAS (45)
+depth, situation, work_country, ws_problem, ws_afternoon, ws_explain, ws_tool, ws_enjoy, ws_team, ws_setback, ws_add, interests, project, dg_docs, dg_sheets, dg_check, dg_learn, ai_use, ai_brief, ai_verify, ai_privacy, ai_routine, ck_invented, ck_math, ck_privacy, ck_source, ck_brief, ck_human, st_context, st_people, st_quality, st_process, st_practical, minutes, permission, device, style, budget, tools_have, goal, win, motive, barrier, confidence, preserve
+
+# RESULTADO
+YOUR RESULTS
+
+How you work
+
+The Builder
+
+You tend to understand things by making them work.
+
+8
+situations answered
+6/6
+short activities solved
+Not tied to a job
+30′
+per week
+Do your first practice
+↓
+1
+Your way of working
+2
+What your answers show
+3
+Your starting point
+4
+Your goals
+5
+Your possibilities
+6
+Your first experience
+7
+Your path
+
+01
+
+Your way of working
+
+In the situations we asked about, you tended to choose a rough first version today over a perfect plan next week. For this style, trying is a way of thinking.
+
+Where AI fits
+
+AI shortens the distance between an idea and a first version: a draft, a template, a small tool. It can let you try more versions in the same time.
+
+What this style tends to bring
+Getting things started
+Learning a tool by using it on something real
+Trying again when a version fails
+Worth keeping in mind
+
+Checking the result with the same energy you put into producing it.
+
+Which answers it comes from
+
+An educational description based on your answers, not a personality test. It describes where you tend to start, not what you’re good at.
+
+02
+
+What your answers show
+
+Each finding says what you answered, what we infer (carefully) and what to do about it.
+
+01
+
+The rules at your work are unclear: clarifying them comes first
+
+You said AI tools are used where you work, but the rules are not clear. With unclear rules, you can break one without knowing it. Until someone confirms them to you in writing, practice only with invented material.
+
+From your answers
+
+02
+
+You prefer learning by trying, in short sittings
+
+You said you prefer trying things yourself, and that you have this much time: “About 30 minutes a week”. With that, it makes sense for each practice to start and end in one sitting, and to leave the worked example for comparing at the end, not before.
+
+From your answers
+
+03
+
+What you chose for next month: better work
+
+For the next three months you chose “Do my current work better”, and for next month, “Better quality in what I deliver”. For that, it helps to use AI as a second look at your work, not as a first version that goes out unchecked.
+
+From your answers
+
+1 more finding is part of your full program.
+
+03
+
+Your starting point
+
+What you said about yourself and what we observed in the short activities, side by side. They’re different kinds of evidence, so we don’t mix them.
+
+What you said
+Exercises assume you handle documents and spreadsheets on your own.
+Your plan goes straight to your own tasks.
+Each exercise gives you a ready instruction and shows why each part matters.
+Checking comes before any task practice.
+Each exercise reminds you what stays out of the tool.
+In week 4 you save one thing that worked as a template.
+What we observed · 6 of 6 solved
+✓
+Spot an invented fact
+What it shows
+✓
+Check a sum
+What it shows
+✓
+Know what not to paste
+What it shows
+✓
+Ask where a figure comes from
+What it shows
+✓
+Pick the most useful instruction
+What it shows
+✓
+Decide what not to hand off
+What it shows
+
+One correct answer means you solved that case, not that you master the whole skill.
+
+04
+
+Your goals
+FOR THE NEXT THREE MONTHS
+do your current work better
+THIS MONTH WOULD BE WORTH IT IF
+more quality in what you deliver
+YOUR FINAL PROJECT
+Project: a mini tool you can test
+WHAT YOU’D LIKE TO HANDLE BETTER
+discovering what’s possible
+You told us voluntarily. It changes the order and tone of your path, never the price or what we say about your skills.
+HOW WE START, GIVEN WHAT MADE IT HARD
+You didn’t know what to use it for, so every unit starts with a concrete case.
+WHAT STAYS YOURS
+In every activity, making the call yourself stays in your hands. AI drafts, sorts or checks; you decide.
+
+You didn’t tie this to a job. Your path uses your interests and your project.
+
+Apply it to a job →
+Change your project
+—
+a short report with checked sources
+a presentation that gets an idea across
+a system to organize information
+an analysis of a table, with a chart
+a small working tool
+a repeated step that runs with checks
+Update my path
+
+05
+
+Your possibilities
+
+Three capabilities that fit what you told us, each with what it produces and why it’s here.
+
+Ask for clarifying questions and improve in two rounds
+
+Get an assistant to ask before it answers, then improve a first draft with specific feedback instead of starting over.
+
+Why for you: Your Builder tendency usually starts here. You chose “building tools.”
+
+Mode to use:
+Quick question
+
+Scope a mini tool
+
+Write the scope of a small tool: purpose, users, inputs and outputs, what the first version won't do, and three test cases with expected results.
+
+Why for you: Your Builder tendency usually starts here. You chose “building tools.”
+
+Mode to use:
+Programming and building
+
+Test a tool made with AI
+
+Write test cases from a rule, run them against a formula an assistant produced, find the case that fails and verify the fix.
+
+Why for you: Your Builder tendency usually starts here. You chose “building tools.”
+
+Mode to use:
+Programming and building
+
+See the 9 ways to use AI →
+
+06
+
+Your first experience
+
+A complete practice, free, chosen for you: From a vague request to a complete instruction. Check your answer and see exactly what to look at.
+
+LAB · INSTRUCTIONS
+
+From a vague request to a complete instruction
+
+Build out an instruction with a goal, context, format, limits, and a check.
+
+About 7 min
+Draft content, not yet reviewed by a professional.
+
+Inés is a freelance designer. She was due to deliver the final logo to Trigo Alto Bakery on Monday the 9th, but the shop photos arrived late, so it will be ready Wednesday the 11th. She asked an assistant for “an email about the delay” and got a long, overly apologetic text offering a discount she never agreed to. (Invented data.)
+
+YOUR ANSWER
+
+Write an email to a client about the delay.
+
+Goal
+Let the client know the final logo moves from Monday the 9th to Wednesday the 11th, and have them pick one of two options: get the final version Wednesday, or a draft on Monday.
+Write a professional, well-written email.
+Apologize a lot so the client doesn't get upset.
+Context
+The client is Trigo Alto Bakery (invented). The delay is because the shop photos arrived Thursday instead of Monday. It's the first delay on the project.
+It's an important client.
+Here are our past emails, the contract, and the owner's personal phone number.
+Format
+An email of 120 words or fewer, with a subject line, a friendly and direct tone, and the two options as a list.
+Make it long so it shows effort.
+Limits
+Don't blame the client for the photos, don't offer any discount, and don't promise any date other than Wednesday the 11th.
+No limits; let the assistant decide what to offer.
+Offer a 20% discount to make up for it.
+Check
+At the end, separate from the email, list every date and commitment you mentioned so I can review them.
+Make sure it's perfect.
+Check my answer
+Try Prompt Studio
+An instruction built for your case. Change the fields and copy it.
+
+07
+
+Your path
+
+Your map: what comes first, what you’ll practice and where it leads. You can see every step; the content of each one opens with the program.
+
+15 units
+about 10 weeks at your pace
+Ends with: Project: a mini tool you can test
+
+Your path map
+Each circle is a unit. Lines show what comes before what. Tap one to see why it’s there.
+WEEK 1
+What to share with an
+assistant and what not…
+WEEK 1
+When not to trust an
+answer
+SHOWN IN YOUR ASSESSMENT
+Check before you use it
+WEEK 2
+A complete instruction:
+goal, context, format,…
+WEEK 3
+Ask for clarifying
+questions and improve i…
+WEEK 4
+Scope a mini tool
+ON HOLD
+Test a tool made with AI
+WEEK 5
+Turn what worked into a
+reusable instruction
+WEEK 2
+Frame the research
+question
+WEEK 6
+Primary source, author
+and date
+WEEK 7
+Contrast sources that
+don't agree
+WEEK 8
+A checklist before you
+deliver
+WEEK 9
+A routine for a task
+that repeats
+WEEK 10
+Design a flow: trigger,
+condition, action
+FINAL PROJECT
+Project: a mini tool you
+can test
+OPTIONAL
+Extract data from a
+document without invent…
+OPTIONAL
+Compare two versions of
+a document
+OPTIONAL
+Calculations with a
+check: recalculate what…
+OPTIONAL
+Missing data, units and
+misleading totals
+Done
+Shown in your assessment
+Available now
+Coming up
+Optional
+By day 30
+
+7 units
+
+What to share with an assistant and what not to
+Your never-paste list with the seven details sorted, and the anonymized request ready to reuse.
+When not to trust an answer
+Your three warning signs and the “answer only from this text, with quotes” instruction, ready to reuse.
+Check before you use it
+The summary with a mark next to each sentence, and a corrected version ready to send.
+
+and 4 more
+
+By day 60
+
+4 units
+
+Turn what worked into a reusable instruction
+A template with variables, its list of variables, two test results and a five-line review checklist.
+Primary source, author and date
+A source sheet (author, date, primary or secondary, exact quote) and an accurate version of the claim.
+Contrast sources that don't agree
+A comparison table of two sources and a short note on what can be concluded and what data is missing.
+
+and 1 more
+
+By day 90
+
+2 units
+
+A routine for a task that repeats
+A numbered weekly routine with its control points and the instruction to reuse.
+Design a flow: trigger, condition, action
+A one-page flow design (trigger, conditions, actions and checks) ready to build or to discuss.
+
+Dates depend on the time you actually have. They’re a guide, not a promise.
+
+Your full program
+
+What you see above is already yours. The program turns the map into practice: every unit with its material, its lab and feedback.
+
+Free, now
+Your way of working and what your answers show
+Your starting point, with what we observed
+Your path map and priorities
+One complete lab with feedback
+The AI Control Center and a Prompt Studio instruction
+With the program
+Every unit of your path: steps, invented material, a complete instruction, how to know it worked
+Every lab with feedback, retries and a new case to transfer it
+Prompt Studio: all your templates, saved and reusable
+Your final project with a rubric (self-assessment, labeled as such)
+Today screen, progress, and your path recalculated if your time changes
+
+Built for your answers, not a generic course.
+
+A lab from your program, from the inside
+
+The goal and the steps. The material and the corrections open with the program.
+
+Ask for clarifying questions and improve in two rounds — Get an assistant to ask before it answers, then improve a first draft with specific feedback instead of starting over.
+
+Send the instruction below: it asks the assistant to ask you questions before writing anything.
+Answer its questions using only the fact sheet in the material. If it asks something the sheet doesn't cover, say so.
+Read the first agenda and write feedback with at least two specific changes: what to keep and what to change.
+Ask for a second version that changes only what you pointed out.
+Check the final agenda against the fact sheet and note which question or comment made the biggest difference.
+
+Planned price: USD 14.99, one-time payment, no subscription.
+
+Some activities suggest an external AI tool; every one has a free option, and everything can be practiced inside FUTURO with invented material.
+
+It isn’t a certificate, a job guarantee or a prediction about your job.
+
+Sales aren’t open yet: no payment can be made today. If you’re interested, tell us — we don’t ask for any data.
+
+I’d be interested
+
+Full printable report →

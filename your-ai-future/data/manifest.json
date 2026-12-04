@@ -1,0 +1,21 @@
+{
+  "product": "FUTURO — Your AI Future",
+  "branch": "your-ai-future",
+  "commit": "cc6c898f510b4d5bd6294f327c6df8e2af9abcf5",
+  "generated": "2026-12-04T08:23:51.516Z",
+  "content": {
+    "curriculum": "curriculum-1",
+    "labs": "labs-1",
+    "prompts": "prompts-1",
+    "modes": "modes-1"
+  },
+  "instrument": "air-5",
+  "counts": {
+    "units": 33,
+    "labs": 45,
+    "prompts": 20,
+    "modes": 9,
+    "personas": 18
+  },
+  "unitTests": 32
+}

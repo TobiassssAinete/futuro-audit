@@ -1,0 +1,366 @@
+# T12 — Sin profesión, tendencia Estratega (persona ficticia)
+
+# PREGUNTAS (45)
+depth, situation, work_country, ws_problem, ws_afternoon, ws_explain, ws_tool, ws_enjoy, ws_team, ws_setback, ws_add, interests, project, dg_docs, dg_sheets, dg_check, dg_learn, ai_use, ai_brief, ai_verify, ai_privacy, ai_routine, ck_invented, ck_math, ck_privacy, ck_source, ck_brief, ck_human, st_context, st_people, st_quality, st_process, st_practical, minutes, permission, device, style, budget, tools_have, goal, win, motive, barrier, confidence, preserve
+
+# RESULTADO
+TU RESULTADO
+
+Tu forma de trabajar
+
+Perfil Estratega
+
+Sueles preguntar hacia dónde va esto antes de moverte.
+
+8
+situaciones respondidas
+6/6
+actividades cortas resueltas
+Sin una profesión
+60′
+por semana
+Hacer tu primera práctica
+↓
+1
+Tu forma de trabajar
+2
+Lo que muestran tus respuestas
+3
+Tu punto de partida
+4
+Tus objetivos
+5
+Tus posibilidades
+6
+Tu primera experiencia
+7
+Tu camino
+
+01
+
+Tu forma de trabajar
+
+En las situaciones que te planteamos, solías separar lo que importa de lo que solo es urgente, y preguntar para qué sirve algo y qué cuesta antes de adoptarlo.
+
+Dónde entra la IA
+
+La IA puede desplegar opciones, argumentos y escenarios más rápido que una hoja en blanco. Decidir cuál encaja con tu situación es criterio, y sigue siendo tuyo.
+
+Lo que este estilo suele aportar
+Elegir entre opciones con sus costos a la vista
+Decir que no a lo que no ayuda al objetivo
+Pensar en la consecuencia dos pasos más adelante
+Para tener presente
+
+Poner las manos en la herramienta: probarla una vez puede aclarar el rumbo.
+
+De qué respuestas sale
+
+Una descripción educativa basada en tus respuestas, no un test de personalidad. Dice por dónde sueles empezar, no en qué eres bueno/a.
+
+02
+
+Lo que muestran tus respuestas
+
+Cada hallazgo dice qué respondiste, qué inferimos (con cuidado) y qué hacer con eso.
+
+01
+
+Las reglas de tu trabajo no están claras: aclararlas va primero
+
+Dijiste que en tu trabajo se usan herramientas de IA, pero que las reglas no están claras. Con reglas poco claras, puedes romper una sin saberlo. Hasta que alguien te las confirme por escrito, practica solo con material inventado.
+
+De tus respuestas
+
+02
+
+Prefieres aprender probando
+
+Dijiste que prefieres probar por tu cuenta y que tienes este tiempo: «Alrededor de 1 hora por semana». Con eso, conviene que cada práctica empiece y termine en una sentada, y dejar el ejemplo resuelto para comparar al final, no antes.
+
+De tus respuestas
+
+03
+
+Lo que elegiste para el próximo mes: más calidad
+
+Para los próximos tres meses elegiste «Asumir nuevas responsabilidades», y para el próximo mes, «Más calidad en lo que entrego». Para eso conviene usar la IA como una segunda mirada sobre tu trabajo, no como una primera versión que sale sin revisar.
+
+De tus respuestas
+
+1 hallazgo más está en tu programa completo.
+
+03
+
+Tu punto de partida
+
+Lo que dijiste de ti y lo que observamos en las actividades cortas, lado a lado. Son evidencias distintas, por eso no las mezclamos.
+
+Lo que dijiste
+Los ejercicios suponen que manejas documentos y hojas de cálculo por tu cuenta.
+Tu plan va directo a tus propias tareas.
+Cada ejercicio te da una instrucción lista y muestra para qué sirve cada parte.
+Comprobar va antes de cualquier práctica con tareas.
+Cada ejercicio te recuerda qué queda fuera de la herramienta.
+En la semana 4 guardas como plantilla una cosa que funcionó.
+Lo que observamos · 6 de 6 resueltas
+✓
+Detectar un dato inventado
+Qué muestra
+✓
+Revisar una suma
+Qué muestra
+✓
+Reconocer qué no pegar
+Qué muestra
+✓
+Preguntar de dónde sale una cifra
+Qué muestra
+✓
+Elegir la instrucción más útil
+Qué muestra
+✓
+Decidir qué no delegar
+Qué muestra
+
+Una respuesta correcta significa que resolviste ese caso, no que domines toda la habilidad.
+
+04
+
+Tus objetivos
+PARA LOS PRÓXIMOS TRES MESES
+asumir nuevas responsabilidades
+ESTE MES VALDRÍA LA PENA SI LOGRAS
+más calidad en lo que entregas
+TU PROYECTO FINAL
+Proyecto: decisión con matriz y supuestos
+LO QUE TE GUSTARÍA MANEJAR MEJOR
+mantener tu propio criterio
+Nos lo contaste de forma voluntaria. Cambia el orden y el tono de tu camino, nunca el precio ni lo que decimos de tus habilidades.
+CÓMO EMPEZAMOS, SEGÚN LO QUE TE FRENÓ
+No sabías para qué usarla: cada unidad empieza con un caso concreto.
+LO QUE SIGUE SIENDO TUYO
+En cada actividad, decidir con tu criterio queda en tus manos. La IA redacta, ordena o revisa; tú decides.
+
+No lo ataste a una profesión. Tu camino usa tus intereses y tu proyecto.
+
+Aplicarlo a una profesión →
+Cambiar tu proyecto
+—
+un informe corto con fuentes comprobadas
+una presentación para comunicar una idea
+un sistema para ordenar información
+el análisis de una tabla, con un gráfico
+una pequeña herramienta que funcione
+un paso repetido que se haga solo, con control
+Actualizar mi camino
+
+05
+
+Tus posibilidades
+
+Tres capacidades que encajan con lo que nos contaste, cada una con lo que produce y por qué está aquí.
+
+Comparar alternativas con criterios
+
+Armar una comparación ponderada de tres alternativas, recalcularla por tu cuenta y probar si la ganadora cambia cuando cambian los pesos.
+
+Por qué para ti: Tu tendencia Estratega suele empezar por aquí. Elegiste «investigar y entender datos».
+
+Modo a usar:
+Razonamiento profundo
+
+Cálculos con control: recalcular lo que dice la IA
+
+Recalcular una tabla fila por fila, encontrar dónde falla un total informado y explicar la diferencia.
+
+Por qué para ti: Elegiste «investigar y entender datos». Lo necesita tu proyecto: el análisis de una tabla, con un gráfico.
+
+Modo a usar:
+Datos
+
+Datos faltantes, unidades y totales engañosos
+
+Encontrar huecos, unidades mezcladas y subtotales contados dos veces en una tabla, e informar el total que de verdad se puede sostener, con lo que deja afuera.
+
+Por qué para ti: Elegiste «investigar y entender datos». Lo necesita tu proyecto: el análisis de una tabla, con un gráfico.
+
+Modo a usar:
+Datos
+
+Ver las 9 formas de usar la IA →
+
+06
+
+Tu primera experiencia
+
+Una práctica completa, gratis y elegida para ti: La matriz que olvidó los pesos. Corrige tu respuesta y mira exactamente en qué fijarte.
+
+LABORATORIO · PENSAMIENTO ASISTIDO
+
+La matriz que olvidó los pesos
+
+Recalcular una matriz de decisión con pesos y comprobar si la opción ganadora es la que dijo el asistente.
+
+Unos 8 min
+Contenido en borrador, todavía sin revisión profesional.
+
+La familia Rivas tiene que elegir una actividad para después de la escuela de su hija. Armaron una matriz: cada opción tiene un puntaje de 1 (peor) a 5 (mejor) por criterio, y cada criterio tiene un peso entre paréntesis. En costo, 5 significa lo más barato. Le pidieron a un asistente que calcule la ganadora. (Datos inventados.)
+
+CRITERIO (PESO)	NATACIÓN	ROBÓTICA	TEATRO
+Costo (4)	4	5	2
+Interés de la niña (2)	3	4	5
+Horario compatible (3)	5	2	4
+Cercanía (1)	3	4	5
+LO QUE RESPONDIÓ LA IA
+
+EJEMPLO PREPARADO POR FUTURO, NO ES UNA RESPUESTA DE IA EN VIVO
+
+Ganadora: Teatro, con 16 puntos. Natación y Robótica empatan con 15.
+
+¿Cuál es el total ponderado correcto de Natación? Multiplica cada puntaje por el peso de su criterio y suma. (puntos (máximo 50))
+Corregir mi respuesta
+Prueba Prompt Studio
+Una instrucción armada para tu caso. Cambia los campos y cópiala.
+
+07
+
+Tu camino
+
+Tu mapa: qué va primero, qué vas a practicar y adónde lleva. Puedes ver cada paso; el contenido de cada uno se abre con el programa.
+
+14 unidades
+unas 6 semanas a tu ritmo
+Termina con: Proyecto: decisión con matriz y supuestos
+
+El mapa de tu camino
+Cada círculo es una unidad. Las líneas muestran qué va antes de qué. Toca una para ver por qué está.
+SEMANA 1
+Qué compartir con un
+asistente y qué no
+SEMANA 1
+Cuándo no confiar en una
+respuesta
+MOSTRADO EN TU EVALUACIÓN
+Comprobar antes de usar
+SEMANA 1
+Una instrucción
+completa: objetivo, con…
+SEMANA 2
+Comparar alternativas
+con criterios
+SEMANA 1
+Cálculos con control:
+recalcular lo que dice…
+SEMANA 2
+Datos faltantes,
+unidades y totales enga…
+SEMANA 3
+De una tabla a un
+gráfico honesto
+SEMANA 3
+Descomponer un problema
+ambiguo
+SEMANA 4
+Revisar los supuestos de
+una respuesta
+SEMANA 3
+Formular la pregunta de
+investigación
+SEMANA 4
+Fuente primaria, autor y
+fecha
+SEMANA 5
+Contrastar fuentes que
+no coinciden
+PROYECTO FINAL
+Proyecto: decisión con
+matriz y supuestos
+OPCIONAL
+Extraer datos de un
+documento sin inventar
+OPCIONAL
+Comparar dos versiones
+de un documento
+OPCIONAL
+Qué automatizar, qué
+confirmar y qué nunca
+OPCIONAL
+Alcance de una mini
+herramienta
+Hecho
+Mostrado en tu evaluación
+Disponible ahora
+Más adelante
+Opcional
+Hacia el día 30
+
+12 unidades
+
+Qué compartir con un asistente y qué no
+Tu lista de «nunca pegar» con los siete datos clasificados y el pedido anonimizado listo para reutilizar.
+Cuándo no confiar en una respuesta
+Tus tres señales de alerta y la instrucción «responde solo con este texto, con citas», lista para reutilizar.
+Comprobar antes de usar
+El resumen con una marca al lado de cada frase y una versión corregida lista para enviar.
+
+y 9 más
+
+Hacia el día 60
+
+2 unidades
+
+Contrastar fuentes que no coinciden
+Una tabla que compara dos fuentes y una nota breve sobre qué se puede concluir y qué dato falta.
+Proyecto: decisión con matriz y supuestos
+Un memo de decisión de una página con la matriz, la prueba de pesos, los supuestos y una fecha de revisión.
+Hacia el día 90
+
+0 unidades
+
+Tiempo libre: repite tu proyecto final con un caso nuevo o elige una unidad opcional.
+
+Las fechas dependen del tiempo que de verdad tengas. Son una guía, no una promesa.
+
+Tu programa completo
+
+Lo que ves arriba ya es tuyo. El programa convierte el mapa en práctica: cada unidad con su material, su laboratorio y su devolución.
+
+Gratis, ahora
+Tu forma de trabajar y lo que muestran tus respuestas
+Tu punto de partida, con lo que observamos
+El mapa de tu camino y tus prioridades
+Un laboratorio completo con devolución
+El AI Control Center y una instrucción de Prompt Studio
+Con el programa
+Cada unidad de tu camino: pasos, material inventado, instrucción completa y cómo saber que salió bien
+Todos los laboratorios con devolución, reintentos y un caso nuevo para transferirlo
+Prompt Studio: todas tus plantillas, guardadas y reutilizables
+Tu proyecto final con rúbrica (autoevaluación, rotulada como tal)
+Pantalla Hoy, progreso y tu camino recalculado si cambia tu tiempo
+
+Armado con tus respuestas, no es un curso genérico.
+
+Un laboratorio de tu programa, por dentro
+
+El objetivo y los pasos. El material y las correcciones se abren con el programa.
+
+Cálculos con control: recalcular lo que dice la IA — Recalcular una tabla fila por fila, encontrar dónde falla un total informado y explicar la diferencia.
+
+Lee la tabla y el total que dio el resumen: $2.070.
+Recalcula cada fila: cantidad × precio unitario.
+Suma los subtotales y compáralos con $2.070.
+Envía la instrucción de abajo y comprueba que las cuentas del asistente coincidan con las tuyas.
+Escribe en una frase de dónde sale la diferencia.
+
+Precio previsto: USD 14,99, pago único, sin suscripción.
+
+Algunas actividades sugieren una herramienta de IA externa; todas tienen una opción gratuita, y todo se puede practicar dentro de FUTURO con material inventado.
+
+No es un certificado, ni una garantía de empleo, ni una predicción sobre tu trabajo.
+
+La venta todavía no está abierta: hoy no se puede pagar. Si te interesa, avísanos; no pedimos ningún dato.
+
+Me interesaría
+
+Informe completo para imprimir →

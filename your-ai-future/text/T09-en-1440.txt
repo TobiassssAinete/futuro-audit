@@ -1,0 +1,321 @@
+# T09 — Responde «No sé» casi siempre, decide después (persona ficticia)
+
+# PREGUNTAS (32)
+depth, situation, ws_problem, ws_afternoon, ws_explain, ws_tool, ws_enjoy, ws_team, ws_setback, ws_add, ws_x1, ws_x2, ws_x3, ws_x4, interests, project, dg_docs, dg_check, ai_use, ai_privacy, ck_invented, ck_math, ck_privacy, ck_brief, minutes, permission, device, budget, goal, win, motive, barrier
+
+# RESULTADO
+YOUR RESULTS
+
+0
+situations answered
+0/4
+short activities solved
+I’ll decide later
+30′
+per week
+Do your first practice
+↓
+1
+Your way of working
+2
+What your answers show
+3
+Your starting point
+4
+Your goals
+5
+Your possibilities
+6
+Your first experience
+7
+Your path
+
+01
+
+Your way of working
+No clear pattern yet
+
+Your answers spread across several styles, so we don’t name one. That’s a valid result: your path is built from your goals, your activities and your conditions instead.
+
+An educational description based on your answers, not a personality test. It describes where you tend to start, not what you’re good at.
+
+02
+
+What your answers show
+
+Each finding says what you answered, what we infer (carefully) and what to do about it.
+
+01
+
+What you do not know yet, and why it matters to say so
+
+You answered “Not sure” to 4 questions: how often you use an AI assistant; knowing what not to paste into an AI tool; aI tools at your work; checking whether a source is reliable. That does not count against you and was not turned into a zero. It does mark points worth finding out about before you rely on them.
+
+From your answers
+
+03
+
+Your starting point
+
+What you said about yourself and what we observed in the short activities, side by side. They’re different kinds of evidence, so we don’t mix them.
+
+What you said
+Exercises include the step-by-step help, just in case.
+Before your first task exercise, your plan includes a short guided session.
+Each exercise gives you a ready instruction.
+Checking comes before any task practice.
+Your first step is your “never paste” list.
+In week 4 you save one thing that worked as a template.
+What we observed · 0 of 4 solved
+–
+Spot an invented fact
+Not observed (you answered “Not sure” or it wasn’t asked)
+–
+Check a sum
+Not observed (you answered “Not sure” or it wasn’t asked)
+–
+Know what not to paste
+Not observed (you answered “Not sure” or it wasn’t asked)
+–
+Pick the most useful instruction
+Not observed (you answered “Not sure” or it wasn’t asked)
+
+One correct answer means you solved that case, not that you master the whole skill.
+
+04
+
+Your goals
+YOUR FINAL PROJECT
+Project: a short report with contrasted sources
+You didn’t pick one, so we suggest one. You can change it.
+
+You didn’t tie this to a job. Your path uses your interests and your project.
+
+Apply it to a job →
+Change your project
+—
+a short report with checked sources
+a presentation that gets an idea across
+a system to organize information
+an analysis of a table, with a chart
+a small working tool
+a repeated step that runs with checks
+Update my path
+
+05
+
+Your possibilities
+
+Three capabilities that fit what you told us, each with what it produces and why it’s here.
+
+Break down an ambiguous problem
+
+Restate a vague problem in one sentence, split it into sub-questions and say which data answers each one before looking for solutions.
+
+Why for you: You chose “research and data.”
+
+Mode to use:
+Deep reasoning
+
+Compare options with explicit criteria
+
+Build a weighted comparison of three options, recalculate it yourself and test whether the winner changes when the weights change.
+
+Why for you: You chose “research and data.”
+
+Mode to use:
+Deep reasoning
+
+Frame the research question
+
+Turn a vague question into one you can answer with the time and sources you have, and say what it will and won't tell you.
+
+Why for you: You chose “research and data.” “Project: a short report with contrasted sources” needs it.
+
+Mode to use:
+Research with sources
+
+See the 9 ways to use AI →
+
+06
+
+Your first experience
+
+A complete practice, free, chosen for you: The detail nobody mentioned. Check your answer and see exactly what to look at.
+
+LAB · FOUNDATIONS
+
+The detail nobody mentioned
+
+Spot a detail the assistant added that isn't in the original material.
+
+About 4 min
+Draft content, not yet reviewed by a professional.
+
+The family committee at Los Álamos School is running a used book fair. Gabriela asked an AI assistant to turn the official notice into a short message for the parents' group chat. Before sending it, she checks it against the notice. (Invented data.)
+
+THE MATERIAL (INVENTED)
+Notice from the Los Álamos School family committee (invented data)
+Used book fair: Saturday, May 16, 9 a.m. to 1 p.m., in the gym.
+We're accepting donations of books in good condition until Thursday, May 14.
+Payment by cash or bank transfer.
+All proceeds go to the school library.
+We need 6 volunteers to set up tables at 8 a.m.
+WHAT THE AI ANSWERED
+
+EXAMPLE PREPARED BY FUTURO, NOT A LIVE AI RESPONSE
+
+Message for the parents' group chat:
+Used book fair this Saturday, May 16, 9 a.m. to 1 p.m., in the gym!
+You can drop off books in good condition until Thursday, May 14.
+Payment by cash, bank transfer, or card.
+Proceeds go to the school library.
+We need 6 volunteers at 8 a.m. to set up tables.
+Which detail in the message isn't in the notice?
+Choose one.
+It added card payments: the notice only mentions cash or bank transfer.
+It changed the hours: the notice says the fair ends at noon.
+It changed the deadline for donations.
+It changed how many volunteers are needed.
+Check my answer
+Try Prompt Studio
+An instruction built for your case. Change the fields and copy it.
+
+07
+
+Your path
+
+Your map: what comes first, what you’ll practice and where it leads. You can see every step; the content of each one opens with the program.
+
+13 units
+about 10 weeks at your pace
+Ends with: Project: a short report with contrasted sources
+
+Your path map
+Each circle is a unit. Lines show what comes before what. Tap one to see why it’s there.
+WEEK 1
+Your first exchange with
+an AI assistant
+WEEK 1
+What to share with an
+assistant and what not…
+WEEK 2
+When not to trust an
+answer
+WEEK 3
+Check before you use it
+WEEK 2
+A complete instruction:
+goal, context, format,…
+WEEK 4
+Break down an ambiguous
+problem
+WEEK 5
+Compare options with
+explicit criteria
+WEEK 6
+Frame the research
+question
+WEEK 7
+Primary source, author
+and date
+WEEK 8
+Extract data from a
+document without invent…
+WEEK 10
+Compare two versions of
+a document
+WEEK 6
+Calculations with a
+check: recalculate what…
+FINAL PROJECT
+Project: a short report
+with contrasted sources
+OPTIONAL
+Missing data, units and
+misleading totals
+OPTIONAL
+From a table to an
+honest chart
+Done
+Shown in your assessment
+Available now
+Coming up
+Optional
+By day 30
+
+6 units
+
+Your first exchange with an AI assistant
+The assistant's five points with your mark next to each, the correction you sent, and one line on what it did well and what you fixed.
+What to share with an assistant and what not to
+Your never-paste list with the seven details sorted, and the anonymized request ready to reuse.
+When not to trust an answer
+Your three warning signs and the “answer only from this text, with quotes” instruction, ready to reuse.
+
+and 3 more
+
+By day 60
+
+6 units
+
+Compare options with explicit criteria
+A decision matrix with the arithmetic, the result with two sets of weights and two assumptions to confirm.
+Frame the research question
+A one-sentence research question, with what it covers, what it leaves out and the sources you'll use.
+Primary source, author and date
+A source sheet (author, date, primary or secondary, exact quote) and an accurate version of the claim.
+
+and 3 more
+
+By day 90
+
+1 unit
+
+Compare two versions of a document
+A three-column table of differences, both totals and a question for the supplier.
+
+Dates depend on the time you actually have. They’re a guide, not a promise.
+
+Your full program
+
+What you see above is already yours. The program turns the map into practice: every unit with its material, its lab and feedback.
+
+Free, now
+Your way of working and what your answers show
+Your starting point, with what we observed
+Your path map and priorities
+One complete lab with feedback
+The AI Control Center and a Prompt Studio instruction
+With the program
+Every unit of your path: steps, invented material, a complete instruction, how to know it worked
+Every lab with feedback, retries and a new case to transfer it
+Prompt Studio: all your templates, saved and reusable
+Your final project with a rubric (self-assessment, labeled as such)
+Today screen, progress, and your path recalculated if your time changes
+
+Built for your answers, not a generic course.
+
+A lab from your program, from the inside
+
+The goal and the steps. The material and the corrections open with the program.
+
+Break down an ambiguous problem — Restate a vague problem in one sentence, split it into sub-questions and say which data answers each one before looking for solutions.
+
+Read the situation and the data. Don't think about solutions yet.
+Write the problem in one sentence: what changed, since when, and how you know.
+Send the instruction below and get four to six sub-questions.
+For each sub-question, mark whether the data in the material answers it or something is missing.
+Choose the sub-question to tackle first and write what you'd need to answer it this week.
+
+Planned price: USD 14.99, one-time payment, no subscription.
+
+Some activities suggest an external AI tool; every one has a free option, and everything can be practiced inside FUTURO with invented material.
+
+It isn’t a certificate, a job guarantee or a prediction about your job.
+
+Sales aren’t open yet: no payment can be made today. If you’re interested, tell us — we don’t ask for any data.
+
+I’d be interested
+
+Full printable report →

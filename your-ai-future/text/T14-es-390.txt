@@ -1,0 +1,387 @@
+# T14 — Presupuesto cero y solo celular (persona ficticia)
+
+# PREGUNTAS (45)
+depth, situation, work_country, ws_problem, ws_afternoon, ws_explain, ws_tool, ws_enjoy, ws_team, ws_setback, ws_add, interests, project, dg_docs, dg_sheets, dg_check, dg_learn, ai_use, ai_brief, ai_verify, ai_privacy, ai_routine, ck_invented, ck_math, ck_privacy, ck_source, ck_brief, ck_human, st_context, st_people, st_quality, st_process, st_practical, minutes, permission, device, style, budget, tools_have, goal, win, motive, barrier, confidence, preserve
+
+# RESULTADO
+TU RESULTADO
+
+Tu forma de trabajar
+
+Perfil Constructor
+
+Sueles entender las cosas haciéndolas funcionar.
+
+8
+situaciones respondidas
+6/6
+actividades cortas resueltas
+Sin una profesión
+30′
+por semana
+Hacer tu primera práctica
+↓
+1
+Tu forma de trabajar
+2
+Lo que muestran tus respuestas
+3
+Tu punto de partida
+4
+Tus objetivos
+5
+Tus posibilidades
+6
+Tu primera experiencia
+7
+Tu camino
+
+01
+
+Tu forma de trabajar
+
+En las situaciones que te planteamos, solías elegir una primera versión imperfecta hoy antes que un plan perfecto la semana que viene. Para este estilo, probar es una forma de pensar.
+
+Dónde entra la IA
+
+La IA acorta la distancia entre una idea y una primera versión: un borrador, una plantilla, una herramienta pequeña. Puede dejarte probar más versiones en el mismo tiempo.
+
+Lo que este estilo suele aportar
+Poner las cosas en marcha
+Aprender una herramienta usándola en algo real
+Volver a intentar cuando una versión falla
+Para tener presente
+
+Comprobar el resultado con la misma energía con que lo produces.
+
+De qué respuestas sale
+
+Una descripción educativa basada en tus respuestas, no un test de personalidad. Dice por dónde sueles empezar, no en qué eres bueno/a.
+
+02
+
+Lo que muestran tus respuestas
+
+Cada hallazgo dice qué respondiste, qué inferimos (con cuidado) y qué hacer con eso.
+
+01
+
+Las reglas de tu trabajo no están claras: aclararlas va primero
+
+Dijiste que en tu trabajo se usan herramientas de IA, pero que las reglas no están claras. Con reglas poco claras, puedes romper una sin saberlo. Hasta que alguien te las confirme por escrito, practica solo con material inventado.
+
+De tus respuestas
+
+02
+
+Prefieres aprender probando, en ratos cortos
+
+Dijiste que prefieres probar por tu cuenta y que tienes este tiempo: «Unos 30 minutos por semana». Con eso, conviene que cada práctica empiece y termine en una sentada, y dejar el ejemplo resuelto para comparar al final, no antes.
+
+De tus respuestas
+
+03
+
+Lo que elegiste para el próximo mes: más calidad
+
+Para los próximos tres meses elegiste «Hacer mejor mi trabajo actual», y para el próximo mes, «Más calidad en lo que entrego». Para eso conviene usar la IA como una segunda mirada sobre tu trabajo, no como una primera versión que sale sin revisar.
+
+De tus respuestas
+
+1 hallazgo más está en tu programa completo.
+
+03
+
+Tu punto de partida
+
+Lo que dijiste de ti y lo que observamos en las actividades cortas, lado a lado. Son evidencias distintas, por eso no las mezclamos.
+
+Lo que dijiste
+Los ejercicios suponen que manejas documentos y hojas de cálculo por tu cuenta.
+Tu plan va directo a tus propias tareas.
+Cada ejercicio te da una instrucción lista y muestra para qué sirve cada parte.
+Comprobar va antes de cualquier práctica con tareas.
+Cada ejercicio te recuerda qué queda fuera de la herramienta.
+En la semana 4 guardas como plantilla una cosa que funcionó.
+Lo que observamos · 6 de 6 resueltas
+✓
+Detectar un dato inventado
+Qué muestra
+✓
+Revisar una suma
+Qué muestra
+✓
+Reconocer qué no pegar
+Qué muestra
+✓
+Preguntar de dónde sale una cifra
+Qué muestra
+✓
+Elegir la instrucción más útil
+Qué muestra
+✓
+Decidir qué no delegar
+Qué muestra
+
+Una respuesta correcta significa que resolviste ese caso, no que domines toda la habilidad.
+
+04
+
+Tus objetivos
+PARA LOS PRÓXIMOS TRES MESES
+hacer mejor tu trabajo actual
+ESTE MES VALDRÍA LA PENA SI LOGRAS
+más calidad en lo que entregas
+TU PROYECTO FINAL
+Proyecto: mini herramienta de prueba
+LO QUE TE GUSTARÍA MANEJAR MEJOR
+descubrir posibilidades
+Nos lo contaste de forma voluntaria. Cambia el orden y el tono de tu camino, nunca el precio ni lo que decimos de tus habilidades.
+CÓMO EMPEZAMOS, SEGÚN LO QUE TE FRENÓ
+No sabías para qué usarla: cada unidad empieza con un caso concreto.
+LO QUE SIGUE SIENDO TUYO
+En cada actividad, decidir con tu criterio queda en tus manos. La IA redacta, ordena o revisa; tú decides.
+
+No lo ataste a una profesión. Tu camino usa tus intereses y tu proyecto.
+
+Aplicarlo a una profesión →
+Cambiar tu proyecto
+—
+un informe corto con fuentes comprobadas
+una presentación para comunicar una idea
+un sistema para ordenar información
+el análisis de una tabla, con un gráfico
+una pequeña herramienta que funcione
+un paso repetido que se haga solo, con control
+Actualizar mi camino
+
+05
+
+Tus posibilidades
+
+Tres capacidades que encajan con lo que nos contaste, cada una con lo que produce y por qué está aquí.
+
+Pedir preguntas aclaratorias y mejorar en dos vueltas
+
+Lograr que un asistente pregunte antes de responder y después mejorar un primer borrador con comentarios concretos en lugar de empezar de cero.
+
+Por qué para ti: Tu tendencia Constructor suele empezar por aquí. Elegiste «armar herramientas».
+
+Modo a usar:
+Consulta rápida
+
+Alcance de una mini herramienta
+
+Escribir el alcance de una herramienta pequeña: propósito, usuarios, entradas y salidas, qué no hará la primera versión y tres casos de prueba con su resultado esperado.
+
+Por qué para ti: Tu tendencia Constructor suele empezar por aquí. Elegiste «armar herramientas».
+
+Modo a usar:
+Programación y construcción
+
+Probar una herramienta hecha con IA
+
+Escribir casos de prueba a partir de una regla, aplicarlos a una fórmula que hizo un asistente, encontrar el caso que falla y comprobar la corrección.
+
+Por qué para ti: Tu tendencia Constructor suele empezar por aquí. Elegiste «armar herramientas».
+
+Modo a usar:
+Programación y construcción
+
+Ver las 9 formas de usar la IA →
+
+06
+
+Tu primera experiencia
+
+Una práctica completa, gratis y elegida para ti: De una orden vaga a una instrucción completa. Corrige tu respuesta y mira exactamente en qué fijarte.
+
+LABORATORIO · INSTRUCCIONES
+
+De una orden vaga a una instrucción completa
+
+Completar una instrucción con objetivo, contexto, formato, límites y control.
+
+Unos 7 min
+Contenido en borrador, todavía sin revisión profesional.
+
+Inés es diseñadora independiente. Tenía que entregarle el logo final a Panadería Trigo Alto el lunes 9, pero las fotos del local llegaron tarde y lo entregará el miércoles 11. Le pidió a un asistente «un correo sobre el retraso» y recibió un texto largo, lleno de disculpas, que ofrecía un descuento que ella no decidió. (Datos inventados.)
+
+TU RESPUESTA
+
+Escribe un correo para un cliente sobre el retraso.
+
+Objetivo
+Que el cliente sepa que el logo final pasa del lunes 9 al miércoles 11 y elija una de dos opciones: recibir el miércoles la versión final o el lunes una versión preliminar.
+Escribir un correo profesional y bien redactado.
+Disculparme mucho para que el cliente no se enoje.
+Contexto
+El cliente es Panadería Trigo Alto (inventada). El retraso se debe a que las fotos del local llegaron el jueves en lugar del lunes. Es el primer retraso del proyecto.
+Es un cliente importante.
+Te pego los correos anteriores, el contrato y el teléfono personal del dueño.
+Formato
+Correo de 120 palabras como máximo, con asunto, tono cordial y directo, y las dos opciones en una lista.
+Que sea largo, para que se note el esfuerzo.
+Límites
+No culpes al cliente por las fotos, no ofrezcas descuentos y no prometas otra fecha que no sea el miércoles 11.
+Sin límites: que el asistente decida qué ofrecer.
+Ofrece un 20 % de descuento para compensar.
+Control
+Al final, aparte del correo, enumera las fechas y los compromisos que mencionaste para que los revise.
+Asegúrate de que quede perfecto.
+Corregir mi respuesta
+Prueba Prompt Studio
+Una instrucción armada para tu caso. Cambia los campos y cópiala.
+
+07
+
+Tu camino
+
+Tu mapa: qué va primero, qué vas a practicar y adónde lleva. Puedes ver cada paso; el contenido de cada uno se abre con el programa.
+
+15 unidades
+unas 10 semanas a tu ritmo
+Termina con: Proyecto: mini herramienta de prueba
+
+El mapa de tu camino
+Cada círculo es una unidad. Las líneas muestran qué va antes de qué. Toca una para ver por qué está.
+SEMANA 1
+Qué compartir con un
+asistente y qué no
+SEMANA 1
+Cuándo no confiar en una
+respuesta
+MOSTRADO EN TU EVALUACIÓN
+Comprobar antes de usar
+SEMANA 2
+Una instrucción
+completa: objetivo, con…
+SEMANA 3
+Pedir preguntas
+aclaratorias y mejorar…
+SEMANA 4
+Alcance de una mini
+herramienta
+EN ESPERA
+Probar una herramienta
+hecha con IA
+SEMANA 5
+Convertir lo que
+funcionó en una instruc…
+SEMANA 2
+Formular la pregunta de
+investigación
+SEMANA 6
+Fuente primaria, autor y
+fecha
+SEMANA 7
+Contrastar fuentes que
+no coinciden
+SEMANA 8
+Lista de control antes
+de entregar
+SEMANA 9
+Rutina para una tarea
+que se repite
+SEMANA 10
+Diseñar un flujo:
+disparador, condición,…
+PROYECTO FINAL
+Proyecto: mini
+herramienta de prueba
+OPCIONAL
+Extraer datos de un
+documento sin inventar
+OPCIONAL
+Comparar dos versiones
+de un documento
+OPCIONAL
+Cálculos con control:
+recalcular lo que dice…
+OPCIONAL
+Datos faltantes,
+unidades y totales enga…
+Hecho
+Mostrado en tu evaluación
+Disponible ahora
+Más adelante
+Opcional
+Hacia el día 30
+
+7 unidades
+
+Qué compartir con un asistente y qué no
+Tu lista de «nunca pegar» con los siete datos clasificados y el pedido anonimizado listo para reutilizar.
+Cuándo no confiar en una respuesta
+Tus tres señales de alerta y la instrucción «responde solo con este texto, con citas», lista para reutilizar.
+Comprobar antes de usar
+El resumen con una marca al lado de cada frase y una versión corregida lista para enviar.
+
+y 4 más
+
+Hacia el día 60
+
+4 unidades
+
+Convertir lo que funcionó en una instrucción reutilizable
+Una plantilla con variables, su lista de variables, dos resultados de prueba y una lista de revisión de cinco líneas.
+Fuente primaria, autor y fecha
+Una ficha de fuentes (autor, fecha, primaria o secundaria, cita exacta) y una versión precisa de la afirmación.
+Contrastar fuentes que no coinciden
+Una tabla que compara dos fuentes y una nota breve sobre qué se puede concluir y qué dato falta.
+
+y 1 más
+
+Hacia el día 90
+
+2 unidades
+
+Rutina para una tarea que se repite
+Una rutina semanal numerada con sus puntos de control y la instrucción para reutilizar.
+Diseñar un flujo: disparador, condición, acción
+Un diseño de flujo de una página (disparador, condiciones, acciones y revisiones) listo para construir o para discutir.
+
+Las fechas dependen del tiempo que de verdad tengas. Son una guía, no una promesa.
+
+Tu programa completo
+
+Lo que ves arriba ya es tuyo. El programa convierte el mapa en práctica: cada unidad con su material, su laboratorio y su devolución.
+
+Gratis, ahora
+Tu forma de trabajar y lo que muestran tus respuestas
+Tu punto de partida, con lo que observamos
+El mapa de tu camino y tus prioridades
+Un laboratorio completo con devolución
+El AI Control Center y una instrucción de Prompt Studio
+Con el programa
+Cada unidad de tu camino: pasos, material inventado, instrucción completa y cómo saber que salió bien
+Todos los laboratorios con devolución, reintentos y un caso nuevo para transferirlo
+Prompt Studio: todas tus plantillas, guardadas y reutilizables
+Tu proyecto final con rúbrica (autoevaluación, rotulada como tal)
+Pantalla Hoy, progreso y tu camino recalculado si cambia tu tiempo
+
+Armado con tus respuestas, no es un curso genérico.
+
+Un laboratorio de tu programa, por dentro
+
+El objetivo y los pasos. El material y las correcciones se abren con el programa.
+
+Pedir preguntas aclaratorias y mejorar en dos vueltas — Lograr que un asistente pregunte antes de responder y después mejorar un primer borrador con comentarios concretos en lugar de empezar de cero.
+
+Envía la instrucción de abajo: le pide al asistente que te haga preguntas antes de escribir nada.
+Responde sus preguntas usando solo la ficha de datos del material. Si pregunta algo que la ficha no cubre, díselo.
+Lee la primera agenda y escribe comentarios con al menos dos cambios concretos: qué mantener y qué cambiar.
+Pide una segunda versión que cambie solo lo que señalaste.
+Revisa la agenda final contra la ficha y anota qué pregunta o comentario cambió más el resultado.
+
+Precio previsto: USD 14,99, pago único, sin suscripción.
+
+Algunas actividades sugieren una herramienta de IA externa; todas tienen una opción gratuita, y todo se puede practicar dentro de FUTURO con material inventado.
+
+No es un certificado, ni una garantía de empleo, ni una predicción sobre tu trabajo.
+
+La venta todavía no está abierta: hoy no se puede pagar. Si te interesa, avísanos; no pedimos ningún dato.
+
+Me interesaría
+
+Informe completo para imprimir →

@@ -1,0 +1,425 @@
+# T06 — Docente de secundaria, poco tiempo (persona ficticia)
+
+# PREGUNTAS (37)
+depth, situation, t:secondary-teacher:t1, t:secondary-teacher:t2, t:secondary-teacher:t3, t:secondary-teacher:t4, t:secondary-teacher:t5, t:secondary-teacher:t6, t:secondary-teacher:t7, t:secondary-teacher:t8, focus, ws_problem, ws_afternoon, ws_explain, ws_tool, ws_enjoy, ws_team, ws_setback, ws_add, interests, project, dg_docs, dg_check, ai_use, ai_privacy, ck_invented, ck_math, ck_privacy, ck_brief, minutes, permission, device, budget, goal, win, motive, barrier
+
+# RESULTADO
+YOUR RESULTS
+
+How you work
+
+The Specialist
+
+You tend to go deep into one subject.
+
+8
+situations answered
+4/4
+short activities solved
+My job or profession
+15′
+per week
+Do your first practice
+↓
+1
+Your way of working
+2
+What your answers show
+3
+Your starting point
+4
+Your goals
+5
+Your possibilities
+6
+Your first experience
+7
+Your path
+
+01
+
+Your way of working
+
+In the situations we asked about, you tended to lean on what you know of your field and to care about getting it exactly right. For this style, precision is part of the work, not a detail.
+
+Where AI fits
+
+AI speaks confidently about every field, yours included, and it can be wrong. Knowing your subject helps you notice some of those mistakes, as long as you check against a source and not against what sounds right.
+
+What this style tends to bring
+Paying attention to detail in your subject
+Knowing the rules of your field and when they apply
+Answering questions about your subject
+Worth keeping in mind
+
+Letting a first draft be imperfect: the tool is for preparing, the standard is still yours.
+
+Which answers it comes from
+
+An educational description based on your answers, not a personality test. It describes where you tend to start, not what you’re good at.
+
+02
+
+What your answers show
+
+Each finding says what you answered, what we infer (carefully) and what to do about it.
+
+01
+
+Many of your frequent tasks depend on being there in person
+
+Of the 5 tasks you marked as weekly or daily, in 1 an assistant could prepare a first version, in 1 it could help if someone verifies and 3 depend on being there in person. In that kind of task, AI usually helps with what surrounds the work (recording, summarizing, preparing), not with the moment you are there. Your program does not promise to change that part. How each task is classified is FUTURO’s editorial proposal, still under review; what you said is only how often you do it.
+
+From your answers
+
+02
+
+The rules at your work are unclear: clarifying them comes first
+
+You said AI tools are used where you work, but the rules are not clear. With unclear rules, you can break one without knowing it. Until someone confirms them to you in writing, practice only with invented material.
+
+From your answers
+
+03
+
+What you chose for next month: better work
+
+For the next three months you chose “Do my current work better”, and for next month, “Better quality in what I deliver”. For that, it helps to use AI as a second look at your work, not as a first version that goes out unchecked.
+
+From your answers
+
+03
+
+Your starting point
+
+What you said about yourself and what we observed in the short activities, side by side. They’re different kinds of evidence, so we don’t mix them.
+
+What you said
+Exercises assume you handle documents and spreadsheets on your own.
+Before your first task exercise, do the short guided first session: it’s free, in your result.
+Each exercise gives you a ready instruction.
+Checking comes before any task practice.
+Each exercise reminds you what stays out of the tool.
+In week 4 you save one thing that worked as a template.
+What we observed · 4 of 4 solved
+✓
+Spot an invented fact
+What it shows
+✓
+Check a sum
+What it shows
+✓
+Know what not to paste
+What it shows
+✓
+Pick the most useful instruction
+What it shows
+
+One correct answer means you solved that case, not that you master the whole skill.
+
+04
+
+Your goals
+FOR THE NEXT THREE MONTHS
+do your current work better
+THIS MONTH WOULD BE WORTH IT IF
+more quality in what you deliver
+YOUR FINAL PROJECT
+Project: a presentation built from a brief
+WHAT YOU’D LIKE TO HANDLE BETTER
+discovering what’s possible
+You told us voluntarily. It changes the order and tone of your path, never the price or what we say about your skills.
+HOW WE START, GIVEN WHAT MADE IT HARD
+Time is short, so your steps are short and can be split.
+Change your project
+—
+a short report with checked sources
+a presentation that gets an idea across
+a system to organize information
+an analysis of a table, with a chart
+a small working tool
+a repeated step that runs with checks
+Update my path
+
+05
+
+Your possibilities
+
+Three capabilities that fit what you told us, each with what it produces and why it’s here.
+
+Review a text: facts, tone and promises
+
+Review a draft in three separate passes (facts, promises, tone) against a fact sheet, and rewrite it using only what the sheet supports.
+
+Why for you: Your Specialist tendency usually starts here. You chose “communicating and creating.”
+
+Mode to use:
+Quick question
+
+From a table to an honest chart
+
+Choose a chart type for a table, set the axis so it doesn't exaggerate, and write a title and a note that state the change exactly.
+
+Why for you: You chose “communicating and creating.” Your project needs it: a presentation that gets an idea across.
+
+Mode to use:
+Data
+
+Creative brief and variations
+
+Write a short brief and get three distinct variations that use only facts from it, then pick one with a reason.
+
+Why for you: You chose “communicating and creating.” Your project needs it: a presentation that gets an idea across.
+
+Mode to use:
+Quick question
+
+See the 9 ways to use AI →
+
+06
+
+Your first experience
+
+A complete practice, free, chosen for you: What the quote says, and what it doesn't. Check your answer and see exactly what to look at.
+
+LAB · DOCUMENTS
+
+What the quote says, and what it doesn't
+
+Pull data from a document without adding anything: what it says, what can be calculated, and what you need to ask.
+
+About 6 min
+Draft content, not yet reviewed by a professional.
+
+Torre Blanca Chess Club, an invented club, got a catering quote for its annual lunch. Ricardo, the treasurer, asked an assistant to pull out the key details. Before using them, match each claim to its line, or mark that the document doesn't say it. (Invented data.)
+
+Safety: Practice with invented or public documents. Don't paste real quotes or contracts with personal or account details into an assistant without permission.
+
+THE MATERIAL (INVENTED)
+Quote No. 0457 · Las Moras Catering (invented data)
+Client: Torre Blanca Chess Club
+Issue date: September 2, 2026
+Service: lunch for 60 people, Saturday, September 26
+Menu: empanadas, salad, and dessert. Drinks not included.
+Price per person: 14. Total: 840.
+A deposit of 30% of the total is required to hold the date.
+This quote is valid for 15 days from the issue date.
+If canceled less than 7 days in advance, the deposit is not refunded.
+Which line says it?
+Drinks are included in the price.
+—
+1
+2
+3
+4
+5
+6
+7
+8
+9
+The document doesn’t say it
+The total for 60 people is 840.
+—
+1
+2
+3
+4
+5
+6
+7
+8
+9
+The document doesn’t say it
+The deposit is 252.
+—
+1
+2
+3
+4
+5
+6
+7
+8
+9
+The document doesn’t say it
+The quote expires on September 17.
+—
+1
+2
+3
+4
+5
+6
+7
+8
+9
+The document doesn’t say it
+The service includes staff to serve the tables.
+—
+1
+2
+3
+4
+5
+6
+7
+8
+9
+The document doesn’t say it
+If canceled 10 days in advance, the deposit is refunded.
+—
+1
+2
+3
+4
+5
+6
+7
+8
+9
+The document doesn’t say it
+Check my answer
+Try Prompt Studio
+An instruction built for your case. Change the fields and copy it.
+
+07
+
+Your path
+
+Your map: what comes first, what you’ll practice and where it leads. You can see every step; the content of each one opens with the program.
+
+12 units
+about 12 weeks at your pace
+Ends with: Project: a presentation built from a brief
+
+Your path map
+Each circle is a unit. Lines show what comes before what. Tap one to see why it’s there.
+WEEK 1
+Your first exchange with
+an AI assistant
+WEEK 2
+What to share with an
+assistant and what not…
+WEEK 3
+When not to trust an
+answer
+WEEK 4
+Check before you use it
+WEEK 6
+A complete instruction:
+goal, context, format,…
+WEEK 7
+Creative brief and
+variations
+WEEK 8
+Review a text: facts,
+tone and promises
+WEEK 10
+Generated images: rights
+and representation
+WEEK 12
+Frame the research
+question
+ON HOLD
+Calculations with a
+check: recalculate what…
+ON HOLD
+From a table to an
+honest chart
+FINAL PROJECT
+Project: a presentation
+built from a brief
+OPTIONAL
+Primary source, author
+and date
+OPTIONAL
+Extract data from a
+document without invent…
+OPTIONAL
+Compare two versions of
+a document
+OPTIONAL
+Ask for clarifying
+questions and improve i…
+Done
+Shown in your assessment
+Available now
+Coming up
+Optional
+By day 30
+
+4 units
+
+Your first exchange with an AI assistant
+The assistant's five points with your mark next to each, the correction you sent, and one line on what it did well and what you fixed.
+What to share with an assistant and what not to
+Your never-paste list with the seven details sorted, and the anonymized request ready to reuse.
+When not to trust an answer
+Your three warning signs and the “answer only from this text, with quotes” instruction, ready to reuse.
+
+and 1 more
+
+By day 60
+
+3 units
+
+A complete instruction: goal, context, format, limits
+A four-part instruction saved as the first entry in your library, and both results side by side.
+Creative brief and variations
+A reusable brief and three checked variations, with the one you chose and why.
+Review a text: facts, tone and promises
+A three-pass review checklist and a rewrite that only says what the offer includes.
+By day 90
+
+2 units
+
+Generated images: rights and representation
+A sorted list of image requests, your image prompt and the label you'd use on the poster.
+Frame the research question
+A one-sentence research question, with what it covers, what it leaves out and the sources you'll use.
+
+Dates depend on the time you actually have. They’re a guide, not a promise.
+
+Your full program
+
+What you see above is already yours. The program turns the map into practice: every unit with its material, its lab and feedback.
+
+Free, now
+Your way of working and what your answers show
+Your starting point, with what we observed
+Your path map and priorities
+One complete lab with feedback
+The AI Control Center and a Prompt Studio instruction
+With the program
+Every unit of your path: steps, invented material, a complete instruction, how to know it worked
+Every lab with feedback, retries and a new case to transfer it
+Prompt Studio: all your templates, saved and reusable
+Your final project with a rubric (self-assessment, labeled as such)
+Today screen, progress, and your path recalculated if your time changes
+
+Built for your answers, not a generic course.
+
+A lab from your program, from the inside
+
+The goal and the steps. The material and the corrections open with the program.
+
+Creative brief and variations — Write a short brief and get three distinct variations that use only facts from it, then pick one with a reason.
+
+Read the brief: the facts, the audience, the tone and what to avoid.
+Send the instruction below, which asks for three different angles.
+Check each variation against the brief: are all its facts in it?
+Discard any variation with a superlative, a health claim or an invented detail.
+Choose one and write in a sentence why it suits the audience.
+
+Planned price: USD 14.99, one-time payment, no subscription.
+
+Some activities suggest an external AI tool; every one has a free option, and everything can be practiced inside FUTURO with invented material.
+
+It isn’t a certificate, a job guarantee or a prediction about your job.
+
+Sales aren’t open yet: no payment can be made today. If you’re interested, tell us — we don’t ask for any data.
+
+I’d be interested
+See your full plan preview
+
+Full printable report →

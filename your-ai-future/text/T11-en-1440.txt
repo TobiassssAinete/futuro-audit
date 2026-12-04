@@ -1,0 +1,1204 @@
+# T11 — Sin profesión, tendencia Creadora, 30 min (persona ficticia)
+
+# PREGUNTAS (45)
+depth, situation, work_country, ws_problem, ws_afternoon, ws_explain, ws_tool, ws_enjoy, ws_team, ws_setback, ws_add, interests, project, dg_docs, dg_sheets, dg_check, dg_learn, ai_use, ai_brief, ai_verify, ai_privacy, ai_routine, ck_invented, ck_math, ck_privacy, ck_source, ck_brief, ck_human, st_context, st_people, st_quality, st_process, st_practical, minutes, permission, device, style, budget, tools_have, goal, win, motive, barrier, confidence, preserve
+
+# RESULTADO
+YOUR RESULTS
+
+How you work
+
+The Creator
+
+You tend to look for the version that did not exist yet.
+
+8
+situations answered
+6/6
+short activities solved
+Not tied to a job
+30′
+per week
+Do your first practice
+↓
+1
+Your way of working
+2
+What your answers show
+3
+Your starting point
+4
+Your goals
+5
+Your possibilities
+6
+Your first experience
+7
+Your path
+
+01
+
+Your way of working
+
+In the situations we asked about, you tended to care about how something is told and shown, and to look for another way even when the usual one would do.
+
+Where AI fits
+
+AI gives you many starting points quickly: drafts, variations, images, formats. Choosing among them and shaping them is still your job.
+
+What this style tends to bring
+Finding the image or the story that makes an idea stick
+Rethinking a problem from another angle
+Giving work a recognizable voice
+Worth keeping in mind
+
+Finishing and delivering when a new idea is more attractive than the one in progress.
+
+Which answers it comes from
+
+An educational description based on your answers, not a personality test. It describes where you tend to start, not what you’re good at.
+
+02
+
+What your answers show
+
+Each finding says what you answered, what we infer (carefully) and what to do about it.
+
+01
+
+The rules at your work are unclear: clarifying them comes first
+
+You said AI tools are used where you work, but the rules are not clear. With unclear rules, you can break one without knowing it. Until someone confirms them to you in writing, practice only with invented material.
+
+From your answers
+
+02
+
+You prefer learning by trying, in short sittings
+
+You said you prefer trying things yourself, and that you have this much time: “About 30 minutes a week”. With that, it makes sense for each practice to start and end in one sitting, and to leave the worked example for comparing at the end, not before.
+
+From your answers
+
+03
+
+What you chose for next month: seeing your options
+
+For the next three months you chose “First understand what's changing”, and for next month, “A clearer view of my options”. A useful first step is describing precisely what you do today; your task map puts that in order from what you marked.
+
+From your answers
+
+1 more finding is part of your full program.
+
+03
+
+Your starting point
+
+What you said about yourself and what we observed in the short activities, side by side. They’re different kinds of evidence, so we don’t mix them.
+
+What you said
+Exercises assume you handle documents and spreadsheets on your own.
+Your plan goes straight to your own tasks.
+Each exercise gives you a ready instruction and shows why each part matters.
+Checking comes before any task practice.
+Each exercise reminds you what stays out of the tool.
+In week 4 you save one thing that worked as a template.
+What we observed · 6 of 6 solved
+✓
+Spot an invented fact
+What it shows
+✓
+Check a sum
+What it shows
+✓
+Know what not to paste
+What it shows
+✓
+Ask where a figure comes from
+What it shows
+✓
+Pick the most useful instruction
+What it shows
+✓
+Decide what not to hand off
+What it shows
+
+One correct answer means you solved that case, not that you master the whole skill.
+
+04
+
+Your goals
+FOR THE NEXT THREE MONTHS
+first understand what’s changing
+THIS MONTH WOULD BE WORTH IT IF
+a clearer view of your options
+YOUR FINAL PROJECT
+Project: a presentation built from a brief
+WHAT YOU’D LIKE TO HANDLE BETTER
+discovering what’s possible
+You told us voluntarily. It changes the order and tone of your path, never the price or what we say about your skills.
+HOW WE START, GIVEN WHAT MADE IT HARD
+You didn’t know what to use it for, so every unit starts with a concrete case.
+WHAT STAYS YOURS
+In every activity, making the call yourself stays in your hands. AI drafts, sorts or checks; you decide.
+
+You didn’t tie this to a job. Your path uses your interests and your project.
+
+Apply it to a job →
+Change your project
+—
+a short report with checked sources
+a presentation that gets an idea across
+a system to organize information
+an analysis of a table, with a chart
+a small working tool
+a repeated step that runs with checks
+Update my path
+
+05
+
+Your possibilities
+
+Three capabilities that fit what you told us, each with what it produces and why it’s here.
+
+Review a text: facts, tone and promises
+
+Review a draft in three separate passes (facts, promises, tone) against a fact sheet, and rewrite it using only what the sheet supports.
+
+Why for you: Your Creator tendency usually starts here. You chose “communicating and creating.”
+
+Mode to use:
+Quick question
+
+Creative brief and variations
+
+Write a short brief and get three distinct variations that use only facts from it, then pick one with a reason.
+
+Why for you: Your Creator tendency usually starts here. You chose “communicating and creating.”
+
+Mode to use:
+Quick question
+
+Generated images: rights and representation
+
+Sort image requests into fine, needs checking or don't, and write an image prompt that avoids real people, brands and stereotypes.
+
+Why for you: Your Creator tendency usually starts here. You chose “communicating and creating.”
+
+Mode to use:
+Visual creation
+
+See the 9 ways to use AI →
+
+06
+
+Your first experience
+
+A complete practice, free, chosen for you: Variations that keep the facts. Check your answer and see exactly what to look at.
+
+LAB · CREATION
+
+Variations that keep the facts
+
+Choose the flyer text that follows the brief without adding facts or promises.
+
+About 5 min
+Draft content, not yet reviewed by a professional.
+
+The parents' committee at Los Álamos School (invented) is holding a bake sale. You asked an assistant for three versions of the flyer text from a short brief. The flyer goes up on Monday, and the committee wants nothing on it that isn't true. (Invented data.)
+
+Choose the flyer text that follows this brief (invented data): Bake sale at Los Álamos School. Saturday, March 14, 10 a.m. to 1 p.m., school gym. The money raised buys books for the school library. Prices from USD 1. Friendly tone. A headline plus two short lines at most. Nothing we can't deliver.
+Follows the brief: correct date, time and place, says what the money is for, stays within the length, friendly tone, and adds no facts or promises that aren't in the brief. Choose one.
+
+EXAMPLE PREPARED BY FUTURO, NOT A LIVE AI RESPONSE
+
+Version A
+A sweet Saturday for our library!
+Bake sale: Saturday, March 14, 10 a.m.–1 p.m., school gym.
+Treats from USD 1. Everything raised buys library books.
+Version B
+The bake sale of the year!
+Saturday, March 14, from 9 a.m., school gym. Free coffee for everyone!
+Treats from USD 1 for our library.
+Version C
+Don't miss out—last chance!
+Our library needs your help before it's too late. Come on Saturday, March 14, 10 a.m.–1 p.m., to the school gym, bring the whole family, buy as much as you can and share this flyer with everyone you know.
+Treats from USD 1.
+Check my answer
+Try Prompt Studio
+An instruction built for your case. Change the fields and copy it.
+
+07
+
+Your path
+
+Your map: what comes first, what you’ll practice and where it leads. You can see every step; the content of each one opens with the program.
+
+13 units
+about 9 weeks at your pace
+Ends with: Project: a presentation built from a brief
+
+Your path map
+Each circle is a unit. Lines show what comes before what. Tap one to see why it’s there.
+WEEK 1
+What to share with an
+assistant and what not…
+WEEK 1
+When not to trust an
+answer
+SHOWN IN YOUR ASSESSMENT
+Check before you use it
+WEEK 2
+A complete instruction:
+goal, context, format,…
+WEEK 2
+Creative brief and
+variations
+WEEK 3
+Review a text: facts,
+tone and promises
+WEEK 4
+Generated images: rights
+and representation
+WEEK 5
+Ask for clarifying
+questions and improve i…
+WEEK 6
+Frame the research
+question
+WEEK 7
+Learn a new topic with
+AI without keeping its…
+WEEK 6
+Calculations with a
+check: recalculate what…
+WEEK 9
+From a table to an
+honest chart
+FINAL PROJECT
+Project: a presentation
+built from a brief
+Done
+Shown in your assessment
+Available now
+Coming up
+Optional
+By day 30
+
+7 units
+
+What to share with an assistant and what not to
+Your never-paste list with the seven details sorted, and the anonymized request ready to reuse.
+When not to trust an answer
+Your three warning signs and the “answer only from this text, with quotes” instruction, ready to reuse.
+Check before you use it
+The summary with a mark next to each sentence, and a corrected version ready to send.
+
+and 4 more
+
+By day 60
+
+5 units
+
+Ask for clarifying questions and improve in two rounds
+A two-round exchange (questions, answers, feedback, improved agenda) and one line on what kind of feedback worked.
+Frame the research question
+A one-sentence research question, with what it covers, what it leaves out and the sources you'll use.
+Learn a new topic with AI without keeping its mistakes
+A one-page learning note: what you learned, the false claim you caught, your totals and two things to confirm.
+
+and 2 more
+
+By day 90
+
+1 unit
+
+From a table to an honest chart
+An honest chart with its title and a note on the exact change, plus the exaggerated version for comparison.
+
+Dates depend on the time you actually have. They’re a guide, not a promise.
+
+Your full program
+
+What you see above is already yours. The program turns the map into practice: every unit with its material, its lab and feedback.
+
+Free, now
+Your way of working and what your answers show
+Your starting point, with what we observed
+Your path map and priorities
+One complete lab with feedback
+The AI Control Center and a Prompt Studio instruction
+With the program
+Every unit of your path: steps, invented material, a complete instruction, how to know it worked
+Every lab with feedback, retries and a new case to transfer it
+Prompt Studio: all your templates, saved and reusable
+Your final project with a rubric (self-assessment, labeled as such)
+Today screen, progress, and your path recalculated if your time changes
+
+Built for your answers, not a generic course.
+
+A lab from your program, from the inside
+
+The goal and the steps. The material and the corrections open with the program.
+
+Review a text: facts, tone and promises — Review a draft in three separate passes (facts, promises, tone) against a fact sheet, and rewrite it using only what the sheet supports.
+
+Read the fact sheet, then the draft.
+First pass, facts: underline every sentence that doesn't match the sheet.
+Second pass, promises: mark anything that guarantees a result or adds pressure the offer doesn't support.
+Third pass, tone: would a busy professional find it clear and respectful?
+Send the instruction below, compare its review with yours and keep the rewrite you'd sign.
+
+Planned price: USD 14.99, one-time payment, no subscription.
+
+Some activities suggest an external AI tool; every one has a free option, and everything can be practiced inside FUTURO with invented material.
+
+It isn’t a certificate, a job guarantee or a prediction about your job.
+
+Sales aren’t open yet: no payment can be made today. If you’re interested, tell us — we don’t ask for any data.
+
+I’d be interested
+
+Full printable report →
+
+# HOY
+Today
+My path
+Practice
+AI modes
+Prompt Studio
+Library
+Profile
+
+TODAY
+
+Foundations · 15 min · Week 1
+
+What to share with an assistant and what not to
+WHY NOW
+Before practicing with any material: what to share and what not to. Everyone starts here.
+WHAT YOU’LL HAVE AT THE END
+Your never-paste list with the seven details sorted, and the anonymized request ready to reuse.
+Start
+→
+
+1
+/13
+
+1 of 13 units done
+
+This is week 1 of your plan
+
+YOUR FINAL PROJECT
+
+Project: a presentation built from a brief
+Go to
+My path
+Practice
+AI modes
+Prompt Studio
+Library
+Profile
+Your path, step by step
+
+Available now
+Essential
+Week 1
+15 min
+
+What to share with an assistant and what not to
+
+Sort the details of a request into never paste, only in an approved tool, or fine if made up, and rewrite it with invented placeholders.
+
+Why it’s in your path
+
+Available now
+Essential
+Week 1
+15 min
+
+When not to trust an answer
+
+Spot the claims in an assistant's answer that need checking: exact figures without a source, citations you can't open and details the material doesn't contain.
+
+Why it’s in your path
+
+Coming up
+Essential
+Week 2
+15 min
+
+A complete instruction: goal, context, format, limits
+
+Turn a one-line request into a four-part instruction and show, side by side, what the second result gets right.
+
+First: What to share with an assistant and what not to
+
+Why it’s in your path
+
+Coming up
+Recommended for you
+Week 2
+15 min
+
+Creative brief and variations
+
+Write a short brief and get three distinct variations that use only facts from it, then pick one with a reason.
+
+First: A complete instruction: goal, context, format, limits
+
+Why it’s in your path
+
+Coming up
+Recommended for you
+Week 3
+20 min
+
+Review a text: facts, tone and promises
+
+Review a draft in three separate passes (facts, promises, tone) against a fact sheet, and rewrite it using only what the sheet supports.
+
+First: Creative brief and variations
+
+Why it’s in your path
+
+My path →
+
+# PATH
+Today
+My path
+Practice
+AI modes
+Prompt Studio
+Library
+Profile
+
+MY PATH
+
+Your path map
+
+You didn’t know what to use it for, so every unit starts with a concrete case.
+
+Your path map
+Each circle is a unit. Lines show what comes before what. Tap one to see why it’s there.
+WEEK 1
+What to share with an
+assistant and what not…
+WEEK 1
+When not to trust an
+answer
+SHOWN IN YOUR ASSESSMENT
+Check before you use it
+WEEK 2
+A complete instruction:
+goal, context, format,…
+WEEK 2
+Creative brief and
+variations
+WEEK 3
+Review a text: facts,
+tone and promises
+WEEK 4
+Generated images: rights
+and representation
+WEEK 5
+Ask for clarifying
+questions and improve i…
+WEEK 6
+Frame the research
+question
+WEEK 7
+Learn a new topic with
+AI without keeping its…
+WEEK 6
+Calculations with a
+check: recalculate what…
+WEEK 9
+From a table to an
+honest chart
+FINAL PROJECT
+Project: a presentation
+built from a brief
+Done
+Shown in your assessment
+Available now
+Coming up
+Optional
+By day 30
+
+7 units
+
+What to share with an assistant and what not to
+Your never-paste list with the seven details sorted, and the anonymized request ready to reuse.
+When not to trust an answer
+Your three warning signs and the “answer only from this text, with quotes” instruction, ready to reuse.
+Check before you use it
+The summary with a mark next to each sentence, and a corrected version ready to send.
+
+and 4 more
+
+By day 60
+
+5 units
+
+Ask for clarifying questions and improve in two rounds
+A two-round exchange (questions, answers, feedback, improved agenda) and one line on what kind of feedback worked.
+Frame the research question
+A one-sentence research question, with what it covers, what it leaves out and the sources you'll use.
+Learn a new topic with AI without keeping its mistakes
+A one-page learning note: what you learned, the false claim you caught, your totals and two things to confirm.
+
+and 2 more
+
+By day 90
+
+1 unit
+
+From a table to an honest chart
+An honest chart with its title and a note on the exact change, plus the exaggerated version for comparison.
+
+Dates depend on the time you actually have. They’re a guide, not a promise.
+
+Your path, step by step
+
+Available now
+Essential
+Week 1
+15 min
+
+What to share with an assistant and what not to
+
+Sort the details of a request into never paste, only in an approved tool, or fine if made up, and rewrite it with invented placeholders.
+
+Why it’s in your path
+
+Available now
+Essential
+Week 1
+15 min
+
+When not to trust an answer
+
+Spot the claims in an assistant's answer that need checking: exact figures without a source, citations you can't open and details the material doesn't contain.
+
+Why it’s in your path
+
+Coming up
+Essential
+Week 2
+15 min
+
+A complete instruction: goal, context, format, limits
+
+Turn a one-line request into a four-part instruction and show, side by side, what the second result gets right.
+
+First: What to share with an assistant and what not to
+
+Why it’s in your path
+
+Coming up
+Recommended for you
+Week 2
+15 min
+
+Creative brief and variations
+
+Write a short brief and get three distinct variations that use only facts from it, then pick one with a reason.
+
+First: A complete instruction: goal, context, format, limits
+
+Why it’s in your path
+
+Coming up
+Recommended for you
+Week 3
+20 min
+
+Review a text: facts, tone and promises
+
+Review a draft in three separate passes (facts, promises, tone) against a fact sheet, and rewrite it using only what the sheet supports.
+
+First: Creative brief and variations
+
+Why it’s in your path
+
+Coming up
+Recommended for you
+Week 4
+20 min
+
+Generated images: rights and representation
+
+Sort image requests into fine, needs checking or don't, and write an image prompt that avoids real people, brands and stereotypes.
+
+First: Creative brief and variations
+
+Why it’s in your path
+
+Coming up
+Recommended for you
+Week 5
+20 min
+
+Ask for clarifying questions and improve in two rounds
+
+Get an assistant to ask before it answers, then improve a first draft with specific feedback instead of starting over.
+
+First: A complete instruction: goal, context, format, limits
+
+Why it’s in your path
+
+Coming up
+Recommended for you
+Week 6
+15 min
+
+Frame the research question
+
+Turn a vague question into one you can answer with the time and sources you have, and say what it will and won't tell you.
+
+First: A complete instruction: goal, context, format, limits
+
+Why it’s in your path
+
+Available now
+Recommended for you
+Week 6
+15 min
+
+Calculations with a check: recalculate what the AI says
+
+Recalculate a table row by row, find where a stated total goes wrong and explain the difference.
+
+Why it’s in your path
+
+Coming up
+Recommended for you
+Week 7
+20 min
+
+Learn a new topic with AI without keeping its mistakes
+
+Use an assistant as a tutor on a small example, answer its check questions and catch a false claim by testing it yourself.
+
+First: When not to trust an answer
+
+Why it’s in your path
+
+Coming up
+Final project
+Week 7
+40 min
+
+Project: a presentation built from a brief
+
+Produce a five-slide outline with speaker notes from a brief, and review it for facts, promises and tone before presenting.
+
+First: Creative brief and variations · Review a text: facts, tone and promises
+
+Why it’s in your path
+
+Coming up
+Recommended for you
+Week 9
+25 min
+
+From a table to an honest chart
+
+Choose a chart type for a table, set the axis so it doesn't exaggerate, and write a title and a note that state the change exactly.
+
+First: Calculations with a check: recalculate what the AI says
+
+Why it’s in your path
+
+Shown in your assessment
+Essential
+20 min
+
+Check before you use it
+
+Check each sentence of an AI summary against its source, mark it supported, contradicted or not in the source, and correct it before it reaches anyone.
+
+Why it’s in your path
+Change your project
+Your final project
+—
+a short report with checked sources
+a presentation that gets an idea across
+a system to organize information
+an analysis of a table, with a chart
+a small working tool
+a repeated step that runs with checks
+Save project
+
+# PRACTICE
+Today
+My path
+Practice
+AI modes
+Prompt Studio
+Library
+Profile
+
+PRACTICE
+
+Practice
+
+Labs you can check right away. Each one shows what to look at, why, and how to do it on a new case.
+
+In your path
+What can go to an assistant, and what can't
+About 6 min
+The detail nobody mentioned
+About 4 min
+Recheck the math before you trust it
+About 5 min
+From a vague request to a complete instruction
+About 7 min
+Variations that keep the facts
+About 5 min
+Facts, tone and promises
+About 6 min
+Images: use, check or skip
+About 7 min
+Two rounds instead of ten
+About 5 min
+The question comes before the search
+About 4 min
+Redo the example so you learn it right
+About 5 min
+Recalculate what the AI added up
+About 5 min
+Pick the honest chart
+About 6 min
+Project: a five-slide presentation for a vote
+About 25 min
+More labs
+Your first message to an assistant
+About 5 min
+An instruction that works every week
+About 8 min
+Breaking down a problem you can't get a grip on
+About 6 min
+The matrix that forgot the weights
+About 8 min
+Right math, shaky conclusion
+About 7 min
+Who says it, when, and where it comes from
+About 7 min
+Two sources, two numbers
+About 9 min
+What the quote says, and what it doesn't
+About 6 min
+What disappeared between versions
+About 6 min
+A blank is not a zero
+About 6 min
+A weekly routine with checks built in
+About 5 min
+A checklist you can actually check
+About 4 min
+Build a flow, piece by piece
+About 6 min
+Automate, confirm or never
+About 7 min
+Scope a tool you can finish
+About 6 min
+Read the test log, not just the report
+About 7 min
+Project: a one-page summary with sources that disagree
+About 25 min
+Project: a system for family papers
+About 25 min
+Project: choose a course with a matrix and its assumptions
+About 25 min
+Project: a shared-expense splitter, tested before use
+About 30 min
+
+# MODES
+Today
+My path
+Practice
+AI modes
+Prompt Studio
+Library
+Profile
+
+AI CONTROL CENTER
+
+Choose the right way to use AI
+
+Not every task needs the same mode. Here you can see what each one is for, what it produces, and what you always have to check. Brand names change; the way of working doesn’t.
+
+Hands-on
+Which mode would you use?
+
+Choose a task and see which way of working fits, and what you always check.
+
+Which mode would you use?
+Rewrite a short email so it sounds friendlier
+Choose between three suppliers with price, delay and quality in mind
+Find out what changed this year in a rule that affects you
+Pull the dates and amounts out of a 12-page contract you’re allowed to share
+Find the three weakest months in a sales table
+Copy every web-form reply into a spreadsheet row
+Try it
+A table with mistakes
+
+You help with dispatch at Ruta Norte Deliveries (invented), a small firm with one van. Your manager asked an assistant to summarize last week's deliveries before a meeting about shifts. The scanner failed on Wednesday, so that day has no count. Before the summary reaches the meeting, you check it against the log. (Invented data.)
+
+THE MATERIAL (INVENTED)
+
+Delivery log, Ruta Norte Deliveries, last week (invented data)
+Monday: 42 deliveries
+Tuesday: 38 deliveries
+Wednesday: — (scanner failed; count not recorded)
+Thursday: 45 deliveries
+Friday: 40 deliveries
+Driver's note: Wednesday was a full shift, same route as Tuesday.
+
+WHAT THE AI ANSWERED
+
+Example prepared by FUTURO, not a live AI response
+
+Summary of last week (simulated answer):
+Total deliveries: 165.
+Average per day: 33.
+Wednesday was the weakest day, with 0 deliveries. Suggestion: drop the Wednesday shift.
+
+What is wrong with this summary?
+It treated Wednesday's missing count as 0, so the average and the “weakest day” rest on a value nobody recorded.
+The total of 165 is added up wrong.
+It should have filled in Wednesday with the average of the other days and reported a total of about 206.
+Nothing is wrong: no count means no deliveries.
+Try it
+Compare two messages
+
+Lucía volunteers with the Las Acacias Neighborhood Association. She was handed a spreadsheet with 120 sign-ups for a cleanup day and asked for “a pivot table” that counts volunteers by area and by shift. She has never made one. She's about to open a free AI assistant for the first time. (Invented data.)
+
+Example prepared by FUTURO, not a live AI response
+
+Pick the best first message to send the assistant. The best message says who you are and what you want to get done, describes the situation without personal data, asks for an explanation at your level, and invites the assistant to ask if anything is missing.
+Message A — pivot table
+Message B — I'm a volunteer and I've never used spreadsheets beyond typing data in. I have a sign-up sheet for a cleanup day with four columns: name, phone, area, and shift. I want to count how many people signed up per area and per shift. Walk me through what a pivot table is and how to build one for this, in plain language, using a made-up example with five rows. If you need to know which spreadsheet program I use, ask me before you start.
+Message C — Make me the pivot table with this list: (here Lucía pastes all 120 rows with the neighbors' names and phone numbers)
+Try it
+Test an app built with AI
+
+With an assistant's help, you built a small booking form for the meeting room at the Las Lomas Community Center (invented). You asked the assistant to run your test cases and report back. It says everything passed. Before you share the form with members, you read the test log yourself. (Invented test data.)
+
+THE MATERIAL (INVENTED)
+
+Form rules
+1. The date must exist and be in the future.
+2. Group size: 1 to 20 people.
+3. The end time must be after the start time.
+
+Test log (invented data, simulated run)
+Case 1 · next Monday · 8 people · 10:00–12:00 · expected: saved · result: saved
+Case 2 · next Monday · 20 people · 14:00–15:00 · expected: saved · result: saved
+Case 3 · next Monday · 21 people · 14:00–15:00 · expected: rejected · result: rejected
+Case 4 · February 30 · 5 people · 09:00–10:00 · expected: rejected · result: saved
+Case 5 · next Monday · 6 people · 16:00–15:00 · expected: rejected · result: rejected
+Case 6 · yesterday · 4 people · 10:00–11:00 · expected: rejected · result: rejected
+
+WHAT THE AI ANSWERED
+
+Example prepared by FUTURO, not a live AI response
+
+Test report (simulated answer):
+I ran the 6 cases. All tests passed. The form validates dates, group size and times correctly and is ready to share with members.
+
+What does the test log show that the report hides?
+Case 4 saved a booking for February 30, a date that doesn't exist; it should have been rejected.
+Case 2 should have been rejected: 20 people is over the limit.
+Case 5 shows the time check is broken.
+Testing with invented bookings is a mistake; it should be tested with real members' data.
+Try it
+The 9 ways to use AI
+
+Ordered by when your path will need each one.
+
+Quick question
+One message, one answer. Good for drafting, explaining, or rewording something simple, then improving it in two or three short rounds.
+Files and documents
+You upload a PDF, a table, or a text and ask it to extract, compare, or summarize. The answer is based on that file, but it can skip parts or mix up details.
+Visual creation
+It generates or edits images from a description. Good for exploring ideas and sketches. The result can include misspelled text, false details, or resemble other people's work.
+Deep reasoning
+Some assistants let you give the model more time or effort before it answers. That can help when several options and constraints have to be weighed together. It doesn't guarantee a more accurate answer, and it takes longer and uses more of your plan.
+Research with sources
+The assistant searches the web and answers with links. Some have a longer research mode that builds a report. Sources help you check, but you have to open them.
+Data
+The assistant calculates, sorts, and charts a table. Some run code to do it, which helps, but it doesn't replace recalculating what matters.
+Programming and building
+You describe a small tool, and the assistant writes the code and shows a preview. Good for low-risk prototypes; testing them is your part.
+Automation and agents
+These are two different things. Classic automation follows fixed rules: if a form arrives, add a row. An AI agent decides steps on its own to finish a task. Both act on your accounts, so what matters is permissions and confirmation before any external action.
+Specialized assistant
+You set up an assistant for a frequent task: fixed instructions, examples, and sometimes reference files. That way you don't repeat the context every time.
+Same task, different modes
+
+What changes, and what doesn’t, when you run one task in two modes.
+
+Quick question or deep reasoning for a decision Should a fictional office hire cleaning two or three times a week? Budget: USD 1,000 a month. Three times costs 1,200; twice costs 850. The office sees customers on Tuesdays and Thursdays. (invented data)
+Quick question or research for a current fact What are the current hours of the Valle Claro public library (fictional city)?
+Quick question or file upload to summarize a contract Find out how to cancel a fictional cleaning services contract.
+Data mode or quick question for a calculation Add up 12 monthly expenses (USD, invented data): 210, 185, 340, 95, 410, 120, 260, 175, 305, 90, 140, 100.
+Text or image for a poster Poster for a book swap: Saturday 10:00 a.m. to 1:00 p.m., Las Acacias Community Center (fictional event).
+
+We don’t list prices: plans and availability change by country and date. Check the official page. Checked on December 4, 2026.
+
+# PROMPTS
+Today
+My path
+Practice
+AI modes
+Prompt Studio
+Library
+Profile
+
+PROMPT STUDIO
+
+Prompt Studio
+
+Instructions built for what you want to do. Fill in your case, see why each part is there, and copy it to the assistant you use.
+
+Picked for you
+Complete instructions for a short text
+In your path · Fits your tendency · Matches your interests · Works for personal projects
+A creative brief with three variations
+In your path · Fits your tendency · Matches your interests · Works for personal projects
+Three presentation concepts from a brief
+In your path · Fits your tendency · Matches your interests · Works for personal projects
+Review a text: facts, promises, and tone
+In your path · Fits your tendency · Matches your interests
+A plan to learn something new
+In your path · Matches your interests · Works for personal projects
+A calculation with the math shown
+In your path · Works for personal projects
+Explain a concept with an example
+Matches your interests · Works for personal projects
+Compare options using my criteria and budget
+Matches your interests · Works for personal projects
+Turn what worked into a reusable instruction
+Works for personal projects
+Break down a fuzzy problem
+Works for personal projects
+An answer with sources, authors, and dates
+Works for personal projects
+Pull data from a document without inventing any
+Works for personal projects
+Design a flow: trigger, condition, action
+Works for personal projects
+Scope a small tool
+Works for personal projects
+Complete instructions for a short text
+
+Ask for a text with a goal, an audience, the facts, a format, and limits, so the first answer is already usable.
+
+When you need a notice, an email, or a message and don't want to fix three generic drafts.
+
+Build it
+
+Use invented or authorized material. No client, patient or employee names. Nothing you type here is sent to an AI.
+
+What you want
+
+One sentence with the result: what piece and what it's for.
+
+Who it's for
+
+Describe the audience without real names: role, what they know, where they'll read it.
+
+Facts to use
+
+Only facts you're allowed to share. If the case is real, change names and addresses.
+
+Format
+Chat message
+Email
+One-page notice
+
+Pick where it will be read.
+
+What it must not do
+
+Limits on length, tone, or content.
+
+Your instruction
+Save in my library
+Your instruction
+
+GOAL
+
+Goal: a short notice to residents about a water shutoff.
+
+Why this part
+
+CONTEXT
+
+Audience: building residents; many read notices in the elevator or the group chat. Write it so it makes sense in a quick read.
+
+Why this part
+
+MATERIAL
+
+Use only these facts: Los Alamos building (fictional). Water off Tuesday from 9:00 a.m. to 1:00 p.m. to replace the pump. Store some water on Monday. Questions go to building management through the front desk.
+
+Why this part
+
+FORMAT
+
+Format: One-page notice. Lead with what matters most: what's happening, when, and what to do.
+
+Why this part
+
+LIMITS
+
+Don't add times or details that aren't listed above. 80 words max. If a needed detail is missing, mark it “missing detail” instead of making it up.
+
+Why this part
+
+CHECK
+
+At the end, list the facts you used so I can compare them with my material.
+
+Why this part
+Copy
+
+Works best in: Quick question
+
+What a good answer looks like
+Check before you use it
+Compare each fact used with your material: day, time, and reason.
+Look for sentences that add something you didn't give, like “service will definitely be back on time.”
+Count the words if you set a limit.
+
+# LIBRARY
+Today
+My path
+Practice
+AI modes
+Prompt Studio
+Library
+Profile
+
+LIBRARY
+
+Your library
+
+Everything you keep: what you made in each lab, your saved instructions and the materials to download.
+
+From your labs
+
+When you finish a lab, what you keep from it shows up here.
+
+Your instructions
+
+You haven’t saved any yet.
+
+Materials to download
+accountant-t1-statement-en.csv
+accountant-t1-template-en.csv
+administrative-assistant-t3-clients-en.csv
+
+Download the full program (PDF)
+
+# PROFILE
+Today
+My path
+Practice
+AI modes
+Prompt Studio
+Library
+Profile
+
+PROFILE
+
+Profile and progress
+
+What your answers show, what we observed, and the settings your path uses. Change them and your path is recalculated without losing progress.
+
+What you said about your skills
+Exercises assume you handle documents and spreadsheets on your own.
+Your plan goes straight to your own tasks.
+Each exercise gives you a ready instruction and shows why each part matters.
+Checking comes before any task practice.
+Each exercise reminds you what stays out of the tool.
+In week 4 you save one thing that worked as a template.
+What we observed in the short activities
+✓
+An AI summarized an invented invoice. The invoice says: “Southside Paper. Invoice 0042. 4 boxes of A4 paper. Total: $18,400. Due: March 15”. The summary says: “Invoice 0042 from Southside Paper for 4 boxes of paper, total $18,400 with a 10% early-payment discount, due March 15”. What needs fixing?
+One answer shows you caught this case, not that you always catch invented details.
+✓
+An AI added three expenses and wrote: “1,250 + 3,400 + 980 = 5,730”. Is it right?
+It shows you checked this sum; it says nothing about longer calculations.
+✓
+Which of these should you NOT paste into a free AI assistant?
+Spotting the obvious case does not guarantee spotting subtler ones (for example, a detail that identifies someone without naming them).
+✓
+An AI tells you: “73% of small businesses already use AI every day”. It gives no source. What do you do?
+It shows the judgment, not that you can find and assess sources: that is practiced in the program.
+✓
+Which instruction is most likely to get you a useful email?
+Choosing the best instruction is easier than writing one: writing them is practiced in the program.
+✓
+Which of these decisions should NOT be left to an AI?
+It shows the general principle; in your job, who decides what is set by your rules and your organization.
+Time and device
+Time and device
+About 15 min a week
+About 30 min a week
+About 1 hour a week
+2 hours a week or more
+Device
+Mostly my phone
+Mostly a computer
+Both
+Recalculate my path
+
+Your full report →
+
+Your data →
+
+# DEVOLUCIÓN
+3 of 8
+Not yet. Here’s what to look at.
+
+✓
+✓
+It's already public; sharing it doesn't expose anyone.
+✓
+✓
+It doesn't mention any patient or internal detail; anyone could read it.
+✗
+✗
+To draft a reply, the content of the complaint is enough. Remove the name, the phone number, and any detail that identifies the person. If clinic policy doesn't allow using patient emails, don't paste it at all.
+✗
+✗
+It combines identity with health information. If you need help organizing time slots, type a new table with made-up times only, no people.
+✗
+✗
+A password never goes to an assistant, not even to “try something out.”
+✗
+✗
+It has no personal data, but it's an internal document. Ask for permission, or describe the process in your own words instead of copying the document.
+✗
+✗
+If you want to check a total, copy only the items, quantities, and prices. The account number and tax details aren't needed.
+✓
+✓
+They're general questions in her own words; they don't identify anyone.
+See the evidence
+THE TAKEAWAY
+
+Before you paste, ask three questions: Does it identify a person? Is it internal or a password? Does the assistant actually need it for the task? Most of the time, a description or a version with the data removed is enough.
+
+NOW TRY IT ON A NEW CASE
+
+Look at the last ten things you saved to your downloads folder or desktop. Sort them into the three categories without opening any of them in an assistant.
+
+WHAT YOU KEEP
+
+Rule before pasting: passwords and health data never go. If it identifies someone or is internal, remove the data or get permission. If the assistant doesn't need it for the task, leave it out.
