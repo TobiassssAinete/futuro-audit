@@ -1,0 +1,84 @@
+{
+  "note": "Hipótesis de precio; venta apagada. El importe sale de una cotización inmutable del servidor; el crédito de una ampliación es lo realmente pagado por el informe vigente.",
+  "products": [
+    {
+      "sku": "identity_pro",
+      "name": "Informe completo",
+      "control": 499,
+      "variants": {
+        "p0799": 799,
+        "p0999": 999
+      },
+      "currency": "USD",
+      "markets": [
+        "us",
+        "intl"
+      ]
+    },
+    {
+      "sku": "ai_future",
+      "name": "Programa AI Future",
+      "control": 1499,
+      "variants": {
+        "p1999": 1999
+      },
+      "currency": "USD",
+      "markets": [
+        "us",
+        "intl"
+      ]
+    },
+    {
+      "sku": "ai_future_upgrade",
+      "name": "Ampliación",
+      "amount": "precio del programa − crédito real",
+      "examples": [
+        "1499 − 499 = 1000",
+        "1499 − 799 = 700"
+      ]
+    }
+  ],
+  "experiments": {
+    "paywall_preview": {
+      "id": "paywall_preview",
+      "description": "Paywall A (resultado básico gratis) vs B (vista previa del análisis), ambos con precio antes del test.",
+      "variants": [
+        "A",
+        "B"
+      ],
+      "primaryMetric": "contribución neta por visitante elegible",
+      "guardrails": "Reembolsos, confianza, soporte"
+    },
+    "report_price": {
+      "id": "report_price",
+      "description": "Informe completo: USD 4.99 (control) vs USD 7.99.",
+      "variants": [
+        "control",
+        "p0799"
+      ],
+      "primaryMetric": "contribución neta por visitante elegible",
+      "guardrails": "Entrega, reembolsos, soporte, satisfacción"
+    },
+    "report_price_999": {
+      "id": "report_price_999",
+      "description": "Informe completo: USD 4.99 (control) vs USD 9.99 (solo si el valor lo justifica).",
+      "variants": [
+        "control",
+        "p0999"
+      ],
+      "primaryMetric": "contribución neta por visitante elegible",
+      "guardrails": "Entrega, reembolsos, soporte, satisfacción"
+    },
+    "program_price": {
+      "id": "program_price",
+      "description": "Programa completo: USD 14.99 (control) vs USD 19.99.",
+      "variants": [
+        "control",
+        "p1999"
+      ],
+      "primaryMetric": "contribución neta por visitante elegible",
+      "guardrails": "Reembolsos, uso del programa"
+    }
+  },
+  "rule": "Un experimento de precio a la vez (si hay dos activos, ninguno: control). Cohortes fijadas en la sesión al empezar."
+}

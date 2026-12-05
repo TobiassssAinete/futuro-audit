@@ -1,0 +1,193 @@
+{
+  "method": "exposure-1",
+  "note": "Clasificación editorial en borrador (revisión H01/H02 pendiente). Bandas declaradas, no % de jornada. Sin índice agregado. La exposición OIT del grupo ISCO se muestra aparte, como dato del grupo.",
+  "generic": {
+    "tk_write": "transform",
+    "tk_data": "transform",
+    "tk_rules": "assist",
+    "tk_judgment": "assist",
+    "tk_people": "human",
+    "tk_presence": "human"
+  },
+  "catalogRule": [
+    {
+      "mode": "presence",
+      "archetype": "draft",
+      "cls": "human",
+      "oversight": false
+    },
+    {
+      "mode": "presence",
+      "archetype": "summarize",
+      "cls": "human",
+      "oversight": false
+    },
+    {
+      "mode": "presence",
+      "archetype": "data",
+      "cls": "human",
+      "oversight": false
+    },
+    {
+      "mode": "presence",
+      "archetype": "explain",
+      "cls": "human",
+      "oversight": false
+    },
+    {
+      "mode": "presence",
+      "archetype": "plan",
+      "cls": "human",
+      "oversight": false
+    },
+    {
+      "mode": "presence",
+      "archetype": "review",
+      "cls": "human",
+      "oversight": false
+    },
+    {
+      "mode": "presence",
+      "archetype": "people",
+      "cls": "human",
+      "oversight": false
+    },
+    {
+      "mode": "presence",
+      "archetype": "hands_on",
+      "cls": "human",
+      "oversight": false
+    },
+    {
+      "mode": "presence",
+      "archetype": "analyze",
+      "cls": "human",
+      "oversight": false
+    },
+    {
+      "mode": "verify",
+      "archetype": "draft",
+      "cls": "assist",
+      "oversight": true
+    },
+    {
+      "mode": "verify",
+      "archetype": "summarize",
+      "cls": "assist",
+      "oversight": true
+    },
+    {
+      "mode": "verify",
+      "archetype": "data",
+      "cls": "assist",
+      "oversight": true
+    },
+    {
+      "mode": "verify",
+      "archetype": "explain",
+      "cls": "assist",
+      "oversight": true
+    },
+    {
+      "mode": "verify",
+      "archetype": "plan",
+      "cls": "assist",
+      "oversight": true
+    },
+    {
+      "mode": "verify",
+      "archetype": "review",
+      "cls": "assist",
+      "oversight": true
+    },
+    {
+      "mode": "verify",
+      "archetype": "people",
+      "cls": "assist",
+      "oversight": true
+    },
+    {
+      "mode": "verify",
+      "archetype": "hands_on",
+      "cls": "assist",
+      "oversight": true
+    },
+    {
+      "mode": "verify",
+      "archetype": "analyze",
+      "cls": "assist",
+      "oversight": true
+    },
+    {
+      "mode": "assist",
+      "archetype": "draft",
+      "cls": "transform",
+      "oversight": true
+    },
+    {
+      "mode": "assist",
+      "archetype": "summarize",
+      "cls": "transform",
+      "oversight": true
+    },
+    {
+      "mode": "assist",
+      "archetype": "data",
+      "cls": "transform",
+      "oversight": true
+    },
+    {
+      "mode": "assist",
+      "archetype": "explain",
+      "cls": "transform",
+      "oversight": true
+    },
+    {
+      "mode": "assist",
+      "archetype": "plan",
+      "cls": "assist",
+      "oversight": true
+    },
+    {
+      "mode": "assist",
+      "archetype": "review",
+      "cls": "assist",
+      "oversight": true
+    },
+    {
+      "mode": "assist",
+      "archetype": "people",
+      "cls": "assist",
+      "oversight": true
+    },
+    {
+      "mode": "assist",
+      "archetype": "hands_on",
+      "cls": "assist",
+      "oversight": true
+    },
+    {
+      "mode": "assist",
+      "archetype": "analyze",
+      "cls": "assist",
+      "oversight": true
+    }
+  ],
+  "eligibility": "≥ 4 tareas respondidas sin «No sé» y ≥ 3 desafíos respondidos",
+  "insights": [
+    "job_tasks",
+    "ai_daily",
+    "ai_never",
+    "try_tools",
+    "guide_tools",
+    "write_share",
+    "data_share",
+    "presence",
+    "people",
+    "judgment",
+    "digital",
+    "no_permission",
+    "verify_source",
+    "marked_missing"
+  ]
+}

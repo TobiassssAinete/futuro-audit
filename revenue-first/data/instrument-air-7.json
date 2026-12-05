@@ -1,0 +1,1795 @@
+{
+  "version": "air-7",
+  "status": "draft",
+  "reviewer": null,
+  "reviewed_at": null,
+  "note": "air-7 (04/12/2026, Revenue First, F2): test de exposición de tareas a la IA. Solo preguntas de una opción; la profesión es una pregunta más (opcional, con «no está en la lista» y «sin profesión definida»). Reutiliza con el mismo id 27 ítems de air-6 y agrega 9 de tareas y contexto. Sin probabilidades de despido: el mapa usa bandas declaradas y la clasificación editorial de cada tarea (ver docs/revenue-first/INSTRUMENT_AIR7.md). Semillas sin revisión profesional (H01/H02).",
+  "unknownLabel": {
+    "en": "Not sure / doesn't apply",
+    "es": "No sé / no aplica"
+  },
+  "scales": {
+    "practice": {
+      "options": [
+        {
+          "id": "0",
+          "value": 0,
+          "label": {
+            "en": "Not yet",
+            "es": "Todavía no"
+          },
+          "hint": {
+            "en": "I haven't done this, or only once or twice",
+            "es": "No lo hice, o solo una o dos veces"
+          }
+        },
+        {
+          "id": "1",
+          "value": 1,
+          "label": {
+            "en": "With some help",
+            "es": "Con algo de ayuda"
+          },
+          "hint": {
+            "en": "I can, if someone shows me or I follow a guide",
+            "es": "Puedo, si alguien me muestra o sigo una guía"
+          }
+        },
+        {
+          "id": "2",
+          "value": 2,
+          "label": {
+            "en": "On my own",
+            "es": "Por mi cuenta"
+          },
+          "hint": {
+            "en": "I do it without help",
+            "es": "Lo hago sin ayuda"
+          }
+        },
+        {
+          "id": "3",
+          "value": 3,
+          "label": {
+            "en": "I could show others",
+            "es": "Podría enseñarlo"
+          },
+          "hint": {
+            "en": "Others ask me how to do it",
+            "es": "Otras personas me preguntan cómo hacerlo"
+          }
+        }
+      ]
+    },
+    "reliance": {
+      "options": [
+        {
+          "id": "0",
+          "value": 0,
+          "label": {
+            "en": "Rarely",
+            "es": "Casi nunca"
+          }
+        },
+        {
+          "id": "1",
+          "value": 1,
+          "label": {
+            "en": "Sometimes",
+            "es": "A veces"
+          }
+        },
+        {
+          "id": "2",
+          "value": 2,
+          "label": {
+            "en": "Often",
+            "es": "Seguido"
+          }
+        },
+        {
+          "id": "3",
+          "value": 3,
+          "label": {
+            "en": "It's a big part of my role",
+            "es": "Es una parte central de mi rol"
+          }
+        }
+      ]
+    },
+    "frequency": {
+      "options": [
+        {
+          "id": "0",
+          "value": 0,
+          "label": {
+            "en": "Not part of my work",
+            "es": "No es parte de mi trabajo"
+          }
+        },
+        {
+          "id": "1",
+          "value": 1,
+          "label": {
+            "en": "Occasionally",
+            "es": "De vez en cuando"
+          },
+          "hint": {
+            "en": "A few times a month or less",
+            "es": "Algunas veces al mes o menos"
+          }
+        },
+        {
+          "id": "2",
+          "value": 2,
+          "label": {
+            "en": "Weekly",
+            "es": "Todas las semanas"
+          }
+        },
+        {
+          "id": "3",
+          "value": 3,
+          "label": {
+            "en": "Most working days",
+            "es": "Casi todos los días"
+          }
+        }
+      ]
+    },
+    "share": {
+      "options": [
+        {
+          "id": "0",
+          "label": {
+            "en": "None",
+            "es": "Nada"
+          }
+        },
+        {
+          "id": "1",
+          "label": {
+            "en": "A small part",
+            "es": "Una parte pequeña"
+          }
+        },
+        {
+          "id": "2",
+          "label": {
+            "en": "About half",
+            "es": "Cerca de la mitad"
+          }
+        },
+        {
+          "id": "3",
+          "label": {
+            "en": "Most of it",
+            "es": "La mayor parte"
+          }
+        }
+      ]
+    },
+    "often": {
+      "options": [
+        {
+          "id": "0",
+          "label": {
+            "en": "Never",
+            "es": "Nunca"
+          }
+        },
+        {
+          "id": "1",
+          "label": {
+            "en": "Now and then",
+            "es": "De vez en cuando"
+          }
+        },
+        {
+          "id": "2",
+          "label": {
+            "en": "Every week",
+            "es": "Cada semana"
+          }
+        },
+        {
+          "id": "3",
+          "label": {
+            "en": "Every day",
+            "es": "Todos los días"
+          }
+        }
+      ]
+    }
+  },
+  "items": [
+    {
+      "id": "situation",
+      "block": "context",
+      "kind": "choice",
+      "options": [
+        {
+          "id": "employed",
+          "label": {
+            "en": "Employed",
+            "es": "Empleado/a"
+          }
+        },
+        {
+          "id": "self",
+          "label": {
+            "en": "Self-employed or own business",
+            "es": "Independiente o negocio propio"
+          }
+        },
+        {
+          "id": "between",
+          "label": {
+            "en": "Between jobs",
+            "es": "Entre trabajos"
+          }
+        },
+        {
+          "id": "other",
+          "label": {
+            "en": "Something else",
+            "es": "Otra situación"
+          }
+        }
+      ],
+      "unknown": true,
+      "required": true,
+      "prompt": {
+        "en": "What best describes your situation today?",
+        "es": "¿Qué describe mejor tu situación hoy?"
+      },
+      "why": {
+        "en": "It changes who decides which tools you may use, and how your plan talks about permissions.",
+        "es": "Cambia quién decide qué herramientas puedes usar y cómo tu plan habla de permisos."
+      }
+    },
+    {
+      "id": "occupation",
+      "block": "context",
+      "kind": "occupation",
+      "unknown": false,
+      "required": true,
+      "prompt": {
+        "en": "What kind of work do you do, or did recently?",
+        "es": "¿Qué tipo de trabajo haces o hiciste hace poco?"
+      },
+      "help": {
+        "en": "Picking a job is optional: if yours is not listed or you don’t have a defined one, choose that option and we’ll go by your tasks.",
+        "es": "Es opcional elegir una profesión: si no está en la lista o no tienes una definida, elige esa opción y seguimos con tus tareas."
+      },
+      "why": {
+        "en": "It decides which tasks we ask about and which exercises you get.",
+        "es": "Define sobre qué tareas te preguntamos y qué ejercicios recibes."
+      }
+    },
+    {
+      "id": "work_country",
+      "block": "context",
+      "kind": "choice",
+      "options": [
+        {
+          "id": "us",
+          "label": {
+            "en": "United States",
+            "es": "Estados Unidos"
+          }
+        },
+        {
+          "id": "gb",
+          "label": {
+            "en": "United Kingdom",
+            "es": "Reino Unido"
+          }
+        },
+        {
+          "id": "ca",
+          "label": {
+            "en": "Canada",
+            "es": "Canadá"
+          }
+        },
+        {
+          "id": "au",
+          "label": {
+            "en": "Australia or New Zealand",
+            "es": "Australia o Nueva Zelanda"
+          }
+        },
+        {
+          "id": "ie",
+          "label": {
+            "en": "Ireland or elsewhere in the EU",
+            "es": "Irlanda u otro país de la UE"
+          }
+        },
+        {
+          "id": "es",
+          "label": {
+            "en": "Spain",
+            "es": "España"
+          }
+        },
+        {
+          "id": "latam",
+          "label": {
+            "en": "Latin America",
+            "es": "América Latina"
+          }
+        },
+        {
+          "id": "other",
+          "label": {
+            "en": "Somewhere else",
+            "es": "Otro lugar"
+          }
+        }
+      ],
+      "unknown": true,
+      "required": true,
+      "prompt": {
+        "en": "Where do you mainly work?",
+        "es": "¿Dónde trabajas principalmente?"
+      },
+      "why": {
+        "en": "Task descriptions come from U.S. data. Outside the U.S. we tell you so, instead of assuming they match.",
+        "es": "Las descripciones de tareas vienen de datos de EE. UU. Fuera de EE. UU. te lo decimos, en lugar de suponer que coinciden."
+      },
+      "skip_if": {
+        "item": "$job",
+        "values": [
+          "no"
+        ]
+      }
+    },
+    {
+      "id": "main_activity",
+      "block": "context",
+      "kind": "choice",
+      "options": [
+        {
+          "id": "documents",
+          "label": {
+            "en": "Documents, emails and writing",
+            "es": "Documentos, correos y textos"
+          }
+        },
+        {
+          "id": "data",
+          "label": {
+            "en": "Data, records and numbers",
+            "es": "Datos, registros y números"
+          }
+        },
+        {
+          "id": "people",
+          "label": {
+            "en": "Serving, coordinating or supporting people",
+            "es": "Atender, coordinar o acompañar personas"
+          }
+        },
+        {
+          "id": "physical",
+          "label": {
+            "en": "Physical or on-site work",
+            "es": "Trabajo físico o en un lugar"
+          }
+        },
+        {
+          "id": "creative",
+          "label": {
+            "en": "Creating content, designs or products",
+            "es": "Crear contenidos, diseños o productos"
+          }
+        }
+      ],
+      "unknown": true,
+      "required": true,
+      "prompt": {
+        "en": "Which activity takes up most of your working time?",
+        "es": "¿Qué actividad ocupa la mayor parte de tu tiempo de trabajo?"
+      },
+      "why": {
+        "en": "Without a job from the catalog, your tasks choose the examples and the map.",
+        "es": "Sin una profesión del catálogo, tus tareas eligen los ejemplos y el mapa."
+      },
+      "skip_if": {
+        "item": "$job",
+        "values": [
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "tk_write",
+      "block": "tasks",
+      "kind": "ordinal",
+      "scale": "share",
+      "unknown": true,
+      "required": true,
+      "prompt": {
+        "en": "How much of your time goes into writing or summarising text?",
+        "es": "¿Cuánto de tu tiempo se va en redactar o resumir textos?"
+      },
+      "why": {
+        "en": "Writing and summarising is one of the tasks where AI already assists; it says how much of your work looks like that.",
+        "es": "Redactar y resumir es una de las tareas donde la IA ya asiste; dice cuánto de tu trabajo se parece a eso."
+      },
+      "skip_if": {
+        "item": "$job",
+        "values": [
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "tk_data",
+      "block": "tasks",
+      "kind": "ordinal",
+      "scale": "share",
+      "unknown": true,
+      "required": true,
+      "prompt": {
+        "en": "How much of your time goes into processing data or records?",
+        "es": "¿Cuánto de tu tiempo se va en procesar datos o registros?"
+      },
+      "why": {
+        "en": "Sorting and processing data is another task where AI assists, with checks.",
+        "es": "Ordenar y procesar datos es otra tarea donde la IA asiste, con controles."
+      },
+      "skip_if": {
+        "item": "$job",
+        "values": [
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "tk_rules",
+      "block": "tasks",
+      "kind": "ordinal",
+      "scale": "often",
+      "unknown": true,
+      "required": true,
+      "prompt": {
+        "en": "How often do you repeat a procedure with clear rules?",
+        "es": "¿Con qué frecuencia repites un procedimiento con reglas claras?"
+      },
+      "why": {
+        "en": "Repeated steps with clear rules are the easiest to automate (with someone checking).",
+        "es": "Los pasos repetidos con reglas claras son los que más se pueden automatizar (con alguien que controle)."
+      },
+      "skip_if": {
+        "item": "$job",
+        "values": [
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "tk_presence",
+      "block": "tasks",
+      "kind": "ordinal",
+      "scale": "share",
+      "unknown": true,
+      "required": true,
+      "prompt": {
+        "en": "How much of your work requires being physically present?",
+        "es": "¿Cuánto de tu trabajo requiere estar físicamente presente?"
+      },
+      "why": {
+        "en": "What is done in person changes less with these tools.",
+        "es": "Lo que se hace en persona cambia menos con estas herramientas."
+      }
+    },
+    {
+      "id": "tk_people",
+      "block": "tasks",
+      "kind": "ordinal",
+      "scale": "often",
+      "unknown": true,
+      "required": true,
+      "prompt": {
+        "en": "How often do you negotiate with, listen to or support other people?",
+        "es": "¿Con qué frecuencia negocias, escuchas o acompañas a otras personas?"
+      },
+      "why": {
+        "en": "Dealing with people usually stays in human hands; AI can help you prepare.",
+        "es": "El trato con personas suele seguir en manos humanas; la IA puede ayudar a prepararlo."
+      }
+    },
+    {
+      "id": "tk_judgment",
+      "block": "tasks",
+      "kind": "ordinal",
+      "scale": "often",
+      "unknown": true,
+      "required": true,
+      "prompt": {
+        "en": "How often do you decide unclear cases or ones with important consequences?",
+        "es": "¿Con qué frecuencia decides casos ambiguos o con consecuencias importantes?"
+      },
+      "why": {
+        "en": "Where decisions matter, the tool helps but the responsibility stays with you.",
+        "es": "Donde hay decisiones importantes, la herramienta ayuda pero la responsabilidad sigue siendo tuya."
+      },
+      "skip_if": {
+        "item": "$job",
+        "values": [
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "repeat_task",
+      "block": "tasks",
+      "kind": "choice",
+      "options": [
+        {
+          "id": "drafting",
+          "label": {
+            "en": "Writing similar emails or texts",
+            "es": "Escribir correos o textos parecidos"
+          }
+        },
+        {
+          "id": "data_entry",
+          "label": {
+            "en": "Moving data from one place to another",
+            "es": "Pasar datos de un lugar a otro"
+          }
+        },
+        {
+          "id": "scheduling",
+          "label": {
+            "en": "Organising schedules or tasks",
+            "es": "Organizar agendas o tareas"
+          }
+        },
+        {
+          "id": "reporting",
+          "label": {
+            "en": "Putting reports or summaries together",
+            "es": "Armar informes o resúmenes"
+          }
+        }
+      ],
+      "unknown": true,
+      "required": true,
+      "prompt": {
+        "en": "Which task keeps coming back that you would like to simplify?",
+        "es": "¿Qué tarea se te repite y te gustaría simplificar?"
+      },
+      "why": {
+        "en": "It picks the first practice opportunity in your report.",
+        "es": "Elige la primera oportunidad de práctica de tu informe."
+      },
+      "skip_if": {
+        "item": "$job",
+        "values": [
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "digital_share",
+      "block": "tasks",
+      "kind": "choice",
+      "options": [
+        {
+          "id": "none",
+          "label": {
+            "en": "Almost none",
+            "es": "Casi nada"
+          }
+        },
+        {
+          "id": "part",
+          "label": {
+            "en": "Some of it",
+            "es": "Una parte"
+          }
+        },
+        {
+          "id": "most",
+          "label": {
+            "en": "Most of it",
+            "es": "La mayor parte"
+          }
+        },
+        {
+          "id": "all",
+          "label": {
+            "en": "Practically all of it",
+            "es": "Prácticamente todo"
+          }
+        }
+      ],
+      "unknown": true,
+      "required": true,
+      "prompt": {
+        "en": "How much of your work is recorded digitally?",
+        "es": "¿Cuánto de tu trabajo queda registrado en formato digital?"
+      },
+      "why": {
+        "en": "A tool can only help with what is digital; it doesn’t change your exposure, it changes where to start.",
+        "es": "Una herramienta solo puede ayudar con lo que está en formato digital; no cambia tu exposición, cambia por dónde empezar."
+      }
+    },
+    {
+      "id": "preserve",
+      "block": "motivation",
+      "kind": "choice",
+      "options": [
+        {
+          "id": "judgment",
+          "label": {
+            "en": "Making the call with my own judgment",
+            "es": "Decidir con mi criterio"
+          }
+        },
+        {
+          "id": "people",
+          "label": {
+            "en": "Dealing with people",
+            "es": "El trato con las personas"
+          }
+        },
+        {
+          "id": "craft",
+          "label": {
+            "en": "My own way of creating or expressing things",
+            "es": "Mi forma de crear o de expresarme"
+          }
+        },
+        {
+          "id": "expertise",
+          "label": {
+            "en": "What I know about my field",
+            "es": "Lo que sé de mi área"
+          }
+        },
+        {
+          "id": "quality",
+          "label": {
+            "en": "Checking that everything is right",
+            "es": "Revisar que todo esté bien"
+          }
+        }
+      ],
+      "unknown": true,
+      "required": true,
+      "prompt": {
+        "en": "Even if a tool helps you, which responsibility stays yours?",
+        "es": "Aunque una herramienta te ayude, ¿qué responsabilidad sigue siendo tuya?"
+      },
+      "why": {
+        "en": "We use it to say, in every activity, which part stays yours.",
+        "es": "Lo usamos para decir en cada actividad qué sigue siendo tu parte."
+      }
+    },
+    {
+      "id": "ai_use",
+      "block": "ai",
+      "kind": "choice",
+      "options": [
+        {
+          "id": "never",
+          "label": {
+            "en": "Never",
+            "es": "Nunca"
+          }
+        },
+        {
+          "id": "tried",
+          "label": {
+            "en": "I've tried it a few times",
+            "es": "Lo probé algunas veces"
+          }
+        },
+        {
+          "id": "monthly",
+          "label": {
+            "en": "A few times a month",
+            "es": "Algunas veces al mes"
+          }
+        },
+        {
+          "id": "weekly",
+          "label": {
+            "en": "Every week",
+            "es": "Todas las semanas"
+          }
+        },
+        {
+          "id": "daily",
+          "label": {
+            "en": "Almost every day",
+            "es": "Casi todos los días"
+          }
+        }
+      ],
+      "unknown": true,
+      "required": true,
+      "prompt": {
+        "en": "How often do you use an AI assistant (such as ChatGPT, Copilot, Gemini or Claude) for anything related to work?",
+        "es": "¿Con qué frecuencia usas un asistente de IA (como ChatGPT, Copilot, Gemini o Claude) para algo relacionado con el trabajo?"
+      },
+      "why": {
+        "en": "If you've never used one, your plan begins with a guided first session.",
+        "es": "Si nunca usaste uno, tu plan empieza con una primera sesión guiada."
+      }
+    },
+    {
+      "id": "new_tool",
+      "block": "ai",
+      "kind": "choice",
+      "options": [
+        {
+          "id": "try",
+          "label": {
+            "en": "I try it on my own",
+            "es": "La pruebo por mi cuenta"
+          }
+        },
+        {
+          "id": "research",
+          "label": {
+            "en": "I look into it first",
+            "es": "Busco información antes"
+          }
+        },
+        {
+          "id": "guide",
+          "label": {
+            "en": "I’d rather someone guide me",
+            "es": "Prefiero que alguien me guíe"
+          }
+        },
+        {
+          "id": "wait",
+          "label": {
+            "en": "I wait until it’s needed",
+            "es": "Espero a que sea necesario"
+          }
+        }
+      ],
+      "unknown": true,
+      "required": true,
+      "prompt": {
+        "en": "When a new tool comes along that could help you, what do you usually do?",
+        "es": "Cuando aparece una herramienta nueva que podría ayudarte, ¿qué sueles hacer?"
+      },
+      "why": {
+        "en": "It’s a preference, not a skill: it decides how your plan starts.",
+        "es": "Es una preferencia, no una capacidad: decide cómo empieza tu plan."
+      }
+    },
+    {
+      "id": "dg_docs",
+      "block": "digital",
+      "kind": "ordinal",
+      "scale": "practice",
+      "unknown": true,
+      "required": true,
+      "dimension": "digital",
+      "prompt": {
+        "en": "Writing and editing documents or emails on a computer",
+        "es": "Escribir y editar documentos o correos en una computadora"
+      },
+      "why": {
+        "en": "Most AI exercises start from a written document.",
+        "es": "La mayoría de los ejercicios con IA parten de un texto escrito."
+      }
+    },
+    {
+      "id": "ai_verify",
+      "block": "ai",
+      "kind": "ordinal",
+      "scale": "practice",
+      "unknown": true,
+      "required": true,
+      "dimension": "ai",
+      "prompt": {
+        "en": "Checking an AI answer against a reliable source before using it",
+        "es": "Comprobar una respuesta de IA contra una fuente confiable antes de usarla"
+      },
+      "why": {
+        "en": "AI tools can state wrong things with confidence. Checking is part of every exercise.",
+        "es": "Las herramientas de IA pueden afirmar cosas incorrectas con seguridad. Comprobar es parte de cada ejercicio."
+      },
+      "skip_if": {
+        "item": "ai_use",
+        "values": [
+          "never",
+          "tried"
+        ]
+      }
+    },
+    {
+      "id": "ai_routine",
+      "block": "ai",
+      "kind": "ordinal",
+      "scale": "practice",
+      "unknown": true,
+      "required": true,
+      "dimension": "ai",
+      "prompt": {
+        "en": "Turning something that worked into a reusable routine (a saved instruction, a checklist or a template)",
+        "es": "Convertir algo que funcionó en una rutina reutilizable (una instrucción guardada, una lista de control o una plantilla)"
+      },
+      "why": {
+        "en": "This is how a one-off try becomes time saved every week.",
+        "es": "Así una prueba aislada se convierte en tiempo ahorrado cada semana."
+      },
+      "skip_if": {
+        "item": "ai_use",
+        "values": [
+          "never",
+          "tried"
+        ]
+      }
+    },
+    {
+      "id": "permission",
+      "block": "conditions",
+      "kind": "choice",
+      "options": [
+        {
+          "id": "approved",
+          "label": {
+            "en": "Yes, there are approved tools and rules",
+            "es": "Sí, hay herramientas aprobadas y reglas"
+          }
+        },
+        {
+          "id": "unclear",
+          "label": {
+            "en": "People use them, but the rules aren't clear",
+            "es": "Se usan, pero las reglas no están claras"
+          }
+        },
+        {
+          "id": "not_allowed",
+          "label": {
+            "en": "No, they're not allowed",
+            "es": "No, no están permitidas"
+          }
+        },
+        {
+          "id": "own",
+          "label": {
+            "en": "I decide (I work for myself)",
+            "es": "Lo decido yo (trabajo por mi cuenta)"
+          }
+        }
+      ],
+      "unknown": true,
+      "required": true,
+      "prompt": {
+        "en": "Are AI tools allowed in your work?",
+        "es": "¿Están permitidas las herramientas de IA en tu trabajo?"
+      },
+      "why": {
+        "en": "Your plan never asks you to use a tool your workplace doesn't allow. Practice always uses invented data.",
+        "es": "Tu plan nunca te pide usar una herramienta que tu lugar de trabajo no permite. La práctica siempre usa datos inventados."
+      },
+      "skip_if": {
+        "item": "situation",
+        "values": [
+          "between"
+        ]
+      }
+    },
+    {
+      "id": "ck_invented",
+      "block": "check",
+      "kind": "choice",
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Nothing: the summary matches the invoice.",
+            "es": "Nada: el resumen coincide con la factura."
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "The total: it should be lower because of the discount.",
+            "es": "El total: debería ser menor por el descuento."
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "The 10% discount: the invoice does not mention it.",
+            "es": "El descuento del 10 %: la factura no lo menciona."
+          }
+        },
+        {
+          "id": "d",
+          "label": {
+            "en": "The due date.",
+            "es": "La fecha de vencimiento."
+          }
+        }
+      ],
+      "unknown": true,
+      "required": true,
+      "prompt": {
+        "en": "An AI summarized an invented invoice. The invoice says: “Southside Paper. Invoice 0042. 4 boxes of A4 paper. Total: $18,400. Due: March 15”. The summary says: “Invoice 0042 from Southside Paper for 4 boxes of paper, total $18,400 with a 10% early-payment discount, due March 15”. What needs fixing?",
+        "es": "Una IA resumió una factura inventada. La factura dice: «Papelera Sur. Factura 0042. 4 cajas de papel A4. Total: $ 18.400. Vence: 15 de marzo». El resumen dice: «Factura 0042 de Papelera Sur por 4 cajas de papel, total $ 18.400 con 10 % de descuento por pronto pago, vence el 15 de marzo». ¿Qué hay que corregir?"
+      },
+      "why": {
+        "en": "A short activity, not an exam: it helps us adjust your plan with something you did, not only what you said. If you are not sure, choose “Not sure”: it costs you nothing.",
+        "es": "Es una actividad corta, no un examen: nos ayuda a ajustar tu plan con algo que hiciste, no solo con lo que declaraste. Si no sabes, elige «No sé»: no te resta nada."
+      },
+      "check": {
+        "skill": "verify",
+        "correct": "c",
+        "explanation": {
+          "en": "The invoice says nothing about a discount: the AI added it. It is the most common summary error: a plausible detail that is not in the original.",
+          "es": "La factura no dice nada de un descuento: la IA lo agregó. Es el error más común de un resumen: un dato que suena razonable y no está en el original."
+        },
+        "limitation": {
+          "en": "One answer shows you caught this case, not that you always catch invented details.",
+          "es": "Una sola respuesta muestra que viste este caso, no que detectes siempre datos inventados."
+        }
+      }
+    },
+    {
+      "id": "ck_source",
+      "block": "check",
+      "kind": "choice",
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "I use it: it sounds reasonable.",
+            "es": "Lo uso: suena razonable."
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "I ask the same AI whether it is sure, and if it says yes, I use it.",
+            "es": "Le pregunto a la misma IA si está segura, y si dice que sí, lo uso."
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "I look for a source that publishes it; if I cannot find one, I do not use it.",
+            "es": "Busco una fuente que lo publique; si no la encuentro, no lo uso."
+          }
+        },
+        {
+          "id": "d",
+          "label": {
+            "en": "I round it to 70% to be safe.",
+            "es": "Lo redondeo a 70 % para ir a lo seguro."
+          }
+        }
+      ],
+      "unknown": true,
+      "required": true,
+      "prompt": {
+        "en": "An AI tells you: “73% of small businesses already use AI every day”. It gives no source. What do you do?",
+        "es": "Una IA te responde: «El 73 % de las pequeñas empresas ya usa IA todos los días». No da ninguna fuente. ¿Qué haces?"
+      },
+      "why": {
+        "en": "A short activity, not an exam: it helps us adjust your plan with something you did, not only what you said. If you are not sure, choose “Not sure”: it costs you nothing.",
+        "es": "Es una actividad corta, no un examen: nos ayuda a ajustar tu plan con algo que hiciste, no solo con lo que declaraste. Si no sabes, elige «No sé»: no te resta nada."
+      },
+      "check": {
+        "skill": "verify",
+        "correct": "c",
+        "explanation": {
+          "en": "A figure without a source is not used. Asking the same AI does not check it: it may confirm what it made up.",
+          "es": "Una cifra sin fuente no se usa. Preguntarle a la misma IA no la comprueba: puede confirmar lo que inventó."
+        },
+        "limitation": {
+          "en": "It shows the judgment, not that you can find and assess sources: that is practiced in the program.",
+          "es": "Muestra el criterio, no que sepas encontrar y evaluar fuentes: eso se practica en el programa."
+        }
+      }
+    },
+    {
+      "id": "ck_privacy",
+      "block": "check",
+      "kind": "choice",
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "The steps you follow to organize a file.",
+            "es": "Los pasos que sigues para ordenar un archivo."
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "A public text from your company’s website.",
+            "es": "Un texto público de la web de tu empresa."
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "An empty report template.",
+            "es": "Una plantilla de informe vacía."
+          }
+        },
+        {
+          "id": "d",
+          "label": {
+            "en": "A customer’s email with their name, ID number and what they owe.",
+            "es": "El correo de un cliente con su nombre, su número de documento y lo que debe."
+          }
+        }
+      ],
+      "unknown": true,
+      "required": true,
+      "prompt": {
+        "en": "Which of these should you NOT paste into a free AI assistant?",
+        "es": "¿Cuál de estos textos NO conviene pegar en un asistente de IA gratuito?"
+      },
+      "why": {
+        "en": "A short activity, not an exam: it helps us adjust your plan with something you did, not only what you said. If you are not sure, choose “Not sure”: it costs you nothing.",
+        "es": "Es una actividad corta, no un examen: nos ayuda a ajustar tu plan con algo que hiciste, no solo con lo que declaraste. Si no sabes, elige «No sé»: no te resta nada."
+      },
+      "check": {
+        "skill": "privacy",
+        "correct": "d",
+        "explanation": {
+          "en": "Another person’s personal data (name, ID, debt) does not go into a free tool without authorisation: you do not know where it ends up or who sees it.",
+          "es": "Los datos personales de otra persona (nombre, documento, deuda) no van a una herramienta gratuita sin autorización: no sabes dónde terminan ni quién los ve."
+        },
+        "limitation": {
+          "en": "Spotting the obvious case does not guarantee spotting subtler ones (for example, a detail that identifies someone without naming them).",
+          "es": "Reconocer el caso obvio no garantiza reconocer los menos evidentes (por ejemplo, un dato que identifica a alguien sin nombrarlo)."
+        }
+      }
+    },
+    {
+      "id": "ck_brief",
+      "block": "check",
+      "kind": "choice",
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Write a short email to a supplier asking to move Thursday’s delivery to Monday. Friendly tone, five lines at most, ending with a request to confirm.",
+            "es": "Escribe un correo breve a un proveedor para pedirle que pase la entrega del jueves al lunes. Tono cordial, cinco líneas como máximo, y que termine pidiendo confirmación."
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Write me an email.",
+            "es": "Hazme un correo."
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Write the best possible email to a supplier.",
+            "es": "Escribe el mejor correo posible para un proveedor."
+          }
+        },
+        {
+          "id": "d",
+          "label": {
+            "en": "Email supplier delivery Monday.",
+            "es": "Correo proveedor entrega lunes."
+          }
+        }
+      ],
+      "unknown": true,
+      "required": true,
+      "prompt": {
+        "en": "Which instruction is most likely to get you a useful email?",
+        "es": "¿Qué instrucción tiene más chances de darte un correo útil?"
+      },
+      "why": {
+        "en": "A short activity, not an exam: it helps us adjust your plan with something you did, not only what you said. If you are not sure, choose “Not sure”: it costs you nothing.",
+        "es": "Es una actividad corta, no un examen: nos ayuda a ajustar tu plan con algo que hiciste, no solo con lo que declaraste. Si no sabes, elige «No sé»: no te resta nada."
+      },
+      "check": {
+        "skill": "brief",
+        "correct": "a",
+        "explanation": {
+          "en": "The first one states the goal, the reader, the context, the tone and the format. The others make the AI guess.",
+          "es": "La primera dice el objetivo, a quién va, el contexto, el tono y el formato. Las otras obligan a la IA a adivinar."
+        },
+        "limitation": {
+          "en": "Choosing the best instruction is easier than writing one: writing them is practiced in the program.",
+          "es": "Elegir la mejor instrucción es más fácil que escribirla: escribirlas se practica en el programa."
+        }
+      }
+    },
+    {
+      "id": "ck_math",
+      "block": "check",
+      "kind": "choice",
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Yes, it is right.",
+            "es": "Sí, está bien."
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "No: it comes to 5,630.",
+            "es": "No: da 5.630."
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "No: it comes to 5,830.",
+            "es": "No: da 5.830."
+          }
+        },
+        {
+          "id": "d",
+          "label": {
+            "en": "You cannot tell without a special calculator.",
+            "es": "No se puede saber sin una calculadora especial."
+          }
+        }
+      ],
+      "unknown": true,
+      "required": true,
+      "prompt": {
+        "en": "An AI added three expenses and wrote: “1,250 + 3,400 + 980 = 5,730”. Is it right?",
+        "es": "Una IA sumó tres gastos y escribió: «1.250 + 3.400 + 980 = 5.730». ¿Está bien?"
+      },
+      "why": {
+        "en": "A short activity, not an exam: it helps us adjust your plan with something you did, not only what you said. If you are not sure, choose “Not sure”: it costs you nothing.",
+        "es": "Es una actividad corta, no un examen: nos ayuda a ajustar tu plan con algo que hiciste, no solo con lo que declaraste. Si no sabes, elige «No sé»: no te resta nada."
+      },
+      "check": {
+        "skill": "verify",
+        "correct": "b",
+        "explanation": {
+          "en": "1,250 + 3,400 = 4,650, and 4,650 + 980 = 5,630. AI tools that generate text can get simple sums wrong: every figure gets checked.",
+          "es": "1.250 + 3.400 = 4.650, y 4.650 + 980 = 5.630. Las herramientas de IA que generan texto pueden equivocarse en cuentas simples: toda cifra se comprueba."
+        },
+        "limitation": {
+          "en": "It shows you checked this sum; it says nothing about longer calculations.",
+          "es": "Muestra que comprobaste esta suma; no dice nada de cálculos más largos."
+        }
+      }
+    },
+    {
+      "id": "ws_problem",
+      "block": "style",
+      "kind": "choice",
+      "options": [
+        {
+          "id": "analyst",
+          "label": {
+            "en": "I gather the data there is and look at what it says before giving an opinion.",
+            "es": "Junto los datos que hay y miro qué dicen antes de opinar."
+          }
+        },
+        {
+          "id": "builder",
+          "label": {
+            "en": "I put together a first solution, even an imperfect one, to see whether it works.",
+            "es": "Armo una primera solución, aunque sea imperfecta, para ver si funciona."
+          }
+        },
+        {
+          "id": "connector",
+          "label": {
+            "en": "I talk to the people involved to understand what each one needs.",
+            "es": "Hablo con las personas involucradas para entender qué necesita cada una."
+          }
+        },
+        {
+          "id": "strategist",
+          "label": {
+            "en": "I ask myself what really matters here and what we can leave aside.",
+            "es": "Me pregunto qué importa de verdad acá y qué podemos dejar de lado."
+          }
+        }
+      ],
+      "unknown": true,
+      "required": true,
+      "prompt": {
+        "en": "When a new problem lands and nobody quite knows how to solve it, what do you usually do first? Think of what you normally do, not the ideal.",
+        "es": "Cuando llega un problema nuevo que nadie sabe bien cómo resolver, ¿qué sueles hacer primero? Piensa en lo que haces normalmente, no en lo ideal."
+      },
+      "why": {
+        "en": "There are no better or worse answers. It adapts the examples and the possibilities we show to the way you work.",
+        "es": "No hay respuestas mejores ni peores. Sirve para adaptar los ejemplos y las posibilidades que te mostramos a tu forma de trabajar."
+      }
+    },
+    {
+      "id": "ws_afternoon",
+      "block": "style",
+      "kind": "choice",
+      "options": [
+        {
+          "id": "creator",
+          "label": {
+            "en": "Making something that did not exist: a piece of material, an idea, a new way of presenting something.",
+            "es": "En hacer algo que no existía: un material, una idea, una forma nueva de presentar algo."
+          }
+        },
+        {
+          "id": "optimizer",
+          "label": {
+            "en": "Tidying up a process that takes more steps today than it should.",
+            "es": "En ordenar un proceso que hoy lleva más pasos de los que debería."
+          }
+        },
+        {
+          "id": "specialist",
+          "label": {
+            "en": "Going deeper into a subject in my field that I want to master.",
+            "es": "En profundizar un tema de mi especialidad que quiero dominar mejor."
+          }
+        },
+        {
+          "id": "explorer",
+          "label": {
+            "en": "Trying a tool or a method I do not know yet.",
+            "es": "En probar una herramienta o un método que todavía no conozco."
+          }
+        }
+      ],
+      "unknown": true,
+      "required": true,
+      "prompt": {
+        "en": "When you get some free time to improve something in your work, what do you usually spend it on?",
+        "es": "Cuando tienes un rato libre para mejorar algo de tu trabajo, ¿en qué lo sueles usar?"
+      },
+      "why": {
+        "en": "There are no better or worse answers. It adapts the examples and the possibilities we show to the way you work.",
+        "es": "No hay respuestas mejores ni peores. Sirve para adaptar los ejemplos y las posibilidades que te mostramos a tu forma de trabajar."
+      }
+    },
+    {
+      "id": "ws_setback",
+      "block": "style",
+      "kind": "choice",
+      "options": [
+        {
+          "id": "analyst",
+          "label": {
+            "en": "Review exactly what happened before changing anything.",
+            "es": "Revisar qué pasó exactamente antes de cambiar nada."
+          }
+        },
+        {
+          "id": "builder",
+          "label": {
+            "en": "Try another version straight away.",
+            "es": "Probar enseguida otra versión."
+          }
+        },
+        {
+          "id": "creator",
+          "label": {
+            "en": "Rethink it from a completely different angle.",
+            "es": "Replantearlo desde un ángulo completamente distinto."
+          }
+        },
+        {
+          "id": "optimizer",
+          "label": {
+            "en": "Find the step that failed and fix it so it does not happen again.",
+            "es": "Buscar el paso que falló y corregirlo para que no vuelva a pasar."
+          }
+        }
+      ],
+      "unknown": true,
+      "required": true,
+      "prompt": {
+        "en": "Something did not turn out as you expected. What is your instinct?",
+        "es": "Algo no salió como esperabas. ¿Qué te sale hacer?"
+      },
+      "why": {
+        "en": "There are no better or worse answers. It adapts the examples and the possibilities we show to the way you work.",
+        "es": "No hay respuestas mejores ni peores. Sirve para adaptar los ejemplos y las posibilidades que te mostramos a tu forma de trabajar."
+      }
+    },
+    {
+      "id": "ws_enjoy",
+      "block": "style",
+      "kind": "choice",
+      "options": [
+        {
+          "id": "analyst",
+          "label": {
+            "en": "Understanding why it worked, with evidence.",
+            "es": "Entender por qué funcionaba, con evidencia."
+          }
+        },
+        {
+          "id": "explorer",
+          "label": {
+            "en": "Having learned something I did not know how to do before.",
+            "es": "Haber aprendido algo que antes no sabía hacer."
+          }
+        },
+        {
+          "id": "creator",
+          "label": {
+            "en": "Having made something with my own stamp, different from the usual.",
+            "es": "Haber hecho algo con mi sello, distinto de lo habitual."
+          }
+        },
+        {
+          "id": "strategist",
+          "label": {
+            "en": "Having chosen the right direction when there were several options.",
+            "es": "Haber elegido bien el rumbo cuando había varias opciones."
+          }
+        }
+      ],
+      "unknown": true,
+      "required": true,
+      "prompt": {
+        "en": "Think of a project that went well. Which part did you enjoy most?",
+        "es": "Piensa en un proyecto que salió bien. ¿Qué parte disfrutaste más?"
+      },
+      "why": {
+        "en": "There are no better or worse answers. It adapts the examples and the possibilities we show to the way you work.",
+        "es": "No hay respuestas mejores ni peores. Sirve para adaptar los ejemplos y las posibilidades que te mostramos a tu forma de trabajar."
+      }
+    },
+    {
+      "id": "motive",
+      "block": "motivation",
+      "kind": "choice",
+      "options": [
+        {
+          "id": "understand_change",
+          "label": {
+            "en": "Understanding what changes in my tasks",
+            "es": "Entender qué cambia en mis tareas"
+          }
+        },
+        {
+          "id": "learn_tools",
+          "label": {
+            "en": "Learning tools without feeling lost",
+            "es": "Aprender herramientas sin sentirme perdido/a"
+          }
+        },
+        {
+          "id": "keep_judgment",
+          "label": {
+            "en": "Keeping my own judgment and autonomy",
+            "es": "Mantener mi autonomía y mi criterio"
+          }
+        },
+        {
+          "id": "new_responsibilities",
+          "label": {
+            "en": "Exploring new responsibilities",
+            "es": "Explorar responsabilidades nuevas"
+          }
+        },
+        {
+          "id": "curious",
+          "label": {
+            "en": "Discovering what’s possible, with no specific worry",
+            "es": "Descubrir posibilidades, sin una preocupación concreta"
+          }
+        },
+        {
+          "id": "prefer_not",
+          "label": {
+            "en": "I’d rather not say",
+            "es": "Prefiero no responder"
+          }
+        }
+      ],
+      "unknown": true,
+      "required": true,
+      "prompt": {
+        "en": "When you think about how AI is changing work, what would you like to handle better?",
+        "es": "Cuando piensas en cómo la IA está cambiando el trabajo, ¿qué te gustaría poder manejar mejor?"
+      },
+      "help": {
+        "en": "This one is optional. It doesn’t change the price, your access or how we describe your skills: only the order and tone of what we show you.",
+        "es": "Es voluntaria. No cambia el precio, el acceso ni lo que medimos de tus habilidades: solo el orden y el tono de lo que te mostramos."
+      },
+      "why": {
+        "en": "So we start with what matters to you and explain it in your terms.",
+        "es": "Para empezar por lo que te importa y explicarlo con tus palabras."
+      }
+    },
+    {
+      "id": "concern",
+      "block": "motivation",
+      "kind": "choice",
+      "options": [
+        {
+          "id": "tasks_changing",
+          "label": {
+            "en": "That the tasks I do will change",
+            "es": "Que cambien las tareas que hago"
+          }
+        },
+        {
+          "id": "skills_outdated",
+          "label": {
+            "en": "That what I know will become outdated",
+            "es": "Que lo que sé quede desactualizado"
+          }
+        },
+        {
+          "id": "unfamiliar_tools",
+          "label": {
+            "en": "Having to use tools I don’t know",
+            "es": "Tener que usar herramientas que no conozco"
+          }
+        },
+        {
+          "id": "uncertainty",
+          "label": {
+            "en": "Not knowing what will happen",
+            "es": "No saber qué va a pasar"
+          }
+        },
+        {
+          "id": "nothing",
+          "label": {
+            "en": "Nothing in particular",
+            "es": "Nada en particular"
+          }
+        }
+      ],
+      "unknown": true,
+      "required": true,
+      "prompt": {
+        "en": "If anything concerns you about how your work is changing, what is it?",
+        "es": "Si algo te preocupa del cambio en tu trabajo, ¿qué es?"
+      },
+      "help": {
+        "en": "This one is optional and there are no better answers. It doesn’t change your profile, your plan, the price or what we offer you: only which supporting information we show.",
+        "es": "Es voluntaria y no hay respuestas mejores. No cambia tu perfil, tu plan, el precio ni lo que te ofrecemos: solo qué información de apoyo te mostramos."
+      },
+      "why": {
+        "en": "So we can show you useful information about it, without predictions.",
+        "es": "Para mostrarte información útil sobre eso, sin predicciones."
+      }
+    },
+    {
+      "id": "win",
+      "block": "goals",
+      "kind": "choice",
+      "options": [
+        {
+          "id": "time",
+          "label": {
+            "en": "Saving time on routine work",
+            "es": "Ahorrar tiempo en tareas de rutina"
+          }
+        },
+        {
+          "id": "quality",
+          "label": {
+            "en": "Better quality in what I deliver",
+            "es": "Más calidad en lo que entrego"
+          }
+        },
+        {
+          "id": "confidence",
+          "label": {
+            "en": "Feeling confident using AI safely",
+            "es": "Sentirme seguro/a usando IA sin riesgos"
+          }
+        },
+        {
+          "id": "options",
+          "label": {
+            "en": "A clearer view of my options",
+            "es": "Una visión más clara de mis opciones"
+          }
+        }
+      ],
+      "unknown": true,
+      "required": true,
+      "prompt": {
+        "en": "What would make the next month worth it?",
+        "es": "¿Qué haría que el próximo mes valga la pena?"
+      },
+      "why": {
+        "en": "It sets what your 30-day plan measures at the end.",
+        "es": "Define qué mide tu plan de 30 días al final."
+      }
+    },
+    {
+      "id": "barrier",
+      "block": "motivation",
+      "kind": "choice",
+      "options": [
+        {
+          "id": "time",
+          "label": {
+            "en": "Not enough time",
+            "es": "Falta de tiempo"
+          }
+        },
+        {
+          "id": "which_tool",
+          "label": {
+            "en": "I don’t know which tool to pick",
+            "es": "No sé qué herramienta elegir"
+          }
+        },
+        {
+          "id": "what_for",
+          "label": {
+            "en": "I don’t know what to use it for",
+            "es": "No sé qué hacer con ella"
+          }
+        },
+        {
+          "id": "restrictions",
+          "label": {
+            "en": "Work rules or privacy restrictions",
+            "es": "Restricciones de mi trabajo o de privacidad"
+          }
+        },
+        {
+          "id": "go_deeper",
+          "label": {
+            "en": "I’ve started but don’t know how to go further",
+            "es": "Ya empecé, pero no sé cómo profundizar"
+          }
+        },
+        {
+          "id": "other",
+          "label": {
+            "en": "Something else",
+            "es": "Otra cosa"
+          }
+        }
+      ],
+      "unknown": true,
+      "required": true,
+      "prompt": {
+        "en": "What has made it hardest to get started so far?",
+        "es": "¿Qué ha hecho más difícil empezar hasta ahora?"
+      },
+      "why": {
+        "en": "It changes how your path starts: shorter steps, which tool to use, or invented cases if there are restrictions.",
+        "es": "Cambia cómo empieza tu camino: pasos más cortos, qué herramienta usar o casos inventados si hay restricciones."
+      }
+    },
+    {
+      "id": "device",
+      "block": "conditions",
+      "kind": "choice",
+      "options": [
+        {
+          "id": "phone",
+          "label": {
+            "en": "Mostly my phone",
+            "es": "Sobre todo el celular"
+          }
+        },
+        {
+          "id": "computer",
+          "label": {
+            "en": "Mostly a computer",
+            "es": "Sobre todo una computadora"
+          }
+        },
+        {
+          "id": "both",
+          "label": {
+            "en": "Both",
+            "es": "Ambos"
+          }
+        }
+      ],
+      "unknown": true,
+      "required": true,
+      "prompt": {
+        "en": "Where will you practice?",
+        "es": "¿Dónde vas a practicar?"
+      },
+      "why": {
+        "en": "Every exercise has a phone version; spreadsheet-heavy ones wait for a computer.",
+        "es": "Cada ejercicio tiene una versión para el celular; los de hojas de cálculo esperan a que tengas computadora."
+      }
+    },
+    {
+      "id": "minutes",
+      "block": "conditions",
+      "kind": "choice",
+      "options": [
+        {
+          "id": "m15",
+          "label": {
+            "en": "About 15 minutes a week",
+            "es": "Unos 15 minutos por semana"
+          }
+        },
+        {
+          "id": "m30",
+          "label": {
+            "en": "About 30 minutes a week",
+            "es": "Unos 30 minutos por semana"
+          }
+        },
+        {
+          "id": "m60",
+          "label": {
+            "en": "About 1 hour a week",
+            "es": "Alrededor de 1 hora por semana"
+          }
+        },
+        {
+          "id": "m120",
+          "label": {
+            "en": "2 hours a week or more",
+            "es": "2 horas por semana o más"
+          }
+        }
+      ],
+      "unknown": true,
+      "required": true,
+      "prompt": {
+        "en": "How much time can you realistically give this each week?",
+        "es": "¿Cuánto tiempo puedes dedicarle de verdad cada semana?"
+      },
+      "help": {
+        "en": "Be realistic. You can change it later in your plan.",
+        "es": "Sé realista. Puedes cambiarlo después en tu plan."
+      },
+      "why": {
+        "en": "Your 30-day plan fits this time, not more.",
+        "es": "Tu plan de 30 días entra en este tiempo, no más."
+      }
+    },
+    {
+      "id": "budget",
+      "block": "conditions",
+      "kind": "choice",
+      "options": [
+        {
+          "id": "free",
+          "label": {
+            "en": "Free tools only",
+            "es": "Solo herramientas gratuitas"
+          }
+        },
+        {
+          "id": "low",
+          "label": {
+            "en": "Up to about USD 20 a month",
+            "es": "Hasta unos USD 20 por mes"
+          }
+        },
+        {
+          "id": "employer",
+          "label": {
+            "en": "Whatever my workplace provides",
+            "es": "Lo que me dé mi lugar de trabajo"
+          }
+        }
+      ],
+      "unknown": true,
+      "required": true,
+      "prompt": {
+        "en": "What can you spend on tools while you practice?",
+        "es": "¿Cuánto puedes gastar en herramientas mientras practicas?"
+      },
+      "why": {
+        "en": "Nothing in your plan requires a paid tool. With “free only” we never suggest one.",
+        "es": "Nada en tu plan exige una herramienta paga. Con «solo gratuitas» nunca te sugerimos una."
+      }
+    },
+    {
+      "id": "interests",
+      "block": "interests",
+      "kind": "choice",
+      "options": [
+        {
+          "id": "research_data",
+          "label": {
+            "en": "Research topics and make sense of data",
+            "es": "Investigar temas y entender datos"
+          }
+        },
+        {
+          "id": "communication_creation",
+          "label": {
+            "en": "Communicate and create: writing, presentations, images",
+            "es": "Comunicar y crear: textos, presentaciones, imágenes"
+          }
+        },
+        {
+          "id": "organization_automation",
+          "label": {
+            "en": "Organize work and automate repeated steps",
+            "es": "Organizar tareas y automatizar pasos repetidos"
+          }
+        },
+        {
+          "id": "tools_building",
+          "label": {
+            "en": "Build tools or small projects",
+            "es": "Armar herramientas o pequeños proyectos"
+          }
+        },
+        {
+          "id": "learning_teaching",
+          "label": {
+            "en": "Learn new topics or teach others",
+            "es": "Aprender temas nuevos o enseñar a otras personas"
+          }
+        }
+      ],
+      "unknown": false,
+      "required": true,
+      "prompt": {
+        "en": "What would you like to try first with AI?",
+        "es": "¿Qué te interesaría probar primero con IA?"
+      },
+      "why": {
+        "en": "It sets which capabilities come first in your path and which projects we suggest.",
+        "es": "Ordena qué capacidades ves primero en tu camino y qué proyectos te proponemos."
+      }
+    },
+    {
+      "id": "focus",
+      "block": "tasks",
+      "kind": "focus",
+      "unknown": true,
+      "required": true,
+      "prompt": {
+        "en": "Of the tasks you do, which one would you most like to improve or speed up?",
+        "es": "De las tareas que haces, ¿cuál te gustaría mejorar o agilizar primero?"
+      },
+      "help": {
+        "en": "Only the tasks you said are part of your work appear here.",
+        "es": "Aquí aparecen solo las tareas que dijiste que son parte de tu trabajo."
+      },
+      "why": {
+        "en": "Your first practice exercise starts with this task.",
+        "es": "Tu primer ejercicio de práctica empieza por esta tarea."
+      }
+    }
+  ],
+  "taskItem": {
+    "scale": "frequency",
+    "prompt": {
+      "en": "How often is this part of your work?",
+      "es": "¿Con qué frecuencia esto es parte de tu trabajo?"
+    },
+    "help": {
+      "en": "Task description from the O*NET® 31.0 database (U.S. Department of Labor). Your role may describe it differently.",
+      "es": "Descripción de la tarea según la base O*NET® 31.0 (Departamento de Trabajo de EE. UU.), traducida por FUTURO. Tu puesto puede describirla de otra forma."
+    },
+    "why": {
+      "en": "Your plan practices the tasks you actually do, starting with the most frequent ones.",
+      "es": "Tu plan practica las tareas que de verdad haces, empezando por las más frecuentes."
+    },
+    "limit": 4
+  },
+  "minimums": {
+    "digital": 1,
+    "ai": 2,
+    "strengths": 1,
+    "tasks": 2
+  }
+}

@@ -1,6 +1,7 @@
 # FUTURO — audit portal
 
-> LATEST VERSION (04 Dec 2026): Identity & Future — start at https://tobiassssainete.github.io/futuro-audit/identity-future/llms.txt . Previous: https://tobiassssainete.github.io/futuro-audit/your-ai-future/llms.txt . The content below describes Road to 10, kept for comparison.
+> LATEST VERSION (05 Dec 2026): Revenue First — start at https://tobiassssainete.github.io/futuro-audit/revenue-first/llms.txt . Previous: https://tobiassssainete.github.io/futuro-audit/identity-future/llms.txt and https://tobiassssainete.github.io/futuro-audit/your-ai-future/llms.txt . The content below describes Road to 10, kept for comparison.
+
 
 > NEW VERSION (04 Dec 2026): Your AI Future — start at https://tobiassssainete.github.io/futuro-audit/your-ai-future/llms.txt . The content below describes the previous version (Road to 10), kept for comparison.
 

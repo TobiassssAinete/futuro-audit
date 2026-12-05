@@ -1,0 +1,73 @@
+# nurse-en-390-chromium (persona ficticia)
+
+# AVISO
+FUTURO · AI EXPOSURE ASSESSMENT
+
+How exposed are your tasks to artificial intelligence?
+
+Find out what could change in your work and what you can do to prepare.
+
+Free, no account or card: Your basic result and how you work · A first opportunity to practise.
+
+The full report isn’t available in your country yet: the free result is.
+
+Answer as honestly as you can, thinking about who you are and how you work today, not who you’d like to be. Preference questions have no right answers, and you can always choose “Not sure”.
+
+I am 18 or older.
+Start assessment
+→
+
+About 30 to 37 single-choice questions. You can go back and pick up later. We don’t ask for your name, employer or salary. Your answers stay with your result and never go to advertising platforms.
+
+terms · privacy · I am under 18
+
+It is an educational report about your tasks. It is not a validated psychological assessment and it does not predict whether you will lose your job.
+
+# DESCUBRIMIENTOS
+AI isn’t allowed at your work: you’ll practise with invented cases.
+You said you usually try new tools on your own.
+You haven’t used AI yet: your report starts with the basics and assumes nothing.
+You often decide important cases: the tool helps there, the decision stays yours.
+You deal with people every day: that part usually stays in human hands.
+An important part of your work requires being there in person, according to your answer.
+
+# PREGUNTAS (33, 18 s de automatización)
+situation, occupation, main_activity, tk_write, tk_data, tk_rules, tk_presence, tk_people, tk_judgment, repeat_task, digital_share, preserve, ai_use, new_tool, dg_docs, permission, ck_invented, ck_source, ck_privacy, ck_brief, ck_math, ws_problem, ws_afternoon, ws_setback, ws_enjoy, motive, concern, win, barrier, device, minutes, budget, interests
+
+# RESULTADO
+ASSESSMENT COMPLETE
+
+Your report is ready
+
+We analysed 33 answers: 6 about your tasks, 5 practical challenges and 4 about how you work.
+
+What we can already tell you
+
+Part of what you do often could change with AI, and another part, as large or larger, stays in person or with people.
+
+4 of the 6 tasks you said you do have parts AI can transform or assist, according to your answers.
+
+What the full report includes
+Summary
+Your task map
+Context and oversight
+What you showed in the challenges
+How you work
+Gaps
+Opportunities, compared
+Possible scenarios
+Three next steps
+Resources to use today
+What a task map looks like Example with invented data: your report uses your answers.
+Drafting replies to customers
+AI CAN TRANSFORM IT
+Entering orders into the system
+AI CAN TRANSFORM IT
+Resolving difficult complaints
+AI CAN ASSIST
+Serving at the counter
+MAINLY HUMAN
+
+The full report isn’t available in your country yet.
+
+See my free result → Your basic result and a first practice are free, whether you buy or not.

@@ -1,0 +1,570 @@
+{
+  "commit": "c3e682aed1349d5640e47a96124d1a64ef50a48b",
+  "note": "Personas FICTICIAS; reconstruible con scripts/audit/revenue-data.ts.",
+  "personas": [
+    {
+      "id": "P1",
+      "label": "Asistente administrativa, usa IA cada semana (ficticia)",
+      "fictitious": true,
+      "questions": 35,
+      "exposure": {
+        "method": "exposure-1",
+        "assessmentVersion": "air-7",
+        "catalogVersion": "air-cat-2026-12-05.4f99a5b7+preview",
+        "occupation": {
+          "id": "administrative-assistant",
+          "isco08": "4120"
+        },
+        "group": {
+          "isco08": "4120",
+          "gradient": "Exposed: Gradient 3",
+          "sourceId": "ilo-2025-genai-index",
+          "highest": [
+            "Screening requests for meetings or appointments and helping to organize meetings",
+            "Dealing with routine correspondence on their own initiative",
+            "Checking, formatting and transcribing correspondence, minutes and reports from dictation, electronic documents or written drafts to conform to office standards, using typewriter, personal computer or other word processing equipment"
+          ],
+          "lowest": [
+            "Dealing with incoming or outgoing mail",
+            "Scanning, recording and distributing mail, correspondence and documents",
+            "Organizing and supervising filing systems"
+          ]
+        },
+        "tasks": [
+          {
+            "item": "t:administrative-assistant:t1",
+            "source": "catalog",
+            "labelKey": null,
+            "label": {
+              "en": "Answer telephones and give information to callers, take messages, or transfer calls to appropriate individuals.",
+              "es": "Atender el teléfono y dar información a quienes llaman, tomar mensajes o derivar las llamadas a las personas que correspondan."
+            },
+            "band": "mid",
+            "cls": "human",
+            "basis": "catalog_mode",
+            "oversight": false,
+            "highImpact": false
+          },
+          {
+            "item": "t:administrative-assistant:t2",
+            "source": "catalog",
+            "labelKey": null,
+            "label": {
+              "en": "Greet visitors or callers and handle their inquiries or direct them to the appropriate persons according to their needs.",
+              "es": "Recibir a visitantes o a quienes llaman, atender sus consultas o dirigirlos a las personas adecuadas según lo que necesiten."
+            },
+            "band": "mid",
+            "cls": "human",
+            "basis": "catalog_mode",
+            "oversight": false,
+            "highImpact": false
+          },
+          {
+            "item": "t:administrative-assistant:t3",
+            "source": "catalog",
+            "labelKey": null,
+            "label": {
+              "en": "Use computers for various applications, such as database management or word processing.",
+              "es": "Usar computadoras para distintas aplicaciones, como la gestión de bases de datos o el procesamiento de textos."
+            },
+            "band": "mid",
+            "cls": "transform",
+            "basis": "catalog_mode",
+            "oversight": true,
+            "highImpact": false
+          },
+          {
+            "item": "t:administrative-assistant:t4",
+            "source": "catalog",
+            "labelKey": null,
+            "label": {
+              "en": "Create, maintain, and enter information into databases.",
+              "es": "Crear y mantener bases de datos e ingresar información en ellas."
+            },
+            "band": "mid",
+            "cls": "assist",
+            "basis": "catalog_mode",
+            "oversight": true,
+            "highImpact": false
+          },
+          {
+            "item": "tk_people",
+            "source": "generic",
+            "labelKey": "tk_people",
+            "label": null,
+            "band": "none",
+            "cls": "human",
+            "basis": "editorial",
+            "oversight": false,
+            "highImpact": false
+          },
+          {
+            "item": "tk_presence",
+            "source": "generic",
+            "labelKey": "tk_presence",
+            "label": null,
+            "band": "none",
+            "cls": "human",
+            "basis": "editorial",
+            "oversight": false,
+            "highImpact": false
+          }
+        ],
+        "coverage": {
+          "answered": 6,
+          "total": 6
+        },
+        "adequacy": "adequate",
+        "counts": {
+          "transform": 1,
+          "assist": 1,
+          "human": 2
+        },
+        "frequent": {
+          "transform": 1,
+          "assist": 1,
+          "human": 2
+        },
+        "category": "mixed",
+        "context": {
+          "digital": "none",
+          "permission": "unclear",
+          "preserve": "judgment",
+          "presence": "none"
+        },
+        "eligible": true,
+        "missing": [],
+        "limitations": [
+          "declared_not_measured",
+          "editorial_draft",
+          "not_displacement",
+          "group_not_individual"
+        ]
+      },
+      "insights": [
+        {
+          "id": "job_tasks",
+          "es": "Vamos a mirar las tareas de tu profesión una por una.",
+          "en": "We’ll look at your job’s tasks one by one."
+        },
+        {
+          "id": "ai_daily",
+          "es": "Ya utilizas IA habitualmente.",
+          "en": "You already use AI regularly."
+        },
+        {
+          "id": "try_tools",
+          "es": "Indicaste que sueles probar herramientas nuevas por tu cuenta.",
+          "en": "You said you usually try new tools on your own."
+        },
+        {
+          "id": "verify_source",
+          "es": "En el desafío de la cifra elegiste comprobar la fuente.",
+          "en": "In the figure challenge you chose to check the source."
+        },
+        {
+          "id": "marked_missing",
+          "es": "En el desafío del resumen detectaste el dato que no estaba.",
+          "en": "In the summary challenge you spotted the detail that wasn’t there."
+        }
+      ]
+    },
+    {
+      "id": "P2",
+      "label": "Sin profesión definida, perfil creativo (ficticia)",
+      "fictitious": true,
+      "questions": 35,
+      "exposure": {
+        "method": "exposure-1",
+        "assessmentVersion": "air-7",
+        "catalogVersion": "air-cat-2026-12-05.4f99a5b7+preview",
+        "occupation": null,
+        "group": null,
+        "tasks": [
+          {
+            "item": "tk_write",
+            "source": "generic",
+            "labelKey": "tk_write",
+            "label": null,
+            "band": "high",
+            "cls": "transform",
+            "basis": "editorial",
+            "oversight": true,
+            "highImpact": false
+          },
+          {
+            "item": "tk_data",
+            "source": "generic",
+            "labelKey": "tk_data",
+            "label": null,
+            "band": "low",
+            "cls": "transform",
+            "basis": "editorial",
+            "oversight": true,
+            "highImpact": false
+          },
+          {
+            "item": "tk_rules",
+            "source": "generic",
+            "labelKey": "tk_rules",
+            "label": null,
+            "band": "none",
+            "cls": "assist",
+            "basis": "editorial",
+            "oversight": true,
+            "highImpact": false
+          },
+          {
+            "item": "tk_judgment",
+            "source": "generic",
+            "labelKey": "tk_judgment",
+            "label": null,
+            "band": "none",
+            "cls": "assist",
+            "basis": "editorial",
+            "oversight": true,
+            "highImpact": false
+          },
+          {
+            "item": "tk_people",
+            "source": "generic",
+            "labelKey": "tk_people",
+            "label": null,
+            "band": "mid",
+            "cls": "human",
+            "basis": "editorial",
+            "oversight": false,
+            "highImpact": false
+          },
+          {
+            "item": "tk_presence",
+            "source": "generic",
+            "labelKey": "tk_presence",
+            "label": null,
+            "band": "none",
+            "cls": "human",
+            "basis": "editorial",
+            "oversight": false,
+            "highImpact": false
+          }
+        ],
+        "coverage": {
+          "answered": 6,
+          "total": 6
+        },
+        "adequacy": "adequate",
+        "counts": {
+          "transform": 2,
+          "assist": 0,
+          "human": 1
+        },
+        "frequent": {
+          "transform": 1,
+          "assist": 0,
+          "human": 1
+        },
+        "category": "some_change",
+        "context": {
+          "digital": "none",
+          "permission": "approved",
+          "preserve": "judgment",
+          "presence": "none"
+        },
+        "eligible": true,
+        "missing": [],
+        "limitations": [
+          "no_occupation",
+          "declared_not_measured",
+          "editorial_draft",
+          "not_displacement"
+        ]
+      },
+      "insights": [
+        {
+          "id": "ai_never",
+          "es": "Todavía no usaste IA: tu informe empieza por lo básico, sin suponer nada.",
+          "en": "You haven’t used AI yet: your report starts with the basics and assumes nothing."
+        },
+        {
+          "id": "try_tools",
+          "es": "Indicaste que sueles probar herramientas nuevas por tu cuenta.",
+          "en": "You said you usually try new tools on your own."
+        },
+        {
+          "id": "write_share",
+          "es": "Redactar o resumir ocupa buena parte de tu tiempo: es una de las tareas donde la IA ya asiste.",
+          "en": "Writing or summarising takes up a good part of your time: it’s one of the tasks where AI already assists."
+        },
+        {
+          "id": "verify_source",
+          "es": "En el desafío de la cifra elegiste comprobar la fuente.",
+          "en": "In the figure challenge you chose to check the source."
+        },
+        {
+          "id": "marked_missing",
+          "es": "En el desafío del resumen detectaste el dato que no estaba.",
+          "en": "In the summary challenge you spotted the detail that wasn’t there."
+        }
+      ]
+    },
+    {
+      "id": "P3",
+      "label": "Trabajo presencial con personas, IA no permitida (ficticia)",
+      "fictitious": true,
+      "questions": 35,
+      "exposure": {
+        "method": "exposure-1",
+        "assessmentVersion": "air-7",
+        "catalogVersion": "air-cat-2026-12-05.4f99a5b7+preview",
+        "occupation": null,
+        "group": null,
+        "tasks": [
+          {
+            "item": "tk_write",
+            "source": "generic",
+            "labelKey": "tk_write",
+            "label": null,
+            "band": "low",
+            "cls": "transform",
+            "basis": "editorial",
+            "oversight": true,
+            "highImpact": false
+          },
+          {
+            "item": "tk_data",
+            "source": "generic",
+            "labelKey": "tk_data",
+            "label": null,
+            "band": "low",
+            "cls": "transform",
+            "basis": "editorial",
+            "oversight": true,
+            "highImpact": false
+          },
+          {
+            "item": "tk_rules",
+            "source": "generic",
+            "labelKey": "tk_rules",
+            "label": null,
+            "band": "mid",
+            "cls": "assist",
+            "basis": "editorial",
+            "oversight": true,
+            "highImpact": false
+          },
+          {
+            "item": "tk_judgment",
+            "source": "generic",
+            "labelKey": "tk_judgment",
+            "label": null,
+            "band": "high",
+            "cls": "assist",
+            "basis": "editorial",
+            "oversight": true,
+            "highImpact": false
+          },
+          {
+            "item": "tk_people",
+            "source": "generic",
+            "labelKey": "tk_people",
+            "label": null,
+            "band": "high",
+            "cls": "human",
+            "basis": "editorial",
+            "oversight": false,
+            "highImpact": false
+          },
+          {
+            "item": "tk_presence",
+            "source": "generic",
+            "labelKey": "tk_presence",
+            "label": null,
+            "band": "high",
+            "cls": "human",
+            "basis": "editorial",
+            "oversight": false,
+            "highImpact": false
+          }
+        ],
+        "coverage": {
+          "answered": 6,
+          "total": 6
+        },
+        "adequacy": "adequate",
+        "counts": {
+          "transform": 2,
+          "assist": 2,
+          "human": 2
+        },
+        "frequent": {
+          "transform": 0,
+          "assist": 2,
+          "human": 2
+        },
+        "category": "mixed",
+        "context": {
+          "digital": "none",
+          "permission": "not_allowed",
+          "preserve": "judgment",
+          "presence": "high"
+        },
+        "eligible": true,
+        "missing": [],
+        "limitations": [
+          "no_occupation",
+          "declared_not_measured",
+          "editorial_draft",
+          "not_displacement"
+        ]
+      },
+      "insights": [
+        {
+          "id": "ai_never",
+          "es": "Todavía no usaste IA: tu informe empieza por lo básico, sin suponer nada.",
+          "en": "You haven’t used AI yet: your report starts with the basics and assumes nothing."
+        },
+        {
+          "id": "try_tools",
+          "es": "Indicaste que sueles probar herramientas nuevas por tu cuenta.",
+          "en": "You said you usually try new tools on your own."
+        },
+        {
+          "id": "presence",
+          "es": "Una parte importante de tu trabajo requiere presencia, según tu respuesta.",
+          "en": "An important part of your work requires being there in person, according to your answer."
+        },
+        {
+          "id": "people",
+          "es": "Tratas con personas todos los días: esa parte suele seguir en manos humanas.",
+          "en": "You deal with people every day: that part usually stays in human hands."
+        },
+        {
+          "id": "judgment",
+          "es": "Decides casos importantes con frecuencia: ahí la herramienta ayuda, la decisión sigue siendo tuya.",
+          "en": "You often decide important cases: the tool helps there, the decision stays yours."
+        },
+        {
+          "id": "no_permission",
+          "es": "En tu trabajo no se permite usar IA: practicarás con casos inventados.",
+          "en": "AI isn’t allowed at your work: you’ll practise with invented cases."
+        }
+      ]
+    },
+    {
+      "id": "P4",
+      "label": "Responde «No sé» casi siempre (ficticia)",
+      "fictitious": true,
+      "questions": 36,
+      "exposure": {
+        "method": "exposure-1",
+        "assessmentVersion": "air-7",
+        "catalogVersion": "air-cat-2026-12-05.4f99a5b7+preview",
+        "occupation": null,
+        "group": null,
+        "tasks": [
+          {
+            "item": "tk_write",
+            "source": "generic",
+            "labelKey": "tk_write",
+            "label": null,
+            "band": "unknown",
+            "cls": "transform",
+            "basis": "editorial",
+            "oversight": true,
+            "highImpact": false
+          },
+          {
+            "item": "tk_data",
+            "source": "generic",
+            "labelKey": "tk_data",
+            "label": null,
+            "band": "unknown",
+            "cls": "transform",
+            "basis": "editorial",
+            "oversight": true,
+            "highImpact": false
+          },
+          {
+            "item": "tk_rules",
+            "source": "generic",
+            "labelKey": "tk_rules",
+            "label": null,
+            "band": "unknown",
+            "cls": "assist",
+            "basis": "editorial",
+            "oversight": true,
+            "highImpact": false
+          },
+          {
+            "item": "tk_judgment",
+            "source": "generic",
+            "labelKey": "tk_judgment",
+            "label": null,
+            "band": "unknown",
+            "cls": "assist",
+            "basis": "editorial",
+            "oversight": true,
+            "highImpact": false
+          },
+          {
+            "item": "tk_people",
+            "source": "generic",
+            "labelKey": "tk_people",
+            "label": null,
+            "band": "unknown",
+            "cls": "human",
+            "basis": "editorial",
+            "oversight": false,
+            "highImpact": false
+          },
+          {
+            "item": "tk_presence",
+            "source": "generic",
+            "labelKey": "tk_presence",
+            "label": null,
+            "band": "unknown",
+            "cls": "human",
+            "basis": "editorial",
+            "oversight": false,
+            "highImpact": false
+          }
+        ],
+        "coverage": {
+          "answered": 0,
+          "total": 6
+        },
+        "adequacy": "insufficient",
+        "counts": {
+          "transform": 0,
+          "assist": 0,
+          "human": 0
+        },
+        "frequent": {
+          "transform": 0,
+          "assist": 0,
+          "human": 0
+        },
+        "category": "not_enough",
+        "context": {
+          "digital": null,
+          "permission": null,
+          "preserve": null,
+          "presence": "unknown"
+        },
+        "eligible": false,
+        "missing": [
+          "tasks",
+          "checks"
+        ],
+        "limitations": [
+          "no_occupation",
+          "declared_not_measured",
+          "editorial_draft",
+          "not_displacement",
+          "few_tasks"
+        ]
+      },
+      "insights": []
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+# FUTURO — Revenue First (auditoría)
+
+Commit c3e682aed1349d5640e47a96124d1a64ef50a48b. Contenido ficticio y en borrador. Venta apagada; las compras de las capturas son de la pasarela de prueba local.
+
+## Empieza aquí
+- docs/STATUS.md
+- docs/GO_NO_GO.md
+- docs/AUDIT.md
+- docs/PERFORMANCE.md
+- docs/TEST_MATRIX.md
+- docs/PRICING.md
+- data/personas-exposure.json
+- data/instrument-air-7.json
+- data/exposure-method.json
+
+## Pantallas (HTML)
+
+
+## Texto visible
+- text/admin-en-320-chromium.txt
+- text/admin-es-390-chromium.txt
+- text/none-en-1440-chromium.txt
+- text/none-es-390-chromium-nojs.txt
+- text/none-es-768-webkit.txt
+- text/nurse-en-390-chromium.txt
+- text/nurse-es-390-webkit.txt
+- text/unknown-en-390-firefox.txt

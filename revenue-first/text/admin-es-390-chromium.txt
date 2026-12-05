@@ -1,0 +1,72 @@
+# admin-es-390-chromium (persona ficticia)
+
+# AVISO
+FUTURO · EVALUACIÓN DE EXPOSICIÓN A LA IA
+
+¿Qué tan expuestas están tus tareas a la inteligencia artificial?
+
+Descubre qué podría cambiar en tu trabajo y qué puedes hacer para prepararte.
+
+Gratis, sin cuenta ni tarjeta: Tu resultado básico y tu forma de trabajar · Una primera oportunidad para practicar.
+
+El informe completo todavía no está disponible en tu país: el resultado gratis sí.
+
+Responde con total sinceridad, pensando en cómo eres y cómo trabajas hoy, no en quién te gustaría ser. En las preferencias no hay respuestas correctas y siempre puedes elegir «No sé».
+
+Tengo 18 años o más.
+Comenzar evaluación
+→
+
+Unas 30 a 37 preguntas de una sola opción. Puedes volver atrás y retomar después. No pedimos tu nombre, tu empleador ni tu sueldo. Las respuestas quedan con tu resultado y nunca van a plataformas de publicidad.
+
+términos · privacidad · Tengo menos de 18
+
+Es un informe educativo sobre tus tareas. No es una evaluación psicológica validada ni predice si vas a perder tu empleo.
+
+# DESCUBRIMIENTOS
+En el desafío del resumen detectaste el dato que no estaba.
+En el desafío de la cifra elegiste comprobar la fuente.
+Casi todo tu trabajo queda en formato digital: hay más lugar para probar herramientas.
+Ya utilizas IA habitualmente.
+Vamos a mirar las tareas de tu profesión una por una.
+
+# PREGUNTAS (35, 23 s de automatización)
+situation, occupation, work_country, t:administrative-assistant:t1, t:administrative-assistant:t2, t:administrative-assistant:t3, t:administrative-assistant:t4, focus, tk_presence, tk_people, digital_share, preserve, ai_use, new_tool, dg_docs, ai_verify, ai_routine, permission, ck_invented, ck_source, ck_privacy, ck_brief, ck_math, ws_problem, ws_afternoon, ws_setback, ws_enjoy, motive, concern, win, barrier, device, minutes, budget, interests
+
+# RESULTADO
+EVALUACIÓN TERMINADA
+
+Tu informe está listo
+
+Analizamos 35 respuestas: 6 sobre tus tareas, 5 desafíos prácticos y 4 sobre cómo trabajas.
+
+Lo que ya podemos decirte
+
+Varias de las tareas que haces seguido tienen partes que la IA ya puede transformar o asistir.
+
+2 de las 4 tareas que declaraste hacer tienen partes que la IA puede transformar o asistir, según tus respuestas.
+
+Qué recibes en el informe completo
+Resumen
+Mapa de tus tareas
+Contexto y supervisión
+Lo que mostraste en los desafíos
+Cómo trabajas
+Brechas
+Oportunidades, comparadas
+Escenarios posibles
+Tres próximos pasos
+Recursos para usar hoy
+Así se ve un mapa de tareas Ejemplo con datos inventados: tu informe usa tus respuestas.
+Redactar respuestas a clientes
+LA IA PUEDE TRANSFORMARLA
+Cargar pedidos en el sistema
+LA IA PUEDE TRANSFORMARLA
+Resolver reclamos difíciles
+LA IA PUEDE ASISTIR
+Atender en el mostrador
+PRINCIPALMENTE HUMANA
+
+El informe completo todavía no está disponible en tu país.
+
+Ver mi resultado gratis → Tu resultado básico y una primera práctica son gratis, compres o no.

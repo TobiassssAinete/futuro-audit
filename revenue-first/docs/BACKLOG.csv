@@ -1,0 +1,25 @@
+id,fase,hallazgos,tarea,prioridad,dependencias_fase,estado,evidencia
+T01,F0,R01-R20,Baseline e inventario; confirmar cada hallazgo,P0,,done,AUDIT.md; evidence/baseline
+T02,F1,R01,Ruta directa y CTA único con consentimiento/precio,P0,F0,done,RF Q01/Q03; recorridos
+T03,F1,R11,Quote estable desde entrada; UTM y locale,P0,F0,done,RF Q02/Q28/Q29
+T04,F2,R02,air-7 single choice y ramas,P0,F0,done,RF Q04/Q08; INSTRUMENT_AIR7.md
+T05,F2,R14,Contrato mapa de exposición y cobertura,P0,F0,done,RF Q19-Q25
+T06,F2,R15,"Elegibilidad y trazabilidad, sin profesión",P0,F2,done,RF Q23/Q24
+T07,F3,R03,State machine y doble tap,P0,F2,done,quiz-stress 3 motores
+T08,F3,R04,"Cola persistente minimizada, retry y conflictos",P0,F2,done,RF Q11/Q12; quiz-stress
+T09,F3,R05/R19,ACK final y snapshot atómico,P0,F3,done,RF Q14/Q15
+T10,F3,R06,Delta API y eventos completos,P1,F3,done,RF Q43
+T11,F4,R07/R08,Live insights y progreso real,P1,F2/F3,done,RF Q17/Q18
+T12,F4,R16,"Arte ligero, accesibilidad y rendimiento",P0,F3,partial,PERFORMANCE.md (sin ilustraciones nuevas; teléfono real pendiente)
+T13,F5,R09,Paywall de informe principal,P0,F2/F4,done,RF Q26/Q27
+T14,F5,R15,Informe completo y export/recuperación,P0,F2,done,recorridos con compra; PDF por impresión
+T15,F6,R10/R18,Report-first y variante precio versionada,P0,F5,done,RF Q28; PRICING.md
+T16,F6,R10/R11,"Quote, crédito real, idempotencia",P0,F5,done,RF Q30/Q31
+T17,F6,R12/R17,Gates por SKU revisados; sin bypass,P0,F0,done,RF Q53 (sin relajar; alcance reducido = decisión humana)
+T18,F6,R10,"Sandbox, webhook, entrega y refunds",P0,F6,done,RF Q35; suites billing
+T19,F7,R13,"Cohorte comprador vs orden, ingresos incrementales",P0,F6,done,RF Q41
+T20,F7,R20,"Fees, reembolsos, costos y contribución por visita",P0,F7,done,/admin/rentabilidad (comisiones estimadas)
+T21,F8,R16,"CI, browsers, latencia, seguridad y recuperación",P0,F1-F7,partial,TEST_MATRIX.md (Q49 parcial)
+T22,F8,R17,Preparar revisión humana y beta,P0,F2/F5,human,HUMAN_GATES.md
+T23,F9,R18/R20,Piloto y experimentos secuenciales,P1,F8,prepared,PILOT.md
+T24,F9,R01-R20,Export auditoría sanitizado y go/no-go,P0,F8,prepared,GO_NO_GO.md; dist-rf (sin publicar)
